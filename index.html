@@ -288,7 +288,7 @@
   <script>
     // ================= DATA =================
     var MAKES_MODELS = {
-      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Sienna', 'Avalon', '4Runner', 'C-HR'],
+      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Mustang', 'Edge', 'Ranger'],
       'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala'],
@@ -296,7 +296,7 @@
       'Ram': ['1500', '2500', 'ProMaster'],
       'Dodge': ['Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Journey'],
       'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Gladiator', 'Renegade'],
-      'Nissan': ['Altima', 'Sentra', 'Rogue', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z'],
+      'Nissan': ['Altima', 'Sentra', 'Rogue', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano'],
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX'],
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5'],
@@ -439,6 +439,7 @@
     // Batch 59 (Legacy 2020-24 x5 verified BY NAME: oil 15208AA21A OEM Amazon first with AA170 turbo trap + FRAM bypass omission, air 16546AA16A, cabin 72880FL00A — the FL000 Forester filter is the TRAP here, plugs engine-split 2.5L 22401AA940/NGK 91899 vs 2.4T NGK SILKFR8A6 96698 with Subaru box number withheld; Civic 2022-25 11th gen x6: oil PLM-A02 carryover, air engine-split 1.5T CHANGED 17220-64A-A00 vs 2.0L carryover 17220-5BA-A00, cabin 80291-TF3-E01 superseding TBA-A11 ECOGARD Amazon first, plugs engine-split 1.5T CHANGED 12290-6A0-A01/NGK 92411 with 59B-003 trap vs 2.0L carryover 12290-RDF-A01/NGK 96964; HELD: Civic Hybrid 2025 scope + Type R scope, Legacy ECOGARD rows) merged 2026-11-28.
     // Batch 60 (Acura RDX 2019-24 x3 + plugs 2022-24 only, MDX 2014-20 x5 with air split at 2016; oil PLM-A02 both cars maker-verified BY NAME, RDX air 17220-5MS-H00 maker data, RDX cabin 80292-TBA-A11 CF11182 family with TZ5/CF10134 trap, RDX plugs 12290-6A0-A01/NGK DILKAR8P8SY from the 2022 factory manual — 2019-21 plugs HELD on a conflicting secondary claim, MDX air 17220-5J6-A10 2016-20 / -A00 2014-15, MDX cabin 80292-SDA-407 CF10134 family, MDX plugs 12290-R9P-A01/NGK DILZKR7B11G manual + DENSO cross; HELD: MDX 2022+ air/cabin OEM numbers, RDX air aftermarket crosses) merged 2026-11-28.
     // Batch 61 (Sonata DN8 2020-23 x5 + Kia K5 DL3 2021-24 x5, K5 added to picker; oil CARTRIDGE split by engine 2.5 26350-2S000->2S001 vs 1.6T 26350-2M000 — WIX WL10514 vs WL10473 proves the split, spin-on 26300-35505 trap warned; air 28113-L1000 both engines both cars verified BY NAME, Sonata Hybrid L5100 trap; cabin 97133-L1000 = L0000 same filter noted, no fake split; plugs 1.6T only 18875-08085/NGK SILZKR8J8GS 95077 with 94595 trap — 2.5 plugs HELD both cars, no primary source; K5 2.5 scoped '2.5L Turbo' GT only in the US) merged 2026-11-28.
+    // Batch 62 (Toyota Venza 2021-24 Hybrid x4 — oil 90915-YZZN1 spin-on w/ 51394 + cartridge traps, air 17801-F0020 hybrid element w/ gas F0050 trap, cabin 87139-0E040/CF12157, plugs 90919-01289/DENSO FC16HR-Q8 3524; Nissan Murano 2015-24 3.5L x3 — oil 15208-65F0E w/ 65F1A/B bulletin trap, cabin 27277-3JC1A/CF11776, plugs DENSO FXE22HR11 3442 from the Nissan manual spec w/ Nissan box number + NGK row HELD; Murano air OEM suffix HELD) merged 2026-11-28.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -9733,6 +9734,122 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Kia+18875-08085+spark+plug') }
         ],
         companion: 'Set of 4, Laser Iridium, gap 0.7–0.8 mm. Kia <b>18875-08085</b> = <b>NGK SILZKR8J8GS (stock 95077)</b> for the Smartstream 1.6 T-GDi, per NGK engine-family data (the K5 1.6T is that engine family). <b>Warnings:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit despite retailer listings, and the 2.5T GT plug is a different, still-unverified number — no 2.5T plug is published yet rather than guessed.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Venza', y0: 2021, y1: 2024,
+        title: 'Oil Filter — 2021–2024 Toyota Venza (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter') },
+          { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter') },
+          { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter') }
+        ],
+        companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b> (previous version 90915-YZZF2), verified on autoparts.toyota.com and in maker catalogs naming the Venza 2021–2024 (WIX WL10332, FRAM PH4967). Oil: SAE 0W-16, 4.5 qt with filter for this car. <b>Warnings:</b> WIX 51394 is the WRONG WIX for this filter, the 04152-YZZA1 cartridge does NOT fit, and 2009–2015 first-generation Venza parts do not carry over.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Venza', y0: 2021, y1: 2024,
+        title: 'Engine Air Filter — 2021–2024 Toyota Venza (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020',
+        rows: [
+          { brand: 'FRAM', part: 'CA12289', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B09F6YNL4K?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-F0020', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0020+air+filter') },
+          { brand: 'WIX', part: 'WA10807', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA10807+air+filter') }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-F0020</b>, the hybrid element, verified for the Venza 2021–2024 in Toyota dealer data and maker catalogs (FRAM CA12289 and WIX WA10807 name the Venza). FRAM Amazon row first. <b>Warning:</b> the GAS-car filter 17801-F0050 does NOT fit — the US Venza is hybrid-only.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Venza', y0: 2021, y1: 2024,
+        title: 'Cabin Air Filter — 2021–2024 Toyota Venza',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0E040+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — Toyota <b>87139-0E040</b> (service number 87139-YZZ37 in maker crosses), verified for the Venza 2021–2024; FRAM <b>CF12157</b> names the Venza in FRAM\'s own application data and is first pick. <b>Warning:</b> the older CF10285 / 87139-YZZ08 size does NOT fit this generation.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Venza', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 Toyota Venza (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: 'DENSO', part: '3524 (FC16HR-Q8)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+3524+FC16HR-Q8+spark+plug') },
+          { brand: 'NGK', part: '96210 (DILKAR6T8)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug') },
+          { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium, gap 0.031 in. (0.8 mm), about 120,000-mile interval. Toyota <b>90919-01289</b> = <b>DENSO FC16HR-Q8 (stock 3524)</b> — the Venza owner\'s manual names FC16HR-Q8 and DENSO\'s own catalog pairs it to 90919-01289 for this engine; DENSO maker row first. <b>Warnings:</b> 90919-01276, the older ILKAR7B11 / 90919-01253, and SK16HR11 / 90919-01233 are all different plugs that do NOT fit.'
+      },
+      {
+        partId: 'oil-filter', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Oil Filter — 2015–2024 Nissan Murano (3.5L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '51365XP', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00C5TCEMG?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'PH6607', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH6607+oil+filter') },
+          { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F0E+oil+filter') }
+        ],
+        companion: 'Spin-on filter — Nissan <b>15208-65F0E</b>, verified for the Murano in maker catalog crosses (FRAM PH6607 and WIX 51365 name this car). OEM Amazon row first. <b>Warnings:</b> FRAM PH7317 / WIX 57356 does NOT fit this car, and <b>15208-65F1A/B is NOT a substitute</b> — Nissan bulletin NPSB/24-808 gives it a different relief-valve spec. The 2025+ Murano is a different (2.0L turbo) car — not covered here.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Cabin Air Filter — 2015–2024 Nissan Murano',
+        oemBrand: 'Nissan (OEM)', oemPart: '27277-3JC1A',
+        rows: [
+          { brand: 'EPAuto', part: 'CP776', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07MBR7G7R?tag=redemptionm06-20' },
+          { brand: 'Nissan (OEM)', part: '27277-3JC1A', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF11776', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — Nissan <b>27277-3JC1A</b> (later suffixes -3JC1B/-3JC1C/-3JC2A are the same filter family), verified for the Murano 2015–2024; FRAM <b>CF11776</b> and WIX WP10009 cross it in maker data. EPAuto Amazon row first. <b>Warning:</b> 27277-JA00A is the previous-generation (2009–2014) Murano filter.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Spark Plugs — 2015–2024 Nissan Murano (3.5L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'FXE22HR-11 (DENSO type — Nissan box number held)',
+        rows: [
+          { brand: 'DENSO', part: '3442 (FXE22HR11)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+3442+FXE22HR11+spark+plug') },
+          { brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 0.043 in. (1.1 mm). The Murano owner\'s manual specifies plug type <b>FXE22HR-11</b> for the VQ35DE, and DENSO\'s own catalog lists <b>FXE22HR11 (stock 3442)</b> for this engine family; the Nissan boxed number is held rather than guessed, and no NGK row is published until an NGK finder read verifies one for this car. <b>Warning:</b> NGK ILKAR7B11 / 4912 is a Toyota plug — it does NOT fit this Nissan.'
       }
 
     ];
