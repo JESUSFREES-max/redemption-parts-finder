@@ -10084,7 +10084,30 @@
       refreshDiagramPanel();
       markSelects();
     }
+    // Changing the vehicle must never leave the previous vehicle's part
+    // on screen: a stale Step 3 result could be ordered for the wrong car
+    // (QA bug, 2026-11-28). Clears the selected part, the qualifier
+    // answer, the part-number search state and the Step 3 panel back to
+    // its fresh-load placeholder, and re-saves the session state so a
+    // reload can't resurrect the old vehicle+part pairing either. The
+    // vehicle selection itself still persists across visits as before.
+    var RPF_RESULT_PLACEHOLDER = '<p style="font-size:14px; color:#475569; margin:0;">Pick a part above and your comparison will appear here: the OEM part number, aftermarket equivalents, and where to get each one.</p>';
+    function resetPartState() {
+      currentPartId = null;
+      currentEntry = null;
+      currentEntries = [];
+      qualifierPick = null;
+      pnState = null;
+      var all = document.querySelectorAll('.part-btn');
+      for (var i = 0; i < all.length; i++) all[i].classList.remove('selected');
+      var rs = document.getElementById('resultState');
+      if (rs) rs.textContent = 'Waiting for a selection';
+      var rb = document.getElementById('resultBody');
+      if (rb) rb.innerHTML = RPF_RESULT_PLACEHOLDER;
+      saveRpfState();
+    }
     function setVehicle(year, make, model) {
+      resetPartState();
       vehicle = { year: String(year), make: make, model: model, trim: '', engine: '', label: '' };
       syncVehicleLabel();
       renderVariantSteps();
@@ -10104,7 +10127,10 @@
           '<b>Your vehicle:</b> ' + esc(vehicle.label) + ' — now pick your part below.';
       } else {
         vehicle = { year: year, make: make, model: model, trim: '', engine: '', label: '' };
+        resetPartState();
         document.getElementById('vehicleState').textContent = 'No vehicle picked yet';
+        document.getElementById('vehicleLine').innerHTML =
+          'Pick your vehicle above, then choose a part below.';
         renderVariantSteps();
       }
       refreshDiagramPanel();
@@ -10187,6 +10213,11 @@
     }
     function pickVariantStep(kind, val) {
       vehicle[kind] = val;
+      // A qualifier answer belongs to the previously shown variant set;
+      // after a trim/engine change it could point at a different
+      // variant's option (or past the end of the new set) — reset it.
+      // The part itself is re-matched below, never left stale.
+      qualifierPick = null;
       syncVehicleLabel();
       renderVariantSteps();
       refreshCatalogMarks();
