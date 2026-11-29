@@ -301,7 +301,7 @@
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9'],
-      'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf'],
+      'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
       'BMW': ['3 Series', '5 Series', 'X3', 'X5'],
       'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350'],
@@ -443,6 +443,7 @@
     // Batch 63 (Lexus RX 350 2016-22 3.5L x4 — oil 04152-YZZA1 cartridge w/ YZZN1 spin-on trap, air 17801-0P051 via AMSOIL OE attribution + WIX/FRAM by-name data w/ F0050/F0020 traps, cabin CF12157 family w/ Lexus-box 87139-0E040 on maker crosses only (caveat in entry), plugs 90919-01263/DENSO FK20HBR8 3491 from the RX manuals; Acura MDX 2022-25 3.5L x4 — oil PLM-A02 carryover, air CHANGED 17220-61A-A00 via JS Filters by-name, cabin CF11182 family headline 80292-TYA-A41 w/ TYB-A51 note, plugs 12290-R9P-A01/DILZKR7B11G carryover from the 2024 MDX manual; Nissan Murano air x1 — FRAM CA4309/WIX 46116 maker-verified, OEM headline as 16546-V0100 family confirm-by-VIN, suffix still HELD) merged 2026-11-28.
     // Batch 64 (Toyota Grand Highlander 2024-25 x8 as separate gas/Hybrid models — oil 90915-YZZN1 shared w/ split oil specs 0W-20 gas vs 0W-8 hybrid, air SPLIT F0050 gas vs F0020 hybrid from Toyota FMPC by engine code, cabin 87139-58010 headline from the Grand's own FMPC rows w/ regular-Highlander 0E040 trap, plugs SPLIT 90919-A1008/NGK DILZKAR8E7H gas vs 90919-01289/DENSO FC16HR-Q8 hybrid; Honda CR-V Hybrid 2023-26 NEW model x4 — oil + cabin shared w/ 1.5T verified by name, air CHANGED 17220-6MA-J01, plugs CHANGED 12290-6MA-J01/DILZKAR7G11Y w/ NGK stock number + gap HELD) merged 2026-11-28.
     // Batch 65 (Nissan Armada 2017-24 5.6L x4 — oil 15208-9E01A w/ 65F0E/65F1 traps, air 16546-1LA0A w/ Titan EZ31A trap, cabin WIX 24479 headline w/ Nissan number HELD per Frontier precedent, plugs 22401-1LA1C/NGK DILKAR7B11 1406 from the Armada manuals; Toyota Crown 2023-25 as TWO models x8 — oil 90915-YZZN1 + cabin 87139-76020 shared, air SPLIT F0020 hybrid vs F0080 MAX (MAX aftermarket HELD, F0050 trap), plugs SPLIT 90919-01289/DENSO FC16HR-Q8 vs 90919-A1008/NGK DILZKAR8E7H, 90919-01303 HELD on FMPC conflict; Lexus RX 450h 2016-22 x3 mirroring RX 350 verified BY NAME — oil 04152-YZZA1, cabin CF12157 family, plugs 90919-01263/DENSO FK20HBR8 from the 450h manual; RX 450h ENGINE AIR HELD — 17801-0P051 does NOT fit, candidate 17801-0P090 secondary-only) merged 2026-11-28.
+    // Batch 66 (VW Golf GTI Mk7 x5 — oil SPLIT by engine: CXCA/CXCB 2015-18 06K-115-562 vs DKFA 2019-21 06L-115-562-B, both from GTI-named VWGoA charts w/ MANN HU 6013 z Amazon first; the 2020 chart's '06K 115 562 B' resolved as a typo in the DKFA companion; air 5QM-129-620 no-suffix headline w/ 5Q0-129-620-B same-element note + MANN C 30 005 first, WIX air HELD on a 3-way conflict; cabin QUALIFIER 644-A vs 669 w/ the 2021-chart 644-A-only twist, 653 NOT a GTI option; plugs CX-era ONLY NGK PLFER7A8EG 94833 w/ VW 06K-905-601-D confirm-by-VIN caveat, DKFA plugs + whole Mk8 HELD for a parts.vw.com session) merged 2026-11-28.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -10468,6 +10469,106 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01263+spark+plug') }
         ],
         companion: 'Set of 6, iridium, gap 0.03 in. (0.8 mm) — do NOT adjust the gap. The RX 450h owner\'s manual (2018, read directly) specifies <b>DENSO FK20HBR8</b> — the identical plug to the RX 350 — and DENSO\'s own data pairs stock <b>3491</b> to Lexus <b>90919-01263</b>. DENSO maker row first. <b>Warnings:</b> DENSO FK20HR11 / 90919-01247 is the PREVIOUS-generation RX 450h plug (2010–2015, wider 1.1 mm gap) and does NOT fit this car; 90919-01276 is the 2.0L turbo plug.'
+      },
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2018,
+        title: 'Oil Filter (Cartridge) — 2015–2018 Volkswagen Golf GTI (2.0L Turbo, CXCA/CXCB)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+oil+filter') },
+          { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter') }
+        ],
+        companion: 'CARTRIDGE element — Volkswagen <b>06K 115 562</b>, verified for the GTI by name in VW of America\'s 2017 and 2018 Golf/GTI charts. Oil: VW 502 00 synthetic 5W-40/5W-30, 6.0 qt. MANN <b>HU 6013 z</b> names the GTI in MANN\'s own application guide — Amazon row first. <b>Warnings:</b> unlike the Tiguan, the GTI has NO 2018 build-date split — its split is the 2019 engine change; the base Golf 1.4T\'s spin-on 04E 115 561 H does NOT fit.'
+      },
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2019, y1: 2021,
+        title: 'Oil Filter (Cartridge) — 2019–2021 Volkswagen Golf GTI (2.0L Turbo, DKFA)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '06L-115-562-B',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'Volkswagen (OEM)', part: '06L-115-562-B', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06L-115-562-B+oil+filter') },
+          { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter') }
+        ],
+        companion: 'CARTRIDGE element — Volkswagen <b>06L 115 562 B</b>, verified for the GTI by name in VW of America\'s 2021 Golf/GTI chart. Oil: VW 508 00 synthetic 0W-20, 6.0 qt. MANN <b>HU 6013 z</b> names the GTI in MANN\'s own application guide — Amazon row first. <b>Warnings:</b> VW\'s 2020 chart prints \'06K 115 562 B\' for this engine — that number does not exist as an orderable part (the same chart misprints the 1.4L filter too); the 2021 chart\'s 06L 115 562 B governs. Do NOT drop the B — plain 06L 115 562 is the Golf R\'s filter.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2021,
+        title: 'Engine Air Filter — 2015–2021 Volkswagen Golf GTI (2.0L Turbo)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5QM-129-620',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 30 005', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=MANN+C+30+005+air+filter') },
+          { brand: 'Volkswagen (OEM)', part: '5QM-129-620', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620+air+filter') },
+          { brand: 'FRAM', part: 'CA11499', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11499+air+filter') }
+        ],
+        companion: 'Panel filter — Volkswagen <b>5QM 129 620</b> (no suffix), the line VW\'s charts print for the GTI in every year read; the 2020/2021 charts ALSO print 5Q0 129 620 B for the same car, and maker crosses treat the two as the same physical element — one filter, no choice to make. MANN <b>C 30 005</b> names the GTI in MANN\'s own guide — first pick. <b>Warnings:</b> 5QM 129 620 <b>B</b> is the base Golf 1.4T / Jetta filter — the suffix matters; the WIX number for this element is still unverified, so no WIX row is published.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2021,
+        title: 'Cabin Air Filter — 2015–2021 Volkswagen Golf GTI',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-644-A',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-644-A+cabin+air+filter') },
+          { brand: 'MANN-FILTER', part: 'CU 26 009', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+009+cabin+air+filter') },
+          { brand: 'WIX', part: 'WP10159', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10159+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF11643', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11643+cabin+air+filter') }
+        ],
+        qualifier: {
+          question: 'Does your GTI have electronic climate control regulation?',
+          helpText: 'Volkswagen of America\'s Golf/GTI charts list two cabin filters by equipment: the standard pollen filter <b>5Q0 819 644 A</b> for cars without electronic regulation, and the upgraded <b>5Q0 819 669</b> element for cars with it (the 2021 chart lists 644 A only). Not sure? The standard filter is the safe default — or text De a photo of your old filter.',
+          options: [
+            { label: 'Standard pollen filter (no electronic regulation)', useEntry: true },
+            { label: 'Electronic climate control regulation', oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-669',
+              rows: [
+                { brand: 'Volkswagen (OEM)', part: '5Q0-819-669', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-669+cabin+air+filter') },
+                { brand: 'MANN-FILTER', part: 'CUK 26 009', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+26+009+cabin+air+filter') }
+              ],
+              note: 'The upgraded odor/allergen element for cars with electronic climate regulation.' }
+          ]
+        },
+        companion: 'Behind the glove box. Volkswagen\'s Golf/GTI charts split this filter by equipment — answer the question above, or take the standard element. MANN CU 26 009 / CUK 26 009 name the GTI in MANN\'s own guide. <b>Warnings:</b> the Tiguan\'s third 5Q0-819-653 option is NOT on any GTI chart, and MANN CUK 2939 is the Mk6 GTI filter — wrong generation.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2018,
+        title: 'Spark Plugs — 2015–2018 Volkswagen Golf GTI (2.0L Turbo, CXCA/CXCB)',
+        oemBrand: 'NGK', oemPart: 'PLFER7A8EG',
+        rows: [
+          { brand: 'NGK', part: '94833 (PLFER7A8EG)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+94833+PLFER7A8EG+spark+plug') },
+          { brand: 'Volkswagen (OEM)', part: '06K-905-601-D', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-905-601-D+spark+plug') }
+        ],
+        companion: 'Set of 4, gap 0.032 in. (0.8 mm), 80,000-mile interval per VW\'s US maintenance schedules for the GTI. The plug is <b>NGK PLFER7A8EG (stock 94833)</b>; an ETKA-based account of the 2017 GTI names VW-boxed <b>06K 905 601 B, superseded by 06K 905 601 D</b> — the US engine codes were not named in the sources read, so confirm the VW box number by VIN before ordering it; the NGK row is the verified pick. <b>Warnings:</b> NGK ILFER7B8EG / 95749 is the ATLAS plug and does NOT fit the GTI; 2019–2021 (DKFA) plugs are not published yet — no primary source names that engine\'s plug.'
       }
 
     ];
