@@ -288,7 +288,7 @@
   <script>
     // ================= DATA =================
     var MAKES_MODELS = {
-      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza'],
+      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Mustang', 'Edge', 'Ranger'],
       'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala'],
@@ -296,7 +296,7 @@
       'Ram': ['1500', '2500', 'ProMaster'],
       'Dodge': ['Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Journey'],
       'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Gladiator', 'Renegade'],
-      'Nissan': ['Altima', 'Sentra', 'Rogue', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano'],
+      'Nissan': ['Altima', 'Sentra', 'Rogue', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX'],
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5'],
@@ -304,7 +304,7 @@
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf'],
       'BMW': ['3 Series', '5 Series', 'X3', 'X5'],
       'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC'],
-      'Lexus': ['ES', 'RX', 'RX 350', 'IS', 'GS', 'LS', 'TX 350'],
+      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60']
     };
@@ -442,6 +442,7 @@
     // Batch 62 (Toyota Venza 2021-24 Hybrid x4 — oil 90915-YZZN1 spin-on w/ 51394 + cartridge traps, air 17801-F0020 hybrid element w/ gas F0050 trap, cabin 87139-0E040/CF12157, plugs 90919-01289/DENSO FC16HR-Q8 3524; Nissan Murano 2015-24 3.5L x3 — oil 15208-65F0E w/ 65F1A/B bulletin trap, cabin 27277-3JC1A/CF11776, plugs DENSO FXE22HR11 3442 from the Nissan manual spec w/ Nissan box number + NGK row HELD; Murano air OEM suffix HELD) merged 2026-11-28.
     // Batch 63 (Lexus RX 350 2016-22 3.5L x4 — oil 04152-YZZA1 cartridge w/ YZZN1 spin-on trap, air 17801-0P051 via AMSOIL OE attribution + WIX/FRAM by-name data w/ F0050/F0020 traps, cabin CF12157 family w/ Lexus-box 87139-0E040 on maker crosses only (caveat in entry), plugs 90919-01263/DENSO FK20HBR8 3491 from the RX manuals; Acura MDX 2022-25 3.5L x4 — oil PLM-A02 carryover, air CHANGED 17220-61A-A00 via JS Filters by-name, cabin CF11182 family headline 80292-TYA-A41 w/ TYB-A51 note, plugs 12290-R9P-A01/DILZKR7B11G carryover from the 2024 MDX manual; Nissan Murano air x1 — FRAM CA4309/WIX 46116 maker-verified, OEM headline as 16546-V0100 family confirm-by-VIN, suffix still HELD) merged 2026-11-28.
     // Batch 64 (Toyota Grand Highlander 2024-25 x8 as separate gas/Hybrid models — oil 90915-YZZN1 shared w/ split oil specs 0W-20 gas vs 0W-8 hybrid, air SPLIT F0050 gas vs F0020 hybrid from Toyota FMPC by engine code, cabin 87139-58010 headline from the Grand's own FMPC rows w/ regular-Highlander 0E040 trap, plugs SPLIT 90919-A1008/NGK DILZKAR8E7H gas vs 90919-01289/DENSO FC16HR-Q8 hybrid; Honda CR-V Hybrid 2023-26 NEW model x4 — oil + cabin shared w/ 1.5T verified by name, air CHANGED 17220-6MA-J01, plugs CHANGED 12290-6MA-J01/DILZKAR7G11Y w/ NGK stock number + gap HELD) merged 2026-11-28.
+    // Batch 65 (Nissan Armada 2017-24 5.6L x4 — oil 15208-9E01A w/ 65F0E/65F1 traps, air 16546-1LA0A w/ Titan EZ31A trap, cabin WIX 24479 headline w/ Nissan number HELD per Frontier precedent, plugs 22401-1LA1C/NGK DILKAR7B11 1406 from the Armada manuals; Toyota Crown 2023-25 as TWO models x8 — oil 90915-YZZN1 + cabin 87139-76020 shared, air SPLIT F0020 hybrid vs F0080 MAX (MAX aftermarket HELD, F0050 trap), plugs SPLIT 90919-01289/DENSO FC16HR-Q8 vs 90919-A1008/NGK DILZKAR8E7H, 90919-01303 HELD on FMPC conflict; Lexus RX 450h 2016-22 x3 mirroring RX 350 verified BY NAME — oil 04152-YZZA1, cabin CF12157 family, plugs 90919-01263/DENSO FK20HBR8 from the 450h manual; RX 450h ENGINE AIR HELD — 17801-0P051 does NOT fit, candidate 17801-0P090 secondary-only) merged 2026-11-28.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -10210,6 +10211,263 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Honda+12290-6MA-J01+spark+plug') }
         ],
         companion: 'Set of 4, iridium. Honda dealer tables from the CR-V Hybrid manuals name <b>NGK DILZKAR7G11Y (Honda 12290-6MA-J01)</b> for this car; Honda publishes no gap figure for it, so none is printed. <b>Warning:</b> the 1.5T plug 12290-6A0-A01 / NGK DILKAR8P8SY (92411) is a different plug — similar numbering, does NOT fit the Hybrid.'
+      },
+      {
+        partId: 'oil-filter', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
+        title: 'Oil Filter — 2017–2024 Nissan Armada (5.6L V8)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-9E01A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00ESTFM8Y?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH7317+oil+filter') },
+          { brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter') }
+        ],
+        companion: 'Spin-on filter — Nissan <b>15208-9E01A</b> (supersedes 15208-9E000). ECOGARD\'s own catalog names the 2017–2024 Armada 5.6L for this filter and interchanges FRAM PH7317 / WIX 57356 against it; FRAM\'s own page lists the Armada 2017–24. OEM Amazon row first. <b>Warnings:</b> 15208-65F0E and the 65F1A/65F1B family are Nissan\'s smaller car filters with a different bypass spec (Nissan bulletin NPSB/24-808) — they do NOT fit this V8, and the short-can PH6607/WIX 51358 family is a wrong cross.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
+        title: 'Engine Air Filter — 2017–2024 Nissan Armada (5.6L V8)',
+        oemBrand: 'Nissan (OEM)', oemPart: '16546-1LA0A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '16546-1LA0A', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-1LA0A+air+filter') },
+          { brand: 'WIX', part: 'WA10298', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA10298+air+filter') },
+          { brand: 'FRAM', part: 'CA11002', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11002+air+filter') },
+          { brand: 'Champion', part: 'AF5193', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Champion+AF5193+air+filter') }
+        ],
+        companion: 'Panel filter — Nissan <b>16546-1LA0A</b>: maker JS Filters assigns its Armada (USA) Y62 application to this OE family (the later suffix 16546-1LK0E appears in the same OE lists), and the Service-Pro/Champion application table names the Armada 5.6L for WIX <b>WA10298</b> / FRAM <b>CA11002</b>. <b>Big warning:</b> the Titan\'s 16546-EZ31A / FRAM CA12168 does NOT fit — same engine, different airbox. 16546-7S000 is the old 2005–2015 Armada.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter — 2017–2024 Nissan Armada',
+        oemBrand: 'WIX', oemPart: '24479',
+        rows: [
+          { brand: 'WIX', part: '24479', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24479+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF10743', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10743+cabin+air+filter') }
+        ],
+        companion: 'Single panel behind the glove box. Maker JS Filters names the Armada Y62 for this filter family, and FRAM fitment data lists the Armada 2017–2024 for <b>CF10743</b>; WIX <b>24479</b> is the same verified pair this catalog publishes for the Frontier. Nissan\'s catalog number for this filter is not published here until it is verified in the Nissan catalog. <b>Warning:</b> WIX 24854 is a conflicting claim in secondary guides — it is NOT verified for this truck.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
+        title: 'Spark Plugs — 2017–2024 Nissan Armada (5.6L V8)',
+        oemBrand: 'Nissan (OEM)', oemPart: '22401-1LA1C',
+        rows: [
+          { brand: 'NGK', part: '1406 (DILKAR7B11)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+DILKAR7B11+spark+plug') },
+          { brand: 'Nissan (OEM)', part: '22401-1LA1C', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+22401-1LA1C+spark+plug') },
+          { brand: 'DENSO', part: '3442 (FXE22HR11)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR11+spark+plug') }
+        ],
+        companion: 'Set of 8, iridium, gap 0.043 in. (1.1 mm). The Armada owner\'s manuals at both ends of the run (2017 and 2024) specify <b>NGK DILKAR7B11</b> for the VK56VD — the plug Nissan sells as <b>22401-1LA1C</b>, the same number this catalog verifies for the Titan\'s identical engine. NGK maker row first; the DENSO row rests on NGK\'s own cross sheet. <b>Warnings:</b> NGK ILKAR7B11 is a different plug and does NOT fit; 4- and 6-packs need two packs for this V8.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Crown', y0: 2023, y1: 2025,
+        title: 'Oil Filter — 2023–2025 Toyota Crown (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter') },
+          { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter') },
+          { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter') }
+        ],
+        companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, verified for the Crown by name (NAPA fitment names Crown 2023–2026; FRAM\'s own pages list the Crown for PH4967). Oil: SAE <b>0W-8 (JASO GLV-1)</b>, 4.5 qt with filter. OEM Amazon row first. <b>Warnings:</b> the 04152-YZZA1 cartridge does NOT fit, and WIX 51394 is the WRONG WIX — WL10332 is correct.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Crown', y0: 2023, y1: 2025,
+        title: 'Engine Air Filter — 2023–2025 Toyota Crown (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020',
+        rows: [
+          { brand: 'FRAM', part: 'CA12289', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B09F6YNL4K?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-F0020', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0DY8RVBT9?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WA10807', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA10807+air+filter') },
+          { brand: 'EPAuto', part: 'GP586', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=EPAuto+GP586+air+filter') }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-F0020</b> (service 17801-YZZ16), listed for the Crown 2.5L Hybrid (AZSH35) by engine code in Toyota\'s own Fast Moving Parts chart; WIX <b>WA10807</b> names the Crown 2023–2026 and FRAM <b>CA12289</b> is first pick. <b>Warnings:</b> 17801-F0080 is the Hybrid MAX filter and 17801-F0050 is the Highlander gas filter — neither fits this car.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Crown', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Toyota Crown',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-76020',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-76020', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-76020+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter') },
+          { brand: 'WIX', part: 'WP10322', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10322+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — Toyota\'s own Fast Moving Parts chart for the CROWN names charcoal <b>87139-76020</b> for BOTH engines (FMPC service replacement 87139-YZZ93); FRAM <b>CF12157</b> names the Crown 2023–2025 in FRAM fitment data. FRAM Amazon row first. <b>Warnings:</b> 87139-0E040 (Camry/Highlander) and 87139-58010 (Grand Highlander) are the same aftermarket size family but are NOT the Crown\'s Toyota number — combo listings blur them.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Crown', y0: 2023, y1: 2025,
+        title: 'Spark Plugs — 2023–2025 Toyota Crown (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: 'DENSO', part: '3524 (FC16HR-Q8)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+3524+FC16HR-Q8+spark+plug') },
+          { brand: 'NGK', part: '96210 (DILKAR6T8)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug') },
+          { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium, gap 0.03 in. (0.8 mm) — do NOT adjust. Toyota\'s Fast Moving Parts chart pairs <b>90919-01289</b> with <b>DENSO FC16HR-Q8</b> for the Crown Hybrid, and the Crown manual specifies the same plug and gap. DENSO maker row first. <b>Warning:</b> the Hybrid MAX\'s NGK DILZKAR8E7H / 90919-A1008 does NOT fit the 2.5L Hybrid.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Crown Hybrid MAX', y0: 2023, y1: 2025,
+        title: 'Oil Filter — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter') },
+          { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter') },
+          { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter') }
+        ],
+        companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, the SAME filter as the 2.5L Hybrid, verified for the Crown by name. The OIL differs: SAE <b>0W-20</b>. OEM Amazon row first. <b>Warnings:</b> the 04152-YZZA1 cartridge does NOT fit, and WIX 51394 is the WRONG WIX — WL10332 is correct.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Crown Hybrid MAX', y0: 2023, y1: 2025,
+        title: 'Engine Air Filter — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0080',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-F0080', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0080+air+filter') }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-F0080</b>, listed for the Crown Hybrid MAX (TZSH35) in Toyota\'s own Fast Moving Parts chart. OEM row only — no WIX/FRAM cross for this number has been verified in a maker catalog yet. <b>Big warning:</b> 17801-F0050 is the Highlander/Grand Highlander GAS 2.4T element and does NOT fit the Crown MAX despite the same engine family; 17801-F0020 is the 2.5L Hybrid\'s filter and does not fit either.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Crown Hybrid MAX', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Toyota Crown Hybrid MAX',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-76020',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-76020', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-76020+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter') },
+          { brand: 'WIX', part: 'WP10322', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10322+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — Toyota\'s own Fast Moving Parts chart for the CROWN names charcoal <b>87139-76020</b> for BOTH engines (FMPC service replacement 87139-YZZ93); FRAM <b>CF12157</b> names the Crown 2023–2025 in FRAM fitment data. FRAM Amazon row first. <b>Warnings:</b> 87139-0E040 (Camry/Highlander) and 87139-58010 (Grand Highlander) are the same aftermarket size family but are NOT the Crown\'s Toyota number — combo listings blur them.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Crown Hybrid MAX', y0: 2023, y1: 2025,
+        title: 'Spark Plugs — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
+        rows: [
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug') },
+          { brand: 'Toyota (OEM)', part: '90919-A1008', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium, gap 0.03 in. (0.7 mm) — do NOT adjust; about a 40,000-mile interval on this turbo engine. Toyota\'s Fast Moving Parts chart pairs <b>90919-A1008</b> with <b>NGK DILZKAR8E7H</b> for the Crown Hybrid MAX, and the Crown manual specifies the same plug. NGK maker row first. <b>Warnings:</b> DENSO makes no OE plug for this engine, the 2.5L Hybrid\'s DENSO FC16HR-Q8 does NOT fit, and secondary guides pushing 90919-01303 for this car conflict with Toyota\'s own chart — 01303 is not published here.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'RX 450h', y0: 2016, y1: 2022,
+        title: 'Oil Filter — 2016–2022 Lexus RX 450h (3.5L V6 Hybrid)',
+        oemBrand: 'Lexus (OEM)', oemPart: '04152-YZZA1',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B000RDLBFS?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B000IY60VQ?tag=redemptionm06-20' },
+          { brand: 'Lexus (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+04152-YZZA1+oil+filter') }
+        ],
+        companion: 'CARTRIDGE element in a reusable housing — Lexus <b>04152-YZZA1</b> (production 04152-31090), verified for the RX 450h\'s 2GR-FXS hybrid V6 by name in Lexus dealer data; the SAME cartridge as the RX 350. Oil: SAE 0W-20, 5.7 qt with filter (5.8 qt with the towing package) per the RX 450h manual. OEM Amazon row first. <b>Warnings:</b> the spin-on 90915-YZZN1 is the 2023+ RX filter and does NOT fit, and 0W-16 is the 2023+ hybrid oil spec — not this car\'s.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2016, y1: 2022,
+        title: 'Cabin Air Filter — 2016–2022 Lexus RX 450h',
+        oemBrand: 'Lexus (OEM)', oemPart: '87139-0E040',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Lexus (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+87139-0E040+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter') },
+          { brand: 'WIX', part: 'WP10320', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10320+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — the <b>CF12157</b> family: FRAM\'s own application data and WIX both name the RX 450h 2016–2022 for this element (WIX <b>WP10320</b> particulate; WP10322 is the carbon version of the same housing). FRAM Amazon row first. The Lexus-box number 87139-0E040 rests on maker cross data for this family, not a Lexus catalog page — the aftermarket rows above are the verified picks. <b>Warning:</b> FRAM CF10285 / 87139-07020 is the OLD 2010–2015 RX size and does NOT fit. Note: this car\'s ENGINE air filter is NOT the RX 350\'s — it is being verified separately and is not published yet.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'RX 450h', y0: 2016, y1: 2022,
+        title: 'Spark Plugs — 2016–2022 Lexus RX 450h (3.5L V6 Hybrid)',
+        oemBrand: 'Lexus (OEM)', oemPart: '90919-01263',
+        rows: [
+          { brand: 'DENSO', part: '3491 (FK20HBR8)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00NPZS6RQ?tag=redemptionm06-20' },
+          { brand: 'DENSO', part: 'FK20HBR8', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+FK20HBR8+spark+plug') },
+          { brand: 'Lexus (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01263+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 0.03 in. (0.8 mm) — do NOT adjust the gap. The RX 450h owner\'s manual (2018, read directly) specifies <b>DENSO FK20HBR8</b> — the identical plug to the RX 350 — and DENSO\'s own data pairs stock <b>3491</b> to Lexus <b>90919-01263</b>. DENSO maker row first. <b>Warnings:</b> DENSO FK20HR11 / 90919-01247 is the PREVIOUS-generation RX 450h plug (2010–2015, wider 1.1 mm gap) and does NOT fit this car; 90919-01276 is the 2.0L turbo plug.'
       }
 
     ];
