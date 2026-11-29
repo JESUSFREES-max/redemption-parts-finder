@@ -288,8 +288,8 @@
   <script>
     // ================= DATA =================
     var MAKES_MODELS = {
-      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza'],
-      'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
+      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza'],
+      'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Mustang', 'Edge', 'Ranger'],
       'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala'],
       'GMC': ['Sierra 1500', 'Acadia', 'Yukon', 'Canyon'],
@@ -441,6 +441,7 @@
     // Batch 61 (Sonata DN8 2020-23 x5 + Kia K5 DL3 2021-24 x5, K5 added to picker; oil CARTRIDGE split by engine 2.5 26350-2S000->2S001 vs 1.6T 26350-2M000 — WIX WL10514 vs WL10473 proves the split, spin-on 26300-35505 trap warned; air 28113-L1000 both engines both cars verified BY NAME, Sonata Hybrid L5100 trap; cabin 97133-L1000 = L0000 same filter noted, no fake split; plugs 1.6T only 18875-08085/NGK SILZKR8J8GS 95077 with 94595 trap — 2.5 plugs HELD both cars, no primary source; K5 2.5 scoped '2.5L Turbo' GT only in the US) merged 2026-11-28.
     // Batch 62 (Toyota Venza 2021-24 Hybrid x4 — oil 90915-YZZN1 spin-on w/ 51394 + cartridge traps, air 17801-F0020 hybrid element w/ gas F0050 trap, cabin 87139-0E040/CF12157, plugs 90919-01289/DENSO FC16HR-Q8 3524; Nissan Murano 2015-24 3.5L x3 — oil 15208-65F0E w/ 65F1A/B bulletin trap, cabin 27277-3JC1A/CF11776, plugs DENSO FXE22HR11 3442 from the Nissan manual spec w/ Nissan box number + NGK row HELD; Murano air OEM suffix HELD) merged 2026-11-28.
     // Batch 63 (Lexus RX 350 2016-22 3.5L x4 — oil 04152-YZZA1 cartridge w/ YZZN1 spin-on trap, air 17801-0P051 via AMSOIL OE attribution + WIX/FRAM by-name data w/ F0050/F0020 traps, cabin CF12157 family w/ Lexus-box 87139-0E040 on maker crosses only (caveat in entry), plugs 90919-01263/DENSO FK20HBR8 3491 from the RX manuals; Acura MDX 2022-25 3.5L x4 — oil PLM-A02 carryover, air CHANGED 17220-61A-A00 via JS Filters by-name, cabin CF11182 family headline 80292-TYA-A41 w/ TYB-A51 note, plugs 12290-R9P-A01/DILZKR7B11G carryover from the 2024 MDX manual; Nissan Murano air x1 — FRAM CA4309/WIX 46116 maker-verified, OEM headline as 16546-V0100 family confirm-by-VIN, suffix still HELD) merged 2026-11-28.
+    // Batch 64 (Toyota Grand Highlander 2024-25 x8 as separate gas/Hybrid models — oil 90915-YZZN1 shared w/ split oil specs 0W-20 gas vs 0W-8 hybrid, air SPLIT F0050 gas vs F0020 hybrid from Toyota FMPC by engine code, cabin 87139-58010 headline from the Grand's own FMPC rows w/ regular-Highlander 0E040 trap, plugs SPLIT 90919-A1008/NGK DILZKAR8E7H gas vs 90919-01289/DENSO FC16HR-Q8 hybrid; Honda CR-V Hybrid 2023-26 NEW model x4 — oil + cabin shared w/ 1.5T verified by name, air CHANGED 17220-6MA-J01, plugs CHANGED 12290-6MA-J01/DILZKAR7G11Y w/ NGK stock number + gap HELD) merged 2026-11-28.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -10008,6 +10009,207 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+air+filter') }
         ],
         companion: 'Panel filter — FRAM\'s own application data names the Murano 3.5L 2015–2024 for <b>CA4309</b>, and WIX <b>46116</b> crosses the same element; both maker rows are verified for this car. FRAM Amazon row first. The makers cross these rows to Nissan\'s 16546-V0100 family, but the current Nissan suffix could not be confirmed from a Nissan catalog — confirm it by VIN before ordering the OEM box rather than guessing. <b>Warning:</b> 16546-4BA1A is the Rogue/Qashqai element (a different filter) despite constant marketplace conflation.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Toyota Grand Highlander (2.4L Turbo)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter') },
+          { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter') },
+          { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter') }
+        ],
+        companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, verified for the Grand Highlander 2.4L gas by name in WIX/Baldwin maker data. Oil: SAE 0W-20, 5.6 qt with filter. OEM Amazon row first. <b>Warnings:</b> the 04152-YZZA1 cartridge does NOT fit (no V6 in this car), and WIX 51394 is the WRONG WIX — WL10332 is correct.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2025,
+        title: 'Engine Air Filter — 2024–2025 Toyota Grand Highlander (2.4L Turbo)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0050',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-F0050', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0050+air+filter') },
+          { brand: 'Capume', part: '17801-F0050', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0C5ZQVHJV?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA10859+air+filter') }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-F0050</b> (production 17801-25020), listed for the Grand Highlander 2.4L Turbo by engine code in Toyota\'s own Fast Moving Parts chart. <b>Warnings:</b> 17801-F0020 is the 2.5L HYBRID\'s filter and does NOT fit the gas car; 17801-F0080 is the Hybrid MAX filter; 17801-0P051 is the prior-generation Highlander element.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Toyota Grand Highlander',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — Toyota\'s own Fast Moving Parts chart for the GRAND Highlander names charcoal <b>87139-58010</b> (pollen version 87139-0R030, same housing) for both powertrains, and FRAM <b>CF12157</b> names the Grand Highlander 2024–2025 in FRAM application data. FRAM Amazon row first. <b>Warnings:</b> 87139-0E040 is the REGULAR Highlander\'s number — it only circulates for this car inside aftermarket cross lists; 87139-07020 / CF10285 is the old size and does NOT fit.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2025,
+        title: 'Spark Plugs — 2024–2025 Toyota Grand Highlander (2.4L Turbo)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
+        rows: [
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug') },
+          { brand: 'Toyota (OEM)', part: '90919-A1008', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium, gap 0.03 in. (0.7 mm) — do NOT adjust; about a 40,000-mile interval on this turbo engine. The Grand Highlander manuals specify <b>NGK DILZKAR8E7H</b> for the 2.4L Turbo, and Toyota\'s Fast Moving Parts chart pairs it with Toyota-box <b>90919-A1008</b> for this exact car. <b>Warnings:</b> DENSO makes no OE plug for this engine, and the Hybrid\'s DENSO FC16HR-Q8 does NOT fit the gas car.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Grand Highlander Hybrid', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Toyota Grand Highlander Hybrid (2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90915-YZZN1+oil+filter') },
+          { brand: 'WIX', part: 'WL10332', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter') },
+          { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH4967+oil+filter') }
+        ],
+        companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, the SAME filter as the gas car, verified for the 2.5L Hybrid by name in WIX/Baldwin maker data. The OIL differs: SAE <b>0W-8 (JASO GLV-1)</b>, 4.5 qt with filter, per the Hybrid manual. OEM Amazon row first. <b>Warnings:</b> do NOT use the gas car\'s 0W-20 spec or the RAV4/Venza hybrids\' 0W-16 on this car, and the 04152-YZZA1 cartridge does NOT fit.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Grand Highlander Hybrid', y0: 2024, y1: 2025,
+        title: 'Engine Air Filter — 2024–2025 Toyota Grand Highlander Hybrid (2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020',
+        rows: [
+          { brand: 'FRAM', part: 'CA12289', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B09F6YNL4K?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-F0020', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0020+air+filter') },
+          { brand: 'WIX', part: 'WA10807', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA10807+air+filter') },
+          { brand: 'EPAuto', part: 'GP586', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=EPAuto+GP586+air+filter') }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-F0020</b> (service number 17801-YZZ16), listed for the Grand Highlander Hybrid by engine code in Toyota\'s own Fast Moving Parts chart; FRAM <b>CA12289</b> is first pick. <b>Warning:</b> 17801-F0050 is the GAS car\'s filter and does NOT fit the hybrid — combo listings blur this split in both directions.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Grand Highlander Hybrid', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Toyota Grand Highlander Hybrid',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — Toyota\'s own Fast Moving Parts chart for the GRAND Highlander names charcoal <b>87139-58010</b> (pollen version 87139-0R030, same housing) for both powertrains, and FRAM <b>CF12157</b> names the Grand Highlander 2024–2025 in FRAM application data. FRAM Amazon row first. <b>Warnings:</b> 87139-0E040 is the REGULAR Highlander\'s number — it only circulates for this car inside aftermarket cross lists; 87139-07020 / CF10285 is the old size and does NOT fit.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Grand Highlander Hybrid', y0: 2024, y1: 2025,
+        title: 'Spark Plugs — 2024–2025 Toyota Grand Highlander Hybrid (2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: 'DENSO', part: '3524 (FC16HR-Q8)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+3524+FC16HR-Q8+spark+plug') },
+          { brand: 'NGK', part: '96210 (DILKAR6T8)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug') },
+          { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium, gap 0.03 in. (0.8 mm) — do NOT adjust. The Grand Highlander Hybrid manuals specify <b>DENSO FC16HR-Q8</b>, and Toyota\'s Fast Moving Parts chart pairs it with <b>90919-01289</b> for this car. DENSO maker row first. <b>Warning:</b> the gas car\'s NGK DILZKAR8E7H / 90919-A1008 does NOT fit the hybrid.'
+      },
+      {
+        partId: 'oil-filter', make: 'Honda', model: 'CR-V Hybrid', y0: 2023, y1: 2026,
+        title: 'Oil Filter — 2023–2026 Honda CR-V Hybrid (2.0L)',
+        oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+        rows: [
+          { brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH7317+oil+filter') },
+          { brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Honda+15400-PLM-A02+oil+filter') }
+        ],
+        companion: 'Spin-on filter — Honda <b>15400-PLM-A02</b>, genuinely SHARED with the 1.5T car and verified for the CR-V Hybrid by name in Honda dealer tables from the CR-V Hybrid manuals. Oil: SAE 0W-20. OEM Amazon row first.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Honda', model: 'CR-V Hybrid', y0: 2023, y1: 2026,
+        title: 'Engine Air Filter — 2023–2026 Honda CR-V Hybrid (2.0L)',
+        oemBrand: 'Honda (OEM)', oemPart: '17220-6MA-J01',
+        rows: [
+          { brand: 'Honda (OEM)', part: '17220-6MA-J01', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Honda+17220-6MA-J01+air+filter') },
+          { brand: 'ITESIER', part: 'Engine + Cabin Filter Kit (17220-6MA-J01)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0DZY385G8?tag=redemptionm06-20' }
+        ],
+        companion: 'Panel filter — Honda <b>17220-6MA-J01</b>, verified for the CR-V Hybrid by name in Honda dealer tables and maker data (UFI). It DIFFERS from the gas car: <b>warning</b> — 17220-64A-A00 is the 1.5T (non-hybrid) element and does NOT fit the Hybrid, and WIX WA10124 belongs to the PREVIOUS-generation hybrid. The Amazon row is a combined engine + cabin kit naming this exact part.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Honda', model: 'CR-V Hybrid', y0: 2023, y1: 2026,
+        title: 'Cabin Air Filter — 2023–2026 Honda CR-V Hybrid',
+        oemBrand: 'Honda (OEM)', oemPart: '80291-TF3-E01',
+        rows: [
+          { brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+          { brand: 'Honda (OEM)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Honda+80291-TF3-E01+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49101+cabin+air+filter') },
+          { brand: 'EPAuto', part: 'CP182', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' }
+        ],
+        companion: 'Behind the glove box — Honda <b>80291-TF3-E01</b>, SHARED with the 1.5T car and verified for the CR-V Hybrid by name; WIX application data even names this car\'s hybrid engine for the 49101 cross. ECOGARD Amazon row first. <b>Warning:</b> 80292-SDA-407 / CF10134 is the older-generation filter and does NOT fit.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Honda', model: 'CR-V Hybrid', y0: 2023, y1: 2026,
+        title: 'Spark Plugs — 2023–2026 Honda CR-V Hybrid (2.0L)',
+        oemBrand: 'Honda (OEM)', oemPart: '12290-6MA-J01',
+        rows: [
+          { brand: 'NGK', part: 'DILZKAR7G11Y', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR7G11Y+spark+plug') },
+          { brand: 'Honda (OEM)', part: '12290-6MA-J01', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Honda+12290-6MA-J01+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium. Honda dealer tables from the CR-V Hybrid manuals name <b>NGK DILZKAR7G11Y (Honda 12290-6MA-J01)</b> for this car; Honda publishes no gap figure for it, so none is printed. <b>Warning:</b> the 1.5T plug 12290-6A0-A01 / NGK DILKAR8P8SY (92411) is a different plug — similar numbering, does NOT fit the Hybrid.'
       }
 
     ];
