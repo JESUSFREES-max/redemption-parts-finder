@@ -298,7 +298,7 @@
       'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Gladiator', 'Renegade'],
       'Nissan': ['Altima', 'Sentra', 'Rogue', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX'],
-      'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona'],
+      'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
@@ -444,6 +444,7 @@
     // Batch 64 (Toyota Grand Highlander 2024-25 x8 as separate gas/Hybrid models — oil 90915-YZZN1 shared w/ split oil specs 0W-20 gas vs 0W-8 hybrid, air SPLIT F0050 gas vs F0020 hybrid from Toyota FMPC by engine code, cabin 87139-58010 headline from the Grand's own FMPC rows w/ regular-Highlander 0E040 trap, plugs SPLIT 90919-A1008/NGK DILZKAR8E7H gas vs 90919-01289/DENSO FC16HR-Q8 hybrid; Honda CR-V Hybrid 2023-26 NEW model x4 — oil + cabin shared w/ 1.5T verified by name, air CHANGED 17220-6MA-J01, plugs CHANGED 12290-6MA-J01/DILZKAR7G11Y w/ NGK stock number + gap HELD) merged 2026-11-28.
     // Batch 65 (Nissan Armada 2017-24 5.6L x4 — oil 15208-9E01A w/ 65F0E/65F1 traps, air 16546-1LA0A w/ Titan EZ31A trap, cabin WIX 24479 headline w/ Nissan number HELD per Frontier precedent, plugs 22401-1LA1C/NGK DILKAR7B11 1406 from the Armada manuals; Toyota Crown 2023-25 as TWO models x8 — oil 90915-YZZN1 + cabin 87139-76020 shared, air SPLIT F0020 hybrid vs F0080 MAX (MAX aftermarket HELD, F0050 trap), plugs SPLIT 90919-01289/DENSO FC16HR-Q8 vs 90919-A1008/NGK DILZKAR8E7H, 90919-01303 HELD on FMPC conflict; Lexus RX 450h 2016-22 x3 mirroring RX 350 verified BY NAME — oil 04152-YZZA1, cabin CF12157 family, plugs 90919-01263/DENSO FK20HBR8 from the 450h manual; RX 450h ENGINE AIR HELD — 17801-0P051 does NOT fit, candidate 17801-0P090 secondary-only) merged 2026-11-28.
     // Batch 66 (VW Golf GTI Mk7 x5 — oil SPLIT by engine: CXCA/CXCB 2015-18 06K-115-562 vs DKFA 2019-21 06L-115-562-B, both from GTI-named VWGoA charts w/ MANN HU 6013 z Amazon first; the 2020 chart's '06K 115 562 B' resolved as a typo in the DKFA companion; air 5QM-129-620 no-suffix headline w/ 5Q0-129-620-B same-element note + MANN C 30 005 first, WIX air HELD on a 3-way conflict; cabin QUALIFIER 644-A vs 669 w/ the 2021-chart 644-A-only twist, 653 NOT a GTI option; plugs CX-era ONLY NGK PLFER7A8EG 94833 w/ VW 06K-905-601-D confirm-by-VIN caveat, DKFA plugs + whole Mk8 HELD for a parts.vw.com session) merged 2026-11-28.
+    // Batch 67 (Kia Soul 2020-25 x4 — oil 26300-35505 FRAM PH9688 Amazon first + air 28113-F2000 ECOGARD XA10578 Amazon first + cabin 97133-D3200 the Soul's OWN number w/ FRAM CF12160 first, all both-engines verified FOR THE SOUL by name; plugs 1.6L Turbo 2020-22 ONLY 18849-08080/NGK 94595 from NGK's G4FJ assignment, 2.0L plugs HELD with the SILZKR7B11 trap warned in the turbo companion; Hyundai Venue 2020-25 NEW model x3 — oil CARTRIDGE 26350-2M000 ECOGARD S11830 Amazon first w/ spin-on trap warned, air 28113-K2100 Premium Guard PA99526 Amazon first, cabin 97133-D1000 ECOGARD XC10490 Amazon first, WIX cabin held on a 3-way conflict; Venue plugs HELD entirely, retailer claims conflict) merged 2026-11-29.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -10569,6 +10570,127 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-905-601-D+spark+plug') }
         ],
         companion: 'Set of 4, gap 0.032 in. (0.8 mm), 80,000-mile interval per VW\'s US maintenance schedules for the GTI. The plug is <b>NGK PLFER7A8EG (stock 94833)</b>; an ETKA-based account of the 2017 GTI names VW-boxed <b>06K 905 601 B, superseded by 06K 905 601 D</b> — the US engine codes were not named in the sources read, so confirm the VW box number by VIN before ordering it; the NGK row is the verified pick. <b>Warnings:</b> NGK ILFER7B8EG / 95749 is the ATLAS plug and does NOT fit the GTI; 2019–2021 (DKFA) plugs are not published yet — no primary source names that engine\'s plug.'
+      },
+      {
+        partId: 'oil-filter', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Oil Filter — 2020–2025 Kia Soul (2.0L & 1.6L Turbo)',
+        oemBrand: 'Kia (OEM)', oemPart: '26300-35505',
+        rows: [
+          { brand: 'FRAM', part: 'PH9688', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
+          { brand: 'Hyundai/Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '51334XP', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+51334XP+oil+filter') }
+        ],
+        companion: 'Spin-on — Kia <b>26300-35505</b> (supersedes -35504), verified FOR THE SOUL by name: maker catalog data prints this OE number against the 2021 Soul 2.0L and its -35504 predecessor against the 1.6L Turbo, and WIX application data names the 2025 Soul for the same cross. One filter serves BOTH engines. FRAM <b>PH9688</b> leads — a single-filter listing, cheaper and faster for most buyers than the genuine 10-pack. Oil: 2.0L 0W-20, 4.2 qt. <b>Traps:</b> the shorter 26300-02501 / WIX 51358 can is a different, smaller filter, and the Soul never used a cartridge filter — any 26350- number is wrong here.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Engine Air Filter — 2020–2025 Kia Soul (2.0L & 1.6L Turbo)',
+        oemBrand: 'Kia (OEM)', oemPart: '28113-F2000',
+        rows: [
+          { brand: 'ECOGARD', part: 'XA10578', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B072FRWWLH?tag=redemptionm06-20' },
+          { brand: 'Kia (OEM)', part: '28113-F2000', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Kia+28113-F2000+air+filter') },
+          { brand: 'WIX', part: 'WA10420', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA10420+air+filter') },
+          { brand: 'FRAM', part: 'CA12057', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12057+air+filter') },
+          { brand: 'K&N', part: '33-5050', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01MU394WL?tag=redemptionm06-20' }
+        ],
+        companion: 'Panel filter — Kia <b>28113-F2000</b>; ECOGARD\'s own listing prints this number as the manufacturer part number for its XA10578 and names the Soul (both engines) in its fit list — that row leads. One filter serves both engines. <b>Traps:</b> 28113-Q5000 is the Seltos\'s headline number for the same physical element — it fits, but F2000 is the Soul\'s own verified number; 28113-L1000 (Sonata/K5) and the 2014–2019 Soul\'s filter do NOT fit this car. No MANN row — MANN publishes two conflicting numbers in this family and neither was verified for the Soul by name.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Cabin Air Filter — 2020–2025 Kia Soul',
+        oemBrand: 'Kia (OEM)', oemPart: '97133-D3200',
+        rows: [
+          { brand: 'FRAM', part: 'CF12160', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12160+cabin+filter') },
+          { brand: 'WIX', part: 'WP10265', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10265+cabin+filter') },
+          { brand: 'Kia (OEM)', part: '97133-D3200', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Kia+97133-D3200+cabin+filter') }
+        ],
+        companion: 'Behind the glove box — Kia <b>97133-D3200</b>, the Soul\'s OWN number for this element (dealer-confirmed for the 2020 Soul, and grouped with the family in maker cross data). Same element serves both engines and the Soul EV. FRAM <b>CF12160</b> leads — the established first pick for this exact element across this catalog. <b>Traps:</b> 97133-B2000 is the 2014–2019 Soul\'s filter — different element; 97133-D1000 / -D3000 / -J9000 are sibling cars\' headline numbers for the same physical filter, not the Soul\'s; 97133-L1000 does not fit. No ECOGARD row: its two candidate numbers conflict in cross lists.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Kia', model: 'Soul', engine: '1.6L Turbo', y0: 2020, y1: 2022,
+        title: 'Spark Plugs — 2020–2022 Kia Soul 1.6L Turbo',
+        oemBrand: 'Kia (OEM)', oemPart: '18849-08080',
+        rows: [
+          { brand: 'NGK', part: '94595 (SILZKR8E8G)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+94595+SILZKR8E8G+spark+plug') },
+          { brand: 'Kia (OEM)', part: '18849-08080', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Kia+18849-08080+spark+plug') }
+        ],
+        companion: 'Set of 4, gap 0.032 in. (0.8 mm), 42,000-mile interval per the Soul\'s manual turbo schedule. NGK\'s own catalog assigns <b>SILZKR8E8G (stock 94595)</b> to Kia\'s 1.6L G4FJ engine — the Soul Turbo\'s engine — and NGK cross data pairs it with Kia <b>18849-08080</b>; the NGK row leads. <b>Warnings:</b> the Turbo was dropped after 2022 — there is no 2023+ Soul Turbo; 18849-09085 (2.0T cars) and 18875-08085 (Smartstream 1.6T, a different engine) do NOT fit. 2.0L Soul plugs are not published yet — the widely listed SILZKR7B11 is a documented wrong plug for this Atkinson-cycle engine family, and the correct plug still needs a Soul-named primary source, so it is held rather than guessed.'
+      },
+      {
+        partId: 'oil-filter', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+        title: 'Oil Filter (Cartridge) — 2020–2025 Hyundai Venue 1.6L',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26350-2M000',
+        rows: [
+          { brand: 'ECOGARD', part: 'S11830', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20' },
+          { brand: 'Hyundai (OEM)', part: '26350-2M000', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter') },
+          { brand: 'WIX', part: 'WL10473', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter') },
+          { brand: 'FRAM', part: 'CH12782', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH12782+oil+filter') }
+        ],
+        companion: 'CARTRIDGE service kit (element + O-ring + drain plug) — Hyundai <b>26350-2M000</b>. ECOGARD\'s own article names the Venue for its S11830 cross of this number, and WIX application data names the Venue 1.6L for WL10473 in every year 2020–2025. ECOGARD leads on price and shipping — the same first pick as this cartridge\'s Sonata/K5 entries. Install note: drain the housing cap first (the cap plug twists 90° to lock and is cotter-pinned). Oil: 0W-20, 4.02 qt. <b>Major trap:</b> the spin-on 26300-35505 does NOT fit — the Venue has no spin-on filter at all; 26350-2S000 (2.5L cars) is a different element.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+        title: 'Engine Air Filter — 2020–2025 Hyundai Venue 1.6L',
+        oemBrand: 'Hyundai (OEM)', oemPart: '28113-K2100',
+        rows: [
+          { brand: 'Premium Guard', part: 'PA99526', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B08H8G5NR1?tag=redemptionm06-20' },
+          { brand: 'ECOGARD', part: 'XA11891', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XA11891+air+filter') },
+          { brand: 'Hyundai (OEM)', part: '28113-K2100', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-K2100+air+filter') },
+          { brand: 'K&N', part: '33-5103', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=K%26N+33-5103+air+filter') }
+        ],
+        companion: 'Panel filter — Hyundai <b>28113-K2100</b>. ECOGARD\'s own product sheet for XA11891 names the Venue 1.6L and prints this OE cross; Premium Guard\'s own listing names the Venue for the full 2020–2025 run under the same number — that row leads on Amazon shipping. <b>Traps:</b> 28113-L1000 is the Sonata/K5 element and does NOT fit; non-US Venue filters (1.0T / 1.2L / diesel markets) are different parts. No WIX or MANN row — their numbers for this element rest on secondary cross lists only, so they are held.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+        title: 'Cabin Air Filter — 2020–2025 Hyundai Venue 1.6L',
+        oemBrand: 'Hyundai (OEM)', oemPart: '97133-D1000',
+        rows: [
+          { brand: 'ECOGARD', part: 'XC10490', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01N7K57CS?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CF12160', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12160+cabin+filter') },
+          { brand: 'Hyundai (OEM)', part: '97133-D1000', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-D1000+cabin+filter') }
+        ],
+        companion: 'Behind the glove box — Hyundai <b>97133-D1000</b>, the Venue\'s own number for this element. ECOGARD\'s own listing names the Venue 2020–2025 for XC10490 and states it replaces this OE number — that row leads. <b>Traps:</b> 97133-L1000 is a different, later filter (Sonata/K5) — listings that bundle the two numbers together are mixing filters. No WIX row: three different WIX numbers circulate for this element and no WIX catalog source settles one for the Venue, so that row is held. Spark plugs for this car are not published yet — no primary source names the Venue\'s plug, and retailer claims conflict, so plugs are held rather than guessed.'
       }
 
     ];
@@ -10883,6 +11005,9 @@
       'Subaru|Outback': [
         { label: '2.5L', y0: 2020, y1: 2025 },
         { label: '2.4L Turbo', y0: 2020, y1: 2025 }
+      ],
+      'Kia|Soul': [
+        { label: '2.0L', y0: 2020, y1: 2025 }
       ]
     };
     function variantOptions(kind) {
