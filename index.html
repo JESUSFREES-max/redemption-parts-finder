@@ -288,7 +288,7 @@
   <script>
     // ================= DATA =================
     var MAKES_MODELS = {
-      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX'],
+      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Mustang', 'Edge', 'Ranger'],
       'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala'],
@@ -445,6 +445,7 @@
     // Batch 65 (Nissan Armada 2017-24 5.6L x4 — oil 15208-9E01A w/ 65F0E/65F1 traps, air 16546-1LA0A w/ Titan EZ31A trap, cabin WIX 24479 headline w/ Nissan number HELD per Frontier precedent, plugs 22401-1LA1C/NGK DILKAR7B11 1406 from the Armada manuals; Toyota Crown 2023-25 as TWO models x8 — oil 90915-YZZN1 + cabin 87139-76020 shared, air SPLIT F0020 hybrid vs F0080 MAX (MAX aftermarket HELD, F0050 trap), plugs SPLIT 90919-01289/DENSO FC16HR-Q8 vs 90919-A1008/NGK DILZKAR8E7H, 90919-01303 HELD on FMPC conflict; Lexus RX 450h 2016-22 x3 mirroring RX 350 verified BY NAME — oil 04152-YZZA1, cabin CF12157 family, plugs 90919-01263/DENSO FK20HBR8 from the 450h manual; RX 450h ENGINE AIR HELD — 17801-0P051 does NOT fit, candidate 17801-0P090 secondary-only) merged 2026-11-28.
     // Batch 66 (VW Golf GTI Mk7 x5 — oil SPLIT by engine: CXCA/CXCB 2015-18 06K-115-562 vs DKFA 2019-21 06L-115-562-B, both from GTI-named VWGoA charts w/ MANN HU 6013 z Amazon first; the 2020 chart's '06K 115 562 B' resolved as a typo in the DKFA companion; air 5QM-129-620 no-suffix headline w/ 5Q0-129-620-B same-element note + MANN C 30 005 first, WIX air HELD on a 3-way conflict; cabin QUALIFIER 644-A vs 669 w/ the 2021-chart 644-A-only twist, 653 NOT a GTI option; plugs CX-era ONLY NGK PLFER7A8EG 94833 w/ VW 06K-905-601-D confirm-by-VIN caveat, DKFA plugs + whole Mk8 HELD for a parts.vw.com session) merged 2026-11-28.
     // Batch 67 (Kia Soul 2020-25 x4 — oil 26300-35505 FRAM PH9688 Amazon first + air 28113-F2000 ECOGARD XA10578 Amazon first + cabin 97133-D3200 the Soul's OWN number w/ FRAM CF12160 first, all both-engines verified FOR THE SOUL by name; plugs 1.6L Turbo 2020-22 ONLY 18849-08080/NGK 94595 from NGK's G4FJ assignment, 2.0L plugs HELD with the SILZKR7B11 trap warned in the turbo companion; Hyundai Venue 2020-25 NEW model x3 — oil CARTRIDGE 26350-2M000 ECOGARD S11830 Amazon first w/ spin-on trap warned, air 28113-K2100 Premium Guard PA99526 Amazon first, cabin 97133-D1000 ECOGARD XC10490 Amazon first, WIX cabin held on a 3-way conflict; Venue plugs HELD entirely, retailer claims conflict) merged 2026-11-29.
+    // Batch 68 (Toyota Crown Signia 2025 NEW model x2 — plugs 90919-01289/DENSO FC16HR-Q8 from the Signia's OWN manual + DENSO cross, cabin WIX WP10320 headline from WIX's own Signia-named application page with the sedan's 87139-76020 warned as a trap; oil YZZN1/WL10332 + air F0020 HELD retailer-only for the Signia; Hyundai Accent 2020-22 x1 — oil CARTRIDGE 26350-2M000 ECOGARD S11830 Amazon first, Accent-named in ECOGARD + WIX data; Accent air HELD candidate-grade, cabin HELD on a genuine F2000-vs-D1000 family conflict, plugs HELD) merged 2026-11-29.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -10691,6 +10692,50 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-D1000+cabin+filter') }
         ],
         companion: 'Behind the glove box — Hyundai <b>97133-D1000</b>, the Venue\'s own number for this element. ECOGARD\'s own listing names the Venue 2020–2025 for XC10490 and states it replaces this OE number — that row leads. <b>Traps:</b> 97133-L1000 is a different, later filter (Sonata/K5) — listings that bundle the two numbers together are mixing filters. No WIX row: three different WIX numbers circulate for this element and no WIX catalog source settles one for the Venue, so that row is held. Spark plugs for this car are not published yet — no primary source names the Venue\'s plug, and retailer claims conflict, so plugs are held rather than guessed.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Crown Signia', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Toyota Crown Signia (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: 'DENSO', part: 'FC16HR-Q8', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+FC16HR-Q8+spark+plug') },
+          { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium, gap 0.031 in. (0.8 mm) — do NOT adjust the gap. The Crown Signia\'s own owner\'s manual specifies the <b>DENSO FC16HR-Q8</b> for this car, and DENSO\'s genuine-parts cross pairs it with Toyota <b>90919-01289</b> — the same plug in a Toyota box. DENSO maker row first. <b>Warnings:</b> the Crown sedan shares this powertrain, but every number here was verified for the SIGNIA by name — do not assume other Crown sedan parts carry over (its cabin filter number does NOT, see the cabin entry). No NGK row: the NGK equivalent rests on conflicting retailer sources, so it is held. Oil and air filters for this car are not published yet — their candidate numbers are retailer-verified only, so they are held rather than guessed.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Crown Signia', y0: 2025, y1: 2025,
+        title: 'Cabin Air Filter — 2025 Toyota Crown Signia',
+        oemBrand: 'WIX', oemPart: 'WP10320',
+        rows: [
+          { brand: 'WIX', part: 'WP10320', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10320+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — <b>WIX WP10320</b>, verified FOR THE CROWN SIGNIA by name on WIX\'s own application page (which lists this model for 2025 and later years). This entry headlines the WIX number because no Toyota-box number for the Signia could be verified from a Toyota source this pass. <b>Major trap:</b> 87139-76020 is the Crown SEDAN\'s cabin filter — Toyota\'s chart confirms it for the sedan and lists no Signia row, so it is NOT published here; the FRAM CF12157 family is likewise unconfirmed for the Signia and carries no row until a maker source names this car.'
+      },
+      {
+        partId: 'oil-filter', make: 'Hyundai', model: 'Accent', engine: '1.6L', y0: 2020, y1: 2022,
+        title: 'Oil Filter (Cartridge) — 2020–2022 Hyundai Accent 1.6L',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26350-2M000',
+        rows: [
+          { brand: 'ECOGARD', part: 'S11830', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20' },
+          { brand: 'Hyundai (OEM)', part: '26350-2M000', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter') },
+          { brand: 'WIX', part: 'WL10473', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter') },
+          { brand: 'FRAM', part: 'CH12782', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH12782+oil+filter') }
+        ],
+        companion: 'CARTRIDGE service kit (element + O-ring + drain plug) — Hyundai <b>26350-2M000</b>. ECOGARD\'s own article and coverage data name the Accent 1.6L (2020–2022) for its S11830 cross of this number, and WIX application data names the Accent for WL10473 in all three years. ECOGARD leads on price and shipping — the same first pick as this cartridge\'s Venue/Sonata/K5 entries. Install note: drain the housing cap first (the cap plug twists 90° to lock and is cotter-pinned). Oil: 0W-20. <b>Traps:</b> the spin-on 26300-35505 does NOT fit the Smartstream Accent (it fits the older Gamma cars) despite pages claiming it; the pre-2020 Accent is a different engine. Air filter, cabin filter and spark plugs for this car are not published yet — the air candidate is not maker-confirmed, the cabin has two conflicting filter families in circulation, and no primary source names its plug, so all three are held rather than guessed.'
       }
 
     ];
