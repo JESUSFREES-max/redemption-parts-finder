@@ -450,6 +450,7 @@
     // Batch 70 (Mazda CX-30 2020-24 2.5L x5 — oil 1WPE-14-302, air PAH9-13-3A0A with PE07 trap, cabin BDGF-61-J6X/WIX WP10545 Amazon first with KD45 trap, plugs PE5R-18-110 2020-22 + 2023-24 cylinder-deactivation QUALIFIER P5SP-18-110 OEM-only variant; Mazda CX-50 2023-24 2.5L x4 — oil PE01-14-302A, air PAH9 OEM-only with FRAM/WIX held, cabin BDGF-61-J6X, plugs PE5R-18-110 with 2025 P5SP change warned; Dodge Charger + Challenger 2015-23 3.6L x4 each verified BY NAME — oil 68191349AC Amazon first per FCA TSB 09-003-13, air 04861746AB via WIX 49746 applications, cabin 68071668AA cowl-mounted with 05058693AA trap, plugs SP149125AE/Champion 9407 first with SP225755AB HELD — no primary source names it for these cars; CX-30/CX-50 added to Mazda picker) merged 2026-11-29.
     // Batch 71 (Lexus ES 350 2019-25 x4 under picker model 'ES' — oil cartridge 04152-YZZA1 Amazon first with YZZN1 spin-on trap, air 17801-F0050 with ECOGARD XA11539 Amazon first and RX 350 0P051 trap, cabin CF12157 family headline 87139-0E040 with production 87139-58010 caveat printed, plugs 90919-01263/DENSO FK20HBR8 3491 Amazon first from the ES manual with NGK row HELD; Acura ILX 2016-22 2.4L x3 — oil PLM-A02, cabin 80292-SDA-407/EPAuto Amazon first, plugs 12290-5A2-A01/NGK 91578 + DENSO 3492 from ILX manuals, engine air HELD entirely (no primary OEM number; K&N 33-5035 fitment only, traps warned in research); Acura TLX 2015-20 2.4L x4 verified BY NAME independently — oil PLM-A02, air 17220-5A2-A00/FRAM CA11476 with ILX + V6 traps, cabin SDA-407 family, plugs 12290-5A2-A01) merged 2026-11-29.
     // Batch 72 (Ford Focus 2012-18 2.0L x4 engine-scoped '2.0L' from Ford owner-manual Motorcraft tables — oil FL-910-S Amazon first, air FA-1908 cylindrical with CA11114/49017 crosses, cabin FP-70 with CF11920/24419 US crosses and CF11661 EU trap, plugs SP-535 scoped 2015-18 ONLY with NGK 6509 Amazon first and ST SP-537 / 1.0L SP-538A traps; ENGINE_LINEUPS adds Focus 1.0L EcoBoost + 2.0L EcoBoost so picking them lands on the honest panel; Lexus IS x4 — plugs SPLIT 2014-17 90919-01249/DENSO FK20HBR11 3473 + NGK 1501 vs 2018-20 IS 350 90919-01263/DENSO FK20HBR8 3491 Amazon first, both from the Lexus FMPC chart with the 01247 2GR-FE trap; air 2014-17 17801-31170 with 49240/CA10996/143-3652 crosses and 0P051 trap; cabin 2014-20 87139-30100 with CF9882/CUK 2345 and 30040 previous-gen trap; IS OIL HELD entirely — RWD YZZA3 vs AWD YZZA5 long-cartridge split plus 2018+ YZZA1 conflict, needs FMPC oil chart/VIN check and a drivetrain qualifier; IS 2018-20 air HELD; Mazda CX-90 3.3 whole set HELD) merged 2026-11-29.
+    // Batch 73 (Toyota Avalon 2013-18 3.5L x4 from Toyota FMPC GSX40 lines, no splits — oil cartridge 04152-YZZA1 Amazon first, air 17801-0P051/YZZ11 with CA10755/49430 crosses and Hybrid 0V020 trap, cabin 87139-50100 headline with YZZ20/YZZ10 service numbers, EPAuto CP285 Amazon first and WIX 24511 naming 50100 in its own interchange, plugs 90919-01247/DENSO FK20HR11 3426 Amazon first + NGK 6176 with 01249 look-alike trap; Lexus GS 350 x4 — plugs SPLIT 2013-15 90919-01249/DENSO 3473 + NGK 1501 vs 2016-20 90919-01263/DENSO 3491 Amazon first per Lexus FMPC at the FSE-to-FKS change, air 2013-20 17801-31170 shared with IS entry, cabin 2013-20 87139-30100 with WIX WP10099 + MANN CUK 2345 and the 2006-11 GS 50100/CF10285 trap; GS cabin FRAM row HELD on a CF9882-vs-CF10074 cross conflict between the two research passes; GS + IS OIL HELD — long/short cartridge RWD/AWD split, one FMPC Oil Filters chart check un-holds both) merged 2026-11-29.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -11472,6 +11473,138 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01263+spark+plug') }
         ],
         companion: 'Set of 6, iridium, gap 0.8 mm — do not adjust. The Lexus Fast Moving Parts Catalog splits the IS at 2018: the 2GR-FKS cars take <b>90919-01263 = DENSO FK20HBR8</b> (the DENSO stock number 3491 is this catalog\'s verified FK20HBR8 number from the ES 350 entry), so the DENSO row leads. <b>Trap:</b> do NOT back-fit the 2014–2017 plug 90919-01249 (1.1 mm gap) into this engine, or this plug into the earlier cars.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: 'Oil Filter — 2013–2018 Toyota Avalon (3.5L V6)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+57047+oil+filter') },
+          { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter') }
+        ],
+        companion: 'Cartridge element (same element as 04152-31090 / 04152-31110) for the 2GR-FE V6 — Toyota\'s Fast Moving Parts Catalog lists <b>04152-YZZA1</b> for the full 2013–2018 Avalon run with no split, with WIX 57047 and FRAM CH9972 as the maker crosses. <b>Trap:</b> this is a cartridge in a reusable housing, NOT the spin-on 90915-YZZN1 of newer 4-cylinder Toyotas.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: 'Engine Air Filter — 2013–2018 Toyota Avalon (3.5L V6)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-0P051',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-0P051', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P051+air+filter') },
+          { brand: 'FRAM', part: 'CA10755', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+air+filter') },
+          { brand: 'WIX', part: '49430', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49430+air+filter') }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-0P051</b> (service number 17801-YZZ11) from the Fast Moving Parts Catalog\'s Avalon line, with FRAM CA10755 and WIX 49430 as the verified crosses for this element. OEM kept first. <b>Traps:</b> the Avalon Hybrid takes 17801-0V020 / FRAM CA10677 — a different element — and 17801-0P010 is the Tacoma/Tundra filter, not this car.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: 'Cabin Air Filter — 2013–2018 Toyota Avalon',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-50100',
+        rows: [
+          { brand: 'EPAuto', part: 'CP285 (CF10285)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01AXAB7YE?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-50100', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-50100+cabin+air+filter') },
+          { brand: 'WIX', part: '24511', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24511+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. This generation\'s own Toyota number is <b>87139-50100</b> (service replacements 87139-YZZ20 standard / 87139-YZZ10 charcoal) per the Fast Moving Parts Catalog — most listings lump it with the older cars\' 87139-07010, which is NOT this car\'s number. The EPAuto CP285 row names this OEM number and leads as the cheaper, faster verified option; WIX 24511\'s own interchange names 87139-50100 directly.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: 'Spark Plugs — 2013–2018 Toyota Avalon (3.5L V6)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01247',
+        rows: [
+          { brand: 'DENSO', part: '3426 (FK20HR11)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B002FOF1QW?tag=redemptionm06-20' },
+          { brand: 'NGK', part: '6176 (DILFR6D11)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+6176+DILFR6D11+spark+plug') },
+          { brand: 'Toyota (OEM)', part: '90919-01247', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01247+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 1.1 mm — do not adjust. Toyota\'s Fast Moving Parts Catalog names <b>90919-01247 = DENSO FK20HR11</b> for the whole 2013–2018 2GR-FE run, so the DENSO row leads; NGK 6176 is the verified Laser Iridium cross. <b>Traps:</b> 90919-01249 / FK20HBR11 is a different plug that listings constantly mix in, the Hybrid takes 90919-01259, and 2019+ Avalons take 90919-01263 at 0.8 mm — none of those fit this car.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'GS', y0: 2013, y1: 2015,
+        title: 'Spark Plugs — 2013–2015 Lexus GS 350 (2GR-FSE)',
+        oemBrand: 'Lexus (OEM)', oemPart: '90919-01249',
+        rows: [
+          { brand: 'DENSO', part: '3473 (FK20HBR11)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+3473+FK20HBR11+spark+plug') },
+          { brand: 'NGK', part: '1501 (DFH6B-11A)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+1501+DFH6B-11A+spark+plug') },
+          { brand: 'Lexus (OEM)', part: '90919-01249', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01249+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 1.1 mm — do not adjust. The Lexus Fast Moving Parts Catalog names <b>90919-01249 = DENSO FK20HBR11</b> for the 2013–2015 GS 350 (2GR-FSE) — the same verified plug family as the IS 250/350 FSE entry — with NGK 1501 as the verified cross. <b>Trap:</b> 2016+ GS 350 cars take a different plug (see the 2016–2020 entry), and 90919-01279 is the GS F V8 plug. Oil filter for this car is not published yet (RWD/AWD cartridge split — see the not-covered panel there).'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'GS', y0: 2016, y1: 2020,
+        title: 'Spark Plugs — 2016–2020 Lexus GS 350 (2GR-FKS)',
+        oemBrand: 'Lexus (OEM)', oemPart: '90919-01263',
+        rows: [
+          { brand: 'DENSO', part: '3491 (FK20HBR8)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00NPZS6RQ?tag=redemptionm06-20' },
+          { brand: 'Lexus (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01263+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 0.8 mm — do not adjust. The Lexus Fast Moving Parts Catalog splits the GS 350 at the 2016 engine change: the 2GR-FKS cars take <b>90919-01263 = DENSO FK20HBR8</b> (stock 3491, this catalog\'s verified FK20HBR8 number), and the 2019 GS owner\'s manual confirms the spec. <b>Trap:</b> do NOT back-fit the 2013–2015 plug 90919-01249 (1.1 mm gap) into this engine.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'GS', y0: 2013, y1: 2020,
+        title: 'Engine Air Filter — 2013–2020 Lexus GS 350',
+        oemBrand: 'Lexus (OEM)', oemPart: '17801-31170',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '17801-31170', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-31170+air+filter') },
+          { brand: 'WIX', part: '49240', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49240+air+filter') },
+          { brand: 'FRAM', part: 'CA10996', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10996+air+filter') },
+          { brand: 'DENSO', part: '143-3652', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+143-3652+air+filter') }
+        ],
+        companion: 'Panel filter — Lexus <b>17801-31170</b>, assigned to all GS 350 body codes in maker catalog data (the same verified element as the IS 250/350 entry), with WIX 49240, FRAM CA10996 and DENSO 143-3652 as the maker crosses. OEM kept first. <b>Traps:</b> 17801-31130 is the Camry/RX element and 17801-0P051 is the larger Highlander/ES element — neither fits this car.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'GS', y0: 2013, y1: 2020,
+        title: 'Cabin Air Filter — 2013–2020 Lexus GS 350',
+        oemBrand: 'Lexus (OEM)', oemPart: '87139-30100',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '87139-30100', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+87139-30100+cabin+air+filter') },
+          { brand: 'WIX', part: 'WP10099', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10099+cabin+air+filter') },
+          { brand: 'MANN-FILTER', part: 'CUK 2345', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+2345+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. Lexus <b>87139-30100</b> (service 87139-YZZ38) is assigned to all GS 350 body codes in maker catalog data, with WIX WP10099 and MANN CUK 2345 as the verified crosses. OEM kept first. <b>Trap:</b> 87139-50100 / FRAM CF10285 is the 2006–2011 GS filter that most generic listings push — it does NOT fit this generation.'
       }
 
     ];
