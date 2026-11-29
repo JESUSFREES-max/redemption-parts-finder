@@ -449,6 +449,7 @@
     // Batch 69 (Subaru Impreza 2017-23 2.0L NEW entries x4 — oil 15208AA21A Amazon first with FRAM omitted on bypass, air 16546AA16A, cabin 72880FL00A with FL000 trap, plugs 22401AA880/NGK 92217 from Subaru manuals; Chevrolet Impala 2014-20 3.6L NEW entries x5 — oil PF63/PF63E Amazon first, air A3176C, cabin qualifier entries split 2014-16 CJ2/C67 vs 2017-20 Base/Uplevel, plugs 41-109 Amazon first; Impala Limited + 2.5L traps warned throughout; FRAM/DENSO held items in demand-gaps) merged 2026-11-29.
     // Batch 70 (Mazda CX-30 2020-24 2.5L x5 — oil 1WPE-14-302, air PAH9-13-3A0A with PE07 trap, cabin BDGF-61-J6X/WIX WP10545 Amazon first with KD45 trap, plugs PE5R-18-110 2020-22 + 2023-24 cylinder-deactivation QUALIFIER P5SP-18-110 OEM-only variant; Mazda CX-50 2023-24 2.5L x4 — oil PE01-14-302A, air PAH9 OEM-only with FRAM/WIX held, cabin BDGF-61-J6X, plugs PE5R-18-110 with 2025 P5SP change warned; Dodge Charger + Challenger 2015-23 3.6L x4 each verified BY NAME — oil 68191349AC Amazon first per FCA TSB 09-003-13, air 04861746AB via WIX 49746 applications, cabin 68071668AA cowl-mounted with 05058693AA trap, plugs SP149125AE/Champion 9407 first with SP225755AB HELD — no primary source names it for these cars; CX-30/CX-50 added to Mazda picker) merged 2026-11-29.
     // Batch 71 (Lexus ES 350 2019-25 x4 under picker model 'ES' — oil cartridge 04152-YZZA1 Amazon first with YZZN1 spin-on trap, air 17801-F0050 with ECOGARD XA11539 Amazon first and RX 350 0P051 trap, cabin CF12157 family headline 87139-0E040 with production 87139-58010 caveat printed, plugs 90919-01263/DENSO FK20HBR8 3491 Amazon first from the ES manual with NGK row HELD; Acura ILX 2016-22 2.4L x3 — oil PLM-A02, cabin 80292-SDA-407/EPAuto Amazon first, plugs 12290-5A2-A01/NGK 91578 + DENSO 3492 from ILX manuals, engine air HELD entirely (no primary OEM number; K&N 33-5035 fitment only, traps warned in research); Acura TLX 2015-20 2.4L x4 verified BY NAME independently — oil PLM-A02, air 17220-5A2-A00/FRAM CA11476 with ILX + V6 traps, cabin SDA-407 family, plugs 12290-5A2-A01) merged 2026-11-29.
+    // Batch 72 (Ford Focus 2012-18 2.0L x4 engine-scoped '2.0L' from Ford owner-manual Motorcraft tables — oil FL-910-S Amazon first, air FA-1908 cylindrical with CA11114/49017 crosses, cabin FP-70 with CF11920/24419 US crosses and CF11661 EU trap, plugs SP-535 scoped 2015-18 ONLY with NGK 6509 Amazon first and ST SP-537 / 1.0L SP-538A traps; ENGINE_LINEUPS adds Focus 1.0L EcoBoost + 2.0L EcoBoost so picking them lands on the honest panel; Lexus IS x4 — plugs SPLIT 2014-17 90919-01249/DENSO FK20HBR11 3473 + NGK 1501 vs 2018-20 IS 350 90919-01263/DENSO FK20HBR8 3491 Amazon first, both from the Lexus FMPC chart with the 01247 2GR-FE trap; air 2014-17 17801-31170 with 49240/CA10996/143-3652 crosses and 0P051 trap; cabin 2014-20 87139-30100 with CF9882/CUK 2345 and 30040 previous-gen trap; IS OIL HELD entirely — RWD YZZA3 vs AWD YZZA5 long-cartridge split plus 2018+ YZZA1 conflict, needs FMPC oil chart/VIN check and a drivetrain qualifier; IS 2018-20 air HELD; Mazda CX-90 3.3 whole set HELD) merged 2026-11-29.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -11341,6 +11342,136 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Acura+12290-5A2-A01+spark+plug') }
         ],
         companion: 'Set of 4, iridium. The TLX owner\'s guide 4-cylinder specs name NGK <b>DILKAR7G11GS</b> (also DILKAR7H11GS / 96964) and DENSO <b>DXE22HQR-D11S</b> — Acura number <b>12290-5A2-A01</b> — verified for the TLX independently, not assumed from the ILX. <b>Trap:</b> the V6 TLX takes DILZKR7B11G plugs.'
+      },
+      {
+        partId: 'oil-filter', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+        title: 'Oil Filter — 2012–2018 Ford Focus (2.0L)',
+        oemBrand: 'Motorcraft', oemPart: 'FL-910-S',
+        rows: [
+          { brand: 'Motorcraft', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter') },
+          { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter') }
+        ],
+        companion: 'Spin-on filter — Motorcraft <b>FL-910-S</b> (Ford BE8Z-6731-AB), printed for the 2.0L in the 2012, 2017 and 2018 Focus owner\'s-manual Motorcraft tables; 5W-20, 4.5 qt with filter. WIX 51348 and FRAM PH3614 are the maker interchange crosses. The Focus ST and 1.0L EcoBoost share this filter, but their spark plugs differ — see those notes before ordering plugs.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+        title: 'Engine Air Filter — 2012–2018 Ford Focus (2.0L)',
+        oemBrand: 'Motorcraft', oemPart: 'FA-1908',
+        rows: [
+          { brand: 'Motorcraft', part: 'FA-1908', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1908+air+filter') },
+          { brand: 'FRAM', part: 'CA11114', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11114+air+filter') },
+          { brand: 'WIX', part: '49017', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49017+air+filter') }
+        ],
+        companion: 'Cylindrical element (Ford CV6Z-9601-A) — NOT a flat panel; listings showing a flat panel for this car are a different application. Motorcraft <b>FA-1908</b> is printed for the 2.0L in the Focus owner\'s-manual tables, with FRAM CA11114 and WIX 49017 as the verified maker crosses. OEM kept first — no verified option clearly separates on price/shipping.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+        title: 'Cabin Air Filter — 2012–2018 Ford Focus (2.0L)',
+        oemBrand: 'Motorcraft', oemPart: 'FP-70',
+        rows: [
+          { brand: 'Motorcraft', part: 'FP-70', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-70+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF11920', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11920+cabin+air+filter') },
+          { brand: 'WIX', part: '24419', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24419+cabin+air+filter') }
+        ],
+        companion: 'Passenger-footwell filter — Motorcraft <b>FP-70</b> (Ford CV6Z-19N619-A) from the Focus owner\'s-manual tables, with FRAM CF11920 and WIX 24419 as the US maker crosses. <b>Trap:</b> FRAM CF11661 / WIX WP2096 are European-market numbers for this housing — do not order them as US listings.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2015, y1: 2018,
+        title: 'Spark Plugs — 2015–2018 Ford Focus (2.0L)',
+        oemBrand: 'Motorcraft', oemPart: 'SP-535',
+        rows: [
+          { brand: 'NGK', part: '6509 (LTR6IX-11)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B001RLXDYQ?tag=redemptionm06-20' },
+          { brand: 'Motorcraft', part: 'SP-535', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-535+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium, gap 0.035 in — check the gap before install (the NGK -11 family is preset wider). Motorcraft <b>SP-535</b> is printed for the 2.0L in the 2015–2018 Focus manuals (Ford\'s current SP535X is stated interchangeable with SP-535); the NGK Iridium IX row leads as the cheaper, faster verified option. <b>Traps:</b> the Focus ST takes SP-537 at 0.027–0.031 in and the 1.0L EcoBoost takes SP-538A — neither is this plug. 2012–2014 plugs are not published yet: the 2012 manual leaves the plug number to the dealer, so those years stay held rather than guessed.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'IS', y0: 2014, y1: 2017,
+        title: 'Spark Plugs — 2014–2017 Lexus IS 250 / IS 350 (FSE V6)',
+        oemBrand: 'Lexus (OEM)', oemPart: '90919-01249',
+        rows: [
+          { brand: 'DENSO', part: '3473 (FK20HBR11)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+3473+FK20HBR11+spark+plug') },
+          { brand: 'NGK', part: '1501 (DFH6B-11A)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+1501+DFH6B-11A+spark+plug') },
+          { brand: 'Lexus (OEM)', part: '90919-01249', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01249+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 1.1 mm — do not adjust (fragile iridium tip). Lexus\'s Fast Moving Parts Catalog names <b>90919-01249 = DENSO FK20HBR11</b> for the IS 250 2014–15 and IS 350 2014–17 direct-injection V6 cars; NGK 1501 is the verified NGK cross. <b>Traps:</b> 90919-01247 / FK20HR11 is the 2GR-FE plug and does NOT fit these FSE engines, and 2018+ IS 350 cars take a different plug — see the 2018–2020 entry. Oil filter for this car is not published yet (RWD/AWD cartridge split — see the not-covered panel there).'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'IS', y0: 2014, y1: 2017,
+        title: 'Engine Air Filter — 2014–2017 Lexus IS 250 / IS 350',
+        oemBrand: 'Lexus (OEM)', oemPart: '17801-31170',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '17801-31170', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-31170+air+filter') },
+          { brand: 'WIX', part: '49240', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49240+air+filter') },
+          { brand: 'FRAM', part: 'CA10996', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10996+air+filter') },
+          { brand: 'DENSO', part: '143-3652', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+143-3652+air+filter') }
+        ],
+        companion: 'Panel filter — Lexus <b>17801-31170</b>, named for the IS 250/350 in maker fitment data (HKS sheet; MANN C 24 150 OE references), with WIX 49240, FRAM CA10996 and DENSO 143-3652 as the maker crosses. OEM kept first — no clear separation. <b>Trap:</b> 17801-0P051 / FRAM CA10755 is the larger Camry/Highlander element and does NOT fit this car, despite look-alike 17801-311xx numbers in listings. 2018+ IS 350 air is held pending a catalog check for the FKS cars.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'IS', y0: 2014, y1: 2020,
+        title: 'Cabin Air Filter — 2014–2020 Lexus IS 250 / IS 350',
+        oemBrand: 'Lexus (OEM)', oemPart: '87139-30100',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '87139-30100', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+87139-30100+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF9882', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF9882+cabin+air+filter') },
+          { brand: 'MANN-FILTER', part: 'CUK 2345', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+2345+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. Lexus <b>87139-30100</b> — DENSO\'s DCF389K cabin listing is catalogued for this OE number with Lexus IS 2013– fitment, and FRAM CF9882 / MANN CUK 2345 are its verified crosses. OEM kept first. <b>Trap:</b> 87139-30040 / FRAM CF10285 is the 2006–2013 car\'s element and does NOT fit this generation.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'IS', y0: 2018, y1: 2020,
+        title: 'Spark Plugs — 2018–2020 Lexus IS 350 (2GR-FKS)',
+        oemBrand: 'Lexus (OEM)', oemPart: '90919-01263',
+        rows: [
+          { brand: 'DENSO', part: '3491 (FK20HBR8)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00NPZS6RQ?tag=redemptionm06-20' },
+          { brand: 'Lexus (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01263+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 0.8 mm — do not adjust. The Lexus Fast Moving Parts Catalog splits the IS at 2018: the 2GR-FKS cars take <b>90919-01263 = DENSO FK20HBR8</b> (the DENSO stock number 3491 is this catalog\'s verified FK20HBR8 number from the ES 350 entry), so the DENSO row leads. <b>Trap:</b> do NOT back-fit the 2014–2017 plug 90919-01249 (1.1 mm gap) into this engine, or this plug into the earlier cars.'
       }
 
     ];
@@ -11655,6 +11786,10 @@
       'Subaru|Outback': [
         { label: '2.5L', y0: 2020, y1: 2025 },
         { label: '2.4L Turbo', y0: 2020, y1: 2025 }
+      ],
+      'Ford|Focus': [
+        { label: '1.0L EcoBoost', y0: 2015, y1: 2018 },
+        { label: '2.0L EcoBoost', y0: 2013, y1: 2018 }
       ],
       'Kia|Soul': [
         { label: '2.0L', y0: 2020, y1: 2025 }
