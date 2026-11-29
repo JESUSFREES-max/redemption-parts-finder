@@ -304,7 +304,7 @@
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf'],
       'BMW': ['3 Series', '5 Series', 'X3', 'X5'],
       'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC'],
-      'Lexus': ['ES', 'RX', 'IS', 'GS', 'LS', 'TX 350'],
+      'Lexus': ['ES', 'RX', 'RX 350', 'IS', 'GS', 'LS', 'TX 350'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60']
     };
@@ -440,6 +440,7 @@
     // Batch 60 (Acura RDX 2019-24 x3 + plugs 2022-24 only, MDX 2014-20 x5 with air split at 2016; oil PLM-A02 both cars maker-verified BY NAME, RDX air 17220-5MS-H00 maker data, RDX cabin 80292-TBA-A11 CF11182 family with TZ5/CF10134 trap, RDX plugs 12290-6A0-A01/NGK DILKAR8P8SY from the 2022 factory manual — 2019-21 plugs HELD on a conflicting secondary claim, MDX air 17220-5J6-A10 2016-20 / -A00 2014-15, MDX cabin 80292-SDA-407 CF10134 family, MDX plugs 12290-R9P-A01/NGK DILZKR7B11G manual + DENSO cross; HELD: MDX 2022+ air/cabin OEM numbers, RDX air aftermarket crosses) merged 2026-11-28.
     // Batch 61 (Sonata DN8 2020-23 x5 + Kia K5 DL3 2021-24 x5, K5 added to picker; oil CARTRIDGE split by engine 2.5 26350-2S000->2S001 vs 1.6T 26350-2M000 — WIX WL10514 vs WL10473 proves the split, spin-on 26300-35505 trap warned; air 28113-L1000 both engines both cars verified BY NAME, Sonata Hybrid L5100 trap; cabin 97133-L1000 = L0000 same filter noted, no fake split; plugs 1.6T only 18875-08085/NGK SILZKR8J8GS 95077 with 94595 trap — 2.5 plugs HELD both cars, no primary source; K5 2.5 scoped '2.5L Turbo' GT only in the US) merged 2026-11-28.
     // Batch 62 (Toyota Venza 2021-24 Hybrid x4 — oil 90915-YZZN1 spin-on w/ 51394 + cartridge traps, air 17801-F0020 hybrid element w/ gas F0050 trap, cabin 87139-0E040/CF12157, plugs 90919-01289/DENSO FC16HR-Q8 3524; Nissan Murano 2015-24 3.5L x3 — oil 15208-65F0E w/ 65F1A/B bulletin trap, cabin 27277-3JC1A/CF11776, plugs DENSO FXE22HR11 3442 from the Nissan manual spec w/ Nissan box number + NGK row HELD; Murano air OEM suffix HELD) merged 2026-11-28.
+    // Batch 63 (Lexus RX 350 2016-22 3.5L x4 — oil 04152-YZZA1 cartridge w/ YZZN1 spin-on trap, air 17801-0P051 via AMSOIL OE attribution + WIX/FRAM by-name data w/ F0050/F0020 traps, cabin CF12157 family w/ Lexus-box 87139-0E040 on maker crosses only (caveat in entry), plugs 90919-01263/DENSO FK20HBR8 3491 from the RX manuals; Acura MDX 2022-25 3.5L x4 — oil PLM-A02 carryover, air CHANGED 17220-61A-A00 via JS Filters by-name, cabin CF11182 family headline 80292-TYA-A41 w/ TYB-A51 note, plugs 12290-R9P-A01/DILZKR7B11G carryover from the 2024 MDX manual; Nissan Murano air x1 — FRAM CA4309/WIX 46116 maker-verified, OEM headline as 16546-V0100 family confirm-by-VIN, suffix still HELD) merged 2026-11-28.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -9850,6 +9851,163 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug') }
         ],
         companion: 'Set of 6, iridium, gap 0.043 in. (1.1 mm). The Murano owner\'s manual specifies plug type <b>FXE22HR-11</b> for the VQ35DE, and DENSO\'s own catalog lists <b>FXE22HR11 (stock 3442)</b> for this engine family; the Nissan boxed number is held rather than guessed, and no NGK row is published until an NGK finder read verifies one for this car. <b>Warning:</b> NGK ILKAR7B11 / 4912 is a Toyota plug — it does NOT fit this Nissan.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2022,
+        title: 'Oil Filter — 2016–2022 Lexus RX 350 (3.5L V6)',
+        oemBrand: 'Lexus (OEM)', oemPart: '04152-YZZA1',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00A1X8J6S?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57047', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B000RDLBFS?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B000IY60VQ?tag=redemptionm06-20' },
+          { brand: 'Lexus (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+04152-YZZA1+oil+filter') }
+        ],
+        companion: 'CARTRIDGE element in a reusable housing — Lexus <b>04152-YZZA1</b> (production 04152-31090), verified for the 2016–2022 RX 350 in Lexus dealer data citing the Lexus manual/catalog specs; WIX <b>57047</b> names this car in AMSOIL\'s vehicle lookup. Oil: SAE 0W-20, 5.7 qt with filter (5.8 qt with the towing package). OEM Amazon row first. <b>Warning:</b> the spin-on 90915-YZZN1 is the 2023+ RX filter — it does NOT fit this V6.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2022,
+        title: 'Engine Air Filter — 2016–2022 Lexus RX 350 (3.5L V6)',
+        oemBrand: 'Lexus (OEM)', oemPart: '17801-0P051',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '17801-0P051', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+17801-0P051+air+filter') },
+          { brand: 'WIX', part: '49430', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49430+air+filter') },
+          { brand: 'FRAM', part: 'CA10755', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10755+air+filter') },
+          { brand: 'EPAuto', part: 'GP075', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01GIK5924?tag=redemptionm06-20' }
+        ],
+        companion: 'Panel filter — Lexus <b>17801-0P051</b>. AMSOIL\'s vehicle lookup for the RX 350 states the original-equipment number 17801-0P051 for this car, and WIX <b>49430</b> / FRAM <b>CA10755</b> name the RX 350 in maker application data — the same element Toyota verifies for the sibling Highlander/Sienna 3.5L in this catalog. <b>Warnings:</b> 17801-F0050 and 17801-F0020 do NOT fit, and the 2023+ RX takes a different element entirely.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2022,
+        title: 'Cabin Air Filter — 2016–2022 Lexus RX 350',
+        oemBrand: 'Lexus (OEM)', oemPart: '87139-0E040',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Lexus (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+87139-0E040+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter') },
+          { brand: 'WIX', part: 'WP10320', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10320+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — the <b>CF12157</b> family: FRAM\'s own application data and WIX both name the RX 350 2016–2022 for this element (WIX <b>WP10320</b> particulate; WP10322 is the carbon version of the same housing). FRAM Amazon row first. The Lexus-box number 87139-0E040 rests on maker cross data for this family, not a Lexus catalog page — the aftermarket rows above are the verified picks. <b>Warning:</b> FRAM CF10285 / 87139-07020 is the OLD 2010–2015 RX size and does NOT fit.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2022,
+        title: 'Spark Plugs — 2016–2022 Lexus RX 350 (3.5L V6)',
+        oemBrand: 'Lexus (OEM)', oemPart: '90919-01263',
+        rows: [
+          { brand: 'DENSO', part: '3491 (FK20HBR8)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00NPZS6RQ?tag=redemptionm06-20' },
+          { brand: 'DENSO', part: 'FK20HBR8', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+FK20HBR8+spark+plug') },
+          { brand: 'Lexus (OEM)', part: '90919-01263', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01263+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 0.03 in. (0.8 mm) — do NOT adjust the gap. The RX 350 owner\'s manuals (2019 and 2022 read directly) specify <b>DENSO FK20HBR8</b>, and DENSO\'s own data pairs stock <b>3491</b> to Lexus <b>90919-01263</b>. DENSO maker row first. <b>Warnings:</b> 90919-01247 / FK20HR11 is the older 2GR-FE plug and 90919-01276 is the 2.0L turbo plug — neither fits this V6.'
+      },
+      {
+        partId: 'oil-filter', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
+        title: 'Oil Filter — 2022–2025 Acura MDX (3.5L V6)',
+        oemBrand: 'Acura (OEM)', oemPart: '15400-PLM-A02',
+        rows: [
+          { brand: 'Acura (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B079DYMS8Z?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+          { brand: 'ECOGARD', part: 'X4610', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ECOGARD+X4610+oil+filter') },
+          { brand: 'Acura (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Acura+15400-PLM-A02+oil+filter') }
+        ],
+        companion: 'Spin-on filter — Acura <b>15400-PLM-A02</b>, a confirmed CARRYOVER from the 2014–2020 MDX: ECOGARD\'s own catalog lists the 2022–2025 MDX 3.5L by name for this filter family and FRAM\'s catalog names the MDX 2022–24. OEM Amazon row first. Type S (3.0L Turbo) is a different car — not covered by this entry.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
+        title: 'Engine Air Filter — 2022–2025 Acura MDX (3.5L V6)',
+        oemBrand: 'Acura (OEM)', oemPart: '17220-61A-A00',
+        rows: [
+          { brand: 'EPAuto', part: 'GP934', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0DT2WJ4J9?tag=redemptionm06-20' },
+          { brand: 'Acura (OEM)', part: '17220-61A-A00', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Acura+17220-61A-A00+air+filter') },
+          { brand: 'JS Filters', part: 'A2840', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=JS+Filters+A2840+air+filter') }
+        ],
+        companion: 'Panel filter — Acura <b>17220-61A-A00</b>, a NEW number for this generation: filter maker JS Filters assigns its A2840 to the MDX 3.5L by name and cross-references exactly this one OEM number, and a Honda dealer page confirms 61A-A00 as the genuine element for the platform sibling sharing that element. EPAuto Amazon row first. <b>Warnings:</b> the 2014–2020 elements 17220-5J6-A00/-A10 do NOT fit, and the Type S 3.0L Turbo takes a different element.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 Acura MDX',
+        oemBrand: 'Acura (OEM)', oemPart: '80292-TYA-A41',
+        rows: [
+          { brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11182+cabin+air+filter') },
+          { brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49101+cabin+air+filter') },
+          { brand: 'Acura (OEM)', part: '80292-TYA-A41', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Acura+80292-TYA-A41+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — this generation moves to the <b>CF11182</b> family: FRAM, ECOGARD and Premium Guard all name the 2022–2025 MDX for this element. ECOGARD Amazon row first. The OEM headline <b>80292-TYA-A41</b> is the dealer-confirmed number for the identical element on the platform sibling and appears in maker crosses for this car; some listings catalogue the same element under 80292-TYB-A51 — confirm by VIN before ordering the OEM box. <b>Warning:</b> 80292-SDA-407 / CF10134 is the 2014–2020 MDX filter and does NOT fit.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
+        title: 'Spark Plugs — 2022–2025 Acura MDX (3.5L V6)',
+        oemBrand: 'Acura (OEM)', oemPart: '12290-R9P-A01',
+        rows: [
+          { brand: 'NGK', part: 'DILZKR7B11G', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKR7B11G+spark+plug') },
+          { brand: 'DENSO', part: 'VFXUHC22FG', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+VFXUHC22FG+spark+plug') },
+          { brand: 'Acura (OEM)', part: '12290-R9P-A01', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Acura+12290-R9P-A01+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium. The 2024 MDX owner\'s manual specifications name <b>NGK DILZKR7B11G</b> for this 3.5L, and DENSO\'s own cross catalog ties Acura <b>12290-R9P-A01</b> to that exact plug type — a confirmed carryover from the 2014–2020 MDX. <b>Warning:</b> the 2023+ Honda Pilot\'s plug (DILZKAR7H11H) is for a different engine and does NOT fit, and Type S plugs are not covered here.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Engine Air Filter — 2015–2024 Nissan Murano (3.5L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: '16546-V0100 family (confirm current suffix by VIN)',
+        rows: [
+          { brand: 'FRAM', part: 'CA4309', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0009H51MG?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '46116', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+46116+air+filter') },
+          { brand: 'FRAM', part: 'CA4309', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+air+filter') }
+        ],
+        companion: 'Panel filter — FRAM\'s own application data names the Murano 3.5L 2015–2024 for <b>CA4309</b>, and WIX <b>46116</b> crosses the same element; both maker rows are verified for this car. FRAM Amazon row first. The makers cross these rows to Nissan\'s 16546-V0100 family, but the current Nissan suffix could not be confirmed from a Nissan catalog — confirm it by VIN before ordering the OEM box rather than guessing. <b>Warning:</b> 16546-4BA1A is the Rogue/Qashqai element (a different filter) despite constant marketplace conflation.'
       }
 
     ];
