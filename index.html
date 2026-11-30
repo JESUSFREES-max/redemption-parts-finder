@@ -452,6 +452,7 @@
     // Batch 72 (Ford Focus 2012-18 2.0L x4 engine-scoped '2.0L' from Ford owner-manual Motorcraft tables — oil FL-910-S Amazon first, air FA-1908 cylindrical with CA11114/49017 crosses, cabin FP-70 with CF11920/24419 US crosses and CF11661 EU trap, plugs SP-535 scoped 2015-18 ONLY with NGK 6509 Amazon first and ST SP-537 / 1.0L SP-538A traps; ENGINE_LINEUPS adds Focus 1.0L EcoBoost + 2.0L EcoBoost so picking them lands on the honest panel; Lexus IS x4 — plugs SPLIT 2014-17 90919-01249/DENSO FK20HBR11 3473 + NGK 1501 vs 2018-20 IS 350 90919-01263/DENSO FK20HBR8 3491 Amazon first, both from the Lexus FMPC chart with the 01247 2GR-FE trap; air 2014-17 17801-31170 with 49240/CA10996/143-3652 crosses and 0P051 trap; cabin 2014-20 87139-30100 with CF9882/CUK 2345 and 30040 previous-gen trap; IS OIL HELD entirely — RWD YZZA3 vs AWD YZZA5 long-cartridge split plus 2018+ YZZA1 conflict, needs FMPC oil chart/VIN check and a drivetrain qualifier; IS 2018-20 air HELD; Mazda CX-90 3.3 whole set HELD) merged 2026-11-29.
     // Batch 73 (Toyota Avalon 2013-18 3.5L x4 from Toyota FMPC GSX40 lines, no splits — oil cartridge 04152-YZZA1 Amazon first, air 17801-0P051/YZZ11 with CA10755/49430 crosses and Hybrid 0V020 trap, cabin 87139-50100 headline with YZZ20/YZZ10 service numbers, EPAuto CP285 Amazon first and WIX 24511 naming 50100 in its own interchange, plugs 90919-01247/DENSO FK20HR11 3426 Amazon first + NGK 6176 with 01249 look-alike trap; Lexus GS 350 x4 — plugs SPLIT 2013-15 90919-01249/DENSO 3473 + NGK 1501 vs 2016-20 90919-01263/DENSO 3491 Amazon first per Lexus FMPC at the FSE-to-FKS change, air 2013-20 17801-31170 shared with IS entry, cabin 2013-20 87139-30100 with WIX WP10099 + MANN CUK 2345 and the 2006-11 GS 50100/CF10285 trap; GS cabin FRAM row HELD on a CF9882-vs-CF10074 cross conflict between the two research passes; GS + IS OIL HELD — long/short cartridge RWD/AWD split, one FMPC Oil Filters chart check un-holds both) merged 2026-11-29.
     // Batch 74 (Dodge Grand Caravan 2011-20 3.6L x5 — oil SPLIT at 2014 per FCA TSB 09-003-13 naming the RT van: 68079744AD/MO-744 + WIX 57526 + FRAM CH10955 early vs 68191349AC Amazon first + WIX WL10010 (WIX bulletin names the 2014 Grand Caravan) + FRAM CH11665 late, air 04861737AA OEM first + 49737/CA11050, cabin 68127809AA with FRAM CF10743 Amazon first + not-equipped caution + 05058693AA Journey trap, plugs SP149125AE with NGK 9723 Amazon first + Champion 9407 and the SP225755AB PUG trap; Nissan Maxima 2016-23 3.5L x4 — oil BUILD-DATE QUALIFIER per Nissan bulletin NPSB/24-808: 15208-65F0E Amazon first + 51365XP/PH6607 default vs built Oct 2020-Jul 2022 variant 15208-65F1B + VA A5208-65F1PNW eBay-only with the 250-vs-98 kPa warning and 65F1E Rogue trap, air CA4309 Amazon first + WIX 46116 with V0100-family suffix held (Murano precedent), cabin 27277-3JC1A with EPAuto CP776 Amazon first, plugs DENSO FXE22HR11/3442 eBay-only from the 2017+2023 Maxima manuals with Nissan box number + NGK row HELD) merged 2026-11-29.
+    // Batch 75 (Honda Fit 2015-20 1.5L x4 — oil 15400-PLM-A02 OEM Amazon first, air 17220-5R0-008 OEM first with 55A-Z01 non-US + HR-V 51B-H00 traps and ECOGARD Amazon slot grey, cabin 80292-TF0-G01 with TF3-E01 supersession row + ECOGARD XC36080 Amazon first, plugs 12290-5R0-003/-004 = NGK DILZKAR7C11S 90137 / DENSO DXE22HCR11S 3500 from the Fit manuals with HR-V/Civic plug traps and genuine Amazon slot grey; VW Passat 2016-21 x6 — NMS not MQB: oil 06K-115-562 BOTH engines with NO split (06L-115-562-B aggregator trap warned) engine-scoped 1.8T 2016-17 / 2.0T 2018-21 with MANN HU 6013 z Amazon first, air SPLIT by engine 5C0-129-620 vs 5C0-129-620-B with MANN C 35 154 / C 35 154/1, cabin QUALIFIER 1K0-819-644-B vs 1K1-819-669 vs 1K1-819-653-B with CUK 2939 CORRECT here (reverse of the GTI warning) and the MQB 5Q0 family warned off, plugs NGK SILFER8C7ES/94712 from NGK US fitment by engine code with the PLFER conflict stated and no gap printed; 2022 Passat HELD at chart grade) merged 2026-11-29.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -11768,6 +11769,232 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug') }
         ],
         companion: 'Set of 6, iridium, gap 0.043 in. (1.1 mm), 105,000-mile interval. The Maxima owner\'s manual (2017 and 2023 read directly) specifies plug type <b>FXE22HR11</b> for the VQ35DE across the whole run, and DENSO\'s catalog pairs it with stock <b>3442</b>; the Nissan boxed number is held rather than guessed, and no NGK row is published until an NGK finder read verifies one for this car. <b>Traps:</b> FXE24HR11 is a different heat range, and 22401-1LA1C / DILKAR7B11 is the Armada/Titan V8 plug — neither fits this car.'
+      },
+      {
+        partId: 'oil-filter', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Oil Filter — 2015–2020 Honda Fit (1.5L)',
+        oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+        rows: [
+          { brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0009H52BG?tag=redemptionm06-20' },
+          { brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Honda+15400-PLM-A02+oil+filter') }
+        ],
+        companion: 'Spin-on filter — Honda <b>15400-PLM-A02</b>, the standard Honda filter (Honda\'s own listing: fits all Hondas except the S2000), verified for the Fit by name with the FRAM PH7317 / WIX 57356XP crosses. OEM Amazon row first. A crush washer (94109-14000) goes on the drain plug at every change. The number never changed across 2015–2020.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Engine Air Filter — 2015–2020 Honda Fit (1.5L)',
+        oemBrand: 'Honda (OEM)', oemPart: '17220-5R0-008',
+        rows: [
+          { brand: 'Honda (OEM)', part: '17220-5R0-008', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5R0-008+air+filter') },
+          { brand: 'ECOGARD', part: 'XA10424', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XA10424+air+filter') },
+          { brand: 'FRAM', part: 'CA11949', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11949+air+filter') },
+          { brand: 'WIX', part: 'WA10212', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA10212+air+filter') },
+          { brand: 'ECOGARD', part: 'XA10424', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: 'Panel filter — Honda <b>17220-5R0-008</b>, the US Fit\'s own element (Honda dealer catalog names it for the 2015–2020 Fit), with ECOGARD XA10424, FRAM CA11949 and WIX WA10212 as the maker crosses. OEM kept first. <b>Traps:</b> 17220-55A-Z01 is the non-US-market Fit element and 17220-51B-H00 is the HR-V\'s filter — shared-platform listings blur them, and neither fits this car.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Cabin Air Filter — 2015–2020 Honda Fit',
+        oemBrand: 'Honda (OEM)', oemPart: '80292-TF0-G01',
+        rows: [
+          { brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+          { brand: 'Honda (OEM)', part: '80292-TF0-G01', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Honda+80292-TF0-G01+cabin+air+filter') },
+          { brand: 'Honda (OEM)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Honda+80291-TF3-E01+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49101+cabin+air+filter') },
+          { brand: 'EPAuto', part: 'CP182', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' }
+        ],
+        companion: 'Behind the glove box. Honda <b>80292-TF0-G01</b> — Honda has superseded it with <b>80291-TF3-E01</b>; either fits (maker data names the Fit 2009–2020 for this CF11182-family element). ECOGARD Amazon row first. <b>Trap:</b> 80292-SDA-407 / FRAM CF10134 is the older, larger Honda cabin size — it does NOT fit the Fit.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Spark Plugs — 2015–2020 Honda Fit (1.5L)',
+        oemBrand: 'Honda (OEM)', oemPart: '12290-5R0-003',
+        rows: [
+          { brand: 'NGK', part: '90137 (DILZKAR7C11S)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+90137+DILZKAR7C11S+spark+plug') },
+          { brand: 'DENSO', part: '3500 (DXE22HCR11S)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+3500+DXE22HCR11S+spark+plug') },
+          { brand: 'Honda (OEM)', part: '12290-5R0-003', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Honda+12290-5R0-003+spark+plug') },
+          { brand: 'NGK', part: '90137 (DILZKAR7C11S)', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: 'Set of 4, iridium, gap 1.1 mm (0.044 in). The Fit owner\'s manual specifies <b>NGK DILZKAR7C11S</b> or <b>DENSO DXE22HCR11S</b> for this direct-injected 1.5L — Honda boxes them as 12290-5R0-003 (NGK) / 12290-5R0-004 (DENSO), and DENSO\'s own cross-reference confirms the pairing. <b>Traps:</b> the HR-V/Civic 1.8L plug (12290-R1A-A01 / NGK 95710), the Civic 1.5T plug (12290-59B-003) and the 2009–2013 Fit plug family do NOT fit this car, however often listings push them.'
+      },
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Passat', engine: '1.8L Turbo', y0: 2016, y1: 2017,
+        title: 'Oil Filter — 2016–2017 Volkswagen Passat (1.8T)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter') },
+          { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter') },
+          { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11784+oil+filter') }
+        ],
+        companion: 'Cartridge element — VW <b>06K-115-562</b> on every Passat chart (the 2016 chart\'s \'06K115408\' line is the housing-cap number block; the 2017 chart prints 562 for the identical engines). MANN HU 6013 z Amazon first, as on every 06K-115-562 entry. Oil: VW 502 00, 5W-40/5W-30, 5.5 L (5.7 qt). <b>Trap:</b> there is NO build-date split on this car — 06L-115-562-B is the Tiguan/DKFA number and does NOT belong here.'
+      },
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Passat', engine: '2.0L Turbo', y0: 2018, y1: 2021,
+        title: 'Oil Filter — 2018–2021 Volkswagen Passat (2.0T)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter') },
+          { brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter') },
+          { brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11784+oil+filter') }
+        ],
+        companion: 'Cartridge element — VW <b>06K-115-562</b>; the filter never changed on this car, only the oil spec did (2018: VW 502 00 5W-40/5W-30; 2019–2021: VW 508 00 0W-20). Capacity 5.7 L (6.0 qt). MANN HU 6013 z Amazon first. <b>Trap:</b> 06L-115-562-B — the post-split Tiguan number that aggregator sites claim for the Passat — appears on NO Passat chart; do not use it.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Volkswagen', model: 'Passat', engine: '1.8L Turbo', y0: 2016, y1: 2017,
+        title: 'Engine Air Filter — 2016–2017 Volkswagen Passat (1.8T)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5C0-129-620',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 35 154', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=MANN+C+35+154+air+filter') },
+          { brand: 'Volkswagen (OEM)', part: '5C0-129-620', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=VW+5C0-129-620+air+filter') },
+          { brand: 'FRAM', part: 'CA9711', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA9711+air+filter') },
+          { brand: 'WIX', part: '49020', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49020+air+filter') }
+        ],
+        companion: 'Panel filter — VW <b>5C0-129-620</b> (no suffix) from the Passat charts, with MANN C 35 154, FRAM CA9711 and WIX 49020 as the maker crosses for this exact number. <b>Traps:</b> the -B suffix element belongs to the 2.0T car, and the MQB numbers 5Q0-129-620-B / 5QM-129-620 (Tiguan/GTI/Jetta) do NOT fit this car.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Volkswagen', model: 'Passat', engine: '2.0L Turbo', y0: 2018, y1: 2021,
+        title: 'Engine Air Filter — 2018–2021 Volkswagen Passat (2.0T)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5C0-129-620-B',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 35 154/1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00252GGM2?tag=redemptionm06-20' },
+          { brand: 'Volkswagen (OEM)', part: '5C0-129-620-B', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=VW+5C0-129-620-B+air+filter') },
+          { brand: 'FRAM', part: 'CA10057', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10057+air+filter') },
+          { brand: 'WIX', part: '49020', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49020+air+filter') }
+        ],
+        companion: 'Panel filter — VW <b>5C0-129-620-B</b> from the Passat charts; MANN C 35 154/1 (the with-prefilter version of the same footprint) Amazon first, FRAM CA10057 cross. WIX sells one US number (49020) across both Passat air variants. <b>Traps:</b> the no-suffix element is the 1.8T car\'s, 1K0-129-620-B is the VR6 element, and the MQB 5Q0/5QM numbers do NOT fit.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Passat', y0: 2016, y1: 2021,
+        title: 'Cabin Air Filter — 2016–2021 Volkswagen Passat',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '1K0-819-644-B',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '1K0-819-644-B', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=VW+1K0-819-644-B+cabin+air+filter') },
+          { brand: 'MANN-FILTER', part: 'CUK 2939', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'CU 2939', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=MANN+CU+2939+cabin+air+filter') },
+          { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24489+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF10373', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10373+cabin+air+filter') }
+        ],
+        qualifier: {
+          question: 'Which cabin filter grade does your Passat take?',
+          helpText: 'All three are the SAME size and fit the same housing under the glove box (passenger footwell) — they differ only in filter media. The VW charts list them by equipment: <b>1K0-819-644-B</b> dust &amp; pollen (standard), <b>1K1-819-669</b> odor &amp; allergen, <b>1K1-819-653-B</b> odor &amp; harmful substance (charcoal). The 2016–2017 charts print the grades by PR code (KH6 = 644-B, 9AK = 653-B) and do not print the 669 line, which first appears on the 2018 chart. When in doubt, the standard dust &amp; pollen filter is the safe pick.',
+          options: [
+            { label: 'Dust & pollen (standard)', useEntry: true },
+            { label: 'Odor & allergen', oemBrand: 'Volkswagen (OEM)', oemPart: '1K1-819-669',
+              rows: [
+                { brand: 'Volkswagen (OEM)', part: '1K1-819-669', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=VW+1K1-819-669+cabin+air+filter') },
+                { brand: 'MANN-FILTER', part: 'CUK 2939', price: 'See today\'s price', where: 'Amazon',
+                  url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
+                { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24489+cabin+air+filter') }
+              ],
+              note: 'The odor &amp; allergen grade — MANN CUK 2939 (activated carbon) and WIX 24489 cross this number in maker data.' },
+            { label: 'Odor & harmful substance (charcoal)', oemBrand: 'Volkswagen (OEM)', oemPart: '1K1-819-653-B',
+              rows: [
+                { brand: 'Volkswagen (OEM)', part: '1K1-819-653-B', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=VW+1K1-819-653-B+cabin+air+filter') },
+                { brand: 'MANN-FILTER', part: 'CUK 2939', price: 'See today\'s price', where: 'Amazon',
+                  url: 'https://www.amazon.com/dp/B001DRNNKI?tag=redemptionm06-20' },
+                { brand: 'FRAM', part: 'CF10373', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10373+cabin+air+filter') },
+                { brand: 'WIX', part: '24489', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24489+cabin+air+filter') }
+              ],
+              note: 'The charcoal grade (the 2018 chart\'s JZW 819 653 B \'ECO\' line is a VW-economy variant of this same element, not a different filter).' }
+          ]
+        },
+        companion: 'Under the glove box (passenger footwell panel) — this NMS Passat kept the earlier-generation HVAC box, so its cabin family is the <b>1K</b> family, NOT the MQB 5Q0 family: 5Q0-819-644-A / 5Q0-819-669 and MANN CU/CUK 26 009 do NOT fit. Note the reverse of the GTI warning: MANN <b>CUK 2939</b> is CORRECT here. Interval 40,000 mi / 2 years.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Volkswagen', model: 'Passat', y0: 2016, y1: 2021,
+        title: 'Spark Plugs — 2016–2021 Volkswagen Passat (1.8T / 2.0T)',
+        oemBrand: 'NGK (plug maker)', oemPart: 'SILFER8C7ES (94712)',
+        rows: [
+          { brand: 'NGK', part: '94712 (SILFER8C7ES)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+94712+SILFER8C7ES+spark+plug') },
+          { brand: 'Volkswagen (OEM)', part: '06K-905-601-G', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=VW+06K-905-601-G+spark+plug') }
+        ],
+        companion: 'Set of 4, 40,000-mile / 4-year interval (VW\'s US schedules put the Passat in the 40k plug group — NOT the GTI\'s 80k). NGK\'s US fitment data names the Passat by year AND engine code (2016–17 CPKA/CPRA, 2018–19 DDSA, 2020 DDSB, 2021 DTDA) for <b>SILFER8C7ES</b> (stock 94712, formerly 91006), and NGK\'s OE data pairs it with VW 06K-905-601-G/M — confirm the boxed number by VIN. <b>Conflict on record:</b> the PLFER7A8EG family is documented for European-code GTIs and is claimed for this car by generic resellers, but no source names a US Passat engine code for it, so it is NOT published here. No gap is printed — no VW source for this car states one.'
       }
 
     ];
