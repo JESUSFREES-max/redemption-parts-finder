@@ -451,6 +451,7 @@
     // Batch 71 (Lexus ES 350 2019-25 x4 under picker model 'ES' — oil cartridge 04152-YZZA1 Amazon first with YZZN1 spin-on trap, air 17801-F0050 with ECOGARD XA11539 Amazon first and RX 350 0P051 trap, cabin CF12157 family headline 87139-0E040 with production 87139-58010 caveat printed, plugs 90919-01263/DENSO FK20HBR8 3491 Amazon first from the ES manual with NGK row HELD; Acura ILX 2016-22 2.4L x3 — oil PLM-A02, cabin 80292-SDA-407/EPAuto Amazon first, plugs 12290-5A2-A01/NGK 91578 + DENSO 3492 from ILX manuals, engine air HELD entirely (no primary OEM number; K&N 33-5035 fitment only, traps warned in research); Acura TLX 2015-20 2.4L x4 verified BY NAME independently — oil PLM-A02, air 17220-5A2-A00/FRAM CA11476 with ILX + V6 traps, cabin SDA-407 family, plugs 12290-5A2-A01) merged 2026-11-29.
     // Batch 72 (Ford Focus 2012-18 2.0L x4 engine-scoped '2.0L' from Ford owner-manual Motorcraft tables — oil FL-910-S Amazon first, air FA-1908 cylindrical with CA11114/49017 crosses, cabin FP-70 with CF11920/24419 US crosses and CF11661 EU trap, plugs SP-535 scoped 2015-18 ONLY with NGK 6509 Amazon first and ST SP-537 / 1.0L SP-538A traps; ENGINE_LINEUPS adds Focus 1.0L EcoBoost + 2.0L EcoBoost so picking them lands on the honest panel; Lexus IS x4 — plugs SPLIT 2014-17 90919-01249/DENSO FK20HBR11 3473 + NGK 1501 vs 2018-20 IS 350 90919-01263/DENSO FK20HBR8 3491 Amazon first, both from the Lexus FMPC chart with the 01247 2GR-FE trap; air 2014-17 17801-31170 with 49240/CA10996/143-3652 crosses and 0P051 trap; cabin 2014-20 87139-30100 with CF9882/CUK 2345 and 30040 previous-gen trap; IS OIL HELD entirely — RWD YZZA3 vs AWD YZZA5 long-cartridge split plus 2018+ YZZA1 conflict, needs FMPC oil chart/VIN check and a drivetrain qualifier; IS 2018-20 air HELD; Mazda CX-90 3.3 whole set HELD) merged 2026-11-29.
     // Batch 73 (Toyota Avalon 2013-18 3.5L x4 from Toyota FMPC GSX40 lines, no splits — oil cartridge 04152-YZZA1 Amazon first, air 17801-0P051/YZZ11 with CA10755/49430 crosses and Hybrid 0V020 trap, cabin 87139-50100 headline with YZZ20/YZZ10 service numbers, EPAuto CP285 Amazon first and WIX 24511 naming 50100 in its own interchange, plugs 90919-01247/DENSO FK20HR11 3426 Amazon first + NGK 6176 with 01249 look-alike trap; Lexus GS 350 x4 — plugs SPLIT 2013-15 90919-01249/DENSO 3473 + NGK 1501 vs 2016-20 90919-01263/DENSO 3491 Amazon first per Lexus FMPC at the FSE-to-FKS change, air 2013-20 17801-31170 shared with IS entry, cabin 2013-20 87139-30100 with WIX WP10099 + MANN CUK 2345 and the 2006-11 GS 50100/CF10285 trap; GS cabin FRAM row HELD on a CF9882-vs-CF10074 cross conflict between the two research passes; GS + IS OIL HELD — long/short cartridge RWD/AWD split, one FMPC Oil Filters chart check un-holds both) merged 2026-11-29.
+    // Batch 74 (Dodge Grand Caravan 2011-20 3.6L x5 — oil SPLIT at 2014 per FCA TSB 09-003-13 naming the RT van: 68079744AD/MO-744 + WIX 57526 + FRAM CH10955 early vs 68191349AC Amazon first + WIX WL10010 (WIX bulletin names the 2014 Grand Caravan) + FRAM CH11665 late, air 04861737AA OEM first + 49737/CA11050, cabin 68127809AA with FRAM CF10743 Amazon first + not-equipped caution + 05058693AA Journey trap, plugs SP149125AE with NGK 9723 Amazon first + Champion 9407 and the SP225755AB PUG trap; Nissan Maxima 2016-23 3.5L x4 — oil BUILD-DATE QUALIFIER per Nissan bulletin NPSB/24-808: 15208-65F0E Amazon first + 51365XP/PH6607 default vs built Oct 2020-Jul 2022 variant 15208-65F1B + VA A5208-65F1PNW eBay-only with the 250-vs-98 kPa warning and 65F1E Rogue trap, air CA4309 Amazon first + WIX 46116 with V0100-family suffix held (Murano precedent), cabin 27277-3JC1A with EPAuto CP776 Amazon first, plugs DENSO FXE22HR11/3442 eBay-only from the 2017+2023 Maxima manuals with Nissan box number + NGK row HELD) merged 2026-11-29.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -11605,6 +11606,168 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=MANN+CUK+2345+cabin+air+filter') }
         ],
         companion: 'Behind the glove box. Lexus <b>87139-30100</b> (service 87139-YZZ38) is assigned to all GS 350 body codes in maker catalog data, with WIX WP10099 and MANN CUK 2345 as the verified crosses. OEM kept first. <b>Trap:</b> 87139-50100 / FRAM CF10285 is the 2006–2011 GS filter that most generic listings push — it does NOT fit this generation.'
+      },
+      {
+        partId: 'oil-filter', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2013,
+        title: 'Oil Filter — 2011–2013 Dodge Grand Caravan (3.6L V6)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68079744AD',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68079744AD', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00B0ZZ3Q0?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57526', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+57526+oil+filter') },
+          { brand: 'FRAM', part: 'CH10955', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10955+oil+filter') }
+        ],
+        companion: 'Top-mount cartridge element. FCA TSB 09-003-13 names the Grand Caravan (RT) in its models list and charts <b>68079744AC</b> (current suffix <b>68079744AD</b>, MO-744) for 2011–2013, with WIX 57526 and FRAM CH10955 as the maker crosses. <b>Warning:</b> the 2014+ cartridge (68191349AC) is a DIFFERENT design — FCA says the two are not interchangeable and the wrong one can cause permanent engine damage. Oil: 5W-30 for 2011–2012.'
+      },
+      {
+        partId: 'oil-filter', make: 'Dodge', model: 'Grand Caravan', y0: 2014, y1: 2020,
+        title: 'Oil Filter — 2014–2020 Dodge Grand Caravan (3.6L V6)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68191349AC',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10010+oil+filter') },
+          { brand: 'FRAM', part: 'CH11665', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11665+oil+filter') }
+        ],
+        companion: 'Top-mount cartridge element. FCA TSB 09-003-13 charts <b>68191349AA</b> (current suffix <b>68191349AC</b>, MO-349) for 2014 and later Grand Caravans, and WIX\'s own WL10010 bulletin names the 2014 Grand Caravan 3.6L by name; FRAM CH11665 is the verified cross. <b>Warning:</b> the 2011–2013 cartridge (68079744AD) is a DIFFERENT design — not interchangeable, and FCA warns the wrong filter can cause permanent engine damage. Oil: 5W-20 MS-6395, 6 qt with filter.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+        title: 'Engine Air Filter — 2011–2020 Dodge Grand Caravan (3.6L V6)',
+        oemBrand: 'Mopar (OEM)', oemPart: '04861737AA',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '04861737AA', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Mopar+04861737AA+air+filter') },
+          { brand: 'WIX', part: '49737', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49737+air+filter') },
+          { brand: 'FRAM', part: 'CA11050', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11050+air+filter') }
+        ],
+        companion: 'Panel filter — Mopar <b>04861737AA</b>, verified for the Grand Caravan 2011–2020 in maker application data (Prime Guard PAF6165 cross), with WIX 49737 and FRAM CA11050 as the verified crosses for this exact element. OEM kept first — no verified Amazon listing separates the aftermarket rows. One filter serves the whole 2011–2020 run with no split.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+        title: 'Cabin Air Filter — 2011–2020 Dodge Grand Caravan',
+        oemBrand: 'Mopar (OEM)', oemPart: '68127809AA',
+        rows: [
+          { brand: 'FRAM', part: 'CF10743', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00A0GIJHA?tag=redemptionm06-20' },
+          { brand: 'Mopar (OEM)', part: '68127809AA', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Mopar+68127809AA+cabin+air+filter') },
+          { brand: 'WIX', part: '24479', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24479+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. The current Mopar number is <b>68127809AA</b> (superseding 68042866AA/AB), verified for the Grand Caravan by name; FRAM CF10743 leads as the cheaper, faster verified option and WIX 24479 crosses the same element. <b>Check first:</b> some Grand Caravans were built WITHOUT a cabin filter — look behind the glove box before you buy. <b>Trap:</b> 05058693AA is the Journey/Compass cabin filter, NOT this van\'s.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+        title: 'Spark Plugs — 2011–2020 Dodge Grand Caravan (3.6L V6)',
+        oemBrand: 'Mopar (OEM)', oemPart: 'SP149125AE',
+        rows: [
+          { brand: 'NGK', part: '9723 (SILZKR7B11)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00JH5GLTS?tag=redemptionm06-20' },
+          { brand: 'Champion', part: '9407 (RER8ZWYCB4)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Champion+9407+RER8ZWYCB4+spark+plug') },
+          { brand: 'Mopar (OEM)', part: 'SP149125AE', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Mopar+SP149125AE+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 0.043 in. (1.1 mm), 100,000-mile interval. The Grand Caravan owner\'s manual specifies the plug by its Champion type <b>RER8ZWYCB4</b> — that is the plug inside Mopar <b>SP149125AE</b> — and Champion/NGK application data covers the van for all of 2011–2020. <b>Trap:</b> SP225755AB / NGK 7751 is the 2016+ truck/SUV (PUG engine) plug — this van kept the earlier engine and plug for its whole run; do NOT use it here.'
+      },
+      {
+        partId: 'oil-filter', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Oil Filter — 2016–2023 Nissan Maxima (3.5L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '51365XP', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00C5TCEMG?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'PH6607', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH6607+oil+filter') },
+          { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F0E+oil+filter') }
+        ],
+        qualifier: {
+          question: 'When was your Maxima built?',
+          helpText: 'The build month and year are on the driver\'s door-jamb label. Nissan bulletin <b>NPSB/24-808</b> puts Maxima (A36) cars <b>built Oct 2020 – Jul 2022</b> on a different oil filter — <b>15208-65F1B</b>, whose relief valve opens at 250 kPa — and says the usual 15208-65F0E (98 kPa) is <b>not a valid replacement</b> on those cars and may cause premature engine wear. The window covers most 2021–2022 cars, but the build date governs, not the model year.',
+          options: [
+            { label: 'Built before Oct 2020, or Aug 2022 or later', useEntry: true },
+            { label: 'Built Oct 2020 – Jul 2022', oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1B',
+              rows: [
+                { brand: 'Nissan (OEM)', part: '15208-65F1B', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1B+oil+filter') },
+                { brand: 'Nissan Value Advantage', part: 'A5208-65F1PNW', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+A5208-65F1PNW+oil+filter') }
+              ],
+              note: 'Cars built Oct 2020 – Jul 2022 take <b>15208-65F1B</b> (Value Advantage A5208-65F1PNW is Nissan\'s approved equivalent) — its bypass relief valve opens at <b>250 kPa</b>. The common 65F0E-spec crosses (FRAM PH6607, WIX 51365XP) are built to the 98 kPa spec and are <b>not</b> published for this variant until the makers confirm a cross for this number — the same hold as the Rogue 65F1E entry. <b>Trap:</b> 15208-65F1E is the Rogue\'s number, not this car\'s.' }
+          ]
+        },
+        companion: 'Spin-on filter — Nissan <b>15208-65F0E</b> for Maximas built outside the Oct 2020 – Jul 2022 window (maker data names the Maxima for the PH6607 / WIX 51365XP crosses). <b>Build date matters:</b> cars built Oct 2020 – Jul 2022 take 15208-65F1B instead — answer the build-date question above. <b>Warnings:</b> FRAM PH7317 / WIX 57356 does NOT fit this car, and 15208-9E01A is the Titan/Armada V8 filter.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Engine Air Filter — 2016–2023 Nissan Maxima (3.5L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: '16546-V0100 family (confirm current suffix by VIN)',
+        rows: [
+          { brand: 'FRAM', part: 'CA4309', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0009H51MG?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '46116', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+46116+air+filter') },
+          { brand: 'FRAM', part: 'CA4309', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA4309+air+filter') }
+        ],
+        companion: 'Panel filter — FRAM\'s fitment data names the Maxima for every year 2016–2023 for <b>CA4309</b>, and WIX <b>46116</b> crosses the same element; both maker rows are verified for this car. FRAM Amazon row first. The makers cross these rows to Nissan\'s 16546-V0100 family, but the current Nissan suffix could not be confirmed from a Nissan catalog — confirm it by VIN before ordering the OEM box rather than guessing. <b>Warnings:</b> 16546-4BA1A is the Rogue element and 16500-4RA0A is this car\'s air-cleaner housing, not the filter.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Cabin Air Filter — 2016–2023 Nissan Maxima',
+        oemBrand: 'Nissan (OEM)', oemPart: '27277-3JC1A',
+        rows: [
+          { brand: 'EPAuto', part: 'CP776', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07MBR7G7R?tag=redemptionm06-20' },
+          { brand: 'Nissan (OEM)', part: '27277-3JC1A', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+27277-3JC1A+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF11776', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11776+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — Nissan <b>27277-3JC1A</b> (suffixes -3JC1B/-3JC1C/-3JC2A/-9NM0A are the same filter); the EPAuto CP776 listing names the Maxima 2016–2023 against this exact OEM number, and FRAM <b>CF11776</b> / WIX WP10009 cross it in maker data. EPAuto Amazon row first. <b>Trap:</b> 27277-4M400 / FRAM CF10140 is the 2004–2008 Maxima filter.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Spark Plugs — 2016–2023 Nissan Maxima (3.5L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'FXE22HR-11 (DENSO type — Nissan box number held)',
+        rows: [
+          { brand: 'DENSO', part: '3442 (FXE22HR11)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+3442+FXE22HR11+spark+plug') },
+          { brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 0.043 in. (1.1 mm), 105,000-mile interval. The Maxima owner\'s manual (2017 and 2023 read directly) specifies plug type <b>FXE22HR11</b> for the VQ35DE across the whole run, and DENSO\'s catalog pairs it with stock <b>3442</b>; the Nissan boxed number is held rather than guessed, and no NGK row is published until an NGK finder read verifies one for this car. <b>Traps:</b> FXE24HR11 is a different heat range, and 22401-1LA1C / DILKAR7B11 is the Armada/Titan V8 plug — neither fits this car.'
       }
 
     ];
