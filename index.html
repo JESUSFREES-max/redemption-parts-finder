@@ -291,7 +291,7 @@
       'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger'],
-      'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax'],
+      'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer'],
       'GMC': ['Sierra 1500', 'Acadia', 'Yukon', 'Canyon', 'Terrain'],
       'Buick': ['Encore', 'Envision'],
       'Ram': ['1500', '2500', 'ProMaster'],
@@ -460,6 +460,7 @@
     // Batch 79 (Chevrolet Trax x7 + Buick Encore x4, every number verified BY NAME from genuine GM manuals + bulletin 17-NA-184 — Trax: LUV oil QUALIFIER Hengst PF2257G vs UFI PF2263G + LE2 spin-on PF64 with PH10060 bypass trap, air 95021102 OEM-only with FRAM/MANN held secondary, cabin CF181 + WIX WP9356, plugs LUV 41-121 + NGK 91039 vs LE2 SPLIT 41-153 2019 / 41-156 2021-22 with 2020 held; Encore: LUV oil qualifier with WIX UFI + FRAM held, air A3184C + WIX WA10255 with Sonic-air trap, cabin CF181 + WIX 24590 with GX CF185 trap, plugs 41-121 + NGK 91039; Encore LE2 picker option routes to the honest panel; Encore GX out of scope) merged 2026-11-30.
     // Batch 80 (Buick Encore LE2 x5 + GMC Terrain x7, every number verified BY NAME from genuine GM manuals — Encore LE2: oil SPLIT UPF64R 2016-17 vs PF64 2018-19 with PH10060 bypass trap, plugs THREE-WAY SPLIT 41-123 2016 / 41-153 2017-18 / 41-157 2019 with NGK 91970 cross on 2016-18 only and the 12mm-vs-14mm LUV trap; Terrain NEW MODEL: oil PF64 2018-24 Amazon first, air SPLIT A3226C 2018-20 vs A3240C 2021-24, cabin CF185, plugs 1.5L SPLIT 41-153 2018-19 vs 41-156 2020-24 with NGK 91970 first + 2.0L 41-125 2018-20 with DENSO ITV16 cross and wider gap; diesel LH7 held entirely; WIX air + NGK 41-153/2.0L crosses held) merged 2026-11-30.
     // Batch 81 (Buick Envision x10 NEW MODEL, every number verified BY NAME from genuine GM Envision manuals by year — Gen 1 2016-2020: oil PF64 Amazon first with the GM-number change landing 2020 a year later than the siblings, air SPLIT A3201C 2016-17 vs A3197C 2018-20 over an unchanged GM 22971580 with Equinox/Terrain air trap, cabin CF185 Amazon first, plugs 2.0L 41-125 with DENSO ITV16 + NGK 94489 crosses vs 2.5L 41-115 2017-20 ONLY with NGK 96329 first and the no-2016-2.5L trap; Gen 2 2021-2023: EVERYTHING changes — oil PF66 with PF64 thread trap in bold, air A3233C OEM-only, cabin CF206 with the CF185 trap, plugs 41-103-IP OEM-only with NGK held; 2024 HELD entirely because the genuine manual table was unreadable in extraction; recycled-manual trap documented in research) merged 2026-11-30.
+    // Batch 82 (Chevrolet Blazer x9 NEW MODEL, every number verified BY NAME from genuine GM Blazer manuals by year — oil THREE-WAY engine split: 2.5L PF64 2019-21 Amazon first, 2.0L PF66 2020-24 with PF64 thread trap, 3.6L PF63E 2019 ONLY vs UPF63R 2020-25 with the 2025 scope resting on GM TSB 19-NA-020 alone and its NOT-PF63 warning; air A3212C Amazon first with FRAM CA12166 carried on the Acadia precedent (Traverse held it — divergence flagged in the batch file, not hidden); cabin CF185 Amazon first; plugs engine-separated with NO year splits: 2.5L 41-115 NGK 96329 first, 2.0L 41-103-IP OEM-only, 3.6L 41-130 OEM-only with the Traverse 41-109 trap; ALL other 2025 parts HELD because GM dropped the parts table from the 2025 manual; S-10 Blazer manual trap rejected in research) merged 2026-11-30.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -13097,6 +13098,140 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-103-IP+spark+plug') }
         ],
         companion: 'Set of 4, gap 0.026–0.030 in, preset — do not re-gap. ACDelco <b>41-103-IP</b> (GM 55504354) from the genuine second-generation Envision manuals for the 2.0L Turbo LSY. OEM row only — no NGK or DENSO number was verified for this car by name. <b>Trap:</b> neither first-generation plug (41-125 / 41-115) carries over to this engine.'
+      },
+      {
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Blazer', engine: '2.5L', y0: 2019, y1: 2021,
+        title: 'Oil Filter — 2019–2021 Chevrolet Blazer (2.5L)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF64 (GM 12696048)',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
+          { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter') },
+          { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter') },
+          { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter') }
+        ],
+        companion: 'Spin-on filter — ACDelco <b>PF64</b> (GM 12696048 in all three years, including 2019) from the genuine Blazer manuals for the 2.5L, which was dropped after 2021. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at a much lower pressure — never substitute; the 2.0L Turbo takes PF66 and the 3.6L takes PF63E/UPF63R — three different filters on one model.'
+      },
+      {
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Chevrolet Blazer (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter') },
+          { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter') },
+          { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter') }
+        ],
+        companion: 'Spin-on filter — ACDelco <b>PF66</b> from the genuine Blazer manuals for the 2.0L Turbo LSY (GM 55495105, progressing to 12727115 for 2024 — the ACDelco number stays PF66). There is no 2.0L in the 2019 Blazer. <b>Warning:</b> PF64 does NOT fit — the cans look the same but PF64 is M22 thread and PF66 is 1-16 thread.'
+      },
+      {
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2019, y1: 2019,
+        title: 'Oil Filter — 2019 Chevrolet Blazer (3.6L V6)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF63E (GM 19330000)',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "PF63", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20" },
+          { brand: "ACDelco (OEM)", part: "PF63E", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF63E+oil+filter') },
+          { brand: "WIX", part: "WL10255", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10255+oil+filter') },
+          { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10575+oil+filter') }
+        ],
+        companion: 'Spin-on filter — the genuine 2019 Blazer manual specifies ACDelco <b>PF63E</b> (GM 19330000) for the 3.6L LGX, 2019 ONLY. From 2020 the spec changes to UPF63R, and GM bulletin 19-NA-020 says the LGX filter must be replaced with the same spec — do not substitute a plain PF63 as the going-forward spec filter.'
+      },
+      {
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2020, y1: 2025,
+        title: 'Oil Filter — 2020–2025 Chevrolet Blazer (3.6L V6)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'UPF63R (GM 12693541)',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "UPF63R", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF63R+oil+filter') }
+        ],
+        companion: 'Spin-on filter — ACDelco <b>UPF63R</b> (GM 12693541) from the genuine Blazer manuals for the 3.6L LGX from 2020. The 2025 scope rests on GM bulletin 19-NA-020, which names the Blazer 2019–2025 with the 3.6L for this filter (the 2025 manual dropped its parts table, so no other 2025 part is published yet). OEM row only — no WIX or FRAM cross was verified for UPF63R. <b>Warning per the bulletin:</b> replace with UPF63R, NOT a plain PF63.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Chevrolet', model: 'Blazer', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 Chevrolet Blazer',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'A3212C (GM 23321606)',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "A3212C", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20" },
+          { brand: "FRAM", part: "CA12166", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12166+air+filter') },
+          { brand: "ACDelco (OEM)", part: "A3212C", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+air+filter') }
+        ],
+        companion: 'Panel filter — ACDelco <b>A3212C</b> (GM 23321606), identical in every genuine Blazer manual read, all engines and all years 2019–2024. FRAM CA12166 is carried following the GMC Acadia precedent for this same GM number.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Blazer', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 Chevrolet Blazer',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'CF185 (GM 13508023)',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "CF185", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
+          { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11966+cabin+air+filter') },
+          { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. ACDelco <b>CF185</b> (GM 13508023) in every genuine Blazer manual read, 2019–2024, all engines; FRAM CF11966 and WIX 24211 are the maker crosses for this GM number. <b>Trap:</b> CF184 is not the Blazer filter.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Blazer', engine: '2.5L', y0: 2019, y1: 2021,
+        title: 'Spark Plugs — 2019–2021 Chevrolet Blazer (2.5L)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-115 (GM 12627160)',
+        rows: [
+          { brand: "NGK", part: "96329 (ILTR5L11)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+96329+ILTR5L11+spark+plug') },
+          { brand: "ACDelco (OEM)", part: "41-115", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-115+spark+plug') }
+        ],
+        companion: 'Set of 4, gap 0.037–0.043 in, preset — do not re-gap. ACDelco <b>41-115</b> (GM 12627160) from the genuine Blazer manuals for the 2.5L, which exists only 2019–2021. The NGK cross document lists 96329 / ILTR5L11 for 41-115. <b>Trap:</b> the 2.0L and 3.6L plugs do not interchange with this one.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Chevrolet Blazer (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-103-IP (GM 55504354)',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "41-103-IP", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-103-IP+spark+plug') }
+        ],
+        companion: 'Set of 4, gap 0.026–0.030 in, preset — do not re-gap. ACDelco <b>41-103-IP</b> (GM 55504354) from the genuine Blazer manuals for the 2.0L Turbo LSY. OEM row only — no NGK or DENSO number was verified for this car by name. <b>Trap:</b> there is no 2.0L in the 2019 Blazer.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 Chevrolet Blazer (3.6L V6)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-130 (GM 12646780)',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "41-130", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug') }
+        ],
+        companion: 'Set of 6, gap 0.031–0.035 in, preset — do not re-gap. ACDelco <b>41-130</b> (GM 12646780) from the genuine Blazer manuals for the 3.6L LGX, unchanged across all years. OEM row only — no NGK or DENSO equivalent was verified in maker catalogs. <b>Trap:</b> the Traverse 3.6L takes 41-109 — a different plug that does NOT fit this engine, even though the Traverse is the platform sibling.'
       }
 
     ];
