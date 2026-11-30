@@ -291,7 +291,7 @@
       'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger'],
-      'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer'],
+      'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer'],
       'GMC': ['Sierra 1500', 'Acadia', 'Yukon', 'Canyon', 'Terrain'],
       'Buick': ['Encore', 'Envision'],
       'Ram': ['1500', '2500', 'ProMaster'],
@@ -461,6 +461,7 @@
     // Batch 80 (Buick Encore LE2 x5 + GMC Terrain x7, every number verified BY NAME from genuine GM manuals — Encore LE2: oil SPLIT UPF64R 2016-17 vs PF64 2018-19 with PH10060 bypass trap, plugs THREE-WAY SPLIT 41-123 2016 / 41-153 2017-18 / 41-157 2019 with NGK 91970 cross on 2016-18 only and the 12mm-vs-14mm LUV trap; Terrain NEW MODEL: oil PF64 2018-24 Amazon first, air SPLIT A3226C 2018-20 vs A3240C 2021-24, cabin CF185, plugs 1.5L SPLIT 41-153 2018-19 vs 41-156 2020-24 with NGK 91970 first + 2.0L 41-125 2018-20 with DENSO ITV16 cross and wider gap; diesel LH7 held entirely; WIX air + NGK 41-153/2.0L crosses held) merged 2026-11-30.
     // Batch 81 (Buick Envision x10 NEW MODEL, every number verified BY NAME from genuine GM Envision manuals by year — Gen 1 2016-2020: oil PF64 Amazon first with the GM-number change landing 2020 a year later than the siblings, air SPLIT A3201C 2016-17 vs A3197C 2018-20 over an unchanged GM 22971580 with Equinox/Terrain air trap, cabin CF185 Amazon first, plugs 2.0L 41-125 with DENSO ITV16 + NGK 94489 crosses vs 2.5L 41-115 2017-20 ONLY with NGK 96329 first and the no-2016-2.5L trap; Gen 2 2021-2023: EVERYTHING changes — oil PF66 with PF64 thread trap in bold, air A3233C OEM-only, cabin CF206 with the CF185 trap, plugs 41-103-IP OEM-only with NGK held; 2024 HELD entirely because the genuine manual table was unreadable in extraction; recycled-manual trap documented in research) merged 2026-11-30.
     // Batch 82 (Chevrolet Blazer x9 NEW MODEL, every number verified BY NAME from genuine GM Blazer manuals by year — oil THREE-WAY engine split: 2.5L PF64 2019-21 Amazon first, 2.0L PF66 2020-24 with PF64 thread trap, 3.6L PF63E 2019 ONLY vs UPF63R 2020-25 with the 2025 scope resting on GM TSB 19-NA-020 alone and its NOT-PF63 warning; air A3212C Amazon first with FRAM CA12166 carried on the Acadia precedent (Traverse held it — divergence flagged in the batch file, not hidden); cabin CF185 Amazon first; plugs engine-separated with NO year splits: 2.5L 41-115 NGK 96329 first, 2.0L 41-103-IP OEM-only, 3.6L 41-130 OEM-only with the Traverse 41-109 trap; ALL other 2025 parts HELD because GM dropped the parts table from the 2025 manual; S-10 Blazer manual trap rejected in research) merged 2026-11-30.
+    // Batch 83 (Chevrolet Trailblazer x6 NEW MODEL, 2023-2024 scopes only, every number verified BY NAME from genuine GM Trailblazer manuals — oil engine split with the thread trap inside one model: 1.2L PF64 Amazon first vs 1.3L PF66, both GM numbers progressing for 2024; air A3251C with ECOGARD XA11899 Amazon first (ASIN verified at build time: the Amazon listing itself pairs XA11899 with GM 42712666 and the Trailblazer); cabin CF185 Amazon first; plugs 1.2L 41-156 NGK 91970 first vs 1.3L 41-106-IP OEM-only with the plain-41-106/NGK 92085 trap; sets of 3 for the three-cylinder engines; 2021-2022 GM numbers HELD (manuals identified, tables not extracted — designations maker-corroborated only) and ALL 2025 HELD (no table obtained; 1.2L code changed LIH to LBP) — see batch83-research) merged 2026-11-30.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -13232,6 +13233,96 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug') }
         ],
         companion: 'Set of 6, gap 0.031–0.035 in, preset — do not re-gap. ACDelco <b>41-130</b> (GM 12646780) from the genuine Blazer manuals for the 3.6L LGX, unchanged across all years. OEM row only — no NGK or DENSO equivalent was verified in maker catalogs. <b>Trap:</b> the Traverse 3.6L takes 41-109 — a different plug that does NOT fit this engine, even though the Traverse is the platform sibling.'
+      },
+      {
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2023, y1: 2024,
+        title: 'Oil Filter — 2023–2024 Chevrolet Trailblazer (1.2L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF64',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
+          { brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter') },
+          { brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter') },
+          { brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter') }
+        ],
+        companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Trailblazer manuals for the 1.2L Turbo LIH (GM 12706595, progressing to 25206377 for 2024). <b>Warning:</b> the 1.3L engine takes PF66 — the cans are the same size but PF64 is M22 thread and PF66 is 1-16 thread, so the wrong one will not thread on. FRAM PH10060 also looks identical but bypasses at a much lower pressure — never substitute.'
+      },
+      {
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2023, y1: 2024,
+        title: 'Oil Filter — 2023–2024 Chevrolet Trailblazer (1.3L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF66',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "PF66", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF66+oil+filter') },
+          { brand: "WIX", part: "WL10351", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10351+oil+filter') },
+          { brand: "FRAM", part: "PH12447", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12447+oil+filter') }
+        ],
+        companion: 'Spin-on filter — ACDelco <b>PF66</b> from the genuine Trailblazer manuals for the 1.3L Turbo L3T (GM 55495105, progressing to 12727115 for 2024). <b>Warning:</b> the 1.2L engine takes PF64 — same-size can, different thread (PF66 is 1-16, PF64 is M22), so the wrong one will not thread on.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Engine Air Filter — 2023–2024 Chevrolet Trailblazer',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'A3251C (GM 42712666)',
+        rows: [
+          { brand: "ECOGARD", part: "XA11899", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B08RGF1H7D?tag=redemptionm06-20" },
+          { brand: "ACDelco (OEM)", part: "A3251C", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3251C+air+filter') }
+        ],
+        companion: 'Panel filter — ACDelco <b>A3251C</b> (GM 42712666) from the genuine Trailblazer manuals, both engines. The ECOGARD XA11899 listing names this exact GM number and the Trailblazer. <b>Trap:</b> the Blazer and Acadia A3212C does NOT fit this car.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Cabin Air Filter — 2023–2024 Chevrolet Trailblazer',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'CF185 (GM 13508023)',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "CF185", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
+          { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11966+cabin+air+filter') },
+          { brand: "WIX", part: "24211", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24211+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. ACDelco <b>CF185</b> (GM 13508023) from the genuine Trailblazer manuals, both engines; FRAM CF11966 and WIX 24211 are the maker crosses for this GM number. <b>Trap:</b> CF184 is not the Trailblazer filter.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2023, y1: 2024,
+        title: 'Spark Plugs — 2023–2024 Chevrolet Trailblazer (1.2L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541)',
+        rows: [
+          { brand: "NGK", part: "91970 (ILNAR8B7G)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+91970+ILNAR8B7G+spark+plug') },
+          { brand: "ACDelco (OEM)", part: "41-156", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-156+spark+plug') }
+        ],
+        companion: 'Set of 3 (three-cylinder engine), gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-156</b> (GM 12683541) from the genuine Trailblazer manuals for the 1.2L Turbo; NGK 91970 / ILNAR8B7G is the verified cross for this plug. <b>Trap:</b> the 1.3L plug (41-106-IP) does not interchange.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2023, y1: 2024,
+        title: 'Spark Plugs — 2023–2024 Chevrolet Trailblazer (1.3L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-106-IP (GM 12688094)',
+        rows: [
+          { brand: "ACDelco (OEM)", part: "41-106-IP", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-106-IP+spark+plug') }
+        ],
+        companion: 'Set of 3 (three-cylinder engine), gap 0.026–0.030 in, preset — do not re-gap. ACDelco <b>41-106-IP</b> (GM 12688094) from the genuine Trailblazer manuals for the 1.3L Turbo. OEM row only — no NGK number was verified for this car by name. <b>Traps:</b> plain 41-106 listings (and the NGK 92085 paired with them) do NOT fit this engine; the 1.2L plug does not interchange.'
       }
 
     ];
