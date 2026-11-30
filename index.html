@@ -290,8 +290,8 @@
     var MAKES_MODELS = {
       'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
-      'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Mustang', 'Edge', 'Ranger'],
-      'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala', 'Cruze'],
+      'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger'],
+      'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic'],
       'GMC': ['Sierra 1500', 'Acadia', 'Yukon', 'Canyon'],
       'Ram': ['1500', '2500', 'ProMaster'],
       'Dodge': ['Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Journey'],
@@ -455,6 +455,7 @@
     // Batch 75 (Honda Fit 2015-20 1.5L x4 — oil 15400-PLM-A02 OEM Amazon first, air 17220-5R0-008 OEM first with 55A-Z01 non-US + HR-V 51B-H00 traps and ECOGARD Amazon slot grey, cabin 80292-TF0-G01 with TF3-E01 supersession row + ECOGARD XC36080 Amazon first, plugs 12290-5R0-003/-004 = NGK DILZKAR7C11S 90137 / DENSO DXE22HCR11S 3500 from the Fit manuals with HR-V/Civic plug traps and genuine Amazon slot grey; VW Passat 2016-21 x6 — NMS not MQB: oil 06K-115-562 BOTH engines with NO split (06L-115-562-B aggregator trap warned) engine-scoped 1.8T 2016-17 / 2.0T 2018-21 with MANN HU 6013 z Amazon first, air SPLIT by engine 5C0-129-620 vs 5C0-129-620-B with MANN C 35 154 / C 35 154/1, cabin QUALIFIER 1K0-819-644-B vs 1K1-819-669 vs 1K1-819-653-B with CUK 2939 CORRECT here (reverse of the GTI warning) and the MQB 5Q0 family warned off, plugs NGK SILFER8C7ES/94712 from NGK US fitment by engine code with the PLFER conflict stated and no gap printed; 2022 Passat HELD at chart grade) merged 2026-11-29.
     // Batch 76 (Dodge Journey 2011-19 3.6L x5 — oil SPLIT at 2014 per FCA TSB 09-003-13 naming the (JC) Journey: 68079744AD Amazon first early vs 68191349AC Amazon first late, not interchangeable; air 68081249AC Stellantis bproauto + Premium Guard PA6151, other Pentastar air numbers trapped; cabin 05058693AA with CF10729/24313 and the CF10743 minivan trap; plugs SP149125AE = Champion RER8ZWYCB4 from Journey manuals + Champion Journey application, NGK 9723 Amazon first, SP225755AB trapped; NO 2020 3.6L exists. Chevrolet Cruze 2016-19 1.4L LE2 x7 from GM Cruze manuals read by year — oil SPLIT UPF64R/GM 12674698 2016-17 vs PF64/GM 12640445 2018-19 Amazon first, air A3202C/GM 13367308 2017-19 ONLY (2016 HELD on manual-vs-application conflict), cabin CF184/GM 13356914 2016 vs CF185 2017-19 (GM 13356916 in 2017, 13508023 in 2018-19) Amazon first, plugs SPLIT 41-153/GM 12673527 2016-18 vs 41-157/GM 12686362 2019 with NGK 91970; Cruze Limited traps throughout) merged 2026-11-29.
     // Batch 77 (VW Golf Mk7 non-GTI x7 — 1.8T 2015-18 engine-scoped from Golf-chart 1.8 sections: oil 06K-115-562 MANN Amazon first, air 5QM-129-620 no-suffix with WIX held on a 3-way conflict, plugs NGK SILFER8C7ES/94712 by US engine code with the GTI PLFER conflict printed and boxed 06K-905-601-G caveated; 1.4T 2019-21: oil SPIN-ON 04E-115-561-H MANN Amazon first with the 2020 chart's cartridge typo stated, air 5QM-129-620-B OEM-only, plugs NGK PZKER7B8EGS/93231 by DGXA engine code with the VW boxed number withheld; cabin 2015-21 QUALIFIER 644-A/669 mirroring the GTI entry with the Tiguan 653 option warned off; Ram 2500 2019-24 6.4L x4 — oil MO-339/04892339AA spin-on with MO-899 SRT-car + Cummins traps, air 68517554AA superseding 53034051AB genuinely shared with the Cummins with the 1500 air box trapped, cabin 68406048AA carbon + 68318365AA particle with CF11671/24579, plugs SP138239AC x16 with NGK 4469 + Champion 9055 by name and the 5.7L SP143877AB/92145 trap; all Ram rows eBay-only, no verified ASIN) merged 2026-11-29.
+    // Batch 78 (Ford Fiesta 2011-19 1.6L x5 from Ford owner-manual Motorcraft tables read by year — oil FL-910S Amazon first with WIX 51348 maker cross, air SPLIT FA-1904 2011-13 vs FA-1914 2014-19 both OEM-only with aftermarket held, cabin FP-69 with the 2011-13 FRAM-application source note and screen caution, plugs SP-525 scoped 2014-19 ONLY OEM-only with SP-532 ST + SP-550 F-150 traps and 2011-13 plugs held manual-silent; Chevrolet Sonic x7 from genuine GM manuals by year + bulletin 17-NA-184 — oil QUALIFIER by filter cap Hengst PF2257G Amazon first vs UFI PF2263G variant, air 96950990 all years with A3140C trap and WIX held, cabin SPLIT CF181 2012-15 vs CF184 2016-20 Amazon first, plugs 1.8L 2015 VIN-code QUALIFIER 41-120 LUW vs 41-122 LWE + 2016-18 41-122 + 1.4T 41-121 scoped 2015-20 with NGK 91039 cross and early-year plug assignments held) merged 2026-11-30.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -12410,6 +12411,198 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Champion+9055+REC12WMPB5+spark+plug') }
         ],
         companion: '16 plugs — two per cylinder — gap 0.044 in, 100,000-mile interval. Mopar <b>SP138239AC</b> is verified by name for the 2500 6.4L through 2022, with Ram dealer schedule pages carrying the same number for the unchanged 2025–26 HD 6.4L. NGK 4469 and Champion 9055 are verified for this truck by name (check the Champion gap against the 0.044 spec). <b>Trap:</b> SP143877AB / NGK 92145 is the 5.7L Ram 1500 plug — bundle listings blur the two engines, but it is a different plug. Copper plugs cannot meet the 100k interval.'
+      },
+      {
+        partId: 'oil-filter', make: 'Ford', model: 'Fiesta', engine: '1.6L', y0: 2011, y1: 2019,
+        title: 'Oil Filter — 2011–2019 Ford Fiesta (1.6L)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FL-910S',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FL-910S', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+51348+oil+filter') },
+          { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH3614+oil+filter') }
+        ],
+        companion: 'Spin-on filter — Motorcraft <b>FL-910S</b> (BE8Z-6731-AB) from Ford\'s own Fiesta owner-manual Motorcraft tables, read for 2011, 2014, 2016 and 2019 — the same filter for every year and every Fiesta engine. WIX 51348 is WIX\'s own catalog cross for FL-910S. <b>Traps:</b> FL-820S and FL-500S are other Fords\' filters and do not fit this car.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Ford', model: 'Fiesta', engine: '1.6L', y0: 2011, y1: 2013,
+        title: 'Engine Air Filter — 2011–2013 Ford Fiesta (1.6L)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FA-1904',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FA-1904', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1904+air+filter') }
+        ],
+        companion: 'Panel filter — Motorcraft <b>FA-1904</b> from the 2011 Fiesta owner-manual Motorcraft table (the 2011–2012 manuals read directly; the 2013 car uses the same air box). OEM row only: the aftermarket numbers circulating for this filter rest on cross-catalog data, not a maker catalog naming this car, so none is published yet. <b>Trap:</b> 2014 and later Fiestas take FA-1914 — a different element.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Ford', model: 'Fiesta', engine: '1.6L', y0: 2014, y1: 2019,
+        title: 'Engine Air Filter — 2014–2019 Ford Fiesta (1.6L)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FA-1914',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FA-1914', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1914+air+filter') }
+        ],
+        companion: 'Panel filter — Motorcraft <b>FA-1914</b> from the Fiesta owner-manual Motorcraft tables for 2014, 2016 and 2019. OEM row only: no aftermarket equivalent was verified in a maker catalog for this car in this pass. <b>Traps:</b> the 2011–2013 cars take FA-1904, and FA-1915 / FA-1908 numbers seen in listings were never verified for the Fiesta.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Ford', model: 'Fiesta', engine: '1.6L', y0: 2011, y1: 2019,
+        title: 'Cabin Air Filter — 2011–2019 Ford Fiesta',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-69',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FP-69', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-69+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF11670', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11670+cabin+air+filter') }
+        ],
+        companion: 'Behind the instrument panel. Motorcraft <b>FP-69</b> (BE8Z-19N619-A) is printed in the 2014–2019 Fiesta manuals; for 2011–2013 the manuals print no cabin row, and the fit rests on FRAM\'s 2011–2019 Fiesta application data plus the BE8Z (2011 Fiesta) service number. FRAM CF11670 is FRAM\'s application for this car. <b>Note:</b> some early base cars were fitted with a protective screen instead of a filter. <b>Trap:</b> FP-70 is the Focus cabin filter — not this car.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'Fiesta', engine: '1.6L', y0: 2014, y1: 2019,
+        title: 'Spark Plugs — 2014–2019 Ford Fiesta (1.6L)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'SP-525',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'SP-525', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-525+spark+plug') }
+        ],
+        companion: 'Set of 4, gap 0.029–0.033 in. Motorcraft <b>SP-525</b> is the middle (1.6L Duratec Ti-VCT) column of the 2014 and 2016 Fiesta manual tables and the only plug in the 2019 manual\'s by-engine 1.6L table. OEM row only — no NGK or DENSO number was verified in a maker catalog for the US 1.6L car. <b>Traps:</b> SP-532 is the Fiesta ST 1.6L EcoBoost plug, and SP-550 is an F-150 V6 EcoBoost plug — neither belongs on this engine. The 2011–2013 plug is not published yet: those manuals print no plug number.'
+      },
+      {
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'Oil Filter — 2012–2020 Chevrolet Sonic',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF2257G (GM 55594651)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'PF2257G', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B002E51W06?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57674', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+57674+oil+filter') },
+          { brand: 'FRAM', part: 'CH10246', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10246+oil+filter') }
+        ],
+        qualifier: {
+          question: 'What does your oil filter cap look like?',
+          helpText: 'GM bulletin 17-NA-184: the Sonic was built with two oil-filter housings and the elements are <b>NOT interchangeable</b> — the VIN alone cannot tell which one your car has. The <b>Hengst</b> housing has a black, smooth cap marked HENGST; the <b>UFI</b> housing has a dark brown, ribbed cap marked UFI. Check the cap before ordering.',
+          options: [
+            { label: 'Black smooth cap — Hengst housing', useEntry: true },
+            { label: 'Dark brown ribbed cap — UFI housing', oemBrand: 'ACDelco (OEM)', oemPart: 'PF2263G (GM 25195785)',
+              rows: [
+                { brand: 'ACDelco (OEM)', part: 'PF2263G', price: 'See today\'s price', where: 'Amazon',
+                  url: 'https://www.amazon.com/dp/B01FRF81G2?tag=redemptionm06-20' },
+                { brand: 'WIX', part: 'WL10283', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10283+oil+filter') },
+                { brand: 'FRAM', part: 'CH12246', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH12246+oil+filter') }
+              ],
+              note: 'The UFI-housing element — ribbed element with O-ring seal and the bypass valve in the filter itself.' }
+          ]
+        },
+        companion: 'Cartridge element — answer the cap question above first. The Hengst-housing element is ACDelco <b>PF2257G</b> (GM 55594651; the 2012–2013 manuals print the earlier GM number 93185674), with WIX 57674 and FRAM CH10246 as the maker crosses. GM\'s manuals list PF2257G alone for 2012–2017 and PF2263G alone for 2018–2019, and both for 2020 — but the cap, not the year, decides. <b>Warning:</b> the two elements are not interchangeable and the wrong one can be bypassed entirely.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'Engine Air Filter — 2012–2020 Chevrolet Sonic',
+        oemBrand: 'GM (OEM)', oemPart: '96950990',
+        rows: [
+          { brand: 'FRAM', part: 'CA11222', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11222+air+filter') },
+          { brand: 'GM (OEM)', part: '96950990', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=GM+96950990+air+filter') }
+        ],
+        companion: 'Panel filter — GM <b>96950990</b> in every Sonic owner manual from 2012 through 2020, both engines; GM prints the ACDelco number <b>A3229C</b> for it from 2018 on. FRAM CA11222 is the maker cross for this GM number. No WIX row is published — two conflicting WIX numbers circulate for this filter. <b>Trap:</b> ACDelco A3140C is sold as a GM OE air filter but no GM source ties it to the Sonic.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2015,
+        title: 'Cabin Air Filter — 2012–2015 Chevrolet Sonic',
+        oemBrand: 'GM (OEM)', oemPart: '13271190 / ACDelco CF181',
+        rows: [
+          { brand: 'GM (OEM)', part: '13271190', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=GM+13271190+cabin+air+filter') },
+          { brand: 'WIX', part: '24191', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24191+cabin+air+filter') },
+          { brand: 'FRAM', part: 'CF10775', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10775+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. GM <b>13271190</b> / ACDelco <b>CF181</b> from the Sonic owner manuals for 2012–2015, with WIX 24191 and FRAM CF10775 as the crosses for this GM number. <b>Trap:</b> from 2016 the Sonic takes CF184 instead — listings that show one cabin filter for all 2012–2020 Sonics blur a real split.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Sonic', y0: 2016, y1: 2020,
+        title: 'Cabin Air Filter — 2016–2020 Chevrolet Sonic',
+        oemBrand: 'GM (OEM)', oemPart: '13356914 / ACDelco CF184',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'CF184', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00KUL790S?tag=redemptionm06-20' },
+          { brand: 'GM (OEM)', part: '13356914', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=GM+13356914+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. GM <b>13356914</b> / ACDelco <b>CF184</b> from the genuine Sonic manuals for 2016–2020 (the split is at 2016, not 2017). No aftermarket row is published — the FRAM and Bosch numbers circulating for this filter are listing-grade only. <b>Trap:</b> CF181 fits 2012–2015 only; pages quoting the recycled 2015 manual get 2016+ cars wrong.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Sonic', engine: '1.8L', y0: 2015, y1: 2015,
+        title: 'Spark Plugs — 2015 Chevrolet Sonic (1.8L)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-120 (GM 55580961)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-120', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-120+spark+plug') }
+        ],
+        qualifier: {
+          question: 'What is the 8th character of your VIN?',
+          helpText: 'The 2015 Sonic manual splits the 1.8L plug by engine code: VIN <b>H</b> is the LUW engine, VIN <b>G</b> is the LWE engine. The 8th character of the VIN (stamped at the base of the windshield) is the engine code.',
+          options: [
+            { label: 'H — 1.8L LUW engine', useEntry: true },
+            { label: 'G — 1.8L LWE engine', oemBrand: 'ACDelco (OEM)', oemPart: '41-122 (GM 55585534)',
+              rows: [
+                { brand: 'ACDelco (OEM)', part: '41-122', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-122+spark+plug') }
+              ],
+              note: 'The LWE engine takes 41-122 from 2015 on — the same plug the whole 1.8L range moved to for 2016.' }
+          ]
+        },
+        companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. The 2015 Sonic manual splits the 1.8L by engine code — answer the VIN question above. LUW (VIN H) takes ACDelco <b>41-120</b> (GM 55580961); LWE (VIN G) takes 41-122. OEM rows only — no aftermarket plug was verified in a maker catalog for this engine. The 2012–2014 1.8L plug assignment is not published yet: the early manuals print a single plug line that cannot be assigned by engine code, and one of them pairs this GM number with a different ACDelco number.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Sonic', engine: '1.8L', y0: 2016, y1: 2018,
+        title: 'Spark Plugs — 2016–2018 Chevrolet Sonic (1.8L)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-122 (GM 55585534)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-122', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-122+spark+plug') }
+        ],
+        companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-122</b> (GM 55585534) from the Sonic manuals for 2016–2018 — GM moved the LUW engine to the LWE plug for 2016, so both 1.8L codes take this plug in these years. OEM row only. <b>Trap:</b> 41-120 is the 2015-and-earlier LUW plug, and the turbo car\'s hotter-running plug family is a different heat range — never swap 1.8 and 1.4T plugs.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Sonic', engine: '1.4L Turbo', y0: 2015, y1: 2020,
+        title: 'Spark Plugs — 2015–2020 Chevrolet Sonic (1.4L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-121 (GM 55585517)',
+        rows: [
+          { brand: 'NGK', part: '91039 (IFR7X7G)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+91039+IFR7X7G+spark+plug') },
+          { brand: 'ACDelco (OEM)', part: '41-121', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-121+spark+plug') }
+        ],
+        companion: 'Set of 4, gap 0.024–0.028 in, preset — do not re-gap. ACDelco <b>41-121</b> from the Sonic manuals for the 1.4L turbo (GM 55585517; the 2020 manual supersedes the GM number to 55576026 with the same ACDelco plug). NGK\'s cross data ties its IFR7X7G / 91039 to this ACDelco number and to the 2020 GM number. <b>Trap:</b> the 1.8L plug is a different heat range — never swap them. The 2012–2014 turbo plug is not published yet: the early manuals print no engine-split plug line.'
       }
 
     ];
@@ -12724,6 +12917,10 @@
       'Subaru|Outback': [
         { label: '2.5L', y0: 2020, y1: 2025 },
         { label: '2.4L Turbo', y0: 2020, y1: 2025 }
+      ],
+      'Ford|Fiesta': [
+        { label: '1.0L EcoBoost', y0: 2014, y1: 2019 },
+        { label: '1.6L EcoBoost', y0: 2014, y1: 2019 }
       ],
       'Ford|Focus': [
         { label: '1.0L EcoBoost', y0: 2015, y1: 2018 },
