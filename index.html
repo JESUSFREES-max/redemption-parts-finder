@@ -291,7 +291,7 @@
       'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger'],
-      'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer'],
+      'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer'],
       'GMC': ['Sierra 1500', 'Acadia', 'Yukon', 'Canyon', 'Terrain'],
       'Buick': ['Encore', 'Envision', 'Encore GX', 'Envista', 'Enclave'],
       'Ram': ['1500', '2500', 'ProMaster'],
@@ -300,7 +300,7 @@
       'Nissan': ['Altima', 'Sentra', 'Rogue', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX'],
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
-      'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4'],
+      'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
       'BMW': ['3 Series', '5 Series', 'X3', 'X5'],
@@ -472,6 +472,8 @@
     // Batch 91 (Tucson NX4 2022-25 NEW generation x5 — oil ENGINE SPLIT both CARTRIDGE 2.5L 26350-2S000 vs Hybrid 26350-2M000 with the old spin-on trap, air ENGINE SPLIT 28113-L1000 gas vs 28113-L5100 hybrid-only with the P0400 alternate-number note, cabin 97133-L1000 both engines; plugs HELD both engines on conflicting candidates; Telluride 2020-22 entries EXTENDED to 2020-2025 — oil 26320-3CKB0 + air 28113-A9100 re-verified BY NAME for the facelift years, cabin conflict WIDENED and plugs still HELD) merged 2026-11-30.
     // Batch 92 (Santa Fe MX5 2024-25 NEW generation x5 — oil ENGINE SPLIT both CARTRIDGE 2.5L/2.5T 26350-2S000 vs Hybrid 26350-2M000, air ENGINE SPLIT 28113-L1000 gas vs 28113-L5100 hybrid-only, cabin 97133-L1000 all engines, ENGINE_LINEUPS adds Santa Fe 2.5L/2.5L Turbo picker options 2024-25; plugs HELD all engines on conflicting candidates; Sorento MQ4 facelift — gas oil/air/cabin EXTENDED 2021-2023 -> 2021-2025 re-verified BY NAME for 2024-25, NEW Hybrid oil 2024-25 26350-2M000 from WIX WL10473 year-by-year data; Sorento Hybrid air + all Sorento plugs HELD) merged 2026-12-01, DEPLOY PENDING.
     // Batch 93 (Mazda CX-90 2024-25 NEW model x3 — plugs ENGINE SPLIT 3.3L Turbo H302-18-110 OEM-only from the Mazda CX-90 manual (H301 alternate noted) vs 2.5L PHEV PE5R-18-110-A from the manual with NGK 94124 cross, cabin KR9P-61-J6X with WIX WP10915 from WIX OE-pairing + maker platform data; Mazda CX-70 2025 NEW model x3 — same three parts verified BY NAME in CX-70 manual/maker data, NOT copied; Lexus GS 350 oil 2016-20 DRIVETRAIN QUALIFIER — RWD short 04152-YZZA1 (Amazon B07Y5MZKTT + WIX 57047 + FRAM CH9972) vs AWD long 04152-YZZA5 (WIX 57173), resolved from AMSOIL application data printing both OE numbers by drivetrain for the 2016 + 2019 GS350; CX-90/CX-70 oil HELD on a 3-way family conflict (PY8W forum claim vs FRAM 3614 vs PG4612 6607-family), CX-90/CX-70 air HELD (retailer-only PXFV candidate), GS 2013-15 oil + ALL IS oil HELD — FSE/IS drivetrain assignment unresolved) merged 2026-12-01, DEPLOY PENDING.
+    // Batch 94 (Nissan Frontier oil filter NEW 2022-25 — 15208-9E01A from WIX application data naming the 2022 Frontier 3.8L + PPE maker fit list, rows mirror the verified Titan entry, 65F0E trap warned; Frontier spark plugs + cabin EXTENDED 2022-24 -> 2022-25 — 2025 Frontier manual OM25EA 0D41U0 prints FXE22HR-11/gap 0.043, WIX data lists 24479 for Frontier 2022-26; Nissan Pathfinder R53 2022-25 standard four NEW — oil 15208-65F0E (WIX 51358 application data, OEM Amazon B00HKSM1A2 first), air 16546-6TA0A (genuine-Nissan listing + WIX WA11687 + FRAM CA12931 families agree), cabin maker-family CF12552/WP10447 headline per Altima L34 precedent (EPAuto CP552 Amazon B0DFSQ7SBV first, Nissan OE number HELD), plugs FXE22HR-11 spec from the 2022-25 Pathfinder manuals read directly (DENSO first); Frontier engine air HELD — candidate 16546-9BT1A generic-listing only) merged 2026-12-01, DEPLOY PENDING.
+    // Batch 95 (Chevrolet Suburban 2015-20 5.3L standard four NEW — every number verified BY NAME for the Suburban in GM's combined Tahoe/Suburban Owner Manual Maintenance Replacement Parts tables, 2019 manual 84161702 A pp.414-415 + 2020 manual 84367240 B pp.393-394 read directly: oil PF63/PF63E with BOTH GM numbers carried (19330000 in the 2019 table, 12690385 in the 2020 table, same PF63E per the ACDelco supersession list), air A3181C/GM 22845992, cabin CF188/GM 23281440, plugs 41-114/GM 12622441 gap 0.037-0.043; rows mirror the verified Tahoe rows incl. ASINs B00TL5Y8YE/B00PM374FO/B00DU255AU, OEM first, 6.2L same numbers companion-noted; Kia Carnival 2022-25 NEW model x2 — oil CARTRIDGE service kit 26320-3N000 from the genuine Kia EPC via PartSouq with Premium Guard PG99676EX maker data naming Carnival 2022-25 first, air 28113-L1000 from Premium Guard PA99540 application data naming the Carnival with WIX WA11090 Amazon B09T4QG64B first + FRAM CA12816 + ECOGARD XA11892; Carnival cabin HELD (two-filter car, CF12820 family pointedly omits the Carnival in FRAM's own list, rear candidate guide-only) + plugs HELD (no NGK/DENSO/Kia EPC source names the KA4)) merged 2026-12-01, DEPLOY PENDING.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -4554,8 +4556,8 @@
         companion: 'Behind the glove box. WIX and Baldwin maker listings both name <b>TK48-61-J6X</b> as the OE cabin element for this CX-9; FRAM\'s fit list verifies <b>CF12157</b> for 2016–2023.'
       },
       {
-        partId: 'spark-plugs', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
-        title: 'Spark Plugs — 2022–2024 Nissan Frontier (3.8L V6)',
+        partId: 'spark-plugs', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2025,
+        title: 'Spark Plugs — 2022–2025 Nissan Frontier (3.8L V6)',
         oemBrand: 'Nissan (OEM spec)', oemPart: 'FXE22HR-11',
         rows: [
           { brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
@@ -4568,11 +4570,11 @@
             url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+spark+plug') }
         ],
-        companion: 'Set of 6, gap 0.043 in (1.1 mm). The 2022 Frontier owner\'s manual specifies <b>FXE22HR-11</b> for the 3.8L VQ38DD — a DENSO-type plug; DENSO\'s catalog lists IXEH22TT as its Iridium TT cross, and NGK\'s DF7H-11B (stock 1317) crosses the same application. The older 4.0L Frontier plugs do NOT carry over.'
+        companion: 'Set of 6, gap 0.043 in (1.1 mm). The 2022 and 2025 Frontier owner\'s manuals specify <b>FXE22HR-11</b> for the 3.8L VQ38DD — a DENSO-type plug; DENSO\'s catalog lists IXEH22TT as its Iridium TT cross, and NGK\'s DF7H-11B (stock 1317) crosses the same application. The older 4.0L Frontier plugs do NOT carry over.'
       },
       {
-        partId: 'cabin-air-filter', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
-        title: 'Cabin Air Filter — 2022–2024 Nissan Frontier (3.8L V6)',
+        partId: 'cabin-air-filter', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 Nissan Frontier (3.8L V6)',
         oemBrand: 'WIX', oemPart: '24479',
         rows: [
           { brand: 'WIX', part: '24479', price: 'See today\'s price', where: 'eBay',
@@ -4582,7 +4584,7 @@
             url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10743+cabin+air+filter') }
         ],
-        companion: 'Single panel behind the glove box (glove box comes out). WIX\'s catalog lists <b>24479</b> for the 2022–2024 Frontier; FRAM CF10743 appears in WIX\'s own cross list. The 2005–2021 Frontier used a different two-piece filter — it does not fit this truck. Nissan\'s catalog number for this filter is not published here until it is verified in the Nissan catalog.'
+        companion: 'Single panel behind the glove box (glove box comes out). WIX\'s catalog lists <b>24479</b> for the 2022–2026 Frontier; FRAM CF10743 appears in WIX\'s own cross list. The 2005–2021 Frontier used a different two-piece filter — it does not fit this truck. Nissan\'s catalog number for this filter is not published here until it is verified in the Nissan catalog.'
       },
       {
         partId: 'spark-plugs', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
@@ -14584,6 +14586,185 @@
           ]
         },
         companion: 'CARTRIDGE element in a reusable housing — and on this car the drivetrain decides the length: <b>RWD = short 04152-YZZA1</b> (WIX 57047 / FRAM CH9972), <b>AWD = long 04152-YZZA5</b> (WIX 57173), per AMSOIL application data printing both OE numbers by drivetrain. The 2013–2015 GS 350 oil filter is not published yet — its drivetrain split could not be resolved from primary data, so it is held rather than guessed.'
+      },
+      {
+        partId: 'oil-filter', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2025,
+        title: 'Oil Filter — 2022–2025 Nissan Frontier (3.8L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-9E01A',
+        rows: [
+          { brand: "Nissan (OEM)", part: "15208-9E01A", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00ESTFM8Y?tag=redemptionm06-20" },
+          { brand: "WIX", part: "57356XP", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20" },
+          { brand: "FRAM", part: "PH7317", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH7317+oil+filter') },
+          { brand: "Nissan (OEM)", part: "15208-9E01A", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter') }
+        ],
+        companion: 'Spin-on filter. The 3.8L VQ38DD takes Nissan <b>15208-9E01A</b> (superseding 15208-9E000): WIX application data names its 57356 for this exact truck and engine, and maker fit lists name the Frontier 3.8L for this filter. <b>Traps:</b> the smaller car filter 15208-65F0E does NOT fit this truck despite generic listings lumping the Frontier in, and 15208-65F1A/65F1B are not substitutes (Nissan bulletin NPSB/24-808). The Frontier engine air filter is not published yet — its candidate number could not be verified in a Nissan or maker catalog, so it is held rather than guessed.'
+      },
+      {
+        partId: 'oil-filter', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Oil Filter — 2022–2025 Nissan Pathfinder (3.5L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+        rows: [
+          { brand: "Nissan (OEM)", part: "15208-65F0E", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20" },
+          { brand: "WIX", part: "51358", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+51358+oil+filter') },
+          { brand: "Nissan (OEM)", part: "15208-65F0E", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F0E+oil+filter') }
+        ],
+        companion: 'Spin-on filter. The R53 Pathfinder 3.5L VQ35DD takes the same <b>15208-65F0E</b> as the previous generation — WIX application data names its 51358 for this exact vehicle and engine. <b>Do NOT substitute 15208-65F1A/65F1B</b> — Nissan bulletin NPSB/24-808 says those are NOT interchangeable with 65F0E (different bypass relief).'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Engine Air Filter — 2022–2025 Nissan Pathfinder (3.5L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: '16546-6TA0A',
+        rows: [
+          { brand: "Nissan (OEM)", part: "16546-6TA0A", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6TA0A+air+filter') },
+          { brand: "WIX", part: "WA11687", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA11687+air+filter') },
+          { brand: "FRAM", part: "CA12931", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12931+air+filter') }
+        ],
+        companion: 'Panel filter in the air box. Nissan <b>16546-6TA0A</b> — WIX WA11687 and FRAM CA12931 cross families agree on this number for the 2022–2025 Pathfinder (shared with the Infiniti QX60 3.5L). <b>Traps:</b> 16546-6CA0A is a Nissan Cube filter (one letter off) and 16546-3TA0A fits the older Murano-based car — neither fits this Pathfinder.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 Nissan Pathfinder',
+        oemBrand: 'FRAM / WIX family', oemPart: 'CF12552 family (Nissan OE number pending dealer confirmation)',
+        rows: [
+          { brand: "EPAuto", part: "CP552 (CF12552)", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B0DFSQ7SBV?tag=redemptionm06-20" },
+          { brand: "FRAM", part: "CF12552", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12552+cabin+air+filter') },
+          { brand: "WIX", part: "WP10447", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10447+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. The verified maker family for this Pathfinder is <b>FRAM CF12552 / WIX WP10447</b> — EPAuto\'s own listing names the Pathfinder for its CP552, and maker fitment names the 2022–2025 Pathfinder for CF12552. <b>Honest note:</b> Nissan\'s OE number for this filter sits among three related numbers and supersessions that a dealer catalog must sort out, so no Nissan OE row is printed until that is verified. Combo-kit lists claiming CF12312 for this car conflict with the maker data and are not used.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Spark Plugs — 2022–2025 Nissan Pathfinder (3.5L V6)',
+        oemBrand: 'Nissan (OEM spec)', oemPart: 'FXE22HR-11',
+        rows: [
+          { brand: "DENSO", part: "FXE22HR-11", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug') },
+          { brand: "DENSO", part: "IXEH22TT", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+IXEH22TT+spark+plug') },
+          { brand: "NGK", part: "DF7H-11B (1317)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+DF7H-11B+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 0.043 in (1.1 mm). Nissan\'s Pathfinder owner\'s manuals (2022 through 2025, read directly) specify <b>FXE22HR-11</b> for the 3.5L VQ35DD — a DENSO-type plug; DENSO\'s IXEH22TT is its Iridium TT cross and NGK\'s DF7H-11B (stock 1317) crosses the same type. <b>Trap:</b> some guides quote a 0.044 in gap — Nissan\'s manuals say 0.043 in. Nissan\'s boxed part number for this plug is not printed until a Nissan catalog confirms it.'
+      },
+      {
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Suburban', y0: 2015, y1: 2020,
+        title: 'Oil Filter — 2015–2020 Chevrolet Suburban (5.3L V8)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63',
+        rows: [
+          { brand: "ACDelco", part: "PF63", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF63+oil+filter') },
+          { brand: "ACDelco", part: "PF63", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20" },
+          { brand: "ACDelco", part: "PF63E", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF63E+oil+filter') }
+        ],
+        companion: 'Spin-on filter. GM\'s combined Tahoe/Suburban owner\'s manuals list this filter for the Suburban by name — the 2019 manual prints GM <b>19330000</b> and the 2020 manual prints GM <b>12690385</b>; both numbers are the same ACDelco <b>PF63E</b> (the PF63 in its current E-core version), and either fits. GM lists the same filter for the 6.2L V8 as well. The 2021 and newer Suburban takes a different filter.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Chevrolet', model: 'Suburban', y0: 2015, y1: 2020,
+        title: 'Engine Air Filter — 2015–2020 Chevrolet Suburban (5.3L V8)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3181C',
+        rows: [
+          { brand: "ACDelco", part: "A3181C", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3181C+air+filter') },
+          { brand: "ACDelco", part: "A3181C", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00PM374FO?tag=redemptionm06-20" },
+          { brand: "GM (OEM)", part: "22845992", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=GM+22845992+air+filter') }
+        ],
+        companion: 'ACDelco A3181C is GM part number <b>22845992</b> — the same filter two ways, per GM\'s Tahoe/Suburban manuals (identical in the 2019 and 2020 tables, not engine-split). The 2021 and newer Suburban takes a different filter.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Suburban', y0: 2015, y1: 2020,
+        title: 'Cabin Air Filter — 2015–2020 Chevrolet Suburban (5.3L V8)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF188',
+        rows: [
+          { brand: "ACDelco", part: "CF188", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF188+cabin+air+filter') },
+          { brand: "GM (OEM)", part: "23281440", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=GM+23281440+cabin+air+filter') }
+        ],
+        companion: 'ACDelco CF188 is GM part number <b>23281440</b> on the Suburban, per GM\'s Tahoe/Suburban manuals (identical in the 2019 and 2020 tables). The 2021 and newer Suburban takes CF185 instead.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Suburban', y0: 2015, y1: 2020,
+        title: 'Spark Plugs — 2015–2020 Chevrolet Suburban (5.3L V8)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: '41-114',
+        rows: [
+          { brand: "ACDelco", part: "41-114", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-114+spark+plug') },
+          { brand: "ACDelco", part: "41-114", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20" },
+          { brand: "GM (OEM)", part: "12622441", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=GM+12622441+spark+plug') }
+        ],
+        companion: 'Iridium plug — ACDelco 41-114 is GM part number <b>12622441</b>, per GM\'s Tahoe/Suburban manuals. Set of 8. Factory gap: 0.037–0.043 in, preset by the manufacturer — GM says do not re-gap. GM lists this same plug for the 6.2L V8 as well.'
+      },
+      {
+        partId: 'oil-filter', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2025,
+        title: 'Oil Filter — 2022–2025 Kia Carnival (3.5L V6)',
+        oemBrand: 'Kia (OEM)', oemPart: '26320-3N000',
+        rows: [
+          { brand: "Premium Guard", part: "PG99676EX", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PG99676EX+oil+filter') },
+          { brand: "Kia (OEM)", part: "26320-3N000", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Kia+26320-3N000+oil+filter') }
+        ],
+        companion: 'Top-mounted CARTRIDGE service kit — not a spin-on. Kia <b>26320-3N000</b> from the genuine Kia EPC (PartSouq Carnival catalog, 3.5L Lambda-III); Premium Guard\'s PG99676EX application data names the Carnival 2022–2025 and leads here as the maker row covering the full run. <b>Traps:</b> the older Lambda spin-on filters (26300-35505 family) do NOT fit, and the 26350-2S000 cartridge is a different family. The Carnival\'s cabin filters and spark plugs are not published yet — neither could be verified in a Kia or maker catalog, so they are held rather than guessed.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2025,
+        title: 'Engine Air Filter — 2022–2025 Kia Carnival (3.5L V6)',
+        oemBrand: 'Kia (OEM)', oemPart: '28113-L1000',
+        rows: [
+          { brand: "WIX", part: "WA11090", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B09T4QG64B?tag=redemptionm06-20" },
+          { brand: "FRAM", part: "CA12816", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12816+air+filter') },
+          { brand: "ECOGARD", part: "XA11892", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XA11892+air+filter') },
+          { brand: "Kia (OEM)", part: "28113-L1000", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Kia+28113-L1000+air+filter') }
+        ],
+        companion: 'Panel filter. Kia <b>28113-L1000</b>: Premium Guard\'s PA99540 application data names the 2022–2027 Carnival 3.5L for this number, with WIX WA11090, FRAM CA12816 and ECOGARD XA11892 as the maker crosses; WIX\'s own listing names the Carnival for WA11090 and leads here. <b>Trap:</b> 28113-L5100 / WA11259 is the 2025 Carnival Hybrid 1.6T filter — a different application.'
       }
 
     ];
