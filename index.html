@@ -290,7 +290,7 @@
     var MAKES_MODELS = {
       'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
-      'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger'],
+      'Ford': ['F-150', 'F-250 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger'],
       'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer'],
       'GMC': ['Sierra 1500', 'Acadia', 'Yukon', 'Canyon', 'Terrain'],
       'Buick': ['Encore', 'Envision', 'Encore GX', 'Envista', 'Enclave'],
@@ -475,6 +475,7 @@
     // Batch 94 (Nissan Frontier oil filter NEW 2022-25 — 15208-9E01A from WIX application data naming the 2022 Frontier 3.8L + PPE maker fit list, rows mirror the verified Titan entry, 65F0E trap warned; Frontier spark plugs + cabin EXTENDED 2022-24 -> 2022-25 — 2025 Frontier manual OM25EA 0D41U0 prints FXE22HR-11/gap 0.043, WIX data lists 24479 for Frontier 2022-26; Nissan Pathfinder R53 2022-25 standard four NEW — oil 15208-65F0E (WIX 51358 application data, OEM Amazon B00HKSM1A2 first), air 16546-6TA0A (genuine-Nissan listing + WIX WA11687 + FRAM CA12931 families agree), cabin maker-family CF12552/WP10447 headline per Altima L34 precedent (EPAuto CP552 Amazon B0DFSQ7SBV first, Nissan OE number HELD), plugs FXE22HR-11 spec from the 2022-25 Pathfinder manuals read directly (DENSO first); Frontier engine air HELD — candidate 16546-9BT1A generic-listing only) merged 2026-12-01, DEPLOY PENDING.
     // Batch 95 (Chevrolet Suburban 2015-20 5.3L standard four NEW — every number verified BY NAME for the Suburban in GM's combined Tahoe/Suburban Owner Manual Maintenance Replacement Parts tables, 2019 manual 84161702 A pp.414-415 + 2020 manual 84367240 B pp.393-394 read directly: oil PF63/PF63E with BOTH GM numbers carried (19330000 in the 2019 table, 12690385 in the 2020 table, same PF63E per the ACDelco supersession list), air A3181C/GM 22845992, cabin CF188/GM 23281440, plugs 41-114/GM 12622441 gap 0.037-0.043; rows mirror the verified Tahoe rows incl. ASINs B00TL5Y8YE/B00PM374FO/B00DU255AU, OEM first, 6.2L same numbers companion-noted; Kia Carnival 2022-25 NEW model x2 — oil CARTRIDGE service kit 26320-3N000 from the genuine Kia EPC via PartSouq with Premium Guard PG99676EX maker data naming Carnival 2022-25 first, air 28113-L1000 from Premium Guard PA99540 application data naming the Carnival with WIX WA11090 Amazon B09T4QG64B first + FRAM CA12816 + ECOGARD XA11892; Carnival cabin HELD (two-filter car, CF12820 family pointedly omits the Carnival in FRAM's own list, rear candidate guide-only) + plugs HELD (no NGK/DENSO/Kia EPC source names the KA4)) merged 2026-12-01, DEPLOY PENDING.
     // Batch 96 (Toyota Sequoia 2014-22 5.7L standard four NEW verified BY NAME in Toyota FMPC charts + Sequoia manuals — oil 04152-YZZA4, air 17801-0P100 (NOT the Tundra 0S010 headline), cabin 87139-07010 (NOT the Tundra 07020), plugs 90919-01191/DENSO SK20HR11; Lexus GX 460 2014-23 4.6L standard four NEW verified BY NAME — oil 04152-YZZA3 (YZZA5 headline rejected), air 17801-38051, cabin 87139-50100, plugs 90919-01191/SK20HR11 with NO 4Runner split; Ford Expedition 2015-21 3.5L EcoBoost NEW model x6 verified BY NAME in Ford manual Motorcraft tables — oil FL-500-S, air FA-1883, cabin FP-79 2018-21 ONLY (2015-17 has NO factory cabin filter), plugs THREE-WAY SPLIT 2015-17 SP-534 (now sold as SP-580) / 2018-19 SP-550 / 2020-21 SP-578 (service form SP-594, NGK 95927 first); SP-550 Amazon ASIN demoted to eBay-only on weaker provenance) merged 2026-12-01, DEPLOY PENDING.
+    // Batch 97 (Ford F-250 Super Duty 2020-22 NEW MODEL x6 verified BY NAME in Ford Super Duty manual Motorcraft tables — oil FL-820-S + air FA-1950 + cabin FP-79 shared both gas V8s with F-150/diesel traps warned, plugs engine-scoped 6.2L SP-526 vs 7.3L SPLIT SP-586 2020-21 / SP-589 2022 published as printed, supersession HELD; Buick Enclave 2018-24 3.6L x5 verified BY NAME in GM Enclave manuals 2018/19/20/21/22/24 read directly — oil SPLIT PF63E 2018-21 (GM numbers change 2020) vs PF63 2022-24, air A3212C matches Traverse, cabin CF179C DIVERGES from Traverse CF185, plugs 41-109 gap 0.037-0.043 preset; PLUS check-rotation CORRECTION: Tundra 2014-21 5.7L air headline 17801-0S010 -> 17801-0P100 on convergent maker-catalog + FMPC-Sequoia evidence, 0S010 bounded to 2007-13) merged 2026-12-01, DEPLOY PENDING.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -4887,22 +4888,18 @@
       {
         partId: 'engine-air-filter', make: 'Toyota', model: 'Tundra', y0: 2014, y1: 2021,
         title: 'Engine Air Filter — 2014–2021 Toyota Tundra (5.7L V8)',
-        oemBrand: 'Toyota (OEM)', oemPart: '17801-0S010',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-0P100',
         rows: [
-          { brand: 'Toyota (OEM)', part: '17801-0S010', price: 'See today’s price', where: 'eBay',
-            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre= ' +
-                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0S010+air+filter') },
-          { brand: 'MANN-FILTER', part: 'C 32 014', price: 'See today’s price', where: 'eBay',
-            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre= ' +
-                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=MANN+C+32+014+air+filter') },
-          { brand: 'WIX', part: '49010', price: 'See today’s price', where: 'eBay',
-            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre= ' +
-                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49010+air+filter') },
-          { brand: 'FRAM', part: 'CA10343', price: 'See today’s price', where: 'eBay',
-            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre= ' +
-                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10343+air+filter') }
+          { brand: 'FRAM', part: 'CA11895', price: "See today's price", where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01KW1ZL2S?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-0P100', price: "See today's price", where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P100+air+filter') },
+          { brand: 'WIX', part: 'WA10085', price: "See today's price", where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA10085+air+filter') }
         ],
-        companion: 'Panel filter in the engine airbox. MANN-FILTER’s own cross lists <b>17801-0S010</b> (prior number 17801-38030) for this truck, with MANN C 32 014, WIX 49010 and FRAM CA10343 as the equivalents. 17801-0P010/0P100 are the 4.0L V6 filter — not this V8.'
+        companion: 'FLEXIBLE panel filter in the engine airbox. The 2014–2021 Tundra 5.7L takes <b>17801-0P100</b> (also coded 17801-0S020) — WIX lists its WA10085 for the Tundra 5.7L 2014–21 against this number, FRAM crosses it to CA11895, and Toyota\'s own FMPC lists 0P100 for the same-platform Sequoia. <b>CORRECTED 2026-12-01:</b> this entry previously headlined 17801-0S010 — that rigid-panel filter is the 2007–2013 truck (production split September 2013) and does NOT fit 2014+. Match your old filter: flexible panel = this entry.'
       },
       {
         partId: 'cabin-air-filter', make: 'Toyota', model: 'Tundra', y0: 2014, y1: 2021,
@@ -14997,6 +14994,159 @@
             url: "https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20" }
         ],
         companion: 'Set of 6, gap 0.028–0.031 in. The 2020–2021 Expedition manuals list <b>SP-578</b>; Ford\'s current service form is SP-594. NGK\'s 95927 (ILTR6S8) is maker-verified for the 2020–2021 Expedition by name and leads here. <b>SP-594 must not be back-applied</b> to the 2018–2019 (SP-550) or 2015–2017 (SP-534) trucks.'
+      },
+      {
+        partId: 'oil-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2020, y1: 2022,
+        title: 'Oil Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3L V8 Gas)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-820-S',
+        rows: [
+          { brand: "Motorcraft", part: "FL-820-S", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-820-S+oil+filter') },
+          { brand: "WIX", part: "51372", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+51372+oil+filter') },
+          { brand: "FRAM", part: "PH2", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH2+oil+filter') }
+        ],
+        companion: 'Spin-on filter. Every Super Duty owner\'s manual Motorcraft table read (2020, 2021, 2022) lists <b>FL-820-S</b> for BOTH gas V8s (6.2L and 7.3L); WIX 51372 and FRAM PH2 are the maker crosses from WIX\'s interchange catalog. <b>Traps:</b> the F-150\'s FL-500-S does NOT fit, and the 6.7L diesel\'s FL-2051-S is a different filter.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2020, y1: 2022,
+        title: 'Engine Air Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3L V8 Gas)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
+        rows: [
+          { brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter') }
+        ],
+        companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) is listed first in every 2020–2022 Super Duty gas-engine manual table. <b>Traps:</b> FA-1927 is the 2017–2019 truck, FA-1923 is the F-650/F-750 medium-duty airbox, and FA-2042 belongs to a different Ford table — none fit this pickup. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2020, y1: 2022,
+        title: 'Cabin Air Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3L V8 Gas)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
+        rows: [
+          { brand: "Motorcraft", part: "FP-79", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter') },
+          { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter') },
+          { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. The 2020–2022 Super Duty manuals list Motorcraft <b>FP-79</b> for both gas engines. <b>Trap:</b> dealer pages selling FP-92 for this truck are describing the 2023+ Super Duty — the 2020–22 manual says FP-79.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'F-250 Super Duty', engine: '6.2L V8', y0: 2020, y1: 2022,
+        title: 'Spark Plugs — 2020–2022 Ford F-250/F-350 Super Duty (6.2L V8)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-526',
+        rows: [
+          { brand: "Motorcraft", part: "SP-526", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-526+spark+plug') }
+        ],
+        companion: 'Set of 8, gap 0.041–0.047 in. The 6.2L Motorcraft table in all three manuals (2020–2022) lists <b>SP-526</b>. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'F-250 Super Duty', engine: '7.3L V8', y0: 2020, y1: 2021,
+        title: 'Spark Plugs — 2020–2021 Ford F-250/F-350 Super Duty (7.3L V8)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-586',
+        rows: [
+          { brand: "Motorcraft", part: "SP-586", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-586+spark+plug') }
+        ],
+        companion: 'Set of 8, gap 0.049–0.053 in. (1.25–1.35 mm). The 2020 and 2021 manuals\' 7.3L tables list <b>SP-586</b>. <b>Do NOT use SP-589 here</b> — that is the 2022 truck\'s plug in Ford\'s table; no Ford supersession of SP-586 to SP-589 was verified, so the years are published as printed.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'F-250 Super Duty', engine: '7.3L V8', y0: 2022, y1: 2022,
+        title: 'Spark Plugs — 2022 Ford F-250/F-350 Super Duty (7.3L V8)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
+        rows: [
+          { brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug') }
+        ],
+        companion: 'Set of 8, gap 0.049–0.053 in. (1.25–1.35 mm). The 2022 manual\'s 7.3L table lists <b>SP-589</b> — a change from the 2020–2021 SP-586, published as printed; no Ford supersession covering the earlier trucks was verified.'
+      },
+      {
+        partId: 'oil-filter', make: 'Buick', model: 'Enclave', y0: 2018, y1: 2021,
+        title: 'Oil Filter — 2018–2021 Buick Enclave (3.6L V6)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63E',
+        rows: [
+          { brand: "ACDelco", part: "PF63", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20" },
+          { brand: "ACDelco", part: "PF63E", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF63E+oil+filter') },
+          { brand: "WIX", part: "WL10255", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10255+oil+filter') },
+          { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10575+oil+filter') }
+        ],
+        companion: 'Spin-on filter. GM\'s Enclave manual tables list ACDelco <b>PF63E</b> for 2018–2021 (GM 19330000 for 2018–19, GM 12690385 for 2020–21 — same ACDelco filter). <b>Trap:</b> UPF63R belongs to other GM 3.6L cars (Blazer/XT5) — no Enclave manual lists it. 2022+ Enclaves take PF63 — see that entry.'
+      },
+      {
+        partId: 'oil-filter', make: 'Buick', model: 'Enclave', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Buick Enclave (3.6L V6)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63',
+        rows: [
+          { brand: "ACDelco", part: "PF63", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20" },
+          { brand: "ACDelco", part: "PF63 (GM 12707246)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF63+oil+filter') }
+        ],
+        companion: 'Spin-on filter. The 2022 and 2024 Enclave manuals list ACDelco <b>PF63</b> (GM 12707246) — GM dropped the E suffix for this car at 2022, a split the Traverse entry does not carry. Order the plain PF63 for 2022–2024.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Buick', model: 'Enclave', y0: 2018, y1: 2024,
+        title: 'Engine Air Filter — 2018–2024 Buick Enclave (3.6L V6)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3212C',
+        rows: [
+          { brand: "ACDelco", part: "A3212C", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20" },
+          { brand: "ACDelco", part: "A3212C (GM 23321606)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3212C+air+filter') }
+        ],
+        companion: 'Panel filter in the engine airbox. GM\'s Enclave manual tables list <b>23321606 / ACDelco A3212C</b> unchanged across 2018–2024 (the same filter the Traverse uses). <b>Trap:</b> A3083C is the FIRST-generation (2013–2017) Enclave filter — some manual-mirror sites serve the 2012 manual under 2018–2024 labels. No aftermarket number is verified from a maker catalog yet, so only the genuine rows are shown.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Buick', model: 'Enclave', y0: 2018, y1: 2024,
+        title: 'Cabin Air Filter — 2018–2024 Buick Enclave (3.6L V6)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF179C',
+        rows: [
+          { brand: "ACDelco", part: "CF179C", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF179C+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. Every Enclave manual checked (2018–2024) lists ACDelco <b>CF179C</b> (GM 20958479 for 2018–19, GM 13508023 for 2020–24). <b>Trap:</b> this car does NOT take the Traverse\'s CF185 even though the two SUVs share a platform — order CF179C. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Buick', model: 'Enclave', y0: 2018, y1: 2024,
+        title: 'Spark Plugs — 2018–2024 Buick Enclave (3.6L V6)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: '41-109',
+        rows: [
+          { brand: "ACDelco", part: "41-109", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00496LZIW?tag=redemptionm06-20" },
+          { brand: "NGK", part: "90117 (ILTR6E11)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+90117+ILTR6E11+spark+plug') },
+          { brand: "DENSO", part: "ITV16", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug') },
+          { brand: "ACDelco", part: "41-109 (GM 12622561)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-109+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium, gap 0.037–0.043 in. (0.95–1.10 mm) — the manuals say the gap is preset and re-gapping is NOT recommended. GM lists <b>12622561 / ACDelco 41-109</b> for the Enclave 3.6L across 2018–2024. Shop note: the rear bank needs the upper intake manifold removed, so budget the labor before starting.'
       }
 
     ];
