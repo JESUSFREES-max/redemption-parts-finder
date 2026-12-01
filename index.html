@@ -288,9 +288,9 @@
   <script>
     // ================= DATA =================
     var MAKES_MODELS = {
-      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser'],
+      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
-      'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger'],
+      'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger'],
       'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer'],
       'GMC': ['Sierra 1500', 'Acadia', 'Yukon', 'Canyon', 'Terrain'],
       'Buick': ['Encore', 'Envision', 'Encore GX', 'Envista', 'Enclave'],
@@ -305,7 +305,7 @@
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
       'BMW': ['3 Series', '5 Series', 'X3', 'X5'],
       'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC'],
-      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350'],
+      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60']
     };
@@ -474,6 +474,7 @@
     // Batch 93 (Mazda CX-90 2024-25 NEW model x3 — plugs ENGINE SPLIT 3.3L Turbo H302-18-110 OEM-only from the Mazda CX-90 manual (H301 alternate noted) vs 2.5L PHEV PE5R-18-110-A from the manual with NGK 94124 cross, cabin KR9P-61-J6X with WIX WP10915 from WIX OE-pairing + maker platform data; Mazda CX-70 2025 NEW model x3 — same three parts verified BY NAME in CX-70 manual/maker data, NOT copied; Lexus GS 350 oil 2016-20 DRIVETRAIN QUALIFIER — RWD short 04152-YZZA1 (Amazon B07Y5MZKTT + WIX 57047 + FRAM CH9972) vs AWD long 04152-YZZA5 (WIX 57173), resolved from AMSOIL application data printing both OE numbers by drivetrain for the 2016 + 2019 GS350; CX-90/CX-70 oil HELD on a 3-way family conflict (PY8W forum claim vs FRAM 3614 vs PG4612 6607-family), CX-90/CX-70 air HELD (retailer-only PXFV candidate), GS 2013-15 oil + ALL IS oil HELD — FSE/IS drivetrain assignment unresolved) merged 2026-12-01, DEPLOY PENDING.
     // Batch 94 (Nissan Frontier oil filter NEW 2022-25 — 15208-9E01A from WIX application data naming the 2022 Frontier 3.8L + PPE maker fit list, rows mirror the verified Titan entry, 65F0E trap warned; Frontier spark plugs + cabin EXTENDED 2022-24 -> 2022-25 — 2025 Frontier manual OM25EA 0D41U0 prints FXE22HR-11/gap 0.043, WIX data lists 24479 for Frontier 2022-26; Nissan Pathfinder R53 2022-25 standard four NEW — oil 15208-65F0E (WIX 51358 application data, OEM Amazon B00HKSM1A2 first), air 16546-6TA0A (genuine-Nissan listing + WIX WA11687 + FRAM CA12931 families agree), cabin maker-family CF12552/WP10447 headline per Altima L34 precedent (EPAuto CP552 Amazon B0DFSQ7SBV first, Nissan OE number HELD), plugs FXE22HR-11 spec from the 2022-25 Pathfinder manuals read directly (DENSO first); Frontier engine air HELD — candidate 16546-9BT1A generic-listing only) merged 2026-12-01, DEPLOY PENDING.
     // Batch 95 (Chevrolet Suburban 2015-20 5.3L standard four NEW — every number verified BY NAME for the Suburban in GM's combined Tahoe/Suburban Owner Manual Maintenance Replacement Parts tables, 2019 manual 84161702 A pp.414-415 + 2020 manual 84367240 B pp.393-394 read directly: oil PF63/PF63E with BOTH GM numbers carried (19330000 in the 2019 table, 12690385 in the 2020 table, same PF63E per the ACDelco supersession list), air A3181C/GM 22845992, cabin CF188/GM 23281440, plugs 41-114/GM 12622441 gap 0.037-0.043; rows mirror the verified Tahoe rows incl. ASINs B00TL5Y8YE/B00PM374FO/B00DU255AU, OEM first, 6.2L same numbers companion-noted; Kia Carnival 2022-25 NEW model x2 — oil CARTRIDGE service kit 26320-3N000 from the genuine Kia EPC via PartSouq with Premium Guard PG99676EX maker data naming Carnival 2022-25 first, air 28113-L1000 from Premium Guard PA99540 application data naming the Carnival with WIX WA11090 Amazon B09T4QG64B first + FRAM CA12816 + ECOGARD XA11892; Carnival cabin HELD (two-filter car, CF12820 family pointedly omits the Carnival in FRAM's own list, rear candidate guide-only) + plugs HELD (no NGK/DENSO/Kia EPC source names the KA4)) merged 2026-12-01, DEPLOY PENDING.
+    // Batch 96 (Toyota Sequoia 2014-22 5.7L standard four NEW verified BY NAME in Toyota FMPC charts + Sequoia manuals — oil 04152-YZZA4, air 17801-0P100 (NOT the Tundra 0S010 headline), cabin 87139-07010 (NOT the Tundra 07020), plugs 90919-01191/DENSO SK20HR11; Lexus GX 460 2014-23 4.6L standard four NEW verified BY NAME — oil 04152-YZZA3 (YZZA5 headline rejected), air 17801-38051, cabin 87139-50100, plugs 90919-01191/SK20HR11 with NO 4Runner split; Ford Expedition 2015-21 3.5L EcoBoost NEW model x6 verified BY NAME in Ford manual Motorcraft tables — oil FL-500-S, air FA-1883, cabin FP-79 2018-21 ONLY (2015-17 has NO factory cabin filter), plugs THREE-WAY SPLIT 2015-17 SP-534 (now sold as SP-580) / 2018-19 SP-550 / 2020-21 SP-578 (service form SP-594, NGK 95927 first); SP-550 Amazon ASIN demoted to eBay-only on weaker provenance) merged 2026-12-01, DEPLOY PENDING.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -14765,6 +14766,237 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Kia+28113-L1000+air+filter') }
         ],
         companion: 'Panel filter. Kia <b>28113-L1000</b>: Premium Guard\'s PA99540 application data names the 2022–2027 Carnival 3.5L for this number, with WIX WA11090, FRAM CA12816 and ECOGARD XA11892 as the maker crosses; WIX\'s own listing names the Carnival for WA11090 and leads here. <b>Trap:</b> 28113-L5100 / WA11259 is the 2025 Carnival Hybrid 1.6T filter — a different application.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Sequoia', y0: 2014, y1: 2022,
+        title: 'Oil Filter (Cartridge) — 2014–2022 Toyota Sequoia (5.7L V8)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA4',
+        rows: [
+          { brand: "Toyota (OEM)", part: "04152-YZZA4", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA4+oil+filter') },
+          { brand: "Toyota (OEM)", part: "04152-YZZA4 (5-pack)", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B007OW6LSC?tag=redemptionm06-20" },
+          { brand: "WIX", part: "57041", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+57041+oil+filter') },
+          { brand: "FRAM", part: "CH10295", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10295+oil+filter') }
+        ],
+        companion: 'CARTRIDGE element (not a spin-on). Toyota\'s service filter for the Sequoia 5.7L is <b>04152-YZZA4</b> (production number 04152-38020), verified for the Sequoia by name; WIX 57041 and FRAM CH10295 are the maker crosses. <b>Do NOT use 04152-YZZA5</b> (V6 cartridge) or the spin-on 90915-YZZN1.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Sequoia', y0: 2014, y1: 2022,
+        title: 'Engine Air Filter — 2014–2022 Toyota Sequoia (5.7L V8)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-0P100',
+        rows: [
+          { brand: "FRAM", part: "CA11895", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B01KW1ZL2S?tag=redemptionm06-20" },
+          { brand: "Toyota (OEM)", part: "17801-0P100", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P100+air+filter') },
+          { brand: "WIX", part: "WA10085", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA10085+air+filter') }
+        ],
+        companion: 'Panel filter. Toyota\'s Fast Moving Parts Catalog lists <b>17801-0P100</b> for the 2014–2022 Sequoia — FRAM CA11895 (Amazon row first) and WIX WA10085 are the maker crosses naming the Sequoia. <b>Trap:</b> 2013 and earlier Sequoias take 17801-0S010, a different filter.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Sequoia', y0: 2014, y1: 2022,
+        title: 'Cabin Air Filter — 2014–2022 Toyota Sequoia (5.7L V8)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-07010',
+        rows: [
+          { brand: "FRAM", part: "CF10285", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20" },
+          { brand: "Toyota (OEM)", part: "87139-07010", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-07010+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. The Sequoia takes <b>87139-07010</b> per Toyota\'s cabin-filter chart — note this is NOT the Tundra\'s 87139-07020, even though both cross to FRAM CF10285 (the Amazon row). Order by the Sequoia number.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Sequoia', y0: 2014, y1: 2022,
+        title: 'Spark Plugs — 2014–2022 Toyota Sequoia (5.7L V8)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01191',
+        rows: [
+          { brand: "DENSO", part: "3421 (SK20HR11)", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20" },
+          { brand: "NGK", part: "4904 (ILFR6T11)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+4904+ILFR6T11+spark+plug') },
+          { brand: "Toyota (OEM)", part: "90919-01191", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+spark+plug') }
+        ],
+        companion: 'Set of 8, gap 0.043 in. (1.1 mm). Toyota specifies DENSO <b>SK20HR11</b> for the Sequoia 5.7L — sold by Toyota as <b>90919-01191</b>. <b>Do NOT use 90919-01247 / FK20HR11</b> — that is a V6 plug.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'GX 460', y0: 2014, y1: 2023,
+        title: 'Oil Filter (Cartridge) — 2014–2023 Lexus GX 460 (4.6L V8)',
+        oemBrand: 'Lexus (OEM)', oemPart: '04152-YZZA3',
+        rows: [
+          { brand: "WIX", part: "57173XP", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B0BZSZWPDF?tag=redemptionm06-20" },
+          { brand: "Lexus (OEM)", part: "04152-YZZA3", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+04152-YZZA3+oil+filter') },
+          { brand: "WIX", part: "57173", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+57173+oil+filter') },
+          { brand: "FRAM", part: "CH10158", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH10158+oil+filter') }
+        ],
+        companion: 'CARTRIDGE element in a reusable housing (not a spin-on). The GX 460\'s own Lexus number is <b>04152-YZZA3</b>; WIX 57173 and FRAM CH10158 are the maker crosses naming the GX. <b>Do NOT use 04152-YZZA1</b> (short cartridge, different engine family). Some cross lists lump YZZA5 in with this filter — no Lexus source names YZZA5 for the GX, so it is not listed here.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'GX 460', y0: 2014, y1: 2023,
+        title: 'Engine Air Filter — 2014–2023 Lexus GX 460 (4.6L V8)',
+        oemBrand: 'Lexus (OEM)', oemPart: '17801-38051',
+        rows: [
+          { brand: "Lexus (OEM)", part: "17801-38051", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B007OW62J0?tag=redemptionm06-20" },
+          { brand: "FRAM", part: "CA10835", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B007RW2WWS?tag=redemptionm06-20" },
+          { brand: "EPAuto", part: "GP835", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B0DFS18F84?tag=redemptionm06-20" },
+          { brand: "WIX", part: "49350", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49350+air+filter') }
+        ],
+        companion: 'Panel filter. Lexus <b>17801-38051</b> (factory number; service 17801-38050) verified for the GX 460 by name, with FRAM CA10835, EPAuto GP835 and WIX 49350 as the maker crosses naming the GX 460.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'GX 460', y0: 2014, y1: 2023,
+        title: 'Cabin Air Filter — 2014–2023 Lexus GX 460 (4.6L V8)',
+        oemBrand: 'Lexus (OEM)', oemPart: '87139-50100',
+        rows: [
+          { brand: "EPAuto", part: "CP285", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B01AXAB7YE?tag=redemptionm06-20" },
+          { brand: "Lexus (OEM)", part: "87139-50100", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00KTHKHCA?tag=redemptionm06-20" },
+          { brand: "FRAM", part: "CF10285", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20" },
+          { brand: "WIX", part: "24511", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+24511+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. The GX 460 takes <b>87139-50100</b> — WIX\'s own interchange lists that number for 24511, and EPAuto\'s CP285 listing names the GX 460 2010–2023 for it (Amazon row first). <b>Trap:</b> the GX 550\'s 87139-60030 does NOT fit this truck.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'GX 460', y0: 2014, y1: 2023,
+        title: 'Spark Plugs — 2014–2023 Lexus GX 460 (4.6L V8)',
+        oemBrand: 'Lexus (OEM)', oemPart: '90919-01191',
+        rows: [
+          { brand: "DENSO", part: "3421 (SK20HR11)", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20" },
+          { brand: "NGK", part: "6619 (LFR6AIX-11)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+6619+LFR6AIX-11+spark+plug') },
+          { brand: "Lexus (OEM)", part: "90919-01191", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01191+spark+plug') }
+        ],
+        companion: 'Set of 8, gap 0.043–0.044 in. Lexus\'s own spark-plug chart keeps the GX 460 on <b>90919-01191 = DENSO SK20HR11</b> for the whole run. <b>Do NOT copy the 4Runner split</b> — 90919-01233 / SK16HR11 does NOT fit the GX, and 90919-01237 is the older GX 470 plug.'
+      },
+      {
+        partId: 'oil-filter', make: 'Ford', model: 'Expedition', y0: 2015, y1: 2021,
+        title: 'Oil Filter — 2015–2021 Ford Expedition (3.5L EcoBoost)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-500-S',
+        rows: [
+          { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20" },
+          { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter') },
+          { brand: "WIX", part: "57502", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter') },
+          { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10575+oil+filter') }
+        ],
+        companion: 'Spin-on filter. Every Expedition owner\'s manual table read (2015–2021, both generations) lists Motorcraft <b>FL-500-S</b> (Ford AA5Z-6714-A) for the 3.5L EcoBoost. <b>Traps:</b> FL-910S is the smaller 2.0/2.3L filter and never fits this truck; FL-820S is 2014-and-earlier only.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Ford', model: 'Expedition', y0: 2015, y1: 2021,
+        title: 'Engine Air Filter — 2015–2021 Ford Expedition (3.5L EcoBoost)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1883',
+        rows: [
+          { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20" },
+          { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1883+air+filter') },
+          { brand: "FRAM", part: "CA10262", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter') },
+          { brand: "WIX", part: "49883", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49883+air+filter') }
+        ],
+        companion: 'Panel filter. Motorcraft <b>FA-1883</b> (Ford 7C3Z-9601-A) appears in every Expedition manual table read for 2015–2021; FRAM CA10262 and WIX 49883 are the maker crosses.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Ford', model: 'Expedition', y0: 2018, y1: 2021,
+        title: 'Cabin Air Filter — 2018–2021 Ford Expedition (3.5L EcoBoost)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
+        rows: [
+          { brand: "Motorcraft", part: "FP-79", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter') },
+          { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter') },
+          { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter') }
+        ],
+        companion: 'Motorcraft <b>FP-79</b> (Ford FL3Z-19N619-A; Ford now services it as FP-92) is listed in the 2018–2021 Expedition manuals. <b>Important:</b> the 2015–2017 Expedition has NO factory cabin air filter — listings selling one for those years are misapplied F-150 stock.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'Expedition', y0: 2015, y1: 2017,
+        title: 'Spark Plugs — 2015–2017 Ford Expedition (3.5L EcoBoost)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-534',
+        rows: [
+          { brand: "Motorcraft", part: "SP-534", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-534+spark+plug') },
+          { brand: "Motorcraft", part: "SP-580 (current service form of SP-534)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-580+spark+plug') }
+        ],
+        companion: 'Set of 6, gap 0.030–0.033 in. The 2015–2016 Expedition manuals list <b>SP-534</b> (2017 is the same manual family); Ford now sells this plug as <b>SP-580 / SP-580X</b> — same plug, current number. <b>Do NOT use SP-550 or SP-578 here</b> — those are the later Expedition plugs. No Amazon listing was verified by name for this plug, so these rows are eBay only.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'Expedition', y0: 2018, y1: 2019,
+        title: 'Spark Plugs — 2018–2019 Ford Expedition (3.5L EcoBoost)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
+        rows: [
+          { brand: "Motorcraft", part: "SP-550", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-550+spark+plug') }
+        ],
+        companion: 'Set of 6, gap 0.028–0.031 in. The 2018–2019 Expedition manuals list <b>SP-550</b> — a plug the F-150 3.5L never took, so engine-only lookups will offer you the wrong plug. <b>Do NOT use SP-534/SP-580</b> (2015–2017) <b>or SP-578/SP-594</b> (2020+) here. No Amazon listing was verified to this catalog\'s standard for this plug, so this row is eBay only.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'Expedition', y0: 2020, y1: 2021,
+        title: 'Spark Plugs — 2020–2021 Ford Expedition (3.5L EcoBoost)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-578',
+        rows: [
+          { brand: "NGK", part: "95927 (ILTR6S8)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+95927+ILTR6S8+spark+plug') },
+          { brand: "Motorcraft", part: "SP-578", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20" },
+          { brand: "Motorcraft", part: "SP-578", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+spark+plug') },
+          { brand: "Motorcraft", part: "SP-594 (current service form of SP-578)", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20" }
+        ],
+        companion: 'Set of 6, gap 0.028–0.031 in. The 2020–2021 Expedition manuals list <b>SP-578</b>; Ford\'s current service form is SP-594. NGK\'s 95927 (ILTR6S8) is maker-verified for the 2020–2021 Expedition by name and leads here. <b>SP-594 must not be back-applied</b> to the 2018–2019 (SP-550) or 2015–2017 (SP-534) trucks.'
       }
 
     ];
