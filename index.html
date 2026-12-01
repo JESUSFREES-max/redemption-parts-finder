@@ -291,8 +291,8 @@
       'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'F-250 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger'],
-      'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer'],
-      'GMC': ['Sierra 1500', 'Acadia', 'Yukon', 'Canyon', 'Terrain'],
+      'Chevrolet': ['Silverado 1500', 'Silverado 2500HD', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer'],
+      'GMC': ['Sierra 1500', 'Sierra 2500HD', 'Acadia', 'Yukon', 'Canyon', 'Terrain'],
       'Buick': ['Encore', 'Envision', 'Encore GX', 'Envista', 'Enclave'],
       'Ram': ['1500', '2500', 'ProMaster'],
       'Dodge': ['Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Journey'],
@@ -476,6 +476,7 @@
     // Batch 95 (Chevrolet Suburban 2015-20 5.3L standard four NEW — every number verified BY NAME for the Suburban in GM's combined Tahoe/Suburban Owner Manual Maintenance Replacement Parts tables, 2019 manual 84161702 A pp.414-415 + 2020 manual 84367240 B pp.393-394 read directly: oil PF63/PF63E with BOTH GM numbers carried (19330000 in the 2019 table, 12690385 in the 2020 table, same PF63E per the ACDelco supersession list), air A3181C/GM 22845992, cabin CF188/GM 23281440, plugs 41-114/GM 12622441 gap 0.037-0.043; rows mirror the verified Tahoe rows incl. ASINs B00TL5Y8YE/B00PM374FO/B00DU255AU, OEM first, 6.2L same numbers companion-noted; Kia Carnival 2022-25 NEW model x2 — oil CARTRIDGE service kit 26320-3N000 from the genuine Kia EPC via PartSouq with Premium Guard PG99676EX maker data naming Carnival 2022-25 first, air 28113-L1000 from Premium Guard PA99540 application data naming the Carnival with WIX WA11090 Amazon B09T4QG64B first + FRAM CA12816 + ECOGARD XA11892; Carnival cabin HELD (two-filter car, CF12820 family pointedly omits the Carnival in FRAM's own list, rear candidate guide-only) + plugs HELD (no NGK/DENSO/Kia EPC source names the KA4)) merged 2026-12-01, DEPLOY PENDING.
     // Batch 96 (Toyota Sequoia 2014-22 5.7L standard four NEW verified BY NAME in Toyota FMPC charts + Sequoia manuals — oil 04152-YZZA4, air 17801-0P100 (NOT the Tundra 0S010 headline), cabin 87139-07010 (NOT the Tundra 07020), plugs 90919-01191/DENSO SK20HR11; Lexus GX 460 2014-23 4.6L standard four NEW verified BY NAME — oil 04152-YZZA3 (YZZA5 headline rejected), air 17801-38051, cabin 87139-50100, plugs 90919-01191/SK20HR11 with NO 4Runner split; Ford Expedition 2015-21 3.5L EcoBoost NEW model x6 verified BY NAME in Ford manual Motorcraft tables — oil FL-500-S, air FA-1883, cabin FP-79 2018-21 ONLY (2015-17 has NO factory cabin filter), plugs THREE-WAY SPLIT 2015-17 SP-534 (now sold as SP-580) / 2018-19 SP-550 / 2020-21 SP-578 (service form SP-594, NGK 95927 first); SP-550 Amazon ASIN demoted to eBay-only on weaker provenance) merged 2026-12-01, DEPLOY PENDING.
     // Batch 97 (Ford F-250 Super Duty 2020-22 NEW MODEL x6 verified BY NAME in Ford Super Duty manual Motorcraft tables — oil FL-820-S + air FA-1950 + cabin FP-79 shared both gas V8s with F-150/diesel traps warned, plugs engine-scoped 6.2L SP-526 vs 7.3L SPLIT SP-586 2020-21 / SP-589 2022 published as printed, supersession HELD; Buick Enclave 2018-24 3.6L x5 verified BY NAME in GM Enclave manuals 2018/19/20/21/22/24 read directly — oil SPLIT PF63E 2018-21 (GM numbers change 2020) vs PF63 2022-24, air A3212C matches Traverse, cabin CF179C DIVERGES from Traverse CF185, plugs 41-109 gap 0.037-0.043 preset; PLUS check-rotation CORRECTION: Tundra 2014-21 5.7L air headline 17801-0S010 -> 17801-0P100 on convergent maker-catalog + FMPC-Sequoia evidence, 0S010 bounded to 2007-13) merged 2026-12-01, DEPLOY PENDING.
+    // Batch 98 (Chevrolet Silverado 2500HD + GMC Sierra 2500HD 2020-24 6.6L V8 gas x6 EACH verified BY NAME in each brand\'s own GM HD manual tables — oil SPLIT PF63E 2020-22 vs PF63 2023-24 with the diesel PF26 + 1500 PF66 traps warned, air 2020-22 QUALIFIER by high-capacity air cleaner A3244C vs A3246C vs 2023-24 A3244C only, cabin CF185, plugs 41-114 preset gap; Ford Expedition 2022-24 x4 from the 2022/23/24 Expedition manuals read directly — oil FL-500-S + air FA-1883 unchanged, cabin CHANGED FP-79 -> FP-92 with the FP-130 dealer-page trap rejected, plugs CHANGED SP-578 -> SP-596 with SP-578 crosses deliberately NOT reused) merged 2026-12-01, DEPLOY PENDING.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -15147,6 +15148,264 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-109+spark+plug') }
         ],
         companion: 'Set of 6, iridium, gap 0.037–0.043 in. (0.95–1.10 mm) — the manuals say the gap is preset and re-gapping is NOT recommended. GM lists <b>12622561 / ACDelco 41-109</b> for the Enclave 3.6L across 2018–2024. Shop note: the rear bank needs the upper intake manifold removed, so budget the labor before starting.'
+      },
+      {
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2020, y1: 2022,
+        title: 'Oil Filter — 2020–2022 Chevrolet Silverado 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63E',
+        rows: [
+          { brand: "ACDelco", part: "PF63", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20" },
+          { brand: "ACDelco", part: "PF63E", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF63E+oil+filter') },
+          { brand: "WIX", part: "WL10255", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10255+oil+filter') },
+          { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10575+oil+filter') }
+        ],
+        companion: 'Spin-on filter. GM\'s Chevrolet HD manual tables list ACDelco <b>PF63E</b> (GM 12690385) on the 6.6L V8 gas row for 2020–2022. <b>Traps:</b> PF66 is the 1500 truck\'s 2.7L filter, and the 6.6L DIESEL (Duramax) takes PF26 — same displacement, different engine, different filter. 2023+ trucks take plain PF63 — see that entry.'
+      },
+      {
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2023, y1: 2024,
+        title: 'Oil Filter — 2023–2024 Chevrolet Silverado 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63',
+        rows: [
+          { brand: "ACDelco", part: "PF63", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20" },
+          { brand: "ACDelco", part: "PF63 (GM 12707246)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF63+oil+filter') }
+        ],
+        companion: 'Spin-on filter. The 2023–2024 Chevrolet HD manuals list ACDelco <b>PF63</b> (GM 12707246) for the 6.6L gas V8 — GM dropped the E suffix for this truck at 2023, the same split the Enclave shows. Order the plain PF63 for 2023–2024.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2020, y1: 2022,
+        title: 'Engine Air Filter — 2020–2022 Chevrolet Silverado 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3244C',
+        rows: [
+          { brand: "ACDelco", part: "A3244C (GM 84121219)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3244C+air+filter') }
+        ],
+        qualifier: {
+          question: 'Does your truck have the high-capacity air cleaner?',
+          helpText: 'GM\'s 2020–2022 HD tables split this filter by air-cleaner option: WITH the high-capacity air cleaner the filter is ACDelco A3244C (GM 84121219); WITHOUT it, A3246C (GM 84121217). Check the option label / RPO list or compare the old element\'s number before ordering — the two are not interchangeable. Not sure? Both are shown below.',
+          options: [
+            { label: 'With high-capacity air cleaner — A3244C', useEntry: true },
+            { label: 'Without high-capacity air cleaner — A3246C', oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3246C',
+              rows: [
+                { brand: "ACDelco", part: "A3246C (GM 84121217)", price: "See today's price", where: "eBay",
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3246C+air+filter') }
+              ] }
+          ]
+        },
+        companion: 'Panel filter in the engine airbox. GM\'s Chevrolet HD tables for 2020–2022 list TWO filters by air-cleaner option — <b>A3244C</b> (high-capacity) and <b>A3246C</b> (standard) — so this entry asks which your truck has. <b>2023–2024 trucks list A3244C only</b> (see that entry); do not carry A3246C forward. No aftermarket cross was verified from a maker catalog yet, so only genuine rows are shown.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2023, y1: 2024,
+        title: 'Engine Air Filter — 2023–2024 Chevrolet Silverado 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3244C',
+        rows: [
+          { brand: "ACDelco", part: "A3244C (GM 84121219)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3244C+air+filter') }
+        ],
+        companion: 'Panel filter in the engine airbox. The 2023–2024 Chevrolet HD tables list ONLY <b>A3244C</b> (GM 84121219) for the 6.6L gas V8 — the standard-cleaner A3246C from the 2020–2022 tables is gone and must not be carried forward. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Chevrolet Silverado 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF185',
+        rows: [
+          { brand: "ACDelco", part: "CF185", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
+          { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11966+cabin+air+filter') },
+          { brand: "ACDelco", part: "CF185 (GM 13508023)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF185+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. GM\'s Chevrolet HD tables list <b>13508023 / ACDelco CF185</b> unchanged across 2020–2024 for the gas HD trucks (rows mirror the verified Traverse set for the same filter).'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Chevrolet Silverado 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: '41-114',
+        rows: [
+          { brand: "ACDelco", part: "41-114", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20" },
+          { brand: "ACDelco", part: "41-114 (GM 12622441)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-114+spark+plug') }
+        ],
+        companion: 'Set of 8, iridium, gap 0.037–0.043 in. (0.95–1.10 mm) — preset by the manufacturer, re-gapping NOT recommended. GM\'s Chevrolet HD tables list <b>12622441 / ACDelco 41-114</b> for the 6.6L gas V8 across 2020–2024 (the 2020 table\'s 6.6L row sits on the page after the break — it is listed, despite what partial reads suggest). <b>Trap:</b> 41-106-IP is the 1500 truck\'s 2.7L plug.'
+      },
+      {
+        partId: 'oil-filter', make: 'GMC', model: 'Sierra 2500HD', y0: 2020, y1: 2022,
+        title: 'Oil Filter — 2020–2022 GMC Sierra 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63E',
+        rows: [
+          { brand: "ACDelco", part: "PF63", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20" },
+          { brand: "ACDelco", part: "PF63E", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF63E+oil+filter') },
+          { brand: "WIX", part: "WL10255", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10255+oil+filter') },
+          { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10575+oil+filter') }
+        ],
+        companion: 'Spin-on filter. GM\'s GMC HD manual tables list ACDelco <b>PF63E</b> (GM 12690385) on the 6.6L V8 gas row for 2020–2022. <b>Traps:</b> PF66 is the 1500 truck\'s 2.7L filter, and the 6.6L DIESEL (Duramax) takes PF26 — same displacement, different engine, different filter. 2023+ trucks take plain PF63 — see that entry.'
+      },
+      {
+        partId: 'oil-filter', make: 'GMC', model: 'Sierra 2500HD', y0: 2023, y1: 2024,
+        title: 'Oil Filter — 2023–2024 GMC Sierra 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63',
+        rows: [
+          { brand: "ACDelco", part: "PF63", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20" },
+          { brand: "ACDelco", part: "PF63 (GM 12707246)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF63+oil+filter') }
+        ],
+        companion: 'Spin-on filter. The 2023–2024 GMC HD manuals list ACDelco <b>PF63</b> (GM 12707246) for the 6.6L gas V8 — GM dropped the E suffix for this truck at 2023, the same split the Enclave shows. Order the plain PF63 for 2023–2024.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'GMC', model: 'Sierra 2500HD', y0: 2020, y1: 2022,
+        title: 'Engine Air Filter — 2020–2022 GMC Sierra 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3244C',
+        rows: [
+          { brand: "ACDelco", part: "A3244C (GM 84121219)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3244C+air+filter') }
+        ],
+        qualifier: {
+          question: 'Does your truck have the high-capacity air cleaner?',
+          helpText: 'GM\'s 2020–2022 HD tables split this filter by air-cleaner option: WITH the high-capacity air cleaner the filter is ACDelco A3244C (GM 84121219); WITHOUT it, A3246C (GM 84121217). Check the option label / RPO list or compare the old element\'s number before ordering — the two are not interchangeable. Not sure? Both are shown below.',
+          options: [
+            { label: 'With high-capacity air cleaner — A3244C', useEntry: true },
+            { label: 'Without high-capacity air cleaner — A3246C', oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3246C',
+              rows: [
+                { brand: "ACDelco", part: "A3246C (GM 84121217)", price: "See today's price", where: "eBay",
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3246C+air+filter') }
+              ] }
+          ]
+        },
+        companion: 'Panel filter in the engine airbox. GM\'s GMC HD tables for 2020–2022 list TWO filters by air-cleaner option — <b>A3244C</b> (high-capacity) and <b>A3246C</b> (standard) — so this entry asks which your truck has. <b>2023–2024 trucks list A3244C only</b> (see that entry); do not carry A3246C forward. No aftermarket cross was verified from a maker catalog yet, so only genuine rows are shown.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'GMC', model: 'Sierra 2500HD', y0: 2023, y1: 2024,
+        title: 'Engine Air Filter — 2023–2024 GMC Sierra 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3244C',
+        rows: [
+          { brand: "ACDelco", part: "A3244C (GM 84121219)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3244C+air+filter') }
+        ],
+        companion: 'Panel filter in the engine airbox. The 2023–2024 GMC HD tables list ONLY <b>A3244C</b> (GM 84121219) for the 6.6L gas V8 — the standard-cleaner A3246C from the 2020–2022 tables is gone and must not be carried forward. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'GMC', model: 'Sierra 2500HD', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 GMC Sierra 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF185',
+        rows: [
+          { brand: "ACDelco", part: "CF185", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
+          { brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11966+cabin+air+filter') },
+          { brand: "ACDelco", part: "CF185 (GM 13508023)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+CF185+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. GM\'s GMC HD tables list <b>13508023 / ACDelco CF185</b> unchanged across 2020–2024 for the gas HD trucks (rows mirror the verified Traverse set for the same filter).'
+      },
+      {
+        partId: 'spark-plugs', make: 'GMC', model: 'Sierra 2500HD', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 GMC Sierra 2500HD (6.6L V8 Gas)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: '41-114',
+        rows: [
+          { brand: "ACDelco", part: "41-114", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20" },
+          { brand: "ACDelco", part: "41-114 (GM 12622441)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-114+spark+plug') }
+        ],
+        companion: 'Set of 8, iridium, gap 0.037–0.043 in. (0.95–1.10 mm) — preset by the manufacturer, re-gapping NOT recommended. GM\'s GMC HD tables list <b>12622441 / ACDelco 41-114</b> for the 6.6L gas V8 across 2020–2024 (the 2020 table\'s 6.6L row sits on the page after the break — it is listed, despite what partial reads suggest). <b>Trap:</b> 41-106-IP is the 1500 truck\'s 2.7L plug.'
+      },
+      {
+        partId: 'oil-filter', make: 'Ford', model: 'Expedition', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Ford Expedition (3.5L EcoBoost)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-500-S',
+        rows: [
+          { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20" },
+          { brand: "Motorcraft", part: "FL-500-S", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter') },
+          { brand: "WIX", part: "57502", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter') },
+          { brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+PH10575+oil+filter') }
+        ],
+        companion: 'Spin-on filter. The 2022, 2023 and 2024 Expedition manuals all list Motorcraft <b>FL-500-S</b> (Ford AA5Z-6714-A) — unchanged from the 2015–2021 trucks.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Ford', model: 'Expedition', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 Ford Expedition (3.5L EcoBoost)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1883',
+        rows: [
+          { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20" },
+          { brand: "Motorcraft", part: "FA-1883", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1883+air+filter') },
+          { brand: "FRAM", part: "CA10262", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter') },
+          { brand: "WIX", part: "49883", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+49883+air+filter') }
+        ],
+        companion: 'Panel filter. Motorcraft <b>FA-1883</b> (Ford 7C3Z-9601-A) in all three manuals (2022–2024) — unchanged from the earlier trucks; FRAM CA10262 and WIX 49883 are the maker crosses.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Ford', model: 'Expedition', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Ford Expedition (3.5L EcoBoost)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+        rows: [
+          { brand: "Motorcraft", part: "FP-92 (KL3Z-19N619-AA)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter') },
+          { brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter') },
+          { brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box. The 2022–2024 Expedition manuals list Motorcraft <b>FP-92</b> — a CHANGE from the 2018–2021 trucks\' FP-79 (Ford services the FP-79 filter as FP-92, KL3Z-19N619-AA). <b>Trap:</b> a dealer page listing FP-130 for this generation contradicts the manuals read directly — do not use it.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'Expedition', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 Ford Expedition (3.5L EcoBoost)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-596',
+        rows: [
+          { brand: "Motorcraft", part: "SP-596", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-596+spark+plug') }
+        ],
+        companion: 'Set of 6, gap 0.028–0.031 in. All three manuals (2022, 2023, 2024) list <b>SP-596</b> — a NEW number for this generation: <b>SP-578/SP-594 do NOT continue</b> past 2021 on the Expedition, whatever F-150 tables suggest. No NGK equivalent was verified from NGK\'s own catalog for SP-596 yet, so only the genuine row is shown.'
       }
 
     ];
