@@ -301,7 +301,7 @@
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX'],
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4'],
-      'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50'],
+      'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
       'BMW': ['3 Series', '5 Series', 'X3', 'X5'],
       'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC'],
@@ -471,6 +471,7 @@
     // Batch 90 (Land Cruiser 250 2024-26 NEW model x4 from Toyota FMPC + manual + NAPA by-name guide — oil spin-on 90915-YZZN1, air 17801-31180 LC-only with the 0P051 sibling trap, cabin 87139-60030 confirmed with charcoal 87139-30110 same-housing, plugs 90919-A1008 = NGK DILZKAR8E7H at the LC manual's own 0.028 in; Sienna 2021-26 Hybrid x4 as NEW entries — oil YZZN1 by name, air 17801-F0020/YZZ16 from the Sienna's own FMPC row with FRAM CA12289 first, cabin headline 87139-58010 charcoal with the RAV4 0R030 pollen row NOT copied, plugs 90919-01289/DENSO FC16HR-Q8; Kia K4 2025-26 NEW model x3 — oil ENGINE SPLIT both CARTRIDGE 2.0L 26350-2J001 vs 1.6T 26350-2M000 with the Forte spin-on trap, cabin 97133-L1000 by name, air + plugs HELD; Palisade 2020-22 entries EXTENDED to 2020-2025 — all three filter numbers re-verified BY NAME for the facelift years, plugs still HELD on the M12/M14 conflict) merged 2026-11-30.
     // Batch 91 (Tucson NX4 2022-25 NEW generation x5 — oil ENGINE SPLIT both CARTRIDGE 2.5L 26350-2S000 vs Hybrid 26350-2M000 with the old spin-on trap, air ENGINE SPLIT 28113-L1000 gas vs 28113-L5100 hybrid-only with the P0400 alternate-number note, cabin 97133-L1000 both engines; plugs HELD both engines on conflicting candidates; Telluride 2020-22 entries EXTENDED to 2020-2025 — oil 26320-3CKB0 + air 28113-A9100 re-verified BY NAME for the facelift years, cabin conflict WIDENED and plugs still HELD) merged 2026-11-30.
     // Batch 92 (Santa Fe MX5 2024-25 NEW generation x5 — oil ENGINE SPLIT both CARTRIDGE 2.5L/2.5T 26350-2S000 vs Hybrid 26350-2M000, air ENGINE SPLIT 28113-L1000 gas vs 28113-L5100 hybrid-only, cabin 97133-L1000 all engines, ENGINE_LINEUPS adds Santa Fe 2.5L/2.5L Turbo picker options 2024-25; plugs HELD all engines on conflicting candidates; Sorento MQ4 facelift — gas oil/air/cabin EXTENDED 2021-2023 -> 2021-2025 re-verified BY NAME for 2024-25, NEW Hybrid oil 2024-25 26350-2M000 from WIX WL10473 year-by-year data; Sorento Hybrid air + all Sorento plugs HELD) merged 2026-12-01, DEPLOY PENDING.
+    // Batch 93 (Mazda CX-90 2024-25 NEW model x3 — plugs ENGINE SPLIT 3.3L Turbo H302-18-110 OEM-only from the Mazda CX-90 manual (H301 alternate noted) vs 2.5L PHEV PE5R-18-110-A from the manual with NGK 94124 cross, cabin KR9P-61-J6X with WIX WP10915 from WIX OE-pairing + maker platform data; Mazda CX-70 2025 NEW model x3 — same three parts verified BY NAME in CX-70 manual/maker data, NOT copied; Lexus GS 350 oil 2016-20 DRIVETRAIN QUALIFIER — RWD short 04152-YZZA1 (Amazon B07Y5MZKTT + WIX 57047 + FRAM CH9972) vs AWD long 04152-YZZA5 (WIX 57173), resolved from AMSOIL application data printing both OE numbers by drivetrain for the 2016 + 2019 GS350; CX-90/CX-70 oil HELD on a 3-way family conflict (PY8W forum claim vs FRAM 3614 vs PG4612 6607-family), CX-90/CX-70 air HELD (retailer-only PXFV candidate), GS 2013-15 oil + ALL IS oil HELD — FSE/IS drivetrain assignment unresolved) merged 2026-12-01, DEPLOY PENDING.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -14469,6 +14470,120 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter') }
         ],
         companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b> for the facelift Sorento Hybrid and Plug-In Hybrid; WIX\'s WL10473 application data names the Sorento 1.6L Hybrid/PHEV year by year for 2024 and 2025. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mazda', model: 'CX-90', engine: '3.3L Turbo', y0: 2024, y1: 2025,
+        title: 'Spark Plugs — 2024–2025 Mazda CX-90 (3.3L Turbo)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'H302-18-110',
+        rows: [
+          { brand: "Mazda (OEM)", part: "H302-18-110", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Mazda+H302-18-110+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium — replace at 40,000 miles on this engine. Mazda\'s CX-90 owner\'s manual specifies the Mazda Genuine plug <b>H302-18-110</b> for the 3.3L e-SKYACTIV G (the 2024 manual also lists H301-18-110 — the two are the manual\'s named pair for this engine). Genuine-only for now: no NGK or DENSO maker cross for this plug is verified yet, so no aftermarket row is shown rather than guessed. <b>Trap:</b> PE5R-18-110-A is the PHEV four-cylinder\'s plug — see its own entry.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mazda', model: 'CX-90', engine: '2.5L PHEV', y0: 2024, y1: 2025,
+        title: 'Spark Plugs — 2024–2025 Mazda CX-90 (2.5L PHEV)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110-A',
+        rows: [
+          { brand: "NGK", part: "94124 (ILKAR7L11)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug') },
+          { brand: "Mazda (OEM)", part: "PE5R-18-110-A", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium — replace at 75,000 miles on the PHEV. Mazda\'s CX-90 owner\'s manual specifies <b>PE5R-18-110-A</b> (or PE5S-18-110) for the e-SKYACTIV PHEV 2.5L; NGK\'s ILKAR7L11 (94124) is the verified plug-maker equivalent of the PE5R plug and leads here. <b>Trap:</b> the 3.3L Turbo six takes H302-18-110 — a completely different plug.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Mazda CX-90',
+        oemBrand: 'Mazda (OEM)', oemPart: 'KR9P-61-J6X',
+        rows: [
+          { brand: "WIX", part: "WP10915", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10915+cabin+filter') },
+          { brand: "Mazda (OEM)", part: "KR9P-61-J6X", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Mazda+KR9P-61-J6X+cabin+filter') }
+        ],
+        companion: 'Behind the glove box — one element for both engines. Mazda <b>KR9P-61-J6X</b>: WIX\'s application data pairs its WP10915 with this OE number for the CX-90 in both engines, and maker catalog data names KR9P-61-J6X for the CX-60 / CX-70 / CX-90 platform. <b>Traps:</b> KD45-61-J6X (CX-5) and TK48-61-J6X (CX-9) do NOT fit this car. Oil and engine air filters for the CX-90 are not listed yet — the published candidates conflict, so they are held rather than guessed.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mazda', model: 'CX-70', engine: '3.3L Turbo', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Mazda CX-70 (3.3L Turbo)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'H302-18-110',
+        rows: [
+          { brand: "Mazda (OEM)", part: "H302-18-110", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Mazda+H302-18-110+spark+plug') }
+        ],
+        companion: 'Set of 6, iridium — replace at 40,000 miles on this engine. Mazda\'s CX-70 owner\'s manual specifies the Mazda Genuine plug pair <b>H301-18-110 or H302-18-110</b> for the 3.3L e-SKYACTIV G; H302-18-110 is the headline number. Genuine-only for now: no NGK or DENSO maker cross is verified yet. <b>Trap:</b> PE5R-18-110-A is the PHEV four-cylinder\'s plug — see its own entry.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mazda', model: 'CX-70', engine: '2.5L PHEV', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Mazda CX-70 (2.5L PHEV)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'PE5R-18-110-A',
+        rows: [
+          { brand: "NGK", part: "94124 (ILKAR7L11)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+94124+ILKAR7L11+spark+plug') },
+          { brand: "Mazda (OEM)", part: "PE5R-18-110-A", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Mazda+PE5R-18-110-A+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium — replace at 75,000 miles on the PHEV. Mazda\'s CX-70 Plug-In Hybrid manual data names <b>PE5R-18-110-A</b> for the 2.5L PHEV; NGK\'s ILKAR7L11 (94124) is the verified plug-maker equivalent and leads here. <b>Trap:</b> the 3.3L Turbo six takes H302-18-110 — a completely different plug.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Cabin Air Filter — 2025 Mazda CX-70',
+        oemBrand: 'Mazda (OEM)', oemPart: 'KR9P-61-J6X',
+        rows: [
+          { brand: "WIX", part: "WP10915", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10915+cabin+filter') },
+          { brand: "Mazda (OEM)", part: "KR9P-61-J6X", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Mazda+KR9P-61-J6X+cabin+filter') }
+        ],
+        companion: 'Behind the glove box — one element for both engines. Mazda <b>KR9P-61-J6X</b>, named for the CX-70 by name in maker catalog data for this platform (CX-60 / CX-70 / CX-90), with WIX WP10915 as the maker cross. <b>Traps:</b> KD45-61-J6X (CX-5) and TK48-61-J6X (CX-9) do NOT fit. Oil and engine air filters for the CX-70 are not listed yet — the published candidates conflict, so they are held rather than guessed.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'GS', y0: 2016, y1: 2020,
+        title: 'Oil Filter — 2016–2020 Lexus GS 350 (3.5L V6)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA1',
+        rows: [
+          { brand: "Toyota (OEM)", part: "04152-YZZA1", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B07Y5MZKTT?tag=redemptionm06-20" },
+          { brand: "Toyota (OEM)", part: "04152-YZZA1", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA1+oil+filter') },
+          { brand: "WIX", part: "57047", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+57047+oil+filter') },
+          { brand: "FRAM", part: "CH9972", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CH9972+oil+filter') }
+        ],
+        qualifier: {
+          question: 'Is your GS 350 rear-wheel drive or all-wheel drive?',
+          helpText: 'The two drivetrains use DIFFERENT cartridge lengths on this car: AMSOIL application data (built from the OE numbers) splits them — RWD takes the SHORT element (OE 04152-YZZA1), AWD takes the LONG element (OE 04152-YZZA5). A short element in the long AWD housing can bypass unfiltered oil. If your badge or VIN paperwork says AWD, pick AWD; US GS 350s are RWD unless badged AWD.',
+          options: [
+            { label: 'Rear-wheel drive (RWD)', useEntry: true },
+            { label: 'All-wheel drive (AWD)', oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA5',
+              rows: [
+                { brand: "Toyota (OEM)", part: "04152-YZZA5", price: "See today's price", where: "eBay",
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+04152-YZZA5+oil+filter') },
+                { brand: "WIX", part: "57173", price: "See today's price", where: "eBay",
+                  url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                       encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+57173+oil+filter') }
+              ],
+              note: 'AWD cars take the LONG cartridge — Toyota <b>04152-YZZA5</b> (WIX 57173). Do NOT substitute the short RWD element 04152-YZZA1 / WIX 57047 / FRAM CH9972: in the long housing it can leave oil unfiltered. AWD oil capacity is also higher (6.8 qt with filter vs 6.0 qt RWD).' }
+          ]
+        },
+        companion: 'CARTRIDGE element in a reusable housing — and on this car the drivetrain decides the length: <b>RWD = short 04152-YZZA1</b> (WIX 57047 / FRAM CH9972), <b>AWD = long 04152-YZZA5</b> (WIX 57173), per AMSOIL application data printing both OE numbers by drivetrain. The 2013–2015 GS 350 oil filter is not published yet — its drivetrain split could not be resolved from primary data, so it is held rather than guessed.'
       }
 
     ];
