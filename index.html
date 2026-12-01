@@ -288,7 +288,7 @@
   <script>
     // ================= DATA =================
     var MAKES_MODELS = {
-      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia'],
+      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger'],
       'Chevrolet': ['Silverado 1500', 'Equinox', 'Malibu', 'Tahoe', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer'],
@@ -300,7 +300,7 @@
       'Nissan': ['Altima', 'Sentra', 'Rogue', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX'],
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
-      'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5'],
+      'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
       'BMW': ['3 Series', '5 Series', 'X3', 'X5'],
@@ -468,6 +468,7 @@
     // Batch 87 (Equinox LSD bridge x8 + Acadia new-gen x2 — Equinox 2023-2024 from the genuine 2024 manual table (PF64/A3240C/CF185/41-156, LSD engine) and Equinox 2025-2026 new generation carrying the same four over on maker applications naming 2025-2026, because the genuine 2025/2026 manuals have NO parts table and the widely mirrored 2025 manual is the Equinox EV; Acadia 2024-2026 oil PF66 verified by name in FRAM/WIX lists with the PF64 thread trap, cabin CF11966/24211 family verified by name with the ACDelco headline honestly held pending EPC; Acadia air + plugs HELD) merged 2026-11-30.
     // Batch 88 (Traverse 2024-2026 x2 + Enclave 2025-2026 x2 + Colorado 2023+ x4 + Canyon 2023+ x4 — LK0 cars: oil PF66 + cabin CF11966/24211 family verified BY NAME in FRAM/WIX/Rowleys data, genuine manuals have NO parts table, air A3459C lead + plugs 41-103-IP candidate HELD; trucks: genuine 2023/2024 manual tables PF66/A3258C/CF185/41-106-IP verified per truck, Canyon oil GM number splits 55495105 (2023) vs 12727115 (2024), air scoped 2023-2025 on the K&N listing with 2026 unconfirmed, PF64 thread trap throughout) merged 2026-11-30.
     // Batch 89 (Tacoma 2024-2026 x4 + 4Runner 2025-2026 x3 + Altima L34 x5 — Tacoma/4Runner T24A: oil spin-on 90915-YZZN1 with the WL10332-not-51394 cross, plugs 90919-A1008 = NGK DILZKAR8E7H at 0.027 in from the manuals + FMPC with the 01276/0.043 red-flag trap, 4Runner air 17801-0P051/YZZ11 verified with TRD Pro/Trailhunter held, Tacoma air + both cabins as verified maker-family entries with Toyota OE headlines honestly held, 4Runner cabin HELD; Altima L34: oil ENGINE SPLIT per Nissan bulletin NPSB/24-808 — 2.5L 65F0E vs VC-Turbo 65F1B with the not-a-valid-replacement warning and NO generic crosses on the turbo entry, plugs by manual-named TYPE (DENSO DXE22H11C / NGK DILKAR7N9HG) with Nissan box numbers held, cabin CF12552 family with EPAuto Amazon first, L33 air/cabin numbers confirmed NOT L34) merged 2026-11-30.
+    // Batch 90 (Land Cruiser 250 2024-26 NEW model x4 from Toyota FMPC + manual + NAPA by-name guide — oil spin-on 90915-YZZN1, air 17801-31180 LC-only with the 0P051 sibling trap, cabin 87139-60030 confirmed with charcoal 87139-30110 same-housing, plugs 90919-A1008 = NGK DILZKAR8E7H at the LC manual's own 0.028 in; Sienna 2021-26 Hybrid x4 as NEW entries — oil YZZN1 by name, air 17801-F0020/YZZ16 from the Sienna's own FMPC row with FRAM CA12289 first, cabin headline 87139-58010 charcoal with the RAV4 0R030 pollen row NOT copied, plugs 90919-01289/DENSO FC16HR-Q8; Kia K4 2025-26 NEW model x3 — oil ENGINE SPLIT both CARTRIDGE 2.0L 26350-2J001 vs 1.6T 26350-2M000 with the Forte spin-on trap, cabin 97133-L1000 by name, air + plugs HELD; Palisade 2020-22 entries EXTENDED to 2020-2025 — all three filter numbers re-verified BY NAME for the facelift years, plugs still HELD on the M12/M14 conflict) merged 2026-11-30.
     // Batch 21 (Tucson + Equinox 1.5L + Crosstrek standard fours, with year/engine splits) merged 2026-11-25.
     // Batch 17 (32 verified 12V battery entries for catalog vehicles + footer KJV/30-mile fixes + Step 2 catalog marks + useful fallbacks) merged 2026-11-24.
     // FITMENT FLEXIBILITY (De, 2026-11-24): an entry may carry an optional
@@ -7436,8 +7437,8 @@
         companion: 'Set of 4. Toyota\'s manuals and Fast Moving Parts chart specify the <b>NGK DILZKAR8E7H</b> for the 2.4L turbo, gap <b>0.028 in.</b>, on a shorter 40,000-mile change interval — Toyota switched this engine to NGK, and <b>no DENSO plug exists for it</b>. Toyota\'s own box number waits for a dealer catalog check rather than a guess, so confirm it by VIN if you want the Toyota-boxed plug. Ignore pages quoting a 0.044 in. gap for this engine — that is the old V6 figure.'
       },
       {
-        partId: 'oil-filter', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
-        title: 'Oil Filter — 2020–2022 Hyundai Palisade (3.8L V6)',
+        partId: 'oil-filter', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Oil Filter — 2020–2025 Hyundai Palisade (3.8L V6)',
         oemBrand: 'Hyundai (OEM)', oemPart: '26320-3CKB0',
         rows: [
           { brand: 'Hyundai (OEM)', part: '26320-3CKB0', price: 'See today\'s price', where: 'Amazon',
@@ -7455,8 +7456,8 @@
         companion: 'Cartridge service kit — <b>26320-3CKB0</b>. <b>Warning:</b> the spin-on 26300-35505 used across most Hyundai/Kia models does <b>NOT fit</b> this car, and the older 26320-3CAA0 kit is not the Palisade\'s kit either. Purolator\'s own application data names the Palisade for this cartridge.'
       },
       {
-        partId: 'engine-air-filter', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
-        title: 'Engine Air Filter — 2020–2022 Hyundai Palisade (3.8L V6)',
+        partId: 'engine-air-filter', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Engine Air Filter — 2020–2025 Hyundai Palisade (3.8L V6)',
         oemBrand: 'Hyundai (OEM)', oemPart: '28113-A9100',
         rows: [
           { brand: 'EPAuto', part: 'GP943 (28113-A9100)', price: 'See today\'s price', where: 'Amazon',
@@ -7474,8 +7475,8 @@
         companion: 'Panel filter — Hyundai <b>28113-A9100</b>, verified for the Palisade by name in maker application data. <b>Warning:</b> 28113-A9200 is a different-dimension filter — do not substitute it.'
       },
       {
-        partId: 'cabin-air-filter', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
-        title: 'Cabin Air Filter — 2020–2022 Hyundai Palisade (3.8L V6)',
+        partId: 'cabin-air-filter', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Cabin Air Filter — 2020–2025 Hyundai Palisade (3.8L V6)',
         oemBrand: 'Hyundai (OEM)', oemPart: '97133-S8000',
         rows: [
           { brand: 'Hyundai (OEM)', part: '97133-S8000', price: 'See today\'s price', where: 'eBay',
@@ -14103,6 +14104,177 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WP10447+cabin+air+filter') }
         ],
         companion: 'Behind the glove box; one filter family covers both engines and the whole L34 run — FRAM and WIX fitment names the Altima 2019–2025 for the <b>CF12552 / WP10447</b> family. <b>Honest note:</b> Nissan\'s OE number sits among three related numbers and supersessions that a dealer catalog must sort out, so the verified maker rows carry this entry. <b>Trap:</b> the old car\'s 27277-3JC1A is a 2013–2018 number — it does not fit this generation.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2026,
+        title: 'Oil Filter — 2024–2026 Toyota Land Cruiser (2.4L Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: "Toyota (OEM)", part: "90915-YZZN1", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B0DVV74BZR?tag=redemptionm06-20" },
+          { brand: "WIX", part: "WL10332", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter') },
+          { brand: "FRAM", part: "PH4967", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B0007D5DZC?tag=redemptionm06-20" }
+        ],
+        companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, verified FOR THE LAND CRUISER BY NAME in NAPA\'s Toyota OEF guide (2024–2026) and on autoparts.toyota.com. Oil: SAE 0W-20, 5.9 qt with filter. WIX\'s cross for YZZN1 is WL10332 — <b>not</b> 51394, which crosses the taller predecessor YZZF2. <b>Traps:</b> the old 4Runner/V6 cartridges 04152-YZZA1/YZZA5 do NOT fit, and 200-series V8 Land Cruiser filters do not carry over.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2026,
+        title: 'Engine Air Filter — 2024–2026 Toyota Land Cruiser (2.4L Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-31180',
+        rows: [
+          { brand: "Toyota (OEM)", part: "17801-31180", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-31180+air+filter') },
+          { brand: "K&N", part: "33-3178", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=K&N+33-3178+air+filter') }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-31180</b> from Toyota\'s Fast Moving Parts Catalog LAND CRUISER row (2024–, no value/MVP number exists for this element). The K&N 33-3178 row is a washable performance filter, not the standard paper equivalent — no WIX or FRAM paper equivalent is verified for this truck yet. <b>Trap:</b> the sibling trucks\' 17801-0P051 (Tacoma/4Runner) does NOT fit — the Land Cruiser has its own element.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2026,
+        title: 'Cabin Air Filter — 2024–2026 Toyota Land Cruiser',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-60030',
+        rows: [
+          { brand: "Toyota (OEM)", part: "87139-60030", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-60030+cabin+air+filter') },
+          { brand: "Toyota (OEM) charcoal", part: "87139-30110", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-30110+cabin+air+filter') },
+          { brand: "K&N", part: "VF2080", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=K&N+VF2080+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — Toyota <b>87139-60030</b> is the standard pollen element in Toyota\'s Fast Moving Parts Catalog for the Land Cruiser (2024–); <b>87139-30110</b> is the premium charcoal version of the SAME housing, not a different fitment. The K&N VF2080 is a washable lifetime filter. <b>Trap:</b> 87139-0C010 is the Tacoma/Tundra number — cross-sellers lump the two, but it is NOT this truck\'s filter.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2026,
+        title: 'Spark Plugs — 2024–2026 Toyota Land Cruiser (2.4L Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
+        rows: [
+          { brand: "NGK", part: "DILZKAR8E7H", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+DILZKAR8E7H+spark+plug') },
+          { brand: "Toyota (OEM)", part: "90919-A1008", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-A1008+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium, gap 0.028 in (0.7 mm) preset — do not adjust; 40,000-mile interval. Toyota <b>90919-A1008</b> = NGK DILZKAR8E7H, named in the Land Cruiser owner\'s manual (which prints 0.028 in for this truck) and Toyota\'s Fast Moving Parts Catalog. There is no DENSO plug for this engine — the OE supplier is NGK. <b>Trap:</b> 90919-01303 circulates on reseller pages only — it is not the FMPC number.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2026,
+        title: 'Oil Filter — 2021–2026 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: "Toyota (OEM)", part: "90915-YZZN1", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B0DVV74BZR?tag=redemptionm06-20" },
+          { brand: "WIX", part: "WL10332", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10332+oil+filter') },
+          { brand: "FRAM", part: "PH4967", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B0007D5DZC?tag=redemptionm06-20" }
+        ],
+        companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, verified FOR THE SIENNA BY NAME in NAPA\'s Toyota OEF guide (2021–2026). Oil: SAE 0W-16. WIX\'s cross for YZZN1 is WL10332 — <b>not</b> 51394. <b>Trap:</b> the 2011–2020 van\'s cartridge 04152-YZZA1 (FRAM CH9972) does NOT fit this hybrid generation.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2026,
+        title: 'Engine Air Filter — 2021–2026 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020 (MVP 17801-YZZ16)',
+        rows: [
+          { brand: "FRAM", part: "CA12289", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B09F6YNL4K?tag=redemptionm06-20" },
+          { brand: "Toyota (OEM)", part: "17801-F0020", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-F0020+air+filter') },
+          { brand: "WIX", part: "WA10807", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WA10807+air+filter') }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-F0020</b> (service MVP number 17801-YZZ16) from the Sienna\'s OWN row in Toyota\'s Fast Moving Parts Catalog (2021–); FRAM fitment names the Sienna 2021–2026 for CA12289. FRAM Amazon row first. <b>Trap:</b> the GAS-car element 17801-F0050 does NOT fit — every US Sienna in these years is a hybrid. The old van\'s 17801-0P051 does not carry over.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2026,
+        title: 'Cabin Air Filter — 2021–2026 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+        rows: [
+          { brand: "FRAM", part: "CF12157", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20" },
+          { brand: "Toyota (OEM)", part: "87139-58010", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — Toyota <b>87139-58010</b> charcoal element (premium replacement 87139-YZZ93) is the Sienna\'s headline number in Toyota\'s Fast Moving Parts Catalog (2021–); FRAM fitment names the Sienna 2021–2026 for CF12157. FRAM Amazon row first. <b>Traps:</b> Toyota lists NO pollen row for this van — do not copy the RAV4\'s 87139-0R030 across — and the old van\'s 87139-YZZ10 / CF10285 does NOT fit.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2026,
+        title: 'Spark Plugs — 2021–2026 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: "DENSO", part: "3524 (FC16HR-Q8)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=DENSO+3524+FC16HR-Q8+spark+plug') },
+          { brand: "NGK", part: "96210 (DILKAR6T8)", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=NGK+96210+DILKAR6T8+spark+plug') },
+          { brand: "Toyota (OEM)", part: "90919-01289", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01289+spark+plug') }
+        ],
+        companion: 'Set of 4, iridium, gap 0.031 in (0.8 mm), about 120,000-mile interval. Toyota <b>90919-01289</b> = <b>DENSO FC16HR-Q8 (stock 3524)</b> — the Sienna owner\'s manual names FC16HR-Q8 and DENSO\'s own catalog pairs it to 90919-01289; DENSO maker row first. <b>Traps:</b> the old van\'s plugs 90919-01247 and 90919-01263 do NOT fit this engine.'
+      },
+      {
+        partId: 'oil-filter', make: 'Kia', model: 'K4', engine: '2.0L', y0: 2025, y1: 2026,
+        title: 'Oil Filter — 2025–2026 Kia K4 (2.0L)',
+        oemBrand: 'Kia (OEM)', oemPart: '26350-2J001',
+        rows: [
+          { brand: "ECOGARD", part: "S11913", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ECOGARD+S11913+oil+filter') },
+          { brand: "Premium Guard", part: "PG99602EX", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Premium+Guard+PG99602EX+oil+filter') },
+          { brand: "Kia (OEM)", part: "26350-2J001", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Kia+26350-2J001+oil+filter') }
+        ],
+        companion: 'CARTRIDGE service kit (element + seals) — Kia <b>26350-2J001</b> (original number 26350-2J000), verified FOR THE K4 BY NAME in Premium Guard\'s application data. Oil: 0W-20, 4.5 qt. <b>Big trap:</b> the outgoing Forte\'s SPIN-ON 26300-35505 does NOT fit this car — the K4 2.0L takes a cartridge. The 1.6L Turbo takes a different cartridge — see its own entry.'
+      },
+      {
+        partId: 'oil-filter', make: 'Kia', model: 'K4', engine: '1.6L Turbo', y0: 2025, y1: 2026,
+        title: 'Oil Filter — 2025–2026 Kia K4 (1.6L Turbo)',
+        oemBrand: 'Kia (OEM)', oemPart: '26350-2M000',
+        rows: [
+          { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
+          { brand: "Kia (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Kia+26350-2M000+oil+filter') },
+          { brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter') }
+        ],
+        companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b>; WIX\'s WL10473 fitment table names the 2025 and 2026 K4 GT-Line Turbo 1.6L directly. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. Oil: 0W-20, 5.1 qt. <b>Trap:</b> the 2.0L\'s 26350-2J001 cartridge does NOT fit this engine, and vice versa.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Kia', model: 'K4', y0: 2025, y1: 2026,
+        title: 'Cabin Air Filter — 2025–2026 Kia K4',
+        oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
+        rows: [
+          { brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+air+filter') },
+          { brand: "FRAM", part: "CF12820", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter') },
+          { brand: "Kia (OEM)", part: "97133-L1000", price: "See today's price", where: "eBay",
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Kia+97133-L1000+cabin+air+filter') }
+        ],
+        companion: 'Behind the glove box — Kia <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers, not a split), verified FOR THE K4 BY NAME in ECOGARD\'s XC11893 application table (2025–2026, both engines). <b>Trap:</b> the Forte\'s cabin filter 97133-F2000 does NOT fit the K4. Engine air filter and spark plugs for this car are not listed yet — no primary source names them for the K4, so they are held rather than guessed.'
       }
 
     ];
@@ -14431,6 +14603,10 @@
       'Ford|Focus': [
         { label: '1.0L EcoBoost', y0: 2015, y1: 2018 },
         { label: '2.0L EcoBoost', y0: 2013, y1: 2018 }
+      ],
+      'Kia|K4': [
+        { label: '2.0L', y0: 2025, y1: 2026 },
+        { label: '1.6L Turbo', y0: 2025, y1: 2026 }
       ],
       'Kia|Soul': [
         { label: '2.0L', y0: 2020, y1: 2025 }
