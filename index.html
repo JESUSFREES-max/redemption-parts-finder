@@ -243,6 +243,11 @@
         <div id="engineStep"></div>
         <div id="diagramPanel"></div>
         <div class="vehicle-line" id="vehicleLine">Pick your vehicle above, then choose a part below. <b>Green &#10003; = searchable parts in the catalog</b> for that year, make, or model. No green yet? Pick it anyway — Step 2 shows exactly which of its parts are verified so far, and the catalog grows every day.</div>
+      <div class="pname-wrap">
+        <label class="fld" for="partNameInput">Know the part's name? Start typing — tap a match to jump straight to it</label>
+        <input type="text" id="partNameInput" placeholder="e.g. alternator, water pump, brake pads" autocomplete="off" oninput="onPartNameInput()">
+        <div id="partNameResults"></div>
+      </div>
       </div>
     </div>
 
@@ -260,11 +265,6 @@
 
     <div class="card">
       <div class="card-head"><span>Step 2 — Pick your part</span><span>All common parts</span></div>
-      <div class="pname-wrap">
-        <label class="fld" for="partNameInput">Know the part's name? Start typing — tap a match to jump straight to it</label>
-        <input type="text" id="partNameInput" placeholder="e.g. alternator, water pump, brake pads" autocomplete="off" oninput="onPartNameInput()">
-        <div id="partNameResults"></div>
-      </div>
       <div class="card-body" id="categoryList"></div>
     </div>
 
