@@ -317,7 +317,7 @@
         { id: 'timing-belt-kit', name: 'Timing Belt Kit' }, { id: 'timing-chain-kit', name: 'Timing Chain Kit' },
         { id: 'engine-mount', name: 'Engine Mount' }, { id: 'valve-cover-gasket', name: 'Valve Cover Gasket' },
         { id: 'oil-pan-gasket', name: 'Oil Pan Gasket' }, { id: 'head-gasket-set', name: 'Head Gasket Set' },
-        { id: 'intake-manifold-gasket', name: 'Intake Manifold Gasket' },
+        { id: 'intake-manifold-gasket', name: 'Intake Manifold Gasket' }, { id: 'turbocharger', name: 'Turbocharger' },
         { id: 'pcv-valve', name: 'PCV Valve' }, { id: 'crank-position-sensor', name: 'Crankshaft Position Sensor' },
         { id: 'cam-position-sensor', name: 'Camshaft Position Sensor' } ] },
       { name: 'Cooling', parts: [
@@ -327,7 +327,7 @@
         { id: 'lower-radiator-hose', name: 'Lower Radiator Hose' }, { id: 'cooling-fan', name: 'Cooling Fan' },
         { id: 'inverter-coolant-hoses', name: 'Inverter Coolant Hoses' }, { id: 'radiator-core-support', name: 'Radiator Core Support' },
         { id: 'radiator-cap', name: 'Radiator Cap' }, { id: 'coolant-reservoir', name: 'Coolant Reservoir' },
-        { id: 'coolant-flange', name: 'Coolant Flange' }, { id: 'coolant-pipe', name: 'Coolant Pipe', aka: ['Coolant Pipe O-Ring', 'Coolant Pipe Seal Ring'] },
+        { id: 'coolant-flange', name: 'Coolant Flange' }, { id: 'coolant-flange-seal', name: 'Coolant Flange O-Ring', aka: ['Coolant Flange Seal', 'Flange O-Ring'] }, { id: 'coolant-pipe', name: 'Coolant Pipe', aka: ['Coolant Pipe O-Ring', 'Coolant Pipe Seal Ring'] },
         { id: 'coolant-temp-sensor-seal', name: 'Coolant Temp Sensor Seal & Clip' } ] },
       { name: 'Brakes', parts: [
         { id: 'front-brake-pads', name: 'Front Brake Pads' }, { id: 'rear-brake-pads', name: 'Rear Brake Pads' },
@@ -15289,6 +15289,34 @@
             url: 'https://www.ebay.com/itm/227607391837?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
         ],
         companion: 'The 1.5 bar (22 psi) cap for the expansion tank. A weak cap lets coolant boil off slowly and mimics a leak — if the system won\'t hold pressure on a test, suspect the cap before the tank. Crosses: Febi 40722, MotoRad T49.'
+      },
+      {
+        // Batch 116 (Audi A4 B8 addendum 2026-12-03, De's ask on the Vadimchik job QT-0000382: rear coolant flange O-ring WHT001688 as its own findable part + the CAEB turbocharger; O-ring verified from Audi dealer catalog data (AutoNation Parts diagram position 19) + ECS ES#472555 + FCP + ShopDAP, all agreeing 32x3; NO verified Amazon ASIN or US eBay item exists for the O-ring — all rows honestly grey, logged in demand-gaps.md. Turbo: OE unit is the IHI RHF5, current OE 06H145703S; Amazon row = Stigan 842-0079 ASIN B07Z8C1MS4 (Amazon US listing evidence via Ubuy mirror, title/engine CAEB match); eBay row = BorgWarner 53039880291 item 306641375138 (surfaced via ebay.ca, item number valid on ebay.com — parent to re-confirm the item page at deploy). DEPLOY PENDING.
+        partId: 'coolant-flange-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Rear Coolant Flange O-Ring (32×3 mm) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'WHT001688',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'WHT001688', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'WHT001688', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Victor Reinz', part: '40-76097-00', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '839.270', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The O-ring that seals the rear coolant flange (<b>06H121132H</b>) to the cylinder head — a plain <b>32×3 mm</b> ring, OE <b>WHT001688</b>. The Febi flange in the listing above ships with its head seal already fitted, but this is the ring on its own if you are resealing a flange or want a spare on hand — and it is never reused once the flange comes off. Quality crosses: <b>Victor Reinz 40-76097-00</b> and <b>Elring 839.270</b>. (Do not confuse it with the coolant-pipe seal ring WHT006407 — a different joint, at the water pump.)'
+      },
+      {
+        partId: 'turbocharger', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Turbocharger — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H145703S',
+        rows: [
+          { brand: 'BorgWarner', part: '53039880291', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/306641375138?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Stigan', part: '842-0079', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07Z8C1MS4?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: '06H145703S', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H145703S', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Rotomaster', part: 'K8030191R (Reman)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The factory turbo on the CAEB 2.0T is an <b>IHI RHF5</b> (the unit the B8 world loosely calls a "K03"); the current OE number is <b>06H145703S</b>, superseding 06H145702R / 06H145703N / 06H145703R and the earlier 06H145702-series numbers. BorgWarner\'s service cross is <b>53039880291</b> — a NEW unit, and our first pick. <b>Known failure pattern:</b> the wastegate flap and actuator linkage wear out — rattle on deceleration and a P0299 underboost code (Audi issued a TSB for exactly this wear); the cheap anti-rattle clip is <b>06J145220A</b>. Oil pooled in the charge pipes points at the turbo\'s own bearing seals — the third way these die. A swap is never just the turbo: fit the full install gasket/hardware set (Elring 948.660 / Mahle GS33929 / Victor Reinz 04-10322-01), a <b>NEW oil feed line</b> (factory practice — the Genuine reman kit J0A145702SX includes one), fresh oil + filter, and prime the oil system before the first start. Renew the diverter valve while you are in there — the original diaphragm type tears (also P0299); the updated piston valve is <b>06H145710D</b>. Skip used turbos: they carry the same wastegate wear that killed yours.'
       },
       {
         // Batch 109 (Santa Cruz 2022-24 filters x3 + Kicks 2021-24 filters x3; plugs HELD both vehicles — see batch109-research-*.md; all eBay rows grey nolisting under the 2026-12-02 item-link rule, no item verified this run) merged 2026-12-02, DEPLOY PENDING.
