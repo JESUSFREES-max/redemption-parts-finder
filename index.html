@@ -15319,6 +15319,68 @@
         companion: 'The factory turbo on the CAEB 2.0T is an <b>IHI RHF5</b> (the unit the B8 world loosely calls a "K03"); the current OE number is <b>06H145703S</b>, superseding 06H145702R / 06H145703N / 06H145703R and the earlier 06H145702-series numbers. BorgWarner\'s service cross is <b>53039880291</b> — a NEW unit, and our first pick. <b>Known failure pattern:</b> the wastegate flap and actuator linkage wear out — rattle on deceleration and a P0299 underboost code (Audi issued a TSB for exactly this wear); the cheap anti-rattle clip is <b>06J145220A</b>. Oil pooled in the charge pipes points at the turbo\'s own bearing seals — the third way these die. A swap is never just the turbo: fit the full install gasket/hardware set (Elring 948.660 / Mahle GS33929 / Victor Reinz 04-10322-01), a <b>NEW oil feed line</b> (factory practice — the Genuine reman kit J0A145702SX includes one), fresh oil + filter, and prime the oil system before the first start. Renew the diverter valve while you are in there — the original diaphragm type tears (also P0299); the updated piston valve is <b>06H145710D</b>. Skip used turbos: they carry the same wastegate wear that killed yours.'
       },
       {
+        // Batch 117 (Audi A4 B8 whole-car continuation 2026-12-03 — serviced vehicle (Vadimchik job QT-0000382) standard maintenance parts; research batch117-research-a4-wholecar.md: oil + air verified from Audi of America Executive Service charts (2012 CAEB + 2016 CAED/CPMB), cabin as Audi's own two-variant Basic/Comfort split, plugs scoped CAEB-only per NGK's own catalog; NO verified Amazon ASIN and NO verified US eBay item for any of these parts this pass — every row honestly grey under the 2026-12-02 eBay item rule, logged in demand-gaps.md. Brakes HELD entirely (PR-code split, no primary verification). DEPLOY PENDING.
+        partId: 'oil-filter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Oil Filter — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06J115403Q',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '06J115403Q', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06J115403Q', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'W 719/45', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OC 456', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'H14W30', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: '57561', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'A <b>spin-on</b> canister filter — Audi <b>06J115403Q</b> on Audi of America\'s own service charts for the 2.0T (the later charts print the same filter as <b>06J115403J</b>; same 06J115403 family, either suffix is the right filter). Maker-verified crosses: <b>MANN W 719/45</b>, <b>MAHLE OC 456</b>, <b>Hengst H14W30</b>, <b>WIX 57561</b> (FRAM PH10600 is the same cross family). <b>Traps:</b> the MANN <b>HU 6013 z cartridge</b> (06L115562 family) is the later EA888 Gen 3 filter and does <b>NOT</b> fit this car, even where a quick catalog shows it against an A4 2.0 row; and <b>06E115562A</b> on the same Audi charts is the 3.0L V6 filter, not this one. Oil spec: VW 502 00.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Engine Air Filter — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8R0133843K',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8R0133843K', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8R0133843K', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 32 130', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Flat panel filter in the engine airbox — Audi <b>8R0133843K</b> on Audi\'s own charts for the 2.0T (CAEB and CPMB cars); the maker-verified cross is <b>MANN C 32 130</b>, whose family also covers the CAED cars\' <b>8K0133843M</b> suffix. <b>Trap:</b> <b>8K0133843 with no suffix</b> (and MANN C 16 114/2) is the 3.0L V6\'s round filter — it is the number most listings wrongly attach to the 2.0T, and it will not fit this airbox.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Cabin Air Filter — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8K0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your A4 take?',
+          helpText: 'Audi charts TWO cabin filters for this car: the standard dust &amp; pollen filter (Basic, PR-9AK) and an activated-charcoal filter (Comfort, PR-9AQ) that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'Genuine VW/Audi', oemPart: '8K0819439B',
+              rows: [
+                { brand: 'Genuine VW/Audi', part: '8K0819439B', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Genuine VW/Audi', part: '8K0819439B', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'CUK 2450', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — Audi <b>8K0819439B</b> (the ETKA charcoal insert is also seen as 8K0819439A; same filter family). Maker-verified cross: <b>MANN CUK 2450</b> (MANN\'s FP 2450 is the premium anti-allergen version of the same element).' }
+          ]
+        },
+        companion: 'Behind/below the glove compartment. Audi charts both versions for this car — plain dust &amp; pollen <b>8K0819439</b> (MANN <b>CU 2450</b>) and charcoal <b>8K0819439B</b> (MANN <b>CUK 2450</b>) — same housing, your choice. A weak-blower or musty-smell complaint on a B8 is this filter more often than the blower motor.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'A4', y0: 2009, y1: 2012,
+        title: 'Spark Plugs — 2009–2012 Audi A4 (2.0T, CAEB)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H905601A',
+        rows: [
+          { brand: 'NGK', part: 'PFR7S8EG (1675)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'PFR7S8EG (1675)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H905601A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. The factory plug for the CAEB 2.0T is the <b>NGK PFR7S8EG</b> (stock no. <b>1675</b>, Laser Platinum) — Audi <b>06H905601A</b> is the same plug in an Audi box, per NGK\'s own catalog and cross data. <b>Scope warning:</b> this entry covers the <b>2009–2012 CAEB</b> cars only. The 2013+ US engines are a different plug story (the later cars split toward a longer-reach plug) and are <b>not yet verified</b> in our catalog — if your A4 is 2013 or newer, text us a photo of the engine code sticker before ordering plugs.'
+      },
+      {
         // Batch 109 (Santa Cruz 2022-24 filters x3 + Kicks 2021-24 filters x3; plugs HELD both vehicles — see batch109-research-*.md; all eBay rows grey nolisting under the 2026-12-02 item-link rule, no item verified this run) merged 2026-12-02, DEPLOY PENDING.
         partId: 'oil-filter', make: 'Hyundai', model: 'Santa Cruz', y0: 2022, y1: 2024,
         title: 'Oil Filter — 2022–2024 Hyundai Santa Cruz (2.5L & 2.5L Turbo)',
@@ -15734,7 +15796,7 @@
       },
       {
         partId: 'oil-filter', make: 'GMC', model: 'Sierra 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
-        title: 'Oil Filter — 2019–2024 GMC Sierra Sierra 1500 (2.7L Turbo)',
+        title: 'Oil Filter — 2019–2024 GMC Sierra 1500 (2.7L Turbo)',
         oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF66',
         rows: [
           { brand: 'ACDelco', part: 'PF66', price: '—', where: 'Amazon', nolisting: true },
@@ -15748,7 +15810,7 @@
       },
       {
         partId: 'spark-plugs', make: 'GMC', model: 'Sierra 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
-        title: 'Spark Plugs — 2019–2024 GMC Sierra Sierra 1500 (2.7L Turbo)',
+        title: 'Spark Plugs — 2019–2024 GMC Sierra 1500 (2.7L Turbo)',
         oemBrand: 'ACDelco (GM OEM)', oemPart: '41-106-IP',
         rows: [
           { brand: 'ACDelco', part: '41-106-IP (GM 12688094)', price: '—', where: 'Amazon', nolisting: true },
@@ -15760,7 +15822,7 @@
       },
       {
         partId: 'oil-filter', make: 'GMC', model: 'Sierra 1500', engine: '6.2L V8', y0: 2019, y1: 2021,
-        title: 'Oil Filter — 2019–2021 GMC Sierra Sierra 1500 (6.2L V8)',
+        title: 'Oil Filter — 2019–2021 GMC Sierra 1500 (6.2L V8)',
         oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63E',
         rows: [
           { brand: 'ACDelco', part: 'PF63E', price: 'See today\'s price', where: 'Amazon',
@@ -15771,7 +15833,7 @@
       },
       {
         partId: 'oil-filter', make: 'GMC', model: 'Sierra 1500', engine: '6.2L V8', y0: 2022, y1: 2024,
-        title: 'Oil Filter — 2022–2024 GMC Sierra Sierra 1500 (6.2L V8)',
+        title: 'Oil Filter — 2022–2024 GMC Sierra 1500 (6.2L V8)',
         oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63',
         rows: [
           { brand: 'ACDelco', part: 'PF63 (GM 12707246)', price: 'See today\'s price', where: 'Amazon',
@@ -15782,7 +15844,7 @@
       },
       {
         partId: 'spark-plugs', make: 'GMC', model: 'Sierra 1500', engine: '6.2L V8', y0: 2019, y1: 2024,
-        title: 'Spark Plugs — 2019–2024 GMC Sierra Sierra 1500 (6.2L V8)',
+        title: 'Spark Plugs — 2019–2024 GMC Sierra 1500 (6.2L V8)',
         oemBrand: 'ACDelco (GM OEM)', oemPart: '41-114',
         rows: [
           { brand: 'ACDelco', part: '41-114 (GM 12622441)', price: 'See today\'s price', where: 'Amazon',
