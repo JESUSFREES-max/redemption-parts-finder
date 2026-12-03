@@ -307,7 +307,8 @@
       'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
-      'Infiniti': ['Q50', 'Q60']
+      'Infiniti': ['Q50', 'Q60'],
+      'Audi': ['A4']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -324,7 +325,8 @@
         { id: 'upper-radiator-hose', name: 'Upper Radiator Hose' },
         { id: 'lower-radiator-hose', name: 'Lower Radiator Hose' }, { id: 'cooling-fan', name: 'Cooling Fan' },
         { id: 'inverter-coolant-hoses', name: 'Inverter Coolant Hoses' }, { id: 'radiator-core-support', name: 'Radiator Core Support' },
-        { id: 'radiator-cap', name: 'Radiator Cap' }, { id: 'coolant-reservoir', name: 'Coolant Reservoir' } ] },
+        { id: 'radiator-cap', name: 'Radiator Cap' }, { id: 'coolant-reservoir', name: 'Coolant Reservoir' },
+        { id: 'coolant-flange', name: 'Coolant Flange' }, { id: 'coolant-pipe', name: 'Coolant Pipe' } ] },
       { name: 'Brakes', parts: [
         { id: 'front-brake-pads', name: 'Front Brake Pads' }, { id: 'rear-brake-pads', name: 'Rear Brake Pads' },
         { id: 'front-brake-rotors', name: 'Front Brake Rotors' }, { id: 'rear-brake-rotors', name: 'Rear Brake Rotors' },
@@ -367,7 +369,7 @@
         { id: 'coolant-antifreeze', name: 'Coolant / Antifreeze' }, { id: 'transmission-fluid', name: 'Transmission Fluid' }, { id: 'brake-fluid', name: 'Brake Fluid' },
         { id: 'power-steering-fluid', name: 'Power Steering Fluid' }, { id: 'washer-fluid', name: 'Windshield Washer Fluid' } ] },
       { name: 'Belts & Hoses', parts: [
-        { id: 'serpentine-belt', name: 'Serpentine Belt' }, { id: 'belt-tensioner', name: 'Belt Tensioner' },
+        { id: 'serpentine-belt', name: 'Serpentine Belt' }, { id: 'water-pump-drive-belt', name: 'Water Pump Drive Belt' }, { id: 'belt-tensioner', name: 'Belt Tensioner' },
         { id: 'idler-pulley', name: 'Idler Pulley' }, { id: 'heater-hose', name: 'Heater Hose' },
         { id: 'vacuum-hose', name: 'Vacuum Hose' } ] },
       { name: 'Lighting', parts: [
@@ -17308,6 +17310,128 @@
                  encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+12622441+spark+plug') }
         ],
         companion: 'Iridium plug — ACDelco <b>41-114</b> is GM part number <b>12622441</b>, the same plug two ways, listed for BOTH engines in every 2021–2024 Savana manual read (2022, 2023 and 2024 tables read in full). Factory gap 0.037–0.043 in, preset — do not re-gap. <b>Trap:</b> the old 6.0L’s 41-110 does NOT carry to the 6.6L. Set of 6 (4.3L) or 8 (6.6L).'
+      },
+      {
+        partId: 'water-pump', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Water Pump & Thermostat Module — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H121026ED',
+        rows: [
+          { brand: 'Pierburg', part: '7.07152.56.0', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pierburg', part: '7.07152.56.0', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Pierburg+7.07152.56.0+water+pump') },
+          { brand: 'Graf', part: 'PA1359A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Graf', part: 'PA1359A', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Graf+PA1359A+water+pump') },
+          { brand: 'Genuine VW/Audi', part: '06H121026ED', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H121026ED', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=06H121026ED+water+pump') }
+        ],
+        companion: 'The complete pump + thermostat module for the 2.0T (EA888 — engine code CAEB on the 2012). The factory housing is <b>plastic</b> and cracks and leaks with age — first pick is the <b>Pierburg 7.07152.56.0</b>, the upgraded <b>aluminum-housing</b> version of this exact module. ⚠️ Do NOT order Pierburg 7.07152.08.0 — same family, but a PLASTIC housing. Always replace the pump drive belt <b>06H121605E</b> and the coolant-pipe seal ring <b>WHT006407</b> with the pump (Audi TSB 19-13-40 calls for them together). Pump bolts are one-time-use: N10700202 ×2, N10470705 ×3, N91068001 ×3.'
+      },
+      {
+        partId: 'water-pump-drive-belt', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Water Pump Drive Belt — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H121605E',
+        rows: [
+          { brand: 'Continental (ContiTech)', part: 'TB915', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Continental (ContiTech)', part: 'TB915', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Continental+TB915+water+pump+belt') },
+          { brand: 'Genuine VW/Audi', part: '06H121605E', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H121605E', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=06H121605E+belt') }
+        ],
+        companion: 'The short toothed belt that drives the water pump — it lives behind the pump module and is replaced WITH the pump, never reused. Crosses: Continental / ContiTech <b>TB915</b>, Febi 36227, Gates 5698XS, Dayco 941024.'
+      },
+      {
+        partId: 'coolant-flange', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Rear Coolant Flange — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H121132H',
+        rows: [
+          { brand: 'Febi Bilstein', part: '173097', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Febi Bilstein', part: '173097', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Febi+173097+coolant+flange') },
+          { brand: 'Genuine VW/Audi', part: '06H121132H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H121132H', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=06H121132H+flange') }
+        ],
+        companion: 'Plastic flange at the back of the cylinder head — a known coolant-leak point on the 2.0T, and it sits in the same corner as the water pump, so it is cheap insurance while the pump is out. <b>Febi Bilstein 173097</b> is the direct cross for 06H121132H. Aluminum aftermarket versions of this flange are also sold on Amazon and eBay.'
+      },
+      {
+        partId: 'coolant-pipe', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Coolant Pipe — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H121065D',
+        rows: [
+          { brand: 'Rein Automotive', part: 'CHU0774', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rein Automotive', part: 'CHU0774', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Rein+CHU0774+coolant+pipe') },
+          { brand: 'Genuine VW/Audi', part: '06H121065D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H121065D', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=06H121065D+pipe') }
+        ],
+        companion: 'The hard coolant pipe Audi TSB 19-13-40 names alongside the water pump — replace it and its seal ring <b>WHT006407</b> when the pump is done. The <b>Rein CHU0774</b> is the upgraded full-aluminum version of this pipe (per CRP Automotive, Rein\'s parent) and includes the O-ring.'
+      },
+      {
+        partId: 'coolant-pipe', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Coolant Pipe Seal Ring — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'WHT006407',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'WHT006407', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'WHT006407', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=WHT006407+seal+ring') }
+        ],
+        companion: 'The seal ring between the coolant pipe and the water pump. Audi TSB 19-13-40 calls for a NEW one every time the pump and pipe come apart — never reuse the old ring; a reused ring is the leak you will be back for. (The Rein CHU0774 aluminum pipe in the listing above includes this ring.)'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=G12E0501GRTU+coolant') }
+        ],
+        companion: 'The correct coolant for this car — the VW G12 family (G12++ / G13 / G12evo, spec TL 774), pink/violet and <b>50/50 premixed</b>: pour it in straight, no water to add. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. The system holds about 8.5 quarts total; a water-pump drain-and-refill takes roughly 5–6 quarts, so two gallons cover the job with top-off to spare.'
+      },
+      {
+        partId: 'coolant-reservoir', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Coolant Expansion Tank — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0121403AC',
+        rows: [
+          { brand: 'Rein Automotive', part: 'EPT0153', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rein Automotive', part: 'EPT0153', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=Rein+EPT0153+reservoir') },
+          { brand: 'Genuine VW/Audi', part: '8K0121403AC', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0121403AC', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=8K0121403AC+tank') }
+        ],
+        companion: 'These tanks yellow, crack and weep with age — if yours is discolored, cracked at the seams, or the low-coolant warning nags with a full tank, swap it while the system is drained. Rein\'s tank is EPT0153 (EPK0153 is the kit with cap). The cap itself is separate — 3B0121321, 1.5 bar; see the Radiator Cap listing.'
+      },
+      {
+        partId: 'radiator-cap', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Expansion Tank Cap (1.5 Bar) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '3B0121321',
+        rows: [
+          { brand: 'URO Parts', part: '3B0121321', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00BQS8AE8?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: '3B0121321', price: 'See today\'s price', where: 'eBay',
+            url: 'https://rover.ebay.com/rover/1/711-53200-19255-0/1?campid=5339257663&mpre=' +
+                 encodeURIComponent('https://www.ebay.com/sch/i.html?_nkw=3B0121321+cap') }
+        ],
+        companion: 'The 1.5 bar (22 psi) cap for the expansion tank. A weak cap lets coolant boil off slowly and mimics a leak — if the system won\'t hold pressure on a test, suspect the cap before the tank. Crosses: Febi 40722, MotoRad T49.'
       }
 
     ];
