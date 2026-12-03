@@ -317,6 +317,7 @@
         { id: 'timing-belt-kit', name: 'Timing Belt Kit' }, { id: 'timing-chain-kit', name: 'Timing Chain Kit' },
         { id: 'engine-mount', name: 'Engine Mount' }, { id: 'valve-cover-gasket', name: 'Valve Cover Gasket' },
         { id: 'oil-pan-gasket', name: 'Oil Pan Gasket' }, { id: 'head-gasket-set', name: 'Head Gasket Set' },
+        { id: 'intake-manifold-gasket', name: 'Intake Manifold Gasket' },
         { id: 'pcv-valve', name: 'PCV Valve' }, { id: 'crank-position-sensor', name: 'Crankshaft Position Sensor' },
         { id: 'cam-position-sensor', name: 'Camshaft Position Sensor' } ] },
       { name: 'Cooling', parts: [
@@ -326,7 +327,8 @@
         { id: 'lower-radiator-hose', name: 'Lower Radiator Hose' }, { id: 'cooling-fan', name: 'Cooling Fan' },
         { id: 'inverter-coolant-hoses', name: 'Inverter Coolant Hoses' }, { id: 'radiator-core-support', name: 'Radiator Core Support' },
         { id: 'radiator-cap', name: 'Radiator Cap' }, { id: 'coolant-reservoir', name: 'Coolant Reservoir' },
-        { id: 'coolant-flange', name: 'Coolant Flange' }, { id: 'coolant-pipe', name: 'Coolant Pipe' } ] },
+        { id: 'coolant-flange', name: 'Coolant Flange' }, { id: 'coolant-pipe', name: 'Coolant Pipe', aka: ['Coolant Pipe O-Ring', 'Coolant Pipe Seal Ring'] },
+        { id: 'coolant-temp-sensor-seal', name: 'Coolant Temp Sensor Seal & Clip' } ] },
       { name: 'Brakes', parts: [
         { id: 'front-brake-pads', name: 'Front Brake Pads' }, { id: 'rear-brake-pads', name: 'Rear Brake Pads' },
         { id: 'front-brake-rotors', name: 'Front Brake Rotors' }, { id: 'rear-brake-rotors', name: 'Rear Brake Rotors' },
@@ -15152,6 +15154,46 @@
         companion: 'The seal ring between the coolant pipe and the water pump. Audi TSB 19-13-40 calls for a NEW one every time the pump and pipe come apart — never reuse the old ring; a reused ring is the leak you will be back for. (The Rein CHU0774 aluminum pipe in the listing above includes this ring.)'
       },
       {
+        partId: 'intake-manifold-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Intake Manifold Gaskets — Upper Runner Set (Set of 4) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H129717A',
+        rows: [
+          { brand: 'Elring', part: '330.170 (Set of 4)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/356902641757?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Elring', part: '330.170', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H129717A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H129717A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One gasket per intake runner — FOUR of these (OE 06H129717A) seal the intake manifold, and the manifold has to come off to reach the water pump on this engine, so these are renewed while it is off. First pick is the <b>Elring 330.170</b> set of 4 — Elring is the OE-tier gasket maker. (The eBay set listing\'s own fitment table lists only the flex-fuel cars, but 06H129717A / Elring 330.170 is the cataloged gasket for the CAEB 2.0T too — ECS Tuning and the Elring catalog both cross it.) The lower manifold gasket (06F129717D) is listed right below — the job needs both.'
+      },
+      {
+        partId: 'intake-manifold-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Intake Manifold Gasket — Lower — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06F129717D',
+        rows: [
+          { brand: 'Elring', part: '655.840', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/364070649884?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Elring', part: '655.840', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06F129717D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06F129717D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The single lower intake manifold gasket (OE 06F129717D) — renewed together with the four upper runner gaskets above whenever the manifold comes off. First pick is <b>Elring 655.840</b>; the same gasket also crosses to Victor Reinz 71-36072-00 and Mahle MS19406.'
+      },
+      {
+        partId: 'coolant-temp-sensor-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Coolant Temp Sensor O-Ring & Retaining Clip — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'N90316802',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'N90316802 (O-Ring)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/227485542762?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Genuine VW/Audi', part: '032121142 (Retaining Clip)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/820427339993?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Genuine VW/Audi', part: 'N90316802 (O-Ring)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '032121142 (Retaining Clip)', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: 'The coolant temperature sensor seals with a small O-ring (OE <b>N90316802</b>) and is held in by a spring retaining clip (OE <b>032121142</b> — Febi\'s cross for the clip is 12408). Both are disturbed whenever the rear coolant flange / pipe work is done, and the old O-ring is never reused — a flattened ring is a slow coolant leak. The clip is plastic and goes brittle with age; renew it with the ring. Both verified listings above are VW dealer sellers.'
+      },
+      {
         partId: 'coolant-antifreeze', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
         title: 'Coolant / Antifreeze — G12evo Premix — 2009–2016 Audi A4 (2.0T)',
         oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
@@ -15690,7 +15732,7 @@
         h += '<details class="cat"><summary>' + esc(c.name) + ' <span class="count" data-orig="(' + c.parts.length + ' parts)">(' + c.parts.length + ' parts)</span></summary><div class="part-grid">';
         for (var j = 0; j < c.parts.length; j++) {
           var p = c.parts[j];
-          PARTS[p.id] = { name: p.name, cat: c.name };
+          PARTS[p.id] = { name: p.name, cat: c.name, aka: p.aka || [] };
           h += '<button type="button" class="part-btn" data-part="' + p.id + '" onclick="selectPart(\'' + p.id + '\', this)">' + esc(p.name) + '<span class="incat" hidden>\u2713 In catalog</span></button>';
         }
         h += '</div></details>';
@@ -16240,14 +16282,21 @@
       var words = q.split(' ');
       var hits = [];
       for (var id in PARTS) {
-        var n = normPartName(PARTS[id].name), rank = 0;
-        if (n.indexOf(q) === 0) rank = 3;
-        else if ((' ' + n).indexOf(' ' + q) >= 0) rank = 2;
-        else if (n.indexOf(q) >= 0) rank = 1;
-        else if (words.length > 1) {
-          var all = true;
-          for (var w = 0; w < words.length; w++) if (n.indexOf(words[w]) < 0) { all = false; break; }
-          if (all) rank = 1;
+        // A part type may carry aka names (e.g. 'Coolant Pipe O-Ring' for
+        // Coolant Pipe) — the best rank across the canonical name and every
+        // aka wins; the row still displays the canonical name.
+        var names = [PARTS[id].name].concat(PARTS[id].aka || []), rank = 0;
+        for (var k = 0; k < names.length; k++) {
+          var n = normPartName(names[k]), r = 0;
+          if (n.indexOf(q) === 0) r = 3;
+          else if ((' ' + n).indexOf(' ' + q) >= 0) r = 2;
+          else if (n.indexOf(q) >= 0) r = 1;
+          else if (words.length > 1) {
+            var all = true;
+            for (var w = 0; w < words.length; w++) if (n.indexOf(words[w]) < 0) { all = false; break; }
+            if (all) r = 1;
+          }
+          if (r > rank) rank = r;
         }
         if (rank) hits.push({ id: id, rank: rank, name: PARTS[id].name });
       }
