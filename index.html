@@ -297,7 +297,7 @@
       'Ram': ['1500', '2500', '3500', 'ProMaster'],
       'Dodge': ['Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Journey'],
       'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Gladiator', 'Renegade'],
-      'Nissan': ['Altima', 'Sentra', 'Rogue', 'Kicks', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
+      'Nissan': ['Altima', 'Sentra', 'Rogue', 'Kicks', 'Versa', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX'],
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
@@ -15137,8 +15137,9 @@
         title: 'Coolant Pipe — 2009–2016 Audi A4 (2.0T)',
         oemBrand: 'Genuine VW/Audi', oemPart: '06H121065D',
         rows: [
+          { brand: 'Rein Automotive', part: 'CHU0774', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/327430611004?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
           { brand: 'Rein Automotive', part: 'CHU0774', price: '—', where: 'Amazon', nolisting: true },
-          { brand: 'Rein Automotive', part: 'CHU0774', price: '—', where: 'eBay', nolisting: true },
           { brand: 'Genuine VW/Audi', part: '06H121065D', price: '—', where: 'Amazon', nolisting: true },
           { brand: 'Genuine VW/Audi', part: '06H121065D', price: '—', where: 'eBay', nolisting: true }
         ],
@@ -15304,6 +15305,52 @@
           { brand: 'WIX', part: 'WP10447', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'In-cabin microfilter — Nissan <b>27277-6CA0A</b> (current number 27277-6CA1A is the same filter). WIX WP10447 is the maker cross for the Kicks application.'
+      }
+,
+      {
+        // Batch 110 (Versa 2020-25 x4 — NEW model; every number verified FOR THE VERSA by name, see batch110-research-versa.md; Nissan plug box number HELD, type published per Altima L34 precedent; all eBay rows grey nolisting under the 2026-12-02 item-link rule) merged 2026-12-02, DEPLOY PENDING.
+        partId: 'oil-filter', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Oil Filter — 2020–2025 Nissan Versa (1.6L)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '51358', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH6607', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Nissan <b>15208-65F0E</b>, the standard Nissan filter, confirmed for the Versa 1.6L (HR16DE) in per-year Versa tables. This is the short can — the taller PH7317 / WIX 57356 size belongs to other Nissans; match the numbers above.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Engine Air Filter — 2020–2025 Nissan Versa (1.6L)',
+        oemBrand: 'Nissan (OEM)', oemPart: '16546-5RB1A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '16546-5RB1A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '16546-5RB1A', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA10908', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter in the engine airbox — Nissan <b>16546-5RB1A</b> for the 2020–2025 Versa 1.6L (WIX WA10908 is the maker cross named for this car). The older Versa (2012–2019) uses a different element — do not carry its number over.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Cabin Air Filter — 2020–2025 Nissan Versa (1.6L)',
+        oemBrand: 'Nissan (OEM)', oemPart: '27277-6CA0A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '27277-6CA0A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '27277-6CA0A', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP10447', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'In-cabin microfilter — Nissan <b>27277-6CA0A</b> (current number 27277-6CA1A is the same filter). WIX WP10447 is the maker cross named for the Versa application.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Spark Plugs — 2020–2025 Nissan Versa (1.6L)',
+        oemBrand: 'NGK (OE type)', oemPart: 'DILKAR6K-11 (Nissan OE number pending dealer confirmation)',
+        rows: [
+          { brand: 'NGK', part: 'DILKAR6K-11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILKAR6K-11', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4, iridium, gap 0.043 in (1.1 mm). The plug TYPE is <b>NGK DILKAR6K-11</b>, printed in Nissan\'s own Versa owner\'s-manual specification tables (2020, 2023 and 2025 read). <b>Honest note:</b> Nissan\'s boxed 22401-series number for this plug is not yet confirmed from a Nissan catalog, so the verified NGK type carries this entry. <b>Warning:</b> the older Versa\'s LZKAR6AP-11 plug does NOT fit this generation.'
       }
 
     ];
