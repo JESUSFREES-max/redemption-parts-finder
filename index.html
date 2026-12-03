@@ -297,9 +297,9 @@
       'Ram': ['1500', '2500', '3500', 'ProMaster'],
       'Dodge': ['Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Journey'],
       'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Gladiator', 'Renegade'],
-      'Nissan': ['Altima', 'Sentra', 'Rogue', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
+      'Nissan': ['Altima', 'Sentra', 'Rogue', 'Kicks', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX'],
-      'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
+      'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
@@ -15232,6 +15232,78 @@
             url: 'https://www.ebay.com/itm/227607391837?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
         ],
         companion: 'The 1.5 bar (22 psi) cap for the expansion tank. A weak cap lets coolant boil off slowly and mimics a leak — if the system won\'t hold pressure on a test, suspect the cap before the tank. Crosses: Febi 40722, MotoRad T49.'
+      },
+      {
+        // Batch 109 (Santa Cruz 2022-24 filters x3 + Kicks 2021-24 filters x3; plugs HELD both vehicles — see batch109-research-*.md; all eBay rows grey nolisting under the 2026-12-02 item-link rule, no item verified this run) merged 2026-12-02, DEPLOY PENDING.
+        partId: 'oil-filter', make: 'Hyundai', model: 'Santa Cruz', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Hyundai Santa Cruz (2.5L & 2.5L Turbo)',
+        oemBrand: 'Hyundai/Kia (OEM)', oemPart: '26350-2S000',
+        rows: [
+          { brand: 'Hyundai/Kia (OEM)', part: '26350-2S000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Kia (OEM)', part: '26350-2S000', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ECOGARD', part: 'S11914', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10514', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE filter kit (element + seals) — Hyundai <b>26350-2S000</b>, one cartridge serves both Santa Cruz engines (2.5L and 2.5L Turbo). <b>Not the old spin-on 26300-35505</b> — the Smartstream 2.5 uses a cartridge housing; a spin-on can will not fit.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Hyundai', model: 'Santa Cruz', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 Hyundai Santa Cruz (2.5L & 2.5L Turbo)',
+        oemBrand: 'Hyundai/Kia (OEM)', oemPart: '28113-L1000',
+        rows: [
+          { brand: 'WIX', part: 'WA11090', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B09T4QG64B?tag=redemptionm06-20' },
+          { brand: 'Hyundai/Kia (OEM)', part: '28113-L1000', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12816', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter in the engine airbox — Hyundai <b>28113-L1000</b> for both Santa Cruz engines (Premium Guard\'s maker interchange names the Santa Cruz 2.5L directly against this number). The Hybrid-only sibling element 28113-L5100 does NOT fit — the Santa Cruz has no hybrid version.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Hyundai', model: 'Santa Cruz', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Hyundai Santa Cruz (2.5L & 2.5L Turbo)',
+        oemBrand: 'Hyundai/Kia (OEM)', oemPart: '97133-L1000',
+        rows: [
+          { brand: 'Hyundai/Kia (OEM)', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Kia (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12820', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ECOGARD', part: 'XC11893', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — Hyundai <b>97133-L1000</b>. The same element is also sold under 97133-L0000 / 97133-N9100 in Hyundai\'s numbering (one filter, several labels — FRAM CF12820 family); match any of those numbers on the old filter.'
+      },
+      {
+        partId: 'oil-filter', make: 'Nissan', model: 'Kicks', y0: 2021, y1: 2024,
+        title: 'Oil Filter — 2021–2024 Nissan Kicks (1.6L)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '51358', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH6607', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Nissan <b>15208-65F0E</b>, the standard Nissan filter, confirmed for the Kicks 1.6L (HR16DE). This is the short can — the taller PH7317 / WIX 57356 size belongs to other Nissans; match the numbers above.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Nissan', model: 'Kicks', y0: 2021, y1: 2024,
+        title: 'Engine Air Filter — 2021–2024 Nissan Kicks (1.6L)',
+        oemBrand: 'Nissan (OEM)', oemPart: '16546-5RB1A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '16546-5RB1A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '16546-5RB1A', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA10908', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter in the engine airbox — Nissan <b>16546-5RB1A</b> for the facelift Kicks (WIX WA10908 is the maker cross). The pre-facelift cars (2018–2020) list an earlier number, 16546-5RA0A — check the number on your old filter if your Kicks is a 2021 built early in the run.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Nissan', model: 'Kicks', y0: 2021, y1: 2024,
+        title: 'Cabin Air Filter — 2021–2024 Nissan Kicks (1.6L)',
+        oemBrand: 'Nissan (OEM)', oemPart: '27277-6CA0A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '27277-6CA0A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '27277-6CA0A', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP10447', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'In-cabin microfilter — Nissan <b>27277-6CA0A</b> (current number 27277-6CA1A is the same filter). WIX WP10447 is the maker cross for the Kicks application.'
       }
 
     ];
