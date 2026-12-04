@@ -303,7 +303,7 @@
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
-      'BMW': ['3 Series', '5 Series', 'X3', 'X5'],
+      'BMW': ['3 Series', '5 Series', 'X3', 'X5', 'X7'],
       'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
@@ -16403,6 +16403,132 @@
           { brand: 'Genuine VW/Audi', part: '06K905601M', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Set of 4 — Audi <b>06K905601M</b> = NGK <b>SILFER8C7ES</b> (stock <b>94712</b>) for the facelift Gen-4 Q5, from NGK catalog data listing the facelift engine codes from 09/2020 (the 94712 cross names the DPAA code among them); <b>06Q905601A</b> is also verified for this plug family. Do NOT use the 2018–2020 Gen-3 plug (PLFER7A8EG) in a facelift car — the generations take different plugs.'
+      },
+      // Batch 122 (BMW X7 G07 xDrive40i standard four 2019-2022; Mercedes-Benz S-Class W222 facelift 2018-2020 — S450 M276 + S560 M176 engine-scoped oil/plugs, S450 air, chassis-wide cabin; S560 air HELD, no primary source names its OE number; every number verified for the X7 / S-Class BY NAME in maker catalog + dealer-catalog-grade data (research batch122-research-x7.md / batch122-research-sclass.md); NO verified Amazon ASIN and NO verified eBay item for any part in this batch — every row honestly grey under the verified-listing-only rule, logged in demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
+      {
+        partId: 'oil-filter', make: 'BMW', model: 'X7', y0: 2019, y1: 2022,
+        title: 'Oil Filter — 2019–2022 BMW X7 xDrive40i (3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '11428583898',
+        rows: [
+          { brand: 'BMW (OEM)', part: '11428583898', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11428583898', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6022 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1146 D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL7575', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit — BMW <b>11428583898</b> for the G07 X7 xDrive40i B58 (supplier listings name the X7 G07 for this number; the paired OE number <b>11427826799</b> is the same element — the X5 G05 entry headlines that number). Maker-verified crosses: <b>MANN HU 6022 z</b>, <b>MAHLE OX 1146 D</b>, <b>WIX WL7575</b>. <b>Traps:</b> 11428575211 is the B48 2.0L filter and does NOT fit the B58; the 2023+ LCI car is NOT covered here — held rather than guessed.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: 'X7', y0: 2019, y1: 2022,
+        title: 'Engine Air Filter — 2019–2022 BMW X7 xDrive40i (3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718577171',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718577171', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718577171', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 038', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4625', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA9895', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Single panel element — BMW <b>13718577171</b>; a MANN listing names the X7 G07 explicitly for the <b>C 28 038</b> cross, with <b>MAHLE LX 4625</b> and <b>WIX WA9895</b> on the same verified chain. <b>Conflict disclosed:</b> some X7 catalog data groups the taller sedan element chain (13718577170 → 13718691835, MANN C 28 037) with this car, while the X5 G05 data treats that element as a different, taller part — the two chains are NOT merged here; order by the number on your old filter if they differ. <b>Traps:</b> 13718613250/251 are the V8 xDrive50i/M50i left/right pair, not the B58 single filter.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: 'X7', y0: 2019, y1: 2022,
+        title: 'Cabin Air Filter — 2019–2022 BMW X7 xDrive40i (3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 23 014-2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter SET of two charcoal cartridges below the glovebox — BMW <b>64115A1BDB6</b>; MANN\'s official FreciousPlus overview names the X7 (G07) directly for the <b>CUK 23 014-2</b> / <b>FP 23 014-2</b> set. Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same fitment family — same housing, check by VIN if your car lists it. <b>Trap:</b> 64119382886 is the X3/G20 cabin set and does NOT fit the G07.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: 'X7', y0: 2019, y1: 2022,
+        title: 'Spark Plugs — 2019–2022 BMW X7 xDrive40i (3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 6 — BMW <b>12122455258</b> (current number 12125A4EF60) = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>); the plug generation table lists the G05/G06/G07 40i by name and DENSO\'s official OE cross pairs this BMW number with the NGK type. The X7 is Gen-2/B58TU from launch. <b>Trap:</b> the Gen-1 B58 plug 12120040551 / NGK 94201 pushed by generic \'B58\' pages is WRONG for the X7.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', engine: '3.0L V6 (M276)', y0: 2018, y1: 2020,
+        title: 'Oil Filter — 2018–2020 Mercedes-Benz S450 (3.0L V6 (M276))',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2761800009',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2761800009', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2761800009', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7025 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E129H D222', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 814D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — Mercedes <b>A2761800009</b> (element A2761840025) for the US W222 S450 with the M276 biturbo V6. Maker-verified crosses: <b>MANN HU 7025 z</b>, <b>Hengst E129H D222</b>, <b>MAHLE OX 814D</b>. <b>Trap:</b> European S450 cars use the M256 inline-6, a different engine with different parts — EU catalog lists do not apply to the US car.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', engine: '4.0L V8 (M176)', y0: 2018, y1: 2020,
+        title: 'Oil Filter — 2018–2020 Mercedes-Benz S560 (4.0L V8 (M176))',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A1761800800',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A1761800800', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A1761800800', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E155H01 D122', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1236D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — Mercedes <b>A1761800800</b> for the W222 S560 M176 V8; the Hengst kit <b>E155H01 D122</b> is named for the S560 W222 explicitly, with <b>MAHLE OX 1236D</b> on the same cross. <b>Trap:</b> A2781800009 is the earlier M278 (S550) filter — some suppliers sloppily list it against the M176; it is a different filter.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', engine: '3.0L V6 (M276)', y0: 2018, y1: 2020,
+        title: 'Engine Air Filter — 2018–2020 Mercedes-Benz S450 (3.0L V6 (M276))',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2760940504',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2760940504', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2760940504', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 21 020', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E1143L', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'K&N', part: '33-5032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Mercedes <b>A2760940504</b> for the US S450 M276 biturbo. Maker-verified crosses: <b>MANN C 21 020</b>, <b>Hengst E1143L</b>; the <b>K&N 33-5032</b> listing names the 2018–2020 S450 by name. <b>Trap:</b> A2760940004 / MANN C 43 139 is the earlier naturally-aspirated M276 element (424 mm) — it does NOT fit the biturbo S450.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2018, y1: 2020,
+        title: 'Cabin Air Filter — 2018–2020 Mercedes-Benz S-Class (W222, S450 + S560)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2228300318',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2228300318', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2228300318', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2228300418', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 27 021-2', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E3939LC-2', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LAK 1377/S', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: '1987435546', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'TWO-ELEMENT set in ONE location — a matched pair sitting in a V under the passenger dash (unlike the W213 E-Class two-location system). Mercedes <b>A2228300318</b> is the standard car; cars with the P21 Air Quality Package take <b>A2228300418</b> — both cross to the same aftermarket set: <b>MANN CUK 27 021-2</b> (FP 27 021-2 is the FreciousPlus version), <b>Hengst E3939LC-2</b>, <b>MAHLE LAK 1377/S</b>, <b>Bosch 1987435546</b>. Chassis-wide for the W222 — same set for S450 and S560.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'S-Class', engine: '3.0L V6 (M276)', y0: 2018, y1: 2020,
+        title: 'Spark Plugs — 2018–2020 Mercedes-Benz S450 (3.0L V6 (M276))',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A0041598103',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8D7S (95875)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8D7S (95875)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'ZR6SII3320', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A0041598103', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 6, gap <b>0.7 mm</b>, torque 23 Nm — Mercedes <b>A0041598103</b> for the M276; the OE supplier plug is <b>Bosch ZR6SII3320</b>, with NGK <b>SILZKFR8D7S</b> (stock <b>95875</b>) as the verified cross. M276 plugs are indexed — tech sources recommend genuine plugs on this engine; if you run the cross, check the electrode position against the old plug.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'S-Class', engine: '4.0L V8 (M176)', y0: 2018, y1: 2020,
+        title: 'Spark Plugs — 2018–2020 Mercedes-Benz S560 (4.0L V8 (M176))',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2701590700',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8E7S (90654)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8E7S (90654)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2701590700', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 8 — Mercedes <b>A2701590700</b> (earlier numbers A0041597903 / A0041597003) = NGK <b>SILZKFR8E7S</b> (stock <b>90654</b>), verified via the NGK OE cross with M176 engine attribution — the same OE plug family the M274/M264 cars use, here on the V8. Do NOT use the S450 M276 plug (A0041598103) in the M176.'
       }
 
     ];
