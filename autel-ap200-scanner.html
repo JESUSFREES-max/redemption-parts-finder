@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="The Autel MaxiAP AP200 Bluetooth scanner reads what most scanners miss: Toyota &amp; Lexus hybrid detail sub-codes. Check Amazon and eBay side by side — from Redemption Parts Finder." />
+    <link rel="icon" href="data:," />
+    <title>Autel MaxiAP AP200 Bluetooth Scanner — Reads Toyota &amp; Lexus Hybrid Codes — Redemption Parts Finder</title>
+    <style>
+      :root {
+        --navy: #0f2439;
+        --gold: #b48327;
+        --gold-dark: #96690f;
+        --bg: #f1f5f9;
+        --card: #ffffff;
+        --border: #d7dee6;
+        --ink: #1e2a36;
+        --muted: #5b6b7a;
+        --sky: #0284c7;
+        --pill-bg: #e8edf2;
+        --pill-ink: #5b6b7a;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+      }
+
+      /* ---------- Header ---------- */
+      .site-header {
+        background: var(--navy);
+        border-bottom: 4px solid var(--gold);
+        padding: 20px 16px 18px;
+        text-align: center;
+      }
+      .site-header .brand {
+        margin: 0;
+        color: #ffffff;
+        font-weight: 800;
+        font-size: clamp(1.25rem, 5.5vw, 1.75rem);
+        letter-spacing: 0.04em;
+        line-height: 1.2;
+      }
+      .site-header .subline {
+        margin: 6px 0 0;
+        color: var(--gold);
+        font-weight: 600;
+        font-size: clamp(0.9rem, 3.8vw, 1.05rem);
+        letter-spacing: 0.02em;
+      }
+
+      /* ---------- Scripture line ---------- */
+      .scripture {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 16px 20px 4px;
+        text-align: center;
+        font-size: 0.98rem;
+        color: var(--ink);
+      }
+      .scripture .name {
+        color: var(--sky);
+        font-weight: 800;
+      }
+
+      /* ---------- Layout ---------- */
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 14px 14px 8px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 22px 20px;
+        margin-bottom: 16px;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(1.55rem, 6vw, 2.1rem);
+        line-height: 1.2;
+        color: var(--navy);
+      }
+      h2 {
+        margin: 0 0 12px;
+        font-size: 1.2rem;
+        line-height: 1.3;
+        color: var(--navy);
+      }
+      p { margin: 0 0 12px; }
+      p:last-child { margin-bottom: 0; }
+      ul {
+        margin: 0;
+        padding-left: 1.25em;
+      }
+      li { margin-bottom: 8px; }
+      li:last-child { margin-bottom: 0; }
+
+      /* ---------- Buy table ---------- */
+      .buy-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.98rem;
+      }
+      .buy-table th,
+      .buy-table td {
+        border: 1px solid var(--border);
+        padding: 12px 10px;
+        text-align: left;
+        vertical-align: middle;
+      }
+      .buy-table thead th {
+        background: var(--navy);
+        color: #ffffff;
+        font-weight: 700;
+      }
+      .buy-table .product-name { font-weight: 700; }
+      .buy-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 10px 16px;
+        background: var(--gold);
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.98rem;
+        line-height: 1.25;
+        text-decoration: none;
+        border-radius: 8px;
+        text-align: center;
+      }
+      .buy-btn:hover, .buy-btn:focus-visible { background: var(--gold-dark); }
+      .no-listing {
+        display: inline-flex;
+        align-items: center;
+        min-height: 36px;
+        padding: 7px 14px;
+        background: var(--pill-bg);
+        color: var(--pill-ink);
+        font-weight: 600;
+        font-size: 0.92rem;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+      .table-note {
+        margin-top: 14px;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      /* Stack the table on narrow phones so nothing scrolls sideways */
+      @media (max-width: 560px) {
+        .buy-table, .buy-table thead, .buy-table tbody, .buy-table tr, .buy-table th, .buy-table td {
+          display: block;
+          width: 100%;
+        }
+        .buy-table thead { display: none; }
+        .buy-table tr {
+          border: 1px solid var(--border);
+          border-radius: 8px;
+          overflow: hidden;
+        }
+        .buy-table td { border: none; border-top: 1px solid var(--border); }
+        .buy-table td:first-child { border-top: none; }
+        .buy-table td::before {
+          content: attr(data-label);
+          display: block;
+          font-size: 0.78rem;
+          font-weight: 700;
+          letter-spacing: 0.05em;
+          text-transform: uppercase;
+          color: var(--muted);
+          margin-bottom: 6px;
+        }
+        .buy-btn { width: 100%; }
+      }
+
+      /* ---------- Finder link ---------- */
+      .finder-line { margin-top: 16px; }
+      .finder-line a {
+        color: var(--gold-dark);
+        font-weight: 700;
+        display: inline-block;
+        padding: 8px 0;
+        min-height: 36px;
+      }
+
+      /* ---------- Install offer ---------- */
+      .offer {
+        background: var(--navy);
+        color: #ffffff;
+        border-radius: 10px;
+        padding: 22px 20px;
+        margin-bottom: 16px;
+        font-size: 1.02rem;
+      }
+      .offer p { margin: 0; }
+      .offer a {
+        color: var(--gold);
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        white-space: nowrap;
+      }
+
+      /* ---------- Footer ---------- */
+      footer {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 4px 20px 28px;
+      }
+      .disclosure {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.85rem;
+        line-height: 1.5;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px;">
+        <img src="assets/acts-4-12-artwork.jpg" alt="Acts 4:12 artwork" style="width:72px;height:72px;object-fit:cover;border-radius:6px;">
+        <img src="assets/crest.jpg" alt="Redemption Mobile Service crest" style="width:52px;height:52px;object-fit:contain;">
+        <img src="assets/qr.png" alt="QR code to the Redemption website" style="width:52px;height:52px;background:#fff;border-radius:6px;padding:3px;">
+      </div>
+      <p class="brand">REDEMPTION MOBILE SERVICE</p>
+      <p class="subline">Parts Finder · 360-772-8205 · We come to you</p>
+    </header>
+
+    <p class="scripture"><span class="name">Jesus Christ</span> — &ldquo;Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.&rdquo; — Acts 4:12 (KJV)</p>
+
+    <main>
+      <section class="card">
+        <h1>Autel MaxiAP AP200 Bluetooth Scanner</h1>
+        <p>The little phone-based dongle that reads what most scanners miss: Toyota &amp; Lexus hybrid detail codes — the 3-digit INF sub-codes in the freeze-frame data that tell you WHICH part of the hybrid system actually failed. Real owner-posted Autel diagnostic reports show them plain as day. This is gear De actually runs on the job at Redemption Mobile Service.</p>
+      </section>
+
+      <section class="card">
+        <h2>Honest fine print</h2>
+        <ul>
+          <li>Your first car make is free for life; extra makes run about $22 a year each</li>
+          <li>It reads codes — it doesn&rsquo;t run active tests</li>
+          <li>For hybrid sub-codes, this is the one that works</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Check Amazon and eBay side by side</h2>
+        <table class="buy-table">
+          <thead>
+            <tr>
+              <th scope="col">Product</th>
+              <th scope="col">Amazon</th>
+              <th scope="col">eBay</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Product" class="product-name">Autel MaxiAP AP200</td>
+              <td data-label="Amazon"><a class="buy-btn" href="https://www.amazon.com/dp/B07QD4GZW4?tag=redemptionm06-20">See today&rsquo;s price on Amazon &rarr;</a></td>
+              <td data-label="eBay"><span class="no-listing">eBay — No Listing Yet</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Every buy link in the Parts Finder lands on a verified listing for that exact product — never a search page. &ldquo;No Listing Yet&rdquo; means no verified listing exists yet, and we&rsquo;d rather show you that honestly than send you hunting.</p>
+      </section>
+
+      <section class="card">
+        <h2>Best for</h2>
+        <ul>
+          <li>Toyota and Lexus hybrid owners chasing a check-hybrid-system warning</li>
+          <li>Anyone whose basic scanner shows a hybrid code but not the detail sub-code behind it</li>
+          <li>DIYers who want dealer-style code detail from a phone app</li>
+        </ul>
+        <p class="finder-line">Looking for a part instead? <a href="https://jesusfrees-max.github.io/redemption-parts-finder/">Search the full Redemption Parts Finder &rarr;</a></p>
+      </section>
+
+      <section class="offer">
+        <p>Rather have a mechanic read it? Redemption Mobile Service — we come to you in Clackamas, Beaverton, Gresham, Vancouver and about 30 miles around. Call or text <a href="tel:+13607728205">360-772-8205</a>, or book on our main site: <a href="https://jesusfrees-max.github.io/">Redemption Mobile Service — mobile mechanic, we come to you</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p class="disclosure">Disclosure: Some links in our posts are affiliate links. If you buy through one, Redemption Mobile Service may earn a small commission — at no extra cost to you. It helps keep a small local business on the road. Thank you for the support! 🙏</p>
+    </footer>
+  </body>
+</html>
