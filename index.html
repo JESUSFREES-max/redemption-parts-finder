@@ -314,10 +314,10 @@
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
     var CATEGORIES = [
       { name: 'Engine', parts: [
-        { id: 'timing-belt-kit', name: 'Timing Belt Kit' }, { id: 'timing-chain-kit', name: 'Timing Chain Kit' },
-        { id: 'engine-mount', name: 'Engine Mount' }, { id: 'valve-cover-gasket', name: 'Valve Cover Gasket' },
+        { id: 'timing-belt-kit', name: 'Timing Belt Kit' }, { id: 'timing-chain-kit', name: 'Timing Chain Kit' }, { id: 'timing-chain-tensioner', name: 'Timing Chain Tensioner' },
+        { id: 'engine-mount', name: 'Engine Mount' }, { id: 'valve-cover-gasket', name: 'Valve Cover Gasket' }, { id: 'timing-cover-gasket', name: 'Timing Cover Gasket' },
         { id: 'oil-pan-gasket', name: 'Oil Pan Gasket' }, { id: 'head-gasket-set', name: 'Head Gasket Set' },
-        { id: 'intake-manifold-gasket', name: 'Intake Manifold Gasket' }, { id: 'turbocharger', name: 'Turbocharger' },
+        { id: 'intake-manifold-gasket', name: 'Intake Manifold Gasket' }, { id: 'turbocharger', name: 'Turbocharger' }, { id: 'diverter-valve', name: 'Diverter Valve (Turbo Bypass)' },
         { id: 'pcv-valve', name: 'PCV Valve' }, { id: 'crank-position-sensor', name: 'Crankshaft Position Sensor' },
         { id: 'cam-position-sensor', name: 'Camshaft Position Sensor' } ] },
       { name: 'Cooling', parts: [
@@ -339,7 +339,7 @@
         { id: 'shock-absorber', name: 'Shock Absorber' }, { id: 'strut-assembly', name: 'Strut Assembly' },
         { id: 'control-arm', name: 'Control Arm' }, { id: 'ball-joint', name: 'Ball Joint' },
         { id: 'tie-rod-end', name: 'Tie Rod End' }, { id: 'sway-bar-link', name: 'Sway Bar Link' },
-        { id: 'wheel-hub-assembly', name: 'Wheel Bearing & Hub Assembly' }, { id: 'power-steering-pump', name: 'Power Steering Pump' },
+        { id: 'wheel-hub-assembly', name: 'Wheel Bearing & Hub Assembly' }, { id: 'strut-mount', name: 'Strut / Shock Mount' }, { id: 'power-steering-pump', name: 'Power Steering Pump' },
         { id: 'steering-rack', name: 'Rack & Pinion Steering Gear' } ] },
       { name: 'Electrical & Starting/Charging', parts: [
         { id: 'alternator', name: 'Alternator' }, { id: 'starter', name: 'Starter Motor' },
@@ -354,7 +354,8 @@
         { id: 'fuel-pump', name: 'Fuel Pump' }, { id: 'fuel-filter', name: 'Fuel Filter' },
         { id: 'fuel-injector', name: 'Fuel Injector' }, { id: 'fuel-pressure-regulator', name: 'Fuel Pressure Regulator' },
         { id: 'throttle-body', name: 'Throttle Body' }, { id: 'maf-sensor', name: 'Mass Air Flow (MAF) Sensor' },
-        { id: 'fuel-level-sending-unit', name: 'Fuel Level Sending Unit' } ] },
+        { id: 'fuel-level-sending-unit', name: 'Fuel Level Sending Unit' },
+        { id: 'high-pressure-fuel-pump', name: 'High-Pressure Fuel Pump' }, { id: 'cam-follower', name: 'HPFP Cam Follower' } ] },
       { name: 'Exhaust', parts: [
         { id: 'catalytic-converter', name: 'Catalytic Converter' }, { id: 'oxygen-sensor', name: 'Oxygen (O2) Sensor' },
         { id: 'muffler', name: 'Muffler' }, { id: 'exhaust-manifold', name: 'Exhaust Manifold' },
@@ -364,7 +365,7 @@
         { id: 'transmission-filter', name: 'Transmission Filter' }, { id: 'torque-converter', name: 'Torque Converter' },
         { id: 'complete-transmission', name: 'Complete Transmission' },
         { id: 'u-joint', name: 'Universal Joint (U-Joint)' },
-        { id: 'transmission-mount', name: 'Transmission Mount' }, { id: 'shift-cable', name: 'Shift Cable' } ] },
+        { id: 'differential-fluid', name: 'Differential Fluid' }, { id: 'transmission-mount', name: 'Transmission Mount' }, { id: 'shift-cable', name: 'Shift Cable' } ] },
       { name: 'Filters & Fluids', parts: [
         { id: 'oil-filter', name: 'Oil Filter' }, { id: 'engine-air-filter', name: 'Engine Air Filter' },
         { id: 'cabin-air-filter', name: 'Cabin Air Filter' }, { id: 'engine-oil', name: 'Engine Oil' },
@@ -15319,6 +15320,624 @@
           { brand: 'Genuine VW/Audi', part: '06H905601A', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Set of 4. The factory plug for the CAEB 2.0T is the <b>NGK PFR7S8EG</b> (stock no. <b>1675</b>, Laser Platinum) — Audi <b>06H905601A</b> is the same plug in an Audi box, per NGK\'s own catalog and cross data. <b>Scope warning:</b> this entry covers the <b>2009–2012 CAEB</b> cars only. The 2013+ US engines are a different plug story (the later cars split toward a longer-reach plug) and are <b>not yet verified</b> in our catalog — if your A4 is 2013 or newer, text us a photo of the engine code sticker before ordering plugs.'
+      },
+      {
+        // Batch 124 (Audi A4 B8 whole-car completion 2026-12-04 — serviced vehicle (Vadimchik) priority build completing the Batch 117 start: brakes resolved to PR codes from Brembo's own catalogue + FCP/ECS OE data, electrical from ETKA-mirror + maker catalogues, CAEB known-issues set from FCP/ECS/INA/Febi/Pierburg data, suspension/drivetrain from Lemförder/Meyle/Bilstein/ZF data. Research: batch124-research-brakes.md / -electrical.md / -caeb.md / -suspension-drivetrain.md. BETTER-MATERIAL-FIRST (De, 2026-12-04): where a better-built upgrade exists it leads the entry (Meyle HD control-arm kit, Bilstein B6 monotubes, aluminium sway-bar links, piston diverter valve, updated timing tensioner) with the OE-spec part listed below it. NO verified Amazon ASIN and NO verified US eBay item hunted for these rows this pass — every row honestly grey under the verified-listing-only rule, logged in demand-gaps.md. DEPLOY PENDING.
+        partId: 'front-brake-pads', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Front Brake Pads — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0698151 (family — pick your PR code below)',
+        rows: [
+          { brand: 'Brembo', part: 'P 85 098', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 85 098', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'EUR1322', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Textar', part: '2474301', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ATE', part: '13.0460-2746.2', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0698151H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your A4 have? (PR code or disc size)',
+          helpText: 'Audi built this car with TWO different front brakes that do NOT interchange — different calipers, different pad shapes, different discs. Your car\'s PR codes are on the sticker in the spare-wheel well (trunk) and inside the front cover of the service booklet — look for 1LA / 1LB (320 mm discs) or 1LT / 1LY (314 mm discs). No sticker? Measure the front disc diameter across the face: about 320 mm or about 314 mm settles it. Most US 2.0T cars are the 320 mm setup.',
+          options: [
+            { label: 'PR 1LA / 1LB — 320 mm discs (most US cars)', useEntry: true },
+            { label: 'PR 1LT / 1LY — 314 mm discs', oemBrand: 'Genuine VW/Audi', oemPart: '8K0698151A (family — FMSI D1535)',
+              rows: [
+                { brand: 'Brembo', part: 'P 85 113', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 85 113', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Textar', part: '2470601', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'ATE', part: '13.0460-7256.2', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Genuine VW/Audi', part: '8K0698151A', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 314 mm car: ATE/Teves calipers, pad shape <b>FMSI D1535</b> (155 mm wide), OE family <b>8K0698151A / F / P</b> — Brembo\'s own catalogue ties exactly those OE numbers to its <b>P 85 113</b>. Verified as a B8 2.0T variant in Brembo\'s catalogue; it is the less common US fitment, so the PR sticker check matters. Disc: 314 × 25 mm (see the front rotor entry).' }
+          ]
+        },
+        companion: 'The 320 mm car (PR <b>1LA / 1LB</b>): Lucas/TRW calipers, pad shape <b>FMSI D1322</b> (188 mm wide, with wear sensor), OE family <b>8K0698151B–L</b> (current suffix per ECS: <b>8K0698151H</b>). Maker-verified crosses from Brembo\'s own catalogue and FCP/ECS OE data: <b>Brembo P 85 098</b>, <b>Akebono EUR1322</b>, <b>Textar 2474301</b>, <b>ATE 13.0460-2746.2</b>. <b>Not this car:</b> the 345 mm front brakes (PR 1LD / 1LJ) are S4/S5 hardware — same pad shape, bigger disc; do not let a listing talk you into them for a 2.0T. The two pad families look plausible side by side and are NOT interchangeable — PR code or a tape measure first, then order.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Rear Brake Pads — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0698451 (family — FMSI D1386)',
+        rows: [
+          { brand: 'Brembo', part: 'P 85 099', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 85 099', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'EUR1018', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Textar', part: '2460601', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ATE', part: '13.0460-2747.2', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0698451B', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One rear pad serves every B8 2.0T rear brake: shape <b>FMSI D1386</b>, OE family <b>8K0698451</b> (suffixes A–G and later are supersessions of the same set), TRW calipers, no wear sensor on the rear. Maker-verified crosses: <b>Brembo P 85 099</b>, <b>Akebono EUR1018</b>, <b>Textar 2460601</b>, <b>ATE 13.0460-2747.2</b>. The pad is the same for both rear disc sizes — what changes is the hardware/clip kit: Akebono <b>EUR1018A</b> = hardware for the 300 mm cars, <b>EUR1018B</b> = hardware for the 330 mm cars. <b>Service note:</b> this car has an electric parking brake — the rear caliper motors must be retracted with a scan tool before the pistons will push back; never force them with a clamp.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Front Brake Rotors — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0615301A',
+        rows: [
+          { brand: 'Brembo', part: '09.B972.11 (from 07/2011)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.B972.11 (from 07/2011)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Brembo', part: '09.A758.11 (to 06/2011)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zimmermann', part: '100.3331.20', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Textar', part: '92160000', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0615301A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your A4 have? (PR code or disc size)',
+          helpText: 'Same split as the front pads — the PR sticker is in the spare-wheel well (trunk) and inside the service booklet cover: 1LA / 1LB = 320 mm discs, 1LT / 1LY = 314 mm discs. Or measure the front disc diameter. The two sizes do NOT interchange.',
+          options: [
+            { label: 'PR 1LA / 1LB — 320 mm discs (most US cars)', useEntry: true },
+            { label: 'PR 1LT / 1LY — 314 mm discs', oemBrand: 'Genuine VW/Audi', oemPart: 'OE suffix not yet confirmed (see note)',
+              rows: [
+                { brand: 'Brembo', part: '09.A820.11', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: '09.A820.11', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 314 × 25 mm disc for PR 1LT / 1LY cars — <b>Brembo 09.A820.11</b> is verified from Brembo\'s own catalogue for exactly this PR pairing. The Genuine disc suffix (candidates 8K0615301 / 8K0615301T) is not yet confirmed from a primary Audi source, so we list the verified Brembo disc only rather than guess an Audi number.' }
+          ]
+        },
+        companion: 'The 320 × 30 mm vented disc (PR <b>1LA / 1LB</b>, minimum thickness 28 mm), OE <b>8K0615301A</b> per FCP Euro and Zimmermann. Brembo splits its disc by build date: <b>09.A758.11</b> to 06/2011, <b>09.B972.11</b> from 07/2011 — order the one that matches your build date. One honest caution: for cars built from 07/2011 the Genuine disc suffix is still being confirmed against ETKA (Brembo\'s later disc cross-lists a Q5-family number), so on a 2012+ car the Brembo/Zimmermann rows are the safe buy. <b>Not this car:</b> 8K0615301M/K is the 345 mm S4/S5 disc. Priced each — rotors are replaced in pairs.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Rear Brake Rotors — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0615601M',
+        rows: [
+          { brand: 'Brembo', part: '08.A759.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '08.A759.11', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zimmermann', part: '100.3333.20', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0615601M', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which rear discs does your A4 have? (PR code or disc size)',
+          helpText: 'Most US 2.0T cars wear the 300 mm solid rear disc (PR 1KW). A 330 mm vented rear disc (PR 1KP) exists on S-line-style setups — measure the rear disc diameter across the face if you don\'t have the PR sticker (spare-wheel well / service booklet). The rear PADS are the same either way; the discs are not.',
+          options: [
+            { label: 'PR 1KW — 300 mm solid (standard US rear)', useEntry: true },
+            { label: 'PR 1KP — 330 mm vented', oemBrand: 'Genuine VW/Audi', oemPart: '8K0615601C',
+              rows: [
+                { brand: 'Brembo', part: '09.B040.11', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: '09.B040.11', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Zimmermann', part: '100.3334.20', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Genuine VW/Audi', part: '8K0615601C', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 330 × 22 mm VENTED rear disc — OE <b>8K0615601C</b> is published by Brembo against its <b>09.B040.11</b>, and FCP\'s 330 mm kit lists the same OE number. This is the S4-style rear brake; we have not yet documented it on a US 2.0T car, so measure before you order. Rear pads stay the D1386 set, but with the 330 mm hardware kit (Akebono EUR1018B).' }
+          ]
+        },
+        companion: 'The standard US rear: <b>300 × 12 mm SOLID</b> disc, PR <b>1KW</b>, OE <b>8K0615601B → J → M</b> (M is the current suffix, per FCP Euro\'s published OE data). Crosses: <b>Brembo 08.A759.11</b>, <b>Zimmermann 100.3333.20</b>. Minimum thickness 10 mm. Priced each — replaced in pairs. Electric parking brake: retract the caliper motors with a scan tool before service.'
+      },
+      {
+        partId: 'ignition-coils', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Ignition Coils — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '07K905715G',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '07K905715G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '07K905715G', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: '0 221 604 115', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Delphi', part: 'CE20034-12B1', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06E905115E (red-top)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Eldor', part: 'R0602S00300 (red-top)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sold each — the car takes <b>four</b>. The factory coil for every B8 2.0T (CAEB and the 2013–16 cars alike) is <b>07K905715G</b> — the current revision of the 07K905715 family (…F and everything earlier rolls up to G), and the same coil Audi also numbers <b>06H905115 / A / B</b>. ETKA-mirror data for this car lists the <b>Bosch 0 221 604 115</b> analog; Delphi\'s cross is <b>CE20034-12B1</b>. <b>The red-top question:</b> the R8-style red coil <b>06E905115E</b> (OE maker Eldor, <b>R0602S00300</b>) plugs in and is a genuine Audi part — but APR\'s published testing found it makes <b>no more power</b> than the factory coil on this engine. Buy it for the look if you like it; don\'t pay a premium expecting a performance gain. Misfire under boost on these cars is a coil or a plug (see the spark plug entry) far more often than anything exotic — swap the suspect coil to another cylinder and see if the misfire follows it before buying parts.'
+      },
+      {
+        partId: 'serpentine-belt', make: 'Audi', model: 'A4', y0: 2009, y1: 2012,
+        title: 'Serpentine (Accessory) Belt — 2009–2012 Audi A4 (2.0T, CAEB)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06B903137D',
+        rows: [
+          { brand: 'Continental', part: '6K1590', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Continental', part: '6K1590', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Gates', part: 'K060625', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Dayco', part: '5060625', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06B903137D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'A <b>6PK1590</b> belt (6 ribs, 1590 mm). Audi numbers the same belt three ways — <b>06B903137D</b>, 06B903137C and 06H903137C are one part, not three belts (Continental\'s own listing ties all three to its <b>6K1590</b>). Maker crosses: <b>Gates K060625</b>, <b>Dayco 5060625</b>. <b>Scope:</b> verified for the 2009–2012 CAEB cars; the 2013–16 belt is not yet separately verified in our catalog (the tensioner definitely changes for 2013+, so don\'t assume the belt carries over). A squeal or visible cracking at this age is the belt AND its tensioner/idler talking — see the tensioner and idler entries; replacing the belt alone on a weak tensioner buys you a second squeal.'
+      },
+      {
+        partId: 'belt-tensioner', make: 'Audi', model: 'A4', y0: 2009, y1: 2012,
+        title: 'Accessory Belt Tensioner — 2009–2012 Audi A4 (2.0T, CAEB)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H903133G',
+        rows: [
+          { brand: 'INA', part: '534 0333 10', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'INA', part: '534 0333 10', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Gates', part: 'T39122', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Litens', part: '950067', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H903133G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Automatic spring tensioner with a 70 mm pulley, aluminium housing — <b>06H903133G</b>, superseding 06H903133F (ECS and the ETKA mirror agree, and both mark it <b>up to 2012 only</b>). Maker crosses from the same ETKA analog table: <b>INA 534 0333 10</b> (INA is the OE-style supplier), <b>Gates T39122</b>, <b>Litens 950067</b>. <b>Do not mix years:</b> 2013–16 cars take a different tensioner family (candidate 06L903133D — not yet verified in our catalog); a 2009–12 tensioner on a later car is the wrong part even if it bolts up. Test yours before replacing: a healthy tensioner holds the belt drum-tight with no arm flutter at idle; flutter, chirp on cold start, or a pulley that wobbles means it is done.'
+      },
+      {
+        partId: 'idler-pulley', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Accessory Belt Idler Pulley — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H903341D',
+        rows: [
+          { brand: 'INA', part: '06H903341D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'INA', part: '06H903341D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H903341D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'A separate catalogued pulley in the accessory drive — <b>06H903341D</b>, superseding 06H903341C (FCP Euro publishes both OE numbers for this car). INA sells its version under the OE number itself, which is the easy buy. Spin it by hand with the belt off: any roughness, play or dry-bearing noise means replace it while the belt is off — it is a five-minute part now and a shredded belt later. (Not the 3.0T V6 pulley — INA 5320513100 belongs to the V6 cars.)'
+      },
+      {
+        partId: 'alternator', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Alternator — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H903016L',
+        rows: [
+          { brand: 'Bosch', part: 'AL-0891-N (new)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'AL-0891-N (new)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H903016L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which alternator does your A4 have? (output / build date)',
+          helpText: 'Audi changed the alternator mid-2012: cars built to about 05/2012 take the 140-amp unit, cars built from about 06/2012 take a 150-amp unit. The build month is on the driver\'s door-jamb label — or read the amp rating straight off the label on your old alternator, which settles it for certain.',
+          options: [
+            { label: '140 A — built to 05/2012', useEntry: true },
+            { label: '150 A — built from 06/2012', oemBrand: 'Genuine VW/Audi', oemPart: '06H903017 (family — match your suffix)',
+              rows: [
+                { brand: 'Genuine VW/Audi', part: '06H903017 (family)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 150-amp family is <b>06H903017</b> (suffixes J / T and exchange X versions; a Valeo-built 150 A also exists in this family as 06H903016S / 06H903017S). Which exact suffix a given 2013–16 car takes was not settled by a primary source in this pass — <b>match the full number on the label of the alternator coming off the car</b> before ordering. A 180-amp unit (06H903017K family) exists for high-equipment cars and is NOT the standard 2.0T fitment.' }
+          ]
+        },
+        companion: 'The 2012-and-earlier car: <b>140 A, 14 V, Bosch-built</b>, OE <b>06H903016L</b> — Bosch rates its new replacement <b>AL-0891-N</b> against exactly that OE number for the 2009–2012 A4/A5/Q5 2.0T. Before condemning the alternator, check the freewheel pulley (it is a service item on these and mimics alternator failure with noise and charging flicker) and the belt drive. A reman number you may see advertised, Bosch AL0787X, is <b>not</b> verified for this car in Bosch\'s data — don\'t order it on a cross-reference alone.'
+      },
+      {
+        partId: 'starter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Starter Motor — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H911021D',
+        rows: [
+          { brand: 'Bosch', part: '0 986 025 230 (reman)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '0 986 025 230 (reman)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H911021D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Bosch-built, 1.7 kW, 10-tooth pinion</b> — OE <b>06H911021D</b> (X/DX suffixes are the exchange units). Bosch\'s own reman data ties its <b>0 986 025 230</b> to 06H911021 / D / DX for the A4 B8 2.0 TFSI, CAEB named explicitly. <b>Trap:</b> a second starter family exists in the catalogues — 06H911024, a Denso-built 1.5 kW <b>11-tooth</b> unit marked for start-stop cars. US B8 2.0T cars were not sold with start-stop, and 10-tooth vs 11-tooth does not interchange — if a listing shows the Denso number for your US car, walk away. Slow crank on these cars is the battery (in the trunk — see the battery entry) or its connections more often than the starter; test first.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: '12V Battery — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '000915105DH (H7, 80 Ah — pick your size below)',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-94R/H7 (AGM)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-94R/H7 (AGM)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Interstate', part: 'MTP-94R/H7 (flooded)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '000915105DH', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which battery size is in your A4?',
+          helpText: 'Interstate\'s own application data lists TWO factory battery sizes for this car — Audi fitted both, picked by the car\'s PR code / equipment. The battery lives in the TRUNK, under the spare wheel. Read the group size or the Ah rating off the battery that\'s in the car (or the PR sticker near the spare): H7 / 94R = 80 Ah, H8 / 49 = 95 Ah. Replace like-for-like — size AND chemistry (AGM vs flooded) — and the new battery must be coded/adapted to the car\'s battery monitor with a scan tool.',
+          options: [
+            { label: 'Group H7 / 94R — 80 Ah', useEntry: true },
+            { label: 'Group H8 / 49 — 95 Ah', oemBrand: 'Genuine VW/Audi', oemPart: '000915105DK (H8, 95 Ah)',
+              rows: [
+                { brand: 'Interstate', part: 'MTX-49/H8 (AGM)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Interstate', part: 'MTX-49/H8 (AGM)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Interstate', part: 'MTP-49/H8 (flooded)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Genuine VW/Audi', part: '000915105DK', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The bigger battery: <b>95 Ah, group H8 / 49</b> (353 mm case) — Genuine <b>000915105DK</b> (was 8K0915105E). Interstate lists its MTX-49/H8 AGM (95 Ah, 900 CCA) and MTP-49/H8 flooded for this car. An AGM version exists in Audi\'s line at 92 Ah (000915105CE, H8-size case) — if the battery coming out is AGM, put an AGM back in.' }
+          ]
+        },
+        companion: 'There is no single "A4 battery" — Interstate\'s own catalogue carries its "multiple battery configurations" notice for this exact car, and Audi\'s OE table backs it up: <b>80 Ah H7/94R</b> (Genuine 000915105DH, was 8K0915105D, 315 mm case) and <b>95 Ah H8/49</b> (000915105DK, was 8K0915105E, 353 mm case), in flooded and AGM versions. Location: <b>trunk, under the spare wheel</b> (the engine-bay battery ended with the B7). Two rules that matter: replace <b>like-for-like</b> (size + chemistry + Ah), and <b>code the new battery</b> to the battery monitor — skipping the coding is how a new battery gets overcharged and dies young on these cars.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Wiper Blades (Front Set) — 2009–2016 Audi A4',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K1998002A',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8K1998002A (set)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K1998002A (set)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pair: <b>driver 24″ (600 mm), passenger 20″ (500 mm)</b>, flat/aero blades, push-button fit — Bosch\'s own wiper chart sizes the B8 at 24/20. The Genuine set is <b>8K1998002A</b>; the individual blades are 8K1955425 (driver) and 8K1955426 (passenger). One honest hold: Bosch sells two AeroTwin set codes against these OE numbers (A 297 S and A 298 S appear in different Bosch data for the same car), so we list the verified Genuine set rather than guess between them. Avant/allroad wagons also have a rear blade — see the rear wiper entry; the sedan has none.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Rear Wiper Blade (Avant / allroad only) — 2009–2016 Audi A4',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K9955425',
+        rows: [
+          { brand: 'Bosch', part: 'A 402 H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'A 402 H', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K9955425', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Wagon only</b> — the B8 sedan has no rear wiper at all. The Avant/allroad rear blade is <b>16″ (400 mm)</b>, OE <b>8K9955425</b>; Bosch\'s own data heads its <b>A 402 H</b> rear blade\'s OE list with exactly that number for the A4 B8 Avant and allroad.'
+      },
+      {
+        partId: 'headlight-bulb', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Headlight Bulbs — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Osram/Sylvania', oemPart: 'H7 (halogen cars — pick your headlight type below)',
+        rows: [
+          { brand: 'Osram/Sylvania', part: 'H7', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Osram/Sylvania', part: 'H7', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which headlights does your A4 have?',
+          helpText: 'US B8 A4s came with one of two headlight systems. Halogen cars have separate replaceable bulbs for low and high beam. Bi-xenon cars (the ones with the LED daytime-running-light strip) use ONE xenon burner per side for both beams — a shutter does the high beam, so there is no separate high-beam bulb to buy.',
+          options: [
+            { label: 'Halogen headlights', useEntry: true },
+            { label: 'Bi-xenon headlights (LED DRL strip)', oemBrand: 'Osram', oemPart: 'D3S',
+              rows: [
+                { brand: 'Osram', part: '66340 (D3S Xenarc)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Osram', part: '66340 (D3S Xenarc)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'One <b>D3S</b> burner per side (35 W) does low AND high beam through the bi-xenon shutter — Hella\'s maker data lists the D3S as the only xenon burner for this car, and Osram\'s D3S burner family is <b>Xenarc 66340</b>. The LED daytime-running-light strip on these cars is <b>not replaceable</b> — a dead strip is a headlight-assembly conversation, not a bulb. Ignore European bulb charts that show "D3S + H7" for this car — that is the non-US single-xenon headlight.' }
+          ]
+        },
+        companion: 'Halogen cars: <b>H7 (55 W) for low beam and the same H7 for high beam</b> — two separate bulbs per side, both H7 (Osram/Sylvania and PIAA maker charts agree). Fog lights are <b>H11</b> on both headlight types. If one side\'s halogen bulb keeps dying young, check the connector for heat damage before blaming bulbs — melted H7 connectors are a known B8 annoyance.'
+      },
+      {
+        partId: 'pcv-valve', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'PCV Valve / Oil Separator — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H103495AH (black-top — match your cap below)',
+        rows: [
+          { brand: 'Hengst', part: '06H103495AH', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hengst', part: '06H103495AH', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H103495AH', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Febi Bilstein', part: '170406', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Vaico', part: 'V10-2595', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'URO Parts', part: '06H103495AH (budget)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'What colour is the cap on the breather fitted to your car?',
+          helpText: 'This is the round unit on top of the valve cover. Audi built TWO calibrations of it and they are NOT a free swap: the black-top is the early spec your CAEB left the factory with; the clear/white-top is a higher-vacuum update that FCP Euro states must be paired with an updated front crank seal AND dealer ECM software. Match what is on the car unless you are doing the full update.',
+          options: [
+            { label: 'Black top (factory CAEB spec)', useEntry: true },
+            { label: 'Clear / white top (updated breather)', oemBrand: 'Genuine VW/Audi', oemPart: '06H103495AK',
+              rows: [
+                { brand: 'Hengst', part: '06H103495AK', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Hengst', part: '06H103495AK', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Genuine VW/Audi', part: '06H103495AK', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The <b>06H103495AK</b> "Updated Breather" (clear/white top, higher crankcase vacuum) — a live Genuine + Hengst part, and the natural spec on the later B8.5 cars. <b>On an early CAEB, fit it ONLY together with the updated front crank seal and the dealer ECM software update</b> (FCP Euro\'s own product note) — dropping the high-vacuum breather onto an un-updated early car loads the crank seals the update was designed to protect.' }
+          ]
+        },
+        companion: '<b>Known failure pattern:</b> the regulator diaphragm inside tears (typically 60–80k miles) — symptoms are a rough/hunting idle, a whistle or squeal at idle, lean and misfire codes (P0171, P0300 family), high oil consumption, and an oil cap that is suddenly very hard to pull off at idle. The serious part: a failed PCV can <b>damage the rear main seal</b> (trade-documented on these engines, in both failure directions) — and a leaking rear main mimics the same symptoms back, so test/replace this unit <b>before</b> condemning a rear main seal. Hengst is the OE supplier and sells it under the Audi number — that is the row to buy; the URO row is the honest budget option, and on a part whose calibration decides rear-main survival we\'d fit Hengst or Genuine. Always renew the seal under it (06H103484A — see the seal entry). Earlier revisions in this family: 06H103495A / B / E / AB / AC all roll into the AH.'
+      },
+      {
+        partId: 'pcv-valve', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'PCV / Oil Separator Seal — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H103484A',
+        rows: [
+          { brand: 'Elring', part: '886.660', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Elring', part: '886.660', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H103484A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The gasket between the PCV/oil separator and the cylinder-head cover — <b>06H103484A</b>, Elring <b>886.660</b> (FCP and ECS both publish the cross for the CAEB cars). It is a <b>required companion to every PCV swap</b>: reusing the old seal is how a new breather ends up with a vacuum leak of its own. (This is also the number most often mis-sold as a "valve cover gasket" for this engine — the CAEB has no conventional valve cover gasket; see that entry.)'
+      },
+      {
+        partId: 'diverter-valve', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Turbo Diverter Valve (Piston Type) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H145710D',
+        rows: [
+          { brand: 'Pierburg', part: '7.01830.13.0', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pierburg', part: '7.01830.13.0', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H145710D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>The better-built part leads here on purpose:</b> the factory-original diverter valves (06F145710B / C / G) seal boost with a rubber <b>diaphragm that tears</b> under boost and heat cycles — the result is a massive boost leak, underboost codes (P0299 / P2261) and a car that feels like the turbo quit. The <b>06H145710D</b> revision replaces the diaphragm with a <b>piston</b> — there is nothing left to tear, which is why it is the standard permanent fix, stock or tuned. Pierburg is the OEM (their number <b>7.01830.13.0</b> is the Genuine part in a Pierburg box, per FCP/ECS data). Same valve serves the 2013–16 CPMA/CPMB/CAED cars. If you are chasing a P0299, check this valve and the turbo wastegate (see the turbocharger entry) before pricing a turbo.'
+      },
+      {
+        partId: 'cam-follower', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'HPFP Cam Follower — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L109311',
+        rows: [
+          { brand: 'INA', part: '711 0244 10', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'INA', part: '711 0244 10', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L109311', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'A small bucket tappet that rides the intake cam\'s triple lobe and drives the high-pressure fuel pump — and a <b>sacrificial wear item</b> on this engine. Current service number <b>06L109311</b>, which replaced 06H109311B (parts.audiusa.com states the supersession); INA is the OE maker, their <b>711 0244 10</b> is the same follower in an INA box. <b>Why it matters:</b> when the follower wears through, the pump plunger rides the cam lobe directly — that destroys the HPFP <i>and</i> scores the intake camshaft, with low rail pressure (P0087) and metal through the fuel system. Treat it as an inspection item at every plug-interval on a CAEB, and <b>always fit a new one with a new HPFP</b>. It is a bucket follower, not the later roller design — listings calling this car\'s follower a "roller" are describing a different engine.'
+      },
+      {
+        partId: 'high-pressure-fuel-pump', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'High-Pressure Fuel Pump — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H127025Q',
+        rows: [
+          { brand: 'Bosch', part: '66809', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '66809', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H127025Q', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The cam-driven high-pressure pump for the direct-injection system, family <b>06H127025</b> — revisions run E through <b>Q</b>, and Q is the latest revision sold; Bosch is the OE supplier (Bosch <b>66809</b>). <b>Never fit a pump alone:</b> the cam follower (previous entry) is the wear part between pump and cam — a worn-through follower is what kills these pumps, and a new pump on an old follower is a comeback waiting to happen. Low rail pressure (P0087) on a CAEB = check the follower first, then the pump.'
+      },
+      {
+        partId: 'timing-chain-tensioner', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Timing Chain Tensioner (Updated Design) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06K109467K',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '06K109467K', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K109467K', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Borsehung', part: '06K109467K', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Known weak part — this is the fix, not a like-for-like swap.</b> The original tensioner (06H109467 family — N / T / AB revisions) uses a smooth piston held by a thin clip/ratchet that can fail: the piston retracts with the engine off, the chain goes slack, and on the next start it can <b>skip teeth and bend valves</b>. The factory bulletin for this exact tensioner (VW TSB 15-12-01 / 2028302 — same part in the Audi) documents start-up rattle, no-starts, P0016 correlation codes and piston-to-valve contact, and the court settlement over this failure covered the <b>2009–2012 A4</b> by name (that extended coverage has since expired). The updated <b>06K109467K</b> has a ribbed ratcheting piston that cannot retract — ECS, FCP and Febi all confirm K as the current service part superseding N/T/AB. <b>How to check yours:</b> pull the inspection plug in the lower timing cover (passenger wheel well) — smooth piston = old design, replace it regardless of mileage, together with the chain; on the new design, about 7 or more ribs showing = the chain itself is stretched. A 1–3 second rattle on cold start is this part announcing itself — do not ignore it.'
+      },
+      {
+        partId: 'timing-chain-kit', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Timing Chain Kit — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06K109158BP',
+        rows: [
+          { brand: 'INA', part: 'ZC-76340 (kit)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'INA', part: 'ZC-76340 (kit)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Febi Bilstein', part: '102196 (kit)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Febi Bilstein', part: '45956 (chain only)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K109158BP (chain only)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The main camshaft chain: the CAEB original was <b>06H109158J</b>, superseded through 06H109158L into the current <b>06K109158</b> family (ECS headlines the Genuine chain as 06K109158BP with the full revision chain published). Kit picks that name this engine: <b>INA ZC-76340</b> (US kit — 2 chains, crank sprocket, 5 guides, 2 tensioner arms, 2 tensioners; INA/Schaeffler is the OE-grade maker) and <b>Febi 102196</b> (built for OE 06K109467K, CAEB named in Febi\'s application data). The companion balance-shaft chain kit is <b>Febi 49549</b> — a complete job does both chains. In the Genuine kits the rails are 06H109469T / AP guides, 06H109509Q tensioner rail, balance guides 06H109469AH / AQ. <b>Non-negotiable pairing:</b> any chain job on this engine gets the <b>updated tensioner 06K109467K</b> (previous entry) — a new chain on the old smooth-piston tensioner keeps the failure that stretched the first chain.'
+      },
+      {
+        partId: 'valve-cover-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Valve Cover Sealing (Sealant — No Rubber Gasket) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'D154103A1 (sealant)',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'D154103A1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'D154103A1', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '461.682', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Read this before ordering a "valve cover gasket" for a CAEB:</b> there isn\'t one. This engine\'s cylinder-head cover is the <b>camshaft carrier (cam cage)</b> — it carries the cams and seals to the head with <b>anaerobic flange sealant</b>, not a pre-formed gasket. The spec product is Genuine <b>D154103A1</b> (ShopDAP\'s CAEB catalog lists the category literally as "Valve Cover Gasket (Sealant)"); Elring\'s verified equivalent is <b>461.682</b>. The number often sold as this car\'s valve cover gasket, 06H103484A, is actually the <b>PCV seal</b> (see that entry). And the leak most owners are chasing at the top of this engine is usually the <b>upper timing cover gasket</b> — next entry.'
+      },
+      {
+        partId: 'timing-cover-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Upper Timing Cover Gasket — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H103483C',
+        rows: [
+          { brand: 'Elring', part: '240.290', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Elring', part: '240.290', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H103483C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The gasket behind the upper timing chain cover — the source of most "valve cover leaks" on this engine. OE <b>06H103483C</b>, Elring <b>240.290</b> (both published against the CAEB by FCP/UroTuning Elring data). Its close relative <b>06H103483D</b> (Elring 217.320) appears in the same job as the VVT adjuster magnet seal in FCP\'s timing-kit contents — retailers name the C/D positions inconsistently, so order both seals for a timing-cover reseal and match them to the old ones as they come off. While the cover is off, the cam follower and the tensioner inspection plug are right there — check both (see those entries).'
+      },
+      {
+        partId: 'control-arm', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Front Control Arm Kit (Full Set, 8 Arms) — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0407 family (see note)',
+        rows: [
+          { brand: 'Meyle HD', part: '116 050 0223/HD (full kit)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Meyle HD', part: '116 050 0223/HD (full kit)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Lemförder', part: '35685 01 (upper front, left)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Lemförder', part: '35686 01 (upper front, right)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Lemförder', part: '35687 01 (upper rear, left)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Lemförder', part: '35688 01 (upper rear, right)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Our pick leads:</b> the B8 front axle is a five-link design — FOUR arms per side (upper front, upper rear, lower front, lower rear) plus separate lower ball joints — and the wear items are the bushings, uppers first. The <b>Meyle HD kit (116 050 0223/HD)</b> replaces all of it with heavy-duty bushings and ball joints and is the better-built way to do this job once; FCP Euro publishes its full OE list against this car. OE families for reference: uppers <b>8K0407505/506</b> (front) and <b>8K0407509/510</b> (rear), A/N revisions for sedan/quattro; lower front <b>8K0407151/152</b>; lower rear <b>8K0407693/694</b>; ball joint <b>8K0407689G</b>. Lemförder (the OE supplier) sells the upper arms individually above. <b>Two traps:</b> (1) the lower arms split by ball-joint thread and bushing — <b>M12 vs M14 + 75 mm hydro bushing</b> on the lower-rear arm — FCP\'s instruction is to read the number <b>stamped on your old arms</b> before ordering a kit; (2) Allroad/cabrio upper-arm revisions (…P) do not cross to the sedan. <b>Install note that saves the new bushings:</b> final-torque the bushing bolts at ride height, or the bushings pre-twist and tear early. Clunks over bumps, vague steering and inner-edge tyre wear are the symptoms.'
+      },
+      {
+        partId: 'strut-assembly', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Front Struts — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0413031 (family — suffix is VIN-specific)',
+        rows: [
+          { brand: 'Bilstein', part: '24-145961 (B6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bilstein', part: '24-145961 (B6)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bilstein', part: '19-171593 (B4)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Sachs', part: '313 364', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which suspension does your A4 have?',
+          helpText: 'Standard suspension is PR 1BA; the factory sport suspension is PR 1BE (lower, firmer). The PR sticker is in the spare-wheel well (trunk) and inside the service booklet cover. Cars with electronic (adaptive) dampers take different units entirely — if your car has a damper button / drive-select damper mode, ask us before ordering.',
+          options: [
+            { label: 'Standard suspension (PR 1BA)', useEntry: true },
+            { label: 'Sport suspension (PR 1BE)', oemBrand: 'Genuine VW/Audi', oemPart: '8K0413031 (family — sport)',
+              rows: [
+                { brand: 'Bilstein', part: '24-145985 (B6/B8 sport)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Bilstein', part: '24-145985 (B6/B8 sport)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Bilstein', part: '19-171616 (B4 sport)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Sachs', part: '313 366', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Sport-suspension (PR 1BE) front units: Bilstein <b>24-145985</b> (the B6-line sport damper — the better-built pick), <b>19-171616</b> (B4 OE-spec), Sachs <b>313 366</b>. Do not fit standard-suspension struts to a 1BE car or vice versa — ride height and damping are matched to the springs.' }
+          ]
+        },
+        companion: '<b>Better-built leads:</b> the <b>Bilstein B6 (24-145961)</b> is a monotube heavy-duty damper — a genuine step up in build and control over the OE-spec twin-tubes, at standard ride height. The OE-spec rows below it: <b>Bilstein B4 19-171593</b> and <b>Sachs 313 364</b> (Sachs is an OE supplier). The Genuine strut family is <b>8K0413031</b> with many suffixes — the exact suffix is VIN/axle-load specific, which is why the maker rows are the practical buy. Renew the upper mount with the strut (see the strut mount entry). Priced each — replace in pairs.'
+      },
+      {
+        partId: 'shock-absorber', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Rear Shock Absorbers — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0513035K',
+        rows: [
+          { brand: 'Bilstein', part: '24-145978 (B6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bilstein', part: '24-145978 (B6)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bilstein', part: '19-171609 (B4)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Sachs', part: '313 365', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0513035K', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which suspension does your A4 have?',
+          helpText: 'Standard suspension is PR 1BA; factory sport is PR 1BE — check the PR sticker in the spare-wheel well (trunk) or inside the service booklet cover. The rear units differ between the two.',
+          options: [
+            { label: 'Standard suspension (PR 1BA)', useEntry: true },
+            { label: 'Sport suspension (PR 1BE)', oemBrand: 'Genuine VW/Audi', oemPart: '8K0513035AA',
+              rows: [
+                { brand: 'Bilstein', part: '19-171623 (B4 sport)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Bilstein', part: '19-171623 (B4 sport)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Genuine VW/Audi', part: '8K0513035AA', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Sport-suspension rear: OE <b>8K0513035AA</b>, Bilstein B4 sport <b>19-171623</b> (ECS publishes the cross). Match front and rear spec — a sport rear with standard fronts unbalances the car.' }
+          ]
+        },
+        companion: 'Standard-suspension rear: OE <b>8K0513035K</b> (also seen as 8K0513035AM in the same B4 cross — both are published standard-suspension numbers). <b>Better-built leads:</b> the monotube <b>Bilstein B6 24-145978</b>; OE-spec below it: <b>B4 19-171609</b>, <b>Sachs 313 365</b>. Renew the upper mount (8K0513353E — see the mount entry) while the shock is out. Priced each — replace in pairs.'
+      },
+      {
+        partId: 'strut-mount', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Front Strut Mount (Upper) — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0412377C',
+        rows: [
+          { brand: 'Lemförder', part: '34907 01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lemförder', part: '34907 01', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0412377C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The upper front strut mount — <b>8K0412377C</b> (earlier …A), Lemförder <b>34907 01</b>; FCP lists both the Sachs and Lemförder versions of this mount for the B8. A …D variant exists for some quattro applications, so if your old mount is stamped D, match it. Renew it with the strut — a collapsed or torn mount is the clunk-over-bumps that survives a strut replacement when the mount was reused.'
+      },
+      {
+        partId: 'strut-mount', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Rear Shock Mount (Upper) — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0513353E',
+        rows: [
+          { brand: 'Meyle', part: '8K0513353E', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Meyle', part: '8K0513353E', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Rein', part: '8K0513353E', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0513353E', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The upper rear shock mount — <b>8K0513353E</b>; FCP lists Meyle and Rein versions under the OE number for this car. Cheap part, same labour as the shock itself — never reuse a torn one.'
+      },
+      {
+        partId: 'wheel-hub-assembly', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Wheel Bearing Kit (Front & Rear — Same Bearing) — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4H0498625',
+        rows: [
+          { brand: 'SKF', part: 'VKBA 6649', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'SKF', part: 'VKBA 6649', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FAG (Schaeffler)', part: '713 6109 00', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4H0498625', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Unusual but true:</b> on this car the bearing itself (61 × 102 × 40.5 mm, integrated ABS encoder, no flange) is the <b>SAME front and rear</b> — SKF lists its <b>VKBA 6649</b> "Front/Rear" explicitly, FAG\'s <b>713 6109 00</b> likewise; the Genuine repair-kit number is the <b>4H0498625</b> family (also seen as 8K0598625). What differs front-to-rear is the hub flange it presses into: front flange <b>8K0407613B</b>, and at the rear there is a complete hub assembly option (next entry). A humming that changes with steering load is this bearing; diagnose the corner before ordering — the kit is per-corner.'
+      },
+      {
+        partId: 'wheel-hub-assembly', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Rear Wheel Hub Assembly (Complete) — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0501611',
+        rows: [
+          { brand: 'SKF', part: 'VKBA 6650', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'SKF', part: 'VKBA 6650', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FAG (Schaeffler)', part: '713 6108 90', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Timken', part: 'HA590469', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0501611', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The rear corner also comes as a <b>complete hub assembly</b> — flange with the bearing already integrated (142 mm flange, 32 mm bore): OE <b>8K0501611</b> (repair number 8K0598611), crosses <b>SKF VKBA 6650</b>, <b>FAG 713 6108 90</b>, <b>Timken HA590469</b>. The assembly is the faster job; the bearing-only kit (previous entry) is the cheaper part if your flange is good and you have a press. Front hubs are a flange only (8K0407613B) — the front bearing is always the kit above.'
+      },
+      {
+        partId: 'tie-rod-end', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Tie Rod Ends (Outer) + Inner Joints — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0422817A (left) / 8K0422818A (right)',
+        rows: [
+          { brand: 'Lemförder', part: '33408 01 (outer, left)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lemförder', part: '33408 01 (outer, left)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Lemförder', part: '33409 01 (outer, right)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Meyle HD', part: '116 020 0030/HD (outer, left)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Lemförder', part: '35705 01 (inner joint, either side)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0422817A (outer, left)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Outer ends are side-specific: LEFT <b>8K0422817A/B</b> → Lemförder <b>33408 01</b> (Meyle HD cross 116 020 0030/HD); RIGHT <b>8K0422818A/B</b> → Lemförder <b>33409 01</b>. (Later Audi numbering crosses these to 4G0423811A / 4G0423812A.) The INNER axial joint is the same both sides: <b>4H0422810A</b> → Lemförder <b>35705 01</b> — check it for play before blaming the outers; a worn inner mimics a worn outer and eats the alignment either way. Febi sells complete rod assemblies (ProKit 36546 left / 36547 right) if you want rod + end together. <b>Alignment is mandatory after any of these</b> — count threads on the old end as a get-you-to-the-alignment-shop measure only.'
+      },
+      {
+        partId: 'sway-bar-link', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Front Sway Bar Links — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0411317D',
+        rows: [
+          { brand: 'Lemförder', part: '38885 01 (aluminium)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lemförder', part: '38885 01 (aluminium)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Lemförder', part: '34539 01 (OE type)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Meyle', part: '116 060 0034', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0411317D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Better material leads:</b> the factory front link (OE <b>8K0411317D</b>, family C/D/E) is a <b>plastic</b> link; Lemförder also builds it in <b>aluminium (38885 01)</b> — that is the row to buy, with one rule: <b>fit the same type on BOTH sides</b> (retailers warn against mixing plastic and aluminium links side-to-side), so replace the pair. The OE-type Lemförder <b>34539 01</b> and Meyle <b>116 060 0034</b> are the like-for-like rows below it. Same link both sides. A light clunk over small bumps at low speed is this part more often than anything else in the front end.'
+      },
+      {
+        partId: 'sway-bar-link', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Rear Sway Bar Links — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0505465G',
+        rows: [
+          { brand: 'Lemförder', part: '33632 01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lemförder', part: '33632 01', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Meyle', part: '116 060 0036', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Febi Bilstein', part: '36989', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0505465G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear link, same both sides — OE <b>8K0505465G</b> (earlier …E), crosses <b>Lemförder 33632 01</b>, <b>Meyle 116 060 0036</b>, <b>Febi 36989</b>, all published against this OE number. Replace in pairs.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Automatic Transmission Fluid (quattro Tiptronic) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G 060162A2 (8-speed — pick your gearbox below)',
+        rows: [
+          { brand: 'ZF', part: 'S671 090 312 (LifeguardFluid 8)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: 'S671 090 312 (LifeguardFluid 8)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'G 060162A2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which gearbox does your A4 have?',
+          helpText: 'Quattro cars only (the FWD CVT is a different unit and a different fluid — not covered here). 2011–2016 quattro = ZF 8-speed (code 0BK / 8HP55). 2009–2010 quattro = ZF 6-speed (code 0B6 / 6HP28). The changeover sits on the 2010/2011 boundary — confirm by the gearbox code on the data sticker, not the model year alone. The two gearboxes take DIFFERENT fluids; they are not interchangeable.',
+          options: [
+            { label: 'ZF 8-speed (0BK) — 2011–2016', useEntry: true },
+            { label: 'ZF 6-speed (0B6) — 2009–2010', oemBrand: 'Genuine VW/Audi', oemPart: 'Fluid not yet verified for this box (see note)',
+              rows: [],
+              note: 'Honest hold: the 6-speed\'s original fluid family (G 055005A2 = ZF LifeguardFluid 6 — that equivalence IS verified from ZF\'s own list) went through a mid-production fluid change on these gearboxes (later fills moved to the G 055162 / G 060162 families, software-dependent), and no primary source in this pass names the correct fill for the B8 0B6 specifically. We will not guess a transmission fluid — check the gearbox code and the fluid spec for your VIN before buying. What IS verified for the 0B6: its filter, <b>0B6325429</b> (see the transmission filter entry). Text us the gearbox code off your data sticker and we\'ll pin the fluid down.' }
+          ]
+        },
+        companion: 'The 8-speed (0BK / ZF 8HP55) fill: Genuine <b>G 060162A2</b> — ZF\'s own equivalence list ties its <b>LifeguardFluid 8 (S671 090 312)</b> to the G 060162 A1/A2/A6 family, and FCP\'s 0BK service kits are built on exactly this pairing. ZF makes the gearbox; the ZF-bottled fluid IS the factory fluid. "Lifetime fill" is Audi\'s marketing, not ZF\'s advice — a fluid + filter service (see the filter entry) is what keeps an 8HP alive past 150k. The differentials in this driveline take their own oils — see the differential fluid entry; never top a differential with ATF.'
+      },
+      {
+        partId: 'transmission-filter', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Automatic Transmission Filter Kit (quattro Tiptronic) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '0BK398009A (8-speed — pick your gearbox below)',
+        rows: [
+          { brand: 'ZF', part: '1087298348', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: '1087298348', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '0BK398009A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which gearbox does your A4 have?',
+          helpText: '2011–2016 quattro = ZF 8-speed (0BK); 2009–2010 quattro = ZF 6-speed (0B6). Confirm by the gearbox code on the data sticker around the 2010/2011 boundary. The filter kits are completely different between the two boxes.',
+          options: [
+            { label: 'ZF 8-speed (0BK) — 2011–2016', useEntry: true },
+            { label: 'ZF 6-speed (0B6) — 2009–2010', oemBrand: 'Genuine VW/Audi', oemPart: '0B6325429',
+              rows: [
+                { brand: 'Elring', part: '0B6325429KT3 (kit)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Elring', part: '0B6325429KT3 (kit)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Genuine VW/Audi', part: '0B6325429', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 6-speed\'s filter is a separate screen filter, OE <b>0B6325429</b> — FCP Euro lists the Elring kit <b>0B6325429KT3</b> for the A4 quattro 0B6. Different arrangement from the 8-speed; the two kits share nothing.' }
+          ]
+        },
+        companion: 'The 8-speed (0BK) service: filter + gasket kit <b>0BK398009A</b> (Genuine) / <b>ZF 1087298348</b> (ZF is the gearbox maker — FCP sells both for this car). One correction to a common assumption: on the AUDI 0BK the filter is this separate kit used with the pan (<b>0BK321359</b>) — it is NOT the BMW-pattern ZF pan with the filter moulded in (ZF 1087.298.364 fits BMW/Jaguar/Land Rover 8HPs, not the Audi 8HP55A), whatever a generic ZF listing suggests. Fluid for the service: see the transmission fluid entry (G 060162A2 / LifeguardFluid 8).'
+      },
+      {
+        partId: 'differential-fluid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Differential Fluids (Front / Center / Rear) — 2009–2016 Audi A4 (2.0T quattro)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G 052145S2 (front diff — pick the differential below)',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G 052145S2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'G 052145S2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which differential are you servicing?',
+          helpText: 'A quattro A4 has THREE separate differential oils and they are NOT all the same fluid. The front and center differentials live in/around the gearbox housing but take their own oils, separate from the ATF. The rear differential\'s fluid depends on which rear diff your car was built with — check the diff code before ordering for the rear.',
+          options: [
+            { label: 'Front differential', useEntry: true },
+            { label: 'Center differential (Torsen)', oemBrand: 'Genuine VW/Audi', oemPart: 'G 055145A2',
+              rows: [
+                { brand: 'Genuine VW/Audi', part: 'G 055145A2', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Genuine VW/Audi', part: 'G 055145A2', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The Torsen center differential takes a DEDICATED oil — <b>G 055145A2</b>, with a friction modifier for the Torsen unit (FCP\'s 0BK overhaul kit lists it separately from the gear oil for exactly this reason). <b>Never substitute plain 75W-90 GL-5 here</b> — wrong oil in the center diff shows up as binding and chatter in tight turns.' },
+            { label: 'Rear differential — ZF-built (code KBU)', oemBrand: 'Genuine VW/Audi', oemPart: 'G 052145S2',
+              rows: [
+                { brand: 'Genuine VW/Audi', part: 'G 052145S2', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Genuine VW/Audi', part: 'G 052145S2', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The ZF-built rear differential (code <b>KBU</b>, pre-facelift automatics) takes <b>G 052145S2</b> — SAE 75W-90, API GL-5, VW 501.50 per VAG\'s own product data, which lists the B8 A4 among its applications.' },
+            { label: 'Rear differential — VW-built (codes KRR / MFS)', oemBrand: 'Genuine VW/Audi', oemPart: 'Fluid held — check the diff code (see note)',
+              rows: [],
+              note: 'Honest hold: the VW-built rear differentials (codes <b>KRR / MFS</b>, facelift and manual cars) take a DIFFERENT fluid from the ZF diff — the candidate is G 055190A2 (75W-85 GL-5), but that rests on secondary ETKA-derived discussion, not a primary source we could verify in this pass. We will not guess a gear oil: read the diff code off the unit or the data sticker and text it to us, and we\'ll pin the fluid down. Do NOT fill a VW-built rear diff with the ZF diff\'s G 052145S2 on assumption.' }
+          ]
+        },
+        companion: 'Front differential (in the 0B6/0BK gearbox housing, its own oil separate from the ATF): <b>G 052145S2</b>, 75W-90 GL-5 — FCP\'s 0BK overhaul kit includes it as the front-diff fluid alongside the ATF and the center-diff oil, three different products in one kit, which is the whole point of this entry: <b>ATF, front-diff oil and center-diff oil are three separate fills</b> on this driveline, and mixing them up is an expensive mistake.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Brake Fluid (DOT 4 LV) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6) — Audi\'s service bulletin wording is "only use brake fluid according to Audi specification 501 14." Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b> (M1 = 0.25 L, M2 = 0.5 L in the same family); Pentosin\'s DOT 4 LV is published against the same B 000750M3 OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
       },
       {
         // Batch 109 (Santa Cruz 2022-24 filters x3 + Kicks 2021-24 filters x3; plugs HELD both vehicles — see batch109-research-*.md; all eBay rows grey nolisting under the 2026-12-02 item-link rule, no item verified this run) merged 2026-12-02, DEPLOY PENDING.
