@@ -136,8 +136,100 @@
       padding: 12px 14px; background: #f8fafc; font-size: 14px; color: #334155;
     }
     .diagram-box a { color: #0f2439; font-weight: 800; }
+    /* SPECIFIC-DIAGRAM STANDARD (De, 2026-12-04): a diagram/catalog link is
+       GREEN only when its deep link was fetch-verified to land on the
+       specific diagram for that exact vehicle + system (the per-entry
+       `diagram` field below). Everything else — vehicle catalog pages and
+       make-level catalog doors — renders GREY with an honest "catalog door"
+       label, matching the catalog's grey = not-verified convention. A
+       general page is never presented as "the diagram." */
+    .diagram-box a.diagram-door { color: #64748b; font-weight: 700; text-decoration: underline dotted; }
+    .diagram-box .door-note { font-size: 12.5px; color: #64748b; }
+    .entry-diagram {
+      margin-top: 12px; border: 2px solid #16a34a; background: #f0fdf4;
+      border-radius: 10px; padding: 10px 14px; font-size: 13.5px; color: #14532d;
+    }
+    .entry-diagram a { color: #15803d; font-weight: 800; }
+    .entry-diagram .ed-verified { font-weight: 800; color: #16a34a; white-space: nowrap; }
+    /* KNOWN PROBLEMS panel (De, 2026-12-04 — pilot merge): appears beside
+       the search when the picked vehicle has problem data; each card's fix
+       jumps to that part's result in this same Finder via dfJump(). */
+    .problems-box {
+      margin-top: 12px; border: 1.5px solid #0f2439; border-radius: 10px;
+      padding: 12px 14px; background: #fffbeb; font-size: 14px; color: #334155;
+    }
+    .problems-box .prob-title { font-size: 15.5px; font-weight: 900; color: #0f2439; }
+    .problems-box .prob-intro { margin: 6px 0 0; font-size: 13.5px; }
+    .prob-card {
+      margin-top: 10px; border: 1px solid #e2e8f0; border-radius: 8px;
+      background: #ffffff; padding: 10px 12px;
+    }
+    .prob-card p { margin: 5px 0 0; font-size: 13.5px; }
+    .prob-name { font-weight: 800; color: #0f2439; font-size: 14.5px; }
+    .prob-tag {
+      font-size: 11px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
+      background: #e2e8f0; color: #334155; border-radius: 999px; padding: 2px 8px; white-space: nowrap;
+    }
+    .prob-tag.danger { background: #b91c1c; color: #ffffff; }
+    .prob-jump {
+      padding: 7px 12px; font-size: 13px; font-weight: 800; cursor: pointer;
+      border-radius: 999px; border: 1.5px solid #0f2439;
+      background: #0f2439; color: #ffffff;
+    }
+    .prob-jump:hover { background: #ffffff; color: #0f2439; }
+    .prob-note { font-size: 13px; color: #475569; }
+    .problems-box .prob-foot { margin: 10px 0 0; font-size: 13.5px; }
+    .problems-box .prob-foot a { color: #0f2439; font-weight: 800; }
     .companion { font-size: 13px; color: #334155; margin-top: 12px; }
     .companion b { color: #0f2439; }
+    /* DON'T FORGET THESE strip (De, 2026-12-04): the red companion-part flag
+       rendered directly below a host part's rows — see the `dontforget`
+       entry field and dontforgetHtml(). */
+    .dontforget {
+      margin-top: 12px; border: 2px solid #b91c1c; background: #fef2f2;
+      border-radius: 10px; padding: 11px 14px; font-size: 13.5px; color: #7f1d1d;
+    }
+    .dontforget .df-head { font-weight: 900; color: #b91c1c; font-size: 14.5px; letter-spacing: 0.02em; }
+    .dontforget p { margin: 5px 0 0; }
+    .dontforget .df-incl { font-weight: 700; }
+    .dontforget b { color: #7f1d1d; }
+    .dontforget table.compare { margin-top: 9px; background: #ffffff; }
+    .df-jump {
+      padding: 7px 12px; font-size: 13px; font-weight: 800; cursor: pointer;
+      border-radius: 999px; border: 1.5px solid #b91c1c;
+      background: #ffffff; color: #b91c1c;
+    }
+    .df-jump:hover { background: #b91c1c; color: #ffffff; }
+    /* TAP-TO-PICK vehicle pickers (De, 2026-12-04): the native selects stay
+       in the DOM as the data store (every existing function reads/writes
+       them unchanged), but the visible control is a button + tappable list —
+       one tap applies the pick immediately, no OS "Done" step. */
+    .ymm-pick { position: relative; }
+    .ymm-native {
+      position: absolute !important; width: 1px !important; height: 1px !important;
+      opacity: 0; pointer-events: none; border: 0 !important; padding: 0 !important;
+    }
+    .ymm-btn {
+      width: 100%; padding: 10px; font-size: 14px; text-align: left;
+      border: 1.5px solid #cbd5e1; border-radius: 8px; background: #ffffff; color: #0f172a;
+      cursor: pointer;
+    }
+    .ymm-btn::after { content: ' ▾'; float: right; color: #64748b; font-weight: 800; }
+    .ymm-btn.covsel { background-color: #dcfce7; color: #14532d; font-weight: 700; border-color: #16a34a; }
+    .ymm-list {
+      position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 60;
+      max-height: 264px; overflow-y: auto; background: #ffffff;
+      border: 1.5px solid #0f2439; border-radius: 10px; padding: 4px;
+      box-shadow: 0 10px 28px rgba(15, 36, 57, 0.25);
+    }
+    .ymm-opt {
+      display: block; width: 100%; text-align: left; padding: 10px 12px;
+      font-size: 14px; font-weight: 600; color: #0f2439; cursor: pointer;
+      background: #ffffff; border: 0; border-radius: 7px;
+    }
+    .ymm-opt:hover { background: #f1f5f9; }
+    .ymm-opt.cov { color: #14532d; font-weight: 700; background-color: #f0fdf4; }
+    .ymm-opt.selected { background: #0f2439; color: #ffffff; }
     .qual-box {
       margin-top: 12px; border: 1.5px solid #0f2439; border-radius: 10px;
       padding: 12px 14px; background: #f8fafc;
@@ -228,20 +320,33 @@
         <div class="sel-row">
           <div>
             <label class="fld" for="selYear">Year</label>
-            <select id="selYear" onchange="onYmmChange()"></select>
+            <div class="ymm-pick">
+              <button type="button" class="ymm-btn" id="ymmBtnYear" onclick="ymmToggle('selYear')">Year</button>
+              <div class="ymm-list" id="ymmListYear" hidden></div>
+              <select id="selYear" class="ymm-native" onchange="onYmmChange()" tabindex="-1" aria-hidden="true"></select>
+            </div>
           </div>
           <div>
             <label class="fld" for="selMake">Make</label>
-            <select id="selMake" onchange="onMakeChange()"></select>
+            <div class="ymm-pick">
+              <button type="button" class="ymm-btn" id="ymmBtnMake" onclick="ymmToggle('selMake')">Make</button>
+              <div class="ymm-list" id="ymmListMake" hidden></div>
+              <select id="selMake" class="ymm-native" onchange="onMakeChange()" tabindex="-1" aria-hidden="true"></select>
+            </div>
           </div>
           <div>
             <label class="fld" for="selModel">Model</label>
-            <select id="selModel" onchange="onYmmChange()"></select>
+            <div class="ymm-pick">
+              <button type="button" class="ymm-btn" id="ymmBtnModel" onclick="ymmToggle('selModel')">Model</button>
+              <div class="ymm-list" id="ymmListModel" hidden></div>
+              <select id="selModel" class="ymm-native" onchange="onYmmChange()" tabindex="-1" aria-hidden="true"></select>
+            </div>
           </div>
         </div>
         <div id="trimStep"></div>
         <div id="engineStep"></div>
         <div id="diagramPanel"></div>
+        <div id="problemsPanel"></div>
         <div class="vehicle-line" id="vehicleLine">Pick your vehicle above, then choose a part below. <b>Green &#10003; = searchable parts in the catalog</b> for that year, make, or model. No green yet? Pick it anyway — Step 2 shows exactly which of its parts are verified so far, and the catalog grows every day.</div>
       <div class="pname-wrap">
         <label class="fld" for="partNameInput">Know the part's name? Start typing — tap a match to jump straight to it</label>
@@ -328,7 +433,8 @@
         { id: 'inverter-coolant-hoses', name: 'Inverter Coolant Hoses' }, { id: 'radiator-core-support', name: 'Radiator Core Support' },
         { id: 'radiator-cap', name: 'Radiator Cap' }, { id: 'coolant-reservoir', name: 'Coolant Reservoir' },
         { id: 'coolant-flange', name: 'Coolant Flange' }, { id: 'coolant-flange-seal', name: 'Coolant Flange O-Ring', aka: ['Coolant Flange Seal', 'Flange O-Ring'] }, { id: 'coolant-pipe', name: 'Coolant Pipe', aka: ['Coolant Pipe O-Ring', 'Coolant Pipe Seal Ring'] },
-        { id: 'coolant-temp-sensor-seal', name: 'Coolant Temp Sensor Seal & Clip' } ] },
+        { id: 'coolant-temp-sensor-seal', name: 'Coolant Temp Sensor Seal & Clip' },
+        { id: 'heater-hose-connector', name: 'Heater Hose Connector & Clip', aka: ['Heater Hose Fitting', 'Heater Inlet Fitting', 'Quick-Connect Fitting', 'Coolant Elbows'] } ] },
       { name: 'Brakes', parts: [
         { id: 'front-brake-pads', name: 'Front Brake Pads' }, { id: 'rear-brake-pads', name: 'Rear Brake Pads' },
         { id: 'front-brake-rotors', name: 'Front Brake Rotors' }, { id: 'rear-brake-rotors', name: 'Rear Brake Rotors' },
@@ -16512,7 +16618,84 @@
           { brand: 'DEA / Marmon Ride Control', part: 'A2796HY', price: 'See today\'s price', where: 'Amazon',
             url: 'https://www.amazon.com/dp/B006777GSO?tag=redemptionm06-20' }
         ],
-        companion: 'Front-right (passenger side) hydraulic engine mount — the main load-bearing mount on the right side of the engine. GM OE is ACDelco <b>10448575</b> (hydraulic; UPC 808709357902), confirmed in the ACDelco/GM data carried by NAPA, CARiD and AutoZone, and every aftermarket cross resolves to this same mount: <b>Anchor 2796</b>, <b>DEA / Marmon Ride Control A2796HY</b>, <b>Westar EM-2796</b> and <b>Pioneer 612796</b>. PartsGeek, PartsHawk and Go-Parts all place the 2796 family at the <b>Right / Front Right</b> position for the 1995–1999 Monte Carlo 3.1L. The GM number sits in a supersession family (10448574, 22113282, 22146466, 22175206, 22178662) — 10448575 is the current ACDelco service number. <b>Hydraulic vs solid:</b> the factory design is hydraulic; cheaper solid-rubber versions of this same mount exist (Anchor 2796SR, Westar EM-2796S, DEA A2796 without the HY) — they fit, but pass more vibration through than the hydraulic original. <b>Not this mount:</b> the transmission mount is on the LEFT (Anchor 2712 / DEA A2712); the upper torque struts (dog bones) are Anchor 2866 and their bracket mounts are Anchor 2901 — different parts, different job. Amazon listings for the DEA and Westar singles were verified through mirror/reader evidence, since Amazon blocks direct automated checks: DEA A2796HY is Amazon ASIN B006777GSO and Westar EM-2796 is ASIN B000C9B562. The Anchor 2796 Amazon slot is shown grey for now — an Amazon listing for it appears to exist, but its ASIN has not been verified yet.'
+        companion: 'Front-right (passenger side) hydraulic engine mount — the main load-bearing mount on the right side of the engine. GM OE is ACDelco <b>10448575</b> (hydraulic; UPC 808709357902), confirmed in the ACDelco/GM data carried by NAPA, CARiD and AutoZone, and every aftermarket cross resolves to this same mount: <b>Anchor 2796</b>, <b>DEA / Marmon Ride Control A2796HY</b>, <b>Westar EM-2796</b> and <b>Pioneer 612796</b>. PartsGeek, PartsHawk and Go-Parts all place the 2796 family at the <b>Right / Front Right</b> position for the 1995–1999 Monte Carlo 3.1L. The GM number sits in a supersession family (10448574, 22113282, 22146466, 22175206, 22178662) — 10448575 is the current ACDelco service number. <b>Hydraulic vs solid:</b> the factory design is hydraulic; cheaper solid-rubber versions of this same mount exist (Anchor 2796SR, Westar EM-2796S, DEA A2796 without the HY) — they fit, but pass more vibration through than the hydraulic original. <b>Not this mount:</b> the transmission mount is on the LEFT (Anchor 2712 / DEA A2712); the upper torque struts (dog bones) are Anchor 2866 and their bracket mounts are Anchor 2901 — different parts, different job. Amazon listings for the DEA and Westar singles were verified through mirror/reader evidence, since Amazon blocks direct automated checks: DEA A2796HY is Amazon ASIN B006777GSO and Westar EM-2796 is ASIN B000C9B562. The Anchor 2796 Amazon slot is shown grey for now — an Amazon listing for it appears to exist, but its ASIN has not been verified yet.',
+        diagram: { label: 'Engine & Transmission Mounting — 1998 Monte Carlo', url: 'https://www.gmpartsgiant.com/parts-list/1998-chevrolet-monte_carlo/engine/engine_transmission_mounting.html', source: 'GM Parts Giant' }
+      },
+      {
+        partId: 'heater-hose-connector', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+        title: 'Heater Hose Connector & Retaining Clip — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+        oemBrand: 'Dorman', oemPart: '800-401',
+        rows: [
+          { brand: 'Dorman', part: '800-401 (steel heater inlet fitting)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/860148959713?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Dorman', part: '800-401 (steel heater inlet fitting)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B000CIR1QG?tag=redemptionm06-20' },
+          { brand: 'Dorman', part: '800-405 (retaining clip)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Dorman', part: '800-405 (retaining clip)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'GM Genuine', part: '24504902 (front thermostat bypass pipe)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine', part: '24504902 (front thermostat bypass pipe)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'GM Genuine', part: '12590279 (bypass pipe, to intake manifold)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine', part: '12590279 (bypass pipe, to intake manifold)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'GM Genuine', part: '10189205 (bypass pipe adapter seal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine', part: '10189205 (bypass pipe adapter seal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'First, the correction this entry exists to make: <b>the 3.1L 3100 has no plastic coolant elbows.</b> The famous elbows — Dorman <b>47065</b> in plastic and <b>47065HP</b> in aluminum — fit the <b>3.8L 3800 only</b> (GM 24503423 / 12565082); a Monte Carlo with the 3.8L (the 1998–99 Z34) uses them, the 3.1L does not, and no aluminum elbow exists for this engine because there is no plastic elbow to upgrade. What the 3.1L has instead, at the intake-manifold / thermostat end of the engine: a <b>steel</b> heater-inlet quick-connect fitting — Dorman <b>800-401</b> (5/8 in. quick-connect × 1/2 in. NPT, threaded into the engine; Dorman\'s own catalog note reads "V6 189 3.1L; Heater Inlet Hose Fitting at Engine"; GM crosses include 24503681, 15265200 and ACDelco 15-30900) — which <b>corrodes and leaks</b> with age, and the <b>plastic retaining clip</b> that locks the heater pipe into it, Dorman <b>800-405</b> — the one genuinely plastic, breakage-prone piece in this setup; the clips are documented snapping during service, so have one on hand before you pull the pipe. The bypass plumbing is steel pipe too: front thermostat bypass pipe GM <b>24504902</b> (cars with the KC4 oil cooler take <b>24505688</b>), intake-side bypass pipe GM <b>12590279</b>, and the one-time adapter seal GM <b>10189205</b> — all three confirmed on GM\'s own Front Cover &amp; Cooling diagram for the 1998 car and the Radiator &amp; Components diagram for the 1999 (see the verified diagram link on this entry). <b>When these get done:</b> they live at the intake end of the engine, so they pair with a lower-intake-manifold gasket job — not with a timing-chain job at the front of the engine. Because the factory fitting was already steel, the Dorman steel fitting above is the best version there is — there is no better-material upgrade to lead with on this one. One caution from a verified-purchase review of the 800-401: test the 1/2 in. NPT thread fit before final installation. The clip and the GM pipes/seal show grey — their numbers are verified from Dorman\'s catalog and GM\'s diagrams, but no verified Amazon or eBay listing was found for them yet.',
+        diagram: { label: 'Cooling System — Radiator & Components — 1999 Monte Carlo LS 3.1L', url: 'https://www.gmpartsclub.com/v-1999-chevrolet-monte-carlo--ls--3-1l-v6-gas/cooling-system--radiator-and-components', source: 'GM Parts Club' }
+      },
+      {
+        partId: 'timing-chain-kit', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+        title: 'Timing Chain Kit — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+        oemBrand: 'GM Genuine', oemPart: '10166352 / 24506090',
+        qualifier: {
+          question: 'Which timing design does your 3.1L have?',
+          helpText: 'GM changed this engine\'s timing set design partway through the run and the two designs may NOT be intermixed (GM service bulletin). Every 1995–1998 car is 1st design. A 1999 car can be either one — check before you order: count the teeth on the camshaft sprocket (40 teeth = 1st design, 50 teeth = 2nd design) or the links in the chain (64 = 1st, 80 = 2nd). If the front cover is still on, order after it comes off and the sprockets can be counted.',
+          options: [
+            {
+              label: '1st design — 1995–1998 (and early 1999): 40-tooth cam sprocket · 64-link chain',
+              oemBrand: 'GM Genuine', oemPart: '10166352 (chain) · 10166350 (cam sprocket) · 14074400 (crank sprocket) · 10166353 (damper)',
+              rows: [
+                { brand: 'Cloyes', part: '9-0385S (kit WITH damper)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Cloyes', part: '9-0385S (kit WITH damper)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Melling', part: '3-385SC (kit WITH damper)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Melling', part: '3-385SC (kit WITH damper)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Melling', part: '3-385S (3-piece set — damper NOT included)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/376119349589?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+                { brand: 'Melling', part: '3-385S (3-piece set — damper NOT included)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Cloyes', part: '9-5336 (damper only — for 3-piece sets)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Cloyes', part: '9-5336 (damper only — for 3-piece sets)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The complete kits are <b>Cloyes 9-0385S</b> (chain C385 + cam sprocket S756T + crank sprocket S619 + damper — Cloyes ACES data via Summit/PartsGeek/JEGS, "4 pc.") and <b>Melling 3-385SC</b> (the SC is the version WITH the damper BD336, per Melling\'s own timing catalog). The cheaper 3-piece sets — Cloyes C-3036, Melling 3-385S — leave the damper out; if you buy one of those, the damper is Cloyes <b>9-5336</b> / Melling <b>BD336</b> / GM <b>10166353</b>, bought separately (the live eBay row for the 3-385S below is one of those 3-piece sets — budget the damper with it). GM never sold a boxed kit for this engine — the factory parts are the individual components in this option\'s OEM line.'
+            },
+            {
+              label: '2nd design — 1999 only: 50-tooth cam sprocket · 80-link chain',
+              oemBrand: 'GM Genuine', oemPart: '24506090 (chain) · 24506089 (cam sprocket) · 24506088 (crank sprocket) · 24507720 (damper)',
+              rows: [
+                { brand: 'Cloyes', part: '9-0700S (kit WITH damper)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/275402351977?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+                { brand: 'Cloyes', part: '9-0700S (kit WITH damper)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Melling', part: '3-700SB (kit WITH damper)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Melling', part: '3-700SB (kit WITH damper)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The complete kits are <b>Cloyes 9-0700S</b> (chain C700 + cam sprocket S848T + crank sprocket S847 + damper 9-5388 — Cloyes lists it for the 1999 Monte Carlo 3.1L only; the live eBay row below is a verified Cloyes listing whose specifics confirm the damper is in the box) and <b>Melling 3-700SB</b> (the WITH-damper version, per Melling\'s own catalog). The 3-piece Melling 3-700S / Cloyes C-3221 omit the damper — GM\'s damper for this design is <b>24507720</b>. Two source conflicts, disclosed: Melling\'s catalog note calls this chain "79 link" while Cloyes, GM and PartsGeek all say 80 links for the same design (the tooth counts, 50/25, are the reliable check); and Melling\'s catalog lists its own 2nd-design damper as BD600 while an interchange table says BD688 — the GM number 24507720 is the safe buy.'
+            }
+          ]
+        },
+        dontforget: {
+          title: 'Front Bypass Pipe & Its One-Time Seal',
+          why: 'While the front cover is off for this job, the front thermostat bypass pipe and its adapter seal are right there in the open — they sit on GM\'s own Front Cover &amp; Cooling diagram for this car. The seal is a one-time O-ring: reuse it and you risk a coolant leak that means draining the system and opening the front of the engine again to fix a part that costs a few dollars now. Same story for the front crank seal behind the balancer and the timing cover gasket set — both are disturbed by this job and neither comes in any timing kit.',
+          included: 'NOT included in any timing kit — bought separately (no kit for this engine includes gaskets or seals at all). And the famous plastic coolant elbows do NOT exist on the 3.1L (they are a 3.8L part) — this engine\'s heater fitting and clip live at the intake end of the engine; see the Heater Hose Connector entry.',
+          rows: [
+            { brand: 'GM Genuine', part: '24504902 (front bypass pipe)', price: '—', where: 'Amazon', nolisting: true },
+            { brand: 'GM Genuine', part: '24504902 (front bypass pipe)', price: '—', where: 'eBay', nolisting: true },
+            { brand: 'GM Genuine', part: '10189205 (bypass pipe adapter seal)', price: '—', where: 'Amazon', nolisting: true },
+            { brand: 'GM Genuine', part: '10189205 (bypass pipe adapter seal)', price: '—', where: 'eBay', nolisting: true },
+            { brand: 'GM Genuine', part: '14090906 (front crankshaft oil seal)', price: '—', where: 'Amazon', nolisting: true },
+            { brand: 'GM Genuine', part: '14090906 (front crankshaft oil seal)', price: '—', where: 'eBay', nolisting: true },
+            { brand: 'Fel-Pro', part: 'TCS 45976 (timing cover gasket set)', price: '—', where: 'Amazon', nolisting: true },
+            { brand: 'Fel-Pro', part: 'TCS 45976 (timing cover gasket set)', price: '—', where: 'eBay', nolisting: true }
+          ],
+          partId: 'heater-hose-connector'
+        },
+        companion: '<b>There is no timing chain tensioner on this engine</b> — no hydraulic or spring tensioner exists; the fixed damper (guide) does the tensioning, which is why the damper matters so much here. A worn damper reused with a new chain is the classic comeback on this engine, so the kits listed are the WITH-damper versions; the 3-piece sets are named in each option\'s note so the omission is never a surprise. <b>One-time-use hardware:</b> GM\'s own Front Cover &amp; Cooling diagram for this car marks the front cover bolts SINGLE USE — 11571223 ×5, 22651578 ×3 (superseded by 19436472), 11609752 ×2 and 24504712 ×4. <b>Traps:</b> Cloyes <b>9-0385SC</b> is NOT this kit (it is the earlier 1985–1993 application — the number here is 9-0385S); timing sets for the 3.4L DOHC (1995–97 Z34) and the 3.8L do NOT fit this pushrod 3.1L (watch for GM damper <b>24503893</b> and Cloyes <b>9-0381SA</b> — both surface in Monte Carlo searches and both are 3.8L-only); the pushrod 3.4L LA1 is a different engine that legitimately shares the 2nd-design set; and the two designs in the qualifier above may not be intermixed. Cam sprocket bolt torque is 100 N·m (74 ft-lb) per the GM service procedure for this same VIN M engine (1998 Malibu manual, via CHARM) — single source, disclosed; that manual does not call the cam bolt single-use, so its reuse status is unverified. <b>Listings status:</b> verified eBay items are live in the design options above for the Cloyes 9-0700S kit and the Melling 3-385S set; the Cloyes 9-0385S has no verified eBay item yet, and the Amazon rows stay grey because — although Buycott\'s UPC records confirm these kits are sold on Amazon — no ASIN could be confirmed through the routes available (hunts logged in demand-gaps.md). Grey here means unverified, not unavailable.',
+        diagram: { label: 'Engine Assembly — Front Cover & Cooling — 1998 Monte Carlo', url: 'https://www.gmpartsgiant.com/parts-list/1998-chevrolet-monte_carlo/engine/engine_assembly_front_cover_cooling.html', source: 'GM Parts Giant' }
       },
       // Batch 118 (Lexus IS 2GR-FKS oil drivetrain qualifier 2018-24; BMW G20 330i standard four 2019-24; Mercedes-Benz W205 C300 — shared oil + two-element cabin 2015-21, engine-split air + plugs M274 2015-18 / M264 2019-21; research batch118-research-candidates.md: AMSOIL drivetrain-labeled application data for the IS, dealer-catalog-grade fitment + MANN/NGK maker data for the BMW, maker catalog/cross data for the Mercedes; NO verified Amazon ASIN and NO verified eBay item for any part in this batch — every row honestly grey under the verified-listing-only rule, logged in demand-gaps.md) merged 2026-12-03, DEPLOY PENDING.
       {
@@ -17398,20 +17581,47 @@
       if (g) { var gu = g(y); if (gu) return { url: gu, kind: 'vehicle' }; }
       return { url: r.url, kind: 'make' };
     }
+    // SPECIFIC-DIAGRAM STANDARD (De, 2026-12-04 — standing rule, see
+    // project.md): every diagram/catalog link must land on the SPECIFIC
+    // diagram or part page for that exact vehicle + system, verified by
+    // fetching it. This panel's links are CATALOG DOORS — they open a
+    // catalog (the exact car's, the vehicle's own pages, or the make's
+    // front door), where the visitor still picks the system — so they are
+    // labeled for exactly what they are and render GREY (not verified to
+    // the specific-diagram standard). The GREEN verified treatment is
+    // reserved for per-entry `diagram` deep links (see diagramHtml()),
+    // which are added to an entry only after the target page is fetched
+    // and confirmed to be that vehicle's diagram for that system.
+    // Batch 125 audit (2026-12-04): the 5 GIANT_DEEP templates were
+    // re-fetched at sample years (Silverado 2020, F-150 2020, Fusion 2019,
+    // Wrangler 2021, Ram 1500 2022) and all resolve to the correct
+    // vehicle's catalog pages; the 3 PS_VARIANTS PartSouq URLs resolve to
+    // PartSouq's Toyota catalog but the vehicle-groups content could not
+    // be re-verified by fetch (the fetcher receives the generic catalog
+    // shell), so they stay grey like every other door.
     function diagramPanelHtml() {
       if (!vehicle.make) return '';
       var r = diagramRoute(vehicle.make);
       if (!r) return '';
       var du = diagramUrlFor();
       var veh = vehicle.label ? esc(vehicle.label) : esc(vehicle.make);
-      var deep = '';
-      if (du.kind === 'vin') deep = '<br><span style="font-size:12.5px; color:#475569;">That link opens the catalog for the exact car your VIN decoded to — no second lookup.</span>';
-      else if (du.kind === 'vehicle') deep = '<br><span style="font-size:12.5px; color:#475569;">That link opens your vehicle\'s own catalog pages — no second lookup.</span>';
-      return '<div class="diagram-box">📐 <b>Factory Diagrams</b><br>' +
-        'See the factory parts diagrams for your <b>' + veh + '</b> — the exploded drawings with numbered ' +
-        'callouts — free in the ' + esc(r.name) + ' catalog: ' +
-        '<a href="' + du.url + '" target="_blank" rel="noopener">See the parts diagram for this vehicle →</a>' +
-        deep +
+      var body = '';
+      if (du.kind === 'vin') {
+        body = 'Your VIN decoded to this exact car, so this door opens <b>its own catalog</b> at ' + esc(r.name) +
+          ' — every system diagram for the car is in there: ' +
+          '<a class="diagram-door" href="' + du.url + '" target="_blank" rel="noopener">Open this car\'s catalog at ' + esc(r.name) + ' →</a>';
+      } else if (du.kind === 'vehicle') {
+        body = 'The free ' + esc(r.name) + ' catalog carries the factory diagrams for your <b>' + veh + '</b>, ' +
+          'grouped by system — this door opens your vehicle\'s own catalog pages: ' +
+          '<a class="diagram-door" href="' + du.url + '" target="_blank" rel="noopener">Open the ' + veh + ' catalog at ' + esc(r.name) + ' →</a>';
+      } else {
+        body = esc(r.name) + ' carries factory diagrams for ' + esc(vehicle.make) + ' vehicles — look up your <b>' + veh + '</b> ' +
+          'there, then pick the system you need: ' +
+          '<a class="diagram-door" href="' + du.url + '" target="_blank" rel="noopener">Open the ' + esc(r.name) + ' catalog →</a>';
+      }
+      return '<div class="diagram-box">📐 <b>Factory Diagrams</b><br>' + body +
+        '<br><span class="door-note">Grey link = a catalog door: it opens the catalog, not one single diagram. ' +
+        'When a part\'s own diagram link has been verified, it shows <b style="color:#16a34a;">green ✓</b> right on that part\'s result.</span>' +
         '<br><span style="font-size:12.5px; color:#475569;">Spot your part on the drawing and note its OEM number, ' +
         'then run that number through the part-number search on this page — if it\'s verified here, you\'ll land ' +
         'right on your options.</span></div>';
@@ -17420,6 +17630,125 @@
       var el = document.getElementById('diagramPanel');
       if (!el) return;
       el.innerHTML = (vehicle.year && vehicle.make && vehicle.model) ? diagramPanelHtml() : '';
+    }
+
+    // ================= KNOWN PROBLEMS PANEL =================
+    // (De, 2026-12-04 — the common-problems pilot, merged into the Finder
+    // on his approval.) When the picked vehicle has problem data, a
+    // "Known problems on this car" panel appears beside the search —
+    // never blocking it. Each card: plain-words symptoms, what's
+    // happening, what it costs if ignored, and a fix button that jumps to
+    // that part's result in THIS Finder (dfJump — the internal matcher,
+    // no external URLs). Discipline, carried over from the pilot: every
+    // problem grounded in 2+ credible sources (logged per vehicle in
+    // project.md); fix entries keep the catalog's upgrade-first ordering
+    // (better-built part leads, OEM below); every vehicle's set carries
+    // one honest diagnose-first card where nothing is sold. A4 first;
+    // other vehicles follow the serviced-first queue.
+    // Item fields: name, tag, danger (red tag), notice, happening,
+    // ignored (optional), fix, fixPartId + fixLabel (the jump button),
+    // note (optional, authored HTML like companion text).
+    // HELD OUT of this merge (2026-12-04): the pilot's HPFP cam follower
+    // card. Its named sources conflict — go-parts' P0087 guide calls the
+    // follower a frequent wear item on the 2009–2012 CAEB, while FCP
+    // Euro's camshaft-kit text and go-parts' own FSI guide say the
+    // wear-through failure belongs to the older EA113/FSI engine and the
+    // EA888's roller follower is not a common failure. The card does not
+    // ship until that is resolved; the follower's catalog entry (Batch
+    // 124) is unaffected. Logged in project.md.
+    var PROBLEMS = {
+      'audi|a4': {
+        label: '2009–2016 Audi A4 2.0T (B8 · CAEB)', y0: 2009, y1: 2016, engineRe: /2\.0/,
+        items: [
+          {
+            name: 'Coolant leak at the water pump', tag: 'Very common',
+            notice: 'Pink crust or a puddle under the front of the engine, a low-coolant warning that keeps coming back, and a sweet smell after a drive.',
+            happening: 'The water pump and thermostat live together in one plastic housing. Heat cycles crack the plastic, and it starts weeping coolant down the back of the pump.',
+            ignored: 'Overheating — and with it, the risk of a head gasket failure and a warped cylinder head. A cheap leak turns into an engine job.',
+            fix: '<b>Shop\'s pick: the Pierburg aluminum water pump &amp; thermostat module</b> — metal where the factory part is plastic, so it doesn\'t crack the same way.',
+            fixPartId: 'water-pump', fixLabel: 'See the water pump entry →',
+            note: '<b>Prefer factory?</b> The OEM plastic module is listed right below the aluminum one in the same entry.'
+          },
+          {
+            name: 'Timing chain tensioner failure', tag: 'Don\'t ignore', danger: true,
+            notice: 'A metallic rattle for 1–3 seconds on cold start that then goes quiet, a check-engine light with cam/crank timing codes like P0016, rough running, or long cranking before it fires.',
+            happening: 'The early tensioner design loses its grip on the timing chain in the moments before oil pressure builds. It\'s a documented weak point on the 2008–2012 2.0T — one that ended up in lawsuits and factory bulletins.',
+            ignored: 'The chain can jump a tooth, and then valves collide with pistons — bent valves and an engine-out repair.',
+            fix: '<b>Updated-design timing chain tensioner</b> — and since it\'s open anyway, do the chain and guides at the same time.',
+            fixPartId: 'timing-chain-tensioner', fixLabel: 'See the timing chain tensioner entry →',
+            note: '<b>Hearing that cold-start rattle?</b> Don\'t keep driving on it — get it checked first. This is the one problem on this list that can take the whole engine with it.'
+          },
+          {
+            name: 'PCV valve (oil separator) failure', tag: 'Very common',
+            notice: 'A rough, hunting idle and misfires, a loud whistle or squeal at idle, new oil leaks — and an oil cap that feels sucked down when you remove it with the engine running.',
+            happening: 'The diaphragm inside the PCV / oil separator on top of the valve cover tears routinely on this engine. When it goes, it becomes one big vacuum leak.',
+            ignored: 'Crankcase pressure pushes oil past the seals. The expensive one is the rear main seal — and that job means the transmission comes out.',
+            fix: '<b>New PCV valve / oil separator</b>, latest factory revision. A small part that prevents a very big bill.',
+            fixPartId: 'pcv-valve', fixLabel: 'See the PCV valve entry →'
+          },
+          {
+            name: 'Turbo wastegate wear — rattle and low power', tag: 'Common',
+            notice: 'A rattle from the turbo area, especially when letting off the gas; the car feels flat and slow to build power; a check-engine light with underboost code P0299.',
+            happening: 'The wastegate flap pivot wears oval, so the flap can\'t seal and boost leaks right past it. Audi acknowledged this wear in its own service bulletin. Oil in the charge pipes is the other sign of a tired turbo.',
+            ignored: 'Power keeps falling — and a badly worn flap can damage the catalytic converter.',
+            fix: '<b>Turbocharger replacement.</b> The catalog carries the <b>Stigan 842-0079</b> (the value pick) and <b>BorgWarner</b> — the original turbo maker — side by side.',
+            fixPartId: 'turbocharger', fixLabel: 'See the turbocharger entry →',
+            note: '<b>Diagnose before you buy:</b> a rattle alone doesn\'t prove the turbo is done. A worn diverter valve and a failed PCV (the problem above) throw the same P0299 code for far less money.'
+          },
+          {
+            name: 'Rear coolant flange leak', tag: 'Common',
+            notice: 'Coolant loss with pink crust at the back of the cylinder head. It\'s a hidden leak — it drips onto the transmission and may never reach the ground, so the only sign may be the level dropping.',
+            happening: 'The coolant flange on the back of the head is plastic. Heat and age do what they do: crack, weep, repeat.',
+            ignored: 'Slow coolant loss — then overheating if it lets go all at once.',
+            fix: '<b>Rear coolant flange with its O-ring</b> — the catalog\'s flange entry leads with the better-built options and keeps the factory part below.',
+            fixPartId: 'coolant-flange', fixLabel: 'See the rear coolant flange entry →',
+            note: '<b>While you\'re in there:</b> if you\'re doing the water pump (the first problem on this list), this flange is right there with it — do them together and pay the labor once. <button type="button" class="prob-jump" onclick="dfJump(\'water-pump\')">See the water pump entry →</button>'
+          },
+          {
+            name: 'Burning oil — the honest one', tag: 'Know the signs',
+            notice: 'You\'re adding a quart of oil between changes — sometimes much more often — and the low-oil warning shows up long before the next service is due.',
+            happening: 'Early CAEB engines are known for oil consumption from the piston rings: the oil-control rings clog with carbon and stop scraping oil off the cylinder walls, so the engine burns it.',
+            fix: '<b>The honest word — no part sold here.</b> There\'s no product to sell you for this one. The real fix is pistons and rings — an engine-out job — and anyone who tells you a bottle fixes it is selling you a bottle. <b>What to do:</b> first rule out the cheap cause — a failed PCV (the problem above) makes these engines drink oil too, and that one <em>is</em> a parts fix. If the PCV is good and it\'s still burning oil, get the consumption measured and diagnosed before deciding anything.',
+            fixPartId: 'pcv-valve', fixLabel: 'Rule out the cheap cause — check the PCV valve →'
+          }
+        ]
+      }
+    };
+    function problemsForVehicle() {
+      if (!vehicle.make || !vehicle.model) return null;
+      var p = PROBLEMS[vehicle.make.toLowerCase() + '|' + vehicle.model.toLowerCase()];
+      if (!p) return null;
+      var y = parseInt(vehicle.year, 10);
+      if (y && (y < p.y0 || y > p.y1)) return null;
+      if (vehicle.engine && p.engineRe && !p.engineRe.test(vehicle.engine)) return null;
+      return p;
+    }
+    function problemsPanelHtml() {
+      var p = problemsForVehicle();
+      if (!p) return '';
+      var h = '<div class="problems-box"><div class="prob-title">🔧 Known problems on this car</div>' +
+        '<p class="prob-intro">Every car has a short list of things that go wrong on almost all of them. This is that list for the <b>' +
+        esc(p.label) + '</b> — what you\'ll notice, what\'s actually happening, what it costs you if you let it ride, and the part that fixes it. ' +
+        'Where a better-built version of a part exists, that\'s the shop\'s pick inside the entry — with the factory part right under it for those who prefer OEM.</p>';
+      for (var i = 0; i < p.items.length; i++) {
+        var it = p.items[i];
+        h += '<div class="prob-card"><div><span class="prob-name">' + esc(it.name) + '</span> ' +
+          '<span class="prob-tag' + (it.danger ? ' danger' : '') + '">' + esc(it.tag) + '</span></div>' +
+          '<p><b>What you\'ll notice:</b> ' + it.notice + '</p>' +
+          '<p><b>What\'s happening:</b> ' + it.happening + '</p>';
+        if (it.ignored) h += '<p><b>If you ignore it:</b> ' + it.ignored + '</p>';
+        h += '<p><b>The fix:</b> ' + it.fix + '</p>';
+        if (it.fixPartId) h += '<p><button type="button" class="prob-jump" onclick="dfJump(\'' + it.fixPartId + '\')">' + esc(it.fixLabel || 'See the part entry →') + '</button></p>';
+        if (it.note) h += '<p class="prob-note">' + it.note + '</p>';
+        h += '</div>';
+      }
+      h += '<p class="prob-foot">Rather have us check it? Call or text <a href="tel:+13607728205">360-772-8205</a> — we come to you.</p></div>';
+      return h;
+    }
+    function refreshProblemsPanel() {
+      var el = document.getElementById('problemsPanel');
+      if (!el) return;
+      el.innerHTML = (vehicle.year && vehicle.make && vehicle.model) ? problemsPanelHtml() : '';
     }
 
     // ================= VEHICLE PICKER =================
@@ -17460,7 +17789,75 @@
       mk.classList.toggle('covsel', !!mk.value && makeCovered(mk.value));
       md.classList.toggle('covsel', !!md.value && !!mk.value && modelCovered(mk.value, md.value));
       yr.classList.toggle('covsel', !!yr.value && yearCovered(yr.value, mk.value, md.value));
+      ymmSyncButtons();
     }
+    // TAP-TO-PICK PICKERS (De, 2026-12-04): the visible Year/Make/Model
+    // controls are a button + tappable option list layered over the native
+    // selects, which stay in the DOM as the data store — every existing
+    // function (matcher, VIN decode, state restore, coverage tinting) reads
+    // and writes the selects exactly as before. One tap on an option sets
+    // the select's value and runs the same change handler the native select
+    // ran, so the pick applies immediately — no OS wheel, no "Done" tap.
+    var YMM_EL = {
+      selYear: { btn: 'ymmBtnYear', list: 'ymmListYear' },
+      selMake: { btn: 'ymmBtnMake', list: 'ymmListMake' },
+      selModel: { btn: 'ymmBtnModel', list: 'ymmListModel' }
+    };
+    var ymmOpenValues = [];
+    function ymmSyncButtons() {
+      for (var id in YMM_EL) {
+        var s = document.getElementById(id), b = document.getElementById(YMM_EL[id].btn);
+        if (!s || !b) continue;
+        var txt = id === 'selYear' ? 'Year' : (id === 'selMake' ? 'Make' : 'Model');
+        for (var i = 0; i < s.options.length; i++) {
+          if (s.options[i].value === s.value) { txt = s.options[i].text; break; }
+        }
+        b.textContent = txt;
+        b.classList.toggle('covsel', s.classList.contains('covsel'));
+      }
+    }
+    function ymmCloseAll() {
+      for (var id in YMM_EL) {
+        var l = document.getElementById(YMM_EL[id].list);
+        if (l) l.hidden = true;
+      }
+    }
+    function ymmToggle(selId) {
+      var s = document.getElementById(selId), l = document.getElementById(YMM_EL[selId].list);
+      if (!s || !l) return;
+      var wasHidden = l.hidden;
+      ymmCloseAll();
+      if (!wasHidden) return;
+      ymmOpenValues = [];
+      var h = '';
+      for (var i = 0; i < s.options.length; i++) {
+        var o = s.options[i];
+        ymmOpenValues.push(o.value);
+        h += '<button type="button" class="ymm-opt' + (o.classList.contains('cov') ? ' cov' : '') +
+             (o.value === s.value ? ' selected' : '') + '" onclick="ymmPick(\'' + selId + '\', ' + i + ')">' +
+             esc(o.text) + '</button>';
+      }
+      l.innerHTML = h;
+      l.hidden = false;
+    }
+    function ymmPick(selId, idx) {
+      var s = document.getElementById(selId);
+      if (!s) return;
+      s.value = ymmOpenValues[idx];
+      ymmCloseAll();
+      if (selId === 'selMake') onMakeChange(); else onYmmChange();
+    }
+    document.addEventListener('click', function (ev) {
+      var t = ev.target;
+      while (t && t !== document) {
+        if (t.classList && t.classList.contains('ymm-pick')) return;
+        t = t.parentNode;
+      }
+      ymmCloseAll();
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') ymmCloseAll();
+    });
     function fillYears() {
       var yr = document.getElementById('selYear');
       var cur = yr.value;
@@ -17512,6 +17909,7 @@
         (vehicle.trim ? ' ' + vehicle.trim : '') + (vehicle.engine ? ' ' + vehicle.engine : '');
       document.getElementById('vehicleState').textContent = vehicle.label;
       refreshDiagramPanel();
+      refreshProblemsPanel();
       markSelects();
     }
     // Changing the vehicle must never leave the previous vehicle's part
@@ -17980,6 +18378,47 @@
       ixShownKeys[key] = 1;
       return pnIxBoxHtml(group);
     }
+    // DON'T FORGET THESE (De, 2026-12-04): an entry may carry a `dontforget`
+    // companion field — the "while you're in there" parts that belong with
+    // the job. It renders as a RED strip directly below the host part's
+    // rows: the companion part, why it matters, the kit-inclusion status
+    // stated explicitly, the companion's own buy rows, and a jump button to
+    // the companion's full entry. Format:
+    //   dontforget: { title, why, included, rows: [...], partId }
+    // (rows and partId are each optional; title/why/included carry the flag.)
+    function dontforgetHtml(e) {
+      var df = e.dontforget;
+      if (!df) return '';
+      var h = '<div class="dontforget"><div class="df-head">⚠ DON\'T FORGET THESE — ' + esc(df.title) + '</div>';
+      if (df.why) h += '<p>' + df.why + '</p>';
+      if (df.included) h += '<p class="df-incl">' + df.included + '</p>';
+      if (df.rows && df.rows.length) h += rowsTableHtml(df.rows);
+      if (df.partId) h += '<p><button type="button" class="df-jump" onclick="dfJump(\'' + df.partId + '\')">See the full ' + esc(df.title) + ' entry →</button></p>';
+      h += '</div>';
+      return h;
+    }
+    function dfJump(partId) {
+      var btn = document.querySelector('.part-btn[data-part="' + partId + '"]');
+      if (btn) { var det = btn.closest('details'); if (det) det.open = true; }
+      selectPart(partId, btn);
+    }
+    // VERIFIED DIAGRAM LINK (De, 2026-12-04 — specific-diagram standard):
+    // an entry may carry a `diagram` field — a deep link to the SPECIFIC
+    // factory diagram page for this entry's vehicle + system:
+    //   diagram: { label, url, source }
+    // The field is added ONLY after the URL has been fetch-verified to
+    // land on that diagram (page title/fitment naming the vehicle and the
+    // system). Because presence in the data means verified, the link
+    // renders GREEN with a ✓ — the catalog's verified signal. Anything
+    // not verified to that standard stays off the entry; the vehicle
+    // panel's grey catalog doors (diagramPanelHtml) remain the fallback.
+    function diagramHtml(e) {
+      var d = e.diagram;
+      if (!d || !d.url) return '';
+      return '<div class="entry-diagram">📐 <b>Factory diagram for this part:</b> ' +
+        '<a href="' + d.url + '" target="_blank" rel="noopener">' + esc(d.label) + (d.source ? ' (' + esc(d.source) + ')' : '') + ' →</a> ' +
+        '<span class="ed-verified">✓ Verified</span></div>';
+    }
     function renderVerified(e) {
       var h = e.demo ? '<p style="margin:12px 0 0;"><span class="demo-badge">Demo entry — the finished format</span></p>' : '';
       h += '<div style="font-size:14.5px; font-weight:800; color:#0f2439; margin-top:8px;">' + esc(e.title) + '</div>';
@@ -18003,6 +18442,8 @@
           h += variantHtml(e, chosen);
         }
       }
+      h += dontforgetHtml(e);
+      h += diagramHtml(e);
       h += ixBoxForEntry(e);
       h += '<p class="fit-note">Prices change daily, so we send you to today\'s price at the store instead of printing a stale one. ' +
            'More stores join this comparison as affiliate agreements are signed.</p>';
