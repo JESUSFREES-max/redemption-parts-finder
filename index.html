@@ -308,7 +308,7 @@
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A4', 'Q5']
+      'Audi': ['A4', 'A6', 'Q3', 'Q5']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -16529,6 +16529,138 @@
           { brand: 'Mercedes-Benz (OEM)', part: 'A2701590700', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Iridium plugs, set of 8 — Mercedes <b>A2701590700</b> (earlier numbers A0041597903 / A0041597003) = NGK <b>SILZKFR8E7S</b> (stock <b>90654</b>), verified via the NGK OE cross with M176 engine attribution — the same OE plug family the M274/M264 cars use, here on the V8. Do NOT use the S450 M276 plug (A0041598103) in the M176.'
+      },
+      // Batch 123 (Audi Q3 F3 2.0T 2019-2024 x4 — plugs scoped 2019-2021 ONLY, 2022-2024 US plugs HELD on conflicting aggregator crosses with no Q3-by-name primary source; Audi A6 C8 x4 — 2.0T oil, both-engines air + cabin qualifier, Gen-4 plugs 2021-2024 ONLY with Gen-3 HELD; every number verified for the Q3 / A6 BY NAME in maker catalog + dealer-catalog-grade data (research batch123-research-q3.md / batch123-research-a6.md); NO verified Amazon ASIN and NO verified eBay item for any part in this batch — every row honestly grey under the verified-listing-only rule, logged in demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'Q3', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Audi Q3 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 835D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CH11498ECO', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — Audi <b>06L115562B</b> for the Q3 F3 2.0T, confirmed for the Q3 by name in MANN\'s official application table (Q3 (F3) 45 TFSI), not assumed from the Q5. Maker-verified crosses: <b>MANN HU 6013 z</b>, <b>MAHLE OX 835D</b>, <b>FRAM CH11498ECO</b>. <b>Trap:</b> the older 8U Q3 (2011–2018) and the B8 A4 spin-on 06J115403Q do NOT fit the F3.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'Q3', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 Audi Q3 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '5Q0129620B',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '5Q0129620B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '5Q0129620B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 30 005', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3502', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA9759', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA11499', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Audi <b>5Q0129620B</b> (the family also runs as 5Q0129620D) for the US Q3 F3 2.0T. Maker-verified crosses: <b>MANN C 30 005</b>, <b>MAHLE LX 3502</b>, <b>WIX WA9759</b>, <b>FRAM CA11499</b>. <b>Trap:</b> 5Q0129620C with MANN C 30 004 / FRAM CA13058 is the DIESEL (TDI) variant — same airbox family, wrong element for the US gasoline car.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'Q3', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 Audi Q3 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '5Q0819644',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '5Q0819644', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '5Q0819644', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 26 009', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LA 888', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP10159', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF11643', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your Q3 take?',
+          helpText: 'Audi charts TWO cabin filters for this car from the same OE family (5Q0819644): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 26 009',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 26 009', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 26 009', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MAHLE', part: 'LAK 888', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'FRAM', part: 'CFA11643', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — maker-verified crosses <b>MANN CUK 26 009</b> (FP 26 009 is the premium anti-allergen version), <b>MAHLE LAK 888</b> and <b>FRAM CFA11643</b>, all verified for the Q3 F3. Which Audi suffix in the 5Q0819644 family maps to which US trim could not be pinned from a primary source, so the verified maker numbers lead here.' }
+          ]
+        },
+        companion: 'Behind/below the glove compartment. The Q3 is an MQB car — its cabin family is <b>5Q0819644</b> (MANN <b>CU 26 009</b> basic / <b>CUK 26 009</b> charcoal), NOT the Q5\'s MLB 4M0819439 family, which does not fit. <b>Trap:</b> the 8U Q3 cabin filter (CUK 2939 family) does NOT fit the F3.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'Q3', y0: 2019, y1: 2021,
+        title: 'Spark Plugs — 2019–2021 Audi Q3 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06K905601L',
+        rows: [
+          { brand: 'NGK', part: 'ILFER7C8EG (91898)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'ILFER7C8EG (91898)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K905601L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Audi <b>06K905601L</b> = NGK <b>ILFER7C8EG</b> (stock <b>91898</b>), from NGK\'s official catalogue Q3 line (production 10/2018–12/2021 cars). <b>2022–2024 cars are NOT covered:</b> the US engine codes for those years (DSPA/DSNA) have no NGK catalogue rows and aggregator crosses conflict, so no plug is printed for them rather than guessed — confirm by VIN at an Audi dealer. Do NOT import the Q5 Gen-4 plug (94712) — no Q3-by-name source supports it.'
+      },
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'A6', engine: '2.0L Turbo (45 TFSI)', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Audi A6 (2.0L Turbo (45 TFSI))',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 835D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CH11498', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — Audi <b>06L115562B</b> for the A6 C8 2.0T; the MANN application page lists the A6 (4A_/C8) as the main application for the <b>HU 6013 z</b> cross — verified for the A6, not assumed from the Q5. Maker-verified crosses: <b>MAHLE OX 835D</b>, <b>FRAM CH11498</b>. The 3.0T V6 takes a different filter (held — no primary source verified it by name this pass).'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'A6', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 Audi A6 (C8, 2.0T + 3.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4K0133844A',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4K0133844A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4K0133844A', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 16 018', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4959', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E1828L', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12662', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Audi <b>4K0133844A</b> (family also runs as 4K0133844E; US listings also report a D suffix), shared by the C8 2.0T and 3.0T; a Hengst listing names the A6 C8 45 TFSI explicitly. Maker-verified crosses: <b>MANN C 16 018</b>, <b>MAHLE LX 4959</b>, <b>Hengst E1828L</b>, <b>FRAM CA12662</b>. <b>Trap:</b> the B9 A4/Q5 filter 8W0133843C / MANN C 17 013 is NOT the A6 filter despite the shared platform — do not use it.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'A6', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 Audi A6 (C8, 2.0T + 3.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LA 1294', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12211', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your A6 take?',
+          helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (FP 31 003 is the premium anti-allergen version), from MANN\'s official FreciousPlus data naming the A6 (4A_/C8) directly. The exact Audi suffix for the charcoal insert could not be pinned to US trim/PR codes from a primary source, so the verified maker numbers lead here.' }
+          ]
+        },
+        companion: 'Behind/below the glove compartment. MANN\'s official data names the A6 (4A_/C8) against the <b>4M0819439</b> family — the same family as the Q5, verified for the A6 rather than assumed. Basic = MANN <b>CU 31 003</b>; charcoal = <b>CUK 31 003</b>. Same set for 2.0T and 3.0T cars.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'A6', engine: '2.0L Turbo (45 TFSI)', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 Audi A6 (2.0L Turbo (45 TFSI))',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06K905601M',
+        rows: [
+          { brand: 'NGK', part: 'SILFER8C7ES (94712)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILFER8C7ES (94712)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K905601M', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Audi <b>06K905601M</b> (06Q905601A also verified for this family) = NGK <b>SILFER8C7ES</b> (stock <b>94712</b>) for the Gen-4 A6 2.0T (DPAA engine code, the A6\'s US code, named in the NGK cross). <b>2019–2020 Gen-3 cars are NOT covered:</b> the Q5\'s Gen-3 plug candidate could not be verified for the A6/DLHB by name this pass, so it is held rather than carried over — confirm by VIN. 3.0T plugs likewise held.'
       }
 
     ];
