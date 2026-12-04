@@ -308,7 +308,7 @@
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A4']
+      'Audi': ['A4', 'Q5']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -16275,6 +16275,134 @@
           { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Iridium plugs, set of 4 — the verified plug for the M264 E350 is the NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), verified in NGK catalog data naming the E350 M264.920. <b>The Mercedes OE number for this plug is held:</b> the only candidate found rests on a retailer reference list, not a maker or dealer catalog, so no OE number is printed rather than guessed — confirm the OE number by VIN at a Mercedes dealer if you need it. Do NOT use the 2017–2019 M274 plug in an M264 car — the two engines take different plugs.'
+      }
+,
+      // Batch 121 (BMW 5 Series G30 530i standard four 2018-2023 with the spark plugs split by engine generation — pre-TU 2018-2020 vs TU 2021-2023; Audi Q5 FY 2.0T standard four 2018-2024 — oil + air single entries, cabin as a Basic/Charcoal qualifier, plugs split 2018-2020 Gen-3 vs 2021-2024 Gen-4 facelift; every number verified for the 530i / Q5 BY NAME in maker catalog + dealer-catalog-grade data (research batch121-research-5series.md / batch121-research-q5.md) — NOT carried over from the G20/X3/A4 entries unverified; NO verified Amazon ASIN and NO verified eBay item for any part in this batch — every row honestly grey under the verified-listing-only rule, logged in demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
+      {
+        partId: 'oil-filter', make: 'BMW', model: '5 Series', y0: 2018, y1: 2023,
+        title: 'Oil Filter — 2018–2023 BMW 530i (2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '11428575211',
+        rows: [
+          { brand: 'BMW (OEM)', part: '11428575211', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11428575211', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6014/1 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 813/1D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL7531', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit (element + cap O-ring + drain-plug seal) — BMW <b>11428575211</b> for the G30 530i with the B46/B48 2.0L: a dealer-catalog-grade fitment list names the G30 530i Saloon (B46 and B48) for this number, and maker cross data ties the crosses to it. Maker-verified crosses: <b>MANN HU 6014/1 z</b>, <b>MAHLE OX 813/1D</b>, <b>WIX WL7531</b>. <b>Trap:</b> MANN <b>HU 6022 z</b> is the 540i B58 3.0L cartridge — it does NOT fit the 530i.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: '5 Series', y0: 2018, y1: 2023,
+        title: 'Engine Air Filter — 2018–2023 BMW 530i (2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718577171',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718577171', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718577171', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 038', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4625', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA9895', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter in the engine airbox — BMW <b>13718577171</b>: the by-name dealer-grade fitment list assigns this element ALONE to the G30 530i, and its maker cross <b>MANN C 28 038</b> is the only MANN number covering the 530i for the full 2018–2023 scope including the LCI/mild-hybrid cars. Maker-verified crosses: <b>MANN C 28 038</b>, <b>MAHLE LX 4625</b>, <b>WIX WA9895</b>. <b>Conflict disclosed:</b> some catalog data claims a TALLER sedan element (13718577170 / 13718691835, MANN C 28 037, about 59 mm vs 67–73 mm class heights) for early 530i cars, with applications stopping at 2020 — the two claims could not be reconciled from a primary source this pass, so the full-scope verified number above is published and the taller element is NOT merged in; if your removed filter measures taller than the replacement, check by VIN before forcing it.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: '5 Series', y0: 2018, y1: 2023,
+        title: 'Cabin Air Filter — 2018–2023 BMW 530i (2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges below the glove compartment (US cars may cite the predecessor number 64119366401 for the same set), verified for the G30 in maker data. Maker-verified cross: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set; FP 23 014-2 is the premium version). <b>Traps:</b> the F10 5 Series numbers and the G20/G01 set 64119382886 do NOT fit the G30.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: '5 Series', y0: 2018, y1: 2020,
+        title: 'Spark Plugs — 2018–2020 BMW 530i (2.0L Turbo, B48 pre-TU)',
+        oemBrand: 'BMW (OEM)', oemPart: '12120040551',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8B8S (94201)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8B8S (94201)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12120040551', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 4 — BMW <b>12120040551</b> = NGK <b>SILZKGR8B8S</b> (stock <b>94201</b>) for the pre-TU B48 in the G30 530i, from NGK catalog lines naming the G30 530i (production 11/2016–04/2021). <b>The split is by engine generation, not just year:</b> cars built around the 2020–2021 changeover can carry either engine — if your 530i is a 2021, use the TU entry below and check by VIN/engine code. <b>Trap:</b> the F10 5 Series N20 plug 12120039664 / NGK 97506 is wrong for this car.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: '5 Series', y0: 2021, y1: 2023,
+        title: 'Spark Plugs — 2021–2023 BMW 530i (2.0L Turbo, B48 TU / LCI)',
+        oemBrand: 'NGK', oemPart: 'SILZKGR8C8S (95248)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8C8S (95248)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8C8S (95248)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 4 — the verified plug for the TU-generation B48 in the G30 530i is the NGK <b>SILZKGR8C8S</b> (stock <b>95248</b>), from NGK catalog lines naming the G30 530i TU cars (production 06/2020 on). <b>The BMW OE number for this plug on the 530i is held:</b> the later BMW number 12122455258 (the NGK 96206 supersession) is verified for the B48 TU family and for the G30 540i by name, but no primary source this pass names the G30 530i for it, so it is not printed as this car\'s OE number — confirm by VIN at a BMW dealer if you need the boxed number. Do NOT use the 2018–2020 pre-TU plug in a TU car.'
+      },
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'Q5', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Audi Q5 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 835D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — Audi <b>06L115562B</b> for the FY Q5 2.0T, verified for the Q5 by name in MAHLE application data and dealer-catalog listings for the FY Q5 (MANN cross data names the DAYB engine code). Maker-verified crosses: <b>MANN HU 6013 z</b>, <b>MAHLE OX 835D</b>. <b>Traps:</b> 06K115562 is the earlier Gen-3 interchange number (the Tiguan build-date split in this catalog does NOT transfer to the Q5), the B8 Q5 spin-on 06J115403Q does NOT fit, and 06E115562A is the V6 filter.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'Q5', y0: 2018, y1: 2024,
+        title: 'Engine Air Filter — 2018–2024 Audi Q5 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8W0133843C',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8W0133843C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8W0133843C', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 17 013', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter in the engine airbox — Audi <b>8W0133843C</b>, verified for the Q5 FY by name in MANN fitment data listing the Q5 2018–2024 and in dealer-catalog Q5 pages. The FY Q5 shares the A4 B9 airbox, so this is a B9-family number — verified here for the Q5 itself, not copied from the A4. Maker-verified cross: <b>MANN C 17 013</b>. <b>Traps:</b> 4M0133843C is the Q7 filter; the B8 numbers 8R0133843K / 8K0133843M do NOT fit the FY.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'Q5', y0: 2018, y1: 2024,
+        title: 'Cabin Air Filter — 2018–2024 Audi Q5 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your Q5 take?',
+          helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element), from MANN product data naming the Q5 FY against the 4M0819439 OE family. The exact Audi suffix for the charcoal insert (the family runs 4M0819439 / A / B / C) could not be pinned to the US trim/PR codes from a primary source this pass, so the verified maker numbers lead here rather than a guessed Audi suffix.' }
+          ]
+        },
+        companion: 'Behind/below the glove compartment. Audi charts both versions for this car from the <b>4M0819439</b> family — plain dust &amp; pollen (MANN <b>CU 31 003</b>) and charcoal (MANN <b>CUK 31 003</b>) — same housing, your choice, all verified for the Q5 FY in MANN product data. <b>Trap:</b> the B8 Q5/A4 cabin family 8K0819439 / CU 2450 does NOT fit the FY.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'Q5', y0: 2018, y1: 2020,
+        title: 'Spark Plugs — 2018–2020 Audi Q5 (2.0T, Gen-3)',
+        oemBrand: 'NGK', oemPart: 'PLFER7A8EG (94833)',
+        rows: [
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the verified plug for the Gen-3 Q5 (DAYB engine) is the NGK <b>PLFER7A8EG</b> (stock <b>94833</b>), from NGK catalog data for the Q5 Gen-3 cars and maker cross data naming the DAYB code. <b>The Audi OE suffix is held:</b> the OE family is 06K905601, but the B-vs-D suffix distinction (06K905601B also circulates) could not be resolved from a primary source this pass, so no Audi-box number is printed — confirm by VIN if you need it. <b>Trap:</b> the B8 plug PFR7S8EG / 06H905601A does NOT fit the FY.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'Q5', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 Audi Q5 (2.0T, Gen-4 facelift)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06K905601M',
+        rows: [
+          { brand: 'NGK', part: 'SILFER8C7ES (94712)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILFER8C7ES (94712)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K905601M', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Audi <b>06K905601M</b> = NGK <b>SILFER8C7ES</b> (stock <b>94712</b>) for the facelift Gen-4 Q5, from NGK catalog data listing the facelift engine codes from 09/2020 (the 94712 cross names the DPAA code among them); <b>06Q905601A</b> is also verified for this plug family. Do NOT use the 2018–2020 Gen-3 plug (PLFER7A8EG) in a facelift car — the generations take different plugs.'
       }
 
     ];
