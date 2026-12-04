@@ -15894,6 +15894,150 @@
             url: 'https://www.amazon.com/dp/B006777GSO?tag=redemptionm06-20' }
         ],
         companion: 'Front-right (passenger side) hydraulic engine mount — the main load-bearing mount on the right side of the engine. GM OE is ACDelco <b>10448575</b> (hydraulic; UPC 808709357902), confirmed in the ACDelco/GM data carried by NAPA, CARiD and AutoZone, and every aftermarket cross resolves to this same mount: <b>Anchor 2796</b>, <b>DEA / Marmon Ride Control A2796HY</b>, <b>Westar EM-2796</b> and <b>Pioneer 612796</b>. PartsGeek, PartsHawk and Go-Parts all place the 2796 family at the <b>Right / Front Right</b> position for the 1995–1999 Monte Carlo 3.1L. The GM number sits in a supersession family (10448574, 22113282, 22146466, 22175206, 22178662) — 10448575 is the current ACDelco service number. <b>Hydraulic vs solid:</b> the factory design is hydraulic; cheaper solid-rubber versions of this same mount exist (Anchor 2796SR, Westar EM-2796S, DEA A2796 without the HY) — they fit, but pass more vibration through than the hydraulic original. <b>Not this mount:</b> the transmission mount is on the LEFT (Anchor 2712 / DEA A2712); the upper torque struts (dog bones) are Anchor 2866 and their bracket mounts are Anchor 2901 — different parts, different job. Amazon listings for the DEA and Westar singles were verified through mirror/reader evidence, since Amazon blocks direct automated checks: DEA A2796HY is Amazon ASIN B006777GSO and Westar EM-2796 is ASIN B000C9B562. The Anchor 2796 Amazon slot is shown grey for now — an Amazon listing for it appears to exist, but its ASIN has not been verified yet.'
+      },
+      // Batch 118 (Lexus IS 2GR-FKS oil drivetrain qualifier 2018-24; BMW G20 330i standard four 2019-24; Mercedes-Benz W205 C300 — shared oil + two-element cabin 2015-21, engine-split air + plugs M274 2015-18 / M264 2019-21; research batch118-research-candidates.md: AMSOIL drivetrain-labeled application data for the IS, dealer-catalog-grade fitment + MANN/NGK maker data for the BMW, maker catalog/cross data for the Mercedes; NO verified Amazon ASIN and NO verified eBay item for any part in this batch — every row honestly grey under the verified-listing-only rule, logged in demand-gaps.md) merged 2026-12-03, DEPLOY PENDING.
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'IS', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Lexus IS 350 / IS 300 AWD (3.5L V6, 2GR-FKS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04152-YZZA1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04152-YZZA1', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: '57047', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CH9972', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Is your IS rear-wheel drive or all-wheel drive?',
+          helpText: 'The two drivetrains use DIFFERENT cartridge lengths on this car: AMSOIL application data (built from the OE numbers) splits them for the 2GR-FKS cars — RWD takes the SHORT element (OE 04152-YZZA1), AWD takes the LONG element (OE 04152-YZZA3). A short element in the long AWD housing can bypass unfiltered oil. If your badge or VIN paperwork says AWD, pick AWD.',
+          options: [
+            { label: 'Rear-wheel drive (RWD)', useEntry: true },
+            { label: 'All-wheel drive (AWD)', oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA3',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '04152-YZZA3', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04152-YZZA3', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'WIX', part: '57173', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'FRAM', part: 'CH10158', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'AWD cars take the LONG cartridge — Toyota <b>04152-YZZA3</b> (WIX 57173 / FRAM CH10158). Do NOT substitute the short RWD element 04152-YZZA1 / WIX 57047 / FRAM CH9972: in the long housing it can leave oil bypassing the filter unfiltered. AWD oil capacity is also higher (6.8 qt with filter vs 6.0 qt RWD).' }
+          ]
+        },
+        companion: 'CARTRIDGE element in a reusable housing — and on the 2GR-FKS cars the drivetrain decides the length: <b>RWD = short 04152-YZZA1</b> (WIX 57047 / FRAM CH9972), <b>AWD = long 04152-YZZA3</b> (WIX 57173 / FRAM CH10158), per AMSOIL application data printing both OE numbers by drivetrain for this car. A short element in a long housing bypasses unfiltered oil — match your drivetrain, not just the model badge. <b>Conflict noted:</b> one Lexus dealer oil-filter guide tables a blanket 04152-YZZA1 for all 2GR-FKS IS cars with no drivetrain split; the drivetrain-labeled maker application data is the better source, which is why this entry asks. <b>Scope:</b> 2018–2024 IS 350 and IS 300 AWD (2GR-FKS) only — the 2014–2017 2GR-FSE cars are NOT covered here; their drivetrain split could not be verified from primary data, so they are held rather than guessed.'
+      },
+      {
+        partId: 'oil-filter', make: 'BMW', model: '3 Series', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 BMW 330i (2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '11428575211',
+        rows: [
+          { brand: 'BMW (OEM)', part: '11428575211', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11428575211', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6014/1 z', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit (element + cap O-ring + drain-plug seal) — BMW <b>11428575211</b> for the G20 330i / 330i xDrive with the B46/B48 2.0L. Maker-verified cross: <b>MANN HU 6014/1 z</b>. <b>Trap:</b> MANN <b>HU 6022 z</b> / BMW 11428583898 is the <b>B58 3.0L</b> filter for the bigger-engine cars — it does NOT fit the 330i.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: '3 Series', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 BMW 330i (2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718580428',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718580428', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718580428', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter in the engine airbox — BMW <b>13718580428</b> for the G20 330i / 330i xDrive (2019–2024), verified in dealer-catalog-grade fitment tables naming this car. No aftermarket cross is printed: no WIX or MANN number for this car could be verified in a maker catalog this pass, so the crosses are held rather than guessed.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: '3 Series', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 BMW 330i (2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. Maker-verified crosses (MANN-FILTER catalog): <b>MANN CUK 30 007</b> (charcoal) and <b>CU 30 007</b> (particle), about 300 × 212 × 30 mm.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: '3 Series', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 BMW 330i (2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> is the NGK <b>SILZKGR8E8S</b> (NGK stock <b>96206</b>) for the 2019–2024 G20 330i B46/B48. <b>Hard scope stop:</b> 2025 and later cars take a different High Power plug — do NOT use this number on a 2025+ car.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'C-Class', y0: 2015, y1: 2021,
+        title: 'Oil Filter — 2015–2021 Mercedes-Benz C300 (2.0L, M274 + M264)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2701800109',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2701800109', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2701800109', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 711/6 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 982D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CH11473', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL7515', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — Mercedes <b>A2701800109</b> (superseding A2701800009), shared by BOTH C300 engines: the 2015–2018 M274 and the 2019–2021 M264 take this same filter. Maker-verified crosses: <b>MANN HU 711/6 z</b>, <b>MAHLE OX 982D</b>, <b>FRAM CH11473</b>, <b>WIX WL7515</b>.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'C-Class', engine: '2.0L (M274)', y0: 2015, y1: 2018,
+        title: 'Engine Air Filter — 2015–2018 Mercedes-Benz C300 (2.0L (M274))',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2740940104',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2740940104', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2740940104', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 004', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3811', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA11759', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA9797', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Flat panel filter — Mercedes <b>A2740940104</b> for the M274 cars. Maker-verified crosses: <b>MANN C 28 004</b>, <b>MAHLE LX 3811</b>, <b>FRAM CA11759</b>, <b>WIX WA9797</b>. <b>⚠️ SHAPE SPLIT:</b> <b>A2740940004 is a different OVAL element</b> — it will not fit this airbox. Match the shape of the filter you remove: this entry is the FLAT rectangular element; if your old filter is oval, do not order from this entry.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'C-Class', engine: '2.0L (M264)', y0: 2019, y1: 2021,
+        title: 'Engine Air Filter — 2019–2021 Mercedes-Benz C300 (2.0L (M264))',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2640940100',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2640940100', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2640940100', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 36 016', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4872', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Mercedes <b>A2640940100</b> for the M264 cars (also seen as A2640940200). Maker-verified crosses: <b>MANN C 36 016</b>, <b>MAHLE LX 4872</b>. No WIX row is printed: two different WIX numbers appear against this OE number in cross lists and no WIX-catalog source settles which is right, so the WIX cross is held rather than guessed. This is a DIFFERENT filter from the 2015–2018 M274 cars — do not interchange them.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'C-Class', y0: 2015, y1: 2021,
+        title: 'Cabin Air Filter — 2015–2021 Mercedes-Benz C300 (2.0L)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2058350147',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2058350147', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2058350147', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 26 023', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This car has <b>TWO</b> cabin-side elements on different service intervals. The <b>interior combination filter</b> (below the glove compartment) is Mercedes <b>A2058350147</b> — maker cross <b>MANN CUK 26 023</b> (charcoal), about 259 × 247 × 40 mm. The second element is the <b>engine-compartment dust prefilter</b>, <b>MANN CU 25 002</b> — its Mercedes OE number could not be verified to the dealer-catalog bar this pass, so confirm the prefilter by VIN before ordering an OE-branded one; the MANN number itself is maker-verified.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'C-Class', engine: '2.0L (M274)', y0: 2015, y1: 2018,
+        title: 'Spark Plugs — 2015–2018 Mercedes-Benz C300 (2.0L (M274))',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2701590700',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8H7S (92725)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8H7S (92725)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2701590700', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 4, gap <b>0.7 mm</b> — Mercedes <b>A2701590700</b> = NGK <b>SILZKFR8H7S</b> (stock <b>92725</b>) for the M274 cars. <b>Conflict noted:</b> NGK cross data also ties this OE family to the predecessor type SILZKFR8E7S (stock 90654) — if you already hold 90654s, check against your VIN before assuming they are wrong; the current service plug is the H7S / 92725 above.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'C-Class', engine: '2.0L (M264)', y0: 2019, y1: 2021,
+        title: 'Spark Plugs — 2019–2021 Mercedes-Benz C300 (2.0L (M264))',
+        oemBrand: 'NGK', oemPart: 'SILZKFR8F7S (97566)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 4 — the verified plug for the M264 cars is the NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), verified in NGK fitment data naming the W205 C300 M264 by name. <b>The Mercedes OE number for this plug is held:</b> the only candidate found rests on a retailer reference list, not a maker or dealer catalog, so no OE number is printed rather than guessed — confirm the OE number by VIN at a Mercedes dealer if you need it. Do NOT use the 2015–2018 M274 plug in an M264 car — the two engines take different plugs.'
       }
     ];
     var PARTS = {};
@@ -16271,6 +16415,10 @@
         { label: '5.3L V8', y0: 2019, y1: 2024 },
         { label: '6.2L V8', y0: 2019, y1: 2024 },
         { label: '3.0L Diesel', y0: 2020, y1: 2024 }
+      ],
+      'Mercedes-Benz|C-Class': [
+        { label: '2.0L (M274)', y0: 2015, y1: 2018 },
+        { label: '2.0L (M264)', y0: 2019, y1: 2021 }
       ],
       'Kia|Soul': [
         { label: '2.0L', y0: 2020, y1: 2025 }
