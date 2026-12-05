@@ -413,7 +413,7 @@
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A4', 'A6', 'Q3', 'Q5']
+      'Audi': ['A3', 'A4', 'A6', 'Q3', 'Q5']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -17819,6 +17819,7 @@
 ,
 
       // Batch 129 (Lexus LS 460 2007-2017 standard parts — the picker model 'LS' had ZERO entries; research batch129-research-ls460.md: LS 460 owner's manuals 2007 + 2013 read via manua.ls (DENSO FK20HBR11 + gap 1.1 mm, coolant 11.7 qt SLLC, oil 0W-20 9.1 qt 2WD / 9.5 qt AWD with filter), Lexus FMPC plug line 90919-01249 = DENSO FK20HBR11 via the in-catalog Batch 72 IS/GS FSE verification, WIX maker fitment naming LS460 2007-2017 for 57173, MANN-FILTER/FEBI maker OE data for cabin 87139-50060 + the CF10285 family, JAPANPARTS maker data for air element 17801-38011 / 17801-38010; live rows REUSE ONLY previously verified listings for the exact part numbers: YZZA5 Amazon B007OW6LGO + eBay itm 157160683470 and WIX 57173 eBay itm 336638918805 from the in-catalog 4Runner YZZA5 entry, FRAM CF10285 Amazon B001CEG90I + eBay itm 392582827375 and WIX 24483 eBay itm 168044034239 from the Batch 128 RX 450h cabin entry, coolant eBay items from the verified TX 350 pattern; every other row grey nolisting; ZERO new eBay search links; HELD and NOT built: NGK plug cross for the 1UR-FSE (the IS/GS NGK 1501 line was NOT carried to the V8 without an LS-by-name source), WIX engine-air number (49310 vs WA9900 ambiguous in the maker cross list), K&N air upgrade number, LS 600h (different car, 2UR-FSE — out of scope), LS 500 2018+ (different car — out of scope) — all logged in demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
+      // Batch 130 (Audi A3 (8V) 2015-2020 standard four — NEW picker model 'A3'; research batch130-research-a3.md: Audi of America 2015 A3/S3 Executive Service chart read directly (oil 06L115562 + air 5Q0129620B for BOTH the 1.8T CNSB and the 2.0T CNTC, pollen numbers 5Q0819644A + 5Q0819653 by PR code), MANN-FILTER's own A3 application lines (A3 1.8 CJSA/CJSB: C 30 005 / HU 6013 z / CU 26 009; A3 (8VA/8VS/8V7) CUK 26 009 + FP 26 009), MAHLE LX 3502 maker compatibility naming the A3 8V 1.8 + 2.0, NGK plug data for PLFER7A8EG/94833 naming the A3 1.8 2015-16 + A3 Quattro 2015-18 + A3 2.0 2017-18; plugs scoped 2015-2018 ONLY — 2019-2020 plugs HELD, no primary A3-by-name source pinned the late cars; S3/RS3/e-tron/TDI out of scope; live rows REUSE ONLY the previously verified MANN HU 6013 z Amazon ASIN B07P9DZS9K for the identical part number (Golf GTI/Golf entries); every other row grey nolisting; ZERO new eBay search links) merged 2026-12-04, DEPLOY PENDING.
       {
         partId: 'oil-filter', make: 'Lexus', model: 'LS', y0: 2007, y1: 2017,
         title: 'Oil Filter (Cartridge) — 2007–2017 Lexus LS 460 (4.6L V8)',
@@ -17896,6 +17897,78 @@
             url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
         ],
         companion: 'This car takes <b>Toyota Super Long Life Coolant (SLLC, pink)</b> only, per the owner\'s manual — total cooling-system capacity <b>11.7 qt</b>. The Toyota bottle is 50/50 premixed; the Zerex is a concentrate — mix 50/50 with distilled water (one gallon makes two). First change at 100,000 mi / 10 yrs, then every 50,000 mi. <b>Traps:</b> green conventional and \'universal\' coolants are wrong for this car, and the LS 600h hybrid\'s separate inverter loop does not apply here — the LS 460 has one engine cooling system.'
+      }
+,
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'A3', y0: 2015, y1: 2020,
+        title: 'Oil Filter — 2015–2020 Audi A3 (1.8T + 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10024', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 835D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element (not a spin-on) — Audi of America\'s own 2015 A3/S3 service chart names <b>06L115562</b> for BOTH the 1.8T (CNSB) and the 2.0T (CNTC) A3 — the current suffix is <b>06L115562B</b> — so the 1.8T and 2.0T take the SAME filter; there is no engine split on this part. Maker-verified crosses: <b>MANN HU 6013 z</b> (MANN\'s own A3 lines name the 1.8 CJSA/CJSB cars and the 2.0 family), <b>WIX WL10024</b>, <b>MAHLE OX 835D</b>. Oil: the 2015 chart spec is VW 502 00 synthetic (5W-40 / 5W-30 / 0W-40), 5.2 qt (1.8T) / 5.8 qt (2.0T); later cars chart VW 508 00 0W-20 at 6.0 qt — match the spec on your underhood label. <b>Traps:</b> the spin-on MANN W 712/95 / VW 04E115561H is the 1.4T filter and does NOT fit, and the B8 A4 spin-on 06J115403Q does NOT fit the 8V A3.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'A3', y0: 2015, y1: 2020,
+        title: 'Engine Air Filter — 2015–2020 Audi A3 (1.8T + 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '5Q0129620B',
+        rows: [
+          { brand: 'K&N', part: '33-3005', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'K&N', part: '33-3005', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 30 005', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '5Q0129620B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '5Q0129620B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3502', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA11499', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Audi of America\'s 2015 A3/S3 service chart names <b>5Q0129620B</b> for both the 1.8T and the 2.0T A3 (the same element family also runs as 5Q0129620D). Maker-verified crosses: <b>MANN C 30 005</b> (MANN\'s own A3 1.8 line), <b>MAHLE LX 3502</b> (MAHLE compatibility names the A3 8V 1.8 quattro and the 2.0 190 cars), <b>FRAM CA11499</b>. <b>Better-material first:</b> the washable, reusable <b>K&N 33-3005</b> panel (listed for the A3 in Pelican\'s A3 catalog) leads for owners who would rather clean than replace. <b>Traps:</b> 5Q0129620C with MANN C 30 004 is the TDI DIESEL variant — same airbox family, wrong element for the US gasoline car; the WIX number for this element is HELD (WA9759 vs WA10268 conflict in maker/kit data — neither is published until WIX settles it).'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'A3', y0: 2015, y1: 2020,
+        title: 'Cabin Air Filter — 2015–2020 Audi A3 (1.8T + 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '5Q0819644A',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '5Q0819644A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '5Q0819644A', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 26 009', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LA 888', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP10159', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF11643', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your A3 take?',
+          helpText: 'Audi of America\'s own A3 service chart lists TWO pollen-filter numbers for this car by equipment (PR) code — the standard dust &amp; pollen element 5Q0819644A and the upgraded 5Q0819653 element. They are the same size and slot — the upgraded one is simply the better filter. If you don\'t know which your car came with, either fits; pick the upgraded one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Upgraded element (Comfort)', oemBrand: 'Genuine VW/Audi', oemPart: '5Q0819653',
+              rows: [
+                { brand: 'Genuine VW/Audi', part: '5Q0819653', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'CUK 26 009', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 26 009', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MAHLE', part: 'LAK 888', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'FRAM', part: 'CFA11643', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The upgraded version — maker-verified crosses <b>MANN CUK 26 009</b> (charcoal; FP 26 009 is MANN\'s premium anti-allergen version of the same element), <b>MAHLE LAK 888</b> and <b>FRAM CFA11643</b>, all verified for the A3 8V in MANN/maker data (MANN\'s FreciousPlus overview names the A3 (8VA/8VS/8V7) for CUK 26 009 / FP 26 009).' }
+          ]
+        },
+        companion: 'Behind/below the glove compartment. Audi\'s A3 chart splits this filter by equipment code — answer the question above, or take the standard element. Maker-verified basic crosses: <b>MANN CU 26 009</b> (MANN\'s own A3 lines, including the 2.0 TFSI CNTC cars), <b>MAHLE LA 888</b>, <b>WIX WP10159</b>, <b>FRAM CF11643</b>. <b>Trap:</b> the previous-generation A3 (8P) cabin family (MANN CU 2939) does NOT fit the 8V.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'A3', y0: 2015, y1: 2018,
+        title: 'Spark Plugs — 2015–2018 Audi A3 (1.8T + 2.0T)',
+        oemBrand: 'NGK', oemPart: 'PLFER7A8EG (94833)',
+        rows: [
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K905601D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the verified plug for the 2015–2018 A3 is the NGK <b>PLFER7A8EG</b> (stock <b>94833</b>): NGK fitment data names the A3 1.8L (2015–2016), the A3 Quattro 2.0L (2015–2018) and the A3 2.0L (2017–2018) for this plug, and maker compatibility data names the A3 8V 1.8 TFSI and the 2.0 TFSI 190 cars. The Audi box number is <b>06K905601B</b>, superseded by <b>06K905601D</b> (confirm by VIN). Factory gap 0.032 in (0.8 mm), preset — do not re-gap; Audi\'s schedule replaces A3 plugs at 40,000 miles / 6 years. <b>Scope note:</b> 2019–2020 A3 plugs are NOT published yet — no primary A3-by-name source pinned the late cars\' plug this pass, so they are held rather than guessed. <b>Traps:</b> the Gen-2 B8 plug PFR7S8EG / 06H905601A does NOT fit, and the 1.4T\'s smaller M12-thread plugs do NOT fit these engines.'
       }
 
     ];
