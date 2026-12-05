@@ -409,8 +409,8 @@
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
       'BMW': ['3 Series', '5 Series', 'X1', 'X2', 'X3', 'X5', 'X7'],
-      'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB'],
-      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
+      'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE'],
+      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
       'Audi': ['A3', 'A4', 'A5', 'A6', 'Q3', 'Q5', 'Q7', 'Q8']
@@ -18678,6 +18678,106 @@
           { brand: 'BMW', part: '12120041666', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Set of 4 — BMW <b>12120040551</b> is the plug specified for the X2 xDrive28i by name in its service-schedule data (2018 car, B46 engine), and its paired number <b>12120041666</b> is published alongside it (no BMW source confirming the supersession direction was found): DENSO\'s own manufacturer-number cross list ties 12120041666 directly to NGK <b>SILZKGR8B8S</b> (stock <b>94201</b>). <b>Gap — sources conflict, disclosed:</b> cross data gives 0.8 mm while NGK-derived figures give about 0.75–0.76 mm; buy the plug pre-gapped and do not re-gap it on either figure. <b>Traps:</b> BMW 12122455258 / NGK 96206 is the later B58TU plug and does NOT fit; NGK 97506 is the older N20-era plug.'
+      },
+      // Batch 140 (Mercedes-Benz GLE 350 (V167) 2020-2023 x4 + Lexus NX 350 (AZ20) 2022-2024 x4 — NEW picker models 'GLE' (Mercedes-Benz) and 'NX 350' (Lexus); research in batch140-research-gle.md / batch140-research-nx350.md: GLE oil A2701800109 + MANN HU 711/6 z / MAHLE OX 982D from Spareto's MANN (TecDoc) data listing GLE 2020-2023 among the HU 711/6 z fit vehicles with OE A2701800009/A2701800109; GLE air A2640940100 + MANN C 36 016 / MAHLE LX 4872 / WIX WA11088 from Tectonic's AF11718 fitment naming the 2020-2023 GLE350 + its interchange and the TecDoc cross list for the OE number; GLE cabin A1678350400 + MANN CUK 26 023 / FP 26 023 from MANN data listing GLE (V167) for CUK 26 023 + Meyle/Spareto cross data listing OE 167 835 04 00 and 205 835 01 47 together with GLE fit vehicles; GLE plugs NGK SILZKFR8F7S 97566 from GLE350-by-name fitment (Advance 2023 GLE350 + 2020-2023 fitment pack), Mercedes OE plug A-number HELD (secondary marketplace lead only, same hold as the GLB); NX oil 90915-YZZN1 from NAPA's buyer's guide naming the NX 350 2022-2026 for the OE filter + Toyota's own product page, with REUSED verified live rows (Amazon B0D6SQ1M2T + eBay itm/265911300657); NX air 17801-25020 + FRAM CA12377 / MAHLE LX 5207 / ECOGARD XA11539 from ECOGARD's own NX350-by-name fitment (OE equivalent 17801-25020) + TecDoc cross data, XA11539 Amazon row REUSED (B07FFW7B5V); NX cabin 87139-0E040 + FRAM CF12157 / WIX WP10322 from Service Pro's catalog applications naming the NX350 2022-2025 + its cross list, with REUSED verified rows (0E040 eBay itm/397181197541 + CF12157 Amazon B07B155581) — the catalog's older WP10322/CA12377/DILZKAR8E7H rows are eBay SEARCH links and were NOT reused; NX plugs NGK DILZKAR8E7H from the NX 350 owner's-manual specification + Toyota FMPC T24A-FTS chart, Toyota-box number HELD (same as the Highlander 2.4T entry); ZERO new search links) built 2026-12-05.
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLE', y0: 2020, y1: 2023,
+        title: 'Oil Filter — 2020–2023 Mercedes-Benz GLE 350 (V167, 2.0L M264)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2701800109',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 711/6 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 982D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element kit (with seal) — Mercedes <b>A 270 180 01 09</b> (the earlier number A 270 180 00 09 is in the same OE list). Verified FOR THE GLE BY NAME: MANN product data (TecDoc, via Spareto) for the <b>HU 711/6 z</b> lists GLE 2020–2023 among its fit vehicles, with OE numbers A2701800009 / A2701800109 and the <b>MAHLE OX 982D</b> cross — the same cartridge the C-Class / GLC M264 cars in this catalog take. <b>Trap:</b> 1561800009 is an AMG V8 number, not this 2.0L.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'GLE', y0: 2020, y1: 2023,
+        title: 'Engine Air Filter — 2020–2023 Mercedes-Benz GLE 350 (V167, 2.0L M264)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2640940100',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2640940100', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2640940100', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 36 016', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4872', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA11088', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Mercedes <b>A 264 094 01 00</b> (A 264 094 02 00 is in the same OE list). Verified FOR THE GLE 350 BY NAME: Tectonic\'s own AF11718 fitment names the 2020–2023 GLE350, and its interchange lists this OE number with <b>MANN C 36 016</b> and <b>WIX WA11088</b>; the TecDoc cross list for A2640940100 also carries <b>MAHLE (KNECHT) LX 4872</b>. This is the same OE number published for the GLC 300 M264 in this catalog — here it is verified for the GLE by name, not assumed from the shared engine.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'GLE', y0: 2020, y1: 2023,
+        title: 'Cabin Air Filter — 2020–2023 Mercedes-Benz GLE 350 (V167, 2.0L M264)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A1678350400',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A1678350400', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A1678350400', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 26 023', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 26 023', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-charcoal element below the glove compartment — Mercedes <b>A 167 835 04 00</b> is the V167 number for this element; <b>A 205 835 01 47</b> appears alongside it in the OE lists for the same element (Meyle/Spareto cross data lists both numbers together, with fit vehicles including the GLE 2018–). Verified FOR THE GLE (V167) BY NAME: MANN product data for the <b>CUK 26 023</b> lists GLE (V167) [10.18–] among its models, and MANN\'s own fitment names the GLE350 2020 for this filter. The <b>FP 26 023</b> is MANN\'s premium anti-allergen version of the same element.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'GLE', y0: 2020, y1: 2023,
+        title: 'Spark Plugs — 2020–2023 Mercedes-Benz GLE 350 (V167, 2.0L M264)',
+        oemBrand: 'NGK', oemPart: 'SILZKFR8F7S (97566)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE GLE 350 BY NAME: GLE350 fitment data for the 2023 car lists this NGK Laser Iridium plug, and 2020–2023 GLE350 fitment data names the same plug for this car; it is the NGK catalogue plug for this Mercedes 2.0L turbo family (the same plug published for the GLB\'s M260.920 in this catalog). <b>The Mercedes OE plug number is held:</b> the only GLE-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace pack listing, so no Mercedes-box number is printed — the same hold as the GLB entry.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'NX 350', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Lexus NX 350 (AZ20, 2.4L Turbo T24A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: 'WL10332', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH4967', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON canister filter — Toyota/Lexus <b>90915-YZZN1</b> (it supersedes 90915-YZZF2). Verified FOR THE NX 350 BY NAME: NAPA\'s buyer\'s guide for this OE filter names the Lexus NX 350 2022–2026 in its application table, and Toyota\'s own product page documents the number. Maker crosses of this OE number: <b>WIX WL10332</b> and <b>FRAM PH4967</b> (the Amazon and eBay rows above reuse the verified listings already carried in this catalog for this exact filter). <b>Traps:</b> the 04152-YZZA1 cartridge and the WIX 51394 do NOT fit this spin-on application.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'NX 350', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 Lexus NX 350 (AZ20, 2.4L Turbo T24A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-25020',
+        rows: [
+          { brand: 'ECOGARD', part: 'XA11539', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07FFW7B5V?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-25020', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-25020', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12377', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 5207', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Toyota/Lexus <b>17801-25020</b>. Verified FOR THE NX 350 BY NAME: ECOGARD\'s own <b>XA11539</b> fitment names the 2022–2025 NX350 with OE equivalent 17801-25020 (the Amazon row above reuses the verified XA11539 listing already carried in this catalog), and TecDoc cross data ties OE 17801-25020 / 17801-F0050 — the same element family published on the RAV4 / Highlander entries — to <b>FRAM CA12377</b> and <b>MAHLE (KNECHT) LX 5207</b>. <b>Trap:</b> 17801-F0020 is the HYBRID element (NX 350h / RAV4 Hybrid) and does NOT fit the NX 350.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'NX 350', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Lexus NX 350 (AZ20, 2.4L Turbo T24A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/397181197541?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WP10322', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element behind the glove box — Toyota/Lexus <b>87139-0E040</b>. Verified FOR THE NX 350 BY NAME: Service Pro\'s cabin catalog applications name the 2022–2025 NX350 2.4L, and its cross list for that application carries 87139-0E040, <b>WIX WP10322</b> and the <b>FRAM CF12157</b> family. <b>87139-58010</b> is the alternate OE number in the same cross list for this application (a Lexus dealer-fitment kit for the NX350 names it too) — either number buys this same-size element; 87139-0E040 is headlined, matching this catalog\'s Highlander / Corolla Cross entries. The eBay and FRAM Amazon rows above reuse verified listings already carried in this catalog for these exact numbers.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'NX 350', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 Lexus NX 350 (AZ20, 2.4L Turbo T24A-FTS)',
+        oemBrand: 'NGK', oemPart: 'DILZKAR8E7H',
+        rows: [
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — NGK <b>DILZKAR8E7H</b>, iridium-tipped, factory gap <b>0.7 mm</b> (0.027 in) — do not adjust the gap, and replace on the turbo engine\'s <b>40,000-mile</b> interval. Verified FOR THE NX 350 BY NAME: the NX 350 owner\'s-manual specification names this NGK plug and gap for this car, and Toyota\'s own FMPC chart ties DILZKAR8E7H to the T24A-FTS engine. <b>The Toyota-box plug number is held</b> (the same hold as the Highlander 2.4T entry in this catalog): no clean primary read pins the 90919 number for this engine, so no Toyota-box number is printed.'
       }
     ];
     var PARTS = {};
