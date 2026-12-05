@@ -413,7 +413,7 @@
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A6', 'Q3', 'Q5']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'Q3', 'Q5']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -17819,6 +17819,7 @@
 ,
 
       // Batch 129 (Lexus LS 460 2007-2017 standard parts — the picker model 'LS' had ZERO entries; research batch129-research-ls460.md: LS 460 owner's manuals 2007 + 2013 read via manua.ls (DENSO FK20HBR11 + gap 1.1 mm, coolant 11.7 qt SLLC, oil 0W-20 9.1 qt 2WD / 9.5 qt AWD with filter), Lexus FMPC plug line 90919-01249 = DENSO FK20HBR11 via the in-catalog Batch 72 IS/GS FSE verification, WIX maker fitment naming LS460 2007-2017 for 57173, MANN-FILTER/FEBI maker OE data for cabin 87139-50060 + the CF10285 family, JAPANPARTS maker data for air element 17801-38011 / 17801-38010; live rows REUSE ONLY previously verified listings for the exact part numbers: YZZA5 Amazon B007OW6LGO + eBay itm 157160683470 and WIX 57173 eBay itm 336638918805 from the in-catalog 4Runner YZZA5 entry, FRAM CF10285 Amazon B001CEG90I + eBay itm 392582827375 and WIX 24483 eBay itm 168044034239 from the Batch 128 RX 450h cabin entry, coolant eBay items from the verified TX 350 pattern; every other row grey nolisting; ZERO new eBay search links; HELD and NOT built: NGK plug cross for the 1UR-FSE (the IS/GS NGK 1501 line was NOT carried to the V8 without an LS-by-name source), WIX engine-air number (49310 vs WA9900 ambiguous in the maker cross list), K&N air upgrade number, LS 600h (different car, 2UR-FSE — out of scope), LS 500 2018+ (different car — out of scope) — all logged in demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
+      // Batch 131 (Audi A5 (B9/F5) 2018-2024 2.0T standard parts — NEW picker model 'A5'; research batch131-research-a5.md: every number verified FOR THE A5 BY NAME — oil 06L115562B/HU 6013 z via MAHLE fitment naming A5 Quattro + A5 Sportback and MANN distributor data naming A5 (F5); air 8W0133843C/C 17 013 via MANN fitment naming A5 + A5 Sportback and Pelican's A5 catalog; cabin 4M0819439 family via MANN CUK 31 003 data naming A5 B9 Sportback (F5A); plugs from NGK Catalogue 2024 A5 (2016->) rows read directly — Gen-3 PLFER7A8EG 94833 (CVKB/CYRB/DDWA/DEMA + DLVA rows) vs Gen-4 SILFER8C7ES 94712 (DMSB 08/20-> row, OE 06K905601M/06Q905601A); the 91898 middle family HELD for US cars; coolant G12evo TL 774 L from the 2020 + 2022 A5 owner's manuals; brake fluid VW 501 14 / DOT 4 Class 6 from the 2021 A5 owner's manual; live rows REUSE ONLY previously verified listings for the exact part numbers — MANN HU 6013 z Amazon B07P9DZS9K and the G12evo premix G12E0501GRTU Amazon B0GZ4XNX32 + eBay itm/406192844454; every other row grey nolisting; ZERO new eBay search links; S5/RS5 out of scope) merged 2026-12-04, DEPLOY PENDING.
       // Batch 130 (Audi A3 (8V) 2015-2020 standard four — NEW picker model 'A3'; research batch130-research-a3.md: Audi of America 2015 A3/S3 Executive Service chart read directly (oil 06L115562 + air 5Q0129620B for BOTH the 1.8T CNSB and the 2.0T CNTC, pollen numbers 5Q0819644A + 5Q0819653 by PR code), MANN-FILTER's own A3 application lines (A3 1.8 CJSA/CJSB: C 30 005 / HU 6013 z / CU 26 009; A3 (8VA/8VS/8V7) CUK 26 009 + FP 26 009), MAHLE LX 3502 maker compatibility naming the A3 8V 1.8 + 2.0, NGK plug data for PLFER7A8EG/94833 naming the A3 1.8 2015-16 + A3 Quattro 2015-18 + A3 2.0 2017-18; plugs scoped 2015-2018 ONLY — 2019-2020 plugs HELD, no primary A3-by-name source pinned the late cars; S3/RS3/e-tron/TDI out of scope; live rows REUSE ONLY the previously verified MANN HU 6013 z Amazon ASIN B07P9DZS9K for the identical part number (Golf GTI/Golf entries); every other row grey nolisting; ZERO new eBay search links) merged 2026-12-04, DEPLOY PENDING.
       {
         partId: 'oil-filter', make: 'Lexus', model: 'LS', y0: 2007, y1: 2017,
@@ -17969,6 +17970,101 @@
           { brand: 'Genuine VW/Audi', part: '06K905601D', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Set of 4 — the verified plug for the 2015–2018 A3 is the NGK <b>PLFER7A8EG</b> (stock <b>94833</b>): NGK fitment data names the A3 1.8L (2015–2016), the A3 Quattro 2.0L (2015–2018) and the A3 2.0L (2017–2018) for this plug, and maker compatibility data names the A3 8V 1.8 TFSI and the 2.0 TFSI 190 cars. The Audi box number is <b>06K905601B</b>, superseded by <b>06K905601D</b> (confirm by VIN). Factory gap 0.032 in (0.8 mm), preset — do not re-gap; Audi\'s schedule replaces A3 plugs at 40,000 miles / 6 years. <b>Scope note:</b> 2019–2020 A3 plugs are NOT published yet — no primary A3-by-name source pinned the late cars\' plug this pass, so they are held rather than guessed. <b>Traps:</b> the Gen-2 B8 plug PFR7S8EG / 06H905601A does NOT fit, and the 1.4T\'s smaller M12-thread plugs do NOT fit these engines.'
+      }
+,
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'A5', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Audi A5 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10024', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 835D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element (not a spin-on) — Audi <b>06L115562B</b> for the B9 A5 2.0T, verified for the A5 by name: MAHLE fitment data lists the A5 Quattro and A5 Sportback for this number, and MANN\'s distributor data names the A5 (F5) for its cross. Maker-verified crosses: <b>MANN HU 6013 z</b>, <b>WIX WL10024</b>, <b>MAHLE OX 835D</b>. One filter covers the whole 2018–2024 range, pre-facelift and facelift — no split. <b>Traps:</b> the B8 A5 spin-on 06J115403Q does NOT fit, and the 1.4T spin-on (MANN W 712/95) does NOT fit this car.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'A5', y0: 2018, y1: 2024,
+        title: 'Engine Air Filter — 2018–2024 Audi A5 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8W0133843C',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8W0133843C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8W0133843C', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 17 013', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Round/cylindrical element in the engine airbox — Audi <b>8W0133843C</b>, verified for the A5 by name in MANN fitment data listing the A5 and A5 Sportback and in dealer-catalog A5 pages. The B9 A5 shares the B9 airbox, so this is a B9-family number — verified here for the A5 itself, not copied from the Q5. Maker-verified cross: <b>MANN C 17 013</b>. <b>Traps:</b> 4M0133843C is the Q7 filter, the A6 C8 element 4K0133844A is a different (larger) filter that does NOT fit the A5, and the B8 numbers 8R0133843K / 8K0133843M do NOT fit the B9.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'A5', y0: 2018, y1: 2024,
+        title: 'Cabin Air Filter — 2018–2024 Audi A5 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your A5 take?',
+          helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element), from MANN product data naming the A5 B9 Sportback against the 4M0819439 family.' }
+          ]
+        },
+        companion: 'Below the glove compartment — Audi family <b>4M0819439</b> for the B9 A5, verified for the A5 by name in MANN product data (the CUK 31 003 compatibility lists the A5 B9 Sportback) and dealer-catalog A5 pages. Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the B8 A5 cabin family 8K0819439 (MANN CU/CUK 2450) is the old size and does NOT fit the B9.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'A5', y0: 2018, y1: 2020,
+        title: 'Spark Plugs — 2018–2020 Audi A5 (2.0T, Gen-3)',
+        oemBrand: 'NGK', oemPart: 'PLFER7A8EG (94833)',
+        rows: [
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the verified plug for the pre-facelift A5 is the NGK <b>PLFER7A8EG</b> (stock <b>94833</b>): NGK\'s own catalogue A5 rows assign it to the B9 A5 2.0 TFSI cars (CVKB / CYRB / DDWA / DEMA and DLVA engine codes), and US fitment data names the A5 Quattro and A5 Sportback 2018–2020 for this plug. <b>The Audi OE suffix is held:</b> the OE family is 06K905601, but the B-vs-D suffix distinction could not be resolved from a primary source this pass, so no Audi-box number is printed — confirm by VIN if you need it. <b>Trap:</b> the B8 plug PFR7S8EG / 06H905601A does NOT fit the B9, and the facelift cars (2021+) take a different plug — see the 2021–2024 entry.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'A5', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 Audi A5 (2.0T, Gen-4 facelift)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06K905601M',
+        rows: [
+          { brand: 'NGK', part: 'SILFER8C7ES (94712)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILFER8C7ES (94712)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K905601M', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Audi <b>06K905601M</b> = NGK <b>SILFER8C7ES</b> (stock <b>94712</b>) for the facelift A5: NGK\'s own catalogue A5 row assigns the 94712 to the B9 A5 from 08/2020 production (DMSB code — the facelift mild-hybrid family), and the 94712 cross names <b>06Q905601A</b> for the same plug family. Do NOT use the 2018–2020 Gen-3 plug (PLFER7A8EG) in a facelift car — the generations take different plugs. If your car\'s engine code is not the facelift family, confirm by VIN before ordering.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'A5', y0: 2018, y1: 2024,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2018–2024 Audi A5 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'The A5\'s own owner\'s manual names the coolant for this car: additive <b>G12evo (spec TL 774 L)</b> — the 2020 manual also lists G12++ (TL 774 G) and G13 (TL 774 J) as mixable with it. This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. Mix ratio from the manual: 40–45% additive in warm regions, 50–55% in cold regions. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'A5', y0: 2018, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2018–2024 Audi A5 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the A5\'s own owner\'s manual: the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
       }
 
     ];
