@@ -413,7 +413,7 @@
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A5', 'A6', 'Q3', 'Q5', 'Q7']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'Q3', 'Q5', 'Q7', 'Q8']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -18196,6 +18196,89 @@
           { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Spec from the Q7\'s own owner\'s manual: the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
+      }
+
+,
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'Q8', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Audi Q8 (3.0T V6 Turbo, 55 TFSI)',
+        oemBrand: 'MANN-FILTER', oemPart: 'HU 7049 z',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1184D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M115561H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — the verified filter for the Q8 55 TFSI is <b>MANN HU 7049 z</b>: MANN/TecDoc compatibility data for the HU 7049 z names the <b>Q8 (4MN) 55 TFSI Mild Hybrid quattro</b> by name, and <b>MAHLE OX 1184D</b> product data names the Q8 55 TFSI in its vehicle list against the same element. The Audi element family is <b>06M115561H</b> (confirm by VIN). One filter covers the whole 2019–2024 US range. <b>Trap:</b> the supercharged 3.0T element HU 7035 y / 06E115562H does NOT fit this engine — the US Q8 was never sold with the supercharged V6.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'Q8', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 Audi Q8 (3.0T V6 Turbo, 55 TFSI)',
+        oemBrand: 'MANN-FILTER', oemPart: 'C 38 011',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 38 011', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 38 011', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0133843D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Large flat panel element (377 × 250 × 101 mm) — the verified element for the Q8 is <b>MANN C 38 011</b>: MANN product data for this element names the <b>Q8</b> among its cars, and Q8 fitment data gives this car\'s element at exactly those dimensions. <b>Suffix caution:</b> the Q8\'s own OE listings carry the 4M0133843 family with <b>D / E / G suffixes</b> — the Q7\'s C-suffix number (4M0133843C) was NOT copied over as the Q8 number, because the Q8-by-name sources show a different suffix family; the Genuine row shows the D suffix, so confirm the exact suffix by VIN before ordering a Genuine-boxed filter. The MANN element itself is the verified buy either way.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'Q8', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 Audi Q8',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your Q8 take?',
+          helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element), from MANN-FILTER\'s own FreciousPlus model overview, which lists the Q8 (4M) by name for both numbers.' }
+          ]
+        },
+        companion: 'Below the glove compartment — Audi family <b>4M0819439</b> for the Q8, verified for the Q8 by name in MANN-FILTER\'s own FreciousPlus model overview (its Q8 (4M) row lists this cabin family) and in MANN product data tying the basic element to this OE family. Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the older Q7 (4L) and B8 cabin families are different sizes and do NOT fit the 4M cars.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'Q8', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 Audi Q8 (3.0T V6 Turbo, 55 TFSI)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06M905606F',
+        rows: [
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M905606F', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — Audi <b>06M905606F</b> = NGK <b>SILKGR9A7ES</b> (stock <b>93560</b>) for the 55 TFSI turbo V6: NGK/TecDoc compatibility data for the 93560 names the <b>Q8 (4MN) 55 TFSI Mild Hybrid quattro</b> by name, and a second NGK-data fitment list names the Q8 55 TFSI for this plug from 2018 production — the US 2019–2024 cars. Factory gap 0.7 mm, preset — do not re-gap; this plug uses a smaller M12 thread. <b>Trap:</b> the supercharged 3.0T plug PFR8S8EG does NOT fit this engine.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'Q8', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2019–2024 Audi Q8',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'The Q8\'s own owner\'s manual names the coolant for this car: additive <b>G12evo (spec TL 774 L)</b> — and it warns that if G12evo is not available in an emergency, no other additive may be added. This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. Mix ratio from the manual: 40–45% additive in warm regions, 50–55% in cold regions. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'Q8', y0: 2019, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2019–2024 Audi Q8',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the Q8\'s own owner\'s manual: the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
       }
     ];
     var PARTS = {};
