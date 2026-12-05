@@ -16044,6 +16044,111 @@
         ],
         companion: 'Spec: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6) — Audi\'s service bulletin wording is "only use brake fluid according to Audi specification 501 14." Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b> (M1 = 0.25 L, M2 = 0.5 L in the same family); Pentosin\'s DOT 4 LV is published against the same B 000750M3 OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
       },
+      // Batch 137 (Audi A4 (B9) 2017-2024 2.0T standard parts — SAME picker model 'A4' as the B8 entries above, generation carried by year scope + titles per catalog convention; research batch137-research-a4b9.md: every number verified FOR THE A4 B9 BY NAME — oil 06L115562B/HU 6013 z via MANN distributor application data naming A4 (8W, B9) + Pelican's A4 B9 catalog; air 8W0133843C/C 17 013 via MANN fitment naming A4 + A4 Quattro 2017-2024 + Pelican's A4 B9 catalog (second B9 element family 8W0133843B/E -> C 17 012/1 disclosed on the entry); cabin 8W0819439 family via MANN CU 31 003 product data naming A4 B9 (8W2, 8WC) 2.0 TFSI, qualifier basic vs charcoal as the B9 pattern; plugs from NGK Catalogue 2024 A4 (2015->) rows read directly — Gen-3 PLFER7A8EG 94833 (CVKB/CYRB/DDWA 09/15-08/19) vs Gen-4 SILFER8C7ES 94712 (DMSA/DMSB 08/20->, OE 06K905601M/06Q905601A); MODEL YEAR 2020 PLUGS HELD (NGK's A4 rows split it by engine code: DLVA 40 TFSI -> 94833, DKNA 45 TFSI -> 91898; no US A4-by-name source pins it without the engine code); coolant SCOPED SPLIT at MY2019 (2017 A4 manual: G13 TL 774 J / G12++ TL 774 G only; Audi TSB 19-19-98: G12evo introduced MY19 all models, MY18+older G13 G013A81G; 2021 A4 manual coolant table: G12evo TL 774 L only) — the verified G12evo premix listings ride ONLY on the 2019-2024 entry; brake fluid VW 501 14 / DOT 4 Class 6 from the 2021 A4 owner's manual; live rows REUSE ONLY previously verified listings for the exact part numbers — MANN HU 6013 z Amazon B07P9DZS9K and the G12evo premix G12E0501GRTU Amazon B0GZ4XNX32 + eBay itm/406192844454; every other row grey nolisting; ZERO new eBay search links; S4/RS4 out of scope) built 2026-12-05, DEPLOY PENDING.
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'A4', y0: 2017, y1: 2024,
+        title: 'Oil Filter — 2017–2024 Audi A4 (B9, 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10024', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 835D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element (not a spin-on) — Audi <b>06L115562B</b> for the B9 A4 2.0T, verified for the A4 by name: MANN\'s distributor application data names the <b>A4 (8W, B9)</b> for its cross, and dealer-catalog A4 B9 pages list this number for the car. Maker-verified crosses: <b>MANN HU 6013 z</b>, <b>WIX WL10024</b>, <b>MAHLE OX 835D</b>. One filter covers the whole 2017–2024 range, pre-facelift and facelift — no split. <b>Traps:</b> the B8 A4 spin-on 06J115403Q does NOT fit, and the 1.4T spin-on (MANN W 712/95) does NOT fit this car.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'A4', y0: 2017, y1: 2024,
+        title: 'Engine Air Filter — 2017–2024 Audi A4 (B9, 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8W0133843C',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8W0133843C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8W0133843C', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 17 013', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Round/cylindrical element in the engine airbox — Audi <b>8W0133843C</b>, verified for the A4 by name in MANN fitment data listing the A4 and A4 Quattro across 2017–2024 and in dealer-catalog A4 B9 pages. Maker-verified cross: <b>MANN C 17 013</b>. A second B9 element family (8W0133843B/E → MANN C 17 012/1, a shorter element) exists for other B9 engines — if the number on your old element differs, match it instead. <b>Traps:</b> 4M0133843C is the Q7 filter, the A6 C8 element 4K0133844A is a different (larger) filter that does NOT fit the A4, and the B8 numbers 8R0133843K / 8K0133843M do NOT fit the B9.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'A4', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter — 2017–2024 Audi A4 (B9, 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8W0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8W0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8W0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your A4 take?',
+          helpText: 'Audi charts TWO cabin filters for this car from the same OE family (8W0819439, also charted as 4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element), from MANN product data naming the A4 B9 against the 8W0819439 / 4M0819439 OE family.' }
+          ]
+        },
+        companion: 'Below the glove compartment — Audi <b>8W0819439</b> for the B9 A4 (the same element family is also charted as 4M0819439), verified for the A4 by name in MANN product data: the CU 31 003 application list names the A4 B9 (8W2, 8WC) 2.0 TFSI against the 8W0819439 / 4M0819439 OE references. Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the B8 A4 cabin family 8K0819439 (MANN CU/CUK 2450) is the old size and does NOT fit the B9.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'A4', y0: 2017, y1: 2019,
+        title: 'Spark Plugs — 2017–2019 Audi A4 (B9, 2.0T, Gen-3)',
+        oemBrand: 'NGK', oemPart: 'PLFER7A8EG (94833)',
+        rows: [
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the verified plug for the pre-facelift B9 A4 is the NGK <b>PLFER7A8EG</b> (stock <b>94833</b>): NGK\'s own catalogue A4 rows assign it to the B9 A4 2.0 TFSI cars (CVKB / CYRB / DDWA engine codes, 09/2015–08/2019 production — the US 2017–2019 cars). <b>The Audi OE suffix is held:</b> the OE family is 06K905601, but the B-vs-D suffix distinction could not be resolved from a primary source this pass, so no Audi-box number is printed — confirm by VIN if you need it. <b>Scope note:</b> 2020 A4 plugs are NOT published yet — NGK\'s A4 rows split that facelift-transition year by engine code (the 40 TFSI takes this plug family; the 45 TFSI takes a different one), and no US A4-by-name source pins it without the engine code, so 2020 is held rather than guessed. <b>Trap:</b> the B8 plug PFR7S8EG / 06H905601A does NOT fit the B9, and the 2021+ mild-hybrid cars take a different plug — see the 2021–2024 entry.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'A4', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 Audi A4 (B9, 2.0T, Gen-4 facelift)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06K905601M',
+        rows: [
+          { brand: 'NGK', part: 'SILFER8C7ES (94712)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILFER8C7ES (94712)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K905601M', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Audi <b>06K905601M</b> = NGK <b>SILFER8C7ES</b> (stock <b>94712</b>) for the facelift mild-hybrid A4: NGK\'s own catalogue A4 row assigns the 94712 to the B9 A4 40 TFSI (DMSA / DMSB codes) from 08/2020 production, maker fitment data names the A4 B9 40 TFSI Mild Hybrid for this plug, and the 94712 cross names <b>06Q905601A</b> for the same plug family. Do NOT use the 2017–2019 Gen-3 plug (PLFER7A8EG) in a facelift car — the generations take different plugs. <b>Scope note:</b> 2020 A4 plugs are held (see the 2017–2019 entry) — that transition year splits by engine code. If your car\'s engine code is not the facelift family, confirm by VIN before ordering.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'A4', y0: 2017, y1: 2018,
+        title: 'Coolant / Antifreeze — G13 Concentrate — 2017–2018 Audi A4 (B9, 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G013A81G',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'These early B9 cars left the factory on <b>G13 — specification TL 774 J</b>: the 2017 A4 owner\'s manual says to use only coolant additive <b>G13 TL 774 J</b> or <b>G12++ TL 774 G</b>, and Audi\'s own coolant bulletin (TSB 19-19-98) confirms model year 2018 and older use G13, with the genuine G13 service jug being this <b>1-gallon concentrate, G013A81G</b> — mix it with distilled water (the manual\'s ratio table: 40–45% additive in warm regions, 50–55% in cold regions). The two approved additives may be mixed with each other. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (2019–2024 A4s take G12evo instead — see that entry.)'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'A4', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2019–2024 Audi A4 (B9, 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Audi changed this car\'s coolant mid-run: <b>G12evo — specification TL 774 L</b> became the factory fill from <b>model year 2019</b> (Audi TSB 19-19-98: "G12evo was introduced in MY19 as initial fill and service coolant"), and the 2021 A4 owner\'s manual\'s coolant table lists <b>G12evo TL 774 L</b> as the additive for the car. This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. Mix ratio from the manual for concentrate: 40–45% additive in warm regions, 50–55% in cold regions. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (2017–2018 A4s were factory-filled with G13 — see that entry.)'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'A4', y0: 2017, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2017–2024 Audi A4 (B9, 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the A4\'s own owner\'s manual (2021 manual read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows another high-grade fluid meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
+      },
       {
         // Batch 109 (Santa Cruz 2022-24 filters x3 + Kicks 2021-24 filters x3; plugs HELD both vehicles — see batch109-research-*.md; all eBay rows grey nolisting under the 2026-12-02 item-link rule, no item verified this run) merged 2026-12-02, DEPLOY PENDING.
         partId: 'oil-filter', make: 'Hyundai', model: 'Santa Cruz', y0: 2022, y1: 2024,
