@@ -413,7 +413,7 @@
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A5', 'A6', 'Q3', 'Q5']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'Q3', 'Q5', 'Q7']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -18067,6 +18067,136 @@
         companion: 'Spec from the A5\'s own owner\'s manual: the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
       }
 
+,
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'Q7', engine: '2.0L Turbo', y0: 2017, y1: 2024,
+        title: 'Oil Filter — 2017–2024 Audi Q7 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10024', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 835D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element (not a spin-on) — Audi <b>06L115562B</b> for the Q7 2.0T, verified for the Q7 by name: MANN\'s application data names the Q7 (4M) for its cross, MAHLE fitment data lists the Q7 2017–2021 for this number, and dealer-catalog Q7 pages carry it. Maker-verified crosses: <b>MANN HU 6013 z</b>, <b>WIX WL10024</b>, <b>MAHLE OX 835D</b>. One filter covers the whole 2017–2024 2.0T range — no split. <b>Traps:</b> the B8 spin-on 06J115403Q does NOT fit, and neither V6 below takes this filter — the supercharged and turbo 3.0 cars each have their own element.'
+      },
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'Q7', engine: '3.0L V6 Supercharged', y0: 2017, y1: 2019,
+        title: 'Oil Filter — 2017–2019 Audi Q7 (3.0T Supercharged, CREC)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06E115562H',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '06E115562H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06E115562H', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7035 y', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10345', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element in a housing on top of the engine — Audi <b>06E115562H</b> for the CREC supercharged V6, verified for the 2017–2019 Q7 by name in dealer-catalog-derived 3.0T data (the Gen-2 CREC cars use a DIFFERENT housing from the earlier 3.0T). Maker cross: <b>MANN HU 7035 y</b> (MANN lists it by engine code CREC) and <b>WIX WL10345</b>. <b>Suffix caution:</b> some cross lists show this element family under suffix E — the Q7 CREC catalog number is H; confirm by VIN before ordering. <b>Traps:</b> the Gen-1 3.0T element 06E115562A/C does NOT fit this housing, and MANN HU 7049 z belongs to the 2020+ turbo V6 — MANN\'s own bulletin says the HU 7035 y must NOT be used on those cars, and the reverse is also true.'
+      },
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'Q7', engine: '3.0L V6 Turbo', y0: 2020, y1: 2021,
+        title: 'Oil Filter — 2020–2021 Audi Q7 (3.0T Turbo, EA839)',
+        oemBrand: 'MANN-FILTER', oemPart: 'HU 7049 z',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1184D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — the verified filter for the turbo V6 is <b>MANN HU 7049 z</b>, from MANN-FILTER\'s own Product Bulletin FP-21_14 (May 2021, "Catalog Update – 2020/2021 Audi Q7 Oil Filter"): for the 2020 and 2021 Q7 with the 3.0L engine the CORRECT listing is HU 7049 z, and the older HU 7035 y listing is marked DO NOT USE for these cars. Cross: <b>MAHLE OX 1184D</b>; the Audi element family is 06M115561H (confirm by VIN). <b>Scope note:</b> 2022–2024 oil filters are NOT published yet — the MANN bulletin names 2020–2021 only, so the later years are held rather than extended on a guess. <b>Trap:</b> the supercharged car\'s HU 7035 y / 06E115562H does NOT fit this engine.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'Q7', y0: 2017, y1: 2024,
+        title: 'Engine Air Filter — 2017–2024 Audi Q7 (All Gas Engines)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4M0133843C',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4M0133843C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0133843C', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 38 011', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3233/6', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Large flat panel element (about 377 × 250 mm) — Audi <b>4M0133843C</b>, verified for the Q7 by name: MANN-FILTER\'s own applications catalogue lists C 38 011 on its Q7 row, and dealer-catalog Q7 pages carry the number in Genuine, MANN, MAHLE and Hengst brands. Maker-verified crosses: <b>MANN C 38 011</b>, <b>MAHLE LX 3233/6</b>, Hengst E1338L. One element covers every gasoline Q7 in this range, 2.0T and both 3.0T V6s. <b>Trap:</b> the B9 car filter 8W0133843C (A4 / A5 / Q5) is a different, smaller element and does NOT fit the Q7 — the numbers look alike, check the first digits (4M0 = Q7).'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'Q7', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter — 2017–2024 Audi Q7',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your Q7 take?',
+          helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element), from MANN\'s own Q7 application row and US fitment data naming the Q7.' }
+          ]
+        },
+        companion: 'Below the glove compartment — Audi family <b>4M0819439</b> for the Q7, verified for the Q7 by name in MANN-FILTER\'s own applications catalogue (its Q7 row lists this cabin family) and in US fitment data naming the Q7 2017–2024 for both engines. Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the older Q7 (4L) and B8 cabin families are different sizes and do NOT fit the 4M.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'Q7', engine: '2.0L Turbo', y0: 2017, y1: 2019,
+        title: 'Spark Plugs — 2017–2019 Audi Q7 (2.0T)',
+        oemBrand: 'NGK', oemPart: 'PLFER7A8EG (94833)',
+        rows: [
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K905601D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the verified plug for the pre-facelift Q7 2.0T is the NGK <b>PLFER7A8EG</b> (stock <b>94833</b>): NGK\'s US catalog identifies it for the Q7 2.0L application and NGK fitment data names the 2018 Q7 2.0L for this plug, gap 0.032 in preset — do not re-gap; the OE service interval is 40,000 miles. The Audi box number is <b>06K905601B</b>, superseded by <b>06K905601D</b> (confirm by VIN). <b>Scope note:</b> 2020–2024 2.0T plugs are NOT published yet — the facelift engine\'s plug could not be pinned by a primary Q7-by-name source this pass, so those years are held rather than guessed. <b>Trap:</b> neither V6 plug below fits the four-cylinder.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'Q7', engine: '3.0L V6 Supercharged', y0: 2017, y1: 2019,
+        title: 'Spark Plugs — 2017–2019 Audi Q7 (3.0T Supercharged)',
+        oemBrand: 'NGK', oemPart: 'PFR8S8EG (94460)',
+        rows: [
+          { brand: 'NGK', part: 'PFR8S8EG (94460)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'PFR8S8EG (94460)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — the verified plug for the supercharged Q7 is the NGK <b>PFR8S8EG</b> (stock <b>94460</b>): NGK fitment data names the 2018 Q7 3.0L V6 for this plug, and NGK catalog data assigns it to the 3.0 TFSI family. Factory gap 0.8 mm, preset — do not re-gap. The Audi-box OE number is not printed — it could not be pinned from a primary Q7 source this pass; the NGK number is the verified buy. <b>Traps:</b> the turbo V6 (2020+) takes a completely different, smaller-thread plug (SILKGR9A7ES), and the 2.0T plug does NOT fit this engine.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'Q7', engine: '3.0L V6 Turbo', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Audi Q7 (3.0T Turbo, 55 TFSI)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06M905606F',
+        rows: [
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M905606F', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — Audi <b>06M905606F</b> = NGK <b>SILKGR9A7ES</b> (stock <b>93560</b>) for the 55 TFSI turbo V6: NGK application data lists the Q7 55 TFSI mild-hybrid 3.0L (engine code DCBD) for this plug, and NGK fitment data names the Q7 (4M) 55 TFSI from 2019 production — the US 2020–2024 cars. Factory gap 0.7 mm, preset — do not re-gap; this plug uses a smaller M12 thread than the supercharged car\'s plug. <b>Trap:</b> the supercharged engine\'s PFR8S8EG does NOT fit this engine, even though both are "3.0T" Q7s.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'Q7', y0: 2017, y1: 2024,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2017–2024 Audi Q7',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'The Q7\'s own owner\'s manual names the coolant for this car: additive <b>G12evo (spec TL 774 L)</b> — the manual also lists G12++ (TL 774 G) and G13 (TL 774 J) as mixable with it. This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. Mix ratio from the manual: 40–45% additive in warm regions, 50–55% in cold regions. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'Q7', y0: 2017, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2017–2024 Audi Q7',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the Q7\'s own owner\'s manual: the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
+      }
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', trim: '', engine: '', label: '' };
@@ -18670,6 +18800,11 @@
       'Mercedes-Benz|E-Class': [
         { label: '2.0L (M274)', y0: 2017, y1: 2019 },
         { label: '2.0L (M264)', y0: 2020, y1: 2023 }
+      ],
+      'Audi|Q7': [
+        { label: '2.0L Turbo', y0: 2017, y1: 2024 },
+        { label: '3.0L V6 Supercharged', y0: 2017, y1: 2019 },
+        { label: '3.0L V6 Turbo', y0: 2020, y1: 2024 }
       ],
       'Kia|Soul': [
         { label: '2.0L', y0: 2020, y1: 2025 }
