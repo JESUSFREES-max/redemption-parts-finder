@@ -408,8 +408,8 @@
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
-      'BMW': ['3 Series', '5 Series', 'X1', 'X3', 'X5', 'X7'],
-      'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA'],
+      'BMW': ['3 Series', '5 Series', 'X1', 'X2', 'X3', 'X5', 'X7'],
+      'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
@@ -18583,6 +18583,101 @@
           { brand: 'BMW', part: '12120041666', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Set of 4 — BMW <b>12120040551</b> and its paired number <b>12120041666</b> (both numbers are published because no BMW source confirming the supersession direction was found): DENSO\'s own manufacturer-number cross list ties 12120041666 directly to NGK <b>SILZKGR8B8S</b> (stock <b>94201</b>), and fitment data for this plug set names the B46 engine. <b>Gap — sources conflict, disclosed:</b> cross data gives 0.8 mm while NGK-derived figures give about 0.75–0.76 mm; buy the plug pre-gapped and do not re-gap it on either figure. <b>Traps:</b> BMW 12122455258 / NGK 96206 is the later B58TU plug and does NOT fit; NGK 97506 is the older N20-era plug.'
+      },
+      // Batch 139 (Mercedes-Benz GLB 250 (X247) 2020-2024 x4 + BMW X2 xDrive28i (F39) 2018-2022 x4 — NEW picker models 'GLB' and 'X2'; research in batch139-research-glb.md / batch139-research-x2.md: GLB oil A2701800109 + MANN HU 711/6 z / MAHLE OX 982D from AutohausAZ's GLB250-by-name catalog + NAPA MANN fitment naming GLB250 + Spareto/TecDoc MANN data (OE list A2701800009/A2701800109, fit vehicles include GLB 2019-) — NOTE this UN-HOLDS the filter for the GLB only, on GLB-by-name sources; the GLA entry's oil hold stands on its own record; GLB air A2600940300 from TecDoc data naming GLB 250 + Pipercross fitment naming GLB 250 (247.646/247.647) at the same 277x188 dims, maker crosses are that OE number's crosses from Batch 138's TecDoc cross data; GLB cabin A2478300800 from Febi 107833 fitment naming GLB (247) against OE 2478300800 + replacement fitment naming GLB250 2020-2023; GLB plugs NGK SILZKFR8F7S 97566 — GLB250's engine is M260.920 (eEuroparts fitment names GLB250 / engine 260.920 / chassis 247.646+247.647) and NGK's catalogue assigns this plug to M260.920 applications, Mercedes OE plug A-number HELD (lead A0001590500 is a secondary marketplace listing only); X2 oil 11428593186 from Febi 170546 fitment naming X2 (F39) + genuine-BMW kit listing naming F39 X2; X2 air 13718513944 + MANN C 22 018 / MAHLE LX 4060 from TecDoc/AUTODOC data naming the X2 (F39) 2.0 petrol cars; X2 cabin 64116835404 + MANN CUK 23 015-2 from MANN data naming X2 (F39) — NO build-date qualifier, X2 production began Nov 2017, after the Feb 2016 F48 split; X2 plugs 12120040551 named for the 2018 X2 xDrive28i in its service-schedule data + DENSO cross tying 12120041666 to NGK SILZKGR8B8S 94201; ALL rows grey nolisting, ZERO eBay search links) built 2026-12-05.
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLB', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Mercedes-Benz GLB 250 (X247, 2.0L M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2701800109',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 711/6 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 982D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element kit (with seal) — Mercedes <b>A 270 180 01 09</b> (the earlier number A 270 180 00 09 is in the same OE list for this element). Verified FOR THE GLB 250 BY NAME: AutohausAZ\'s GLB250 catalog lists the <b>MANN HU 711/6 z</b> kit and the <b>MAHLE OX 982D</b> for the 2020–2026 GLB250, NAPA\'s MANN fitment names the GLB250 for HU 711/6 z, and MANN product data (TecDoc) lists GLB 2019– among this filter\'s fit vehicles with OE numbers A2701800009 / A2701800109 and the MAHLE OX 982D cross. <b>Traps:</b> MANN HU 7008 z is a VOLKSWAGEN diesel filter — it surfaced as a lead in earlier research and does NOT fit this car; 1561800009 is an AMG V8 number, not this 2.0L.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'GLB', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Mercedes-Benz GLB 250 (X247, 2.0L M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2600940300',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 034', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4783', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'F 026 400 721', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element, 277 × 188 × 47 mm — Mercedes <b>A 260 094 03 00</b> for the GLB 250 (chassis 247.646 / 247.647, engine M260.920): TecDoc-derived fitment data names the GLB 250 (224 hp, from 12/2019) against OE 260 094 03 00, and Pipercross\'s own fitment for its matching panel lists the GLB 250 (247.646) and GLB 250 4-matic (247.647) at 277 × 188 mm. Maker crosses of this OE number: <b>MANN C 28 034</b>, <b>MAHLE LX 4783</b> and <b>Bosch F 026 400 721</b>. <b>Trap:</b> A 282 094 00 04 is the 1.3L M282 filter (GLB 180 / 200 / 250e) and does NOT fit the 2.0L GLB 250.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'GLB', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Mercedes-Benz GLB 250 (X247, 2.0L M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2478300800',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 28 013', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 28 013', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E5965LC', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-charcoal element below the glove compartment — Mercedes <b>A 247 830 08 00</b> (later Mercedes numbers A 247 830 17 02 and A 247 830 72 03 are supersessions of the same filter, not different filters): Febi Bilstein\'s 107833 fitment names the GLB (247) against OE 247 830 08 00, and replacement-filter fitment data names the GLB250 2020–2023 for this OE number and its MANN cross. Maker crosses of this OE number: <b>MANN CUK 28 013</b> (the FP 28 013 is the premium anti-allergen version) and <b>Hengst E5965LC</b>.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'GLB', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Mercedes-Benz GLB 250 (X247, 2.0L M260)',
+        oemBrand: 'NGK', oemPart: 'SILZKFR8F7S (97566)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the GLB 250\'s engine is the <b>M260.920</b> (fitment data names the GLB250 with engine 260.920, chassis 247.646 / 247.647), and the verified plug for that engine is NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>): NGK\'s own catalogue assigns this plug to the M260.920 applications, factory gap <b>0.7 mm</b>, preset — do not re-gap. <b>The Mercedes OE plug number is held:</b> the only GLB-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed. <b>Traps:</b> NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug.'
+      },
+      {
+        partId: 'oil-filter', make: 'BMW', model: 'X2', y0: 2018, y1: 2022,
+        title: 'Oil Filter — 2018–2022 BMW X2 xDrive28i (F39, 2.0L B46)',
+        oemBrand: 'BMW', oemPart: '11428593186',
+        rows: [
+          { brand: 'BMW', part: '11428593186', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW', part: '11428593186', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Febi Bilstein', part: '170546', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element kit (with seals) — BMW <b>11428593186</b> for the transverse-engine F39: Febi Bilstein\'s 170546 fitment names the X2 (F39) explicitly and crosses to OE 11 42 8 593 186, and a genuine-BMW listing for this kit names the F39 X2 with the B46/B48 engines. <b>Big trap:</b> BMW 11428575211 is the LONGITUDINAL B48/B58 filter used by the rear-drive cars — it does NOT fit this transverse X2, despite flooding generic "B48" searches. (The MAHLE OX 1238D and MANN HU 6012 z KIT crosses published on the X1 entry are verified for the X1 (F48) by name; they are not carried onto this X2 entry until a source names the X2 for them.)'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: 'X2', y0: 2018, y1: 2022,
+        title: 'Engine Air Filter — 2018–2022 BMW X2 xDrive28i (F39, 2.0L B46)',
+        oemBrand: 'BMW', oemPart: '13718513944',
+        rows: [
+          { brand: 'BMW', part: '13718513944', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW', part: '13718513944', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 22 018', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4060', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element, about 211 × 294 mm — BMW <b>13718513944</b> (the earlier BMW number 13717619267 covers the same element in the cross lists). Verified FOR THE X2 BY NAME: TecDoc-derived cross data lists the F39 2.0 petrol cars (sDrive20i / xDrive20i — the US xDrive28i is the higher-output tune of the same B46 and the same airbox) against OE 13 71 8 513 944 with crosses <b>MANN C 22 018</b> and <b>MAHLE LX 4060</b>, AUTODOC\'s MAHLE LX 4060 compatibility names the F39 2.0 petrol cars, and Ramair\'s fitment names the X2 (F39) 28i with the 2.0 B48 petrol for its matching panel. <b>Hengst held:</b> cross lists name two different Hengst numbers (E1280L and E526L) against this OE number with no Hengst catalog confirmation, so no Hengst row is published. <b>Trap:</b> the longitudinal BMW models\' air elements do not fit this transverse car.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: 'X2', y0: 2018, y1: 2022,
+        title: 'Cabin Air Filter (Microfilter Set) — 2018–2022 BMW X2 (F39)',
+        oemBrand: 'BMW', oemPart: '64116835404',
+        rows: [
+          { brand: 'BMW', part: '64116835404', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW', part: '64116835404', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 23 015-2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'TWO-piece microfilter set — BMW <b>64116835404</b> with maker cross <b>MANN CUK 23 015-2</b> (the activated-carbon version of MANN\'s CU 23 015-2 set; the FP 23 015-2 is the anti-allergen version of the same set): MANN product data for this set names the X2 (F39) in its compatibility, and cross data ties the set to OE 64 11 6 835 404 for the F39. <b>No build-date question on this car:</b> the X1\'s early/late microfilter split happened in early 2016, and X2 production only began in November 2017 — every X2 takes this later set.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: 'X2', y0: 2018, y1: 2022,
+        title: 'Spark Plugs — 2018–2022 BMW X2 xDrive28i (F39, 2.0L B46)',
+        oemBrand: 'BMW', oemPart: '12120040551',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8B8S (94201)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8B8S (94201)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW', part: '12120040551', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW', part: '12120041666', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — BMW <b>12120040551</b> is the plug specified for the X2 xDrive28i by name in its service-schedule data (2018 car, B46 engine), and its paired number <b>12120041666</b> is published alongside it (no BMW source confirming the supersession direction was found): DENSO\'s own manufacturer-number cross list ties 12120041666 directly to NGK <b>SILZKGR8B8S</b> (stock <b>94201</b>). <b>Gap — sources conflict, disclosed:</b> cross data gives 0.8 mm while NGK-derived figures give about 0.75–0.76 mm; buy the plug pre-gapped and do not re-gap it on either figure. <b>Traps:</b> BMW 12122455258 / NGK 96206 is the later B58TU plug and does NOT fit; NGK 97506 is the older N20-era plug.'
       }
     ];
     var PARTS = {};
