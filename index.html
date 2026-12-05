@@ -17816,6 +17816,87 @@
         ],
         companion: 'A documented weak point on the 2GR-FXE — engine profiles and owner-service reports both name the water pump among this engine\'s known wear items, so inspect around the pump shaft for coolant leakage at the belt service (the 7PK810 belt in the Drive Belt entry drives this pump). PartSouq\'s genuine Lexus catalog for this chassis lists pump assembly <b>16100-39456</b> for <b>03.2014-and-later production only</b>, with gasket <b>16271-31030</b> and pulley 16173-31010. <b>Scope honesty:</b> this entry covers 2014–2015 cars only — the 2010–2013 pump number could not be verified from the catalog page obtained, so it is held rather than guessed; do NOT order 16100-39456 for an earlier car without a VIN check. Diagnose-first notes: a cold-start VVT-i cam-phaser rattle is a documented 2GR-family complaint (diagnose before buying parts), and the inverter coolant pump is a separate high-mileage wear item — its number is held entirely. All rows grey for now — verified listings are the follow-up hunt.'
       }
+,
+
+      // Batch 129 (Lexus LS 460 2007-2017 standard parts — the picker model 'LS' had ZERO entries; research batch129-research-ls460.md: LS 460 owner's manuals 2007 + 2013 read via manua.ls (DENSO FK20HBR11 + gap 1.1 mm, coolant 11.7 qt SLLC, oil 0W-20 9.1 qt 2WD / 9.5 qt AWD with filter), Lexus FMPC plug line 90919-01249 = DENSO FK20HBR11 via the in-catalog Batch 72 IS/GS FSE verification, WIX maker fitment naming LS460 2007-2017 for 57173, MANN-FILTER/FEBI maker OE data for cabin 87139-50060 + the CF10285 family, JAPANPARTS maker data for air element 17801-38011 / 17801-38010; live rows REUSE ONLY previously verified listings for the exact part numbers: YZZA5 Amazon B007OW6LGO + eBay itm 157160683470 and WIX 57173 eBay itm 336638918805 from the in-catalog 4Runner YZZA5 entry, FRAM CF10285 Amazon B001CEG90I + eBay itm 392582827375 and WIX 24483 eBay itm 168044034239 from the Batch 128 RX 450h cabin entry, coolant eBay items from the verified TX 350 pattern; every other row grey nolisting; ZERO new eBay search links; HELD and NOT built: NGK plug cross for the 1UR-FSE (the IS/GS NGK 1501 line was NOT carried to the V8 without an LS-by-name source), WIX engine-air number (49310 vs WA9900 ambiguous in the maker cross list), K&N air upgrade number, LS 600h (different car, 2UR-FSE — out of scope), LS 500 2018+ (different car — out of scope) — all logged in demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'LS', y0: 2007, y1: 2017,
+        title: 'Oil Filter (Cartridge) — 2007–2017 Lexus LS 460 (4.6L V8)',
+        oemBrand: 'Lexus (OEM)', oemPart: '04152-YZZA5',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '04152-YZZA5 (5-Pack)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B007OW6LGO?tag=redemptionm06-20' },
+          { brand: 'Lexus (OEM)', part: '04152-YZZA5', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/157160683470?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '57173', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/336638918805?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '57173', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CH10158', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CH10158', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7009 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7009 z', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element in a reusable housing — there is no spin-on can on this car. The element the LS 460 left the factory with is <b>04152-38010</b>; the Lexus service element for it is <b>04152-YZZA5</b> (the long cartridge — WIX\'s own catalog names its <b>57173</b> cross for the LS460 2007–2017 by name, and FRAM CH10158 / MANN HU 7009 z cross the same OE family in maker data). Oil: SAE <b>0W-20</b>, <b>9.1 qt with filter (2WD) / 9.5 qt (AWD)</b> per the owner\'s manual. The Amazon and eBay rows above are the verified live listings for this exact YZZA5 element (the same listings this catalog carries for the 4Runner\'s identical cartridge). <b>Traps:</b> 04152-YZZA1 does NOT fit — it is the SHORTER cartridge for the V6 cars and can bypass unfiltered oil in this housing; 04152-YZZA3 is the GX 460\'s service number for its own listing — order the LS by YZZA5; and the LS 600h hybrid is a different car (not covered here).'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'LS', y0: 2007, y1: 2017,
+        title: 'Engine Air Filter — 2007–2017 Lexus LS 460 (4.6L V8)',
+        oemBrand: 'Lexus (OEM)', oemPart: '17801-38010',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '17801-38010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '17801-38010', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA10677', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CA10677', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This V8 breathes through <b>TWO air boxes — one element per bank, two of the same element per car</b> (sold each; order 2). Lexus <b>17801-38010</b> (production number 17801-38011) — JAPANPARTS\' maker catalog builds its LS-listed element to OE 17801-38011 and crosses it to <b>FRAM CA10677</b>. <b>Held honestly:</b> the WIX number could not be pinned (maker cross data carries 49310 and WA9900 side by side), so no WIX row is guessed. <b>Traps:</b> 17801-38051 (GX 460) and 17801-0P051 (RX) do NOT fit — similar numbers, different airboxes. All rows grey for now — the numbers are catalog-verified; verified listings are the follow-up hunt.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'LS', y0: 2007, y1: 2017,
+        title: 'Cabin Air Filter — 2007–2017 Lexus LS 460 (4.6L V8)',
+        oemBrand: 'Lexus (OEM)', oemPart: '87139-50060',
+        rows: [
+          { brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/392582827375?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Lexus (OEM)', part: '87139-50060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '87139-50060', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: '24483', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'WIX', part: '24483', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/168044034239?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'DENSO', part: '453-1019', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: '453-1019', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 1919', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 1919', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — swaps in minutes, no tools. The LS 460 takes the <b>CF10285 size family</b>: FRAM <b>CF10285</b> first (its Amazon listing is verified live for this exact filter), then the Lexus element <b>87139-50060</b> — the OE number MANN-FILTER and FEBI\'s maker catalogs attach to this filter for the LS — and the verified crosses. <b>Better-material option:</b> the activated-carbon version of the same element (MANN CUK 1919 / the FRAM Fresh Breeze version of CF10285) traps odors the plain element passes. <b>Family note, disclosed:</b> the CF10285 family cross-maps to three WIX numbers across sources (24483 / 24488 / 24511); the Lexus-named evidence points to <b>24483</b> (24488 is its carbon sibling) — 24511 belongs to other applications. <b>Trap:</b> FRAM CF12157 / 87139-0E040 (2016+ RX) does NOT fit this car.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'LS', y0: 2007, y1: 2017,
+        title: 'Spark Plugs — 2007–2017 Lexus LS 460 (4.6L V8)',
+        oemBrand: 'Lexus (OEM)', oemPart: '90919-01249',
+        rows: [
+          { brand: 'DENSO', part: '3473 (FK20HBR11)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: '3473 (FK20HBR11)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'DENSO', part: '4705 (IKBH20TT Iridium TT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: '4705 (IKBH20TT Iridium TT)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '90919-01249', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '90919-01249', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of <b>8</b>, iridium. The owner\'s manual specifies <b>DENSO FK20HBR11</b> (stock 3473), gap <b>0.043 in. (1.1 mm) — do NOT adjust</b>; Lexus 90919-01249 is the same plug in a Lexus box (the Lexus Fast Moving Parts Catalog names that pairing). Lexus\'s schedule calls for the first replacement at <b>60,000 miles</b>. The DENSO Iridium TT (4705) is DENSO\'s own listed performance alternative for this car — a sharper spark, but a shorter service life than the long-life OE plug, so the OE-spec plug leads. <b>Buy genuine:</b> this plug is one of the most counterfeited DENSO numbers — the grey rows below mean we have not verified a listing we trust yet, and a too-cheap set of 8 is the classic fake. <b>Traps:</b> 90919-01247 / FK20HR11 (the V6 2GR plug) and SK20HR11 do NOT fit this direct-injection V8. <b>Held:</b> no NGK plug could be verified for the 1UR-FSE by name, so no NGK row is guessed. All rows grey for now — verified listings are the follow-up hunt.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'LS', y0: 2007, y1: 2017,
+        title: 'Coolant / Antifreeze — 2007–2017 Lexus LS 460 (4.6L V8)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'This car takes <b>Toyota Super Long Life Coolant (SLLC, pink)</b> only, per the owner\'s manual — total cooling-system capacity <b>11.7 qt</b>. The Toyota bottle is 50/50 premixed; the Zerex is a concentrate — mix 50/50 with distilled water (one gallon makes two). First change at 100,000 mi / 10 yrs, then every 50,000 mi. <b>Traps:</b> green conventional and \'universal\' coolants are wrong for this car, and the LS 600h hybrid\'s separate inverter loop does not apply here — the LS 460 has one engine cooling system.'
+      }
 
     ];
     var PARTS = {};
