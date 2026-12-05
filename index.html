@@ -17383,6 +17383,40 @@
         ],
         companion: 'Spec from the Q5\'s own owner\'s manual (2021 manual read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
       },
+      // Batch 136 (Audi A3 8V fluids 2026-12-05 — SCOPED build, NOT a copy of Q5/A5: the A3's coolant spec changed mid-run. Primary evidence read directly: 2015 A3 owner's manual (factory fill G13; only G12++ or G13), 2017 A3 Sedan owner's manual coolant table (G13 TL 774 J + G12++ TL 774 G ONLY — no G12evo), Audi TSB 19-19-98 / 2025303/10 dated 2019-03-13 (G12evo introduced MY19 as initial fill + service coolant; MY2019+ use G12evo concentrate G12E100M2; MY2018 and older use G13 1-gal concentrate G013A81G), 2020 A3 owner's manual 8V2012721BK pp. 311-316 (coolant table lists G12evo TL 774 L first, then G12++ TL 774 G + G13 TL 774 J, all mixable; brake fluid must meet VW 501 14, fallback FMVSS 116 DOT 4 Class 6). So the split is MODEL YEAR 2019: two coolant entries, and the verified G12evo premix listings ride ONLY on the 2019-2020 entry. G13 rows honestly grey — no verified listing hunted this pass, logged in demand-gaps.md. Research: batch136-research-a3-fluids.md.)
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'A3', y0: 2015, y1: 2018,
+        title: 'Coolant / Antifreeze — G13 Concentrate — 2015–2018 Audi A3 (8V)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G013A81G',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'These early 8V cars left the factory on <b>G13 — specification TL 774 J</b>: the 2015 A3 owner\'s manual says the system was factory-filled with G13 and to use only G12++ or G13, and the 2017 A3 Sedan manual\'s coolant table lists only <b>G13 TL 774 J</b> and <b>G12++ TL 774 G</b> — G12evo is NOT in the early manuals. Audi\'s own coolant bulletin (TSB 19-19-98) confirms it: model year 2018 and older use G13, and the genuine G13 service jug is this <b>1-gallon concentrate, G013A81G</b> — mix it with distilled water (the manuals\' ratio table: 40–45% additive in warm regions, 50–55% in cold regions). The two approved additives may be mixed with each other. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (2019–2020 A3s take G12evo instead — see that entry.)'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'A3', y0: 2019, y1: 2020,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2019–2020 Audi A3 (8V)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Audi changed this car\'s coolant mid-run: <b>G12evo — specification TL 774 L</b> became the factory fill from <b>model year 2019</b> (Audi TSB 19-19-98: "G12evo was introduced in MY19 as initial fill and service coolant"), and the 2020 A3 owner\'s manual\'s coolant table lists <b>G12evo TL 774 L first</b>, ahead of G12++ TL 774 G and G13 TL 774 J, noting the approved additives may be mixed with each other. This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. Mix ratio from the manual for concentrate: 40–45% additive in warm regions, 50–55% in cold regions. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (2015–2018 A3s were factory-filled with G13 — see that entry.)'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'A3', y0: 2015, y1: 2020,
+        title: 'Brake Fluid (DOT 4 LV) — 2015–2020 Audi A3 (8V)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the A3\'s own owner\'s manual (2020 manual read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows another high-grade fluid meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
+      },
       // Batch 122 (BMW X7 G07 xDrive40i standard four 2019-2022; Mercedes-Benz S-Class W222 facelift 2018-2020 — S450 M276 + S560 M176 engine-scoped oil/plugs, S450 air, chassis-wide cabin; S560 air HELD, no primary source names its OE number; every number verified for the X7 / S-Class BY NAME in maker catalog + dealer-catalog-grade data (research batch122-research-x7.md / batch122-research-sclass.md); NO verified Amazon ASIN and NO verified eBay item for any part in this batch — every row honestly grey under the verified-listing-only rule, logged in demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
       {
         partId: 'oil-filter', make: 'BMW', model: 'X7', y0: 2019, y1: 2022,
