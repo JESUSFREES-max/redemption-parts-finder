@@ -413,10 +413,10 @@
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
-      'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
-      'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7', 'M240i', 'M340i', 'M440i'],
+      'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI', 'Golf R'],
+      'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe'],
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG'],
-      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350', 'NX 250', 'NX 350h'],
+      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'IS 500', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350', 'NX 250', 'NX 350h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
       'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5']
@@ -21013,7 +21013,167 @@
           { brand: 'Honda/Acura (OEM)', part: '12290-6A0-A01', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Set of 4 — Honda <b>12290-6A0-A01</b> = NGK <b>DILKAR8P8SY</b> (stock <b>92411</b>), verified FOR THE CIVIC Si BY NAME from the car\'s own book: the Civic Si owner\'s-manual Specifications name NGK DILKAR8P8SY for the 1.5L engine, and Honda dealer Si data pairs that type with this Honda number for the Si. Yes — the FE1 Si genuinely shares this plug with the regular 1.5T, verified from the Si\'s own sources. <b>THE trap:</b> on the 10th-gen Si the plug genuinely differed (12290-5PA-A01 / NGK 95660), and tuner content still pushes that number at FE1 owners — on this car 5PA-A01 is the Type R / Type S 2.0T plug and does NOT fit the Si; 12290-59B-003 / 95112 is the old non-Si plug and is also wrong here. Honda publishes no gap figure for this plug, so none is printed. (No DENSO row — the Honda manual names a DENSO alternative only for the 2.0L.)'
+      },
+      // Batch 157 (BMW M440i Gran Coupe (G26) 2022-2024 x4 — NEW picker model 'M440i Gran Coupe' (BMW); research in batch157-research-m440igc.md: oil 11428583898 + MANN HU 6022 z verified for the G26 B58TU by name with the verified HU 6022 z Amazon ASIN B07FBVHG3Z reused; air 13718635102 verified by name for 'M440i (G22, G23, G26)' in the Purflux/FRAM catalog bulletin; cabin 64115A2AD31 (refs 64119382885/886) + MANN CUK 30 007; plugs 12122455258 = NGK 96206; coolant HT-12 spec verified but no BMW coolant/brake-fluid entry pattern exists in this catalog — fluids HELD; all other rows grey nolisting, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'BMW', model: 'M440i Gran Coupe', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 BMW M440i Gran Coupe (G26, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '11428583898',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6022 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07FBVHG3Z?tag=redemptionm06-20' },
+          { brand: 'BMW (OEM)', part: '11428583898', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11428583898', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1146 D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E859H D352', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit — BMW <b>11428583898</b> is the OE number verified for the G26 Gran Coupe B58TU (the earlier B58 number 11427826799 is its predecessor in the same kit family; <b>11425B4C845</b> is a later listing of the same kit and <b>11425A473E7 is 2025-only</b> — the supersession chain is stated here so the wrong-year number is never bought). Maker-verified crosses: <b>MANN-FILTER HU 6022 z</b> (MANN is the OE supplier for this element — its Amazon row above is the first pick, reusing the verified listing already carried in this catalog), <b>MAHLE OX 1146 D</b>, <b>Hengst E859H D352</b>. <b>Trap:</b> the 430i Gran Coupe\'s B48 filter 11428575211 / HU 6014/1 z does NOT fit the B58. Use named makers only — cheap no-name B58 elements are a documented collapse risk.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: 'M440i Gran Coupe', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 BMW M440i Gran Coupe (G26, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718635102',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718635102', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718635102', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12628', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3985', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E1776L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element 273 x 232 x <b>61 mm</b> — BMW <b>13718635102</b>, the SAME element as the M440i coupe. Verified FOR THE GRAN COUPE BY NAME: the FRAM-group (Purflux) catalog bulletin names \"<b>M 440 i Mild-Hybrid (G22, G23, G26, G82)</b>\" against this exact BMW number, with maker crosses <b>FRAM CA12628</b>, <b>MAHLE LX 3985</b> and <b>Hengst E1776L</b> (this is also the element the GR Supra 3.0L takes as Toyota 17801-WAA01). <b>Trap:</b> 13718580428 is the same footprint but only ~42 mm tall (the B48 cars) — it does NOT fit this car.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: 'M440i Gran Coupe', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 BMW M440i Gran Coupe (G26)',
+        oemBrand: 'BMW (OEM)', oemPart: '64115A2AD31',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64115A2AD31', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64115A2AD31', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter set — BMW <b>64115A2AD31</b> is the current OE number for the G26 Gran Coupe (the set references 64119382885 / 64119382886 from the coupe — same housing family; <b>64115A50995</b> appears as an alternate in some lists and is not headlined). Maker crosses: <b>MANN CUK 30 007</b> (charcoal) / <b>CU 30 007</b> (particle) / FP 30 007. <b>Trap:</b> 64119237555 is the old F-chassis filter — it does NOT fit the G26.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: 'M440i Gran Coupe', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 BMW M440i Gran Coupe (G26, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>, verified for the G26 B58TU by name (same documented chain as the M440i coupe / M340i entries). <b>Traps:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F-chassis cars — it does NOT fit this car; <b>12125A523E0 is the 2025+ plug</b> — do not use this number on a 2025+ car.'
+      },
+      // Batch 157 (Lexus IS 500 F Sport Performance (USE30) 2022-2024 x6 — NEW picker model 'IS 500' (Lexus); research in batch157-research-is500.md: oil 04152-51010 + WIX 57041 named for the 2022-2023 IS500; air 17801-38021 OEM-only (all aftermarket crosses HELD — none verified by name); cabin 87139-30100 + MANN CUK 2345 / FRAM CF9882; plugs 90919-01279 = DENSO FK20HBR-J8 from the Toyota 2UR-GSE repair-manual spec, gap 0.7-0.8 mm; coolant 00272-SLLC2 verified in Lexus bulletins with live rows reused from the NX 250 entry; brake fluid DOT 3/DOT 4 both approved per the 2024 IS 500 owner\'s manual p.297 with the verified 00475-1BF03 Amazon row reused; all other rows grey nolisting, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'IS 500', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Lexus IS 500 (USE30, 5.0L V8, 2UR-GSE)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04152-51010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04152-51010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04152-51010', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: '57041', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CH10295', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 554 D2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — Toyota/Lexus <b>04152-51010</b> (family 04152-38020 / 04152-YZZA4). Verified FOR THE IS 500 BY NAME: <b>WIX\'s fit list names the 2022–2023 IS500</b> for its cross <b>57041 / 57041XP</b>; maker crosses <b>FRAM CH10295</b> and <b>MAHLE OX 554 D2</b>. Oil spec: <b>5W-30</b>. <b>Trap:</b> 04152-YZZA1 is the V6 / turbo-four filter — it does NOT fit the V8.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'IS 500', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 Lexus IS 500 (USE30, 5.0L V8, 2UR-GSE)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-38021',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-38021', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-38021', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Toyota/Lexus <b>17801-38021</b>, the V8 element. <b>Traps:</b> 17801-31170 is the V6 / four-cylinder IS element and 17801-38050 is the GX 460 / 4Runner element (FRAM CA10835) — NEITHER fits this car, and listings that blur the 380-family numbers are wrong. <b>Held honestly:</b> no aftermarket cross was verified BY NAME for the IS 500 in this pass, so only the OEM rows are shown — no cross is guessed.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'IS 500', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Lexus IS 500 (USE30)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-30100',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-30100', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-30100', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 2345', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF9882', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'DENSO', part: 'DCF389K', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element behind the glove box — Toyota/Lexus <b>87139-30100</b>. Verified FOR THE IS 500 BY NAME in PureFlow\'s fitment naming the IS500 2022–2025; maker crosses <b>MANN CUK 2345</b>, <b>FRAM CF9882</b> and <b>DENSO DCF389K</b> (cross-table grade). Note: ECOGARD\'s XC10218C cross list stops at 2021 for this family, so it is not rowed for this car.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'IS 500', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 Lexus IS 500 (USE30, 5.0L V8, 2UR-GSE)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01279',
+        rows: [
+          { brand: 'DENSO', part: 'FK20HBR-J8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'FK20HBR-J8', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01279', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, <b>set of 8</b> — Toyota <b>90919-01279</b> = DENSO <b>FK20HBR-J8</b>, factory gap <b>0.7–0.8 mm</b> per the Toyota 2UR-GSE repair-manual specification. <b>Traps:</b> 90919-01249 / FK20HBR11 is the OLDER engines\' plug — marketplace tables wrongly claim it for the 2UR-GSE; and DENSO IKBH20TT\'s published 0.040 in gap conflicts with the factory spec for this engine. <b>Held:</b> no NGK row — no NGK cross was verified for this plug, so none is guessed.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'IS 500', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Lexus IS 500 (USE30, 5.0L V8)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Pink phosphate-HOAT coolant — <b>Toyota Super Long Life Coolant (SLLC)</b>, bottle <b>00272-SLLC2</b> (50/50 premixed, ready to pour), verified for this car in Lexus bulletins / the Lexus chemical catalog. The Zerex is a <b>concentrate</b> — mix it 50/50 with distilled water before filling; one gallon of concentrate makes two gallons mixed. First pick is the Zerex concentrate: same Asian-vehicle chemistry, double the mixed coolant per bottle. The eBay rows above reuse the verified listings already carried in this catalog for these exact products. <b>Traps:</b> green conventional and \'universal\' coolants are the wrong chemistry for this car.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lexus', model: 'IS 500', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Lexus IS 500 (USE30, 5.0L V8)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified BY NAME in the 2024 IS 500 owner\'s manual (p.297): <b>FMVSS No.116 DOT 3 or SAE J1703; FMVSS No.116 DOT 4 or SAE J1704</b> — BOTH grades are factory-approved for this car. Toyota\'s DOT 3 bottle is <b>00475-1BF03</b> (the Amazon row above reuses the verified listing already carried in this catalog for this exact bottle). Use only newly opened fluid — brake fluid absorbs moisture from the air — and <b>never DOT 5 silicone</b>. <b>Trap:</b> this car does NOT take DOT 4 LV — that is a BMW/VW spec, not a Lexus one.'
       }
+,
+      // Batch 158 (Volkswagen Golf R Mk8 (CD) 2022-2024 x3 — NEW picker model 'Golf R' (Volkswagen); research in batch158-research-golfr.md: oil 06L115562B + MANN HU 6013 z cross-verified (VWGoA chart family + MANN cross + DNFG fitment) with the verified HU 6013 z Amazon ASIN B07P9DZS9K reused — US DNKA primary confirmation HELD and stated on the entry; coolant G12evo (TL-VW 744 L) verified in the US 2022 Golf R owner\'s manual p.270 with the verified G12evo premix listings reused; brake fluid VW 501 14 verified in the same manual p.273 with the genuine bottle B 000750M3 as on the Audi entries. HELD ENTIRELY: air filter (MANN C 30 005 vs C 30 004 conflict), cabin filter (Mk8 application not named in a retrieved MANN/VW source), spark plugs (NGK SILFER8D7ES verified for DNFG only — US DNKA primary held); all other rows grey nolisting, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Golf R', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Volkswagen Golf R Mk8 (2.0T, EA888 evo4)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — VW <b>06L115562B</b>, maker cross <b>MANN-FILTER HU 6013 z</b> (the Amazon row above reuses the verified listing already carried in this catalog for this exact filter — first pick). Cross-verified for the Mk8 R\'s EA888 evo4 family (VWGoA chart family + MANN\'s own cross + DNFG fitment data); stated honestly: a US-market DNKA primary-catalog confirmation is still pending, so confirm by VIN at the dealer counter if your car is a US DNKA car. <b>Trap:</b> MANN HU 7020 z is the DIESEL-family filter that surfaces in searches for this car — it does NOT fit. Do NOT drop the B suffix — plain 06L115562 is a different listing.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Golf R', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Volkswagen Golf R Mk8 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'The correct coolant for this car — <b>VW G12evo, spec TL-VW 744 L</b>, verified BY NAME in the US 2022 Golf R owner\'s manual (p.270): purple, mixed <b>40–55% in distilled water</b>. The genuine bottle <b>G12E0501GRTU</b> is <b>50/50 premixed</b> — pour it in straight. The rows above reuse the verified G12evo premix listings already carried in this catalog. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Volkswagen', model: 'Golf R', y0: 2022, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2022–2024 Volkswagen Golf R Mk8 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), verified BY NAME in the US 2022 Golf R owner\'s manual (p.273) — the manual\'s fallback wording is DOT 4 <b>Class 6</b>, NOT plain DOT 4. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same B 000750M3 OE number.'
+      }
+
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', trim: '', engine: '', label: '' };
