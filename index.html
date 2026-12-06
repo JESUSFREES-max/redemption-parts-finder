@@ -416,10 +416,10 @@
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI', 'Golf R'],
       'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe'],
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG'],
-      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'IS 500', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350', 'NX 250', 'NX 350h'],
+      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350', 'NX 250', 'NX 350h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -8041,10 +8041,12 @@
         title: 'Spark Plugs (set of 6) — 2020–2024 Toyota GR Supra 3.0L (B58)',
         oemBrand: 'Toyota (OEM)', oemPart: '90118-WA461',
         rows: [
+          { brand: 'NGK', part: '96206 SILZKGR8E8S', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '96206 SILZKGR8E8S', price: '—', where: 'eBay', nolisting: true },
           { brand: 'Toyota (OEM)', part: '90118-WA461', price: 'See today\'s price', where: 'eBay',
             url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90118-WA461+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
         ],
-        companion: 'Toyota <b>90118-WA461</b> — the A90\'s plug, confirmed in DENSO\'s genuine-parts index and Toyota maintenance data. OEM row only: the NGK equivalent is CONFLICTING in primary sources (94201 is the Gen-1 B58 plug; 96206 is the Gen-2 B58TU plug this car\'s engine points to, but no NGK or Toyota primary source ties either to 90118-WA461), so the NGK row is held rather than guessed. <b>Trap:</b> NGK 94201 is mislisted for this car everywhere via copied Gen-1 B58 content — do not buy it on a retailer fitment badge. The 2.0L car\'s plugs are not listed yet (no Toyota number verified).'
+        companion: 'Toyota <b>90118-WA461</b> — the A90\'s plug, confirmed in DENSO\'s genuine-parts index and Toyota maintenance data. NGK cross RESOLVED 2026-12-06 (Batch 160 correction pass): Toyota\'s own spark-plug application guide lists <b>NGK SILZKGR8E8S (stock 96206)</b> against 90118-WA461 for the B58 Supra — the NGK rows above are grey only because no verified Amazon ASIN or specific eBay item has been pinned yet (buy genuine NGK from a trusted seller — counterfeit NGK plugs are common). <b>Trap:</b> NGK 94201 (SILZKGR8B8S) is the Gen-1 B58 plug and is mislisted for this car everywhere via copied Gen-1 content — do not buy it on a retailer fitment badge. The 2.0L car\'s plugs are not listed yet (no Toyota number verified).'
       },
       {
         partId: 'oil-filter', make: 'Nissan', model: 'Z', y0: 2023, y1: 2025,
@@ -21172,6 +21174,265 @@
           { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Spec: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), verified BY NAME in the US 2022 Golf R owner\'s manual (p.273) — the manual\'s fallback wording is DOT 4 <b>Class 6</b>, NOT plain DOT 4. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same B 000750M3 OE number.'
+      }
+,
+// Batch 159 (Audi SQ5 (FY) 2018-2024 x7 — NEW picker model 'SQ5' (Audi); research in batch159-research-sq5.md: every number verified FOR THE SQ5 BY NAME — oil MANN HU 7049 z + MAHLE OX 1184D from TecDoc compatibility naming the Q5 (FYB/FYG) SQ5 3.0 TFSI quattro, genuine kit 06M198405F named for the B9 S4 / S5 / SQ5 3.0T; air OE 8W0133843C / MANN C 17 013 from MANN product fitment naming the Audi SQ5 2018-2024 explicitly — the SQ5 shares the Q5 FY airbox and takes the C-suffix element, NOT the S4 / S5 base-number 8W0133843; cabin 4M0819439 qualifier pair (CU 31 003 / CUK 31 003) from TecDoc data naming the Q5 FY SQ5 3.0 TFSI quattro against this family; plugs NGK 93560 / OE 06M905606F from NGK fitment data naming the 2018-2025 SQ5 3.0L V6 CWGD; coolant split at MY2019 per Audi TSB 19-19-98 (all models: MY18 and older G13 G013A81G, MY19+ G12evo) with the G12evo side confirmed in the 2021 Q5 FY owner's manual (G12evo TL 774 L only); brake fluid VW 501 14 from the Q5 FY owner's-manual series the SQ5 shares, as on the live Q5 entry. Live rows reuse ONLY verified listings already in-catalog for the exact numbers: MANN HU 7049 z Amazon B09X37ZCDQ (from the S5 entry) and the G12evo premix G12E0501GRTU Amazon B0GZ4XNX32 + eBay itm/406192844454. HELD: washable K&N air-filter cross (no SQ5-by-name maker source), exact US charcoal cabin OE suffix (4M0819439A/B — maker numbers lead, as on the Q5 entry), SQ5 Sportback as a separate picker entry. All other rows grey nolisting, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'SQ5', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Audi SQ5 (FY, 3.0T Turbo V6, CWGD)',
+        oemBrand: 'MANN-FILTER', oemPart: 'HU 7049 z',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B09X37ZCDQ?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1184D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M115561H', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M198405F (Filter Kit)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — the verified filter for the SQ5\'s EA839 (CWGD) turbo V6 is <b>MANN HU 7049 z</b>: TecDoc compatibility data for the HU 7049 z names the <b>Q5 (FYB) SQ5 3.0 TFSI quattro (354 hp)</b> by name, and its Amazon listing above is the first pick. Maker cross: <b>MAHLE OX 1184D</b> (its TecDoc vehicle list likewise names the Q5 (FYB, FYG) SQ5 TFSI quattro and gives OE refs 06M115561E / 06M115561H / 06M198405F). The Audi element family is <b>06M115561H</b>, and the genuine service kit is <b>06M198405F</b> (element with gaskets, named for the B9 S4 / S5 / SQ5 3.0T). Yes — this is the same filter the S4 / S5 take; it was re-verified for the SQ5 itself, not assumed. <b>Traps:</b> the supercharged B8 SQ5 element 06E115562C / MANN HU 7029 z does NOT fit this engine, and the Q5 2.0T cartridge 06L115562B / HU 6013 z does NOT fit the V6.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'SQ5', y0: 2018, y1: 2024,
+        title: 'Engine Air Filter — 2018–2024 Audi SQ5 (FY, 3.0T Turbo V6, CWGD)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8W0133843C',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8W0133843C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8W0133843C', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 17 013', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cylindrical element in the engine airbox — Audi <b>8W0133843C</b>, verified FOR THE SQ5 BY NAME in MANN product data: the fitment list for the maker cross <b>MANN C 17 013</b> names the <b>Audi SQ5 2018–2024</b> (and the SQ5 Sportback) explicitly. The SQ5 shares the Q5 FY airbox, so — unlike its S4 / S5 cousins — it takes this C-suffix element, NOT the S4 / S5\'s base-number 8W0133843 (a different-height element for the sedan/coupe airbox): do not order the S4 / S5 filter on shared-engine evidence, and match the number on the old element. <b>Traps:</b> 4M0133843C is the Q7 filter, and the B8 SQ5 numbers 8R0133843K / 8K0133843M do NOT fit the FY. (No washable K&N cross is printed — no SQ5-by-name maker source verified one this pass.)'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'SQ5', y0: 2018, y1: 2024,
+        title: 'Cabin Air Filter — 2018–2024 Audi SQ5 (FY)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your SQ5 take?',
+          helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element): TecDoc data for the CUK 31 003 / CU 31 003 family names the Q5 FY <b>SQ5 3.0 TFSI quattro</b> against the 4M0819439 OE family, and MANN\'s own FreciousPlus overview assigns CUK / FP 31 003 to the Q5 II (FY) this car sits on.' }
+          ]
+        },
+        companion: 'Below the glove compartment — Audi <b>4M0819439</b> for the FY SQ5, the same headline as the Q5 (the cabin filter is platform-, not engine-, specific — and that sharing was re-verified for the SQ5 itself in TecDoc data naming the SQ5 3.0 TFSI quattro against this family, not assumed). Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the B8 SQ5 cabin family 8K0819439 (MANN CU/CUK 2450) is the old size and does NOT fit the FY.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'SQ5', y0: 2018, y1: 2024,
+        title: 'Spark Plugs — 2018–2024 Audi SQ5 (FY, 3.0T Turbo V6, CWGD)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06M905606F',
+        rows: [
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M905606F', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — Audi <b>06M905606F</b> = NGK <b>SILKGR9A7ES</b> (stock <b>93560</b>) for the CWGD turbo V6, verified FOR THE SQ5 BY NAME: NGK fitment data lists this plug for the <b>2018–2025 Audi SQ5 3.0L V6 CWGD</b> (stock 93560, preset gap 0.028 in / 0.7 mm), TecDoc compatibility for the 93560 names the Q5 (FYB) SQ5 3.0 TFSI quattro, and the plug\'s OE cross data pairs it with 06M905606F and the CWGD engine code. Gap is preset — do not re-gap; this plug uses a smaller M12 thread. Yes — this is the same plug the S4 / S5 take; it was re-verified for the SQ5 itself, not assumed. <b>Traps:</b> the supercharged B8 SQ5 plug PFR8S8EG (94460) does NOT fit this engine, and none of the Q5 2.0T plugs (94833 / 94712) fit the V6.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'SQ5', y0: 2018, y1: 2018,
+        title: 'Coolant / Antifreeze — G13 Concentrate — 2018 Audi SQ5 (FY)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G013A81G',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Per Audi\'s own coolant bulletin (TSB 19-19-98, scope: ALL Audi models), <b>model year 2018 and older cars use G13 — specification TL 774 J</b> — and the genuine G13 service jug is this <b>1-gallon concentrate, G013A81G</b>: mix it with distilled water (40–45% additive in warm regions, 50–55% in cold regions). The bulletin\'s mixing chart allows G13 and G12evo to be mixed, so a 2018 car topped up with G13 per this entry is correct; the split here follows the TSB\'s explicit model-year rule, the same pattern as the S4 / S5. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (2019–2024 SQ5s take G12evo instead — see that entry.)'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'SQ5', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2019–2024 Audi SQ5 (FY)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Audi changed this car\'s coolant mid-run: <b>G12evo — specification TL 774 L</b> became the factory fill from <b>model year 2019</b> across the Audi range (Audi TSB 19-19-98: "G12evo was introduced in MY19 as initial fill and service coolant," scope all models), and the Q5 FY platform\'s own 2021 owner\'s manual coolant table lists <b>G12evo TL 774 L only</b> — in an emergency the manual says add NO other additive, only distilled water, and restore the G12evo mix as soon as possible. This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (The 2018 SQ5 was factory-filled with G13 — see that entry.)'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'SQ5', y0: 2018, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2018–2024 Audi SQ5 (FY)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the SQ5\'s own manual series (the Q5 FY owner\'s manual the SQ5 shares — the 2021 book, the same manual basis as this catalog\'s Q5 entry): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Audi\'s own service-bulletin wording is the same: "Only use brake fluid according to Audi specification 501 14." Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
+      },
+// Batch 159 (Lexus RX 500h 2023-2025 (TALH17, 2.4L Turbo Hybrid T24A-FTS) x5 — NEW picker model 'RX 500h' (Lexus); research in batch159-research-rx500h.md: oil 90915-YZZN1 SHARED with the RX 350 and verified FOR THE 500h BY NAME (NAPA\'s buyer\'s guide for OEF 90915YZZN1 names \'Lexus RX 500h 2023-2026\'; Temecula Valley Lexus\'s RX guide names the T24A-FTS hybrid RX 500h at 0W-20, 5.6 qt with filter, same filter); cabin 87139-0E040 SHARED and verified FOR THE 500h BY NAME (Service Pro\'s cabin applications name \'2023-2025 Lexus RX500h 2.4L Hybrid\' with 0E040 / 58010 / CF12157 in its cross list; FRAM\'s CF12157 fitment names the RX500h 2023-2026); plugs NGK DILZKAR8E7H gap 0.7 mm from the RX 500h owner\'s-manual specification naming the plug for this car, on the turbo 40,000-mile interval per Lexus\'s RX 500h services guide (Toyota-box number HELD, same standing hold as RX 350 / NX 350); coolant 00272-SLLC2 — the 2023 RX 500h manual p.573 names Toyota Super Long Life Coolant for BOTH loops with RX500h capacities (engine 9.9 qt, intercooler/power control unit 5.6 qt); brake fluid DOT 3 / DOT 4 both approved per the RX manual\'s brake-fluid page (p.473, RX500h diagrams) with the verified 00475-1BF03 Amazon row reused. HELD ENTIRELY: engine air filter — the only source naming the RX 500h for the RX 350\'s 17801-25020 family is a third-party seller list, no maker/dealer source names the 500h for either 17801-25020 or 17801-F0020, so neither is assumed. Live rows reuse ONLY verified listings already carried in this catalog for these exact numbers (YZZN1 Amazon B0D6SQ1M2T + eBay itm/265911300657, 0E040 eBay itm/397181197541, CF12157 Amazon B07B155581, Zerex 910234 eBay itm/307221139831, SLLC2 eBay itm/257181680796, 00475-1BF03 Amazon B00AKYP15A); all other rows grey nolisting, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'RX 500h', y0: 2023, y1: 2025,
+        title: 'Oil Filter — 2023–2025 Lexus RX 500h (TALH17, 2.4L Turbo Hybrid, T24A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: 'WL10332', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH4967', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON canister filter — Toyota/Lexus <b>90915-YZZN1</b> (it supersedes 90915-YZZF2), the SAME filter as the RX 350 gas car. Verified FOR THE RX 500h BY NAME: NAPA\'s buyer\'s guide for this OE filter names the <b>Lexus RX 500h 2023–2026</b> in its application table, and a Lexus dealer oil guide citing Lexus manual/catalog specs names the <b>T24A-FTS hybrid RX 500h</b> for this spin-on, with oil <b>SAE 0W-20, 5.6 qt (5.3 L) with filter</b> — the hybrid takes the TURBO car\'s 0W-20, not the RX 350h\'s 0W-16. Maker crosses of this OE number: <b>WIX WL10332</b> and <b>FRAM PH4967</b>. The Amazon and eBay rows above reuse the verified listings already carried in this catalog for this exact filter. <b>Trap:</b> the 04152-YZZA1 CARTRIDGE is the 2016–2022 V6 filter — this car has no cartridge housing.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'RX 500h', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Lexus RX 500h (TALH17, 2.4L Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/397181197541?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WP10322', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element behind the glove box — Toyota/Lexus <b>87139-0E040</b>, the SAME cabin element as the RX 350 (the housing is shared across the fifth-generation RX line, hybrid included). Verified FOR THE RX 500h BY NAME: Service Pro\'s cabin catalog applications name the <b>2023–2025 Lexus RX500h 2.4L Hybrid</b>, its cross list carrying 87139-0E040, <b>FRAM CF12157</b> and <b>WIX WP10322</b> (carbon), and FRAM\'s own CF12157 fitment data lists the <b>RX500h 2023–2026</b>. <b>87139-58010</b> is the alternate OE number in the same cross list for this application — either number buys this same-size element. The eBay and FRAM Amazon rows above reuse verified listings already carried in this catalog for these exact numbers. <b>Trap:</b> CF10285 / 87139-07020 is the 2010–2015 RX size.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'RX 500h', y0: 2023, y1: 2025,
+        title: 'Spark Plugs — 2023–2025 Lexus RX 500h (TALH17, 2.4L Turbo Hybrid, T24A-FTS)',
+        oemBrand: 'NGK', oemPart: 'DILZKAR8E7H',
+        rows: [
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — NGK <b>DILZKAR8E7H</b>, iridium-tipped, factory gap <b>0.7 mm</b> (0.027 in) — do not adjust the gap. Verified FOR THE RX 500h BY NAME: the RX 500h owner\'s-manual specification names this NGK plug and gap for this car — the hybrid runs the SAME plug as the RX 350 turbo, because it is the same T24A-FTS engine with motors added. Replace on the turbo engine\'s <b>40,000-mile</b> interval (Lexus\'s RX 500h services guide: 40k / 80k / 120k) — NOT the RX 350h hybrid\'s 120,000-mile interval; the turbo is what sets this car\'s plug life. <b>The Toyota-box plug number is held</b> (the same hold as the RX 350 / NX 350 entries in this catalog): no clean primary read pins the 90919 number for this engine, so no Toyota-box number is printed. <b>Trap:</b> DENSO FK20HBR8 / 90919-01263 is the 2016–2022 V6 plug — DENSO makes no OE plug for this engine.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'RX 500h', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Lexus RX 500h (TALH17, 2.4L Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: 'Pink phosphate-HOAT coolant — <b>Toyota Super Long Life Coolant</b>, bottle <b>00272-SLLC2</b> (50/50 premixed, 1 gal, ready to pour). Verified FOR THE RX 500h BY NAME: the 2023 RX 500h owner\'s manual (Specifications, p.573) names Toyota Super Long Life Coolant for this car and gives the RX500h TWO loops — the gasoline-engine loop at <b>9.9 qt (9.4 L)</b> and the separate <b>intercooler / power control unit</b> loop at <b>5.6 qt (5.3 L)</b>. That second loop is bigger than the gas RX 350\'s intercooler loop because it also cools the hybrid inverter. The two systems share the coolant type but never mix with other colors, and the power-control-unit loop must be bled with its pump running (scan tool) after service. The Zerex is a <b>concentrate</b> — mix it 50/50 with distilled water before filling; one gallon of concentrate makes two gallons mixed. First pick is the Zerex concentrate: same Asian-vehicle chemistry, double the mixed coolant per bottle. The eBay rows above reuse the verified listings already carried in this catalog for these exact products. <b>Traps:</b> green conventional and \'universal\' coolants are the wrong chemistry for this car.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lexus', model: 'RX 500h', y0: 2023, y1: 2025,
+        title: 'Brake Fluid — 2023–2025 Lexus RX 500h (TALH17, 2.4L Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified FOR THE RX 500h in the RX owner\'s manual\'s brake-fluid page (2024 manual, p.473 — the section carries the RX500h reservoir diagrams): <b>FMVSS No.116 DOT 3 or SAE J1703; FMVSS No.116 DOT 4 or SAE J1704</b> — either grade meets the factory spec for this hybrid. Toyota\'s DOT 3 bottle is <b>00475-1BF03</b> (the Amazon row above reuses the verified listing already carried in this catalog for this exact bottle). Use only newly opened fluid — brake fluid absorbs moisture from the air — and <b>never DOT 5 silicone</b>, which meets neither spec. No separate Toyota DOT 4 bottle number is printed: none was pinned to a primary source, so the spec above governs if you buy DOT 4.'
+      }
+,
+      // Batch 160 (Nissan Z (RZ34) 2023-2025 x4 — build-out around the ONE Z entry already live (oil-filter 15208-65F1B, Batch 57 / Nissan bulletin NPSB/24-808 — NOT duplicated here); research in batch160-research-nissanz.md: spark plugs UNBLOCKED by Nissan\'s own 2023 Z owner\'s manual spec table p.10-9 printing NGK DILKAR8K8G / gap 0.031 in for this car (Nissan 22401 box number still held — the 22401-5CA1D candidate rests on secondary sources whose NGK crosses conflict); coolant verified in the same manual p.10-2 (pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue), genuine bottle 999MP-L25500P); brake fluid verified p.10-3 (Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3, bottle 999MP-A4100P per Nissan campaign-bulletin parts tables); air filter = TWIN elements per Nissan USA\'s own "Engine air filter (2 filters)" page, K&N 33-5135 pair + aFe 30-10408DM pair verified by maker data naming the Z, OEM 16546- element number HELD and stated on the entry. HELD ENTIRELY: cabin air filter (no OEM number or maker row verified for the RZ34 — ECOGARD XC10177 is 370Z-only per ECOGARD\'s own product data, a roundup-site trap); all rows grey nolisting (index.html grep: no verified ASIN or /itm/ URL exists for any of these numbers), ZERO new links) built 2026-12-06.
+      {
+        partId: 'engine-air-filter', make: 'Nissan', model: 'Z', y0: 2023, y1: 2025,
+        title: 'Engine Air Filters (Pair) — 2023–2025 Nissan Z (3.0L VR30DDTT)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Nissan number not yet verified',
+        rows: [
+          { brand: 'K&N', part: '33-5135 (Pair — Includes 2 Filters)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'K&N', part: '33-5135 (Pair — Includes 2 Filters)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'aFe POWER', part: '30-10408DM (Pair, Pro DRY S)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This car has <b>TWIN airboxes</b> — a complete service replaces <b>TWO elements</b>. Nissan USA\'s own maintenance page for this car is titled "Engine air filter (2 filters)" (replace every 30,000 mi / 36 mo). First pick: the <b>K&N 33-5135</b> washable pair, K&N\'s Z-by-name product ("Includes 2 Filters"); the <b>aFe 30-10408DM</b> oil-free pair (oiled version 30-10408RM) is the second verified pair. Nissan\'s own 16546- element number is <b>not printed yet</b>: no primary Nissan source read for this catalog names it, so it is held rather than guessed — confirm by VIN at the dealer counter for a genuine paper element. <b>Trap:</b> 16546-JK20A pairs fit the 350Z/370Z twin intakes and look tailor-made — they are a different panel and do NOT fit this car. Never service just one side.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Nissan', model: 'Z', y0: 2023, y1: 2025,
+        title: 'Spark Plugs (set of 6) — 2023–2025 Nissan Z (3.0L VR30DDTT)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Nissan number not yet verified',
+        rows: [
+          { brand: 'NGK', part: '96008 DILKAR8K8G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '96008 DILKAR8K8G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of <b>6</b>, iridium-tipped. The plug type is printed in <b>Nissan\'s own owner\'s-manual spec table</b> for this car (p.10-9): <b>NGK DILKAR8K8G</b> (NGK stock 96008), gap <b>0.031 in (0.8 mm)</b>; Nissan\'s schedule replaces them at 105,000 mi. Nissan\'s 22401-series box number for this plug is <b>not printed yet</b>: the circulating candidate rests on secondary sources whose NGK crosses conflict (one cross table ties it to DILKAR8P8SY — a different plug), so the number waits for a Nissan catalog session rather than a guess, and nothing was imported from the Q50/Q60 on shared-VR30 logic. <b>Trap:</b> one-step-colder tuner plugs (NGK LFR7AIX and the like) are for tuned cars on a tuner\'s gap spec — a stock car takes the DILKAR8K8G at the factory gap.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Nissan', model: 'Z', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Nissan Z (3.0L VR30DDTT)',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P (50/50 Premixed, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P (50/50 Premixed, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified BY NAME in the Z owner\'s manual (p.10-2): <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)</b> — the genuine gallon <b>999MP-L25500P</b> is that exact fluid, 50/50 premixed, pour it in straight. <b>TWO circuits take it:</b> the engine cooling system (9-1/2 qt AT / 9-3/8 qt MT, 11 qt NISMO, with reservoir) AND the separate intercooler circuit (3-1/8 qt, 3-5/8 qt NISMO) — a full service needs both. Factory-fill life is 105,000 mi / 7 years. ⚠️ <b>Blue only:</b> the manual warns that mixing any other coolant — including Genuine NISSAN Long Life (green) — shortens the service life. Never orange Dex-Cool, never green universal.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Nissan', model: 'Z', y0: 2023, y1: 2025,
+        title: 'Brake Fluid (DOT 3) — 2023–2025 Nissan Z (3.0L VR30DDTT)',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-A4100P',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-A4100P (12 oz)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-A4100P (12 oz)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified BY NAME in the Z owner\'s manual (p.10-3): <b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3</b> (US FMVSS No. 116). The genuine 12 oz bottle is <b>999MP-A4100P</b> — Nissan\'s own campaign-bulletin parts tables describe that number verbatim as "SUPER HEAVY DUTY BRAKE FLUID DOT 3." A full flush takes several bottles. ⚠️ <b>Manual-transmission cars:</b> the CLUTCH reservoir in the same manual table is a DIFFERENT fluid — Genuine NISSAN Brake Fluid R35 Special II or equivalent <b>DOT 4</b>, "never mix different types of fluids." Do not swap the two, and never use DOT 5 silicone in either system.'
+      },
+      // Batch 160 (Volkswagen Golf GTI Mk8 (CD) 2022-2024 x5 — existing picker model 'Golf GTI' (Volkswagen), NEW 2022-2024 scope alongside the Mk7 entries; research in batch160-research-gtimk8.md: oil 06L115562B verified FOR THE GTI BY NAME in VWGoA's 2020/2021 Golf/GTI charts (DKFA line) + MANN HU 6013 z cross with Golf VIII named in MANN's applications, verified HU 6013 z Amazon ASIN B07P9DZS9K reused — US DNKA primary confirmation still pending and stated on the entry; air filter RESOLVES DIFFERENTLY from the Golf R — VWGoA charts print the GTI's filter as 5QM129620 in every year read (the R's is 5Q0129620B), and both GTI chart numbers cross to the one MANN C 30 005 (70 mm), while C 30 004 belongs to the diesel 5Q0129620C / 5QM129620A numbers; cabin 5Q0819644A / 5Q0819669 qualifier pair from the GTI-named VWGoA charts + MANN GTI guide lines, with PureFlow's manufacturer fitment naming 2015-2024 GTI for the 5Q0819669 element; coolant G12evo (TL-VW 744 L) and brake fluid VW 501 14 verified BY NAME for the GTI in the US 2022 Golf GTI / Golf R owner's manual (Teile-Nr. 5H0012723SE, pp.270/273 — the manual covers the GTI by name), verified G12evo premix listings reused, genuine brake bottle B 000750M3 as on the Audi entries. HELD ENTIRELY: spark plugs (candidates conflict — NGK 91898 / 06K905601L and 94712 / 06Q905601A cross data both list DNPA among Gen-3 codes, 06Q905601E / SILFER8D7ES is the DNFG Golf R plug, and no NGK/VW primary source naming the Mk8 GTI / DNKA was retrieved); all other rows grey nolisting, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Volkswagen Golf GTI Mk8 (2.0T, EA888 evo4)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — VW <b>06L115562B</b>, verified FOR THE GTI BY NAME in Volkswagen of America\'s 2020/2021 Golf/GTI charts, with maker cross <b>MANN-FILTER HU 6013 z</b> (MANN\'s applications for this filter name the Golf VIII; the Amazon row above reuses the verified listing already carried in this catalog for this exact filter — first pick). Stated honestly: a US-market DNKA primary-catalog confirmation is still pending, so confirm by VIN at the dealer counter if your car is a US DNKA car. <b>Trap:</b> MANN HU 7020 z is the DIESEL-family filter that surfaces in searches for this car — it does NOT fit. Do NOT drop the B suffix — plain 06L115562 is a different listing.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 Volkswagen Golf GTI Mk8 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '5QM129620',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 30 005', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 30 005', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '5QM129620', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Volkswagen <b>5QM 129 620</b> (no suffix), the line VW\'s own Golf/GTI charts print for the GTI in every year read; the same charts ALSO print 5Q0 129 620 B for this car, and maker crosses treat the two as the same physical element — one filter, no choice to make. MANN <b>C 30 005</b> (292 x 177 mm, 70 mm tall) crosses both GTI numbers and names the Golf VIII in MANN\'s applications — first pick. Note this is NOT the Golf R\'s situation: the R\'s suffix question stays open, but both of the GTI\'s chart numbers land on this one element. <b>Warnings:</b> 5QM 129 620 <b>B</b> is the base Golf 1.4T / Jetta filter — the suffix matters; MANN C 30 004 (80 mm) belongs to the DIESEL numbers 5Q0129620C / 5QM129620A and does NOT fit this car.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Volkswagen Golf GTI Mk8',
+        oemBrand: 'Genuine VW/Audi', oemPart: '5Q0819644A',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CU 26 009', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 26 009', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '5Q0819644A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box. Volkswagen\'s Golf/GTI charts split this filter by equipment: the standard pollen element is <b>5Q0 819 644 A</b> (the only cabin number on the 2021 GTI chart), and cars with electronic climate-control regulation take the upgraded <b>5Q0 819 669</b> element instead — same housing, same size, better media. Maker crosses: <b>MANN CU 26 009</b> (standard) / <b>CUK 26 009</b> (charcoal) / FP 26 009 (premium anti-allergen), named for the GTI in MANN\'s own guide, and maker fitment for the 669 element names the GTI through 2024. Not sure which your car takes? The standard element is the safe default — or text De a photo of your old filter. <b>Warning:</b> MANN CUK 2939 is the Mk6 GTI filter — wrong generation.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Golf GTI', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Volkswagen Golf GTI Mk8 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'The correct coolant for this car — <b>VW G12evo, spec TL-VW 744 L</b>, verified BY NAME for the GTI in the US 2022 Golf GTI / Golf R owner\'s manual (p.270): purple, mixed <b>40–55% in distilled water</b>. The genuine bottle <b>G12E0501GRTU</b> is <b>50/50 premixed</b> — pour it in straight. The rows above reuse the verified G12evo premix listings already carried in this catalog. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Volkswagen', model: 'Golf GTI', y0: 2022, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2022–2024 Volkswagen Golf GTI Mk8 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), verified BY NAME for the GTI in the US 2022 Golf GTI / Golf R owner\'s manual (p.273) — the manual\'s fallback wording is DOT 4 <b>Class 6</b>, NOT plain DOT 4. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same B 000750M3 OE number.'
       }
 
     ];
