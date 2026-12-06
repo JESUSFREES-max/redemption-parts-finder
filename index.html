@@ -408,12 +408,12 @@
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
-      'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7', 'M240i'],
-      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG'],
+      'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7', 'M240i', 'M340i', 'M440i'],
+      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350', 'NX 250', 'NX 350h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -19910,6 +19910,362 @@
           { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE CLA 35 AMG BY NAME: NGK 97566 fitment data lists the CLA Coupe (C118) AMG CLA 35 4-matic (118.351, 306 hp), and NGK\'s own catalogue assigns this plug to the <b>M260.920</b> 35 AMG applications — so the AMG-tuned M260 takes the SAME plug as the CLA 250, verified for the AMG by name rather than carried over on a guess. <b>The Mercedes OE plug number is held:</b> the only M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the CLA 250 / GLA / GLB / GLE entries. <b>Traps:</b> NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug; the CLA 45 (M139) plug is different.'
+      }
+,
+      // Batch 151 (BMW M340i (G20) 2020-2024 x4 — NEW picker model 'M340i' (BMW); research in batch151-research-m340i.md: oil 11425B4C845 (= 11427826799 = 11428583898, the current G20 B58 kit number named for the M340i by name in R44's Genuine BMW fitment list and Hengst's OE list) + MANN HU 6022 z from Filtron maker data naming 'M340i (G20, G21), B58 B30 B' verbatim, with the established B58 crosses MAHLE OX 1146 D / WIX WL7575 and the verified HU 6022 z Amazon ASIN B07FBVHG3Z reused from the GR Supra / 740i / M240i entries; air 13718635102 + FRAM CA12628 / MAHLE LX 3985 / Hengst E1776L from the FRAM-group (Purflux) maker sheet naming 'M340 i (G20/G21)' against BMW 13718635102 at 273 x 232 x 61 mm — the 330i-sharing lead 13718580428 REJECTED (that element is the ~42 mm B48 family; K&N 33-3136 held for lumping both OE numbers into one panel; diesel sibling 13718580429 / LX 3985/2 warned on the entry); cabin 64119382886 charcoal / 64119382885 plain SHARED with the 330i and confirmed for this car by name in MAHLE's own new-number announcement naming 'M340i 2022-2020, M340i xDrive 2022-2020' for LA1726 and in MANN TecDoc data naming the G20 M 340 i xDrive, with MANN CUK/CU 30 007 + WIX WP2205; plugs 12122455258 = NGK SILZKGR8E8S 96206, set of 6 — NGK fitment data names 'M 340 i xDrive, B58 B30 B' under 3 (G20, G80, G28) for the predecessor 95248, 96206 replaces 95248 for this BMW number (same documented chain as the M240i / 230i / F44 entries); F30 Gen-1 plug 94201 rejected; all rows grey nolisting except the one reused verified ASIN, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'BMW', model: 'M340i', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 BMW M340i (G20, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '11425B4C845',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6022 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07FBVHG3Z?tag=redemptionm06-20' },
+          { brand: 'BMW (OEM)', part: '11425B4C845', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11425B4C845', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1146 D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL7575', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit — BMW <b>11425B4C845</b> is the current OE kit number for the G20 M340i B58 filter (the earlier B58 numbers <b>11427826799</b> and <b>11428583898</b> are the same kit). Verified FOR THE M340i BY NAME: <b>Filtron\'s maker data names "M340i (G20, G21), B58 B30 B"</b> for this filter family, and MANN is the OE supplier for this element — its <b>HU 6022 z</b> Amazon row above is the first pick, reusing the verified listing already carried in this catalog. Maker-verified crosses: <b>MAHLE OX 1146 D</b>, <b>WIX WL7575</b>. <b>Trap:</b> the 330i\'s B48 filter 11428575211 / HU 6014/1 z does NOT fit the B58 — same G20 chassis, wrong engine — and MANN HU 6013 z is a VW filter that surfaces in searches for this car. Use named makers only — cheap no-name B58 elements are a documented collapse risk.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: 'M340i', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 BMW M340i (G20, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718635102',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718635102', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718635102', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12628', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3985', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E1776L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element 273 x 232 x <b>61 mm</b> — BMW <b>13718635102</b>. Verified FOR THE M340i BY NAME in the maker\'s own catalog: the <b>FRAM-group (Purflux) sheet names "M340 i (G20/G21)"</b> against this exact BMW number, with maker crosses <b>FRAM CA12628</b>, <b>MAHLE LX 3985</b> and <b>Hengst E1776L</b> (this is the same element the GR Supra 3.0L takes as Toyota 17801-WAA01). <b>Trap — the M340i does NOT share the 330i\'s air filter:</b> 13718580428 is the same footprint but only ~42 mm tall — it does NOT fit this car, and performance panels that claim one element covers both numbers ignore that height difference (the K&N 33-3136 cross is held for exactly that reason). <b>Second trap:</b> 13718580429 is the diesel sibling — its crosses (MAHLE LX 3985/2, FRAM CA12643, Hengst E1777L) look almost identical to this car\'s numbers and are NOT interchangeable.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: 'M340i', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 BMW M340i (G20)',
+        oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LA1726', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP2205', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. This one IS shared with the 330i — and verified FOR THE M340i BY NAME in the makers\' own data: <b>MAHLE\'s own new-number announcement names the "M340i 2022-2020" and "M340i xDrive 2022-2020"</b> for its <b>LA1726</b> cabin filter, and MANN\'s catalog data names the G20 M 340 i xDrive against this same BMW number. Maker crosses: <b>MANN CUK 30 007</b> (charcoal) / <b>CU 30 007</b> (particle), <b>WIX WP2205</b> and Hengst E4980LC.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: 'M340i', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 BMW M340i (G20, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE M340i BY NAME: NGK fitment data for the <b>3 (G20) M 340 i xDrive, B58 B30 B</b> names this plug family — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F30 340i — marketplace listings wrongly attach it to the G20 via copied Gen-1 content; it does NOT fit this car. Cars from 2025 take a different "High Power" plug — this entry covers 2020–2024 only.'
+      },
+// Batch 151 — Mercedes-AMG A 35 (V177 sedan) US 2020-2021 x4 — NEW picker model 'A 35 AMG' (Mercedes-Benz).
+// Merge: add 'A 35 AMG' to MAKES_MODELS['Mercedes-Benz'] and insert these 4 entries into the catalog array.
+// Research: batch151-research-a35.md. US scope: the A 35 was sold in the US ONLY as the V177 sedan,
+// 2020-2021 (the W177 hatch was never sold in the US; MY22 dropped). All rows grey nolisting — no
+// number here carries an already-verified live listing elsewhere in the catalog; ZERO new search links.
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'A 35 AMG', y0: 2020, y1: 2021,
+        title: 'Oil Filter — 2020–2021 Mercedes-AMG A 35 (V177 Sedan, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2701800109',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 711/6 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 982D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element kit (with seal) — Mercedes <b>A 270 180 01 09</b> (the earlier number A 270 180 00 09 is in the same OE list). Verified FOR THE A 35 AMG BY NAME: NAPA\'s MANN-FILTER fitment for the <b>HU 711/6 z</b> names the Mercedes-Benz A35 AMG 2021, MANN product data (TecDoc, via Spareto) lists OE numbers A2701800009 / A2701800109 with the <b>MAHLE OX 982D</b> cross, and TecDoc data for the OX 982D element names the A-Class AMG A 35 4-matic (177.051). The US car is the V177 sedan (chassis 177.151, engine M260.920) — the hatch was never sold in the US. <b>Traps:</b> MANN HU 7008 z is a VOLKSWAGEN diesel filter — it does NOT fit this car; 1561800009 is an AMG V8 number, not this 2.0L.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'A 35 AMG', y0: 2020, y1: 2021,
+        title: 'Engine Air Filter — 2020–2021 Mercedes-AMG A 35 (V177 Sedan, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2600940300',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 034', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4783', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'F 026 400 721', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element, 277 × 188 × 47 mm — Mercedes <b>A 260 094 03 00</b> for the AMG A 35 (US sedan chassis 177.151, engine M260.920). Verified FOR THE A 35 BY NAME: TecDoc fit data for this OE number lists BOTH the A-Class (W177) AMG A 35 4-matic (177.051) and the A-Class Saloon (V177) AMG A 35 4-matic (177.151) among its fit vehicles, and Pipercross / Ramair / BMC fitments each name the A 35 AMG (W177, M260) for this same element family; maker crosses <b>MANN C 28 034</b>, <b>MAHLE (KNECHT) LX 4783</b> and <b>Bosch F 026 400 721</b> come from the TecDoc cross chain for this OE number. <b>Traps:</b> A 282 094 00 04 is the 1.3L M282 filter (A 180 / 200 / 250e) and does NOT fit; the A 45 (M139) takes a different filter; the previous-generation (W176) A-Class air filter does not fit this car either.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'A 35 AMG', y0: 2020, y1: 2021,
+        title: 'Cabin Air Filter — 2020–2021 Mercedes-AMG A 35 (V177 Sedan, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2478300800',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 28 013', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E5965LC', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-charcoal element below the glove compartment — Mercedes <b>A 247 830 08 00</b> (later Mercedes numbers A 247 830 17 02 and A 247 830 72 03 are supersessions of the same filter, not different filters). Verified FOR THE A 35 AMG BY NAME: Hengst\'s own <b>E5965LC</b> fitment names the A35 AMG 2.0 L4 Gas 2020–2021, fitment data for the <b>MANN CUK 28 013</b> names the A-Class (W177) AMG A 35 4-matic (177.051), and TecDoc fit data for OE 247 830 08 00 names the AMG A 35 sedan (177.151) as well. The FP 28 013 is MANN\'s premium anti-allergen version of the same element. <b>Trap:</b> the previous-generation (W176) A-Class cabin filter family does NOT fit the W177/V177.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'A 35 AMG', y0: 2020, y1: 2021,
+        title: 'Spark Plugs — 2020–2021 Mercedes-AMG A 35 (V177 Sedan, 2.0L Turbo M260)',
+        oemBrand: 'NGK', oemPart: 'SILZKFR8F7S (97566)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE A 35 AMG BY NAME: NGK\'s own catalogue assigns this plug to the <b>2.0 A35 AMG M260.920</b>, and NGK 97566 fitment data lists BOTH the A-Class (W177) AMG A 35 4-matic (177.051) and the A-Class Saloon (V177) AMG A 35 4-matic (177.151, 306 hp) — so the AMG-tuned M260 takes the SAME plug as the A 220, verified for the AMG by name rather than carried over on a guess. <b>The Mercedes OE plug number is held:</b> the only M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the CLA 250 / CLA 35 / GLA / GLB / GLE entries. <b>Traps:</b> some marketplace listings claim NGK 90654 fits this car — NGK\'s own catalogue says 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug; the A 45 (M139) plug is different.'
+      }
+,
+// Batch 152 — Mercedes-AMG GLB 35 (X247) 2021-2023 x4 — NEW picker model 'GLB 35 AMG' (Mercedes-Benz).
+// Merge: add 'GLB 35 AMG' to MAKES_MODELS['Mercedes-Benz'] and insert these 4 entries into the catalog array.
+// Research: batch152-research-glb35.md. All rows grey nolisting — no number here carries an
+// already-verified live listing elsewhere in the catalog; ZERO new search links.
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLB 35 AMG', y0: 2021, y1: 2023,
+        title: 'Oil Filter — 2021–2023 Mercedes-AMG GLB 35 (X247, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2701800109',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 711/6 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 982D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element kit (with seal) — Mercedes <b>A 270 180 01 09</b> (the earlier number A 270 180 00 09 is in the same OE list). Verified FOR THE GLB 35 AMG BY NAME: NAPA\'s MANN-FILTER fitment for the <b>HU 711/6 z</b> names the GLB35 AMG 2021–2023, and MANN product data (TecDoc, via Spareto) lists OE numbers A2701800009 / A2701800109 with the <b>MAHLE OX 982D</b> cross for this element. The AMG 35 SUV (chassis 247.651, engine M260.920) takes the same filter as the GLB 250 — verified for the AMG by name, not assumed. <b>Traps:</b> MANN HU 7008 z is a VOLKSWAGEN diesel filter — it does NOT fit this car; 1561800009 is an AMG V8 number, not this 2.0L.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'GLB 35 AMG', y0: 2021, y1: 2023,
+        title: 'Engine Air Filter — 2021–2023 Mercedes-AMG GLB 35 (X247, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2600940300',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 034', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4783', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'F 026 400 721', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element, 277 × 188 × 47 mm — Mercedes <b>A 260 094 03 00</b> for the AMG GLB 35 (chassis 247.651, engine M260.920). Verified FOR THE GLB 35 BY NAME: DNA Filters\' GLB 35 AMG (X247) product states OEM A2600940300 for this car, Pipercross\'s PP2018 fitment names the GLB (X247) AMG GLB 35 4-matic (247.651) at 277 × 188 mm, and BMC\'s fitment names the GLB 35 AMG (M260.920) for this same element family; maker crosses <b>MANN C 28 034</b>, <b>MAHLE (KNECHT) LX 4783</b> and <b>Bosch F 026 400 721</b> come from the TecDoc cross chain for this OE number. The SUV body takes the SAME panel as the CLA 35 — verified on GLB 35 sources, not assumed. <b>Traps:</b> A 282 094 00 04 is the 1.3L M282 filter (GLB 180 / 200 / 250e) and does NOT fit; the GLB 45 (M139) takes a different filter.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'GLB 35 AMG', y0: 2021, y1: 2023,
+        title: 'Cabin Air Filter — 2021–2023 Mercedes-AMG GLB 35 (X247, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2478300800',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 28 013', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E5965LC', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-charcoal element below the glove compartment — Mercedes <b>A 247 830 08 00</b> (later Mercedes numbers A 247 830 17 02 and A 247 830 72 03 are supersessions of the same filter, not different filters). Verified FOR THE GLB 35 AMG BY NAME — the SUV body was checked specifically: Hengst\'s own <b>E5965LC</b> fitment names the GLB35 AMG 2.0 L4 (X247) 2021–2023, Febi\'s 107833 fitment names the GLB (247) against OE 2478300800, and replacement-filter fitment names the GLB35 AMG 2021–2023 for this OE number and its <b>MANN CUK 28 013</b> cross — so the GLB 35 takes the SAME cabin element as the CLA 35, verified, not assumed. The FP 28 013 is MANN\'s premium anti-allergen version of the same element.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'GLB 35 AMG', y0: 2021, y1: 2023,
+        title: 'Spark Plugs — 2021–2023 Mercedes-AMG GLB 35 (X247, 2.0L Turbo M260)',
+        oemBrand: 'NGK', oemPart: 'SILZKFR8F7S (97566)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE GLB 35 AMG BY NAME: NGK 97566 fitment data lists the GLB (X247) AMG GLB 35 4-matic (247.651, 306 hp), and NGK\'s own catalogue assigns this plug to the <b>M260.920</b> 35 AMG applications — so the AMG-tuned M260 in the SUV takes the SAME plug as the GLB 250, verified for the AMG by name rather than carried over on a guess. <b>The Mercedes OE plug number is held:</b> the only M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the GLB 250 / CLA 35 / GLA / GLE entries. <b>Traps:</b> NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug; the GLB 45 (M139) plug is different.'
+      },
+      // Batch 152 (Audi S4 (B9) 2018-2024 3.0T x7 — NEW picker model 'S4' (merger: add 'S4' to the Audi list in MAKES_MODELS); research in batch152-research-s4.md: every number verified FOR THE S4 B9 BY NAME — oil MANN HU 7049 z + MAHLE OX 1184D from TecDoc compatibility naming the A4 B9 S4 quattro (genuine kit 06M198405F named for the B9 S4; the A7/A8 3.0T numbers were re-verified for the S4, not assumed); air OEM 8W0133843 (base, no suffix) from the B9 S4/S5 intake guide naming the S4's factory filter by number + Pelican's S5 B9 catalog + K&N E-0646 fitment naming 'Audi S4 B9' — the A4 2.0T's 8W0133843C / C 17 013 is a different element and is NOT carried over; cabin is the B9 8W0819439 qualifier pair, S4-verified via MANN/TecDoc CUK 31 003 vehicle data naming the A4 B9 S4 TFSi quattro; plugs NGK Catalogue 2024's own S4 row 'S4 3.0 349bhp CWGD 09/16->04/19 SILKGR9A7ES 93560' + OE 06M905606F, with the facelift years carried on the 93560's open-ended TecDoc S4 compatibility and the unchanged CWGD engine; coolant split at MY2019 — G13 side verified by name in the 2018 S4 owner's manual (G13 TL 774 J + G12++ TL 774 G only), G12evo side verified by name in the 2021 S4 owner's manual (G12evo TL 774 L only) with the MY19 start on Audi TSB 19-19-98's all-models rule; brake fluid VW 501 14 from the 2020 S4 owner's manual by name. Live rows reuse ONLY verified listings already in-catalog for the exact numbers (G12evo premix Amazon B0GZ4XNX32 + eBay itm/406192844454); all other rows grey nolisting, ZERO new eBay search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'S4', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Audi S4 (B9, 3.0T Turbo V6)',
+        oemBrand: 'MANN-FILTER', oemPart: 'HU 7049 z',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1184D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M115561H', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M198405F (Filter Kit)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — the verified filter for the S4\'s EA839 turbo V6 is <b>MANN HU 7049 z</b>: MANN/TecDoc compatibility data for the HU 7049 z names the <b>A4 B9 S4 quattro (354 hp)</b> by name. Maker cross: <b>MAHLE OX 1184D</b> (its own vehicle data also names the B9 S4 quattro). The Audi element family is <b>06M115561H</b>, and the genuine service kit for this car is <b>06M198405F</b> (element with gaskets, named for the B9 S4 / S5 / SQ5 3.0T). Yes — this is the same filter the A7 / A8 3.0T takes; it was re-verified for the S4 itself, not assumed. <b>Traps:</b> the supercharged B8 S4 element 06E115562C / MANN HU 7029 z does NOT fit this engine, and the A4 2.0T cartridge 06L115562B / HU 6013 z does NOT fit the V6.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'S4', y0: 2018, y1: 2024,
+        title: 'Engine Air Filter — 2018–2024 Audi S4 (B9, 3.0T Turbo V6)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8W0133843',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8W0133843', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8W0133843', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'K&N', part: 'E-0646', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cylindrical element in the enclosed airbox — Audi <b>8W0133843</b> (base number, no suffix), verified FOR THE S4 BY NAME: the B9 S4/S5 intake guide names the S4\'s factory filter as Audi part number 8W0133843, Pelican Parts\' S5 B9 catalog (the S4\'s powertrain sibling) lists 8W0-133-843 in Genuine Audi / MANN / MAHLE / Hengst, and K&N\'s fitment data for its washable <b>E-0646</b> names the Audi S4 B9 by name. <b>Traps:</b> the A4 2.0T\'s element 8W0133843C / MANN C 17 013 is a DIFFERENT element (different height) — do not order the A4 number for an S4; match the number on the old element. The B8 S4 element 8K0133843M does NOT fit. (The MANN / MAHLE maker numbers for this element are held — see the research notes — rather than guessed.)'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'S4', y0: 2018, y1: 2024,
+        title: 'Cabin Air Filter — 2018–2024 Audi S4 (B9)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8W0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8W0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8W0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your S4 take?',
+          helpText: 'Audi charts TWO cabin filters for this car from the same OE family (8W0819439, also charted as 4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element), from MANN/TecDoc data whose vehicle list names the A4 B9 S4 TFSi quattro against the 8W0819439 / 4M0819439 OE family.' }
+          ]
+        },
+        companion: 'Below the glove compartment — Audi <b>8W0819439</b> for the B9 S4 (the same element family is also charted as 4M0819439), verified for the S4 by name in MANN/TecDoc data: the CUK 31 003 vehicle list names the A4 B9 (8W2, 8WC) <b>S4 TFSi quattro</b> against this OE family. Maker-verified basic cross: <b>MANN CU 31 003</b>. The S4 shares the B9 cabin with the A4 — but that was re-verified for the S4 itself, not assumed. <b>Trap:</b> the B8 S4 cabin family 8K0819439 (MANN CU/CUK 2450) is the old size and does NOT fit the B9.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'S4', y0: 2018, y1: 2024,
+        title: 'Spark Plugs — 2018–2024 Audi S4 (B9, 3.0T Turbo V6)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06M905606F',
+        rows: [
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M905606F', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — Audi <b>06M905606F</b> = NGK <b>SILKGR9A7ES</b> (stock <b>93560</b>) for the CWGD turbo V6, verified FOR THE S4 BY NAME in NGK\'s own catalogue: its Audi applications carry the line <b>S4 3.0 349bhp CWGD — SILKGR9A7ES 93560</b>, the 93560\'s cross data names 06M905606F and the CWGD engine code, and the plug\'s compatibility data continues the same S4 quattro open-ended — the US car kept the same CWGD engine through the 2020 facelift. Gap is preset — do not re-gap; this plug uses a smaller M12 thread. Yes — this is the same plug the A7 / A8 3.0T takes; it was re-verified for the S4 itself, not assumed. <b>Traps:</b> the supercharged B8 S4 plug PFR8S8EG (94460) does NOT fit this engine, and none of the A4 2.0T plugs fit the V6.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'S4', y0: 2018, y1: 2018,
+        title: 'Coolant / Antifreeze — G13 Concentrate — 2018 Audi S4 (B9)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G013A81G',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The first US B9 S4s left the factory on <b>G13 — specification TL 774 J</b>: the 2018 S4 owner\'s manual\'s coolant-additive table lists only <b>G13 TL 774 J</b> and <b>G12++ TL 774 G</b> — G12evo is NOT in the 2018 S4 manual. Audi\'s own coolant bulletin (TSB 19-19-98) confirms it: model year 2018 and older use G13, and the genuine G13 service jug is this <b>1-gallon concentrate, G013A81G</b> — mix it with distilled water (the manual\'s ratio table: 40–45% additive in warm regions, 50–55% in cold regions). The two approved additives may be mixed with each other. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (2019–2024 S4s take G12evo instead — see that entry.)'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'S4', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2019–2024 Audi S4 (B9)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Audi changed this car\'s coolant mid-run: <b>G12evo — specification TL 774 L</b> became the factory fill from <b>model year 2019</b> across the Audi range (Audi TSB 19-19-98: "G12evo was introduced in MY19 as initial fill and service coolant"), and the S4\'s own 2021 owner\'s manual confirms it for this car by name — its coolant table lists <b>G12evo TL 774 L ONLY</b>, and warns not to add any other additive in an emergency. This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. Mix ratio from the manual for concentrate: 40–45% additive in warm regions, 50–55% in cold regions. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (The 2018 S4 was factory-filled with G13 — see that entry.)'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'S4', y0: 2018, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2018–2024 Audi S4 (B9)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the S4\'s own owner\'s manual (2020 S4 manual read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
+      }
+,
+// Batch 153 — Mercedes-AMG GLA 35 (H247) 2021-2023 x4 — NEW picker model 'GLA 35 AMG' (Mercedes-Benz).
+// Merge: add 'GLA 35 AMG' to MAKES_MODELS['Mercedes-Benz'] and insert these 4 entries into the catalog array.
+// Research: batch153-research-gla35.md. All rows grey nolisting — no number here carries an
+// already-verified live listing elsewhere in the catalog; ZERO new search links.
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLA 35 AMG', y0: 2021, y1: 2023,
+        title: 'Oil Filter — 2021–2023 Mercedes-AMG GLA 35 (H247, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2701800109',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 711/6 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 982D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element kit (with seal) — Mercedes <b>A 270 180 01 09</b> (the earlier number A 270 180 00 09 is in the same OE list). Verified FOR THE GLA 35 AMG BY NAME: NAPA\'s MANN-FILTER fitment for the <b>HU 711/6 z</b> names the GLA35 AMG 2021–2023, and MANN product data (TecDoc, via Spareto) lists OE numbers A2701800009 / A2701800109 with the <b>MAHLE OX 982D</b> cross. The AMG 35 (chassis 247.751, engine M260.920) takes the same filter as the GLA 250 — verified for the AMG by name, not assumed. <b>Traps:</b> MANN HU 7008 z is a VOLKSWAGEN diesel filter — it does NOT fit this car; 1561800009 is an AMG V8 number, not this 2.0L.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'GLA 35 AMG', y0: 2021, y1: 2023,
+        title: 'Engine Air Filter — 2021–2023 Mercedes-AMG GLA 35 (H247, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2600940300',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 034', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4783', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'F 026 400 721', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element, 277 × 188 × 47 mm — Mercedes <b>A 260 094 03 00</b> for the AMG GLA 35 (chassis 247.751, engine M260.920). Verified FOR THE GLA 35 BY NAME: fitment data for this OE number lists the GLA (H247) AMG GLA 35 4-matic (306 hp) among its fit vehicles, Pipercross\'s own fitment names the GLA 35 AMG (247.751) for this same 277 × 188 mm element family, and Ramair fitments name the GLA 35 AMG (H247, M260) for it as well; maker crosses <b>MANN C 28 034</b>, <b>MAHLE (KNECHT) LX 4783</b> and <b>Bosch F 026 400 721</b> come from the TecDoc cross chain for this OE number. <b>Traps:</b> A 282 094 00 04 is the 1.3L M282 filter (GLA 180 / 200 / 250e) and does NOT fit; the GLA 45 (M139) takes a different filter; the first-generation (X156) GLA air filter does not fit this car either.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'GLA 35 AMG', y0: 2021, y1: 2023,
+        title: 'Cabin Air Filter — 2021–2023 Mercedes-AMG GLA 35 (H247, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2478300800',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 28 013', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E5965LC', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-charcoal element below the glove compartment — Mercedes <b>A 247 830 08 00</b> (later Mercedes numbers A 247 830 17 02 and A 247 830 72 03 are supersessions of the same filter, not different filters). Verified FOR THE GLA 35 AMG BY NAME: Hengst\'s own <b>E5965LC</b> fitment names the GLA35 AMG 2.0 L4 (H247) 2021–2023, and replacement-filter fitment data naming the GLA35 AMG 2021–2023 lists this OE number together with its <b>MANN CUK 28 013</b> cross. The FP 28 013 is MANN\'s premium anti-allergen version of the same element. <b>Trap:</b> the first-generation (X156) GLA cabin filter family does NOT fit the H247.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'GLA 35 AMG', y0: 2021, y1: 2023,
+        title: 'Spark Plugs — 2021–2023 Mercedes-AMG GLA 35 (H247, 2.0L Turbo M260)',
+        oemBrand: 'NGK', oemPart: 'SILZKFR8F7S (97566)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE GLA 35 AMG BY NAME: NGK 97566 fitment data lists the GLA (H247) AMG GLA 35 4-matic (247.751, 306 hp, M260.920), and NGK\'s own catalogue assigns this plug to the <b>M260.920</b> 35 AMG applications — so the AMG-tuned M260 takes the SAME plug as the GLA 250, verified for the AMG by name rather than carried over on a guess. <b>The Mercedes OE plug number is held:</b> the only M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the GLA 250 / CLA 35 / GLB / GLE entries. <b>Traps:</b> NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug; the GLA 45 (M139) plug is different.'
+      },
+      // Batch 153 (BMW M440i (G22/G23) 2021-2024 x4 — NEW picker model 'M440i' (BMW); research in batch153-research-m440i.md: oil 11427826799 (= 11428583898) + MANN HU 6022 z from MANN/TecDoc compatibility naming '4 Coupe (G22, G82) — M 440 i Mild-Hybrid xDrive, 374 hp, 2020–2026' verbatim, with the established B58 crosses MAHLE OX 1146 D / WIX WL7575 and the verified HU 6022 z Amazon ASIN B07FBVHG3Z reused from the GR Supra / 740i / M240i entries; air 13718635102 + FRAM CA12628 / MAHLE LX 3985 / Hengst E1776L from the FRAM-group (Purflux) maker sheets naming 'M 440 i Mild-Hybrid (G22, G23, G26, G82)' against BMW 13718635102 at 273 x 232 x 61 mm — the 430i-sharing lead 13718580428 REJECTED (that element is the ~42 mm B48 family; K&N 33-3136 held for lumping both OE numbers into one panel); cabin 64119382886 charcoal / 64119382885 plain SHARED with the 430i and confirmed for this car by name in MAHLE's own new-number announcement naming 'M440i 2022-2021, M440i xDrive 2022-2021' for LA1726, with MANN CUK/CU 30 007 + WIX WP2205; plugs 12122455258 = NGK SILZKGR8E8S 96206, set of 6 — the G22 plug guide names 'G22/G23 430i, M440i' for 12122455258 / 96206 with qty 6 for the M440i, and B58 fitment data lists 'M440i (G22/G23/G26), B58TU' for the same pair (same documented chain as the 430i / M240i entries); F32 Gen-1 plug 94201 rejected; all rows grey nolisting except the one reused verified ASIN, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'BMW', model: 'M440i', y0: 2021, y1: 2024,
+        title: 'Oil Filter — 2021–2024 BMW M440i (G22/G23, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '11427826799',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6022 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07FBVHG3Z?tag=redemptionm06-20' },
+          { brand: 'BMW (OEM)', part: '11427826799', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11427826799', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1146 D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL7575', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit — BMW <b>11427826799</b> is the current OE number for the G22/G23 M440i B58 filter (the earlier B58 number <b>11428583898</b> is the same element, and <b>11425B4C845</b> is a later listing of the same kit for this car). Verified FOR THE M440i BY NAME: <b>MANN-FILTER\'s HU 6022 z</b> compatibility data names "<b>4 Coupe (G22, G82) — M 440 i Mild-Hybrid xDrive, 374 hp</b>" verbatim, and MANN is the OE supplier for this element — its Amazon row above is the first pick, reusing the verified listing already carried in this catalog. Maker-verified crosses: <b>MAHLE OX 1146 D</b>, <b>WIX WL7575</b>. <b>Trap:</b> the 430i\'s B48 filter 11428575211 / HU 6014/1 z does NOT fit the B58, and MANN HU 6013 z is a VW filter that surfaces in searches for this car. Use named makers only — cheap no-name B58 elements are a documented collapse risk.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: 'M440i', y0: 2021, y1: 2024,
+        title: 'Engine Air Filter — 2021–2024 BMW M440i (G22/G23, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718635102',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718635102', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718635102', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12628', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3985', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E1776L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element 273 x 232 x <b>61 mm</b> — BMW <b>13718635102</b>. Verified FOR THE M440i BY NAME in the maker\'s own catalog: the <b>FRAM-group (Purflux) sheets name "M 440 i Mild-Hybrid (G22, G23, G26, G82)"</b> against this exact BMW number, with maker crosses <b>FRAM CA12628</b>, <b>MAHLE LX 3985</b> and <b>Hengst E1776L</b> (this is the same element the GR Supra 3.0L takes as Toyota 17801-WAA01). <b>Trap — the M440i does NOT share the 430i\'s air filter:</b> 13718580428 is the same footprint but only ~42 mm tall — it does NOT fit this car, and performance panels that claim one element covers both numbers ignore that height difference (the K&N 33-3136 cross is held for exactly that reason). 13718580429 is the diesel sibling — also wrong.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: 'M440i', y0: 2021, y1: 2024,
+        title: 'Cabin Air Filter — 2021–2024 BMW M440i (G22/G23)',
+        oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LA1726', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP2205', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. This one IS shared with the 430i — and verified FOR THE M440i BY NAME in the maker\'s own data: <b>MAHLE\'s own new-number announcement names the "M440i 2022-2021" and "M440i xDrive 2022-2021"</b> for its <b>LA1726</b> cabin filter, the same application it names the 430i for. Maker crosses: <b>MANN CUK 30 007</b> (charcoal) / <b>CU 30 007</b> (particle), <b>WIX WP2205</b> and Hengst E4980LC.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: 'M440i', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 BMW M440i (G22/G23, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE M440i BY NAME: the G22 plug guide names "<b>G22/G23 430i, M440i</b>" for this BMW number with quantity <b>6 for the M440i</b>, and B58 fitment data lists the <b>M440i (G22/G23/G26)</b> among the Gen-2 B58TU cars taking 12122455258 / 96206 — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F32 440i — marketplace listings wrongly attach it to the G22 via copied Gen-1 content; it does NOT fit this car. <b>Hard scope stop:</b> 2025 and later cars take a different High Power plug — do NOT use this number on a 2025+ car.'
       }
 
     ];
