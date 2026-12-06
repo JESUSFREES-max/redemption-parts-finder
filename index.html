@@ -393,8 +393,8 @@
   <script>
     // ================= DATA =================
     var MAKES_MODELS = {
-      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser'],
-      'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'Civic Type R', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
+      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR Corolla', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser'],
+      'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'Civic Si', 'Civic Type R', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'F-250 Super Duty', 'F-350 Super Duty', 'F-450 Super Duty', 'F-550 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger', 'Transit'],
       'Chevrolet': ['Express', 'Silverado 1500', 'Silverado 2500HD', 'Silverado 3500HD', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer', 'Monte Carlo'],
       'GMC': ['Savana', 'Sierra 1500', 'Sierra 2500HD', 'Sierra 3500HD', 'Acadia', 'Yukon', 'Yukon XL', 'Canyon', 'Terrain'],
@@ -409,11 +409,11 @@
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
       'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7', 'M240i', 'M340i', 'M440i'],
-      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG'],
+      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350', 'NX 250', 'NX 350h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -20267,7 +20267,267 @@
         ],
         companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE M440i BY NAME: the G22 plug guide names "<b>G22/G23 430i, M440i</b>" for this BMW number with quantity <b>6 for the M440i</b>, and B58 fitment data lists the <b>M440i (G22/G23/G26)</b> among the Gen-2 B58TU cars taking 12122455258 / 96206 — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F32 440i — marketplace listings wrongly attach it to the G22 via copied Gen-1 content; it does NOT fit this car. <b>Hard scope stop:</b> 2025 and later cars take a different High Power plug — do NOT use this number on a 2025+ car.'
       }
-
+,
+      // Batch 154 (Audi S5 (B9) 2018-2024 x7 — NEW picker model 'S5' (Audi) + Mercedes-AMG GLC 43 (X253) 2017-2022 x4 — NEW picker model 'GLC 43 AMG' (Mercedes-Benz); research in batch154-research-s5.md / batch154-research-glc43.md: S5 numbers verified FOR THE S5 BY NAME (TecDoc compatibility naming all three S5 bodies for MANN HU 7049 z / MAHLE OX 1184D / NGK 93560; Pelican S5 B9 catalog for air 8W0133843 + cabin 4M0819439 family; Audi TSB 19-19-98 coolant split with the A5-manual conflict disclosed on the entry; combined A5/S5 manual for brake fluid VW 501 14). S5 cabin headlines 4M0819439 (F5 platform), NOT the S4's 8W0819439 — same OE family, stated on the entry. NEW live ASINs this batch, each brand+MPN verified: MANN HU 7049 z Amazon B09X37ZCDQ (Ubuy mirror + Jina-reader confirmation of Amazon's own page title at build), Hengst E129H D222 B075M6C94R, K&N 33-5032 B017J19PCQ, MANN CUK 26 023 B07VG3FDPH (all GLC 43 shopping-search spec-block verified); G12evo rows reuse the verified in-catalog listings. GLC 43 Mercedes-box plug A-number HELD (conflicting secondary crosses, no GLC 43-by-name primary source) and cabin prefilter OE number HELD, as on the GLC 300 entry. All other rows grey nolisting, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'S5', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Audi S5 (B9, 3.0T Turbo V6)',
+        oemBrand: 'MANN-FILTER', oemPart: 'HU 7049 z',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B09X37ZCDQ?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1184D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M115561H', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M198405F (Filter Kit)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — the verified filter for the S5\'s EA839 turbo V6 is <b>MANN HU 7049 z</b>: TecDoc compatibility data for the HU 7049 z names the <b>A5 B9 S5 3.0 quattro in Coupe, Sportback and Convertible form</b> by name, and its Amazon listing above is the first pick. Maker cross: <b>MAHLE OX 1184D</b> (its maker data names all three S5 bodies and gives OE refs 06M115561E / 06M115561H / 06M198405F). The Audi element family is <b>06M115561H</b>, and the genuine service kit is <b>06M198405F</b> (element with gaskets, named for the B9 S4 / S5 / SQ5 3.0T). Yes — this is the same filter the S4 takes; it was re-verified for the S5 itself, not assumed. <b>Traps:</b> the supercharged B8 S5 element 06E115562C / MANN HU 7029 z does NOT fit this engine, and the A5 2.0T cartridge 06L115562B / HU 6013 z does NOT fit the V6.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'S5', y0: 2018, y1: 2024,
+        title: 'Engine Air Filter — 2018–2024 Audi S5 (B9, 3.0T Turbo V6)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8W0133843',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8W0133843', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8W0133843', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'K&N', part: 'E-0646', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cylindrical element in the enclosed airbox — Audi <b>8W0133843</b> (base number, no suffix), verified FOR THE S5 BY NAME: Pelican Parts\' S5 B9 catalog lists 8W0-133-843 in Genuine Audi / MANN / MAHLE / Hengst / BMC, the B9 S4/S5 intake guide names this as the factory S5 filter, and K&N\'s fitment data for its washable <b>E-0646</b> names the Audi S5 B9. <b>Traps:</b> the A5 2.0T\'s element 8W0133843C / MANN C 17 013 is a DIFFERENT element (different height) — some S5 listings lump the C-suffix number in; do not follow them, and match the number on the old element. The B8 S5 element 8K0133843M does NOT fit. (The MANN / MAHLE maker numbers for this element are held rather than guessed.)'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'S5', y0: 2018, y1: 2024,
+        title: 'Cabin Air Filter — 2018–2024 Audi S5 (B9)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your S5 take?',
+          helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439, also charted as 8W0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element): TecDoc data for the CUK 31 003 family names the S5 TFSI quattro in Coupe, Sportback and Convertible form, and MANN\'s own FreciousPlus overview assigns CUK / FP 31 003 to the A5 (F5) platform this car sits on.' }
+          ]
+        },
+        companion: 'Below the glove compartment — Audi <b>4M0819439</b> for the B9 S5. Note this headline deliberately differs from the S4\'s 8W0819439: the two numbers are the same OE family, but the S5 sits on the A5 (F5) platform and its own catalog evidence (Pelican\'s S5 B9 catalog) charts the 4M0-819-439 family, exactly as the A5 entry headlines it. Verified for the S5 by name in TecDoc data naming the S5 TFSI quattro against this family. Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the B8 S5 cabin family 8K0819439 (MANN CU/CUK 2450) is the old size and does NOT fit the B9.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'S5', y0: 2018, y1: 2024,
+        title: 'Spark Plugs — 2018–2024 Audi S5 (B9, 3.0T Turbo V6)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06M905606F',
+        rows: [
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M905606F', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — Audi <b>06M905606F</b> = NGK <b>SILKGR9A7ES</b> (stock <b>93560</b>) for the CWGD turbo V6, verified FOR THE S5 BY NAME: TecDoc / NGK-stockist compatibility for the 93560 names the A5 B9 <b>S5 3.0 quattro / S5 TFSI quattro</b> in Coupe, Sportback and Cabriolet form, and the plug\'s OE cross data pairs it with 06M905606F. Gap is preset (0.7 mm preset spec) — do not re-gap; this plug uses a smaller M12 thread. Yes — this is the same plug the S4 takes; it was re-verified for the S5 itself, not assumed. <b>Traps:</b> the supercharged B8 S5 plug PFR8S8EG (94460) does NOT fit this engine, the B8 S5 V8 plug family does NOT fit, and none of the A5 2.0T plugs (94833 / 94712) fit the V6.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'S5', y0: 2018, y1: 2018,
+        title: 'Coolant / Antifreeze — G13 Concentrate — 2018 Audi S5 (B9)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G013A81G',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Per Audi\'s own coolant bulletin (TSB 19-19-98, all models), <b>model year 2018 and older cars use G13 — specification TL 774 J</b> — and the genuine G13 service jug is this <b>1-gallon concentrate, G013A81G</b>: mix it with distilled water (40–45% additive in warm regions, 50–55% in cold regions). Honest note: the S5 shares the combined A5/S5 manual series, whose later table lists G12evo, G12++ and G13 as mixable with each other — so a 2018 car topped up with G13 per this entry is correct under either reading; the split here follows the TSB\'s explicit model-year rule, the same pattern as the S4. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (2019–2024 S5s take G12evo instead — see that entry.)'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'S5', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2019–2024 Audi S5 (B9)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Audi changed this car\'s coolant mid-run: <b>G12evo — specification TL 774 L</b> became the factory fill from <b>model year 2019</b> across the Audi range (Audi TSB 19-19-98: "G12evo was introduced in MY19 as initial fill and service coolant"), and the combined A5/S5 manual series\' coolant table lists G12evo first among the approved additives for this platform. This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (The 2018 S5 was factory-filled with G13 — see that entry.)'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'S5', y0: 2018, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2018–2024 Audi S5 (B9)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the S5\'s own manual series (the combined A5/S5 owner\'s manual, 2020 and 2021 books read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC 43 AMG', y0: 2017, y1: 2022,
+        title: 'Oil Filter — 2017–2022 Mercedes-AMG GLC 43 (X253, 3.0L Biturbo V6, M276)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2761800009',
+        rows: [
+          { brand: 'Hengst', part: 'E129H D222', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B075M6C94R?tag=redemptionm06-20' },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2761800009', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2761800009', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7025 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 814D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL7518', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — Mercedes <b>A2761800009</b> (element A2761840025) for the M276 biturbo V6, verified FOR THE GLC 43 BY NAME: TecDoc fitment data for the MANN HU 7025 z names the <b>X253 AMG 43 4-matic (253.964)</b> in both output phases (367 hp 2016–19 and 390 hp 2019–22 in EU ratings; US cars 362 / 385 hp), and MANN\'s own listing names the GLC43 AMG for this element. The Hengst Amazon row above is the first pick — its listing spec block carries MPN E129H D222 with OE cross A2761800009. Maker crosses: <b>MANN HU 7025 z</b>, <b>MAHLE OX 814D</b>, <b>WIX WL7518</b>. <b>Trap:</b> the GLC 300\'s filter A2701800109 / HU 711/6 z is the 2.0L four-cylinder cartridge — same chassis, wrong engine, does NOT fit. Scope is the X253 SUV; the C253 Coupe is not covered here.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'GLC 43 AMG', y0: 2017, y1: 2022,
+        title: 'Engine Air Filter — 2017–2022 Mercedes-AMG GLC 43 (X253, 3.0L Biturbo V6, M276) — 2 Required',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2760940504',
+        rows: [
+          { brand: 'K&N', part: '33-5032', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B017J19PCQ?tag=redemptionm06-20' },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2760940504', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2760940504', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 21 020', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E1143L', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 2841/7', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element, <b>quantity 2 — this V6 has one airbox per bank and a full service takes a PAIR</b> (each package contains one element). Mercedes <b>A2760940504</b>, verified FOR THE GLC 43 BY NAME: BMC\'s own fitment data names "GLC (X253) AMG GLC 43 [2 Filters Required]" with OE cross A2760940504, Pipercross names both output phases for the same element, and K&N\'s 33-5032 data names the GLC43 AMG with this OE number — the washable K&N row above leads as the better-material pick (its own fitment years run to 2021; the element itself is verified for the 2022 car by Pipercross). Maker crosses: <b>MANN C 21 020</b>, <b>Hengst E1143L</b>, <b>MAHLE LX 2841/7</b>. <b>Traps:</b> A2760940004 / MANN C 43 139 is the earlier naturally-aspirated M276 element and does NOT fit the biturbo car; the GLC 300\'s elements (A2740940004 / A2640940100) are entirely different.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'GLC 43 AMG', y0: 2017, y1: 2022,
+        title: 'Cabin Air Filter — 2017–2022 Mercedes-AMG GLC 43 (X253)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2058350147',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 26 023', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07VG3FDPH?tag=redemptionm06-20' },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2058350147', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2058350147', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 26 023', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Interior combination filter (below the glove compartment) — Mercedes <b>A2058350147</b>. This one genuinely IS shared with the GLC 300 (the cabin system is chassis-wide) — and it was still verified FOR THE GLC 43 BY NAME: MANN-FILTER\'s own CUK 26 023 listing data names the <b>GLC43 AMG</b> with OE A 205 835 01 47 in its spec block, and that MANN Amazon row above is the first pick. Maker cross: <b>MANN CUK 26 023</b> (charcoal). The GLC also has an engine-compartment dust prefilter on its service schedule — its OE number could not be verified to the dealer-catalog bar for the GLC (the same hold as the GLC 300 entry), so confirm that second element by VIN before ordering an OE-branded one.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'GLC 43 AMG', y0: 2017, y1: 2022,
+        title: 'Spark Plugs — 2017–2022 Mercedes-AMG GLC 43 (X253, 3.0L Biturbo V6, M276)',
+        oemBrand: 'NGK', oemPart: 'SILZKFR8D7S (95875)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8D7S (95875)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8D7S (95875)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'ZR6SII3320', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, <b>set of 6</b>, gap <b>0.7 mm</b> — the verified plug for the M276 GLC 43 is the NGK <b>SILZKFR8D7S</b> (stock <b>95875</b>): NGK catalog data names the <b>GLC (X253) AMG 43 4-matic (253.964), M276.823</b> in both output phases for this exact plug. Verified cross: <b>Bosch ZR6SII3320</b>. M276 plugs are indexed — tech sources recommend genuine plugs on this engine; if you run the cross, check the electrode position against the old plug. <b>The Mercedes OE box number for this plug is held:</b> no primary or maker source names a Mercedes A-number for the GLC 43, and the secondary crosses conflict — so no A-number is printed rather than guessed; confirm it by VIN at a Mercedes dealer if you need it. <b>Traps:</b> the GLC 300 plugs do NOT fit — M274 cars take NGK 92725 and M264 cars 97566, both four-cylinder plugs; NGK 90654 is the older M270/M274-era type.'
+      },
+      // Batch 155 (Toyota GR Corolla (GZEA14) 2023-2025 x4 — NEW picker model 'GR Corolla' (Toyota) + Honda Civic Si (FE1) 2022-2025 x4 — NEW picker model 'Civic Si' (Honda); research in batch155-research-grcorolla.md / batch155-research-civicsi.md: GR numbers verified FOR THE GR COROLLA BY NAME in Toyota's own FMPC charts (air 17801-F0050 under 'COROLLA GR / EGTS16G', cabin 87139-58010 charcoal / 87139-0R030 pollen, plugs 90919-01302 = NGK DILKAR8U7G) + the GR owner's manuals (plug type + 0.027 in gap) + NAPA's OE guide naming 'GR Corolla 2023-2025' for oil 90915-YZZN1; oil + cabin genuinely SHARED with the regular Corolla (re-verified by name), air + plugs GR-specific. WIX oil conflict DISCLOSED on the entry (OE cross WL10332 vs GR application data 51394 — both grey pending a WIX-catalog session). Si numbers verified FOR THE SI BY NAME (Si owner's-manual Specifications naming NGK DILKAR8P8SY; Honda dealer Si service data naming all three filter numbers; K&N 33-5120 fitment naming 'Civic Si sedan 1.5T') — all four parts genuinely SHARED with the regular Civic 1.5T, plugs included, the opposite of the 10th-gen Si. NEW live ASIN: K&N 33-5120 Amazon B0B5FKKQML (shopping-search brand+MPN+OE match + Jina-reader confirmation of Amazon's own page title at build). All other live rows reuse verified in-catalog ASINs for the exact part numbers; all other rows grey nolisting, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'GR Corolla', y0: 2023, y1: 2025,
+        title: 'Oil Filter (Spin-On) — 2023–2025 Toyota GR Corolla (1.6L Turbo, G16E-GTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'PH4967', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0007D5DZC?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10332', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON canister — Toyota <b>90915-YZZN1</b> (factory-fill number 90915-10009), verified FOR THE GR COROLLA BY NAME: NAPA\'s OE-filter buyer\'s guide names "GR Corolla 2023–2025" for this exact part. Yes — this is the same filter the regular Corolla 2.0L takes; it was re-verified for the GR, not assumed. Oil spec: SAE 0W-20, ILSAC GF-6A (published capacities conflict between secondary sources, so no capacity is printed here). <b>MAJOR TRAP:</b> the cartridge element <b>04152-YZZA1 does NOT fit this car</b> — several GR guides print it, copied from the 2.5L/3.5L cars; the G16E takes the spin-on YZZN1. <b>WIX conflict, disclosed:</b> WIX\'s OE-number cross sends YZZN1 to <b>WL10332</b> (rowed grey above), while WIX application data naming the GR itself returns <b>51394</b> — both are documented here rather than silently picked; the WIX rows stay grey until a WIX-catalog session settles which list governs the GR. FRAM\'s family cross is <b>PH4967</b>.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'GR Corolla', y0: 2023, y1: 2025,
+        title: 'Engine Air Filter — 2023–2025 Toyota GR Corolla (1.6L Turbo, G16E-GTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0050',
+        rows: [
+          { brand: 'Capume', part: '17801-F0050', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0C5ZQVHJV?tag=redemptionm06-20' },
+          { brand: 'ECOGARD', part: 'XA11539', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07FFW7B5V?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-F0050', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12377', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA10859', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Toyota <b>17801-F0050</b> (original catalog number 17801-25020), verified FOR THE GR COROLLA BY NAME in Toyota\'s own Fast Moving Parts Catalog: its air-filter chart lists "COROLLA GR / EGTS16G / GZEA14 — 17801-F0050 — 2023-" verbatim. The Capume Amazon row above is the first pick — that listing\'s own fitment text names the 2023–25 GR Corolla. Maker crosses: <b>FRAM CA12377</b>, <b>WIX WA10859</b>, <b>ECOGARD XA11539</b>. <b>Trap:</b> the regular Corolla 2.0L\'s <b>17801-F0020</b> does NOT fit — the GR takes a different element; a secondary guide\'s 17801-78010 claim was checked and rejected. (The K&N 33-2442 cross is held — no K&N by-name GR verification.)'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'GR Corolla', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Toyota GR Corolla (1.6L Turbo, G16E-GTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'ECOGARD', part: 'XC10621C', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B076PQ3DZD?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP10322', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — the headline service part is the <b>activated-charcoal</b> Toyota <b>87139-58010</b> (the plain pollen version is 87139-0R030), verified FOR THE GR COROLLA BY NAME in Toyota\'s own FMPC cabin chart: its COROLLA GR row names both numbers for EGTS16G from 2023, and maker cabin data names "2023–2025 GR Corolla 1.6L" with crosses <b>FRAM CF12157</b> and <b>WIX WP10322</b>. Same headline as the regular Corolla entry — the GR is Japan-built and 58010 is the Japan-built charcoal element. <b>Note:</b> 87139-0E040 is the Corolla Cross headline, NOT the GR\'s — Toyota\'s GR row names 58010.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'GR Corolla', y0: 2023, y1: 2025,
+        title: 'Spark Plugs — 2023–2025 Toyota GR Corolla (1.6L Turbo, G16E-GTS) — Set of 3',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01302',
+        rows: [
+          { brand: 'NGK', part: 'DILKAR8U7G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILKAR8U7G', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01302', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, <b>set of 3</b> (inline-three — not 4) — Toyota <b>90919-01302</b> = NGK <b>DILKAR8U7G</b>, verified FOR THE GR COROLLA BY NAME twice over: Toyota\'s FMPC plug chart pairs 90919-01302 with DILKAR8U7G for "COROLLA GR / EGTS16G / 2023-", and the GR Corolla owner\'s manuals (2024 and 2025, identical spec) name NGK DILKAR8U7G at a factory gap of <b>0.027 in. (0.7 mm)</b> — use only iridium-tipped plugs and do not adjust the gap. Replacement interval 60,000 miles. <b>Traps:</b> the regular Corolla plugs do NOT fit — 2.0L 90919-01297 and 1.8L 90919-01289 are different plugs, and secondary GR guides printing 90919-01275 / ILKAR7B11 are copying the regular 1.8L car. (No DENSO row: Toyota specifies NGK only for this engine, and the NGK stock number is held rather than guessed.)'
+      },
+      {
+        partId: 'oil-filter', make: 'Honda', model: 'Civic Si', y0: 2022, y1: 2025,
+        title: 'Oil Filter — 2022–2025 Honda Civic Si (FE1, 1.5L Turbo, L15CA)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: '15400-PLM-A02',
+        rows: [
+          { brand: 'Honda/Acura (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+          { brand: 'Honda/Acura (OEM)', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH7317', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ECOGARD', part: 'X4612', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Honda <b>15400-PLM-A02</b>, verified FOR THE CIVIC Si BY NAME: Honda dealer Si service data lists this exact number for the Si, with the L15CA\'s 3.7 US qt (with filter) of 0W-20. Yes — the FE1 Si genuinely shares this filter with the regular Civic 1.5T; that was verified for the Si itself, not assumed. Maker crosses of this OE number: <b>WIX 57356 / 57356XP</b>, <b>FRAM PH7317</b>, <b>ECOGARD X4612</b>. The Amazon rows above reuse the verified listings already carried in this catalog for this exact filter. <b>Trap:</b> 15400-PLM-A01 / -A03 / -A04 are superseded versions of the same family — A02 is the current service number; the S2000 filter (15400-PCX-004) does NOT fit.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Honda', model: 'Civic Si', y0: 2022, y1: 2025,
+        title: 'Engine Air Filter — 2022–2025 Honda Civic Si (FE1, 1.5L Turbo, L15CA)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: '17220-64A-A00',
+        rows: [
+          { brand: 'K&N', part: '33-5120', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0B5FKKQML?tag=redemptionm06-20' },
+          { brand: 'K&N', part: '33-5120', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Honda/Acura (OEM)', part: '17220-64A-A00', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Honda/Acura (OEM)', part: '17220-64A-A00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CA12932', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Honda <b>17220-64A-A00</b>, verified FOR THE CIVIC Si BY NAME: Honda dealer Si service data lists this number for the Si, and <b>K&N\'s 33-5120</b> fitment table names "2022–2026 Honda Civic Si sedan 1.5T" with OE cross 17220-64A-A00 — the washable K&N leads as the better-material pick, and its Amazon row above is a verified listing for that exact part. FRAM\'s size cross for this OE number is <b>CA12932</b> (rowed grey, as on the Integra entry). <b>Traps:</b> 17220-5AA-A00 / K&N 33-5044 is the 10th-gen filter (K&N itself says it does NOT fit the 2022+ 1.5T); 17220-5BA-A00 is the 2.0L car\'s filter; 17220-66V-A00 / K&N 33-5139 is the Type R filter; 17220-6MA-J01 is the Hybrid\'s. (The WIX air cross is held — third-party combo-kit data only.)'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Honda', model: 'Civic Si', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 Honda Civic Si (FE1, 1.5L Turbo, L15CA)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: '80291-TF3-E01',
+        rows: [
+          { brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+          { brand: 'Honda/Acura (OEM)', part: '80291-TF3-E01', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '49101', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'EPAuto', part: 'CP182', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' }
+        ],
+        companion: 'Behind the glove box — the current Honda service number is <b>80291-TF3-E01</b> (it supersedes the factory-fitted 80292-TBA-A11), verified FOR THE CIVIC Si BY NAME: Honda dealer Si service data lists this number for the Si, and Honda dealer catalog data for this family names the Civic "including Si and Type R" for TF3-E01. Maker crosses: <b>FRAM CF11182</b>, <b>WIX 49101</b>, <b>ECOGARD XC36080</b> (the ECOGARD Amazon row above is the first pick, reusing the verified listing already carried in this catalog). <b>Trap:</b> 80292-SDA-407 / FRAM CF10134 is the older Honda cabin family — it does NOT fit this housing.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Honda', model: 'Civic Si', y0: 2022, y1: 2025,
+        title: 'Spark Plugs — 2022–2025 Honda Civic Si (FE1, 1.5L Turbo, L15CA)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: '12290-6A0-A01',
+        rows: [
+          { brand: 'NGK', part: '92411 (DILKAR8P8SY)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '92411 (DILKAR8P8SY)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Honda/Acura (OEM)', part: '12290-6A0-A01', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Honda <b>12290-6A0-A01</b> = NGK <b>DILKAR8P8SY</b> (stock <b>92411</b>), verified FOR THE CIVIC Si BY NAME from the car\'s own book: the Civic Si owner\'s-manual Specifications name NGK DILKAR8P8SY for the 1.5L engine, and Honda dealer Si data pairs that type with this Honda number for the Si. Yes — the FE1 Si genuinely shares this plug with the regular 1.5T, verified from the Si\'s own sources. <b>THE trap:</b> on the 10th-gen Si the plug genuinely differed (12290-5PA-A01 / NGK 95660), and tuner content still pushes that number at FE1 owners — on this car 5PA-A01 is the Type R / Type S 2.0T plug and does NOT fit the Si; 12290-59B-003 / 95112 is the old non-Si plug and is also wrong here. Honda publishes no gap figure for this plug, so none is printed. (No DENSO row — the Honda manual names a DENSO alternative only for the 2.0L.)'
+      }
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', trim: '', engine: '', label: '' };
