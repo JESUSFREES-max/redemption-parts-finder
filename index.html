@@ -182,6 +182,12 @@
     .problems-box .prob-foot a { color: #0f2439; font-weight: 800; }
     .companion { font-size: 13px; color: #334155; margin-top: 12px; }
     .companion b { color: #0f2439; }
+    /* SIZE side note (ALL-O-RINGS STANDARD, De 2026-12-06): the blue box on
+       O-ring / seal results showing verified measurements (ID / OD /
+       cross-section) + which gasket sets include the ring — see the
+       `sizeNote` entry field and renderVerified(). */
+    .size-note { background: #eef6ff; border: 1px solid #bfdbfe; border-left: 4px solid #2563eb; border-radius: 8px; padding: 8px 10px; font-size: 13px; color: #1e3a5f; margin-top: 10px; }
+    .size-note b { color: #0f2439; }
     /* DON'T FORGET THESE strip (De, 2026-12-04): the red companion-part flag
        rendered directly below a host part's rows — see the `dontforget`
        entry field and dontforgetHtml(). */
@@ -424,7 +430,15 @@
         { id: 'oil-pan-gasket', name: 'Oil Pan Gasket' }, { id: 'head-gasket-set', name: 'Head Gasket Set' },
         { id: 'intake-manifold-gasket', name: 'Intake Manifold Gasket' }, { id: 'turbocharger', name: 'Turbocharger' }, { id: 'diverter-valve', name: 'Diverter Valve (Turbo Bypass)' },
         { id: 'pcv-valve', name: 'PCV Valve' }, { id: 'crank-position-sensor', name: 'Crankshaft Position Sensor' },
-        { id: 'cam-position-sensor', name: 'Camshaft Position Sensor' } ] },
+        { id: 'cam-position-sensor', name: 'Camshaft Position Sensor' },
+        { id: 'throttle-body-gasket', name: 'Throttle Body Gasket' }, { id: 'oil-filter-housing-gasket', name: 'Oil Filter Bracket Gasket' },
+        { id: 'oil-cooler-gasket', name: 'Oil Cooler Gasket' }, { id: 'crankshaft-seal', name: 'Crankshaft Front Seal' },
+        { id: 'rear-main-seal', name: 'Rear Main Seal' }, { id: 'cam-adjuster-seal', name: 'Cam Adjuster Magnet Seal' },
+        { id: 'vacuum-pump-gasket', name: 'Vacuum Pump Gasket' }, { id: 'dipstick-o-ring', name: 'Dipstick Tube O-Ring' },
+        { id: 'oil-drain-plug', name: 'Oil Drain Plug & Washer' }, { id: 'oil-pan-sealant', name: 'Oil Pan Sealant' },
+        { id: 'turbo-oil-feed-o-ring', name: 'Turbo Oil Feed O-Ring' }, { id: 'turbo-feed-washer', name: 'Turbo Banjo Washer (12 mm)' },
+        { id: 'turbo-coolant-washer', name: 'Turbo Coolant Banjo Washer (14 mm)' }, { id: 'turbo-oil-return-gasket', name: 'Turbo Oil Return Gasket' },
+        { id: 'turbo-outlet-o-ring', name: 'Turbo Outlet Pipe O-Ring' }, { id: 'breather-flange-gasket', name: 'Breather Tube Flange Gasket' } ] },
       { name: 'Cooling', parts: [
         { id: 'radiator', name: 'Radiator' }, { id: 'inverter-radiator', name: 'Hybrid Inverter Radiator' },
         { id: 'water-pump', name: 'Water Pump' }, { id: 'inverter-water-pump', name: 'Inverter Water Pump' }, { id: 'thermostat', name: 'Thermostat' },
@@ -434,6 +448,8 @@
         { id: 'radiator-cap', name: 'Radiator Cap' }, { id: 'coolant-reservoir', name: 'Coolant Reservoir' },
         { id: 'coolant-flange', name: 'Coolant Flange' }, { id: 'coolant-flange-seal', name: 'Coolant Flange O-Ring', aka: ['Coolant Flange Seal', 'Flange O-Ring'] }, { id: 'coolant-pipe', name: 'Coolant Pipe', aka: ['Coolant Pipe O-Ring', 'Coolant Pipe Seal Ring'] },
         { id: 'coolant-temp-sensor-seal', name: 'Coolant Temp Sensor Seal & Clip' },
+        { id: 'thermostat-o-ring', name: 'Thermostat O-Ring' }, { id: 'pump-union-o-ring', name: 'Water Pump Union O-Ring' },
+        { id: 'pump-mounting-gasket', name: 'Water Pump Mounting Gasket' }, { id: 'radiator-hose-seal', name: 'Radiator Hose O-Ring', aka: ['Radiator Hose Seal', 'Quick-Connect O-Ring'] },
         { id: 'heater-hose-connector', name: 'Heater Hose Connector & Clip', aka: ['Heater Hose Fitting', 'Heater Inlet Fitting', 'Quick-Connect Fitting', 'Coolant Elbows'] } ] },
       { name: 'Brakes', parts: [
         { id: 'front-brake-pads', name: 'Front Brake Pads' }, { id: 'rear-brake-pads', name: 'Rear Brake Pads' },
@@ -461,17 +477,22 @@
         { id: 'fuel-injector', name: 'Fuel Injector' }, { id: 'fuel-pressure-regulator', name: 'Fuel Pressure Regulator' },
         { id: 'throttle-body', name: 'Throttle Body' }, { id: 'maf-sensor', name: 'Mass Air Flow (MAF) Sensor' },
         { id: 'fuel-level-sending-unit', name: 'Fuel Level Sending Unit' },
-        { id: 'high-pressure-fuel-pump', name: 'High-Pressure Fuel Pump' }, { id: 'cam-follower', name: 'HPFP Cam Follower' } ] },
+        { id: 'high-pressure-fuel-pump', name: 'High-Pressure Fuel Pump' }, { id: 'cam-follower', name: 'HPFP Cam Follower' },
+        { id: 'injector-seal-kit', name: 'Fuel Injector Seal Kit' }, { id: 'hpfp-seal', name: 'HPFP Mounting Seal' },
+        { id: 'fuel-pump-flange-seal', name: 'Fuel Pump Flange Seal' } ] },
       { name: 'Exhaust', parts: [
         { id: 'catalytic-converter', name: 'Catalytic Converter' }, { id: 'oxygen-sensor', name: 'Oxygen (O2) Sensor' },
         { id: 'muffler', name: 'Muffler' }, { id: 'exhaust-manifold', name: 'Exhaust Manifold' },
-        { id: 'exhaust-pipe', name: 'Exhaust Pipe / Resonator' }, { id: 'egr-valve', name: 'EGR Valve' } ] },
+        { id: 'exhaust-pipe', name: 'Exhaust Pipe / Resonator' }, { id: 'egr-valve', name: 'EGR Valve' },
+        { id: 'exhaust-manifold-gasket', name: 'Exhaust Manifold Gasket' }, { id: 'turbo-outlet-gasket', name: 'Turbo-to-Catalyst Gasket' } ] },
       { name: 'Transmission & Drivetrain', parts: [
         { id: 'cv-axle', name: 'CV Axle' }, { id: 'clutch-kit', name: 'Clutch Kit' },
         { id: 'transmission-filter', name: 'Transmission Filter' }, { id: 'torque-converter', name: 'Torque Converter' },
         { id: 'complete-transmission', name: 'Complete Transmission' },
         { id: 'u-joint', name: 'Universal Joint (U-Joint)' },
-        { id: 'differential-fluid', name: 'Differential Fluid' }, { id: 'transmission-mount', name: 'Transmission Mount' }, { id: 'shift-cable', name: 'Shift Cable' } ] },
+        { id: 'differential-fluid', name: 'Differential Fluid' }, { id: 'transmission-mount', name: 'Transmission Mount' }, { id: 'shift-cable', name: 'Shift Cable' },
+        { id: 'transmission-axle-seal', name: 'Transmission Axle Seal (Front Diff)' }, { id: 'transmission-output-seal', name: 'Transmission Output Shaft Seal' },
+        { id: 'transmission-pump-seal', name: 'Transmission Front Pump Seal' } ] },
       { name: 'Filters & Fluids', parts: [
         { id: 'oil-filter', name: 'Oil Filter' }, { id: 'engine-air-filter', name: 'Engine Air Filter' },
         { id: 'cabin-air-filter', name: 'Cabin Air Filter' }, { id: 'engine-oil', name: 'Engine Oil' },
@@ -498,7 +519,7 @@
       { name: 'Heating & A/C', parts: [
         { id: 'ac-compressor', name: 'A/C Compressor' }, { id: 'ac-condenser', name: 'A/C Condenser' },
         { id: 'blower-motor', name: 'Blower Motor' }, { id: 'heater-core', name: 'Heater Core' },
-        { id: 'blend-door-actuator', name: 'Blend Door Actuator' }, { id: 'ac-refrigerant', name: 'A/C Refrigerant' } ] },
+        { id: 'blend-door-actuator', name: 'Blend Door Actuator' }, { id: 'ac-refrigerant', name: 'A/C Refrigerant' }, { id: 'ac-o-ring', name: 'A/C O-Ring (by Size)' } ] },
       { name: 'Wheels & Tires', parts: [
         { id: 'tire', name: 'Tire' }, { id: 'wheel-rim', name: 'Wheel / Rim' },
         { id: 'lug-nuts', name: 'Lug Nuts' }, { id: 'tpms-sensor', name: 'TPMS Sensor' },
@@ -15256,6 +15277,7 @@
             url: 'https://www.ebay.com/itm/327295860312?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
           { brand: 'Genuine VW/Audi', part: 'WHT006407', price: '—', where: 'Amazon', nolisting: true }
         ],
+        sizeNote: '<b>Size:</b> ID 20 mm × cross-section 3 mm · OD 26 mm — the ETKA callout (20X3), confirmed by ECS Tuning and FCP Euro. (Supersedes N90365302 — same ring.) <b>In sets:</b> not in any engine gasket set; it IS included with the Rein CHU0774 aluminum pipe listed above, and in UroTuning\'s metal water-pump kit. <b>ECS Tuning</b> stocks it (Genuine ES#2606894, Rein ES#2801566).',
         companion: 'The seal ring between the coolant pipe and the water pump. Audi TSB 19-13-40 calls for a NEW one every time the pump and pipe come apart — never reuse the old ring; a reused ring is the leak you will be back for. (The Rein CHU0774 aluminum pipe in the listing above includes this ring.)'
       },
       {
@@ -15269,6 +15291,7 @@
           { brand: 'Genuine VW/Audi', part: '06H129717A', price: '—', where: 'Amazon', nolisting: true },
           { brand: 'Genuine VW/Audi', part: '06H129717A', price: '—', where: 'eBay', nolisting: true }
         ],
+        sizeNote: '<b>Size:</b> ID 74.5 mm · OD 81.5 mm · 4.5 mm thick, silicone (MVQ) — Elring 330.170 catalog data; this is a large round runner seal, not a small O-ring. <b>In sets:</b> included — all four — in Elring\'s injector kit 5141093 (maker contents list); head-set inclusion unverified.',
         companion: 'One gasket per intake runner — FOUR of these (OE 06H129717A) seal the intake manifold, and the manifold has to come off to reach the water pump on this engine, so these are renewed while it is off. First pick is the <b>Elring 330.170</b> set of 4 — Elring is the OE-tier gasket maker. (The eBay set listing\'s own fitment table lists only the flex-fuel cars, but 06H129717A / Elring 330.170 is the cataloged gasket for the CAEB 2.0T too — ECS Tuning and the Elring catalog both cross it.) The lower manifold gasket (06F129717D) is listed right below — the job needs both.'
       },
       {
@@ -15282,6 +15305,7 @@
           { brand: 'Genuine VW/Audi', part: '06F129717D', price: '—', where: 'Amazon', nolisting: true },
           { brand: 'Genuine VW/Audi', part: '06F129717D', price: '—', where: 'eBay', nolisting: true }
         ],
+        sizeNote: '<b>Size:</b> profile gasket — about 345 × 40 mm overall (Elring 655.840 data); no O-ring dimensions. <b>In sets:</b> included in Elring\'s injector kit 5141093 and in FCP Euro\'s Elring injector installation kit KIT-01157 (published contents); head-set inclusion unverified.',
         companion: 'The single lower intake manifold gasket (OE 06F129717D) — renewed together with the four upper runner gaskets above whenever the manifold comes off. First pick is <b>Elring 655.840</b>; the same gasket also crosses to Victor Reinz 71-36072-00 and Mahle MS19406.'
       },
       {
@@ -15296,6 +15320,7 @@
           { brand: 'EMSea', part: '032121142 + N90316802 (Clip & O-Ring Set, 2 of each) — aftermarket, unvetted', price: 'See today\'s price', where: 'Amazon',
             url: 'https://www.amazon.com/dp/B0C4SXTNF1?tag=redemptionm06-20' }
         ],
+        sizeNote: '<b>Size:</b> ID 19.6 mm × cross-section 3.65 mm · OD about 26.9 mm (ECS Tuning / FCP Euro; the ETKA pump diagram lists the twin number N90316801 at the same 19.6 × 3.65 size). <b>In sets:</b> not in any known gasket set. <b>ECS Tuning</b> stocks the ring, and the clip 032121142 (Genuine ES#272889).',
         companion: 'The coolant temperature sensor seals with a small O-ring (OE <b>N90316802</b>) and is held in by a spring retaining clip (OE <b>032121142</b> — Febi\'s cross for the clip is 12408). Both are disturbed whenever the rear coolant flange / pipe work is done, and the old O-ring is never reused — a flattened ring is a slow coolant leak. The clip is plastic and goes brittle with age; renew it with the ring. Both verified eBay listings above are VW dealer sellers. Amazon carries an aftermarket clip + O-ring set (EMSea, 2 of each, ASIN B0C4SXTNF1) — we have not tested it, so it is listed as a buyer\'s-choice option only.'
       },
       {
@@ -15718,6 +15743,7 @@
           { brand: 'Elring', part: '886.660', price: '—', where: 'eBay', nolisting: true },
           { brand: 'Genuine VW/Audi', part: '06H103484A', price: '—', where: 'eBay', nolisting: true }
         ],
+        sizeNote: '<b>Size:</b> large profile gasket — about 200 × 130 mm overall; no O-ring dimensions apply. <b>In sets:</b> included in Elring\'s injector kit 5141093 (maker contents list); head-set inclusion unverified.',
         companion: 'The gasket between the PCV/oil separator and the cylinder-head cover — <b>06H103484A</b>, Elring <b>886.660</b> (FCP and ECS both publish the cross for the CAEB cars). It is a <b>required companion to every PCV swap</b>: reusing the old seal is how a new breather ends up with a vacuum leak of its own. (This is also the number most often mis-sold as a "valve cover gasket" for this engine — the CAEB has no conventional valve cover gasket; see that entry.)'
       },
       {
@@ -15797,6 +15823,7 @@
           { brand: 'Elring', part: '240.290', price: '—', where: 'eBay', nolisting: true },
           { brand: 'Genuine VW/Audi', part: '06H103483C', price: '—', where: 'eBay', nolisting: true }
         ],
+        sizeNote: '<b>Size:</b> profile gasket — no verified dimensions published. <b>In sets:</b> appears in head-set interchange lists for the Elring 244.890 / Victor Reinz 02-37475-01 sets, but the makers\' own contents lists were not verified — set coverage unverified. Its companion seal, the cam adjuster magnet ring 06H103483D, is listed separately in this catalog.',
         companion: 'The gasket behind the upper timing chain cover — the source of most "valve cover leaks" on this engine. OE <b>06H103483C</b>, Elring <b>240.290</b> (both published against the CAEB by FCP/UroTuning Elring data). Its close relative <b>06H103483D</b> (Elring 217.320) appears in the same job as the VVT adjuster magnet seal in FCP\'s timing-kit contents — retailers name the C/D positions inconsistently, so order both seals for a timing-cover reseal and match them to the old ones as they come off. While the cover is off, the cam follower and the tensioner inspection plug are right there — check both (see those entries).'
       },
       {
@@ -16045,6 +16072,465 @@
         companion: 'Spec: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6) — Audi\'s service bulletin wording is "only use brake fluid according to Audi specification 501 14." Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b> (M1 = 0.25 L, M2 = 0.5 L in the same family); Pentosin\'s DOT 4 LV is published against the same B 000750M3 OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
       },
       // Batch 137 (Audi A4 (B9) 2017-2024 2.0T standard parts — SAME picker model 'A4' as the B8 entries above, generation carried by year scope + titles per catalog convention; research batch137-research-a4b9.md: every number verified FOR THE A4 B9 BY NAME — oil 06L115562B/HU 6013 z via MANN distributor application data naming A4 (8W, B9) + Pelican's A4 B9 catalog; air 8W0133843C/C 17 013 via MANN fitment naming A4 + A4 Quattro 2017-2024 + Pelican's A4 B9 catalog (second B9 element family 8W0133843B/E -> C 17 012/1 disclosed on the entry); cabin 8W0819439 family via MANN CU 31 003 product data naming A4 B9 (8W2, 8WC) 2.0 TFSI, qualifier basic vs charcoal as the B9 pattern; plugs from NGK Catalogue 2024 A4 (2015->) rows read directly — Gen-3 PLFER7A8EG 94833 (CVKB/CYRB/DDWA 09/15-08/19) vs Gen-4 SILFER8C7ES 94712 (DMSA/DMSB 08/20->, OE 06K905601M/06Q905601A); MODEL YEAR 2020 PLUGS HELD (NGK's A4 rows split it by engine code: DLVA 40 TFSI -> 94833, DKNA 45 TFSI -> 91898; no US A4-by-name source pins it without the engine code); coolant SCOPED SPLIT at MY2019 (2017 A4 manual: G13 TL 774 J / G12++ TL 774 G only; Audi TSB 19-19-98: G12evo introduced MY19 all models, MY18+older G13 G013A81G; 2021 A4 manual coolant table: G12evo TL 774 L only) — the verified G12evo premix listings ride ONLY on the 2019-2024 entry; brake fluid VW 501 14 / DOT 4 Class 6 from the 2021 A4 owner's manual; live rows REUSE ONLY previously verified listings for the exact part numbers — MANN HU 6013 z Amazon B07P9DZS9K and the G12evo premix G12E0501GRTU Amazon B0GZ4XNX32 + eBay itm/406192844454; every other row grey nolisting; ZERO new eBay search links; S4/RS4 out of scope) built 2026-12-05, DEPLOY PENDING.
+      // Batch 156 (2012 Audi A4 B8 CAEB FULL O-RING / SEAL SWEEP — first application of De's ALL-O-RINGS STANDARD (2026-12-06): every O-ring, seal and gasket on the car gets its own entry, and every O-ring entry carries a visible SIZE side note (ID / OD / cross-section, verified-only) plus a SET-INCLUSION note (which gasket/seal sets include the ring, from the makers' published contents; rings in NO set are flagged as Redemption gasket-kit candidates). 36 new entries: cooling x6 (flange ring WHT001688 standalone at last, thermostat ring, pump union rings, pump mounting gasket, both radiator-hose coupler sizes), throttle body gasket, fuel x3 (injector seal kit, HPFP seal, tank flange seal), oil x9 (filter bracket + cooler gaskets, front + rear crank seals, cam magnet seal, vacuum pump gasket, dipstick ring, drain plug + washer, oil pan sealant), turbo/exhaust x8 (feed ring, both banjo washer sizes, return gasket x2-per-car, manifold + turbo-outlet + breather flange gaskets, turbo outlet ring), A/C x6 distinct line rings, transmission x3 external 0BK seals. OE numbers verified from ETKA mirrors (LLLParts), Elring/Febi/Victor Reinz/TecDoc maker data, FCP Euro + ECS Tuning fitment pages for this exact car, ZF specialist catalogs (AllTranz/size.name) for the 0BK seals. Sizes verified-only — conflicts DISCLOSED on the entries (thermostat ring, rear main ID, A/C 9.5 ring CS). Listings: only TWO verified specific listings surfaced in the sweep (Elring 244.600 eBay 125841696817, Elring 150.350 eBay 355152037441) plus the previously staged ECS row for WHT001688 (ES#472555) — everything else is honest grey on both stores; ECS ES#s are printed in the size notes for the Phase-2 link staging (demand-gaps.md). HELD, not published: cat-outlet gasket 8K0253115K (conflicts with 8W0253115P), charge-air pipe O-rings (no B8 OE number verified), heater-hose rings, LH diff seal + selector shaft seal (sizes verified, OE numbers not), power-steering line seals (no B8 verification), balance-shaft seal + N205 ring (single weak sources). Size notes also added to 6 existing B8 seal entries (WHT006407, N90316802, both intake gaskets, PCV seal, timing cover gasket). Research: /tmp/a4sweep/research-*.md (2026-12-06 sweep files).
+      {
+        partId: 'coolant-flange-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Coolant Flange O-Ring — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'WHT001688',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'WHT001688', price: 'See today\'s price', where: 'ECS Tuning',
+            url: 'https://www.ecstuning.com/b-genuine-volkswagen-audi-parts/coolant-flange-o-ring/wht001688/' },
+          { brand: 'Genuine VW/Audi', part: 'WHT001688', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'WHT001688', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 32 mm × cross-section 3 mm · OD 38 mm — the ETKA size callout (32X3), confirmed by ECS Tuning and FCP Euro. <b>In sets:</b> not in any known gasket set — it is supplied with the rear coolant flange (06H121132H) itself and otherwise sold on its own. <b>ECS Tuning</b> stocks the genuine ring (ES#472555).',
+        companion: 'The O-ring that seals the rear coolant flange (06H121132H) to the back of the cylinder head — the exact joint that was leaking on the A4 coolant job this catalog grew from. It is a one-time seal: every time the flange comes off, this ring is renewed. Febi\'s flange ships with its seal; a bare flange needs this ring ordered separately. Crosses: Victor Reinz 40-76097-00 / Elring 839.270 (per the flange research in this catalog).'
+      },
+      {
+        partId: 'thermostat-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Thermostat O-Ring (in Water Pump Module) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H121119E',
+        rows: [
+          { brand: 'Ajusa', part: '16086000', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Ajusa', part: '16086000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H121119E', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H121119E', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 54 mm × cross-section 3 mm · OD 60 mm — the ETKA diagram callout (54X3) for this ring. Retailer figures conflict: FCP Euro lists 48.7 × 3 (that figure matches the sibling ring 06J121119B used with other pump versions) and one Ajusa listing says 63 × 3 — the ETKA figure is the one published here. <b>In sets:</b> not in any known gasket set. <b>ECS Tuning</b> stocks it (Genuine ES#281432, Ajusa ES#2800267).',
+        companion: 'The O-ring under the thermostat cover inside the water pump module — it seals the thermostat (coolant regulator) in the pump housing. It is only disturbed when the pump module is opened up; if the cover comes off, renew the ring, and check the size note\'s pump-version split before ordering. Cross: Ajusa 16086000.'
+      },
+      {
+        partId: 'pump-union-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Water Pump Union O-Rings (Pump to Oil Cooler, ×2) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'WHT002001',
+        rows: [
+          { brand: 'Victor Reinz', part: 'WHT002001', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Victor Reinz', part: 'WHT002001', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'WHT002001', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'WHT002001', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 16 mm × cross-section 3 mm · OD 22 mm — ETKA callout (16X3), confirmed by FCP Euro. Two are used, one at each end of the union pipe. <b>In sets:</b> not in any known gasket set. <b>ECS Tuning</b> stocks the genuine ring (ES#472636).',
+        companion: 'These two small rings seal the connector union (06H121131C) between the water pump and the oil cooler — one at each end. They are renewed whenever the pump comes off; a reused ring here is a coolant leak hiding right behind the new pump. Victor Reinz sells the ring under the OE number.'
+      },
+      {
+        partId: 'pump-mounting-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Water Pump Mounting Gasket — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06J121119',
+        rows: [
+          { brand: 'Elring', part: '236.880', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '236.880', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06J121119', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06J121119', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> moulded profile gasket — no O-ring dimensions; overall about 132 × 50 mm (Ajusa 01197800 data). <b>In sets:</b> included with the water pump module itself; engine gasket-set coverage unverified. <b>ECS Tuning</b> stocks the Elring version (ES#3432514).',
+        companion: 'The moulded gasket that seals the water pump module to the engine block — this is the "includes gasket" line in pump listings. Crosses: <b>Elring 236.880</b>, Ajusa 01197800, Fel-Pro 35872, Mahle K32598; it also carries OE number 06H121119D. The pump\'s two loose O-rings (WHT006407 and WHT001688) are separate parts with their own listings in this catalog.'
+      },
+      {
+        partId: 'radiator-hose-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Radiator Hose Quick-Connect O-Ring — 38 × 4 mm — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4E0121666',
+        rows: [
+          { brand: 'Febi Bilstein', part: '4E0121666', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Febi Bilstein', part: '4E0121666', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4E0121666', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4E0121666', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 38 mm × cross-section 4 mm · OD 46 mm (38x4 — ECS Tuning / UroTuning data). <b>Which coupler:</b> two ring sizes appear in this car\'s radiator-hose data (38 × 4 here and 32 × 4 below) and the factory diagram split between couplers was not confirmed — measure your old ring or check by VIN before ordering. <b>In sets:</b> not in any engine gasket set; the ring is supplied with a new hose, and two are included in UroTuning\'s metal water-pump kit.',
+        companion: 'The O-ring inside the quick-connect couplers of the radiator hoses — four are used across the upper and lower hose connections. The couplers seal on this ring, not on a clamp, so a flattened ring weeps coolant at the radiator necks. Febi Bilstein and Meistersatz versions are sold under the OE number.'
+      },
+      {
+        partId: 'radiator-hose-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Radiator Hose Quick-Connect O-Ring — 32 × 4 mm — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'N90765301',
+        rows: [
+          { brand: 'Febi Bilstein', part: 'N90765301', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Febi Bilstein', part: 'N90765301', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'N90765301', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'N90765301', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 32 mm × cross-section 4 mm · OD 40 mm (32X4 — ECS Tuning and FCP Euro). <b>Which coupler:</b> see the 38 × 4 ring above — both sizes appear in this car\'s hose data; verify by hose position / VIN. <b>In sets:</b> not in any engine gasket set; supplied with a new hose. <b>ECS Tuning</b> stocks it (Genuine ES#470699, Rein ES#2803463).',
+        companion: 'The smaller of the two radiator-hose quick-connect O-ring sizes on this car — ECS describes it sealing the metal-to-plastic cooling line end fitting in the lower radiator hose coupler. Renew it whenever the hose comes off; the old ring takes a set and will not reseal.'
+      },
+      {
+        partId: 'throttle-body-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Throttle Body Gasket — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06F133073D',
+        rows: [
+          { brand: 'Elring', part: '729.960', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '729.960', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Febi Bilstein', part: '39736', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06F133073D', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> moulded seal ring — OD 77 mm × thickness 4.6 mm, FKM (Febi 39736 catalog data); the inner diameter is not published by a primary source, so no ID is printed. <b>In sets:</b> included in FCP Euro\'s Elring fuel-injector installation kit KIT-01157 (published contents). <b>ECS Tuning</b> stocks it (Genuine ES#281193, Elring ES#3146998).',
+        companion: 'The seal ring between the throttle body and the intake manifold (supersedes 06F133073C). A tired ring here is an unmetered-air leak — rough idle and lean codes with no split hose in sight. Crosses: <b>Elring 729.960</b>, Febi 39736, Mahle / Victor Reinz G32605.'
+      },
+      {
+        partId: 'injector-seal-kit', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Fuel Injector Seal Kit (Per Injector) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06J998907D',
+        rows: [
+          { brand: 'Elring', part: '485.410', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '485.410', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Febi Bilstein', part: '183429', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06J998907D', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> sold as a per-injector kit, not by dimension — the kit carries the upper O-ring, the white PTFE combustion seal, spacer rings and the retaining clip; no verified ID × cross-section is published for the rings, so none is printed. <b>In sets:</b> this kit IS the set — one per injector, four per engine; it is not part of the head or full gasket sets. <b>ECS Tuning</b> stocks it (Elring ES#4421543, Febi ES#5492113).',
+        companion: 'One kit per direct injector: the upper O-ring to the fuel rail plus the single-use white Teflon seal that seats the injector tip in the head. The Teflon seal is never reused — once an injector comes out, it goes back in with a fresh kit, and the seal needs the sizing tool to seat right. Crosses: <b>Elring 485.410</b>, Febi 183429, Standard SK106. Generic no-name kits are not listed — these seal dimensions are too critical to gamble on.'
+      },
+      {
+        partId: 'hpfp-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'High-Pressure Fuel Pump Mounting Seal — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '03C127311',
+        rows: [
+          { brand: 'Elring', part: '174.270', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '174.270', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Febi Bilstein', part: '172666', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '03C127311', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> flat sealing ring, ID 31 mm × OD 35 mm × 2 mm thick (Febi 172666 catalog data). <b>In sets:</b> not in any known gasket set; a new high-pressure pump is often supplied with the ring.',
+        companion: 'The flat seal ring under the high-pressure fuel pump\'s mounting flange, where the pump bolts to the head. It is disturbed every time the pump or its cam follower is serviced — renew it rather than resealing on a crushed ring. Crosses: <b>Elring 174.270</b>, Febi 172666.'
+      },
+      {
+        partId: 'fuel-pump-flange-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Fuel Pump (In-Tank) Flange Seal Ring — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4F0919133B',
+        rows: [
+          { brand: 'Topran', part: '116151', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Topran', part: '116151', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Vaico', part: 'V10-4417', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4F0919133B', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 135 mm × OD 145 mm × 4.2 mm thick, FKM (Topran 116151 / Vaico V10-4417 catalog data). <b>In sets:</b> not in any known gasket set.',
+        companion: 'The big seal ring between the in-tank fuel delivery unit flange and the fuel tank, under the rear seat access cover. If the tank top is wet with fuel, or the cabin smells of fuel after a fill-up, this ring is the first suspect. Crosses: <b>Topran 116151</b>, Vaico V10-4417.'
+      },
+      {
+        partId: 'oil-filter-housing-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Oil Filter Bracket Gasket (Bracket to Block) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06J115441A',
+        rows: [
+          { brand: 'Elring', part: '898.000', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '898.000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06J115441A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06J115441A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> flat/profile gasket — no O-ring dimensions. <b>In sets:</b> sold on its own and paired with the oil cooler gasket in two-piece aftermarket kits; inclusion in the maker head/full sets is unverified.',
+        companion: 'The figure-8 profile gasket between the oil filter bracket (accessory bracket) and the engine block — it seals both oil and coolant passages at the bracket face, so a failure can weep or mix either fluid. Cross: <b>Elring 898.000</b>; Victor Reinz sells it under the OE number. Usually renewed together with the oil cooler gasket below.'
+      },
+      {
+        partId: 'oil-cooler-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Engine Oil Cooler Gasket — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06J117070C',
+        rows: [
+          { brand: 'Elring', part: '898.010', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '898.010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mahle', part: 'B32607', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Fel-Pro', part: '72397', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> flat/profile gasket — no O-ring dimensions. <b>In sets:</b> paired with the bracket gasket in two-piece aftermarket kits; maker head/full set inclusion unverified.',
+        companion: 'The gasket between the engine oil cooler and the oil filter bracket. Oil-in-coolant or coolant-in-oil on this engine often traces to this gasket and the bracket gasket above — do both while the bracket is off. Crosses: <b>Elring 898.010</b>, Mahle B32607, Fel-Pro 72397.'
+      },
+      {
+        partId: 'crankshaft-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Crankshaft Front Seal — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H103085G',
+        rows: [
+          { brand: 'Elring', part: '248.300', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '248.300', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Fel-Pro', part: 'TCS46138', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H103085G', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> radial shaft seal, ID 45 mm × OD 60 mm × width 8 mm (45×60×8 — multi-source catalog data). <b>In sets:</b> head sets generically list a crankshaft seal, but no maker contents list was verified for this exact seal — set coverage unverified.',
+        companion: 'The front crankshaft seal at the crank pulley, behind the lower timing cover (current number 06L103085B). Oil misting around the crank pulley, and a belt that keeps getting oily, point here. Crosses: <b>Elring 248.300</b>, Victor Reinz 81-42737-00, Fel-Pro TCS46138, Mahle JV5175. These seals install dry and need the guide sleeve — a folded lip leaks from day one.'
+      },
+      {
+        partId: 'rear-main-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Rear Main Seal & Housing — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H103171F',
+        rows: [
+          { brand: 'Elring', part: '798.660', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '798.660', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H103171F', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H103171F', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> the seal is integrated in its bolt-on flange — flange OD about 164 mm is consistent across catalogs, but the seal inner diameter is published as both 80 mm and 85 mm by different maker catalogs, so no single ID is printed here. <b>In sets:</b> not in head sets (it is a bottom-end part); bottom-end set coverage unverified.',
+        companion: 'The rear main seal and its housing flange at the back of the block — the transmission comes out to reach it. ShopDAP notes the early versions of this seal were leak-prone and were updated; order the current <b>Elring 798.660</b>. Cross: Victor Reinz 81-90037-00. A failed PCV valve pressurizes the crankcase and pushes this seal out — check the PCV before blaming the seal alone.'
+      },
+      {
+        partId: 'cam-adjuster-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Camshaft Adjuster Magnet Seal — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H103483D',
+        rows: [
+          { brand: 'Victor Reinz', part: '06H103483D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Victor Reinz', part: '06H103483D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H103483D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H103483D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> not yet verified — no primary source publishes this ring\'s dimensions; match the old ring before ordering. <b>In sets:</b> set coverage unverified.',
+        companion: 'The small round seal behind the camshaft adjuster magnet on the upper timing cover — the companion seal to the timing cover gasket (06H103483C) listed in this catalog. Oil weeping around the magnet on the front of the cover is this ring or the cover gasket. Victor Reinz sells it under the OE number.'
+      },
+      {
+        partId: 'vacuum-pump-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Vacuum Pump Gasket — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06H103121F',
+        rows: [
+          { brand: 'Elring', part: '226.460', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '226.460', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H103121F', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06H103121F', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> flat/profile gasket — no O-ring dimensions. <b>In sets:</b> manufacturer head-set inclusion unverified. <b>ECS Tuning</b> stocks the Elring version (ES#3546549).',
+        companion: 'The gasket between the brake vacuum pump and the back of the cylinder head. The pump is cam-driven, so its gasket seals engine oil as well as vacuum — a leak drips down the back of the head. The current OE revision is 06H103121J (Elring 443.020; the F revision crosses to Elring 226.460); Victor Reinz 70-38941-00 fits the J revision.'
+      },
+      {
+        partId: 'dipstick-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Dipstick Tube O-Ring — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'WHT003463',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'WHT003463', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'WHT003463', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> 12 × 2 mm (ID × cross-section), OD 16 mm — from an ETKA-derived listing; single-source, so compare against the old ring. (The 9.5 × 2 mm ring some listings show is the dipstick CAP seal — a different spot.) <b>In sets:</b> not in any known gasket set.',
+        companion: 'The small O-ring that seals the bottom of the dipstick guide tube into the engine. A hardened ring here weeps oil mist around the tube base and can leave the tube sitting loose. Cheap insurance whenever the tube is out.'
+      },
+      {
+        partId: 'oil-drain-plug', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Oil Drain Plug & Crush Washer — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'N90813202',
+        rows: [
+          { brand: 'Victor Reinz', part: '40-83003-30 (Washer)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Victor Reinz', part: '40-83003-30 (Washer)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'N90813202', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'N90813202', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Washer size:</b> 14 × 20 × 1.5 mm aluminium crush washer (Victor Reinz 40-83003-30 data, for OE washer N0138157). The plug itself is M14 × 1.5, 22 mm long, 19 mm hex. <b>In sets:</b> not in any gasket set — it is a per-oil-change service item.',
+        companion: 'Drain plug (OE N90813202) and its crush washer (OE N0138157) for the steel oil pan. The washer is single-use — a re-crushed washer is the classic mystery drip after an oil change. A new washer goes on at every oil change.'
+      },
+      {
+        partId: 'oil-pan-sealant', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Oil Pan Sealant (No Gasket — Sealed with Silicone) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'D176404A2',
+        rows: [
+          { brand: 'Loctite', part: 'SI 5970', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Loctite', part: 'SI 5970', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'D176404A2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'D176404A2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> sealant — no dimensions. Note this is a DIFFERENT sealant number from the valve cover\'s D154103A1; do not swap them. <b>In sets:</b> not applicable — it is supplied in retailer oil-pan kits.',
+        companion: 'The lower oil pan on this engine has no rubber gasket — it is sealed with this formed-in-place silicone (the genuine 50 ml tube is D176501A1). Verified cross: Loctite SI 5970; Victor Reinz Reinzosil also cross-references this spec. Clean, dry surfaces and the factory bead pattern matter more than the brand.'
+      },
+      {
+        partId: 'turbo-oil-feed-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Turbocharger Oil Feed O-Ring — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'N90067202',
+        rows: [
+          { brand: 'Elring', part: '647.740', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '647.740', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'N90067202', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'N90067202', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 9.5 mm × cross-section 2.5 mm · OD 14.5 mm, FPM (Viton) — Elring 647.740 datasheet. Also cross-listed under WHT006123. <b>In sets:</b> included (×1) in FCP Euro\'s CAEB turbocharger installation kits — retailer-assembled kits with published contents; no Elring-boxed mounting kit exists for this engine. <b>ECS Tuning</b> stocks the genuine ring (ES#7130).',
+        companion: 'The small Viton O-ring on the turbocharger oil feed line banjo bolt at the turbo. It bakes hard next to the turbine housing — renew it every time the feed line is opened, or the fresh turbo starts life with an oil weep. Cross: <b>Elring 647.740</b>.'
+      },
+      {
+        partId: 'turbo-feed-washer', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Turbocharger Banjo Sealing Washer — 12 mm — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'N0138514',
+        rows: [
+          { brand: 'Elring', part: '239.402', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '239.402', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rein Automotive', part: 'N0138514', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'N0138514', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> aluminium sealing washer, ID 12 mm × OD 18 mm × 1.5 mm thick (Elring 239.402 catalog data). <b>In sets:</b> included (×2) in FCP Euro\'s CAEB turbocharger installation kits. <b>ECS Tuning</b> stocks it (Genuine ES#9886, Rein ES#2561282).',
+        companion: 'The 12 mm aluminium banjo washer for the turbocharger\'s fluid lines — ECS ties this size to the coolant return line adapter at the turbo, and the turbo kits carry two of them. Aluminium washers are single-use: they seal by crushing. Cross: <b>Elring 239.402</b>.'
+      },
+      {
+        partId: 'turbo-coolant-washer', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Turbocharger Coolant Banjo Sealing Washer — 14 mm — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'N0138149',
+        rows: [
+          { brand: 'Elring', part: '242.608', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '242.608', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Victor Reinz', part: '41-71039-00', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'N0138149', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> aluminium sealing washer, ID 14 mm × OD 18 mm × 1.5 mm thick (Elring 242.608 datasheet; genuine washers are also listed at 14.2 × 17.9 — the same nominal washer). <b>In sets:</b> included (×6) in FCP Euro\'s CAEB turbocharger installation kits, and the genuine remanufactured-turbo kit\'s published contents likewise call for six coolant crush washers. No ECS number was verified for this washer.',
+        companion: 'The 14 mm aluminium banjo washers on the turbocharger coolant feed and return pipes — six are used across the joints at the turbo and the engine side, and all six are renewed at a turbo swap. Crosses: <b>Elring 242.608</b>, Victor Reinz 41-71039-00. (This washer is sometimes mislabeled online as an oil-pressure-switch washer — on this car its documented job is the turbo coolant lines.)'
+      },
+      {
+        partId: 'turbo-oil-return-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Turbocharger Oil Return Gasket (×2 — Both Ends) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06F145757L',
+        rows: [
+          { brand: 'Elring', part: '149.102', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '149.102', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06F145757L', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06F145757L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> flat flange gasket — no O-ring dimensions. <b>Quantity: 2 per car</b> — the same gasket seals BOTH ends of the return pipe. <b>In sets:</b> included (×2) in FCP Euro\'s CAEB turbo kits; ECS\'s assembled turbo kit lists only one — order two.',
+        companion: 'The turbo oil return (drain) pipe gasket — one at the turbo outlet flange and one where the pipe meets the block. A return-side leak drips oil down the back of the engine and is often misread as a rear main leak. Cross: <b>Elring 149.102</b>; Victor Reinz sells it under the OE number.'
+      },
+      {
+        partId: 'exhaust-manifold-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Exhaust Manifold Gasket — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06F253039F',
+        rows: [
+          { brand: 'Elring', part: '150.860', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '150.860', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Victor Reinz', part: '71-37511-00', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06F253039F', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> flat multi-layer steel gasket — no O-ring dimensions. <b>In sets:</b> included (×1) in FCP Euro\'s and ECS Tuning\'s CAEB turbocharger installation kits.',
+        companion: 'The multi-layer steel gasket between the cylinder head and the integrated exhaust manifold / turbocharger. Single-use — it comes off with the turbo and never goes back on. Crosses: <b>Elring 150.860</b>, Victor Reinz 71-37511-00, Mahle MS19407.'
+      },
+      {
+        partId: 'turbo-outlet-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Turbocharger-to-Catalytic-Converter Gasket — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8K0253115L',
+        rows: [
+          { brand: 'Elring', part: '244.600', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/125841696817?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Elring', part: '244.600', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Fel-Pro', part: '61458', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8K0253115L', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> flat gasket — no O-ring dimensions. <b>In sets:</b> included (×1) in FCP Euro\'s and ECS Tuning\'s CAEB turbocharger installation kits.',
+        companion: 'The gasket between the turbocharger outlet and the catalytic converter — on this car the cat bolts straight to the turbo, so this joint opens at every turbo swap. Crosses: <b>Elring 244.600</b>, Fel-Pro 61458.'
+      },
+      {
+        partId: 'breather-flange-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Breather Tube Flange Gasket (PCV to Turbo) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06D131550D',
+        rows: [
+          { brand: 'Elring', part: '150.350', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/355152037441?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Elring', part: '150.350', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06D131550D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06D131550D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> flat two-hole flange gasket — no O-ring dimensions (one retailer lists the flange outline at about 26 × 68 × 0.3 mm; that is listing data, not a maker datasheet). <b>In sets:</b> included in FCP Euro\'s CAEB turbocharger kits and in FCP\'s CAEB breather kit KIT-06H103495AHKT.',
+        companion: 'The small flange gasket where the crankcase breather tube meets the turbocharger inlet side — a different seal from the PCV valve seal (06H103484A) listed in this catalog. It is disturbed at every turbo swap, which is why the turbo kits include it. Cross: <b>Elring 150.350</b>.'
+      },
+      {
+        partId: 'turbo-outlet-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Turbo Outlet (Muffler) Pipe O-Ring — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'WHT006482',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'WHT006482', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'WHT006482', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 74.8 mm × cross-section 1.65 mm (ECS Tuning / UroTuning data); the outer diameter is not published, so none is printed. <b>In sets:</b> not in any known branded gasket set — it appears only in an unbranded turbo gasket kit\'s contents list. <b>ECS Tuning</b> stocks the genuine ring (ES#2583437).',
+        companion: 'The large thin O-ring that seals the turbo muffler (compressor outlet pipe) to the turbocharger. A shrunken or nicked ring here is a boost leak that hisses under load and trims power with no visible damage.'
+      },
+      {
+        partId: 'ac-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'A/C O-Ring — 7.6 × 1.8 mm (Pressure Sensor) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '7H0820896',
+        rows: [
+          { brand: 'Rein Automotive', part: 'ACR0021R', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Rein Automotive', part: 'ACR0021R', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '7H0820896', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '7H0820896', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 7.6 mm × cross-section 1.8 mm · OD 11.2 mm (ETKA size table via LLLParts; FCP Euro fitment for this exact car). <b>In sets:</b> A/C seal kits are sold for this car (Four Seasons 26832 and its crosses), but no maker publishes the contents, so inclusion of this exact ring is unverified. <b>ECS Tuning</b> stocks the Rein version (ES#2627588).',
+        companion: 'The smallest A/C ring on the car — it seals the refrigerant pressure sensor port. This car uses SIX distinct A/C O-ring sizes across its line joints (all six are listed in this catalog); match the old ring by size, because the factory per-joint map was not verified. Cross: Rein ACR0021R.'
+      },
+      {
+        partId: 'ac-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'A/C O-Ring — 11 × 2.5 mm — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4E0260749A',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4E0260749A', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4E0260749A', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 11 mm × cross-section 2.5 mm · OD 16 mm (ECS Tuning product data; FCP Euro fitment for this exact car). <b>In sets:</b> A/C seal kits are sold for this car (Four Seasons 26832 and its crosses), but no maker publishes the contents, so inclusion of this exact ring is unverified. <b>ECS Tuning</b> stocks it (Genuine ES#2598143).',
+        companion: 'One of the six distinct A/C line O-ring sizes on this car — VAG catalog data describes this size at the hose-to-compressor joint. Renew A/C rings every time a joint is opened; they seal refrigerant under pressure and take a permanent set. Match the old ring by size — all six sizes are listed in this catalog.'
+      },
+      {
+        partId: 'ac-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'A/C O-Ring — 13.7 × 2.5 mm — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4E0260749B',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4E0260749B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4E0260749B', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 13.7 mm × cross-section 2.5 mm · OD 18.7 mm (ECS Tuning product data; FCP Euro fitment for this exact car; supersedes 3D0260749B). <b>In sets:</b> A/C seal kits are sold for this car (Four Seasons 26832 and its crosses), but no maker publishes the contents, so inclusion of this exact ring is unverified. <b>ECS Tuning</b> stocks it (Genuine ES#382546).',
+        companion: 'One of the six distinct A/C line O-ring sizes on this car, used at compressor / condenser line connections. Renew A/C rings every time a joint is opened and match the old ring by size — all six sizes are listed in this catalog.'
+      },
+      {
+        partId: 'ac-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'A/C O-Ring — 16.2 × 2.5 mm — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4E0260749C',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4E0260749C', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4E0260749C', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 16.2 mm × cross-section 2.5 mm · OD 21.2 mm (ECS Tuning product data; B8 fitment per FCP Euro\'s page for this exact car). <b>In sets:</b> A/C seal kits are sold for this car (Four Seasons 26832 and its crosses), but no maker publishes the contents, so inclusion of this exact ring is unverified. <b>ECS Tuning</b> stocks it (Genuine ES#382547).',
+        companion: 'One of the six distinct A/C line O-ring sizes on this car, for the larger line connections. Renew A/C rings every time a joint is opened and match the old ring by size — all six sizes are listed in this catalog.'
+      },
+      {
+        partId: 'ac-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'A/C O-Ring — 9.5 × 2.5 mm — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '3D0260749C',
+        rows: [
+          { brand: 'ACM', part: '16591061', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ACM', part: '16591061', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '3D0260749C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '3D0260749C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 9.5 mm × cross-section 2.5 mm · OD 14.5 mm (FCP Euro, for this exact car; one FCP note renders the cross-section as 2.6 mm — the headline 2.5 figure is the primary listing). <b>In sets:</b> A/C seal kits are sold for this car (Four Seasons 26832 and its crosses), but no maker publishes the contents, so inclusion of this exact ring is unverified.',
+        companion: 'One of the six distinct A/C line O-ring sizes on this car, for the smaller line connections. Crosses: ACM 16591061, Santech MT0990. Renew A/C rings every time a joint is opened and match the old ring by size — all six sizes are listed in this catalog.'
+      },
+      {
+        partId: 'ac-o-ring', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'A/C O-Ring — 23.8 × 2.4 mm — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '8E0260749C',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '8E0260749C', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '8E0260749C', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> ID 23.8 mm × cross-section 2.4 mm · OD 28.6 mm (FCP Euro product data, for this exact car). <b>In sets:</b> A/C seal kits are sold for this car (Four Seasons 26832 and its crosses), but no maker publishes the contents, so inclusion of this exact ring is unverified.',
+        companion: 'The largest A/C line O-ring on this car — the big line connection at the compressor or condenser end. Renew A/C rings every time a joint is opened and match the old ring by size — all six sizes are listed in this catalog.'
+      },
+      {
+        partId: 'transmission-axle-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Front Differential Axle Seal — Right (0BK 8-Speed) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '0B6409399B',
+        rows: [
+          { brand: 'Elring', part: '096.500', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Elring', part: '096.500', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Corteco', part: '49379439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '0B6409399B', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> radial shaft seal, ID 40 mm × OD 55 mm × width 7 mm, right-hand twist with dust lip (Elring 096.500 catalog data; the ZF specialist seal tables agree). <b>In sets:</b> included by type in 8HP55A overhaul kits (Transtec / AllTranz) — those kits publish contents by class, not per part number. <b>ECS Tuning</b> stocks the genuine seal (ES#2968485).',
+        companion: 'The RIGHT front differential axle flange seal on the 0BK (ZF 8HP55A) 8-speed automatic — the front diff lives inside the gearbox on this quattro car. Replaced with the axle flange removed, transmission in the car. Crosses: <b>Elring 096.500</b>, Corteco 49379439, ZF 0501 331 145. The left side takes a different, smaller seal (33.5 × 47 × 7 mm by the specialist tables) whose OE number is not verified yet — it is honestly not listed rather than guessed.'
+      },
+      {
+        partId: 'transmission-output-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Transmission Output Shaft Seal — Rear (0BK 8-Speed) — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '0B6409399',
+        rows: [
+          { brand: 'ZF', part: '0501 331 147', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ZF', part: '0501 331 147', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '0B6409399', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '0B6409399', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> radial shaft seal, ID 40 mm × OD 52 mm × width 7 mm (ZF seal-dimension data; the AllTranz 8HP55A table agrees). <b>In sets:</b> included by type in 8HP55A overhaul kits (contents published by class).',
+        companion: 'The rear output flange seal where the propshaft drive leaves the back of the 0BK 8-speed. ATF weeping at the rear flange, with a wet propshaft flange, is this seal. Cross: ZF 0501 331 147. Replaced with the propshaft and flange removed — no gearbox teardown.'
+      },
+      {
+        partId: 'transmission-pump-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+        title: 'Transmission Front Pump (Torque Converter) Seal — 0BK / ZF 8HP55A — 2009–2016 Audi A4 (2.0T)',
+        oemBrand: 'ZF', oemPart: '0734 300 296',
+        rows: [
+          { brand: 'Corteco', part: '19037196', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Corteco', part: '19037196', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: '0734 300 296', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: '0734 300 296', price: '—', where: 'eBay', nolisting: true }
+        ],
+        sizeNote: '<b>Size:</b> radial shaft seal, ID 53 mm × OD 71 mm × width 7 mm (ZF specialist data; the AllTranz 8HP55A table agrees). <b>In sets:</b> included by type in 8HP55A overhaul kits, and in AllTranz\'s 8HP55A Pump Leak Kit 121150K. Note: Audi does not publish its own number for this seal in the sources checked — it is sold under the ZF number.',
+        companion: 'The torque converter (front pump) seal of the 0BK / ZF 8HP55A. ATF dripping from the bellhousing with a wet converter is this seal — the gearbox comes out and the converter comes off, but the seal itself is a standard external lip seal. Cross: Corteco 19037196.'
+      },
       {
         partId: 'oil-filter', make: 'Audi', model: 'A4', y0: 2017, y1: 2024,
         title: 'Oil Filter — 2017–2024 Audi A4 (B9, 2.0T)',
@@ -21511,6 +21997,7 @@
         }
       }
       h += dontforgetHtml(e);
+      if (e.sizeNote) h += '<div class="size-note">📐 ' + e.sizeNote + '</div>';
       h += diagramHtml(e);
       h += ixBoxForEntry(e);
       h += '<p class="fit-note">Prices change daily, so we send you to today\'s price at the store instead of printing a stale one. ' +
