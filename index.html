@@ -408,10 +408,10 @@
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
-      'BMW': ['3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7'],
+      'BMW': ['2 Series', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7'],
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350'],
-      'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
+      'Acura': ['Integra', 'TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
       'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8']
     };
@@ -19283,6 +19283,111 @@
           { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Spec from the A8\'s own owner\'s manual (2020 manual read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
+      }
+,
+      // Batch 146 (BMW 2 Series 230i (G42) 2022-2024 x4 — NEW picker model '2 Series' (BMW) + Acura Integra 2023-2025 1.5L Turbo x4 — NEW picker model 'Integra' (Acura); research in batch146-research-2series.md / batch146-research-integra.md: G42 oil 11428575211 by-name via Schmiedmann's G42 fit list + Pelican's G42 catalog + MANN HU 6014/1 z / Hengst E362H D313 / WIX WL10358 OE crosses (MAHLE OX 813 suffix conflict disclosed, not headlined); G42 air 13718580428 OEM-only by-name via Pelican/BMC G42 230i fitment (crosses HELD — TecDoc-only; diesel 13718580429 + M240i 13718635102 traps); G42 cabin 64119382886 charcoal / 64119382885 plain with WIX's own WP2205 page naming '230 i (G42), B48 B20 B' + MAHLE LA1726 announcement naming BMW 230i 2022 + MANN CUK/CU 30 007; G42 plugs 12122455258 = NGK SILZKGR8E8S 96206 (95248 superseded to 96206 for this BMW number; F22 94201 trap rejected); Integra — every number confirmed FOR THE INTEGRA BY NAME, NO differences from the 11th-gen Civic 1.5T: oil 15400-PLM-A02 (genuine fitment table lists 2025 Integra 1.5L; ECOGARD X4612 fitment names 2023 Integra Base/A-Spec), air 17220-64A-A00 (K&N's own 33-5120 data crosses to this OE number and names 2023-2026 Integra Base/A-Spec 1.5T, Type S separated as 33-5139), cabin 80291-TF3-E01 family (FRAM CF11182 fitment lists Integra 2023-2025; Premium Guard PC6080 names 2023-2025 Integra 1.5L and replaces TF3-E01 + TBA-A11), plugs 12290-6A0-A01 = NGK DILKAR8P8SY 92411 (the Integra's own owner's-manual Specifications on Honda techinfo name NGK DILKAR8P8SY for the 1.5L; traps rejected: 12290-5PA-A01 is the Type S/Type R plug, NGK 95125 claim contradicts the manual); Integra live rows reuse ONLY the verified ASIN listings already carried for these exact numbers (PLM-A02 B00BFDFJA2, WIX 57356XP B00C5SZN9S, ECOGARD XC36080 B00I8IU150, FRAM CF11182 B00EAOIRI4, EPAuto CP182 B074BHR574) — the sibling entries' legacy eBay SEARCH links were NOT copied; all other rows grey nolisting, ZERO new eBay search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'BMW', model: '2 Series', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 BMW 230i (G42, 2.0L Turbo, B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '11428575211',
+        rows: [
+          { brand: 'BMW (OEM)', part: '11428575211', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11428575211', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6014/1 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E362H D313', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10358', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit (element + cap O-ring + drain-plug seal) — BMW <b>11428575211</b> for the G42 230i with the B48 2.0L (US cars are the B46 SULEV variant of the same engine family — no source separates them for this filter). Verified FOR THE 230i BY NAME: dealer-catalog-grade fit data for this OE number lists the <b>G42</b> chassis explicitly, and maker crosses are <b>MANN HU 6014/1 z</b>, <b>Hengst E362H D313</b> and <b>WIX WL10358</b> (WIX\'s European number — no US WIX number is pinned, so none is invented). <b>Disclosed conflict:</b> MAHLE\'s cross for this OE number appears as both OX 813/1D and OX 813/2D in maker material, so no MAHLE row is headlined until the suffix is pinned. <b>Trap:</b> MANN HU 6022 z / BMW 11428583898 is the B58 3.0L filter (M240i) — it does NOT fit the 230i.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: '2 Series', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 BMW 230i (G42, 2.0L Turbo, B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718580428',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718580428', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718580428', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — BMW <b>13718580428</b>. Verified FOR THE 230i BY NAME: maker/dealer fitment data for this number lists <b>G42 2-Series, 230i Coupe 2022–2024</b> explicitly. <b>Aftermarket crosses are HELD:</b> the MAHLE LX 3985/3 / WIX WA9909 / FRAM CA12932-family candidates rest on aggregator data only — no maker catalog naming the G42 was read, so this entry is OEM-only rather than guessed (the same hold this catalog applies to the G22 430i). <b>Traps:</b> 13718580429 is the DIESEL filter and 13718635102 is the B58 M240i filter — neither fits the 230i.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: '2 Series', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 BMW 230i (G42)',
+        oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LA1726', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP2205', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. Verified FOR THE 230i BY NAME in the makers\' own data: <b>WIX\'s own catalog page for WP2205 names "230 i (G42), B48 B20 B"</b> for this filter family, and <b>MAHLE\'s own new-number announcement names the BMW 230i 2022</b> for its <b>LA1726</b>. Maker crosses: <b>MANN CUK 30 007</b> (charcoal) / <b>CU 30 007</b> (particle) and Hengst E4980LC.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: '2 Series', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 BMW 230i (G42, 2.0L Turbo, B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE 230i BY NAME: NGK fitment data for the <b>2 Coupe (G42) 230i, B48</b> names this plug family — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the OLDER F22-generation plug — marketplace listings wrongly attach it to the 2022 G42; it does NOT fit this car.'
+      },
+      {
+        partId: 'oil-filter', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'Oil Filter — 2023–2025 Acura Integra (1.5L Turbo, Base / A-Spec)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: '15400-PLM-A02',
+        rows: [
+          { brand: 'Honda/Acura (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+          { brand: 'Honda/Acura (OEM)', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH7317', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ECOGARD', part: 'X4612', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Honda/Acura <b>15400-PLM-A02</b>. Verified FOR THE INTEGRA BY NAME: the genuine filter\'s own fitment table lists the <b>2025 Integra 1.5L A-Spec / Base</b>, and ECOGARD\'s maker fitment for its <b>X4612</b> names the <b>2023 Integra Base / A-Spec</b>. Oil: Acura Genuine <b>0W-20</b>, 3.7 US qt with filter per the Integra\'s own manual. Maker crosses of this OE number: <b>WIX 57356 / 57356XP</b> and <b>FRAM PH7317</b>. The Amazon rows above reuse the verified listings already carried in this catalog for this exact filter. <b>Type S note:</b> the 2.0T Type S is a different car — these entries cover the 1.5L Turbo only.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Acura', model: 'Integra', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+        title: 'Engine Air Filter — 2023–2025 Acura Integra (1.5L Turbo, Base / A-Spec)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: '17220-64A-A00',
+        rows: [
+          { brand: 'K&N', part: '33-5120', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'K&N', part: '33-5120', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Honda/Acura (OEM)', part: '17220-64A-A00', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Honda/Acura (OEM)', part: '17220-64A-A00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CA12932', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Honda/Acura <b>17220-64A-A00</b>. Verified FOR THE INTEGRA BY NAME in the maker\'s own data: <b>K&N\'s 33-5120</b> product data crosses to this exact OE number and names the <b>2023–2026 Integra Base / A-Spec 1.5T</b> — the washable K&N leads as the better-material pick. <b>Traps:</b> <b>17220-66V-A00 / K&N 33-5139 is the Type S 2.0T filter</b> (K&N\'s own data separates it), and the 10th-gen Civic filter 17220-5AA-A00 does NOT fit. FRAM\'s size cross for this OE number is <b>CA12932</b>.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Acura Integra (1.5L Turbo, Base / A-Spec)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: '80291-TF3-E01',
+        rows: [
+          { brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+          { brand: 'Honda/Acura (OEM)', part: '80291-TF3-E01', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '49101', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'EPAuto', part: 'CP182', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' }
+        ],
+        companion: 'Behind the glove box — the current Honda/Acura service number is <b>80291-TF3-E01</b> (it supersedes the factory-fitted 80292-TBA-A11). Verified FOR THE INTEGRA BY NAME: <b>FRAM\'s CF11182 fitment lists the Integra 2023–2025</b>, and Premium Guard\'s maker data for this family names the <b>2023–2025 Integra 1.5L</b> with both TF3-E01 and TBA-A11 in its replaces list. Maker crosses: <b>WIX 49101</b> and <b>ECOGARD XC36080</b> (the ECOGARD Amazon row above is the first pick, reusing the verified listing already carried in this catalog). <b>Trap:</b> 80292-SDA-407 / FRAM CF10134 is the older Honda cabin family — it does NOT fit this housing.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Acura', model: 'Integra', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+        title: 'Spark Plugs — 2023–2025 Acura Integra (1.5L Turbo, Base / A-Spec)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: '12290-6A0-A01',
+        rows: [
+          { brand: 'NGK', part: '92411 (DILKAR8P8SY)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '92411 (DILKAR8P8SY)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Honda/Acura (OEM)', part: '12290-6A0-A01', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. Verified FOR THE INTEGRA BY NAME from the car\'s own book: the Integra owner\'s-manual Specifications (Honda techinfo) name <b>NGK DILKAR8P8SY</b> for the 1.5L engine — Honda/Acura <b>12290-6A0-A01</b> is that plug in a Honda box (NGK stock <b>92411</b>), the same plug as the Civic Si\'s L15CA. <b>Traps:</b> <b>12290-5PA-A01 / NGK ILZKAR8J8SY is the Type S / Type R 2.0T plug</b> — the manual\'s second column, NOT this engine — and a secondary guide\'s NGK 95125 claim contradicts the factory manual and is rejected. Honda publishes no gap figure for this plug, so none is printed.'
       }
 
     ];
