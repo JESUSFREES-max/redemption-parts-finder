@@ -394,7 +394,7 @@
     // ================= DATA =================
     var MAKES_MODELS = {
       'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser'],
-      'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
+      'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'Civic Type R', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'F-250 Super Duty', 'F-350 Super Duty', 'F-450 Super Duty', 'F-550 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger', 'Transit'],
       'Chevrolet': ['Express', 'Silverado 1500', 'Silverado 2500HD', 'Silverado 3500HD', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer', 'Monte Carlo'],
       'GMC': ['Savana', 'Sierra 1500', 'Sierra 2500HD', 'Sierra 3500HD', 'Acadia', 'Yukon', 'Yukon XL', 'Canyon', 'Terrain'],
@@ -408,12 +408,12 @@
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
-      'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7'],
-      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA'],
-      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350'],
+      'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7', 'M240i'],
+      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG'],
+      'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350', 'NX 250', 'NX 350h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -19489,6 +19489,427 @@
           { brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>). How this is verified for the F44, stated honestly: NGK fitment data names this car\'s B48 variants for the predecessor plug 95248 (SILZKGR8C8S), and maker/dealer data ties 12122455258 to the 96206 plug and states it REPLACES 95248 — the documented supersession chain, the same BMW number the G42 coupe takes. <b>Traps:</b> NGK 94201 / BMW 12120040551 is the early-B48 plug and NGK 97506 is the old F22 228i\'s N20 plug — neither fits this car.'
+      }
+,
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'NX 250', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Lexus NX 250 (AZ20, 2.5L A25A-FKS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: 'WL10332', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH4967', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON canister filter — Toyota/Lexus <b>90915-YZZN1</b> (it supersedes 90915-YZZF2), the SAME filter as the NX 350. Verified FOR THE NX 250 BY NAME: NAPA\'s buyer\'s guide for this OE filter names the Lexus NX 250 2022–2025 in its application table, and WIX\'s fit list names the NX250 for its cross <b>WL10332</b>; maker cross <b>FRAM PH4967</b>. The Amazon and eBay rows above reuse the verified listings already carried in this catalog for this exact filter. <b>The OIL differs from the turbo car:</b> SAE <b>0W-16</b>, <b>4.8 qt with filter</b> per the NX 250 manual (the NX 350 takes 0W-20). <b>Traps:</b> the 04152-YZZA1 cartridge and the WIX 51394 do NOT fit this spin-on application.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'NX 250', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 Lexus NX 250 (AZ20, 2.5L A25A-FKS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-25020',
+        rows: [
+          { brand: 'ECOGARD', part: 'XA11539', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07FFW7B5V?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-25020', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-25020', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12377', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 5207', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Toyota/Lexus <b>17801-25020</b> (service number <b>17801-F0050</b>, the same element). The NX 250 takes the SAME gas-engine element as the NX 350 — verified FOR THE NX 250 BY NAME, not assumed: aFe\'s own fitment for this airbox\'s panel lists the <b>2022–2024 NX250 2.5L</b> alongside the NX350, FRAM\'s <b>CA12377</b> fitment names the NX250 with OE equivalent 17801-25020 / 17801-F0050, and ECOGARD\'s <b>XA11539</b> (verified for the NX 350 against this same OE number in this catalog) is the Amazon row above, reusing its verified listing. Maker cross <b>MAHLE LX 5207</b>; WIX\'s cross for this OE number is WA10859. <b>Trap:</b> 17801-F0020 is the HYBRID element (NX 350h / RAV4 Hybrid) and does NOT fit the NX 250.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'NX 250', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Lexus NX 250 (AZ20, 2.5L A25A-FKS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/397181197541?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WP10322', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element behind the glove box — Toyota/Lexus <b>87139-0E040</b>, the SAME cabin element as the NX 350. Verified FOR THE NX 250 BY NAME: Service Pro\'s cabin catalog applications name the <b>2022–2025 NX250 2.5L</b>, and its cross list for that application carries 87139-0E040, <b>WIX WP10322</b> and the <b>FRAM CF12157</b> family; FRAM\'s CF12157 fitment also lists the NX250 by name. <b>87139-58010</b> is the alternate OE number in the same cross list for this application — either number buys this same-size element; 87139-0E040 is headlined, matching this catalog\'s NX 350 / Highlander entries. The eBay and FRAM Amazon rows above reuse verified listings already carried in this catalog for these exact numbers.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'NX 250', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 Lexus NX 250 (AZ20, 2.5L A25A-FKS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: 'DENSO', part: '3524 (FC16HR-Q8)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: '3524 (FC16HR-Q8)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01289', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — DENSO <b>FC16HR-Q8</b> (stock <b>3524</b>), iridium-tipped, factory gap <b>0.8 mm</b> (0.03 in) — do not adjust the gap. Verified FOR THE NX 250 BY NAME from the car\'s own book: the NX owner\'s-manual Ignition system specification carries two columns — the NX250 column names <b>DENSO FC16HR-Q8</b> at 0.8 mm — and DENSO\'s own catalog pairs that plug to Toyota <b>90919-01289</b> for this engine family (the same pairing this catalog publishes for the RAV4 2.5L, this car\'s A25A engine in Toyota dress). <b>This plug DIFFERS from the NX 350:</b> the turbo car takes NGK DILZKAR8E7H at 0.7 mm on a 40,000-mile interval — never cross the two engines. <b>Held:</b> no NGK row — the NGK equivalent verified in this catalog rests on the RAV4 application, and no NGK source naming the NX 250 was read, so none is guessed.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'NX 250', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Lexus NX 250 (AZ20, 2.5L A25A-FKS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Pink phosphate-HOAT coolant — <b>Toyota Super Long Life Coolant (SLLC)</b>, named BY NAME in the NX 250\'s owner\'s manual, which gives this car\'s coolant capacity as <b>7.4 qt (7.0 L)</b> — a single engine loop; the NX 250 has NO intercooler loop (that is NX 350-only). The Toyota bottle <b>00272-SLLC2</b> is <b>50/50 premixed</b>, ready to pour. The Zerex is a <b>concentrate</b> — mix it 50/50 with distilled water before filling; one gallon of concentrate makes two gallons mixed. First pick is the Zerex concentrate: same Asian-vehicle chemistry, double the mixed coolant per bottle. The eBay rows above reuse the verified listings already carried in this catalog for these exact products. <b>Traps:</b> green conventional and \'universal\' coolants are the wrong chemistry for this car.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lexus', model: 'NX 250', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Lexus NX 250 (AZ20, 2.5L A25A-FKS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified BY NAME in the NX 250\'s owner\'s manual (Brakes specification): <b>FMVSS No.116 DOT 3 or SAE J1703; FMVSS No.116 DOT 4 or SAE J1704</b> — either grade meets the factory spec. Toyota\'s DOT 3 bottle is <b>00475-1BF03</b> (the Amazon row above reuses the verified listing already carried in this catalog for this exact bottle). Use only newly opened fluid — brake fluid absorbs moisture from the air — and <b>never DOT 5 silicone</b>, which meets neither spec. No separate Toyota DOT 4 bottle number is printed: none was pinned to a primary source, so the spec above governs if you buy DOT 4.'
+      },
+// Batch 148 (Lexus NX 350h (AZ20) 2022-2024 x5 — NEW picker model 'NX 350h'; research in batch148-research-nx350h.md: oil 90915-YZZN1 SHARED with the NX 350 — NAPA's buyer's guide for OEF 90915YZZN1 names 'Lexus NX 350h 2022-2026' verbatim, WIX WL10332 fitment names the NX350h; air 17801-F0020 DIFFERS from the gas car — DNA Filters' own page 'Lexus NX350h 2.5 (21-26)' states OEM 17801F0020, FRAM CA12289 + WIX WA10807 name the NX350h (the NX 350's 17801-25020/F0050 is the trap); cabin 87139-0E040 SHARED — Service Pro's cabin applications name '2022-2025 Lexus NX350h 2.5L Hybrid' with 0E040 / CF12157 / XC10621C in its cross list; plugs 90919-01289 = DENSO FC16HR-Q8 3524 from the NX 350h owner's-manual Specifications (DENSO catalog data for FC16HR-Q8 names the NX 350h AAZH20/AAZH25 and pairs it to 90919-01289; the NX 350's NGK DILZKAR8E7H is the trap); coolant 00272-SLLC2 — the NX 350h manual names 'Toyota Super Long Life Coolant' for both loops. Live rows reuse ONLY specific verified listings already carried in this catalog for these exact numbers (YZZN1 Amazon B0D6SQ1M2T + eBay itm/265911300657, F0020 Amazon B0DY8RVBT9 + eBay itm/188947459211, CA12289 Amazon B09F6YNL4K, 0E040 eBay itm/397181197541, CF12157 Amazon B07B155581, XC10621C Amazon B076PQ3DZD, FC16HR-Q8 eBay itm/237181918164, 90919-01289 eBay itm/407349204318, SLLC2 eBay itm/257181680796); all other rows grey nolisting, ZERO new search links)
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'NX 350h', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Lexus NX 350h (AZ20, 2.5L Hybrid A25A-FXS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: 'WL10332', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH4967', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON canister filter — Toyota/Lexus <b>90915-YZZN1</b> (it supersedes 90915-YZZF2), the SAME filter as the NX 350 gas car. Verified FOR THE NX 350h BY NAME: NAPA\'s buyer\'s guide for this OE filter names the Lexus NX 350h 2022–2026 in its application table, and Toyota\'s own product page documents the number. Maker crosses of this OE number: <b>WIX WL10332</b> (WIX fitment names the NX350h for it) and <b>FRAM PH4967</b> (the Amazon and eBay rows above reuse the verified listings already carried in this catalog for this exact filter). Oil: SAE <b>0W-16</b>. <b>Traps:</b> the 04152-YZZA1 cartridge and the WIX 51394 do NOT fit this spin-on application.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'NX 350h', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 Lexus NX 350h (AZ20, 2.5L Hybrid A25A-FXS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020',
+        rows: [
+          { brand: 'FRAM', part: 'CA12289', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B09F6YNL4K?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-F0020', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0DY8RVBT9?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-F0020', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/188947459211?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: 'WA10807', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Toyota/Lexus <b>17801-F0020</b>, the HYBRID element (17801-77050 is the alternate OE number in the same family). Verified FOR THE NX 350h BY NAME: DNA Filters\' own product page for the NX350h 2.5 states OEM 17801F0020, and maker fitment data names the NX350h for both crosses — <b>FRAM CA12289</b> (Amazon row first, reusing the verified listing already carried in this catalog) and <b>WIX WA10807</b>. <b>Trap — the hybrid filter DIFFERS from the gas car:</b> 17801-25020 / 17801-F0050 (NX 350 / NX 250) does NOT fit the NX 350h, and combo listings that blur the two are wrong in both directions.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'NX 350h', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Lexus NX 350h (AZ20, 2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/397181197541?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'ECOGARD', part: 'XC10621C', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B076PQ3DZD?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'WIX', part: 'WP10322', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element behind the glove box — Toyota/Lexus <b>87139-0E040</b>, the SAME cabin element as the NX 350 (the housing is shared across the AZ20 line). Verified FOR THE NX 350h BY NAME: Service Pro\'s cabin catalog applications name the 2022–2025 NX350h 2.5L Hybrid, and its cross list for that application carries 87139-0E040, <b>FRAM CF12157</b> and <b>ECOGARD XC10621C</b>. <b>87139-58010</b> is the alternate OE number in the same cross list — either number buys this same-size element. The live rows above reuse verified listings already carried in this catalog for these exact numbers.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'NX 350h', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 Lexus NX 350h (AZ20, 2.5L Hybrid A25A-FXS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: 'DENSO', part: '3524 (FC16HR-Q8)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/237181918164?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/407349204318?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'NGK', part: '96210 (DILKAR6T8)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '96210 (DILKAR6T8)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4, iridium, gap <b>0.8 mm</b> (0.03 in) — do not adjust the gap. Verified FOR THE NX 350h BY NAME from the car\'s own book: the NX 350h owner\'s-manual Specifications name <b>DENSO FC16HR-Q8</b> for this hybrid, and DENSO\'s catalog data for FC16HR-Q8 (stock <b>3524</b>) names the NX 350h (AAZH20 / AAZH25) and pairs the plug to Toyota-box <b>90919-01289</b> — so the DENSO maker row leads (the eBay rows above reuse the verified listings already carried in this catalog). NGK equivalent: <b>DILKAR6T8</b> (stock 96210). <b>Traps:</b> the NX 350 turbo\'s NGK DILZKAR8E7H (0.7 mm gap) does NOT fit this hybrid, and 90919-01297 / FC20HR-Q8 is the 2.0L gas plug.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'NX 350h', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Lexus NX 350h (AZ20, 2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: 'Pink phosphate-HOAT coolant — <b>Toyota Super Long Life Coolant</b>, bottle <b>00272-SLLC2</b> (50/50 premixed, 1 gal, ready to pour). Verified FOR THE NX 350h BY NAME: the NX 350h owner\'s manual names Toyota Super Long Life Coolant as the coolant type for BOTH loops on this hybrid — the engine loop and the separate power control unit (inverter) loop. The two systems share the coolant type but never mix with other colors, and the inverter loop must be bled with its pump running (scan tool) after service. The eBay row above reuses the verified SLLC2 listing already carried in this catalog.'
+      }
+,
+      // Batch 149 (Audi S3 (8V) 2015-2020 2.0T x8 — NEW picker model 'S3' (merger: add 'S3' to the Audi list in MAKES_MODELS); research in batch149-research-s3.md: every number verified FOR THE S3 BY NAME — MANN-FILTER's Main Application Guide line 'A3 S3 QUATTRO Petrol 2013-2021 CJXF, DJHB' names C 30 005 / HU 6013 z / CU 26 009 / CUK 26 009 / FP 26 009 for the S3 itself; oil OEM 06L115562B from the AoA 2015 A3/S3 service chart family; air 5Q0129620B with MAHLE LX 3502 compatibility naming 'S3 quattro'; cabin is the MQB 5Q0819644 qualifier pair (basic 5Q0819644A vs upgraded 5Q0819653) as on the A3/Q3; plugs SPLIT from NGK Catalogue 2024's own S3 rows — CJXC (to 04/17 production) PLFER7A8EG 94833 / 06K905601D scoped US 2015-2017, DJHA/DNUE (06/18-04/19 production) ILFER7C8EG 91898 / 06K905601L scoped US 2019 ONLY, with 2018 + 2020 HELD (no NGK S3 row covers those production windows — stated on both entries); coolant split at MY2019 mirroring Batch 136 — G13 side verified by name in the 2015 + 2018 S3 owner's manuals (2018 table: G13 TL 774 J + G12++ TL 774 G only), G12evo side on Audi TSB 19-19-98's all-models MY19 rule; brake fluid VW 501 14 from the 2018 S3 owner's manual by name. Live rows reuse ONLY verified listings already in-catalog for the exact numbers (HU 6013 z Amazon B07P9DZS9K; G12evo premix Amazon B0GZ4XNX32 + eBay itm/406192844454); all other rows grey nolisting, ZERO new eBay search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'S3', y0: 2015, y1: 2020,
+        title: 'Oil Filter — 2015–2020 Audi S3 (8V, 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10024', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 835D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element (not a spin-on) — Audi <b>06L115562B</b> for the S3\'s higher-output EA888, verified FOR THE S3 BY NAME: <b>MANN-FILTER\'s own Main Application Guide line for the "A3 S3 QUATTRO" (CJXF / DJHB engines) names its HU 6013 z</b> for this car, and the cartridge is the 8V 2.0T service filter on Audi of America\'s A3/S3 service charts (charted as 06L115562; current suffix B). Maker-verified crosses: <b>MANN HU 6013 z</b>, <b>WIX WL10024</b>, <b>MAHLE OX 835D</b>. One filter covers the whole 2015–2020 run — no split. <b>Traps:</b> the spin-on MANN W 712/95 / VW 04E115561H is the 1.4T filter and does NOT fit, and the B8 A4 spin-on 06J115403Q does NOT fit the 8V S3.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'S3', y0: 2015, y1: 2020,
+        title: 'Engine Air Filter — 2015–2020 Audi S3 (8V, 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '5Q0129620B',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '5Q0129620B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '5Q0129620B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 30 005', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3502', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA11499', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Audi <b>5Q0129620B</b> (the element family also runs as 5Q0129620D). Verified FOR THE S3 BY NAME: <b>MANN\'s Main Application Guide names C 30 005 for the "A3 S3 QUATTRO"</b>, and MAHLE\'s compatibility data for its <b>LX 3502</b> lists the S3 quattro cars against this OE number. Maker-verified crosses: <b>MANN C 30 005</b>, <b>MAHLE LX 3502</b>, <b>FRAM CA11499</b>. Yes — the S3 takes the same panel as the A3 2.0T; that was re-verified for the S3 itself, not assumed. <b>Traps:</b> 5Q0129620C with MANN C 30 004 is the TDI DIESEL variant — same airbox family, wrong element for the US gasoline car; the WIX number for this element is HELD (conflicting maker data — none published rather than guessed).'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'S3', y0: 2015, y1: 2020,
+        title: 'Cabin Air Filter — 2015–2020 Audi S3 (8V, 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '5Q0819644A',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '5Q0819644A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '5Q0819644A', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 26 009', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LA 888', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP10159', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF11643', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your S3 take?',
+          helpText: 'Audi charts TWO pollen filters for this car from the same OE family (5Q0819644): the standard dust &amp; pollen element 5Q0819644A and the upgraded 5Q0819653 element. They are the same size and slot — the upgraded one is simply the better filter. If you don\'t know which your car came with, either fits; pick the upgraded one unless you specifically want the plain filter.',
+          options: [
+            { label: 'Dust & pollen (Basic)', useEntry: true },
+            { label: 'Upgraded element (Comfort)', oemBrand: 'Genuine VW/Audi', oemPart: '5Q0819653',
+              rows: [
+                { brand: 'Genuine VW/Audi', part: '5Q0819653', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'CUK 26 009', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 26 009', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MAHLE', part: 'LAK 888', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'FRAM', part: 'CFA11643', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The upgraded version — maker-verified crosses <b>MANN CUK 26 009</b> (charcoal; FP 26 009 is MANN\'s premium anti-allergen version of the same element), <b>MAHLE LAK 888</b> and <b>FRAM CFA11643</b>, verified for the S3 in MANN\'s own application data (its S3 line names CU 26 009 / CUK 26 009 / FP 26 009, and the CUK cross names 5Q0819653 as its OE number).' }
+          ]
+        },
+        companion: 'Behind/below the glove compartment. The S3 is an MQB car — its cabin family is <b>5Q0819644</b> (MANN <b>CU 26 009</b> basic / <b>CUK 26 009</b> charcoal, both named for the S3 in MANN\'s own guide), NOT the Q5\'s MLB 4M0819439 family, which does not fit. Maker-verified basic crosses: <b>MANN CU 26 009</b>, <b>MAHLE LA 888</b>, <b>WIX WP10159</b>, <b>FRAM CF11643</b>. <b>Trap:</b> the previous-generation S3 (8P) cabin family (MANN CU 2939) does NOT fit the 8V.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'S3', y0: 2015, y1: 2017,
+        title: 'Spark Plugs — 2015–2017 Audi S3 (8V, 2.0T)',
+        oemBrand: 'NGK', oemPart: 'PLFER7A8EG (94833)',
+        rows: [
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'PLFER7A8EG (94833)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K905601D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the verified plug for the early S3 (CJXC engine) is the NGK <b>PLFER7A8EG</b> (stock <b>94833</b>): NGK\'s own catalogue S3 row assigns it to the S3 TFSI CJXC cars (production 05/2013–04/2017), and NGK US fitment data names the S3 2.0L 2015–2017 for this plug. The Audi box number is <b>06K905601B</b>, superseded by <b>06K905601D</b> (confirm by VIN). Factory gap 0.032 in (0.8 mm), preset — do not re-gap. Yes, this coincides with the A3\'s plug — it was verified for the S3 separately, and it does NOT carry through the whole run: the later cars take a different plug (see the 2019 entry). <b>Scope note:</b> 2018 S3 plugs are NOT published yet — NGK\'s catalogue has no S3 row covering that production window, so they are held rather than guessed. <b>Trap:</b> the B8-era plug PFR7S8EG / 06H905601A does NOT fit the 8V.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'S3', y0: 2019, y1: 2019,
+        title: 'Spark Plugs — 2019 Audi S3 (8V, 2.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06K905601L',
+        rows: [
+          { brand: 'NGK', part: 'ILFER7C8EG (91898)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'ILFER7C8EG (91898)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06K905601L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Audi <b>06K905601L</b> = NGK <b>ILFER7C8EG</b> (stock <b>91898</b>) for the late S3: NGK\'s own catalogue S3 row assigns the 91898 — and only the 91898 — to the S3 DJHA / DNUE cars (production 06/2018–04/2019, the window the US 2019 car was built in), and the 91898 cross names 06K905601L for this plug. Do NOT use the 2015–2017 plug (PLFER7A8EG / 94833) in this car — the late S3 takes a different plug from the early S3 and from the A3. <b>Scope notes:</b> this entry is scoped to 2019 ONLY, the year NGK\'s S3 row verifies; 2018 and 2020 S3 plugs are NOT published yet — no primary S3-by-name source pins those production windows, so they are held rather than guessed — confirm by VIN at an Audi dealer.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'S3', y0: 2015, y1: 2018,
+        title: 'Coolant / Antifreeze — G13 Concentrate — 2015–2018 Audi S3 (8V)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G013A81G',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'G013A81G (G13 Concentrate, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'These early 8V S3s left the factory on <b>G13 — specification TL 774 J</b>: the 2015 S3 owner\'s manual says the system was factory-filled with G13, and the 2018 S3 Sedan manual\'s coolant table lists only <b>G13 TL 774 J</b> and <b>G12++ TL 774 G</b> — G12evo is NOT in the S3\'s early manuals. Audi\'s own coolant bulletin (TSB 19-19-98) confirms it: model year 2018 and older use G13, and the genuine G13 service jug is this <b>1-gallon concentrate, G013A81G</b> — mix it with distilled water (the manuals\' ratio table: 40–45% additive in warm regions, 50–55% in cold regions). The two approved additives may be mixed with each other. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (2019–2020 S3s take G12evo instead — see that entry.)'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'S3', y0: 2019, y1: 2020,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2019–2020 Audi S3 (8V)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Audi changed this car\'s coolant mid-run: <b>G12evo — specification TL 774 L</b> became the factory fill from <b>model year 2019</b> across the Audi range (Audi TSB 19-19-98: "G12evo was introduced in MY19 as initial fill and service coolant"), and the S3\'s own 2018 manual confirms the pre-split side for this car (G13 / G12++ only). This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. Mix ratio from the manual for concentrate: 40–45% additive in warm regions, 50–55% in cold regions. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals. (2015–2018 S3s were factory-filled with G13 — see that entry.)'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'S3', y0: 2015, y1: 2020,
+        title: 'Brake Fluid (DOT 4 LV) — 2015–2020 Audi S3 (8V)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the S3\'s own owner\'s manual (2018 S3 Sedan manual read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
+      },
+      // Batch 149 (BMW M240i (G42) 2022-2024 x4 — NEW picker model 'M240i' (BMW); research in batch149-research-m240i.md: oil 11427826799 (= 11428583898) + MANN HU 6022 z from MANN/TecDoc compatibility naming '2 Coupe (G42) — M240 i xDrive, 374 hp, 2021–' verbatim, with the established B58 crosses MAHLE OX 1146 D / WIX WL7575 and the verified HU 6022 z Amazon ASIN B07FBVHG3Z reused from the GR Supra / 740i entries; air 13718635102 + FRAM CA12628 / MAHLE LX 3985 / Hengst E1776L from the FRAM-group (Purflux) maker sheet naming 'M240 i (G42)' against BMW 13718635102 at 273 x 232 x 61 mm — the brief's 230i-sharing lead 13718580428 REJECTED (that element is the ~42 mm B48 family; K&N 33-3136 held for lumping both OE numbers into one panel); cabin 64119382886 charcoal / 64119382885 plain SHARED with the 230i and confirmed for this car by name in MAHLE's own new-number announcement naming 'M240i xDrive 2022' for LA1726, with MANN CUK/CU 30 007 + WIX WP2205; plugs 12122455258 = NGK SILZKGR8E8S 96206, set of 6 — NGK fitment data names 'M240 i 374bhp 2022–2025, B58 B30 B' under 2 Coupe (G42, G87) for the predecessor 95248, 96206 replaces 95248 for this BMW number (same documented chain as the 230i / F44 entries); F22 Gen-1 plug 94201 rejected; all rows grey nolisting except the one reused verified ASIN, ZERO new search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'BMW', model: 'M240i', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 BMW M240i (G42, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '11427826799',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6022 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07FBVHG3Z?tag=redemptionm06-20' },
+          { brand: 'BMW (OEM)', part: '11427826799', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11427826799', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1146 D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL7575', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit — BMW <b>11427826799</b> is the current OE number for the G42 M240i B58 filter (the earlier B58 number <b>11428583898</b> is the same element). Verified FOR THE M240i BY NAME: <b>MANN-FILTER\'s HU 6022 z</b> compatibility data names "<b>2 Coupe (G42) — M240 i xDrive, 374 hp</b>" verbatim, and MANN is the OE supplier for this element — its Amazon row above is the first pick, reusing the verified listing already carried in this catalog. Maker-verified crosses: <b>MAHLE OX 1146 D</b>, <b>WIX WL7575</b>. <b>Trap:</b> the 230i\'s B48 filter 11428575211 / HU 6014/1 z does NOT fit the B58, and MANN HU 6013 z is a VW filter that surfaces in searches for this car. Use named makers only — cheap no-name B58 elements are a documented collapse risk.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: 'M240i', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 BMW M240i (G42, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718635102',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718635102', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718635102', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12628', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3985', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E1776L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element 273 x 232 x <b>61 mm</b> — BMW <b>13718635102</b>. Verified FOR THE M240i BY NAME in the maker\'s own catalog: the <b>FRAM-group (Purflux) sheet names "M240 i (G42)"</b> against this exact BMW number, with maker crosses <b>FRAM CA12628</b>, <b>MAHLE LX 3985</b> and <b>Hengst E1776L</b> (this is the same element the GR Supra 3.0L takes as Toyota 17801-WAA01). <b>Trap — the M240i does NOT share the 230i\'s air filter:</b> 13718580428 is the same footprint but only ~42 mm tall — it does NOT fit this car, and performance panels that claim one element covers both numbers ignore that height difference (the K&N 33-3136 cross is held for exactly that reason). 13718580429 is the diesel sibling — also wrong.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: 'M240i', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 BMW M240i (G42)',
+        oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LA1726', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP2205', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. This one IS shared with the 230i — and verified FOR THE M240i BY NAME in the maker\'s own data: <b>MAHLE\'s own new-number announcement names the "M240i xDrive 2022"</b> for its <b>LA1726</b> cabin filter, the same application it names the 230i for. Maker crosses: <b>MANN CUK 30 007</b> (charcoal) / <b>CU 30 007</b> (particle), <b>WIX WP2205</b> and Hengst E4980LC.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: 'M240i', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 BMW M240i (G42, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE M240i BY NAME: NGK fitment data for the <b>2 Coupe (G42) M240 i, B58 B30 B</b> names this plug family — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F22 M240i — marketplace listings wrongly attach it to the G42 via copied Gen-1 content; it does NOT fit this car.'
+      }
+,
+      // Batch 150 (Honda Civic Type R (FL5) 2023-2025 2.0L Turbo K20C1 x4 — NEW picker model 'Civic Type R' under Honda; research in batch150-research-civictyper.md: plugs 12290-5PA-A01 = NGK ILZKAR8J8SY 95660 from the FL5 owner's manual itself — the 2025 Civic Hatchback/Type R book (31T406300) names ILZKAR8J8SY in its *2 manual/Type R column and Honda techinfo's Civic Hatchback Specifications repeat 'Civic TYPE R *2 — ILZKAR8J8SY *2' (the ILZKAR8H8S / 12290-59B-003 claim from secondary/tuner sources is REJECTED — that is the 10th-gen 1.5T non-Si / FK8-era plug, warned on the entry); air 17220-66V-A00 / K&N 33-5139 is a GENUINE SHARE with the Integra Type S, verified FOR THE FL5 BY NAME in DNA maker data ('Honda Civic Type R — OEM: 17220-66V-A00, K&N OEM: 33-5139'), K&N's own Civic Type R product data and Honda dealer catalog data — the lead hypothesis that Honda's FL5 number differs from the Acura number is disproven; oil PLM-A02 from Honda dealer catalog data for the FL5 (5.71 qt manual capacity) with the catalog's verified ASIN rows reused; cabin headlined 80291-TF3-E01 FOR THE TYPE R BY NAME (Honda dealer + genuine-parts catalog data naming 'including Si and Type R' — this SETTLES for the FL5 the number Batch 147 had to hold for the Integra Type S) in the FRAM CF11182 family. Live rows reuse ONLY verified ASINs already carried for these exact numbers (PLM-A02 B00BFDFJA2, WIX 57356XP B00C5SZN9S, ECOGARD XC36080 B00I8IU150, FRAM CF11182 B00EAOIRI4, EPAuto CP182 B074BHR574); all other rows grey nolisting, ZERO new eBay search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Honda', model: 'Civic Type R', y0: 2023, y1: 2025,
+        title: 'Oil Filter — 2023–2025 Honda Civic Type R (FL5, 2.0L Turbo)',
+        oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+        rows: [
+          { brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+          { brand: 'Honda (OEM)', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Honda <b>15400-PLM-A02</b>, verified FOR THE TYPE R BY NAME in Honda dealer catalog data for the FL5; the Type R manual\'s oil capacity (5.71 US qt with filter) matches this application. Maker cross: <b>WIX 57356 / 57356XP</b> (WIX\'s OE cross for this number). The Amazon rows above reuse the verified listings already carried in this catalog for this exact filter. <b>FRAM oil cross is HELD</b> — generic charts conflict on the PH7317 family for this car, so no FRAM row is published rather than guessed. Oil: Honda Genuine <b>0W-20</b>.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Honda', model: 'Civic Type R', y0: 2023, y1: 2025,
+        title: 'Engine Air Filter — 2023–2025 Honda Civic Type R (FL5, 2.0L Turbo)',
+        oemBrand: 'Honda (OEM)', oemPart: '17220-66V-A00',
+        rows: [
+          { brand: 'K&N', part: '33-5139', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'K&N', part: '33-5139', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Honda (OEM)', part: '17220-66V-A00', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Honda (OEM)', part: '17220-66V-A00', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: 'Panel element — Honda <b>17220-66V-A00</b>. Verified FOR THE TYPE R BY NAME in the makers\' own data: <b>DNA Filters\' Civic Type R product states OEM 17220-66V-A00 / K&N 33-5139 together</b>, K&N\'s 33-5139 product data titles the application HONDA CIVIC TYPE R, and Honda dealer catalog data lists the same number for the FL5 — the washable K&N leads as the better-material pick. This is a genuine share with the Integra Type S, verified here for the Honda, not copied from the Acura. <b>Traps:</b> the 11th-gen Civic 1.5T panel (17220-64A-A00 / K&N 33-5120), the 2.0L panel (17220-5BA-A00) and the Hybrid panel (17220-6MA-J01) are DIFFERENT filters. WIX/FRAM air crosses are held (no maker-catalog verification found).'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Honda', model: 'Civic Type R', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Honda Civic Type R (FL5, 2.0L Turbo)',
+        oemBrand: 'Honda (OEM)', oemPart: '80291-TF3-E01',
+        rows: [
+          { brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
+          { brand: 'Honda (OEM)', part: '80291-TF3-E01', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: '49101', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'EPAuto', part: 'CP182', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' }
+        ],
+        companion: 'Behind the glove box — the current Honda service number is <b>80291-TF3-E01</b> (it supersedes the factory-fitted 80292-TBA-A11), verified FOR THE TYPE R BY NAME: Honda dealer and genuine-parts catalog data list this number for the Civic hatchback <b>including Si and Type R</b>, and the cabin housing is shared across the 11th-gen Civic range — it does not split by engine. Maker family: <b>FRAM CF11182</b> (FRAM fitment lists the Civic 2016–2026), with <b>WIX 49101</b> and <b>ECOGARD XC36080</b> crosses (the ECOGARD Amazon row above is the first pick, reusing the verified listing already carried in this catalog). <b>Trap:</b> 80292-SDA-407 / FRAM CF10134 is the older Honda cabin family — it does NOT fit this housing.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Honda', model: 'Civic Type R', y0: 2023, y1: 2025,
+        title: 'Spark Plugs — 2023–2025 Honda Civic Type R (FL5, 2.0L Turbo)',
+        oemBrand: 'Honda (OEM)', oemPart: '12290-5PA-A01',
+        rows: [
+          { brand: 'NGK', part: '95660 (ILZKAR8J8SY)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '95660 (ILZKAR8J8SY)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Honda (OEM)', part: '12290-5PA-A01', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. Verified FOR THE TYPE R BY NAME from the car\'s own book: the Civic Hatchback/Type R owner\'s-manual Specifications (Honda techinfo) carry the plug columns by model — the <b>Type R column names NGK ILZKAR8J8SY</b> (NGK stock <b>95660</b>); Honda <b>12290-5PA-A01</b> is that plug in a Honda box (Honda\'s own pairing for this NGK type, the same genuine share as the Integra Type S). <b>Warning — the FL5 trap:</b> secondary and tuner sources push <b>ILZKAR8H8S (NGK 95112) / Honda 12290-59B-003</b> for this car — that is the 10th-generation 1.5T / FK8-era plug (Honda\'s bulletin files 59B-003 as the non-Si plug), NOT the FL5 factory specification; do not order it for an FL5. The regular 11th-gen plugs (1.5T DILKAR8P8SY, 2.0L DILZKAR7G11Y family) are also different. Honda publishes no gap figure for this plug, so none is printed.'
+      },
+// Batch 150 — Mercedes-AMG CLA 35 (C118) 2020-2023 x4 — NEW picker model 'CLA 35 AMG' (Mercedes-Benz).
+// Merge: add 'CLA 35 AMG' to MAKES_MODELS['Mercedes-Benz'] and insert these 4 entries into the catalog array.
+// Research: batch150-research-cla35.md. All rows grey nolisting — no number here carries an
+// already-verified live listing elsewhere in the catalog; ZERO new search links.
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'CLA 35 AMG', y0: 2020, y1: 2023,
+        title: 'Oil Filter — 2020–2023 Mercedes-AMG CLA 35 (C118, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2701800109',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 711/6 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 982D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element kit (with seal) — Mercedes <b>A 270 180 01 09</b> (the earlier number A 270 180 00 09 is in the same OE list). Verified FOR THE CLA 35 AMG BY NAME: NAPA\'s MANN-FILTER fitment for the <b>HU 711/6 z</b> names the CLA35 AMG 2021–2025, AutohausAZ\'s CLA35 catalog lists both the MANN HU7116Z kit and the <b>MAHLE OX 982D</b> for the CLA35 AMG, and MANN product data (TecDoc, via Spareto) lists OE numbers A2701800009 / A2701800109 with the OX 982D cross. The AMG 35 (chassis 118.351, engine M260.920) takes the same filter as the CLA 250 — verified for the AMG by name, not assumed. <b>Traps:</b> MANN HU 7008 z is a VOLKSWAGEN diesel filter — it does NOT fit this car; 1561800009 is an AMG V8 number, not this 2.0L.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'CLA 35 AMG', y0: 2020, y1: 2023,
+        title: 'Engine Air Filter — 2020–2023 Mercedes-AMG CLA 35 (C118, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2600940300',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 034', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4783', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'F 026 400 721', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element, 277 × 188 × 47 mm — Mercedes <b>A 260 094 03 00</b> for the AMG CLA 35 (chassis 118.351, engine M260.920). Verified FOR THE CLA 35 BY NAME: AutohausAZ\'s CLA35 catalog lists OE 2600940300 for the CLA35 AMG, TecDoc fit data for this OE number lists the CLA (C118) AMG CLA 35 4-matic (118.351) among its fit vehicles, and Pipercross / Ramair / BMC fitments each name the CLA 35 AMG (C118, M260) for this same element family; maker crosses <b>MANN C 28 034</b>, <b>MAHLE (KNECHT) LX 4783</b> and <b>Bosch F 026 400 721</b> come from the TecDoc cross chain for this OE number. <b>Traps:</b> A 282 094 00 04 is the 1.3L M282 filter (CLA 180 / 200 / 250e) and does NOT fit; the CLA 45 (M139) takes a different filter; the first-generation (C117) CLA air filter does not fit this car either.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'CLA 35 AMG', y0: 2020, y1: 2023,
+        title: 'Cabin Air Filter — 2020–2023 Mercedes-AMG CLA 35 (C118, 2.0L Turbo M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2478300800',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 28 013', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E5965LC', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-charcoal element below the glove compartment — Mercedes <b>A 247 830 08 00</b> (later Mercedes numbers A 247 830 17 02 and A 247 830 72 03 are supersessions of the same filter, not different filters). Verified FOR THE CLA 35 AMG BY NAME: Hengst\'s own <b>E5965LC</b> fitment names the CLA35 AMG 2.0 L4 (C118) 2020–2023, fitment data for the <b>MANN CUK 28 013</b> names the CLA Coupe (C118) AMG CLA 35 4-matic (118.351), and AutohausAZ\'s CLA35 catalog lists OE 2478300800 for this car. The FP 28 013 is MANN\'s premium anti-allergen version of the same element. <b>Trap:</b> the first-generation (C117) CLA cabin filter family does NOT fit the C118.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'CLA 35 AMG', y0: 2020, y1: 2023,
+        title: 'Spark Plugs — 2020–2023 Mercedes-AMG CLA 35 (C118, 2.0L Turbo M260)',
+        oemBrand: 'NGK', oemPart: 'SILZKFR8F7S (97566)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE CLA 35 AMG BY NAME: NGK 97566 fitment data lists the CLA Coupe (C118) AMG CLA 35 4-matic (118.351, 306 hp), and NGK\'s own catalogue assigns this plug to the <b>M260.920</b> 35 AMG applications — so the AMG-tuned M260 takes the SAME plug as the CLA 250, verified for the AMG by name rather than carried over on a guess. <b>The Mercedes OE plug number is held:</b> the only M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the CLA 250 / GLA / GLB / GLE entries. <b>Traps:</b> NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug; the CLA 45 (M139) plug is different.'
       }
 
     ];
