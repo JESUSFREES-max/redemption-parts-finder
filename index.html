@@ -413,7 +413,7 @@
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'Q3', 'Q5', 'Q7', 'Q8']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -19173,7 +19173,118 @@
           { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Spec from the A7\'s own owner\'s manual (2021 manual read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
+      },
+      // Batch 145 (Lexus RX 350 2023-2025 NEW generation (TALA10/TALA15, 2.4L Turbo T24A-FTS) x4 as NEW entries under the existing picker model 'RX 350' — the 2016-2022 V6 entries are NOT extended + Audi A8 (D5, 4N) 2019-2024 3.0T (55 TFSI) x5 — NEW picker model 'A8' (Audi); research in batch145-research-rx350.md / batch145-research-a8.md: RX oil 90915-YZZN1 spin-on from Temecula Valley Lexus's RX guide naming the T24A-FTS RX 350 by name (0W-20, 5.6 qt / 5.3 L with filter, agreeing with the RX (V) manual data; a secondary 5.9 qt figure conflicts and is NOT used) with the verified YZZN1 live listings reused from the NX 350 entry; RX air 17801-25020 from ECOGARD's own XA11539 listing naming the 2023-2025 RX350 with OE equivalent 17801-25020, XA11539 Amazon row reused, FRAM CA12377 / MAHLE LX 5207 crosses; RX cabin CF12157 family from FRAM's own application data listing RX350 2023-2025 + Service Pro's application naming the 2023-2025 RX350 2.4L, headline 87139-0E040 with 87139-58010 alternate disclosed, verified 0E040 eBay + CF12157 Amazon rows reused; RX plugs NGK DILZKAR8E7H gap 0.7 mm from the RX 350 (V) manual specification naming the plug by name, Toyota-box number HELD (same standing hold as NX 350 / Highlander 2.4T, disclosed on the entry); A8 oil MANN HU 7049 z from TecDoc data naming Audi A8 4N2 55 TFSI + MAHLE OX 1184D cross + 06M115561H family; A8 cabin MANN CUK 31 003 / FP 31 003 from MANN's own FreciousPlus overview naming A8 (4N) (plain CU row NOT published, Audi-box suffix unpinned, disclosed); A8 plugs NGK SILKGR9A7ES 93560 from NGK Catalogue 2024's verbatim A8 (2017->) 3.0 TFSI 55 CZSE line + OE 06M905606F; A8 coolant G12evo TL 774 L + brake fluid VW 501 14 both from the A8's own owner's manuals (2021 + 2020 read directly), coolant rows reuse the verified live G12evo premix listings; HELD: A8 engine air filter entirely (logged in demand-gaps.md); rows grey nolisting except the reused verified live listings, ZERO new eBay search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'RX 350', y0: 2023, y1: 2025,
+        title: 'Oil Filter — 2023–2025 Lexus RX 350 (2.4L Turbo, T24A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: 'WL10332', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH4967', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON canister filter — Toyota/Lexus <b>90915-YZZN1</b> (it supersedes 90915-YZZF2). Verified FOR THE 2023+ RX 350 BY NAME: a Lexus dealer oil guide citing Lexus manual/catalog specs names the <b>T24A-FTS RX 350</b> for this spin-on, with oil <b>SAE 0W-20, 5.6 qt (5.3 L) with filter</b> — the same capacity the RX (V) manual data gives. (A secondary schedule guide prints 5.9 qt for this car; the manual/dealer 5.3 L figure is the better-supported one.) Maker crosses of this OE number: <b>WIX WL10332</b> and <b>FRAM PH4967</b>. The Amazon and eBay rows above reuse the verified listings already carried in this catalog for this exact filter. <b>Trap:</b> the 04152-YZZA1 CARTRIDGE is the 2016–2022 V6 filter — this car has no cartridge housing.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'RX 350', y0: 2023, y1: 2025,
+        title: 'Engine Air Filter — 2023–2025 Lexus RX 350 (2.4L Turbo, T24A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-25020',
+        rows: [
+          { brand: 'ECOGARD', part: 'XA11539', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07FFW7B5V?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-25020', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-25020', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12377', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 5207', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Toyota/Lexus <b>17801-25020</b>. Verified FOR THE RX 350 BY NAME: ECOGARD\'s own <b>XA11539</b> listing names the <b>2023–2025 RX350</b> with OE equivalent 17801-25020 (the Amazon row above reuses the verified XA11539 listing already carried in this catalog), and TecDoc cross data ties OE 17801-25020 / <b>17801-F0050</b> — the same element family\'s service number — to <b>FRAM CA12377</b> and <b>MAHLE (KNECHT) LX 5207</b>. <b>Traps:</b> 17801-F0020 is the HYBRID element and 17801-0P051 is the 2016–2022 V6 element — neither fits this car.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'RX 350', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Lexus RX 350 (2.4L Turbo, T24A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/397181197541?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WP10322', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element behind the glove box — Toyota/Lexus <b>87139-0E040</b>. Verified FOR THE RX 350 BY NAME: FRAM\'s own application data lists the <b>RX350 through 2023–2025</b> for <b>CF12157</b>, and Service Pro\'s cabin catalog names the <b>2023–2025 RX350 2.4L</b>, its cross list carrying 87139-0E040, <b>WIX WP10322</b> (carbon) and the CF12157 family. <b>87139-58010</b> is the alternate OE number in the same cross list for this application — either number buys this same-size element; 87139-0E040 is headlined, matching this catalog\'s NX 350 / Highlander entries. The eBay and FRAM Amazon rows above reuse verified listings already carried in this catalog for these exact numbers. <b>Trap:</b> CF10285 / 87139-07020 is the 2010–2015 RX size.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'RX 350', y0: 2023, y1: 2025,
+        title: 'Spark Plugs — 2023–2025 Lexus RX 350 (2.4L Turbo, T24A-FTS)',
+        oemBrand: 'NGK', oemPart: 'DILZKAR8E7H',
+        rows: [
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — NGK <b>DILZKAR8E7H</b>, iridium-tipped, factory gap <b>0.7 mm</b> (0.027 in) — do not adjust the gap, and replace on the turbo engine\'s <b>40,000-mile</b> interval. Verified FOR THE RX 350 BY NAME: the RX 350 (V, TALA10/TALA15) owner\'s-manual specification names this NGK plug and gap for this car, and Toyota\'s own FMPC chart ties DILZKAR8E7H to the T24A-FTS engine. <b>The Toyota-box plug number is held</b> (the same hold as the NX 350 / Highlander 2.4T entries in this catalog): no clean primary read pins the 90919 number for this engine, so no Toyota-box number is printed. <b>Trap:</b> DENSO FK20HBR8 / 90919-01263 is the 2016–2022 V6 plug — DENSO makes no OE plug for this engine.'
+      },
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'A8', engine: '3.0L Turbo (55 TFSI)', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Audi A8 (D5, 3.0L Turbo (55 TFSI))',
+        oemBrand: 'MANN-FILTER', oemPart: 'HU 7049 z',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1184D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M115561H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — the verified filter for the A8 55 TFSI is <b>MANN HU 7049 z</b>: MANN/TecDoc compatibility data for the HU 7049 z names the <b>Audi A8 4N2 55 TFSI Mild Hybrid quattro</b> by name. Maker cross: <b>MAHLE OX 1184D</b>; the Audi element family is <b>06M115561H</b> (confirm by VIN). <b>Trap:</b> the supercharged 3.0T element HU 7035 y / 06E115562H does NOT fit this engine — the D5 A8 was never sold with the supercharged V6.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'A8', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 Audi A8 (D5, 3.0T)',
+        oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Below the glove compartment. Verified FOR THE A8 BY NAME in the maker\'s own catalog: MANN-FILTER\'s FreciousPlus model overview lists <b>A8 (4N) 09/17-</b> against <b>CUK 31 003 / FP 31 003</b> (charcoal / premium anti-allergen versions of the same element), and TecDoc data for this element family independently lists the Audi A8 4N2. <b>Honest notes:</b> the plain CU 31 003 row is NOT published for the A8 (the maker\'s overview names only the CUK/FP versions for the 4N), and the Audi-box number for this insert could not be pinned from a primary source, so the verified maker numbers lead here — confirm by VIN.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'A8', engine: '3.0L Turbo (55 TFSI)', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 Audi A8 (D5, 3.0L Turbo (55 TFSI))',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06M905606F',
+        rows: [
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M905606F', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — Audi <b>06M905606F</b> = NGK <b>SILKGR9A7ES</b> (stock <b>93560</b>) for the 55 TFSI turbo V6, verified FOR THE A8 BY NAME in NGK\'s own catalogue: its Audi applications carry the line <b>A8 (2017→) 3.0 TFSI 55 CZSE — SILKGR9A7ES 93560</b>. Factory gap 0.7 mm, preset — do not re-gap; this plug uses a smaller M12 thread. <b>Trap:</b> the supercharged 3.0T plug PFR8S8EG (the D4 A8\'s V6 plug) does NOT fit this engine.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'A8', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2019–2024 Audi A8 (D5)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'The A8\'s own owner\'s manual names the coolant for this car: additive <b>G12evo (spec TL 774 L)</b> — the 2021 A8 manual\'s cooling-system pages were read directly for this entry. This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'A8', y0: 2019, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2019–2024 Audi A8 (D5)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the A8\'s own owner\'s manual (2020 manual read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
       }
+
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', trim: '', engine: '', label: '' };
