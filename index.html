@@ -408,12 +408,12 @@
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
-      'BMW': ['3 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7'],
+      'BMW': ['3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7'],
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A5', 'A6', 'Q3', 'Q5', 'Q7', 'Q8']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'Q3', 'Q5', 'Q7', 'Q8']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -19056,8 +19056,124 @@
           { brand: 'MANN-FILTER', part: 'FP 26 023', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Activated-charcoal element — Mercedes <b>A 167 835 04 00</b>. Verified FOR THE GLS 450 BY NAME: MANN-FILTER configurator data for the <b>CUK 26 023</b> lists the GLS (X167) [04.19–] among its models, MANN OE data ties CUK 26 023 to 1678350400 (259 × 247 × 40 mm), and the <b>MANN FP 26 023</b> is the FreciousPlus premium version of the same element with the same GLS (X167) fitment. <b>Traps:</b> the X166 cabin numbers (A2928300000, CU 25 002 family) do NOT fit the X167.'
+      },
+      // Batch 144 (BMW 4 Series 430i (G22) 2021-2024 x4 + Audi A7 (C8) 2019-2024 x6 — NEW picker models '4 Series' (BMW) and 'A7' (Audi); research in batch144-research-4series.md / batch144-research-a7.md: 430i oil 11428575211 + MANN HU 6014/1 z from Schmiedmann's chassis fit list naming G22/G23/G26 + MANN product data; 430i air 13718580428 from Pelican fitment naming G22/G23 4-Series + 430i Coupe by name (aftermarket crosses HELD); 430i cabin 64119382886 + MANN CUK/CU 30 007 from MANN FP 30 007 TecDoc data naming 4 (G22/G23/G26) with MAHLE LA1726 naming the 430i in MAHLE's own announcement; 430i plugs 12122455258 = NGK SILZKGR8E8S 96206 named for the G22 430i directly; A7 3.0T oil MANN HU 7049 z from TecDoc data naming A7 Sportback (4KA) 55 TFSI + MAHLE OX 1184D cross + 06M115561H family; A7 2.0T oil 06L115562B + HU 6013 z from MANN application data naming A7 (4K) with the verified HU 6013 z Amazon ASIN B07P9DZS9K reused; A7 cabin 4M0819439 family + MANN CUK/FP 31 003 from MANN's own FreciousPlus overview naming A7 (4K); A7 3.0T plugs NGK SILKGR9A7ES 93560 from NGK Catalogue 2024's verbatim A7 DLZA line + OE 06M905606F; A7 coolant G12evo TL 774 L + brake fluid VW 501 14 both from the A7's own 2021 owner's manual, coolant rows reuse the verified live G12evo premix listings; HELD: A7 engine air filter entirely + A7 2.0T spark plugs (logged in demand-gaps.md); rows grey nolisting except the reused verified live listings, ZERO new eBay search links) built 2026-12-06.
+      {
+        partId: 'oil-filter', make: 'BMW', model: '4 Series', y0: 2021, y1: 2024,
+        title: 'Oil Filter — 2021–2024 BMW 430i (G22, 2.0L Turbo, B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '11428575211',
+        rows: [
+          { brand: 'BMW (OEM)', part: '11428575211', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11428575211', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6014/1 z', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit (element + cap O-ring + drain-plug seal) — BMW <b>11428575211</b> for the G22 430i / 430i xDrive with the B48 2.0L. Verified FOR THE 430i BY NAME: dealer-catalog-grade fit data for this OE number lists the <b>G22, G23 and G26</b> chassis, and MANN product data crosses it to <b>HU 6014/1 z</b> with the 4 Series in its fit list. <b>Trap:</b> MANN <b>HU 6022 z</b> / BMW 11428583898 is the <b>B58 3.0L</b> filter for the M440i — it does NOT fit the 430i.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: '4 Series', y0: 2021, y1: 2024,
+        title: 'Engine Air Filter — 2021–2024 BMW 430i (G22, 2.0L Turbo, B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718580428',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718580428', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718580428', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter in the engine airbox — BMW <b>13718580428</b> for the G22 430i, verified BY NAME: OE-number fitment data names the <b>G22/G23 4-Series (2021-2024)</b> and the <b>430i Coupe / Convertible</b> specifically for this element. No aftermarket cross is printed: no WIX or MANN number for this car could be verified in a maker catalog this pass, so the crosses are held rather than guessed.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: '4 Series', y0: 2021, y1: 2024,
+        title: 'Cabin Air Filter — 2021–2024 BMW 430i (G22, 2.0L Turbo, B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. Verified FOR THE G22 BY NAME: MANN-FILTER data for this filter family names the <b>4 (G22, G23, G26)</b> against OE 64119382885 / 64119382886 with crosses <b>CUK 30 007</b> (charcoal) and <b>CU 30 007</b> (particle), about 300 × 212 × 30 mm, and MAHLE\'s own new-number announcement names the <b>430i 2021-2022</b> for its LA1726 cabin filter in the same family.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: '4 Series', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 BMW 430i (G22, 2.0L Turbo, B48)',
+        oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> is the NGK <b>SILZKGR8E8S</b> (NGK stock <b>96206</b>) for the G22 430i B48, named for the <b>G22/G23 430i</b> directly in plug fitment data for the 2019-2024 G-chassis cars. <b>Hard scope stop:</b> 2025 and later cars take a different High Power plug — do NOT use this number on a 2025+ car.'
+      },
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'A7', engine: '3.0L Turbo (55 TFSI)', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Audi A7 (3.0L Turbo (55 TFSI))',
+        oemBrand: 'MANN-FILTER', oemPart: 'HU 7049 z',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1184D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M115561H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — the verified filter for the A7 55 TFSI is <b>MANN HU 7049 z</b>: MANN/TecDoc compatibility data for the HU 7049 z names the <b>A7 Sportback (4KA) 55 TFSI Mild Hybrid quattro</b> by name. Maker cross: <b>MAHLE OX 1184D</b>; the Audi element family is <b>06M115561H</b> (confirm by VIN). <b>Trap:</b> the supercharged 3.0T element HU 7035 y / 06E115562H does NOT fit this engine — the C8 A7 was never sold with the supercharged V6.'
+      },
+      {
+        partId: 'oil-filter', make: 'Audi', model: 'A7', engine: '2.0L Turbo (45 TFSI)', y0: 2021, y1: 2024,
+        title: 'Oil Filter — 2021–2024 Audi A7 (2.0L Turbo (45 TFSI))',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06L115562B',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06L115562B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 835D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element (not a spin-on) — Audi <b>06L115562B</b> for the A7 45 TFSI, verified FOR THE A7 BY NAME: MANN\'s application data for its cross lists the <b>A7 (4K)</b> among the HU 6013 z fit vehicles. Maker-verified crosses: <b>MANN HU 6013 z</b>, <b>MAHLE OX 835D</b>. US 45 TFSI cars are 2021-2024 — the 2019-2020 US A7 was 3.0T only. <b>Trap:</b> the B8-era spin-on 06J115403Q does NOT fit.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'A7', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 Audi A7 (C8, 2.0T + 3.0T)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind/below the glove compartment. Verified FOR THE A7 BY NAME in the maker\'s own catalog: MANN-FILTER\'s FreciousPlus model overview lists <b>A7 (4K) 01/18-</b> against <b>CUK 31 003 / FP 31 003</b> (charcoal / premium anti-allergen versions of the same element), in the Audi <b>4M0819439</b> family. <b>Suffix caution:</b> which Audi suffix within 4M0819439 is the US charcoal insert could not be pinned from a primary source, so the verified maker numbers lead here — confirm by VIN. Same set for 2.0T and 3.0T cars.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Audi', model: 'A7', engine: '3.0L Turbo (55 TFSI)', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 Audi A7 (3.0L Turbo (55 TFSI))',
+        oemBrand: 'Genuine VW/Audi', oemPart: '06M905606F',
+        rows: [
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILKGR9A7ES (93560)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M905606F', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — Audi <b>06M905606F</b> = NGK <b>SILKGR9A7ES</b> (stock <b>93560</b>) for the 55 TFSI turbo V6, verified FOR THE A7 BY NAME in NGK\'s own catalogue: its Audi applications carry the line <b>A7 (2018→) 3.0 TFSI 55 DLZA — SILKGR9A7ES 93560</b>. Factory gap 0.7 mm, preset — do not re-gap; this plug uses a smaller M12 thread. <b>2.0T plugs are held:</b> no primary source pins a plug to the US A7 45 TFSI engine code by name yet — confirm by VIN. <b>Trap:</b> the supercharged 3.0T plug PFR8S8EG does NOT fit this engine.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'A7', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — G12evo Premix — 2019–2024 Audi A7 (C8)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'The A7\'s own owner\'s manual names the coolant for this car: additive <b>G12evo (spec TL 774 L)</b> — the 2021 A7 manual\'s cooling-system pages were read directly for this entry. This jug is the genuine G12evo coolant, <b>50/50 premixed</b>: pour it in straight, no water to add. ⚠️ NEVER orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine\'s seals.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'A7', y0: 2019, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2019–2024 Audi A7 (C8)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the A7\'s own owner\'s manual (2021 manual read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
       }
-
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', trim: '', engine: '', label: '' };
