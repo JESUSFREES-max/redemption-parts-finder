@@ -408,8 +408,8 @@
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
-      'BMW': ['3 Series', '5 Series', 'X1', 'X2', 'X3', 'X5', 'X7'],
-      'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE'],
+      'BMW': ['3 Series', '5 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X7'],
+      'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'CLA'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
@@ -18778,7 +18778,103 @@
           { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Set of 4 — NGK <b>DILZKAR8E7H</b>, iridium-tipped, factory gap <b>0.7 mm</b> (0.027 in) — do not adjust the gap, and replace on the turbo engine\'s <b>40,000-mile</b> interval. Verified FOR THE NX 350 BY NAME: the NX 350 owner\'s-manual specification names this NGK plug and gap for this car, and Toyota\'s own FMPC chart ties DILZKAR8E7H to the T24A-FTS engine. <b>The Toyota-box plug number is held</b> (the same hold as the Highlander 2.4T entry in this catalog): no clean primary read pins the 90919 number for this engine, so no Toyota-box number is printed.'
+      }      ,
+      // Batch 141 (BMW X4 (G02) xDrive30i 2019-2024 x4 + Mercedes-Benz CLA 250 (C118) 2020-2023 x4 — NEW picker models 'X4' (BMW) and 'CLA' (Mercedes-Benz); research in batch141-research-x4.md / batch141-research-cla.md: X4 oil 11428575211 + MANN HU 6014/1 z from Spareto's MANN (TecDoc) data listing X4 among the HU 6014/1 z fit vehicles with OE 11428575211; X4 air 13718577171 + MANN C 28 038 / MAHLE LX 4625 / WIX WA9895 from AUTODOC's C 28 038 fitment naming X4 (G02) xDrive 30 i + the TecDoc OE/cross list for that element; X4 cabin 64119382886 + MANN CUK 30 007 / CU 30 007 from genuine-BMW listing data naming the G02 X4 for 64119382886 + MANN FP/CUK 30 007 data listing X4 (G02, F98) with OE 64119382885/64119382886; X4 plugs 12122455258 = NGK SILZKGR8E8S 96206 following this catalog's G01 X3 / G20 330i B48 precedent (Batch 119 / G20 entry), with the predecessor 12120040551 / NGK 94201 family conflict DISCLOSED on the entry; CLA oil A2701800109 + MANN HU 711/6 z / MAHLE OX 982D from NAPA's MANN fitment naming CLA250 2020-2025 + Spareto/TecDoc HU 711/6 z data listing CLA with OE A2701800009/A2701800109 and the OX 982D cross; CLA air A2600940300 + MANN C 28 034 / MAHLE LX 4783 / Bosch F 026 400 721 from TecDoc cross data naming CLA (C118) CLA 250 (118.346/118.347) for OE 2600940300; CLA cabin A2478300800 + MANN CUK 28 013 / Hengst E5965LC from Hengst's own E5965LC fitment naming CLA250 (C118) 2020-2023 + AUTODOC CUK 28 013 fitment naming CLA 250 (118.346) + Febi 107833 fitment naming CLA (118) against OE 2478300800; CLA plugs NGK SILZKFR8F7S 97566 from Advance's CLA250-by-name fitment + NGK's M260.920 catalogue assignment (CLA250 engine is 260.920, chassis 118.346/118.347 per eEuroparts fitment), Mercedes OE plug A-number HELD (secondary marketplace lead only, same hold as GLA/GLB/GLE); ALL rows grey nolisting — no number in this batch carries an already-verified live listing elsewhere in the catalog; ZERO new search links) built 2026-12-05.
+      {
+        partId: 'oil-filter', make: 'BMW', model: 'X4', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 BMW X4 xDrive30i (G02, 2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW', oemPart: '11428575211',
+        rows: [
+          { brand: 'BMW', part: '11428575211', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW', part: '11428575211', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6014/1 z', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit (element + cap O-ring + drain-plug seal) — BMW <b>11428575211</b> for the G02 X4 xDrive30i with the B46/B48 2.0L. Verified FOR THE X4 BY NAME: MANN product data (TecDoc, via Spareto) for the <b>HU 6014/1 z</b> lists the X4 among its fit vehicles, with BMW OE 11428575211 in its cross list — the same cartridge published for the G01 X3 in this catalog, here verified for the X4 by name. <b>Trap:</b> MANN <b>HU 6022 z</b> / BMW 11428583898 is the <b>B58 3.0L</b> filter (X4 M40i) — it does NOT fit the 30i.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: 'X4', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 BMW X4 xDrive30i (G02, 2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW', oemPart: '13718577171',
+        rows: [
+          { brand: 'BMW', part: '13718577171', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW', part: '13718577171', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 038', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4625', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA9895', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter in the engine airbox — BMW <b>13718577171</b> for the G02 X4 30i with the B46/B48. Verified FOR THE X4 xDrive30i BY NAME: fitment data for the <b>MANN C 28 038</b> lists the X4 (G02, F98) xDrive 30 i among its vehicles, and that element\'s TecDoc reference list carries BMW OE 13718577170 / <b>13718577171</b> / 13718691835 with maker crosses <b>MAHLE LX 4625</b> and <b>WIX WA9895</b>. This is a DIFFERENT filter from the G20 330i sedan — the X4 airbox takes this larger element; do not interchange them.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: 'X4', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 BMW X4 xDrive30i (G02, 2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW', oemPart: '64119382886',
+        rows: [
+          { brand: 'BMW', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>, verified FOR THE X4 (G02) BY NAME: genuine-BMW listing data for this microfilter names the G01 X3, the <b>G02 X4</b>, the G20 3 Series and the G29 Z4, and MANN\'s <b>FP/CUK 30 007</b> product data lists the X4 (G02, F98) among its vehicles with OE numbers 64119382885 / 64119382886. <b>64119382885</b> is the plain particle version of the same filter. Maker-verified crosses (MANN-FILTER catalog): <b>MANN CUK 30 007</b> (charcoal) and <b>CU 30 007</b> (particle).'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: 'X4', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 BMW X4 xDrive30i (G02, 2.0L Turbo, B46/B48)',
+        oemBrand: 'BMW', oemPart: '12122455258',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> is the NGK <b>SILZKGR8E8S</b> (NGK stock <b>96206</b>), the current B46/B48 service plug published in this catalog for the identical-platform G01 X3 xDrive30i and the G20 330i (both 2019–2024) from maker catalog data for the B48 family and the G-chassis cars. <b>Conflict disclosed:</b> the predecessor plug family BMW 12120040551 / NGK SILZKGR8B8S (94201) is still listed for early B48 cars and for G01/G02 cars in some sources — if your X4\'s build data or the plugs that come out carry the 40551 family, match what the car has and confirm by VIN before ordering; do not mix the two families in one engine. <b>Scope stop:</b> 2025 and later cars take a different High Power plug.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'CLA', y0: 2020, y1: 2023,
+        title: 'Oil Filter — 2020–2023 Mercedes-Benz CLA 250 (C118, 2.0L M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2701800109',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2701800109', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 711/6 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 982D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element kit (with seal) — Mercedes <b>A 270 180 01 09</b> (the earlier number A 270 180 00 09 is in the same OE list). Verified FOR THE CLA 250 BY NAME: NAPA\'s MANN-FILTER fitment for the <b>HU 711/6 z</b> names the CLA250 2020–2025, and MANN product data (TecDoc, via Spareto) lists CLA among this filter\'s fit vehicles with OE numbers A2701800009 / A2701800109 and the <b>MAHLE OX 982D</b> cross. <b>Traps:</b> MANN HU 7008 z is a VOLKSWAGEN diesel filter — it does NOT fit this car; 1561800009 is an AMG V8 number, not this 2.0L.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'CLA', y0: 2020, y1: 2023,
+        title: 'Engine Air Filter — 2020–2023 Mercedes-Benz CLA 250 (C118, 2.0L M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2600940300',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2600940300', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 034', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4783', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'F 026 400 721', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element, 277 × 188 × 47 mm — Mercedes <b>A 260 094 03 00</b> for the CLA 250 (chassis 118.346 / 118.347, engine M260.920). Verified FOR THE CLA 250 (C118) BY NAME: TecDoc cross-reference data for OE 260 094 03 00 lists the CLA (C118) CLA 250 and CLA 250 4-matic among its fit vehicles, with maker crosses <b>MANN C 28 034</b>, <b>MAHLE (KNECHT) LX 4783</b> and <b>Bosch F 026 400 721</b>. <b>Trap:</b> A 282 094 00 04 is the 1.3L M282 filter (CLA 180 / 200 / 250e) and does NOT fit the 2.0L CLA 250; the first-generation (C117) CLA air filter does not fit this car either.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'CLA', y0: 2020, y1: 2023,
+        title: 'Cabin Air Filter — 2020–2023 Mercedes-Benz CLA 250 (C118, 2.0L M260)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2478300800',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2478300800', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 28 013', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E5965LC', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-charcoal element below the glove compartment — Mercedes <b>A 247 830 08 00</b> (later Mercedes numbers A 247 830 17 02 and A 247 830 72 03 are supersessions of the same filter, not different filters). Verified FOR THE CLA 250 (C118) BY NAME: Hengst\'s own <b>E5965LC</b> fitment names the CLA250 2.0 L4 (C118) 2020–2023, fitment data for the <b>MANN CUK 28 013</b> names the CLA Coupe (C118) CLA 250 (118.346), and Febi Bilstein\'s 107833 fitment names the CLA (118) against OE 247 830 08 00. The FP 28 013 is MANN\'s premium anti-allergen version of the same element. <b>Trap:</b> the first-generation (C117) CLA cabin filter family does NOT fit the C118.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'CLA', y0: 2020, y1: 2023,
+        title: 'Spark Plugs — 2020–2023 Mercedes-Benz CLA 250 (C118, 2.0L M260)',
+        oemBrand: 'NGK', oemPart: 'SILZKFR8F7S (97566)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE CLA 250 BY NAME: CLA250 fitment data lists this NGK Laser Iridium plug for the CLA250, the CLA 250\'s engine is the <b>M260.920</b> (fitment data names the CLA250 with engine 260.920, chassis 118.346 / 118.347), and NGK\'s own catalogue assigns this plug to the M260.920 applications. <b>The Mercedes OE plug number is held:</b> the only CLA/M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the GLA / GLB / GLE entries. <b>Traps:</b> NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug.'
       }
+
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', trim: '', engine: '', label: '' };
