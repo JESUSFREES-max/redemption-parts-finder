@@ -408,8 +408,8 @@
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI'],
-      'BMW': ['3 Series', '5 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7'],
-      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'CLA'],
+      'BMW': ['3 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7'],
+      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 450h', 'IS', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350'],
       'Acura': ['TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
@@ -18970,6 +18970,92 @@
           { brand: 'NGK', part: 'SILZKFR8F7S (97566)', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE A 220 BY NAME: NGK fitment data lists this Laser Iridium plug for the A-Class (W177) A 220 (177.044) with engine <b>M260.920</b>, and US fitment data names the A220 2019–2022 for the 97566. <b>The Mercedes OE plug number is held:</b> the only A220/M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the CLA / GLA / GLB / GLE entries. <b>Traps:</b> NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug.'
+      }
+,
+      // Batch 143 (BMW 7 Series 740i (G11/G12) 2020-2022 x4 + Mercedes-Benz GLS 450 (X167) 2020-2023 x3 — NEW picker models '7 Series' (BMW) and 'GLS' (Mercedes-Benz); research in batch143-research-7series.md / batch143-research-gls.md: 7 Series oil 11427826799 + MANN HU 6022 z (one verified live Amazon row B07FBVHG3Z reused from the GR Supra entry) / MAHLE OX 1146 D / WIX WL7575 from TecDoc data naming G11 740i B58B30C 2019-2022; 7 Series air 13718577170 + MANN C 28 037 / WIX WA9916 — the TALLER sedan element, TecDoc C 28 037 list names the LCI 740i verbatim, C 28 038 G11 list stops at 2019 pre-LCI, MAHLE cross HELD on conflicting LX 4635/LX 4636 lists, 13718577171 X5/X6 trap disclosed; 7 Series cabin 64115A1BDB6 + MANN CUK 23 014-2 from MANN FreciousPlus overview naming 7 (G11/G12) + febi 49649 naming 7 (G11/G12); 7 Series plugs NGK SILZKGR8C8S 95248 from NGK Catalogue 2024 naming 7 Series 740/745 B58B30C/B58B30M1 from 01/19, gap 0.8 mm, BMW OE plug number HELD by name (12122455258 lead names G05/G06/G07/G20/G30 but not G11/G12); GLS oil A2561840000 + MANN HU 6028 z / MAHLE OX 1301D from AutohausAZ GLS450-by-name catalog + TecDoc cross chain naming GLS; GLS air A2640940100 + MANN C 36 016 / MAHLE LX 4872 / WIX WA11088 from Pipercross PP2078 fitment naming GLS (X167) 450 M256.930 + the OE cross chain (one WA9926 conflict in a TecDoc description disclosed in research, WA11088 kept on Tectonic interchange + Batch 140); GLS cabin A1678350400 + MANN CUK 26 023 / FP 26 023 from MANN configurator data naming GLS (X167); GLS spark plugs HELD ENTIRELY — no primary source names GLS 450 / M256.930 for any NGK plug (SILZKFR8F7S covers only V8 X167 variants in NGK's own list), Mercedes OE plug A-number also held; all other rows grey nolisting, ZERO new search links) built 2026-12-05.
+      {
+        partId: 'oil-filter', make: 'BMW', model: '7 Series', y0: 2020, y1: 2022,
+        title: 'Oil Filter — 2020–2022 BMW 740i (G11/G12, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '11427826799',
+        rows: [
+          { brand: 'BMW (OEM)', part: '11427826799', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11427826799', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6022 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07FBVHG3Z?tag=redemptionm06-20' },
+          { brand: 'MAHLE', part: 'OX 1146 D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL7575', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit — BMW <b>11427826799</b> is the current OE number for the LCI G11/G12 740i B58TU filter (the earlier B58 number <b>11428583898</b> is the same element). Verified FOR THE 740i BY NAME: TecDoc data lists the G11 \'740i, Li 3.0 (B58B30C), 340 hp, 2019–2022\' in this filter family, with the maker crosses on the same chain. Maker-verified crosses: <b>MANN HU 6022 z</b>, <b>MAHLE OX 1146 D</b>, <b>WIX WL7575</b>. <b>Traps:</b> the B48 2.0L filter (11428575211 / HU 6014/1 z) does NOT fit the B58, and the 750i V8 filter is a different part again.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: '7 Series', y0: 2020, y1: 2022,
+        title: 'Engine Air Filter — 2020–2022 BMW 740i (G11/G12, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718577170',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718577170', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718577170', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 037', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA9916', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter in the engine airbox — BMW <b>13718577170</b> (the same OE set also carries <b>13718691835</b>), the TALLER 67 mm element, verified for the LCI 740i by name in TecDoc data (the MANN C 28 037 application lists the G11 \'740i, Li 3.0 (B58B30C), 340 hp, 2019–2022\'; the FILTRON AP 028/9 data names the 7 (G11, G12) for this OE set). Maker-verified crosses: <b>MANN C 28 037</b>, <b>WIX WA9916</b>. <b>Conflict disclosed:</b> some listings lump this car with the SHORTER 13718577171 / C 28 038 element the X5/X6 take — that family\'s G11 application stops at the 2019 pre-LCI car, so check the number stamped on the old element or by VIN before ordering. <b>Traps:</b> 13718581691 is the X3/X4 M40i element and 13718699811 is the 750i V8 element — neither fits. The MAHLE cross is held (conflicting cross lists).'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: '7 Series', y0: 2020, y1: 2022,
+        title: 'Cabin Air Filter — 2020–2022 BMW 740i (G11/G12, 3.0L Turbo, B58)',
+        oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges in the passenger footwell, verified for the 7 Series by name in maker data (MANN\'s own model overview lists \'7 (G11/G12) 06/15–\' for the cross; febi 49649 lists the 7 (G11) and 7 (G12) for this OE number). Maker-verified cross: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set). <b>Traps:</b> the previous F01/F02 7 Series set (MANN CUK 2533-2 family) and the E65 set do NOT fit the G11/G12.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: '7 Series', y0: 2020, y1: 2022,
+        title: 'Spark Plugs — 2020–2022 BMW 740i (G11/G12, 3.0L Turbo, B58)',
+        oemBrand: 'NGK', oemPart: 'SILZKGR8C8S (95248)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8C8S (95248)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8C8S (95248)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 6 — NGK <b>SILZKGR8C8S</b> (stock <b>95248</b>), factory gap <b>0.8 mm</b>, preset — do not re-gap. Verified FOR THIS CAR BY NAME: NGK\'s own catalogue lists the 7 Series G11/G12 \'740, 745\' with engines B58B30C / B58B30M1 from 01/19 for this plug. <b>The BMW OE plug number is held by name:</b> the current B58TU BMW plug 12122455258 (= NGK SILZKGR8E8S 96206, which supersedes the 95248) is verified for the B58TU family, but no primary source found names the G11/G12 740i for that BMW number, so no BMW-box number is headlined — check by VIN. <b>Traps:</b> the Gen-1 B58 plug 12120040551 / NGK 94201 is the 2016–2019 pre-LCI 740i plug and does NOT fit the TU car, and the G70 740i plug 12125A523E0 is a different plug again.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLS', y0: 2020, y1: 2023,
+        title: 'Oil Filter — 2020–2023 Mercedes-Benz GLS 450 (X167, 3.0L M256)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2561840000',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2561840000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2561840000', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6028 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1301D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element (with seal) — Mercedes <b>A 256 184 00 00</b>. Verified FOR THE GLS 450 BY NAME: AutohausAZ\'s GLS450 oil-filter catalog lists 2561840000 (Hengst and Febi kits) for the 2020–2023 GLS450, an MBWorld X167 GLS 450 oil-change how-to lists filter A 256-184-00-00 bought from a dealership, and TecDoc data (Blue Print ADBP210072) ties OE 256 184 00 00 to the <b>MAHLE (KNECHT) OX 1301D</b> cross and the <b>MANN HU 6028 z</b> cross chain, with GLS among its fit vehicles. <b>Traps:</b> A2761800009 / MANN HU 7025 z / HU 7008 z are the M276 V6 filters for the PREVIOUS X166 GLS 450 (2017–2019) and do NOT fit this car; the 2024+ facelift GLS 450 takes a different element (2541840600).'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'GLS', y0: 2020, y1: 2023,
+        title: 'Engine Air Filter — 2020–2023 Mercedes-Benz GLS 450 (X167, 3.0L M256)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A2640940100',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A2640940100', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A2640940100', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 36 016', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4872', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA11088', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Mercedes <b>A 264 094 01 00</b>. Verified FOR THE GLS 450 BY NAME: Pipercross PP2078 fitment data lists the GLS (X167) 450 EQ Boost 4-matic (167.959) with engine <b>M 256.930</b> and ties that element to OE 2640940100 / A2640940100, and K&N 33-3068 fitment names the GLS450 2021–2022 for this same panel family; the TecDoc cross chain for OE A2640940100 carries <b>MANN C 36 016</b>, <b>MAHLE (KNECHT) LX 4872</b> and <b>WIX WA11088</b>. <b>Traps:</b> the X166 GLS/GL filters (A2760940504 family) do not fit the X167, and A1770940100 is the V8 (GLS 580 / AMG 63) number, not the GLS 450.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'GLS', y0: 2020, y1: 2023,
+        title: 'Cabin Air Filter — 2020–2023 Mercedes-Benz GLS 450 (X167, 3.0L M256)',
+        oemBrand: 'Mercedes-Benz', oemPart: 'A1678350400',
+        rows: [
+          { brand: 'Mercedes-Benz', part: 'A1678350400', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz', part: 'A1678350400', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 26 023', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 26 023', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-charcoal element — Mercedes <b>A 167 835 04 00</b>. Verified FOR THE GLS 450 BY NAME: MANN-FILTER configurator data for the <b>CUK 26 023</b> lists the GLS (X167) [04.19–] among its models, MANN OE data ties CUK 26 023 to 1678350400 (259 × 247 × 40 mm), and the <b>MANN FP 26 023</b> is the FreciousPlus premium version of the same element with the same GLS (X167) fitment. <b>Traps:</b> the X166 cabin numbers (A2928300000, CU 25 002 family) do NOT fit the X167.'
       }
 
     ];
