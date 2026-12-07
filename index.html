@@ -414,9 +414,9 @@
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI', 'Golf R'],
-      'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X3 M40i', 'X4', 'X4 M40i', 'X5', 'X6', 'X7', 'Z4 M40i', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe'],
-      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'GLC 63 AMG', 'GLE 63 AMG', 'GLS 63 AMG', 'C 43 AMG'],
-      'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'TX 350', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h'],
+      'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X3 M40i', 'X4', 'X4 M40i', 'X5', 'X6', 'X7', 'Z4 M40i', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe', 'X7 M60i'],
+      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'GLC 63 AMG', 'GLE 63 AMG', 'GLS 63 AMG', 'C 43 AMG', 'GLE 53 AMG'],
+      'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'TX 350', 'TX 500h', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
       'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5', 'SQ7', 'SQ8', 'RS Q8']
@@ -22588,7 +22588,254 @@
           { brand: 'WIX', part: '42750', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: '<b>Two elements required</b> — the V35A has twin airboxes (RH + LH), and each takes one of this element. OE <b>17801-31141</b> is the ONLY element line in the GX 550\'s own factory catalog (Toyota EPC, US catalogue 782420, chassis VJA252, PNC 17801: \'V35AFTS 3500CC 24-VALVE DOHC\', 2024-02 →, Current) — that settles the number the Batch 164 pass had flagged for VIN-confirm. Replace every <b>30,000 mi</b> per the Lexus GX schedule. Maker crosses from OE-number interchange data for the 17801-31140/31141 element family: WIX <b>42750</b>, Hengst E1641L, MAHLE LX 2871, Febi Bilstein 184322 (element size 230 × 218 × 42 mm). <b>Traps:</b> the GX 460\'s <b>17801-38050</b> does NOT fit this truck, and do not assume the Land Cruiser 250 (hybrid 4-cyl) element is the same — this number stands on the GX 550\'s own catalog line. All rows grey: no verified specific Amazon or eBay listing with an exact brand+MPN match was found this pass.'
-      }
+      },
+      // Batch 172 (Toyota Sequoia 2023-2025 i-FORCE MAX (V35A-FTS hybrid ONLY) x6 + Mercedes-AMG GLE 53 (V167, M256) 2020-2024 x5, NEW picker model 'GLE 53 AMG'; research batch172-research-sequoia.md / batch172-research-gle53.md: every number verified BY NAME; GLE 53 spark plugs HELD ENTIRELY (no maker source names the M256); live rows reuse ONLY verified listings already in this catalog) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Oil Filter — 2023–2025 Toyota Sequoia (3.4L V6 Twin-Turbo Hybrid, V35A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN3',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON filter — Toyota <b>90915-YZZN3</b>, verified FOR THE SEQUOIA BY NAME in Toyota\'s Fast Moving Parts Catalog (Oil Filters chart: Sequoia V35A 2023–); the factory-fill number <b>90915-10010</b> is the same application. Oil: <b>SAE 0W-20 ILSAC GF-6A, 7.7 US qt with filter</b> (Sequoia owner\'s manual). Maker crosses are HELD — WIX/FRAM routes conflict on this number, so no cross is printed rather than guessed. <b>Traps:</b> 90915-YZZN1 is the smaller 2.4T/2.5L filter and does NOT fit; the old V8 Sequoia\'s cartridge 04152-YZZA4 does NOT fit this truck.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Engine Air Filter — 2023–2025 Toyota Sequoia (3.4L V6 Twin-Turbo Hybrid, V35A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F4010',
+        rows: [
+          { brand: 'WIX', part: 'WA11653', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-F4010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-F4010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Toyota <b>17801-F4010</b> (service MVP number 17801-YZZ17), verified FOR THE SEQUOIA BY NAME in Toyota\'s FMPC Air Filters chart (Sequoia 2023–). Maker cross: <b>WIX WA11653</b> (WIX lists OE 17801-F4010 for this element). No FRAM number was verified for this OE number, so none is printed. <b>Trap:</b> the old V8 Sequoia\'s 17801-0P100 element does NOT fit.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Toyota Sequoia',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0C010',
+        rows: [
+          { brand: 'FRAM', part: 'CF12964', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP10652', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-0C010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin element — Toyota <b>87139-0C010</b>, verified FOR THE SEQUOIA BY NAME in Toyota\'s FMPC Cabin chart (Sequoia 2023–) — this settles the number that was held in the Tacoma/4Runner research. Maker crosses: <b>FRAM CF12964</b> and <b>WIX WP10652</b>. <b>Trap:</b> 87139-50110 and the old Sequoia\'s CF10285-family element do NOT fit.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Spark Plugs — 2023–2025 Toyota Sequoia (3.4L V6 Twin-Turbo Hybrid, V35A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01295',
+        rows: [
+          { brand: 'DENSO', part: 'EC22HPR-D7', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01295', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of <b>6</b> — Toyota <b>90919-01295 = DENSO EC22HPR-D7</b>, verified FOR THE SEQUOIA BY NAME in Toyota\'s FMPC Spark Plugs chart and the Sequoia manual; DENSO\'s own catalog confirms EC22HPR-D7 for the V35A-FTS. Factory gap <b>0.027 in (0.7 mm)</b> preset — do not re-gap. No NGK plug exists for this engine in NGK\'s data, so no NGK row is printed. <b>Trap:</b> the old V8\'s SK20HR11 plugs (0.043 in gap) do NOT fit.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Toyota Sequoia (3.4L V6 Twin-Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Pink phosphate-HOAT coolant — Toyota Super Long Life Coolant <b>00272-SLLC2</b> (50/50 premixed). This hybrid truck has <b>THREE</b> coolant circuits (Sequoia manual): engine <b>15.3 qt</b>, intercooler <b>4.6 qt</b>, power control unit <b>2.2 qt</b>. The Zerex is a <b>concentrate</b> — mix 50/50 with distilled water; first pick on value, same Asian-vehicle red formula family. Do not use green or generic coolant in any of the three circuits.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Brake Fluid — 2023–2025 Toyota Sequoia',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec per the Sequoia manual: <b>FMVSS No.116 DOT 3 / SAE J1703 OR DOT 4 / SAE J1704</b> — either grade is approved on this generation (the old V8 Sequoia was DOT 3 only). The genuine bottle is <b>Toyota 00475-1BF03</b> (DOT 3). Toyota publishes no system capacity — fill to the reservoir MAX line. DOT 5 silicone must never go in.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLE 53 AMG', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Mercedes-AMG GLE 53 (V167, 3.0L Inline-6 Turbo, M256)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2561840000',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6028 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6028 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1301D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E159H D311', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2561840000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — Mercedes <b>A2561840000</b>, verified FOR THE GLE 53 BY NAME (dealer-network catalog data names the GLE 53 for this number). Maker crosses: <b>MANN HU 6028 z</b>, <b>MAHLE OX 1301D</b>, <b>Hengst E159H D311</b>. Oil: MB 229.51/229.52 family, <b>9.0 US qt (8.5 L)</b> with filter. <b>BOTH DESIGNS — check before ordering:</b> 2024 facelift cars may take <b>A2541840600</b> instead (listed for 2024 only in the same catalog data, maker cross held) — confirm by VIN which element your 2024 takes. <b>Traps:</b> the GLE 350\'s A2701800109 (M264) and the GLE 63\'s A2781800009 (M177) do NOT fit the M256.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'GLE 53 AMG', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Mercedes-AMG GLE 53 (V167, 3.0L Inline-6 Turbo, M256)',
+        oemBrand: 'Pipercross', oemPart: 'PP2031',
+        rows: [
+          { brand: 'K&N', part: '33-3068', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Pipercross', part: 'PP2031', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Large panel element (about 410 × 200 mm) — the washable <b>K&N 33-3068</b> leads as the better-material house pick (listed BY NAME for the GLE 53), with <b>Pipercross PP2031</b> below it (Pipercross fitment names the <b>AMG GLE 53 EQ Boost (167.161)/(167.361)</b> verbatim). The Mercedes A-number for this element could NOT be verified from a primary source this pass, so no OE number is printed rather than borrowed. <b>Traps:</b> the GLS 450\'s A2640940100 is a different airbox and the GLE 350\'s smaller panel does NOT fit.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'GLE 53 AMG', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Mercedes-AMG GLE 53 (V167)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A1678350400',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 26 023', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07VG3FDPH?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'CUK 26 023', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 26 023', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A1678350400', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-charcoal cabin filter — Mercedes <b>A1678350400 = MANN CUK 26 023</b>, verified FOR THE GLE 53 BY NAME: MANN configurator data names the <b>167.161/167.361</b> chassis verbatim. <b>FP 26 023</b> is the premium FreciousPlus version. <b>Companion, kit-verified only:</b> V167 cars also carry an under-hood dust prefilter, <b>A1678350200 / MANN CU 19 014</b> — disclosed here rather than rowed, replace alongside when fitted. The Amazon row reuses the verified CUK 26 023 listing already carried in this catalog.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Mercedes-Benz', model: 'GLE 53 AMG', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Mercedes-AMG GLE 53 (V167, M256)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'Q1030005',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'Q1030005 (Premixed, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'Q1030005 (Premixed, 1 gal)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zerex (Valvoline)', part: 'G40', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>MB 325.6 concentrate / MB 326.6 premix</b> (Si-OAT, pink, G40 chemistry) — Mercedes sheet 320.1 approves ONLY the .6 fluids for the M256 family, and a GLE 53-named service source confirms it. The genuine US premix gallon is <b>Q1030005</b>; the maker-approved cross is <b>Zerex G40</b>. Capacity: the newest AMG supplement prints <b>17.0 L (18.0 US qt)</b>; earlier supplements print higher figures (19.4 L) — the conflict is disclosed, fill to the mark after a full drain-and-refill check. <b>Trap:</b> blue 325.0/326.0 coolant must NOT be used.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'GLE 53 AMG', y0: 2020, y1: 2024,
+        title: 'Brake Fluid (DOT 4 Plus) — 2020–2024 Mercedes-AMG GLE 53 (V167)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A0009890807',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A0009890807', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A0009890807', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>MB 331.0 — DOT 4 Plus</b> (low-viscosity DOT 4, ISO 4925 Class 6). The genuine bottle is <b>A0009890807</b>. Replace every <b>2 years</b>. Plain non-LV DOT 4 does NOT meet 331.0. <b>Note:</b> spark plugs for this car are not listed yet — no maker or dealer source retrieved names a plug for the M256 in the GLE 53, and the sister cars\' NGK 97566 was NOT borrowed; the plug entry stays an honest gap until a primary source names it.'
+      },
+      // Batch 173 (BMW X7 M60i (G07 LCI, S68) 2023-2024 x6, NEW picker model 'X7 M60i' — built as its own model because the live X7 entries carry no engine scope, X3 M40i precedent + Lexus TX 500h 2024-2025 x5, NEW picker model 'TX 500h'; research batch173-research-x7m60i.md / batch173-research-tx500h.md: every number verified BY NAME or disclosed at chassis/engine level; TX 500h engine air HELD ENTIRELY; live rows reuse ONLY verified listings already in this catalog) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'BMW', model: 'X7 M60i', y0: 2023, y1: 2024,
+        title: 'Oil Filter — 2023–2024 BMW X7 M60i (G07 LCI, 4.4L V8 Twin-Turbo, S68)',
+        oemBrand: 'BMW (OEM)', oemPart: '11425A33C43',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 8007 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 353/7D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11425A33C43', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — BMW <b>11425A33C43</b>, verified FOR THE X7 M60i BY NAME in ETK-derived catalog data (X7 M60iX S68T). Maker crosses: <b>MANN HU 8007 z</b> and <b>MAHLE OX 353/7D</b> (MAHLE\'s own OE block lists A33C43). <b>Traps:</b> 11425A33C42 is the N63 M50i number — cross lists lump the two, but the ETK data separates them and C43 is the S68 number; the B58 xDrive40i cartridge 11428583898 / HU 6022 z does NOT fit the V8.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: 'X7 M60i', y0: 2023, y1: 2024,
+        title: 'Engine Air Filters (Pair) — 2023–2024 BMW X7 M60i (G07 LCI, 4.4L V8 Twin-Turbo, S68)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718091495 + 13718091496',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718091495 + 13718091496 (Pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718091495 + 13718091496 (Pair)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'TWO different elements, one per bank — <b>13718091495 (cyl 1–4)</b> and <b>13718091496 (cyl 5–8)</b>; order both. Verified FOR THE X7 M60i BY NAME in ETK-derived catalog data (G07N M60iX rows). No maker cross was verified for the pair, so none is printed. <b>Traps:</b> the B58 car\'s single element does NOT fit, the N63 pair 13718613250/251 does not carry over, and 13719845089/090 seen in some listings are intake silencers, not filter elements.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: 'X7 M60i', y0: 2023, y1: 2024,
+        title: 'Cabin Air Filter — 2023–2024 BMW X7 M60i (G07 LCI)',
+        oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64115A1BDB6 (Set of 2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-charcoal cabin set of 2 — BMW <b>64115A1BDB6 = MANN CUK 23 014-2</b> (FP 23 014-2 is the premium version). Verified at G07-chassis level — the cabin set is shared across the X7 range including the M60i, on the same basis as the xDrive40i entry in this catalog; no M60i-specific cabin variant exists. <b>Trap:</b> single-filter listings for older BMWs do NOT fit — this car takes the 2-piece set.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: 'X7 M60i', y0: 2023, y1: 2024,
+        title: 'Spark Plugs — 2023–2024 BMW X7 M60i (G07 LCI, 4.4L V8 Twin-Turbo, S68)',
+        oemBrand: 'BMW (OEM)', oemPart: '12120057704',
+        rows: [
+          { brand: 'DENSO', part: 'SXB24LCF-D6', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12120057704', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Plugs, set of <b>8</b> — BMW <b>12120057704</b>, verified FOR THE X7 M60i BY NAME in ETK-derived data (X7 M60iX S68T, 2022-08– production). Maker cross: <b>DENSO SXB24LCF-D6</b> (DENSO\'s official OE cross). No NGK designation was verified for this plug, so no NGK row is printed. Correct change interval is about <b>40,000 miles</b> — BMW SIB 62 02 25 documents that some S68 cars were coded with a wrong ~15k-mile CBS interval. <b>Trap:</b> the B58 car\'s NGK 96206 plugs do NOT fit the S68.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'BMW', model: 'X7 M60i', y0: 2023, y1: 2024,
+        title: 'Coolant / Antifreeze — 2023–2024 BMW X7 M60i (G07 LCI, S68)',
+        oemBrand: 'BMW (OEM)', oemPart: '83192468442',
+        rows: [
+          { brand: 'BMW (OEM)', part: '83192468442 (HT-12 Green)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '83192468442 (HT-12 Green)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zerex (Valvoline)', part: 'HT-12', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>BMW LC-18 / HT-12 (green, Si-OAT)</b> — the genuine concentrate is <b>83192468442</b>, mixed 50/50 with distilled water; <b>Zerex HT-12</b> is the named aftermarket equivalent in BMW service information. Same fluid as the xDrive40i entries in this catalog — verified for the G07 LCI range. <b>Trap:</b> the older blue LC-87 coolant must NOT be mixed in.'
+      },
+      {
+        partId: 'brake-fluid', make: 'BMW', model: 'X7 M60i', y0: 2023, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2023–2024 BMW X7 M60i (G07 LCI)',
+        oemBrand: 'BMW (OEM)', oemPart: '83132405977',
+        rows: [
+          { brand: 'BMW (OEM)', part: '83132405977', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '83132405977', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>DOT 4 Low-Viscosity (ISO 4925 Class 6)</b> — the genuine bottle is <b>BMW 83132405977</b> (current use-number 83135A82511); <b>Pentosin DOT 4 LV</b> is the maker equivalent. Same fluid as the xDrive40i entries. Plain non-LV DOT 4 does NOT meet the LV spec.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'TX 500h', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Lexus TX 500h (2.4L Turbo Hybrid, T24A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: 'WL10332', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH4967', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON filter — Toyota <b>90915-YZZN1</b>, verified FOR THE TX 500h BY NAME: NAPA\'s buyer\'s guide for this filter names the <b>Lexus TX 500h 2024–</b>, and WIX <b>WL10332</b> / FRAM <b>PH4967</b> fitment data names the TX 500h too. Oil: <b>SAE 0W-20, about 5.6 US qt with filter</b> (Lexus TX guide + the TX 500h\'s own Warranty & Services Guide). <b>Trap:</b> some dealer guides call this filter \'cartridge-style\' — it is a spin-on; the 04152-YZZA1 cartridge does NOT fit.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'TX 500h', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Lexus TX 500h',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/397181197541?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'ECOGARD', part: 'XC10621C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin element — Toyota <b>87139-0E040 / FRAM CF12157</b> family, verified FOR THE TX 500h BY NAME: Service Pro applications list the <b>2024–2025 Lexus TX500h 2.4L Hybrid</b> verbatim and FRAM\'s CF12157 fitment names the TX 500h. <b>87139-58010</b> is the alternate/production number for the same housing (Grand Highlander FMPC headline) — either number\'s element fits; the WIX row is held (WP10320 vs WP10322 split unresolved).'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'TX 500h', y0: 2024, y1: 2025,
+        title: 'Spark Plugs — 2024–2025 Lexus TX 500h (2.4L Turbo Hybrid, T24A-FTS)',
+        oemBrand: 'NGK', oemPart: 'DILZKAR8E7H',
+        rows: [
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Laser Iridium plugs, set of <b>4</b> — NGK <b>DILZKAR8E7H</b>, gap <b>0.7 mm</b> preset. The designation is verified for the T24A-FTS engine in Toyota\'s own Grand Highlander Hybrid manual and the RX 500h manual (same engine, same plug as the RX 500h entry in this catalog), and the TX 500h\'s own Warranty & Services Guide confirms the turbo <b>40,000-mile</b> plug interval BY NAME. <b>Held:</b> the Toyota-box 90919 number — the sibling T24A number 90919-A1008 is NOT printed here because no source pins it to the TX. <b>Note:</b> the engine air filter for this car is not listed yet — no primary source names a TX 500h element, so it stays an honest gap rather than borrowing the TX 350\'s or the hybrid twins\' number.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'TX 500h', y0: 2024, y1: 2025,
+        title: 'Coolant / Antifreeze — 2024–2025 Lexus TX 500h (2.4L Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Pink phosphate-HOAT coolant — Toyota Super Long Life Coolant <b>00272-SLLC2</b> (50/50 premixed), the TX family\'s specified coolant with separate engine and hybrid/inverter loops. <b>Capacities are HELD:</b> the TX 500h\'s own manual spec page could not be retrieved this pass, and the TX 350\'s gas-car figures and the RX 500h\'s figures are NOT copied here — fill each loop to its reservoir mark and confirm against the manual. The Zerex is a <b>concentrate</b> — mix 50/50 with distilled water.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lexus', model: 'TX 500h', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Lexus TX 500h',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>DOT 3 or DOT 4</b> — both grades are approved for the TX family (verified in application data for the TX range; the same dual-grade approval the RX hybrid manuals print). The genuine bottle is <b>Toyota 00475-1BF03</b> (DOT 3). DOT 5 silicone must never go in.'
+      },
 
     ];
     var PARTS = {};
