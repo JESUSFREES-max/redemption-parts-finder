@@ -413,8 +413,8 @@
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
-      'Cadillac': ['Escalade'],
-      'Lincoln': ['Navigator'],
+      'Cadillac': ['Escalade', 'XT5', 'XT6', 'XT4', 'CT4', 'CT5'],
+      'Lincoln': ['Navigator', 'Corsair', 'Nautilus', 'Aviator'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Taos', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI', 'Golf R'],
       'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X3 M40i', 'X4', 'X4 M40i', 'X5', 'X6', 'X7', 'Z4 M40i', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe', 'X7 M60i', 'X5 M60i', 'X6 M60i'],
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'GLC 63 AMG', 'GLE 63 AMG', 'GLS 63 AMG', 'C 43 AMG', 'GLE 53 AMG'],
@@ -23395,7 +23395,830 @@
         ],
         companion: 'Spec entry — the WS Wagoneer owner\'s manual\'s chassis-fluids table calls for <b>Mopar DOT 3, SAE J1703</b>, verbatim. The bottle is Mopar\'s single DOT 3 / J1703 product, <b>04318080AD</b> (MS-4574) per FCA parts tables — there is no Wagoneer-specific bottle number. <b>Note:</b> DOT 4 appears in Mopar\'s general guidance for other vehicles, but it is NOT what this truck\'s own manual prints, so DOT 3 leads here.'
       }
-
+,
+      // Batch 178 (Cadillac XT5 x10 — NEW picker model 'XT5' + Lincoln Corsair 2.0L x10 — NEW picker model 'Corsair'; research batch178-research-xt5.md / batch178-research-corsair.md, every number verified BY NAME in the vehicles' own GM/Lincoln owner's-manual tables: XT5 oil 3-way split PF66 2.0L / PF63E 3.6L 2017-19 / UPF63R 3.6L 2020-24, air A3212C with the manual's A3178C printing rejected as a GM error, cabin CF185, plugs 41-130 vs 41-103-IP, brake fluid split DOT 3 2017-21 / DOT 4 2022-24; Corsair splits at the 2023 facelift — oil FL-910S -> FL-2127 (thread trap, FL-2107 first-printing held), air FA-1939 -> FA-2064, cabin FP-89 -> FP-103, plugs SP-578 -> SP-597-X. Corsair 2.3L plugs + 2.5L PHEV set HELD in demand-gaps.md. Live rows reuse only verified listings already in the catalog; all other rows grey nolisting, ZERO new search links) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'XT5', engine: '2.0L Turbo', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Cadillac XT5 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF66 (GM 55495105)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'PF66', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'PF66', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10351', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH12447', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on — the XT5 own GM manual tables name <b>ACDelco PF66 / GM 55495105</b> for the 2.0L LSY. Maker crosses verified for this GM number: <b>WIX WL10351</b>, <b>FRAM PH12447</b>. Oil: <b>dexos1 0W-20, 5.3 qt with filter</b>. <b>Trap:</b> PF64 does NOT fit — PF66 is a 1-16 thread, PF64 is M22; they look alike and never interchange.'
+      },
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'XT5', engine: '3.6L V6', y0: 2017, y1: 2019,
+        title: 'Oil Filter — 2017–2019 Cadillac XT5 (3.6L V6)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF63E (GM 19330000)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'PF63E (GM 19330000)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
+          { brand: 'ACDelco (OEM)', part: 'PF63E', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/157874307270?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: 'WL10255', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH10575', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on — XT5 manuals for 2017–2019 name <b>ACDelco PF63E / GM 19330000</b> for the 3.6L LGX. Crosses: <b>WIX WL10255</b>, <b>FRAM PH10575</b>. Oil: <b>dexos1 5W-30, 6.0 qt with filter</b>. For 2020–2024 the manual changes to UPF63R — see the other XT5 oil entry; do not stretch this one past 2019.'
+      },
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'XT5', engine: '3.6L V6', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Cadillac XT5 (3.6L V6)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'UPF63R (GM 12693541)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'UPF63R', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'UPF63R', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'WIX', part: 'WL10255', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH10575', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on, the heavy-duty UPF version — XT5 manuals for 2020–2024 name <b>ACDelco UPF63R / GM 12693541</b> for the 3.6L LGX (a genuine manual change from PF63E, not a typo). Oil: <b>dexos1 5W-30, 6.0 qt with filter</b>.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Cadillac', model: 'XT5', y0: 2017, y1: 2024,
+        title: 'Engine Air Filter — 2017–2024 Cadillac XT5',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'A3212C (GM 23321606)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'A3212C', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CA12166', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'A3212C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>ACDelco A3212C / GM 23321606</b>, all years and both engines — ACDelco fitment names the XT5. Cross: <b>FRAM CA12166</b>. <b>Manual-error trap:</b> the 2017 XT5 manual prints A3178C / 20857930, but every maker application list puts that filter on the ATS/CTS/Camaro sedans, not the XT5 — A3178C is rejected here, not listed as a design. WIX/MANN air crosses held (unverified by name).'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Cadillac', model: 'XT5', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter — 2017–2024 Cadillac XT5',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'CF185 (GM 13508023)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
+          { brand: 'ACDelco (OEM)', part: 'CF185', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/157929799649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/188004754789?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '24211', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 24 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>ACDelco CF185 / GM 13508023</b> — the one XT5 part with no split: every year, both engines. Crosses verified by XT5 name: <b>FRAM CF11966</b>, <b>WIX 24211 / WP10192</b>, <b>MANN CU/CUK 24 003</b> (CUK is the charcoal version).'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'XT5', engine: '3.6L V6', y0: 2017, y1: 2024,
+        title: 'Spark Plugs — 2017–2024 Cadillac XT5 (3.6L V6)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-130 (GM 12646780)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-130', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '41-130', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — <b>ACDelco 41-130 / GM 12646780</b> per the XT5 manuals; gap <b>0.031–0.035 in</b>, preset; 97,500-mile interval. <b>Traps:</b> 41-109 is the Traverse plug, not this one; generic GM 3.6L tables printing a 0.043 gap are for the older LFX engine. NGK cross held — NGK own chart lists no XT5 3.6L cross.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'XT5', engine: '2.0L Turbo', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Cadillac XT5 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-103-IP (GM 55504354)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-103-IP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '41-103-IP', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — <b>ACDelco 41-103-IP / GM 55504354</b>; gap <b>0.026–0.030 in</b>, preset; 60,000-mile interval. <b>Trap:</b> plain 41-103 (no -IP) is the old LNF plug — a different part. NGK cross held.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Cadillac', model: 'XT5', y0: 2017, y1: 2024,
+        title: 'Coolant / Antifreeze — 2017–2024 Cadillac XT5',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DEX-COOL 50/50 Premix',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the XT5 manuals call for <b>DEX-COOL 50/50 premix only</b> (orange OAT); never green universal coolant. Capacity note, disclosed honestly: GM prints the 3.6L system as 12.0 qt in the 2017/18 and 2023 manuals but 11.2 qt in 2020–22; the 2.0L is 9.5 qt early / 9.0 qt later — fill to the mark and check, do not pour a printed figure blind. No jug SKU is printed in the manuals, so no bottle number is published.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Cadillac', model: 'XT5', y0: 2017, y1: 2021,
+        title: 'Brake Fluid — 2017–2021 Cadillac XT5',
+        oemBrand: 'GM (OEM)', oemPart: 'DOT 3 (GM 19353126)',
+        rows: [
+          { brand: 'GM (OEM)', part: '19353126 (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: '19353126 (DOT 3)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — XT5 manuals 2017–2021 call for <b>DOT 3</b>, GM bottle <b>19353126</b>. This is a real year split: 2022–2024 XT5s take DOT 4 (separate entry). Check the reservoir cap — it is the final word.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Cadillac', model: 'XT5', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Cadillac XT5',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DOT 4',
+        rows: [
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — XT5 manuals 2022–2024 call for <b>DOT 4</b> (the spec changed mid-run; 2017–2021 cars take DOT 3 — separate entry). No GM DOT 4 bottle number is printed in the XT5 manuals, so none is published. Replace every 5 years.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lincoln', model: 'Corsair', engine: '2.0L EcoBoost', y0: 2020, y1: 2022,
+        title: 'Oil Filter — 2020–2022 Lincoln Corsair (2.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FL-910S',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FL-910S', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
+          { brand: 'Motorcraft (OEM)', part: 'FL-910S', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/326377133603?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '51348', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH3614', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on — the Corsair manuals and Ford Motorcraft Oil Chart ("2.0L EB Corsair 20-22") name <b>FL-910S</b>. Crosses: <b>WIX 51348</b>, <b>FRAM PH3614</b>. Oil: <b>SAE 5W-30, WSS-M2C961-A1, 5.5 qt with filter</b>. <b>Trap:</b> 2023+ Corsairs take a different-thread filter (FL-2127) — see the 2023–2024 entry.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lincoln', model: 'Corsair', engine: '2.0L EcoBoost', y0: 2023, y1: 2024,
+        title: 'Oil Filter — 2023–2024 Lincoln Corsair (2.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FL-2127',
+        rows: [
+          { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/287761097715?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Motorcraft (OEM)', part: 'FL-2127', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on, NEW design at the 2023 facelift — the later 2023 manual printing and the 2024 manual name <b>FL-2127</b> (M22 thread). Verified crosses lead: <b>ACDelco PF64</b>, <b>WIX WL10290</b>, <b>FRAM PH12060</b>. Oil: <b>SAE 5W-30, 6.1 qt with filter</b>. <b>Sharpest trap in this batch:</b> FL-2127 and the 2020–22 FL-910S look like the same can but the threads differ — never swap them. Disclosure: the first 2023 printing listed FL-2107; no Ford supersession document was verified, so FL-2107 is held, not published.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lincoln', model: 'Corsair', engine: '2.0L EcoBoost', y0: 2020, y1: 2022,
+        title: 'Engine Air Filter — 2020–2022 Lincoln Corsair (2.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FA-1939',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FA-1939', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FA-1939', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA10981', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Motorcraft FA-1939</b> from the Corsair manuals; cross <b>WIX WA10981</b>. The 2023 facelift changes the air filter too (FA-2064, separate entry).'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lincoln', model: 'Corsair', engine: '2.0L EcoBoost', y0: 2023, y1: 2024,
+        title: 'Engine Air Filter — 2023–2024 Lincoln Corsair (2.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FA-2064',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FA-2064', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FA-2064', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Motorcraft FA-2064</b> from the 2023–2024 Corsair manuals. Aftermarket cross held — none verified by Corsair name yet.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lincoln', model: 'Corsair', y0: 2020, y1: 2022,
+        title: 'Cabin Air Filter — 2020–2022 Lincoln Corsair',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-89',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FP-89', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FP-89', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12772', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Motorcraft FP-89</b> from the Corsair manuals; cross <b>FRAM CF12772</b> (FRAM fitment names the Corsair). Ford current service number for the housing is FP-100-A. 2023+ cars take FP-103 (separate entry).'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lincoln', model: 'Corsair', y0: 2023, y1: 2024,
+        title: 'Cabin Air Filter — 2023–2024 Lincoln Corsair',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-103',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FP-103', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FP-103', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Motorcraft FP-103</b> from the 2023–2024 Corsair manuals. Aftermarket cross held — none verified by name yet; do not substitute the 2020–22 FP-89.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lincoln', model: 'Corsair', engine: '2.0L EcoBoost', y0: 2020, y1: 2022,
+        title: 'Spark Plugs — 2020–2022 Lincoln Corsair (2.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'SP-578',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'SP-578', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20' },
+          { brand: 'Motorcraft (OEM)', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/940087215203?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'NGK', part: '95927 (ILTR6S8)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — <b>Motorcraft SP-578</b> from the Corsair manuals; gap <b>0.028–0.031 in</b>. NGK cross <b>ILTR6S8 / 95927</b> (NGK fitment lists the Corsair 2020–2022 by name). Web-guide claims of SP-537/SP-550 for the 2.0L are contradicted by the manuals and rejected.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lincoln', model: 'Corsair', engine: '2.0L EcoBoost', y0: 2023, y1: 2024,
+        title: 'Spark Plugs — 2023–2024 Lincoln Corsair (2.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'SP-597-X',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'SP-597-X', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'SP-597-X', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — <b>Motorcraft SP-597-X</b> from the 2023–2024 Corsair manuals; gap narrows to <b>0.026–0.030 in</b>. Aftermarket cross held. Do not use the 2020–22 SP-578 here.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lincoln', model: 'Corsair', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Lincoln Corsair',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'VC-13DL-G (Yellow, Prediluted)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Motorcraft Yellow prediluted VC-13DL-G</b>, spec <b>WSS-M97B57-A2</b>, all Corsair years/engines. Capacity (2.0L): 8.7 qt (2020–22) / 9.2 qt (2023–24). <b>Trap:</b> the Asian-Red Zerex rows elsewhere in this catalog are NOT for this car. No verified listing exists in the catalog yet, so the rows are grey.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lincoln', model: 'Corsair', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Lincoln Corsair',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'PM-20 (DOT 4 LV)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'PM-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'PM-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Motorcraft DOT 4 LV, PM-20</b>, spec <b>WSS-M6C65-A2</b>. Plain DOT 4 is not the spec — it must be the low-viscosity LV fluid.'
+      },
+      // Batch 179 (Cadillac XT6 x9 — NEW picker model 'XT6' + Lincoln Nautilus x9 — NEW picker model 'Nautilus'; research batch179-research-xt6.md / batch179-research-nautilus.md, verified BY NAME in the vehicles' own manuals: XT6 oil UPF63R 3.6L per GM bulletin 19-NA-020 / PF66 2.0L 2021-24 only, air A3212C, cabin CF185, plugs 41-130 vs 41-130-IP on GM 55504354 with the Blazer 41-103-IP label divergence disclosed, brake fluid split DOT 3 2020-21 / DOT 4 2022-24; Nautilus oil FL-910-S 2.0L vs FL-2062-A cartridge 2.7L with the FL-500S dealer claim rejected, air FA-1912A, cabin FP-71A + FP-80 both designs, plugs SP-550 2020 2.0L then SP-578 2021-23 both engines, NGK 95927 by name. Live rows reuse only verified catalog listings; other rows grey, ZERO new search links) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'XT6', engine: '3.6L V6', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Cadillac XT6 (3.6L V6)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'UPF63R (GM 12693541)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'UPF63R', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'UPF63R', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on, heavy-duty UPF version — GM bulletin 19-NA-020 names the XT6 3.6L LGX for <b>ACDelco UPF63R / GM 12693541</b> and forbids substituting the plain PF63. Oil: <b>dexos1 5W-30, 6.0 qt with filter</b>. WIX/FRAM crosses held — none verified for the UPF63R on this car.'
+      },
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'XT6', engine: '2.0L Turbo', y0: 2021, y1: 2024,
+        title: 'Oil Filter — 2021–2024 Cadillac XT6 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF66 (GM 55495105)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'PF66', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'PF66', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10351', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH12447', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on — XT6 manuals name <b>ACDelco PF66 / GM 55495105</b> for the 2.0L LSY; crosses <b>WIX WL10351</b>, <b>FRAM PH12447</b> verified on the same GM number. Oil: <b>dexos1 0W-20, 5.3 qt with filter</b>. <b>Trap:</b> PF64 does NOT fit (M22 thread vs PF66 1-16). No US 2020 2.0L XT6 exists — 2020 was 3.6L only in the US.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Cadillac', model: 'XT6', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Cadillac XT6',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'A3212C (GM 23321606)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'A3212C', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CA12166', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'A3212C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>ACDelco A3212C / GM 23321606</b>, both engines, all years, from the XT6 manuals. Cross: <b>FRAM CA12166</b>. Same filter as the XT5.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Cadillac', model: 'XT6', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Cadillac XT6',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'CF185 (GM 13508023)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/188004754789?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '24211', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 24 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>ACDelco CF185 / GM 13508023</b>, both engines, all years. Crosses verified by XT6 name: <b>FRAM CF11966</b> (FRAM fitment names the XT6), <b>WIX 24211</b>, <b>MANN CUK 24 003</b>. <b>Trap:</b> CF184 is not the XT6 filter.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'XT6', engine: '3.6L V6', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Cadillac XT6 (3.6L V6)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-130 (GM 12646780)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-130', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '41-130', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — <b>ACDelco 41-130 / GM 12646780</b>; gap <b>0.031–0.035 in</b> per the XT6 manual, preset. <b>Trap:</b> generic GM 3.6L tables printing 0.043 in are for the older LFX engine. NGK/DENSO crosses held.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'XT6', engine: '2.0L Turbo', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 Cadillac XT6 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-130-IP (GM 55504354)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-130-IP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '41-130-IP', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the XT6 manuals label this plug <b>41-130-IP</b> on GM number <b>55504354</b>; gap <b>0.026–0.030 in</b>, preset. <b>Label warning, disclosed:</b> the Blazer manual labels the same GM 55504354 as 41-103-IP — order by the GM number 55504354, which is unambiguous.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Cadillac', model: 'XT6', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Cadillac XT6',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DEX-COOL 50/50 Premix',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — XT6 manuals call for <b>DEX-COOL 50/50 premix only</b>; no jug number is printed in any XT6 manual, so none is published. Never green universal coolant.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Cadillac', model: 'XT6', y0: 2020, y1: 2021,
+        title: 'Brake Fluid — 2020–2021 Cadillac XT6',
+        oemBrand: 'GM (OEM)', oemPart: 'DOT 3 (GM 19353126)',
+        rows: [
+          { brand: 'GM (OEM)', part: '19353126 (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: '19353126 (DOT 3)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2020 XT6 manual names <b>DOT 3, GM 19353126</b>. Real year split: 2022–2024 XT6s take DOT 4 (separate entry). Reservoir cap is the final check. Replace every 5 years.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Cadillac', model: 'XT6', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Cadillac XT6',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DOT 4',
+        rows: [
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — XT6 manuals 2022–2024 call for <b>DOT 4</b> (verified in each year manual; 2020–2021 cars take DOT 3, separate entry). GM DOT 4 bottle number held — not printed in the XT6 manuals. Replace every 5 years.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lincoln', model: 'Nautilus', engine: '2.0L EcoBoost', y0: 2019, y1: 2023,
+        title: 'Oil Filter — 2019–2023 Lincoln Nautilus (2.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FL-910-S',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FL-910-S', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B004A2BCWY?tag=redemptionm06-20' },
+          { brand: 'Motorcraft (OEM)', part: 'FL-910-S', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/820427355132?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '51348', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/389241774834?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'PH3614', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/800663166499?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Spin-on — Nautilus manuals name <b>Motorcraft FL-910-S</b> for the 2.0L. Crosses: <b>WIX 51348</b>, <b>FRAM PH3614</b>. Oil: <b>SAE 5W-30, 5.5 qt with filter</b> (spec WSS-M2C946-B1 2019–20, WSS-M2C961-A1 2021–23).'
+      },
+      {
+        partId: 'oil-filter', make: 'Lincoln', model: 'Nautilus', engine: '2.7L EcoBoost', y0: 2019, y1: 2023,
+        title: 'Oil Filter — 2019–2023 Lincoln Nautilus (2.7L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FL-2062-A',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WL10050', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
+          { brand: 'Motorcraft (OEM)', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE — Nautilus manuals (2021/2023 read directly) and the WIX guide naming the Nautilus 2.7L give <b>Motorcraft FL-2062-A</b> (Ford FT4Z-6731-A); cross <b>WIX WL10050</b>. Oil: <b>SAE 5W-30, 6.0 qt with filter</b>. <b>Trap:</b> dealer sites printing FL-500S for the 2.7L are wrong — rejected.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lincoln', model: 'Nautilus', y0: 2019, y1: 2023,
+        title: 'Engine Air Filter — 2019–2023 Lincoln Nautilus',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FA-1912A',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FA-1912A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FA-1912A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Motorcraft FA-1912A</b>, both engines, all years, from the Nautilus manuals. <b>Trap:</b> FA-1912 (no A) is a different listing family — order the A number. Maker crosses held — none verified by Nautilus name.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lincoln', model: 'Nautilus', y0: 2019, y1: 2023,
+        title: 'Cabin Air Filter — 2019–2023 Lincoln Nautilus',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-71A',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FP-71A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FP-71A', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FP-80 (odor version)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Motorcraft FP-71A</b> from the Nautilus manuals, with the <b>FP-80</b> odor-control version as the second design — both are listed per the both-designs rule. <b>Trap:</b> FP-71 (no A) is not the number. WIX WP10084 / FRAM CF11174 claims are secondary only — held, not published.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lincoln', model: 'Nautilus', engine: '2.0L EcoBoost', y0: 2020, y1: 2020,
+        title: 'Spark Plugs — 2020 Lincoln Nautilus (2.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'SP-550',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'SP-550', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'SP-550', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NGK', part: '95927 (ILTR6S8)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the 2020 Nautilus manual names <b>Motorcraft SP-550</b> for the 2.0L; gap <b>0.027–0.031 in</b>. NGK cross <b>ILTR6S8 / 95927</b> verified by Nautilus name for 2019–2023. 2021–2023 2.0L cars take SP-578 (separate entry).'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lincoln', model: 'Nautilus', engine: '2.0L EcoBoost', y0: 2021, y1: 2023,
+        title: 'Spark Plugs — 2021–2023 Lincoln Nautilus (2.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'SP-578',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'SP-578', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20' },
+          { brand: 'Motorcraft (OEM)', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/940087215203?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'NGK', part: '95927 (ILTR6S8)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Nautilus manuals 2021–2023 name <b>Motorcraft SP-578</b> for the 2.0L; gap <b>0.028–0.031 in</b>. NGK cross <b>ILTR6S8 / 95927</b>. Note: SP-594 is the service-pack form of SP-578, not a different plug.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lincoln', model: 'Nautilus', engine: '2.7L EcoBoost', y0: 2021, y1: 2023,
+        title: 'Spark Plugs — 2021–2023 Lincoln Nautilus (2.7L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'SP-578',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'SP-578', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20' },
+          { brand: 'Motorcraft (OEM)', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/940087215203?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'NGK', part: '95927 (ILTR6S8)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — Nautilus manuals 2021–2023 name <b>Motorcraft SP-578</b> for the 2.7L; gap <b>0.028–0.031 in</b>. NGK cross <b>ILTR6S8 / 95927</b> verified by Nautilus name. The 2020 2.7L plug number is held — no manual read verified it, so 2020 is not stretched onto this entry.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lincoln', model: 'Nautilus', y0: 2019, y1: 2023,
+        title: 'Coolant / Antifreeze — 2019–2023 Lincoln Nautilus',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'VC-13DL-G (Yellow, Prediluted)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Motorcraft Yellow prediluted VC-13DL-G</b>, spec <b>WSS-M97B57-A2</b>. Capacity: 9.7 qt (2.0L) / 12.5 qt (2.7L). No verified listing exists in the catalog yet, so the rows are grey.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lincoln', model: 'Nautilus', y0: 2019, y1: 2023,
+        title: 'Brake Fluid — 2019–2023 Lincoln Nautilus',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'PM-20 (DOT 4 LV)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'PM-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'PM-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Motorcraft DOT 4 LV, PM-20</b>, spec <b>WSS-M6C65-A2</b>, all years, fill as required. Plain DOT 4 is not the spec.'
+      },
+      // Batch 180 (Cadillac XT4 x9 — NEW picker model 'XT4' + Lincoln Aviator x8 — NEW picker model 'Aviator'; research batch180-research-xt4.md / batch180-research-aviator.md, verified BY NAME in the vehicles' own manuals: XT4 is US single-engine 2.0L — PF66 with the 2024 GM-number change to 12727115, air A3210C OEM-only, cabin split CF185 2019-23 / CF206C 2024, plugs 41-103-IP with a gap split 2019-20 vs 2022-24 (2021 gap held), brake fluid split DOT 3 2019-20 / DOT 4 2021-24; Aviator oil FL-2062-A cartridge with the FL-500-S claim rejected, air FA-1884 (FA-1883 trapped), cabin split FP-89 2020-22 / FP-103 2023-24, plugs split SP-578 2020-21 / SP-594 2022-24. Live rows reuse only verified catalog listings; other rows grey, ZERO new search links) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Cadillac XT4 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF66 (GM 55495105)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'PF66', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'PF66', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10351', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH12447', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on — XT4 manuals name <b>ACDelco PF66</b> for the 2.0L LSY (GM 55495105 for 2019–2023; the 2024 manual changes the GM number to <b>12727115</b>, ACDelco stays PF66 — order the PF66). Crosses: <b>WIX WL10351</b>, <b>FRAM PH12447</b> (FRAM fitment names the XT4). Oil: <b>dexos1 0W-20, 5.3 qt with filter</b>. <b>Trap:</b> PF66 is not PF64 — different threads, never interchange. The US XT4 is single-engine (2.0L only).'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 Cadillac XT4',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'A3210C (GM 23430313)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'A3210C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'A3210C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>ACDelco A3210C / GM 23430313</b>, all years, from the XT4 manuals. OEM-only entry — no WIX/FRAM/MANN cross was verified by XT4 name, so none is published.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2023,
+        title: 'Cabin Air Filter — 2019–2023 Cadillac XT4',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'CF185 (GM 13508023)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
+          { brand: 'ACDelco (OEM)', part: 'CF185', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/157929799649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/188004754789?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '24211', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>ACDelco CF185 / GM 13508023</b> for 2019–2023; crosses <b>FRAM CF11966</b>, <b>WIX 24211</b> verified. The 2024 XT4 changes to CF206C (separate entry).'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Cadillac', model: 'XT4', y0: 2024, y1: 2024,
+        title: 'Cabin Air Filter — 2024 Cadillac XT4',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'CF206C (GM 13540923)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'CF206C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'CF206C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>ACDelco CF206C / GM 13540923</b> for 2024 — the same GM number the Tahoe/Escalade use. <b>Trap:</b> the Buick Envision CF206 is GM 13531636, a different part despite the similar label.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2020,
+        title: 'Spark Plugs — 2019–2020 Cadillac XT4 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-103-IP (GM 55504354)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-103-IP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '41-103-IP', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — <b>ACDelco 41-103-IP / GM 55504354</b>; gap <b>0.030–0.035 in</b> for 2019–2020, preset, do not re-gap. 2022–2024 cars use the same plug at a narrower gap (separate entry). <b>Traps:</b> plain 41-103, 41-114 and 41-125 are all wrong for this car. NGK cross held.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'XT4', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 Cadillac XT4 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-103-IP (GM 55504354)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-103-IP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '41-103-IP', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — same plug, <b>ACDelco 41-103-IP / GM 55504354</b>, but the gap spec narrows to <b>0.026–0.030 in</b> for 2022–2024, preset, do not re-gap. The 2021 gap is held (the 2021 manual table was located but not text-extracted), so 2021 is honestly not covered by either gap entry.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — 2019–2024 Cadillac XT4',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DEX-COOL 50/50 Premix',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DEX-COOL 50/50 (GMW3420) only</b>, system 10.0 qt, 5-year interval. No jug SKU is printed in the XT4 manuals, so none is published.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2020,
+        title: 'Brake Fluid — 2019–2020 Cadillac XT4',
+        oemBrand: 'GM (OEM)', oemPart: 'DOT 3 (GM 19353126)',
+        rows: [
+          { brand: 'GM (OEM)', part: '19353126 (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: '19353126 (DOT 3)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — XT4 manuals 2019–2020 call for <b>DOT 3, GM 19353126</b>. Real split: 2021–2024 take DOT 4 (separate entry). Replace every 5 years.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Cadillac', model: 'XT4', y0: 2021, y1: 2024,
+        title: 'Brake Fluid — 2021–2024 Cadillac XT4',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DOT 4',
+        rows: [
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the genuine 2021 XT4 manual (p.297) switches the spec to <b>DOT 4</b>, carried through 2024. GM DOT 4 bottle number held — not printed in the XT4 manuals. Replace every 5 years.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lincoln', model: 'Aviator', engine: '3.0L EcoBoost', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Lincoln Aviator (3.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FL-2062-A',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WL10050', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CH11955', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE — Aviator manuals name FL-2062 for 2020–21 and <b>FL-2062-A</b> (Ford FT4Z-6731-A) for 2022–24; the A is the current number and headlines. Crosses: <b>WIX WL10050</b>, <b>FRAM CH11955</b>. Oil: <b>SAE 5W-30, 6.0 qt with filter</b> (spec WSS-M2C946-B1 for 2020, WSS-M2C961-A1 for 2021–24). <b>Trap:</b> secondary sites claiming FL-500-S for this engine are wrong — no Aviator manual lists it.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lincoln', model: 'Aviator', engine: '3.0L EcoBoost', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Lincoln Aviator (3.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FA-1884',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FA-1884', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/394607046751?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CA10242', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/168898502167?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Motorcraft (OEM)', part: 'FA-1884', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: '<b>Motorcraft FA-1884</b>, all years, from the Aviator manuals; cross <b>FRAM CA10242</b>. <b>Trap:</b> FA-1883 is the F-150/Navigator filter — one digit off, different part. WIX air cross held.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2022,
+        title: 'Cabin Air Filter — 2020–2022 Lincoln Aviator',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-89',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FP-89', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FP-89', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12772', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Motorcraft FP-89</b> for 2020–2022; cross <b>FRAM CF12772</b> for this band. 2023–2024 cars take FP-103 (separate entry).'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lincoln', model: 'Aviator', y0: 2023, y1: 2024,
+        title: 'Cabin Air Filter — 2023–2024 Lincoln Aviator',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-103',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FP-103', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FP-103', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Motorcraft FP-103</b> — the 2023 Aviator manual table (p.467, non-PHEV read directly) makes the change. Aftermarket cross held: the WIX WP10019 listing spans the FP-89/FP-103 split, a conflict, so it is not published for this band.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lincoln', model: 'Aviator', engine: '3.0L EcoBoost', y0: 2020, y1: 2021,
+        title: 'Spark Plugs — 2020–2021 Lincoln Aviator (3.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'SP-578',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'SP-578', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20' },
+          { brand: 'Motorcraft (OEM)', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/940087215203?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'NGK', part: '95927 (ILTR6S8)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — Aviator manuals name <b>Motorcraft SP-578</b> for 2020–2021; gap <b>0.028–0.031 in</b>. NGK cross <b>ILTR6S8 / 95927</b> (NGK table naming the Aviator, via NAPA). 2022–2024 cars take SP-594 (separate entry).'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lincoln', model: 'Aviator', engine: '3.0L EcoBoost', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 Lincoln Aviator (3.0L EcoBoost)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'SP-594',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'SP-594 (6-pack)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20' },
+          { brand: 'Motorcraft (OEM)', part: 'SP-594', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NGK', part: '95927 (ILTR6S8)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — Aviator manuals name <b>Motorcraft SP-594</b> for 2022–2024; gap <b>0.028–0.031 in</b>. NGK cross <b>ILTR6S8 / 95927</b>. Do not use the 2020–21 SP-578 here.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Lincoln Aviator',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'VC-13DL-G (Yellow, Prediluted)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Motorcraft Yellow prediluted VC-13DL-G</b> (concentrate VC-13-G), spec <b>WSS-M97B57-A2</b>, 18.0 qt for the gas 3.0L. <b>Trap:</b> the Grand Touring PHEV figures (19.3 + 5.1 qt, two circuits) are not for this car. No verified listing in the catalog yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Lincoln Aviator',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'PM-20 (DOT 4 LV)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'PM-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'PM-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Motorcraft DOT 4 LV, PM-20</b>, spec <b>WSS-M6C65-A2</b>, all years, fill as required.'
+      },
+      // Batch 181 (Cadillac CT4 x7 + CT5 x10 — NEW picker models 'CT4'/'CT5'; research batch181-research-ct4.md / batch181-research-ct5.md, verified BY NAME in the CT4/CT5 manuals year by year: both cars share PF66 oil on the 2.0L with the PF64 thread trap, CT5 3.0L oil splits PF63E 2020-21 -> PF63 2022-24, CT4 air A3245C / CT5 air A3245C 2.0L + A3235C x2 3.0L, cabin CF185 with the CF184->CF206 upgraded-design label progression printed, plugs CT4 41-103-IP 2.0L / 41-106-IP 2.7L and CT5 41-103-IP / 41-131 with the manual 3.6L interval mislabel disclosed. Blackwing cars out of scope. Live rows reuse only verified catalog listings; other rows grey, ZERO new search links) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'CT4', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Cadillac CT4 (both engines)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF66 (GM 55495105)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'PF66', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'PF66', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10351', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH12447', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on — CT4 manuals name <b>ACDelco PF66</b> for BOTH engines (GM 55495105 for 2020–2023; 2024 GM number 12727115, ACDelco stays PF66). Crosses verified by CT4 name: <b>WIX WL10351</b>, <b>FRAM PH12447</b>. Oil differs by engine: 2.0L <b>dexos1 0W-20, 5.3 qt</b>; 2.7L <b>dexos1 5W-30, 6.0 qt</b>. <b>Trap:</b> PF66 (1-16 thread) never interchanges with PF64 (M22). Blackwing LF4 cars take PF63 — out of scope here.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Cadillac', model: 'CT4', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Cadillac CT4',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'A3245C (GM 84498926)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'A3245C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'A3245C', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ECOGARD', part: 'XA11921', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'K&N', part: '33-5102', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>ACDelco A3245C / GM 84498926</b>, both engines, all years, no split. Crosses: <b>ECOGARD XA11921</b> (maker NPI sheet, OE-cross 84498926, CT4 named), <b>K&N 33-5102</b> washable upgrade. WIX/FRAM/MANN paper crosses held; a conflicting second K&N listing (33-5105) is held, not published.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Cadillac', model: 'CT4', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Cadillac CT4',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'CF185 (GM 13508023)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
+          { brand: 'ACDelco (OEM)', part: 'CF185', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/860194155369?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/188004754789?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '24211', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 24 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Standard cabin filter: <b>ACDelco CF185</b> — GM 13508023 for 2020–21, GM 84987523 for 2022–24, same ACDelco number. Crosses verified by CT4 name: <b>FRAM CF11966</b>, <b>WIX 24211 / WP10192</b>, <b>MANN CU/CUK 24 003</b>. <b>Second design, listed per the both-designs rule:</b> the upgraded GM 23195727 filter is labelled CF184 Carbon in the 2020–2022 manuals and CF206 Fine Dust Particulate in the 2023–2024 manuals — same GM number, changing label.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'CT4', engine: '2.0L Turbo', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Cadillac CT4 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-103-IP (GM 55504354)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-103-IP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '41-103-IP', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — <b>ACDelco 41-103-IP / GM 55504354</b>; gap <b>0.026–0.030 in</b>, preset; 60,000-mile interval. <b>Trap:</b> the NGK chart cross ILTR5B11 is for plain 41-103, the old LTG plug — not 41-103-IP; NGK cross for this plug is held.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'CT4', engine: '2.7L Turbo', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Cadillac CT4 (2.7L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-106-IP (GM 12688094)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-106-IP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '41-106-IP', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NGK', part: '94956 (ILNFR9B7G)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — <b>ACDelco 41-106-IP / GM 12688094</b>; gap <b>0.026–0.030 in</b>, preset; 60,000-mile interval. NGK cross <b>94956 (ILNFR9B7G)</b> verified on the existing catalog cross for GM 12688094. The 2.7L car is the 2020–2022 CT4-V — same numbers, no separate V entry needed.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Cadillac', model: 'CT4', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Cadillac CT4',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DEX-COOL 50/50 Premix',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DEX-COOL 50/50 only</b>. Capacity: 11.0 qt (2.0L) / 13.7 qt (2.7L); drain-and-fill at 150,000 miles / 6 years per the 2024 schedule. No jug SKU published.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Cadillac', model: 'CT4', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Cadillac CT4',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DOT 4',
+        rows: [
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — CT4 manuals call for <b>DOT 4</b> (not DOT 3), all years and engines; replace every 5 years.'
+      },
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'CT5', engine: '2.0L Turbo', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Cadillac CT5 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF66 (GM 55495105)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'PF66', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'PF66', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10351', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH12447', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on — CT5 manuals name <b>ACDelco PF66 / GM 55495105</b> for the 2.0L LSY, all years, no split. Crosses: <b>WIX WL10351</b>, <b>FRAM PH12447</b>. Oil: <b>dexos1 0W-20, 5.3 qt with filter</b>. No verified PF66 Amazon listing exists anywhere in this catalog yet — grey rows, logged as a demand gap.'
+      },
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2020, y1: 2021,
+        title: 'Oil Filter — 2020–2021 Cadillac CT5 (3.0L Twin-Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF63E (GM 19330000)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'PF63E (GM 19330000)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
+          { brand: 'ACDelco (OEM)', part: 'PF63E', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/157874307270?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: 'WL10255', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH10575', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on — CT5 manuals name <b>ACDelco PF63E / GM 19330000</b> for the 3.0L LGY in 2020–2021. Crosses: <b>WIX WL10255</b>, <b>FRAM PH10575</b>. Oil: <b>dexos1 5W-30, 6.0 qt RWD / 6.5 qt AWD</b>. 2022–2024 cars relabel to PF63 (separate entry).'
+      },
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Cadillac CT5 (3.0L Twin-Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF63 (GM 12707246)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'PF63 (GM 12707246)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
+          { brand: 'ACDelco (OEM)', part: 'PF63', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10255', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH10575', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on — from 2022 the CT5 manual relabels the 3.0L filter <b>ACDelco PF63 / GM 12707246</b> (same PF63 family as the Escalade). Crosses: <b>WIX WL10255</b>, <b>FRAM PH10575</b>. Oil: <b>dexos1 5W-30, 6.0 qt RWD / 6.5 qt AWD</b>.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Cadillac', model: 'CT5', engine: '2.0L Turbo', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Cadillac CT5 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'A3245C (GM 84498926)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'A3245C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'A3245C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>ACDelco A3245C / GM 84498926</b> for the 2.0L, all years, no split. Aftermarket crosses held — none verified by CT5 name.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Cadillac CT5 (3.0L Twin-Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'A3235C (GM 84335354)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'A3235C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'A3235C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>ACDelco A3235C / GM 84335354</b> for the 3.0L — and this car takes <b>TWO</b> of them, one per air box (driver and passenger side, same number). Aftermarket crosses held.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Cadillac', model: 'CT5', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Cadillac CT5',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'CF185 (GM 13508023)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'CF185', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
+          { brand: 'FRAM', part: 'CF11966', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/188004754789?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '24211', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 24 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Standard: <b>ACDelco CF185</b> — GM 13508023 (2020–21) then GM 84987523 (2022–24). Crosses: <b>FRAM CF11966</b>, <b>WIX 24211 / WP10192</b>, <b>MANN CUK 24 003</b>. <b>Second design:</b> upgraded GM 23195727, labelled CF184 for 2020–22 and CF206 for 2023–24. <b>Trap:</b> CF206 is not CF206C (the Escalade filter) — different parts.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'CT5', engine: '2.0L Turbo', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Cadillac CT5 (2.0L Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-103-IP (GM 55504354)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-103-IP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '41-103-IP', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — <b>ACDelco 41-103-IP / GM 55504354</b>; gap <b>0.026–0.030 in</b>, preset, do not re-gap; 60,000-mile interval. <b>Trap:</b> plain 41-103 is a different plug. NGK/DENSO crosses held.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Cadillac CT5 (3.0L Twin-Turbo)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-131 (GM 12650283)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '41-131', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '41-131', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — <b>ACDelco 41-131 / GM 12650283</b>; gap <b>0.026–0.030 in</b>, preset, do not re-gap. Note, disclosed: the CT5 manual prints the V6 plug interval against a 3.6L label — a GM book error; the interval itself is held, not silently corrected. NGK/DENSO crosses held.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Cadillac', model: 'CT5', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Cadillac CT5',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DEX-COOL 50/50 Premix',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DEX-COOL 50/50 only</b>. Capacity: 11.0 qt (2.0L); 12.8 qt RWD / 13.0 qt AWD (3.0L) plus a separate intercooler loop on the 3.0L (about 3.3 qt RWD / 3.2 qt AWD). 150,000 miles / 6 years per the CT5 book.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Cadillac', model: 'CT5', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Cadillac CT5',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DOT 4',
+        rows: [
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — GM-approved <b>DOT 4</b> (not DOT 3), all years; replace every 5 years. The CT5 manual also warns to disconnect the battery before bleeding — follow the manual procedure.'
+      }
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', trim: '', engine: '', label: '' };
@@ -23913,6 +24736,34 @@
     // 2.0L 2011-2021 / 1.6L 2016-18 / 2.4L 2018-21; Equinox GM manual tables
     // verify the same service parts for the 2.0L Turbo).
     var ENGINE_LINEUPS = {
+      'Lincoln|Aviator': [
+        { label: '3.0L EcoBoost', y0: 2020, y1: 2024 }
+      ],
+      'Cadillac|XT5': [
+        { label: '2.0L Turbo', y0: 2020, y1: 2024 },
+        { label: '3.6L V6', y0: 2017, y1: 2024 }
+      ],
+      'Cadillac|XT6': [
+        { label: '2.0L Turbo', y0: 2021, y1: 2024 },
+        { label: '3.6L V6', y0: 2020, y1: 2024 }
+      ],
+      'Cadillac|CT4': [
+        { label: '2.0L Turbo', y0: 2020, y1: 2024 },
+        { label: '2.7L Turbo', y0: 2020, y1: 2024 }
+      ],
+      'Cadillac|CT5': [
+        { label: '2.0L Turbo', y0: 2020, y1: 2024 },
+        { label: '3.0L Twin-Turbo V6', y0: 2020, y1: 2024 }
+      ],
+      'Lincoln|Corsair': [
+        { label: '2.0L EcoBoost', y0: 2020, y1: 2024 },
+        { label: '2.3L EcoBoost', y0: 2020, y1: 2022 },
+        { label: '2.5L Hybrid (Grand Touring)', y0: 2021, y1: 2024 }
+      ],
+      'Lincoln|Nautilus': [
+        { label: '2.0L EcoBoost', y0: 2019, y1: 2023 },
+        { label: '2.7L EcoBoost', y0: 2019, y1: 2023 }
+      ],
       'Hyundai|Tucson': [
         { label: '2.4L', y0: 2018, y1: 2021 },
         { label: '1.6L Turbo', y0: 2016, y1: 2018 }
