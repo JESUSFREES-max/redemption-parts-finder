@@ -110,6 +110,8 @@
     table.compare td.where a { color: #0f2439; font-weight: 800; }
     table.compare tr.nolisting td { color: #94a3b8; background: #f8fafc; }
     table.compare tr.nolisting td.where span { font-weight: 700; }
+    table.compare tr.gold-pick td { background: #fff6d5; border-bottom: 2px solid #d4af37; }
+    .gold-badge { display: inline-block; margin-top: 5px; padding: 2px 9px; border-radius: 999px; background: #d4af37; color: #33270a; font-size: 11.5px; font-weight: 900; }
     table.compare td.where a.order-btn { display: inline-block; font-weight: 900; padding: 8px 14px; border-radius: 9px; text-decoration: none; font-size: 13.5px; white-space: nowrap; }
     table.compare td.where a.order-btn.amz { background: #e0a966; color: #1a1206; }
     table.compare td.where a.order-btn.ebay { background: #0f2439; color: #fff; border: 1px solid #334155; }
@@ -25835,6 +25837,24 @@
       return all;
     }
     function rowsTableHtml(rows) {
+      // GOLD PICK (De, 2026-12-07): a row whose Amazon listing is a part De
+      // has personally bought, installed and proven gets a gold highlight +
+      // badge. Evidence-backed ASINs only — see the GOLD PICK rule in
+      // project.md. B00DUR65LI = AISIN WPT-190 (bought Jul 2026, installed on
+      // Maria Dickey's 2010 Prius); B00IPS3GMI = Castrol EDGE Extended
+      // Performance 5W-30 (the oil De buys and installs). The Castrol ASIN
+      // has no row in the catalog yet — the check is ASIN-based so any
+      // future row carrying that exact listing is marked automatically.
+      // NOTE: the Autel AP200 is deliberately NOT here — De has never
+      // bought one (corrected by De, 2026-12-07).
+      var GOLD_PICKS = ['B00DUR65LI', 'B00IPS3GMI'];
+      function isGoldPick(r) {
+        if (!r.url) return false;
+        for (var g = 0; g < GOLD_PICKS.length; g++) {
+          if (r.url.indexOf('/dp/' + GOLD_PICKS[g]) !== -1) return true;
+        }
+        return false;
+      }
       var anyListing = false;
       for (var j = 0; j < rows.length; j++) { if (!rows[j].nolisting) anyListing = true; }
       var h = '';
@@ -25850,8 +25870,11 @@
           h += '<tr class="nolisting"><td>' + esc(r.brand) + '</td><td>' + esc(r.part) +
                '</td><td class="where"><span>' + esc(r.where) + ' — No Listing Yet</span></td></tr>';
         } else {
+          var gold = isGoldPick(r);
           var cls = (r.where === 'Amazon') ? 'order-btn amz' : 'order-btn ebay';
-          h += '<tr><td>' + esc(r.brand) + '</td><td>' + esc(r.part) +
+          h += '<tr' + (gold ? ' class="gold-pick"' : '') + '><td>' + esc(r.brand) +
+               (gold ? '<br><span class="gold-badge">★ De\'s Personal Pick — I buy this one myself</span>' : '') +
+               '</td><td>' + esc(r.part) +
                '</td><td class="where"><a class="' + cls + '" href="' + r.url + '" target="_blank" rel="noopener sponsored">' +
                'Order on ' + esc(r.where) + ' →</a></td></tr>';
         }
