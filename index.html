@@ -11448,9 +11448,10 @@
           { brand: 'ACDelco (OEM)', part: '41-125', price: 'See today\'s price', where: 'eBay',
             url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-125+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
           { brand: 'DENSO', part: 'ITV16', price: 'See today\'s price', where: 'eBay',
-            url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+            url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+ITV16+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'NGK', part: 'ILTR6M9G (94489)', price: '—', where: 'eBay', nolisting: true }
         ],
-        companion: 'Set of 4, gap 0.030–0.035 in, preset — do not re-gap (wider than the 1.5L gap). ACDelco <b>41-125</b> (GM 12647827) from the genuine Terrain manuals for the 2.0L Turbo, which was dropped after 2020. DENSO\'s own cross-reference gives ITV16 for this exact OEM number. <b>Trap:</b> the 1.5L plugs (41-153/41-156) are different plugs with a different gap.'
+        companion: 'Set of 4, gap 0.030–0.035 in, preset — do not re-gap (wider than the 1.5L gap). ACDelco <b>41-125</b> (GM 12647827) from the genuine Terrain manuals for the 2.0L Turbo, which was dropped after 2020. DENSO\'s own cross-reference gives ITV16 for this exact OEM number, and NGK\'s own cross-reference chart gives <b>ILTR6M9G (stock 94489)</b> for 41-125 (cross verified 2026-12-07; its row is grey until a specific listing verifies). <b>Trap:</b> the 1.5L plugs (41-153/41-156) are different plugs with a different gap.'
       },
       {
         partId: 'oil-filter', make: 'Buick', model: 'Envision', y0: 2016, y1: 2020,
@@ -25512,42 +25513,30 @@
           { brand: 'TRW', part: 'GDB4173', price: '—', where: 'eBay', nolisting: true }
         ],
         qualifier: {
-          question: 'Which model year is your Prius Prime?',
-          helpText: 'The Prime\'s front pad <b>changes shape mid-run</b> — this is the Prime-only split the liftback does not have. Application data from the pad makers (DRiV/Wagner) fits the later <b>D2176</b> pad to the Prius Prime for <b>2020–2022 only</b>; 2017–2019 cars take the liftback pad.',
+          question: 'When was your Prius Prime built?',
+          helpText: 'Toyota\'s own FMPC brake chart splits the Prime\'s front pad at <b>May 2019 production</b> — NOT at a model-year boundary, so a late 2019-model Prime can already take the later pad. Order by BUILD DATE (driver-door jamb sticker). The front rotor, fit kit and shim kit all change WITH the pad.',
           options: [
-            { label: '2017–2019', useEntry: true },
-            { label: '2020–2022', oemBrand: 'Toyota (OEM)', oemPart: '04465-12670',
+            { label: 'Built September 2016 – April 2019', useEntry: true },
+            { label: 'Built May 2019 or later', oemBrand: 'Toyota (OEM)', oemPart: '04465-12670',
               rows: [
                 { brand: 'Toyota (OEM)', part: '04465-12670', price: '—', where: 'Amazon', nolisting: true },
                 { brand: 'Toyota (OEM)', part: '04465-12670', price: '—', where: 'eBay', nolisting: true }
               ],
-              note: 'Later Prime cars take <b>04465-12670</b> (pad shape D2176, also crossed as 04465-02460 / 04465-02480). It does NOT interchange with the 2017–2019 pad. No verified listing yet — grey rows.' }
+              note: 'Later cars take <b>04465-12670</b> (pad shape D2176), with fit kit 04947-47030, shim kit 04945-12120 and front rotor <b>43512-12720</b> — do not pair the new pad with the early rotor. No verified listing yet — grey rows.' }
           ]
         },
-        companion: 'Early Prime cars share the liftback front pad <b>04465-47080</b>. <b>Trap:</b> ordering liftback pads for a 2020–2022 Prime gets the wrong shape. No verified listing yet — grey rows.'
+        companion: 'Early cars (Sep 2016 – Apr 2019 production) share the liftback front pad <b>04465-47080</b>, with fit kit 04947-42050, shim kit 04945-47030 and rotor 43512-47060. <b>Correction (2026-12-07):</b> this entry previously split the pad at model year 2020 on pad-maker application data; Toyota\'s own FMPC chart (2021 + 2022 editions) puts the break at <b>May 2019 production</b>. <b>Trap:</b> ordering by model year alone can get the wrong shape on a 2019 car. No verified listing yet — grey rows.'
       },
       {
         partId: 'rear-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
         title: 'Rear Brake Pads — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
-        oemBrand: 'Toyota (OEM)', oemPart: '04466-47101',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-47110',
         rows: [
-          { brand: 'Toyota (OEM)', part: '04466-47101', price: '—', where: 'Amazon', nolisting: true },
-          { brand: 'Toyota (OEM)', part: '04466-47101', price: '—', where: 'eBay', nolisting: true }
+          { brand: 'Toyota (OEM)', part: '04466-47110', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-47110', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'ACT1354', price: '—', where: 'eBay', nolisting: true }
         ],
-        qualifier: {
-          question: 'When was your Prius Prime built?',
-          helpText: 'Toyota\'s FMPC splits this rear pad at <b>December 2018</b> production (the liftback split — the pad makers\' application data, DRiV D1423 / Bosch BE1354H class, fits one rear pad shape to the whole 2017–2022 Prime run). The build month is on the driver-door jamb sticker.',
-          options: [
-            { label: 'Built before December 2018', useEntry: true },
-            { label: 'Built December 2018 or later', oemBrand: 'Toyota (OEM)', oemPart: '04466-47110',
-              rows: [
-                { brand: 'Toyota (OEM)', part: '04466-47110', price: '—', where: 'Amazon', nolisting: true },
-                { brand: 'Toyota (OEM)', part: '04466-47110', price: '—', where: 'eBay', nolisting: true }
-              ],
-              note: 'Later cars take <b>04466-47110</b>. No verified listing yet — grey rows.' }
-          ]
-        },
-        companion: 'Early cars take <b>04466-47101</b>. Unlike the front, the Prime rear pad follows the liftback. No verified listing yet — grey rows.'
+        companion: 'ONE rear pad for the whole Prime run — <b>04466-47110</b> from the first car (Sep 2016 production) to the last, per Toyota\'s FMPC brake chart (52ZVW row), with fit kit 04948-12060, shim kit 04946-47070 and rear rotor 42431-12310. Pad shape D1354/D1423 class (Akebono ACT1354). <b>Correction (2026-12-07):</b> this entry previously showed a December 2018 split from 04466-47101 — that split belongs to the liftback; the Prime never took 04466-47101. No verified listing yet — grey rows.'
       },
       {
         partId: 'oil-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,
@@ -26751,7 +26740,175 @@
             url: 'https://www.ebay.com/itm/186489583686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
         ],
         companion: 'Replacement spec from the Crown Signia\'s OWN owner\'s manual: a European-regulation battery in the <b>LN3 case (= H6 / Group 48)</b>, 20-hour capacity <b>70 Ah or greater</b>, performance rating <b>600 CCA or greater</b> — the same spec wording as the Crown sedan, verified here from the Signia manual itself, not carried over. Toyota\'s boxed battery number is held (no primary source found), so order by the LN3 spec. This is the 12V battery, not the hybrid traction battery. The group rows reuse verified listings already carried in this catalog for this exact H6 group.'
+      },
+// Batch 198 (Toyota RAV4 Prime 2021-24 brake rotors x2 = 2 entries; research batch198-research-rav4prime.md — Toyota FMPC Brake Pad Application Chart 2024 AXAP54 rows (Batch 196 §11), Zimmermann + Dynamic Friction maker catalog data. The Prime rotors DIFFER from the Hybrid on both axles — front is the 328 mm Highlander/Sienna-family disc and splits with the front pad at Dec 2021 production; rear 42431-42080 is a 317 mm VENTED disc where the Hybrid rear is solid. ALL ROWS GREY: no listing hunt this pass, no listing invented. HELD: Prime rear pads 04466-F4020 (FMPC text-layer garble + FEBI/PowerStop corroboration — still needs one clean PartSouq AXAP54 VIN check), inverter pumps Hybrid + Prime (all numbers secondary), Akebono ACT2305) built 2026-12-07.
+      {
+        partId: 'front-brake-rotors', make: 'Toyota', model: 'RAV4', motor: 'Plug-In Hybrid', engine: '2.5L Plug-In Hybrid', y0: 2021, y1: 2024,
+        title: 'Front Brake Rotors — 2021–2024 Toyota RAV4 Prime (2.5L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '43512-48140',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '43512-48140', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '43512-48140', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Dynamic Friction', part: '982751 (328 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Dynamic Friction', part: '982751 (328 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'When was your RAV4 Prime built?',
+          helpText: 'The Prime\'s front rotor changed WITH the front pad at <b>December 2021 production</b> — which cuts across the 2021/2022 model-year boundary, so order by BUILD DATE (driver-door jamb sticker), not model year. Early rotor <b>43512-48140</b> pairs with early pad 04465-48230; late rotor <b>43512-42070</b> pairs with late pad 04465-78020. Do not mix across the split.',
+          options: [
+            { label: 'Built June 2020 – November 2021', useEntry: true },
+            { label: 'Built December 2021 or later', oemBrand: 'Toyota (OEM)', oemPart: '43512-42070',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '43512-42070', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '43512-42070', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Dynamic Friction', part: '982751 (328 mm)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Dynamic Friction', part: '982751 (328 mm)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later cars take rotor <b>43512-42070</b> with pad 04465-78020 — the rotor changes with the pad, so do not pair the late pad with the early rotor.' }
+          ]
+        },
+        companion: 'A <b>328 mm</b> front disc — the bigger Highlander/Sienna-family brake, NOT the RAV4 Hybrid\'s rotor (43512-33150 Japan-built / 43512-06200 North-American-built). Numbers from Toyota\'s FMPC brake chart (AXAP54 rows); Dynamic Friction\'s own catalog lists its 982751 for the 2021–2024 RAV4 Prime by name. <b>Traps:</b> 43512-48110 / 43512-48130 are the older 328 mm family — same diameter class, different Toyota numbers, not this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Toyota', model: 'RAV4', motor: 'Plug-In Hybrid', engine: '2.5L Plug-In Hybrid', y0: 2021, y1: 2024,
+        title: 'Rear Brake Rotors — 2021–2024 Toyota RAV4 Prime (2.5L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '42431-42080',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '42431-42080', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '42431-42080', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zimmermann', part: '590.2841.20 (317 mm, vented)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Zimmermann', part: '590.2841.20 (317 mm, vented)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Dynamic Friction', part: '982752 (317 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Dynamic Friction', part: '982752 (317 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One rear rotor for the whole Prime run: <b>42431-42080</b>, a <b>317 mm VENTED</b> disc (18 mm thick) — structurally different from the RAV4 Hybrid\'s SOLID rear discs (42431-78010 Japan-built / 42431-06180 North-American-built), so Hybrid rear rotors do NOT fit the Prime. Number from Toyota\'s FMPC brake chart; Zimmermann\'s own catalog crosses 590.2841.20 to 42431-42080 / 42431-78030, and Dynamic Friction lists its 982752 for the Prime by name. <b>Traps:</b> 42431-42060 / 42431-0R010 / 42431-0R020 are the previous-generation (XA40) RAV4 rear discs that dominate search results — none fits this car. No verified specific listing yet — grey rows.'
       }
+,
+// Batch 199 (Buick Encore GX 2020-25 coolant + brake fluid x2 = 2 entries; research batch199-research-encoregx.md — genuine GM Encore GX owner-manual fluids tables (2020 + 2024 + 2025 manuals), GM recall parts table A202307262 for the brake fluid. The GX standard four (oil/air/cabin/plugs) already live from Batch 84 — this batch adds ONLY the two fluid entries, scoped 2020-2025 on the manuals' fluid pages (the 2025 replacement-parts table itself stays HELD). ALL ROWS GREY: no listing hunt this pass. HELD: 2025 GM parts-table numbers, 2025 1.2L LBP oil spec, NGK plug crosses, coolant capacity) built 2026-12-07.
+      {
+        partId: 'coolant-antifreeze', make: 'Buick', model: 'Encore GX', y0: 2020, y1: 2025,
+        title: 'Coolant / Antifreeze — 2020–2025 Buick Encore GX (both engines)',
+        oemBrand: 'ACDelco (GM)', oemPart: '12378390 (10-5027, 50/50 Premix)',
+        rows: [
+          { brand: 'ACDelco', part: '10-5027 Dex-Cool 50/50 Premix (GM 12378390)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: '10-5027 Dex-Cool 50/50 Premix (GM 12378390)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ACDelco', part: '10-101 Dex-Cool Concentrate (GM 12346290)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: '10-101 Dex-Cool Concentrate (GM 12346290)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zerex (Valvoline)', part: 'Dex-Cool (GMW3420 approved)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Zerex (Valvoline)', part: 'Dex-Cool (GMW3420 approved)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Encore GX manuals (2020, 2024 and 2025 read) all say the same thing: <b>DEX-COOL coolant meeting GM standard GMW3420, mixed 50/50 with clean drinkable water</b> — nothing else. The ACDelco <b>10-5027</b> premix (GM 12378390) is ready to pour; the <b>10-101</b> concentrate (GM 12346290) must be diluted 50/50 first — do not confuse the two jugs. Zerex Dex-Cool is Valvoline\'s GMW3420-approved equivalent per Valvoline\'s own product data. Factory fill lasts 5 years / 150,000 miles. <b>Traps:</b> green universal coolant and other OAT colors are not GMW3420; the original (non-GX) Encore is a different car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Buick', model: 'Encore GX', y0: 2020, y1: 2025,
+        title: 'Brake Fluid — 2020–2025 Buick Encore GX (both engines)',
+        oemBrand: 'ACDelco (GM)', oemPart: '10-4086 (GM 19299570)',
+        rows: [
+          { brand: 'ACDelco', part: '10-4086 DOT 4 (GM 19299570, 16 oz)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: '10-4086 DOT 4 (GM 19299570, 16 oz)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec from the Encore GX manuals: <b>GM-approved DOT 4</b> hydraulic brake fluid — this car is DOT 4, NOT the DOT 3 many other GM vehicles of the era take; never downgrade to DOT 3 and never use DOT 5 silicone. The GM bottle is <b>19299570 / ACDelco 10-4086</b> — the exact fluid GM\'s own recall parts table (A202307262) specifies for the 2020–2021 Encore GX. Replace the fluid every <b>5 years</b> per the manual schedule, and use only a clean, sealed container. No verified specific listing yet — grey rows.'
+      }
+,
+// Batch 200 (Toyota Prius Prime 2017-22 brake rotors x2 = 2 entries + 2 CORRECTIONS to the Batch 190 Prime pad entries, applied by the merge script; research batch198-research-priusprime.md — Toyota FMPC Brake Pads chart, 2021 + 2022 editions read directly, 52ZVW rows identical in both. CORRECTIONS: (1) front pads split at MAY 2019 PRODUCTION (FMPC 1609-1904 / 1905-), not model year 2020 as Batch 190 shipped on pad-maker application data; (2) rear pads are 04466-47110 for the ENTIRE run — the Dec 2018 split Batch 190 shipped belongs to the liftback rows, the Prime never took 04466-47101. Rotors split WITH the front pads; rear rotor 42431-12310 is the Gen3 liftback number. ALL ROWS GREY. HELD: Prime water pump 161A0-39035 (secondary consensus only), thermostat OE 16031-37010 (maker-cross only), 28800- battery number, Prime wipers) built 2026-12-07.
+      {
+        partId: 'front-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+        title: 'Front Brake Rotors — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '43512-47060',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '43512-47060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '43512-47060', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'When was your Prius Prime built?',
+          helpText: 'The Prime\'s front rotor changes WITH the front pad at <b>May 2019 production</b> (Toyota FMPC brake chart) — not at a model-year boundary, so order by BUILD DATE (driver-door jamb sticker). Early rotor <b>43512-47060</b> pairs with pad 04465-47080; late rotor <b>43512-12720</b> pairs with pad 04465-12670.',
+          options: [
+            { label: 'Built September 2016 – April 2019', useEntry: true },
+            { label: 'Built May 2019 or later', oemBrand: 'Toyota (OEM)', oemPart: '43512-12720',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '43512-12720', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '43512-12720', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later cars take rotor <b>43512-12720</b> with pad 04465-12670 — do not pair the late rotor with the early pad.' }
+          ]
+        },
+        companion: 'Numbers from Toyota\'s own FMPC brake chart (52ZVW rows, 2021 + 2022 editions agree). <b>Trap:</b> the 2023+ Prius Prime (Gen5) is a different car with different brakes — its numbers never apply here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+        title: 'Rear Brake Rotors — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '42431-12310',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '42431-12310', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '42431-12310', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One rear rotor for the whole Prime run: <b>42431-12310</b> — the same number as the Gen3 liftback rear rotor, per Toyota\'s FMPC brake chart (52ZVW rear row: pad 04466-47110, fit kit 04948-12060, shim kit 04946-47070, this rotor, from Sep 2016 production to the end of the run, no split). No verified specific listing yet — grey rows.'
+      }
+,
+// Batch 201 (Toyota Highlander Hybrid 2020-22 engine water pump x1 + GMC Terrain gap-fill x5 + 1 row addition = 6 new entries; research batch198-research-highlanderhybrid-pump.md + batch201-research-terrain.md — Terrain: genuine GM Terrain manuals read year by year 2018-2024, GM TSB 03-06-04-017, GM bulletins A202307262 + PIP4910C, NGK's own cross-reference chart. Terrain brake fluid SPLITS at 2022 (DOT 3 -> DOT 4, same boundary as Enclave/Acadia); diesel scope pinned 2018-2019 ONLY by the TSB (the 2020 manual's diesel rows are a carryover trap); TP1016 fuel-filter conflict with later WIX data DISCLOSED on the entry, not hidden. NGK ILTR6M9G row added to the existing Terrain 2.0L plug entry by the merge script. ALL NEW ROWS GREY) built 2026-12-07.
+// Highlander pump notes: research batch198-research-highlanderhybrid-pump.md — Toyota service-manual PNC 16032 language for AXUH70/AXUH78, AISIN World Corp. of America Aug 2022 announcement naming the Highlander 2020-2022 for WPT-207 against OEM refs 16032-25010 / -F0010 / -F0011 / -F0012. This RELEASES the Batch 195 hold in scoped form: the pump family + AISIN cross are primary-verified; the supersession ORDER and the 2023-24 extension stay HELD and are disclosed on the entry. Gasket 16325-25010 NOT published — its Highlander-specific application line was not displayed in the PartSouq excerpt. ALL ROWS GREY. Trap rejected: Go-Parts' WPT-201 claim contradicts AISIN's own catalog) built 2026-12-07.
+      {
+        partId: 'water-pump', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2022,
+        title: 'Engine Water Pump (Electric) — 2020–2022 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '16032-25010',
+        rows: [
+          { brand: 'AISIN', part: 'WPT-207', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '16032-25010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The A25A-FXS engine water pump is <b>ELECTRIC</b> and serviced as one assembly with the water inlet housing — Toyota catalogs it under PNC 16032 ("Engine Water Pump Assembly (Water Inlet Housing)"), NOT the 161A0 pump family, and NOT the hybrid inverter pump (a different part, G9040 family, whose numbers stay held). <b>AISIN\'s own product announcement</b> (August 2022) verifies its <b>WPT-207</b> for the Highlander Hybrid 2020–2022 against OEM references <b>16032-25010 / 16032-F0010 / 16032-F0011 / 16032-F0012</b> — one interchangeable family; secondary sources disagree on the supersession order, so confirm by VIN and know any of the four numbers resolves to the WPT-207. Scoped to 2022 because AISIN\'s announcement caps there; the 2023–24 extension is held, not guessed. <b>Traps:</b> a secondary repair page claims AISIN WPT-201 for this pump — AISIN\'s own catalog says WPT-207; 161A0-29015 / WPT-190 is the PRIUS-family pump and does NOT fit. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'GMC', model: 'Terrain', y0: 2018, y1: 2024,
+        title: 'Coolant / Antifreeze — 2018–2024 GMC Terrain (all engines)',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DEX-COOL 50/50 Premix',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'DEX-COOL 50/50', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — every Terrain manual (2018–2024, read year by year) says the same: <b>50/50 clean drinkable water + DEX-COOL coolant meeting GM standard GMW3420</b> — nothing else. Capacities: <b>1.5L 7.0 qt, 1.6L diesel 7.9 qt, 2.0L 8.2 qt</b> (2018–2020); <b>1.5L 7.0 qt</b> (2021–2023); <b>2024 drops to 6.4 qt</b> — retailer tables printing one figure for the whole run are wrong for 2024. Drain-and-fill at 150,000 miles (the year books say every 5 years, the 2023 book 6 years). GM jugs: premix ACDelco 10-5027 (GM 12378390), concentrate 10-101 (GM 12346290). <b>Traps:</b> never green/universal coolant, never mix chemistries; the Zerex Asian-vehicle jugs elsewhere in this catalog are the WRONG chemistry here — the correct aftermarket jug is Zerex DEX-COOL (orange OAT). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'GMC', model: 'Terrain', y0: 2018, y1: 2021,
+        title: 'Brake Fluid (DOT 3) — 2018–2021 GMC Terrain',
+        oemBrand: 'GM (OEM)', oemPart: 'DOT 3 (GM 19353126)',
+        rows: [
+          { brand: 'GM (OEM)', part: '19353126 (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: '19353126 (DOT 3)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Terrain manuals 2018–2021 call for <b>DOT 3</b>, GM bottle <b>19353126</b> (ACDelco 10-4110), printed in the 2018 manual\'s fluids table and confirmed in the 2020 + 2021 manuals. This is a real year split: 2022–2024 Terrains take DOT 4 (separate entry) — most web guides claiming "all Terrains take DOT 3" are wrong for 2022+. Check the reservoir cap — it is the final word. Replace every 5 years; never DOT 5 silicone.'
+      },
+      {
+        partId: 'brake-fluid', make: 'GMC', model: 'Terrain', y0: 2022, y1: 2024,
+        title: 'Brake Fluid (DOT 4) — 2022–2024 GMC Terrain',
+        oemBrand: 'GM (OEM spec)', oemPart: 'DOT 4',
+        rows: [
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Terrain manuals 2022, 2023 and 2024 (fluids tables read directly) all call for <b>DOT 4</b> hydraulic brake fluid. Earlier Terrains (2018–2021) take DOT 3 — do not carry the old spec forward. GM\'s DOT 4 bottle is 19299570 / ACDelco 10-4086 (GM bulletin-verified; the 2022+ Terrain manuals print no bottle number, so the entry headline stays the spec). Replace every 5 years; reservoir cap is the final check; never DOT 5 silicone.'
+      },
+      {
+        partId: 'oil-filter', make: 'GMC', model: 'Terrain', motor: 'Diesel', engine: '1.6L Diesel', y0: 2018, y1: 2019,
+        title: 'Oil Filter — 2018–2019 GMC Terrain (1.6L Diesel LH7)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF2264G (GM 55588497)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'PF2264G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'PF2264G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element from the Terrain manuals\' own parts tables (2018 + 2019): ACDelco <b>PF2264G</b> / GM <b>55588497</b> for the 1.6L diesel (LH7). Diesel scope is <b>2018–2019 ONLY</b> per GM TSB 03-06-04-017 — <b>trap:</b> the 2020 manual still prints this row, but no 2020 Terrain diesel was sold; do not extend the entry. Oil: <b>dexos2, SAE 5W-30</b>, 5.3 qt with filter (ACEA C3 only if dexos2 is unavailable, per the manual). Aftermarket crosses are held (retailer lists conflate two different Opel filter families) — OEM rows only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'fuel-filter', make: 'GMC', model: 'Terrain', motor: 'Diesel', engine: '1.6L Diesel', y0: 2018, y1: 2019,
+        title: 'Fuel Filter — 2018–2019 GMC Terrain (1.6L Diesel LH7)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'TP1016 (GM 84186990)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'TP1016', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'TP1016', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From the Terrain manuals\' own parts tables (2018 + 2019): ACDelco <b>TP1016</b> / GM <b>84186990</b>. The filter sits on the passenger side in front of the rear tire; drain water at every oil change and replace per the fuel-filter monitor or every two years. <b>Conflict disclosed:</b> later ACDelco/WIX catalog data points to a TP1020 (WIX WF10509, a taller ~114 mm element) for this application, and the same-engine Cruze takes a third filter (TP1015) — no GM supersession document was found, so the manual number stands as this entry\'s OEM number, but <b>compare the old element\'s height before ordering</b>. Never order TP1015 for a Terrain. Diesel scope 2018–2019 only (see the oil-filter entry). No verified specific listing yet — grey rows.'
+      }
+
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
@@ -27308,7 +27465,8 @@
         { label: '1.6L Turbo', y0: 2016, y1: 2018 }
       ],
       'GMC|Terrain': [
-        { label: '2.0L Turbo', y0: 2018, y1: 2020 }
+        { label: '2.0L Turbo', y0: 2018, y1: 2020 },
+        { label: '1.6L Diesel', y0: 2018, y1: 2019 }
       ],
       'Chevrolet|Equinox': [
         { label: '2.0L Turbo', y0: 2018, y1: 2022 }
