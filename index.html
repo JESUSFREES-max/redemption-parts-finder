@@ -407,13 +407,15 @@
       'Buick': ['Encore', 'Envision', 'Encore GX', 'Envista', 'Enclave'],
       'Ram': ['1500', '2500', '3500', 'ProMaster'],
       'Dodge': ['Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Journey'],
-      'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Gladiator', 'Renegade'],
+      'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Gladiator', 'Renegade', 'Wagoneer'],
       'Nissan': ['Altima', 'Sentra', 'Rogue', 'Kicks', 'Versa', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX'],
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
-      'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI', 'Golf R'],
+      'Cadillac': ['Escalade'],
+      'Lincoln': ['Navigator'],
+      'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Taos', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI', 'Golf R'],
       'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X3 M40i', 'X4', 'X4 M40i', 'X5', 'X6', 'X7', 'Z4 M40i', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe', 'X7 M60i', 'X5 M60i', 'X6 M60i'],
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'GLC 63 AMG', 'GLE 63 AMG', 'GLS 63 AMG', 'C 43 AMG', 'GLE 53 AMG'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'LX 600', 'TX 350', 'TX 500h', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h'],
@@ -23104,6 +23106,296 @@
         ],
         companion: 'Spec: <b>DOT 4 Low-Viscosity (ISO 4925 Class 6)</b> — the genuine bottle is <b>BMW 83132405977</b> (current use-number 83135A82511); <b>Pentosin DOT 4 LV</b> is the maker equivalent. DOT 4 LV is BMW\'s required fluid for DSC cars of this generation — the same fluid as the G06 xDrive40i entries in this catalog. Plain non-LV DOT 4 does NOT meet the LV spec, and silicone DOT 5 is never BMW-approved.'
       },
+      // Batch 176 (Cadillac Escalade 2021-2025 6.2L L87 x6 — NEW MAKE 'Cadillac' + Lincoln Navigator 2018-2024 3.5L EcoBoost x9 — NEW MAKE 'Lincoln'; research in batch176-research-escalade.md / batch176-research-navigator.md: every Escalade number verified BY NAME in the Escalade's own GM owner's-manual Maintenance Replacement Parts tables (2023 p.420, 2024, 2025 identical) — oil PF63/GM 12707246 all years (dexos1 0W-20, 8.0 qt; recall 25V-274 0W-40 dexosR cap note on entry), air QUALIFIER A3244C high-capacity vs A3246C standard (both designs listed per De's both-designs rule), cabin CF206C/GM 13540923 all years (CF185/CF11966/WIX 24211 are the same physical filter per GM interchange group — one entry, not two), plugs 41-114/GM 12622441 gap 0.037-0.043 preset (NGK OE-equivalent HELD — NGK's own chart lists 41-110, not 41-114), coolant DEX-COOL 50/50 only (15.1 qt), brake fluid DOT 4 (NOT DOT 3). Navigator numbers verified BY NAME in Navigator manuals year by year — oil FL-500-S + air FA-1883 all years, cabin SPLIT FP-79 2018-21 vs FP-92 2022-24, plugs SPLIT THREE WAYS SP-550 2018-19 / SP-578 2020-21 / SP-596 2022-24, gap 0.028-0.031, coolant Motorcraft Yellow VC-13DL-G WSS-M97B57-A2, brake fluid DOT 4 LV PM-20 WSS-M6C65-A2. HELD: Navigator SP-542 (no manual names it), Navigator NGK crosses, Escalade ACDelco DEX-COOL SKU. Live rows reuse ONLY verified listings already carried for these exact numbers (PF63 Amazon B00TL5Y8YE, A3244C Amazon B07J5LR4XV, A3246C Amazon B07JBBDFSV, 41-114 Amazon B00DU255AU + eBay itm/407351963198 + itm/227166129087, FL-500-S Amazon B001KR1BQE, FA-1883 Amazon B000V53VR8, SP-578 Amazon B07TZTW6DW); all other rows grey nolisting, ZERO new search links) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Cadillac', model: 'Escalade', y0: 2021, y1: 2025,
+        title: 'Oil Filter — 2021–2025 Cadillac Escalade (6.2L V8, L87)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63 (GM 12707246)',
+        rows: [
+          { brand: 'ACDelco', part: 'PF63', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WL10255', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH10575', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'GM (OEM)', part: '12707246', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — <b>ACDelco PF63 / GM 12707246</b>, verified FOR THE ESCALADE BY NAME in its own owner\'s-manual parts table (2023 manual p.420, identical in 2024/2025): "Oil Filter — 6.2L V8 Engine (L87) — 12707246 — PF63". No year split 2021–2025. Maker crosses verified against the Escalade 6.2L by name: <b>WIX WL10255</b> (WIX 57502 is the older number for the same filter), <b>FRAM PH10575</b>. Oil: <b>dexos1 0W-20, 8.0 qt with filter</b>. <b>Recall note:</b> 2021–2024 trucks remedied under GM recall 25V-274 get a new fill cap calling for <b>0W-40 dexosR</b> — the cap on your engine is the record of which grade to use; the filter does not change. <b>Trap:</b> PF64 listings for this truck are wrong (that is a Corvette-family filter).'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Cadillac', model: 'Escalade', y0: 2021, y1: 2025,
+        title: 'Engine Air Filter — 2021–2025 Cadillac Escalade (6.2L V8, L87)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3244C (GM 84121219)',
+        rows: [
+          { brand: 'ACDelco', part: 'A3244C (GM 84121219)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07J5LR4XV?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WA10942', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12405', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Does your Escalade have the high-capacity air cleaner?',
+          helpText: 'The Escalade manual lists TWO filters by air-cleaner option: WITH the high-capacity air cleaner the filter is ACDelco A3244C (GM 84121219); WITHOUT it, A3246C (GM 84121217). Check the option label / RPO list or compare the old element\'s number before ordering — the two are not interchangeable. Not sure? Both are shown below.',
+          options: [
+            { label: 'With high-capacity air cleaner — A3244C', useEntry: true },
+            { label: 'Without high-capacity air cleaner — A3246C', oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3246C (GM 84121217)',
+              rows: [
+                { brand: 'ACDelco', part: 'A3246C (GM 84121217)', price: 'See today\'s price', where: 'Amazon',
+                  url: 'https://www.amazon.com/dp/B07JBBDFSV?tag=redemptionm06-20' }
+              ] }
+          ]
+        },
+        companion: 'Panel filter. The Escalade\'s own manual (2023 p.420, same 2024/2025) lists both designs for the L87 — <b>A3244C</b> with the high-capacity air cleaner, <b>A3246C</b> without — so this entry asks which your truck has and shows both. Maker crosses for the high-capacity element: <b>WIX WA10942</b>, <b>FRAM CA12405</b> (the FRAM cross for A3246C is held — retailer data only). <b>Trap:</b> A3295C / GM 84989107 on the same manual page is the Escalade-V (LT4) filter — not for the regular 6.2L.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Cadillac', model: 'Escalade', y0: 2021, y1: 2025,
+        title: 'Cabin Air Filter — 2021–2025 Cadillac Escalade',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF206C (GM 13540923)',
+        rows: [
+          { brand: 'ACDelco', part: 'CF206C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'CF206C', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF11966', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: '24211', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — <b>ACDelco CF206C / GM 13540923</b>, the single number in the Escalade manual\'s parts table for every year 2021–2025 (2023 p.420; same 2024/2025). <b>Why other catalogs show different numbers:</b> GM\'s own interchange data puts 13540923 in the same group as 13508023 (ACDelco CF185) — <b>FRAM CF11966</b> (whose fitment names the 2021–2025 Escalade by name) and <b>WIX 24211</b> are that same physical filter, not a competing part. One entry on purpose: order by any of these numbers and you get the filter this truck takes.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Cadillac', model: 'Escalade', y0: 2021, y1: 2025,
+        title: 'Spark Plugs — 2021–2025 Cadillac Escalade (6.2L V8, L87)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: '41-114 (GM 12622441)',
+        rows: [
+          { brand: 'ACDelco', part: '41-114', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
+          { brand: 'ACDelco', part: '41-114', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'GM (OEM)', part: '12622441', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/227166129087?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Iridium plugs, set of 8 — <b>ACDelco 41-114 / GM 12622441</b>, verified FOR THE ESCALADE BY NAME in the 2024/2025 manual parts tables ("Spark Plugs — 6.2L V8 Engine (L87) — 12622441 — 41-114"). Gap <b>0.037–0.043 in</b>, preset at the factory — the manual says do NOT re-gap. Replacement interval 97,500 miles. <b>Traps:</b> 41-110 is the older L86-era plug some sites mislist for this truck, and 41-128 / GM 12642722 is the Escalade-V (LT4) plug. The NGK OE-equivalent cross is held — NGK\'s own cross chart lists 41-110, not 41-114, so no NGK row is published rather than guessed.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Cadillac', model: 'Escalade', y0: 2021, y1: 2025,
+        title: 'Coolant / Antifreeze — 2021–2025 Cadillac Escalade (6.2L V8, L87)',
+        oemBrand: 'ACDelco (GM OEM)', oemPart: 'DEX-COOL (50/50)',
+        rows: [
+          { brand: 'ACDelco', part: 'DEX-COOL 50/50', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'DEX-COOL 50/50', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Escalade manual\'s fluids table says: "Engine Coolant — 50/50 mixture of clean, drinkable water and use only <b>DEX-COOL</b> Coolant." Nothing else goes in this truck: no green, no universal, no other OAT color. Cooling system capacity for the L87: <b>15.1 qt</b>. DEX-COOL service life is about 150,000 miles / 5 years. (No specific ACDelco jug SKU is pinned here — none was verified by name for this vehicle, so both store slots stay grey rather than link a guessed jug.)'
+      },
+      {
+        partId: 'brake-fluid', make: 'Cadillac', model: 'Escalade', y0: 2021, y1: 2025,
+        title: 'Brake Fluid — 2021–2025 Cadillac Escalade',
+        oemBrand: 'GM (OEM)', oemPart: 'DOT 4',
+        rows: [
+          { brand: 'GM (OEM)', part: 'DOT 4 Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'DOT 4 Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>GM-approved DOT 4</b> hydraulic brake fluid, verified in the Escalade\'s own manuals: the 2022 manual states the reservoir "is filled with GM approved DOT 4 brake fluid as indicated on the reservoir cap", and the 2024 fluids table lists "Hydraulic Brake System — DOT 4". Replace every 5 years per the manual. <b>Trap:</b> older GM trucks take DOT 3 — this generation of Escalade does NOT; do not carry a DOT 3 spec over from an older truck.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lincoln', model: 'Navigator', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Lincoln Navigator (3.5L EcoBoost V6)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-500-S',
+        rows: [
+          { brand: 'Motorcraft', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '57502', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH10575', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — <b>Motorcraft FL-500-S</b> (Ford AA5Z-6714-A), listed in every Navigator owner\'s-manual Motorcraft table 2018–2024 with no year split; Ford\'s Motorcraft Oil Chart groups "3.5L EB F-150 / Raptor / Expedition / Navigator / Transit — FL 500 S". Maker crosses: <b>WIX 57502</b>, <b>FRAM PH10575</b>. Oil: <b>5W-30, 6.0 qt with filter</b> (spec WSS-M2C946-B1 on 2018–2020 manuals, WSS-M2C961-A1 on 2021–2024).'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lincoln', model: 'Navigator', y0: 2018, y1: 2024,
+        title: 'Engine Air Filter — 2018–2024 Lincoln Navigator (3.5L EcoBoost V6)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1883',
+        rows: [
+          { brand: 'Motorcraft', part: 'FA-1883', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '49883', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA10262', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — <b>Motorcraft FA-1883</b> (Ford 7C3Z-9601-A), in every Navigator manual table 2018–2024, no split. Maker crosses: <b>WIX 49883</b> (WIX\'s cross table pairs it with FA1883 for the 3.5L application naming Navigator), <b>FRAM CA10262</b>.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lincoln', model: 'Navigator', y0: 2018, y1: 2021,
+        title: 'Cabin Air Filter — 2018–2021 Lincoln Navigator',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
+        rows: [
+          { brand: 'Motorcraft', part: 'FP-79', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FP-79', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP10266', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12150', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — <b>Motorcraft FP-79</b> (Ford FL3Z-19N619-A), the number in the 2018, 2019 (first printing), 2020 and 2021 Navigator manual tables. Maker crosses cover the whole 2018–2024 run: <b>WIX WP10266</b> (WIX application data names "Lincoln Navigator (2018–2026)"), <b>FRAM CF12150</b>. <b>Split:</b> 2022–2024 trucks take FP-92 — see that entry; Ford presents this as a year split, not a proven supersession, so both numbers stay listed with their years.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lincoln', model: 'Navigator', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Lincoln Navigator',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92 (KL3Z-19N619-AA)',
+        rows: [
+          { brand: 'Motorcraft', part: 'FP-92', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FP-92', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WP10266', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12150', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — <b>Motorcraft FP-92</b> (Ford KL3Z-19N619-AA), the number in the 2022, 2023 and 2024 Navigator manual tables. Same crosses as the earlier trucks: <b>WIX WP10266</b>, <b>FRAM CF12150</b>. <b>Split:</b> 2018–2021 trucks take FP-79 — see that entry. <b>Trap:</b> some "2019 Navigator" pages online list FP-92 — those are later-printing data; the 2019 first-printing manual says FP-79.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lincoln', model: 'Navigator', y0: 2018, y1: 2019,
+        title: 'Spark Plugs — 2018–2019 Lincoln Navigator (3.5L EcoBoost V6)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-550',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-550', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-550', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — <b>Motorcraft SP-550</b>, from the 2018 Navigator manual table and the 2019 first-printing manual (p.422). Gap <b>0.028–0.031 in</b>, all years of this engine. <b>Split:</b> 2020–2021 take SP-578 and 2022–2024 take SP-596 — the EcoBoost plug changed twice in this run, so order by your year. <b>Trap:</b> SP-542 is sold online as a Navigator "High Output" plug — it appears in NO Navigator manual and is not published here.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lincoln', model: 'Navigator', y0: 2020, y1: 2021,
+        title: 'Spark Plugs — 2020–2021 Lincoln Navigator (3.5L EcoBoost V6)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-578',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-578', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20' },
+          { brand: 'Motorcraft', part: 'SP-578', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — <b>Motorcraft SP-578</b>, from the 2020 (second printing, p.439) and 2021 Navigator manual tables. Gap <b>0.028–0.031 in</b>. <b>Split:</b> 2018–2019 take SP-550; 2022–2024 take SP-596. A claim that SP-594 supersedes SP-578 circulates in listings but was not verified in a Ford source for the Navigator, so it is not published here. NGK crosses are held — none was verified in NGK\'s own catalog by vehicle name in this pass.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lincoln', model: 'Navigator', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 Lincoln Navigator (3.5L EcoBoost V6)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-596',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-596', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-596', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6 — <b>Motorcraft SP-596</b>, from the 2022 (p.474), 2023 and 2024 Navigator manual tables. Gap <b>0.028–0.031 in</b>. <b>Split:</b> do not back-fill SP-578 from the 2020–2021 trucks — the plug changed at 2022. NGK cross held (none verified by vehicle name).'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lincoln', model: 'Navigator', y0: 2018, y1: 2024,
+        title: 'Coolant / Antifreeze — 2018–2024 Lincoln Navigator (3.5L EcoBoost V6)',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'VC-13DL-G (Yellow, Prediluted)',
+        rows: [
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — service this truck with <b>Motorcraft Yellow</b>: prediluted <b>VC-13DL-G</b>, spec <b>WSS-M97B57-A2</b> (concentrate VC-13-G, spec WSS-M97B57-A1), stated identically in the 2018, 2020, 2021 and 2024 Navigator manuals. Capacities vary by year and tow package (about 15.4–18.5 qt — check your year\'s manual). <b>Caution:</b> Ford\'s Orange-to-Yellow changeover ran through the 2018–2020 build years, so an early truck may still hold Orange (VC-3-B) from the factory — do not mix colors; if yours is orange, flush and convert to Yellow at service.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lincoln', model: 'Navigator', y0: 2018, y1: 2024,
+        title: 'Brake Fluid — 2018–2024 Lincoln Navigator',
+        oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'PM-20 (DOT 4 LV)',
+        rows: [
+          { brand: 'Motorcraft', part: 'PM-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'PM-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Motorcraft DOT 4 LV, PM-20</b>, spec <b>WSS-M6C65-A2</b> (ISO 4925 Class 6 low-viscosity), stated in the 2018, 2020, 2021 and 2024 Navigator manuals with no split. Fill between MIN and MAX on the reservoir. <b>Trap:</b> it must be DOT 4 <b>LV</b> — plain DOT 3 or regular DOT 4 is the wrong fluid for this truck, and the 2012 Navigator\'s DOT 3 spec does not carry over.'
+      }
+,
+      // Batch 177 (Volkswagen Taos 1.5L Turbo x5 — NEW picker model 'Taos' + Jeep Wagoneer (WS) 2022-2023 5.7L V8 x4 — NEW picker model 'Wagoneer'; research in batch177-research-taos.md / batch177-research-wagoneer.md: Taos numbers verified BY NAME from Volkswagen Group of America's own chart (2022 Taos 1.5L DNKA page, NHTSA TSB MC-10193927-0001) — oil filter 04E 115 561 H -> current 04E 115 561 AC (spin-on, NOT a cartridge; MANN W 712/95, MAHLE OC 977/1), oil VW 508 00 0W-20 4.5 qt; cabin 5Q0 819 669 charcoal (MANN CUK 26 009) — both scoped 2022 ONLY, the year the chart names; plugs 05E 905 602 C scoped 2024 ONLY per VW TSB 287R whose applicable-vehicles table names USA 2024 Taos (NGK ILKER7A8EGS 95929, torque 22 Nm; the cracked original plug 05E 905 626 warned, never the pick; the 1.4L plug 04E 905 601 B rejected); coolant G12evo TL-VW 744 L + brake fluid VW 501 14 from the Taos owner's manuals (2022 + 2024), scoped 2022-2024. HELD ENTIRELY: Taos engine air filter (VW chart lists two conflicting numbers, no ETKA/VIN read). Wagoneer scoped 2022-2023 ONLY — the 2024 Wagoneer dropped the 5.7L (manual lists 3.0L/6.4L only): oil filter WIX 57060 / Mopar MO-339 04892339 family (AMSOIL's 2022 Wagoneer 5.7L lookup names WIX 57060; FCA GPOP 9004509 lists 04892339 for the application; MO-349 Pentastar cartridge trap warned), oil Mopar 0W-20 MS-6395 7 qt from the WS manuals; cabin FRAM CF11671 family headline (aFe 35-10030C fitment names Wagoneer Series I/II by name; Mopar 68406048AA), coolant Mopar OAT MS.90032 68163848AB/68163849AB (WS manuals, 17 qt), brake fluid Mopar DOT 3 04318080AD (WS manual verbatim). HELD ENTIRELY: Wagoneer spark plugs (no maker catalog names the WS 5.7 — the SP143877AB/NGK 92145 candidate is Grand Cherokee WL data, NOT transferred) and Wagoneer engine-air OEM number (WIX WA11526 retailer-only). Live rows reuse ONLY verified listings already carried for these exact numbers (04E 115 561 H Amazon B00K3KTMRO, G12evo premix Amazon B0GZ4XNX32 + eBay itm/406192844454, Mopar coolant Amazon B017DP43ZC premix + B017DP433O concentrate); all other rows grey nolisting, ZERO new search links) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2022,
+        title: 'Oil Filter — 2022 Volkswagen Taos (1.5L Turbo)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '04E 115 561 AC',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '04E 115 561 H', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00K3KTMRO?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'W 712/95', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OC 977/1', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '04E 115 561 AC', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON can filter (not a cartridge) — Volkswagen Group of America\'s own chart for the <b>2022 Taos 1.5L Turbo (DNKA)</b> lists oil filter <b>04E 115 561 H</b>, superseded by current number <b>04E 115 561 AC</b>; the Amazon row above is the verified listing already carried in this catalog for the H number — same filter. Maker crosses from MANN/MAHLE OE-cross data for this VW number: <b>MANN W 712/95</b>, <b>MAHLE OC 977/1</b>. Oil: <b>VW 508 00, 0W-20, 4.5 qt with filter</b> (same VW chart). Scoped to 2022 — the year VW\'s chart names; the same DNKA engine runs 2023–2025 but those years are not stretched onto this entry without their own chart read.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2022,
+        title: 'Cabin Air Filter — 2022 Volkswagen Taos',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0 819 669',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '5Q0 819 669', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '5Q0 819 669', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 26 009', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Charcoal cabin element — <b>VW 5Q0 819 669</b>, the "Dust and Pollen Filter" on Volkswagen Group of America\'s chart for the 2022 Taos (the plain particulate sibling is 5Q0 819 653). Maker cross: <b>MANN CUK 26 009</b> (charcoal; CU 26 009 plain) — MANN\'s product data lists both VW numbers for it. MAHLE cabin cross held (conflicting LAK numbers). Scoped to 2022, the year VW\'s chart names.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Volkswagen', model: 'Taos', y0: 2024, y1: 2024,
+        title: 'Spark Plugs — 2024 Volkswagen Taos (1.5L Turbo)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '05E 905 602 C',
+        rows: [
+          { brand: 'NGK', part: '95929 (ILKER7A8EGS)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '95929 (ILKER7A8EGS)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '05E 905 602 C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — <b>VW 05E 905 602 C</b>, the replacement plug in Volkswagen\'s own TSB 287R (07/09/2024), whose applicable-vehicles table names the <b>USA 2024 Taos</b> by name. NGK type <b>ILKER7A8EGS</b> (stock 95929) from NGK\'s 2024 catalogue for the 1.5 TSI family; gap 0.8 mm preset; install torque <b>22 Nm</b> per the TSB. <b>Warning:</b> the plug this TSB exists to replace, 05E 905 626, cracks — never order it as the pick. <b>Trap:</b> NGK PZKER7B8EGS / VW 04E 905 601 B is the 1.4L plug, not this 1.5L. Scoped to 2024 — the year the TSB names.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Volkswagen Taos (1.5L Turbo)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU (50/50 Premixed, 1 gal)',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'The Taos owner\'s manual (Edition 01/2022) states the car is "filled at the factory with… at least 40% coolant additive <b>G 12 evo (TL-VW 744 L)</b>" — violet, mixed 40–55%. The genuine bottle above is <b>50/50 premixed</b>: pour it in straight. Rows reuse the verified G12evo premix listings already carried in this catalog. <b>Traps:</b> a secondary summary calling this car "G13" conflicts with its own manual and was rejected; never orange Dex-Cool and never green universal coolant.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Volkswagen Taos',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3 (VW 501 14)',
+        rows: [
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Taos manuals (2022 and 2024, same text) call for brake fluid to <b>VW standard 501 14</b> — the DOT 4 LV (low-viscosity, ISO 4925 Class 6) class; only if that is unavailable does the manual allow DIN ISO 4925 Class 6 / DOT 4 Class 6 fluid. <b>Trap:</b> plain DOT 4 is NOT the spec for this car.'
+      },
+      {
+        partId: 'oil-filter', make: 'Jeep', model: 'Wagoneer', y0: 2022, y1: 2023,
+        title: 'Oil Filter — 2022–2023 Jeep Wagoneer (5.7L V8)',
+        oemBrand: 'Mopar (OEM)', oemPart: 'MO-339 (04892339 family)',
+        rows: [
+          { brand: 'WIX', part: '57060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'WIX', part: '57060', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'PH10060', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mopar (OEM)', part: 'MO-339', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — the WS Wagoneer\'s 5.7L takes the <b>Mopar MO-339 (04892339 family)</b>: AMSOIL\'s application lookup for the <b>2022 Wagoneer 5.7L</b> names <b>WIX 57060</b> for this engine, WIX cross data ties 57060 to Mopar 04892339, and FCA\'s own GPOP bulletin lists the 04892339 filter for this application family. FRAM cross <b>PH10060</b>. The exact current Mopar suffix (BA/BB) is dealer-catalog territory, so the family number is headlined honestly. Oil: <b>Mopar 0W-20 full synthetic, MS-6395, 7 qt with filter</b> (WS owner\'s manual). <b>Traps:</b> MO-349 / 68191349 is the Pentastar CARTRIDGE — one digit away, completely different filter; the 3.0L Hurricane Wagoneer takes different filters again. Scoped 2022–2023: the 2024 Wagoneer dropped the 5.7L.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Jeep', model: 'Wagoneer', y0: 2022, y1: 2023,
+        title: 'Cabin Air Filter — 2022–2023 Jeep Wagoneer',
+        oemBrand: 'FRAM', oemPart: 'CF11671',
+        rows: [
+          { brand: 'FRAM', part: 'CF11671', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CF11671', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: '24579', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68406048AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box (WS manuals: replace every 12,000 miles) — published under the maker family headline <b>FRAM CF11671</b>: aFe\'s 35-10030C fitment table names the <b>Wagoneer Series I and Series II/III by name</b> for this filter family, FRAM\'s cross data pairs CF11671 with <b>WIX 24579</b> and the Mopar numbers, and Bosch\'s cabin data lists <b>Mopar 68406048AA</b> as its OEM number for the application. A reported later Mopar supersession (68535623AA) is NOT headlined — it rests on secondary data only, so confirm by VIN at a dealer if you order the Mopar box.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Jeep', model: 'Wagoneer', y0: 2022, y1: 2023,
+        title: 'Coolant / Antifreeze — 2022–2023 Jeep Wagoneer (5.7L V8)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68163849AB (50/50 Premix)',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68163849AB (50/50 Premix)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B017DP43ZC?tag=redemptionm06-20' },
+          { brand: 'Mopar (OEM)', part: '68163848AB (Concentrate)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B017DP433O?tag=redemptionm06-20' }
+        ],
+        companion: 'Mopar <b>10-Year/150,000-Mile OAT</b> coolant meeting spec <b>MS.90032</b> — the spec in the WS Wagoneer owner\'s manuals (2022 + 2023 agree); 5.7L system capacity <b>17 qt</b>. Premix <b>68163849AB</b> leads (ready to pour); concentrate <b>68163848AB</b> makes two gallons at 50/50. Rows reuse the verified Mopar coolant listings already carried in this catalog. <b>Traps:</b> never mix OAT with HOAT (the older Mopar 5-year fluid) — the manuals warn against it; Dex-Cool is not MS.90032.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Jeep', model: 'Wagoneer', y0: 2022, y1: 2023,
+        title: 'Brake Fluid — 2022–2023 Jeep Wagoneer',
+        oemBrand: 'Mopar (OEM)', oemPart: '04318080AD (DOT 3)',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '04318080AD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '04318080AD', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the WS Wagoneer owner\'s manual\'s chassis-fluids table calls for <b>Mopar DOT 3, SAE J1703</b>, verbatim. The bottle is Mopar\'s single DOT 3 / J1703 product, <b>04318080AD</b> (MS-4574) per FCA parts tables — there is no Wagoneer-specific bottle number. <b>Note:</b> DOT 4 appears in Mopar\'s general guidance for other vehicles, but it is NOT what this truck\'s own manual prints, so DOT 3 leads here.'
+      }
+
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', trim: '', engine: '', label: '' };
