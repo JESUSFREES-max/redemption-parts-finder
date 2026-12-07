@@ -190,6 +190,31 @@
         white-space: nowrap;
       }
 
+      /* ---------- De's Personal Pick (gold) ---------- */
+      .gold-band {
+        background: #fff6d5;
+        border: 2px solid #d4af37;
+        border-radius: var(--radius);
+        padding: 20px 22px;
+        margin-bottom: 18px;
+      }
+      .gold-band p { margin: 0; }
+      .gold-badge {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: #d4af37;
+        color: #33270a;
+        font-size: 0.82rem;
+        font-weight: 900;
+        white-space: nowrap;
+      }
+      .gold-band .gold-badge { margin-bottom: 10px; }
+      tbody tr.gold-pick td, tbody tr.gold-pick:nth-child(even) td {
+        background: #fff6d5;
+        border-bottom: 2px solid #d4af37;
+      }
+
       /* ---------- Buy button & pills ---------- */
       .buy-btn {
         display: inline-flex;
@@ -308,6 +333,7 @@
       @media (max-width: 640px) {
         body { font-size: 16.5px; }
         .card { padding: 20px 16px; }
+        .gold-band { padding: 18px 16px; }
         .install { padding: 20px 16px; }
 
         table, thead, tbody, tr, td { display: block; width: 100%; }
@@ -337,6 +363,7 @@
         td.part-num { white-space: normal; }
         .buy-btn { width: 100%; }
         .pill { white-space: normal; }
+        .gold-badge { white-space: normal; }
       }
     </style>
   </head>
@@ -361,6 +388,11 @@
       <section class="card">
         <h1>2010–2015 Toyota Prius Engine Water Pump — AISIN WPT-190 (OEM 161A0-29015)</h1>
         <p class="intro">The engine-loop water pump on the 2010–2015 Prius 1.8L Hybrid is electric — no belt, no pulley (this engine has no accessory belt at all). Toyota's number is 161A0-29015, and the first pick is the AISIN WPT-190 — AISIN is the OE maker of this pump. This is the exact pump De bought on Amazon in July 2026 and installed himself on a customer's 2010 Prius — his report: works great. Note: this is the ENGINE loop pump only; the inverter has its own separate pump.</p>
+      </section>
+
+      <section class="gold-band" aria-label="De's Personal Pick">
+        <span class="gold-badge">★ De's Personal Pick — I buy this one myself</span>
+        <p>Parts with this mark are the ones De has personally bought, installed and proven on real jobs — not ads, not sponsorships. This pump earns it: De bought this exact AISIN WPT-190 with his own money in July 2026 and installed it himself on a customer's 2010 Prius.</p>
       </section>
 
       <section class="card" aria-labelledby="verified-h">
@@ -410,8 +442,8 @@
               </tr>
             </thead>
             <tbody>
-              <tr>
-                <td data-label="Part"><span class="part-num">AISIN WPT-190</span><span class="badge">FIRST PICK</span></td>
+              <tr class="gold-pick">
+                <td data-label="Part"><span class="part-num">AISIN WPT-190</span><span class="badge">FIRST PICK</span><br /><span class="gold-badge">★ De's Personal Pick — I buy this one myself</span></td>
                 <td data-label="Amazon"><a class="buy-btn" href="https://www.amazon.com/dp/B00DUR65LI?tag=redemptionm06-20">See today's price on Amazon →</a></td>
                 <td data-label="eBay"><a class="buy-btn" href="https://www.ebay.com/itm/305341371144?mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1">See today's price on eBay →</a></td>
               </tr>
@@ -431,6 +463,7 @@
         <div class="h2-rule" aria-hidden="true"></div>
         <ul class="fits-list">
           <li><span class="check" aria-hidden="true">✓</span><span>Toyota Prius — 2010, 2011, 2012, 2013, 2014, 2015 (1.8L Hybrid)</span></li>
+          <li style="margin-top:8px;"><span class="check" aria-hidden="true">✓</span><span>Lexus CT 200h — 2011–2017 (1.8L Hybrid) — AISIN lists the WPT-190 for this car by name (verified fitment)</span></li>
         </ul>
       </section>
 
