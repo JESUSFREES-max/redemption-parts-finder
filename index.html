@@ -427,8 +427,9 @@
       'Infiniti': ['Q50', 'Q60'],
       'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5', 'SQ7', 'SQ8', 'RS Q8', 'RS 6 Avant'],
       'Chrysler': ['Pacifica'],
-      'Volvo': ['XC60'],
-      'Mitsubishi': ['Outlander']
+      'Volvo': ['XC60', 'XC90', 'XC40', 'S60'],
+      'Mitsubishi': ['Outlander'],
+      'Genesis': ['G70', 'G80']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -27853,6 +27854,835 @@
         companion: 'Solid rear disc, sold EACH (one per side). Brembo\'s catalog (its 08.N267.11) fits this rotor to the <b>2014–2020 Outlander by name</b> and crosses it to Mitsubishi <b>4615A125 / 4615A142 / 4615A168</b> — supersessions of the same disc; discard thickness <b>8.4 mm</b>, center bore 69 mm. <b>Trap:</b> the front discs are a different, vented 294 mm part — and the front OE number is held out of this batch on purpose (its cross family spans three Outlander generations; see the research notes) rather than guessed. No verified specific listing yet — grey rows.'
       },
 
+      // Batch 213 — built 2026-12-07 (see batch213-entries.txt).
+// Batch 213 (Genesis G70 2019-2024 — FIRST Genesis coverage in the catalog; research batch213-research-g70.md — US engine timeline: 2.0L T-GDI 2019-2023, 3.3L T-GDI V6 2019-2024, 2.5L T-GDI 2024 (2.5T parts mostly HELD, see research). Sources: Genesis owner's manuals 2023 + 2024 (lubricants tables read via manual mirrors), WIX application data (G70 2.0 named on the 26300-355xx/51334 list), Purflux/Sogefi catalog (G70 3.3 named, OE 263203LTA0), K&N catalog (33-5073 fits G70 2019-2021, cross 28113J5100), WIX WP10367 cross chain (cabin 97133-J5000, G70 2019-2022 fitment table), NGK fitment data (G70 IK 2.0 2021+ = SILZKR8H9G / 18857-09085), genuine-OEM listing + NGK dealer note (3.3T = 18852-09070 / NGK 97976, G70 19-22), Brembo catalog (front standard P 30 108 = OE 58101J5A00, D2117; front Brembo P 30 113 = Genesis OE 58101J5A51, D2145), NiBK application table + cross (rear 58302-J5A00 family), Varta OE battery catalog + US battery records (H7/94R AGM 80 Ah), Bosch catalog data (wipers 26/18). HELD: 2.5T oil/air/plugs, 3.3T air elements (twin airboxes, numbers unverified), 2.0T plugs 2019-2020 (SILZKR8H9G vs SILZKR8E8G conflict), 3.3T plugs 2023-2024, cabin 2023-2024, all rotors, coolant bottle as headline. ALL ROWS GREY) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '2.0L T-GDI', y0: 2019, y1: 2023,
+        title: 'Oil Filter — 2019–2023 Genesis G70 (2.0L T-GDI)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26300-35505',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '26300-35505', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '26300-35505', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on can — WIX\'s application list for this filter family (its 51334, the cross for the whole Hyundai 26300-355xx chain) names the <b>Genesis G70 2.0 from 2019 to 2023</b> by name, and Hyundai\'s current number for the can is <b>26300-35505</b> (superseding -35503/-35504). Engine oil per the Genesis manual: full-synthetic <b>SAE 0W-30, API SN PLUS/SP or ILSAC GF-6</b>, 6.02 US qt drain-and-refill. <b>Trap:</b> the 3.3L V6 car does NOT take this can — it uses a cartridge element (separate entry), and the 2024 2.5T filter is not verified yet. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'oil-filter', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '3.3L T-GDI V6', y0: 2019, y1: 2024,
+        title: 'Oil Filter (Cartridge) — 2019–2024 Genesis G70 (3.3L T-GDI V6)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26320-3LTA0',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '26320-3LTA0', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '26320-3LTA0', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element (no can) in a reusable housing — Purflux/Sogefi\'s manufacturer catalog names the <b>Genesis G70 3.3 T-Gdi</b> by name for this element and crosses it to Hyundai/Kia <b>26320-3LTA0</b> (the catalog prints it 263203LTA0; maker crosses FRAM CH12240ECO, MAHLE OX1048D). Engine oil per the Genesis manual: <b>SAE 5W-30, ACEA A5/B5</b>, 7.29 US qt (2024 book) drain-and-refill. <b>Trap:</b> do not order the 2.0T\'s spin-on can for this engine — the V6 has no spin-on filter at all. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'engine-air-filter', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '2.0L T-GDI', y0: 2019, y1: 2021,
+        title: 'Engine Air Filter — 2019–2021 Genesis G70 (2.0L T-GDI)',
+        oemBrand: 'Hyundai/Kia (OEM)', oemPart: '28113-J5100',
+        rows: [
+          { brand: 'Hyundai/Kia (OEM)', part: '28113-J5100', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Kia (OEM)', part: '28113-J5100', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Single panel element in the passenger-side airbox — K&N\'s own catalog (its 33-5073) fits this element to the <b>Genesis G70 2019–2021</b> by name and cross-references <b>28113-J5100</b>, the element the G70 shares with its Kia Stinger platform-mate. <b>Traps:</b> the 3.3L V6 uses TWO separate airboxes with different elements (not verified yet — do not order this panel for a V6 car), and 2022–2023 2.0T coverage is held until the facelift airbox is confirmed unchanged. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'cabin-air-filter', make: 'Genesis', model: 'G70', y0: 2019, y1: 2022,
+        title: 'Cabin Air Filter — 2019–2022 Genesis G70 (all engines)',
+        oemBrand: 'Hyundai/Kia (OEM)', oemPart: '97133-J5000',
+        rows: [
+          { brand: 'Hyundai/Kia (OEM)', part: '97133-J5000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Kia (OEM)', part: '97133-J5000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box (the manual\'s climate-control air filter). The WIX <b>WP10367</b> cross chain ties this element to Hyundai/Kia <b>97133-J5000</b>, and the fitment table for that chain names the <b>2019–2022 Genesis G70</b> directly — the same OE number as the 2019–2020 Santa Fe / Stinger / Telluride cabin element. <b>Conflict disclosed:</b> a second aftermarket family (FRAM CF10735 / WIX 24300) is also marketed for this car; the J5000/WP10367 chain is the one with a named G70 fitment table, so it headlines — compare the old element\'s size before ordering, and 2023–2024 cars are held pending a Genesis catalog check. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'spark-plugs', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '2.0L T-GDI', y0: 2021, y1: 2023,
+        title: 'Spark Plugs — 2021–2023 Genesis G70 (2.0L T-GDI)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '18857-09085',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '18857-09085', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '18857-09085', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'NGK\'s fitment data names the <b>Genesis G70 (IK) 2.0 T-GDi, 2021 on</b> for its <b>SILZKR8H9G</b> Laser Iridium (stock 95448) and gives the Hyundai OE reference as <b>18857-09085</b> — 4 plugs, iridium, replace at <b>42,000 miles</b> per the Genesis maintenance schedule (turbo engines get the short interval). <b>Held years:</b> the 2019–2020 2.0T plug is NOT published — sources conflict (a supplier cross points to SILZKR8E8G / 18849-08080 for those years), so confirm the number on the plug that comes out of a 2019–2020 car before ordering. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'spark-plugs', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '3.3L T-GDI V6', y0: 2019, y1: 2022,
+        title: 'Spark Plugs — 2019–2022 Genesis G70 (3.3L T-GDI V6)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '18852-09070',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '18852-09070', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '18852-09070', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The genuine Hyundai plug for the 3.3 twin-turbo is <b>18852-09070</b> — the plug inside is NGK stock <b>97976</b>, which NGK makes for Hyundai/Kia/Genesis dealers only (that is why the NGK-box version is so hard to find); the genuine listing names the <b>G70 2019–2022</b> (plus Stinger/G80/G90 3.3T) by name. 6 plugs, iridium, replace at <b>42,000 miles</b> per the Genesis schedule. <b>Traps:</b> do not substitute the 2.0T plugs, and the 2023–2024 V6 plug is held — the verified listing caps at 2022, so a 2023–2024 car confirms by VIN before ordering. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'Genesis', model: 'G70', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — 2019–2024 Genesis G70 (all engines)',
+        oemBrand: 'Genesis/Hyundai (OEM spec)', oemPart: 'Phosphate-Based Ethylene Glycol (P-HOAT)',
+        rows: [
+          { brand: 'Genesis/Hyundai (OEM)', part: 'Phosphate-Based Ethylene Glycol Coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis/Hyundai (OEM)', part: 'Phosphate-Based Ethylene Glycol Coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Genesis owner\'s manual\'s lubricants table (2023 and 2024 books) calls for a <b>mixture of antifreeze and water — phosphate-based ethylene glycol coolant for an aluminum radiator</b> (the pink P-HOAT family). Capacities: 2.0T <b>7.68 US qt</b>, 3.3T <b>9.84 US qt</b> (2023 book); the 2024 book prints 2.5T 8.9 L / 3.3T 10.5 L plus a separate liquid-cooled-intercooler circuit on the 2.5T. First change at <b>120,000 miles or 120 months</b>, then every 30,000 miles / 24 months. Hyundai\'s genuine bottle for this chemistry is Long Life Coolant <b>00232-19010</b> (concentrate — mix 50/50 with distilled water); it is named here as the genuine bottle, not headlined, because no source ties that bottle number to the G70 by name. <b>Traps:</b> never green/universal or orange OAT coolant, never mix chemistries. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Genesis', model: 'G70', y0: 2019, y1: 2024,
+        title: 'Brake Fluid (DOT 4) — 2019–2024 Genesis G70 (all engines)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'DOT 4 (FMVSS116 DOT-4)',
+        rows: [
+          { brand: 'Genesis (OEM)', part: 'DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM)', part: 'DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the G70 owner\'s manual\'s lubricants table calls for brake fluid <b>\"As required — FMVSS116 DOT-4\"</b> (2024 book, read directly; the spec carries across the IK run). Check the reservoir cap — it is the final word. <b>Traps:</b> never DOT 5 silicone, and do not downgrade to DOT 3 on a car whose cap/table says DOT 4. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'transmission-fluid', make: 'Genesis', model: 'G70', y0: 2019, y1: 2024,
+        title: 'Transmission Fluid (ATF SP-IV-RR) — 2019–2024 Genesis G70 (8-speed automatic)',
+        oemBrand: 'Genesis/Hyundai (OEM spec)', oemPart: 'GS ATF SP-IV-RR',
+        rows: [
+          { brand: 'Genesis/Hyundai (OEM)', part: 'GS ATF SP-IV-RR', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis/Hyundai (OEM)', part: 'GS ATF SP-IV-RR', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — both the 2023 and 2024 G70 manuals\' lubricants tables say the same thing: <b>GS ATF SP-IV-RR — Genesis/Hyundai genuine ATF SP-IV-RR, or another brand meeting that specification approved by Genesis</b>; total capacity <b>9.72 US qt (9.2 L)</b> (a service fill takes less). <b>Traps:</b> SP-IV-RR is the rear-drive 8-speed fluid — it is NOT interchangeable with the front-drive SP-IV/SP4M-1 bottles, and generic \"multi-vehicle ATF\" is not the spec. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'differential-fluid', make: 'Genesis', model: 'G70', y0: 2024, y1: 2024,
+        title: 'Rear Differential Fluid (GL-5 75W-85) — 2024 Genesis G70',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'Hypoid Gear Oil API GL-5 SAE 75W-85',
+        rows: [
+          { brand: 'Genesis (OEM)', part: 'Hypoid Gear Oil API GL-5 SAE 75W-85', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM)', part: 'Hypoid Gear Oil API GL-5 SAE 75W-85', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2024 G70 manual\'s lubricants table, read directly: rear differential <b>without LSD — 1.2 L (2.5T) / 1.3 L (3.3T)</b> of HYPOID GEAR OIL <b>API GL-5 SAE 75W/85</b> (SK HK SYN GEAR OIL 75W85 or equivalent); <b>with LSD — 1.3 / 1.4 L</b> of the LSD-spec 75W85 (SK HK JL SYN LSD GEAR OIL 75W85 PLUS or SYN GEAR OIL 75W85 FM PLUS) — the LSD car needs the friction-modified oil, the open-diff oil is not a substitute. Front differential (AWD) takes 0.7 L of the same GL-5 75W-85. Scoped to 2024 — the only G70 manual whose differential table was read this pass; earlier years are held, not assumed. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Genesis', model: 'G70', y0: 2019, y1: 2024,
+        title: '12V Battery — 2019–2024 Genesis G70 (all engines)',
+        oemBrand: 'BCI Group Size', oemPart: 'H7 (94R) AGM, 80 Ah',
+        rows: [
+          { brand: 'Genesis spec', part: 'H7 (94R) AGM', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: 'H7 (94R) AGM', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The battery lives in the <b>trunk</b>, not under the hood. Varta\'s OE application catalog gives the G70 an <b>AGM battery, 80 Ah / 800 A, 315 × 175 × 190 mm, positive on the right</b> — the H7 case (BCI <b>94R</b>) — and states the same battery fits the 2.0T and 3.3T cars; US battery records agree (Group 94R, AGM, every year 2019 on) and the factory spec sheet lists an 80 Ah battery. <b>Match the size and rating printed on your current battery\'s label</b> and replace AGM with AGM. <b>Trap:</b> smaller H5 claims circulate online for other markets — they conflict with the OE catalog data for this car. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-pads', make: 'Genesis', model: 'G70', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads (Standard Brakes) — 2019–2024 Genesis G70',
+        oemBrand: 'Hyundai/Kia (OEM)', oemPart: '58101-J5A00',
+        rows: [
+          { brand: 'Hyundai/Kia (OEM)', part: '58101-J5A00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Kia (OEM)', part: '58101-J5A00', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For cars WITHOUT the Brembo brake package: FMSI <b>D2117</b> shape, Akebono calipers, 320 mm front discs — Brembo\'s catalog (its P 30 108, WVA 22841–22843) cross-lists Kia/Hyundai <b>58101-J5A00</b> (family suffix -J5A05) for this shape, and the G70 fitment data scopes it to the non-Brembo cars. <b>BOTH-DESIGNS RULE:</b> G70s with the Brembo package (red branded calipers, 350 mm front discs — standard on most 3.3T Sport cars, optional on 2.0T) take a completely different pad — see the Brembo entry and check your calipers before ordering. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-pads', make: 'Genesis', model: 'G70', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads (Brembo Brakes) — 2019–2024 Genesis G70',
+        oemBrand: 'Genesis (OEM)', oemPart: '58101-J5A51',
+        rows: [
+          { brand: 'Genesis (OEM)', part: '58101-J5A51', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM)', part: '58101-J5A51', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For cars WITH the Brembo brake package only: FMSI <b>D2145</b> shape, Brembo 4-piston calipers, 350 mm front discs — Brembo\'s own catalog (its P 30 113, WVA 22858–22860) lists the OE number as <b>Genesis 58101-J5A51</b> (Kia family 58101-J5A50/-J5A55; maker crosses Wagner ZD2145, EBC DP42356R). <b>How to tell:</b> Brembo cars have branded red calipers and visibly larger front discs; standard cars take the D2117 pad in the other entry — the two pads do NOT interchange. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-pads', make: 'Genesis', model: 'G70', y0: 2019, y1: 2024,
+        title: 'Rear Brake Pads — 2019–2024 Genesis G70 (all engines)',
+        oemBrand: 'Hyundai/Kia (OEM)', oemPart: '58302-J5A00',
+        rows: [
+          { brand: 'Hyundai/Kia (OEM)', part: '58302-J5A00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Kia (OEM)', part: '58302-J5A00', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Mando rear calipers, FMSI D1816-group shape — NiBK\'s manufacturer application table assigns this rear pad to the <b>G70 for every engine</b> (2.0 and 3.3), and its cross lists <b>58302-J5A00</b> and <b>58302-J5A25</b> in the same pad family (supersession pair — either number on the box is this shape; confirm by VIN). Brembo\'s rear P30104N is likewise named for the G70/Stinger rear. <b>Trap:</b> the G70 has an electric parking brake — put the EPB in service mode before pushing the rear pistons back, or the caliper motors get damaged. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'wiper-blades', make: 'Genesis', model: 'G70', y0: 2019, y1: 2024,
+        title: 'Wiper Blades — 2019–2024 Genesis G70',
+        oemBrand: 'Genesis (OEM sizes)', oemPart: '26 in (driver) / 18 in (passenger)',
+        rows: [
+          { brand: 'Genesis (OEM sizes)', part: '26 in driver blade', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM sizes)', part: '18 in passenger blade', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Driver side takes a <b>26-inch</b> blade, passenger side an <b>18-inch</b> blade, standard hook arms, no rear blade (sedan) — Bosch\'s catalog data fits the G70 by name with exactly those Bosch blade lengths (26 in front-left, 18 in front-right), and the size guides for the whole IK run agree. Any quality 26 in + 18 in hook-fit pair matches the factory sizes. No Genesis OE blade part number was verified this pass, so the entry headlines the verified sizes rather than a guessed number. No verified specific listing yet — grey rows.'
+      },
+      // Batch 214 — built 2026-12-07 (see batch214-entries.txt).
+// Batch 214 (Volvo XC90 2016-2024 SPA x12 — oil filter, engine air, cabin, spark plugs, coolant spec, brake fluid spec, 12V battery, front pads, rear pads, front rotors, rear rotors, front wiper blades; research batch214-research-xc90.md — MANN-FILTER HU 8014 z OEM data naming Volvo 31372212/32140029 with XC90 II fitment, Volvo US parts catalog 31370089 air insert for XC90 2016-2025 with MANN C 29 021, dealer catalog data for cabin 31407748/31407747 on XC90 2016+, Denso 32290011KT fitment naming 2016 XC90 T5/T6 + VolvoPartsGiant supersession 32290011 replacing 31673604/31380014, Volvo Support XC90 pages + XC90 owner's manual spec tables for coolant, brake fluid and the H7/H8 AGM battery tables, Volvo's own XC90 specification sheet (front disc 345 mm / rear 320 mm for all in-scope engines, 366/340 only for B4204T35), Brembo catalog data for pads and ATE disc data for rotors naming the XC90 II, Trico catalog OE data 31349377/32341610 for the 24+20 front wipers. HELD: rear wiper blade (13 vs 14 in conflict, no primary), 366/340 mm brakes, Recharge/T8 spark plugs (not verified this pass — plug entry scoped to T5/T6/B5/B6 on its face), coolant premix bottle number, support-battery entry. ALL ROWS GREY) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Oil Filter — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31372212 / 32140029',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 8014 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31372212', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element in the housing on top of the engine — every in-scope XC90 (T5, T6, B5, B6) uses this same filter. MANN-FILTER\'s own data pairs its <b>HU 8014 z</b> with Volvo OE numbers <b>31372212 and 32140029</b> (31372214 is in the same family) and fits it to the XC90 II. <b>Trap:</b> the 2003–2014 first-generation XC90 takes a different filter — do not order by the XC90 name alone. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'engine-air-filter', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Engine Air Filter — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31370089',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 29 021', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31370089', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element in the air box — one element for every in-scope XC90 engine. Volvo\'s US parts catalog lists <b>31370089</b> as the air filter insert for the 2016–2025 XC90, and MANN\'s own catalog lists its <b>C 29 021</b> against that OE number for the XC90 II (about 285 × 234 × 60 mm). <b>Trap:</b> 8638600 is the FIRST-generation (2003–2014) XC90 element — it does not fit this car. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'cabin-air-filter', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Cabin Air Filter — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31407748 (multi / activated carbon)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: '31407748 (Multi Filter)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31407748 (Multi Filter)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The filter sits under the passenger side of the dash. Volvo sells TWO filters for this same XC90 housing: the <b>multi filter 31407748</b> (activated carbon — the one headlined here; dealer sites show it superseded by <b>32462532</b>) and the standard particle filter <b>31407747</b> — either drops in, the carbon one is the better buy. <b>Trap:</b> cars equipped with Volvo\'s Advanced Air Cleaner use a DIFFERENT filter — order by VIN if your car has it. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'spark-plugs', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Spark Plugs — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6)',
+        oemBrand: 'Volvo (OEM)', oemPart: '32290011 (kit of 4; replaces 31673604)',
+        rows: [
+          { brand: 'NGK', part: '95660 (ILKER7A8EGS)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '32290011 (kit of 4)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One plug per cylinder, four total, under individual coils. The current Genuine Volvo kit is <b>32290011</b> — it <b>replaces 31673604 and 31380014</b>, so a box with either older number is the same plug family, not a wrong part; Denso\'s fitment list for this kit names the XC90 T5 and T6 by name. NGK\'s <b>95660</b> cross-lists the Volvo numbers in its own OE data. Plugs come pre-gapped at <b>0.7 mm (0.028 in)</b> — check, don\'t re-gap the fine-wire electrode. <b>Torque conflict disclosed:</b> IPD/FCP list 18 Nm for this kit while a secondary XC90 spec page claims about 28 Nm (21 ft-lb) — follow the figure printed with the plugs you buy. Volvo schedules plugs at 60,000 miles. <b>Scope:</b> verified for the T5 / T6 / B5 / B6 cars — the T8 / Recharge plug-in hybrid is not covered by this entry. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Coolant / Antifreeze — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6)',
+        oemBrand: 'Volvo (OEM spec)', oemPart: 'Volvo-approved ready-mixed coolant (concentrate 31439721)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: '31439721 (Concentrate, mix 50/50)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31439721 (Concentrate, mix 50/50)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Volvo\'s own XC90 support pages and the XC90 owner\'s manual prescribe <b>ready-mixed coolant approved by Volvo</b>; if you use concentrate, mix it <b>50% with water of approved quality</b>. The Genuine concentrate is <b>31439721</b>. Never mix in a universal coolant: Volvo warns non-approved coolant can impair the cooling system and damage the engine. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Brake Fluid — 2016–2024 Volvo XC90',
+        oemBrand: 'Volvo (OEM spec)', oemPart: 'Volvo Original Brake Fluid (DOT 4 / DOT 5.1 / ISO 4925 Class 6)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: 'Volvo Original Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: 'Volvo Original Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Volvo\'s XC90 support pages and the XC90 owner\'s manual specify <b>Volvo Original brake fluid, or an equivalent meeting DOT 4, DOT 5.1 and ISO 4925 Class 6 combined</b> (a low-viscosity fluid — plain DOT 4 off the shelf is not automatically the same thing). <b>Never DOT 5 silicone</b>, and never mix types. Volvo treats brake-fluid work as workshop work. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: '12V Battery — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6)',
+        oemBrand: 'Volvo spec (AGM)', oemPart: 'H7 AGM (80Ah) or H8 AGM (95Ah)',
+        rows: [
+          { brand: 'Volvo spec', part: 'H7 AGM (12V-80Ah, 800 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'H8 AGM (12V-95Ah, 850 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The main 12-volt battery lives in the CARGO area (jump-start posts are under the hood). The XC90 owner\'s manual\'s battery table lists TWO AGM fitments by equipment: <b>H7 — 80 Ah, 800 CCA, 315 × 175 × 190 mm</b> and <b>H8 — 95 Ah, 850 CCA, 353 × 175 × 190 mm</b>. The manual\'s own caution: replace with the <b>same size, cold-start capacity and type as the label on your current battery</b> — AGM only, never a plain flooded battery in this start/stop car. Separate part: most cars also carry a small <b>support battery</b> in the engine bay (AGM, 12V, 10 Ah, 170 CCA). No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-pads', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Front Brake Pads — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6, 345 mm discs)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31445975 (family — FMSI D1865)',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31445975', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pad shape <b>FMSI D1865</b>, OE family <b>31445975 / 31445976</b> (31476722 / 31476723 and 31665288 are in the same cross family) — Brembo\'s own catalog ties exactly those OE numbers to its <b>P 86 027</b> and fits it to the XC90 II. Volvo\'s own XC90 specification sheet gives a <b>345 mm front disc for every in-scope engine</b>, so these cars take this one pad — no size split to guess at. <b>Not this entry:</b> the larger 366 mm front brake fitted with engine B4204T35 (T8 / Polestar territory) takes different pads — held until a primary number verifies; if your front disc measures about 366 mm, do not order these. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-pads', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Rear Brake Pads — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31471265 (family — FMSI D1821)',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 029', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 029', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31471265', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One rear pad serves the in-scope XC90 rear brake: shape <b>FMSI D1821</b>, OE family <b>31471265 / 31471266</b> (31400432, 31445621 / 31445622, 32233035 and 32287446 sit in the same cross list) — Brembo\'s own catalog ties them to its <b>P 86 029</b> and fits it to the XC90 II by name. <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. <b>Scope:</b> the 340 mm rear brake fitted with engine B4204T35 is not covered here. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-rotors', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Front Brake Rotors — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6, 345 mm)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31400569',
+        rows: [
+          { brand: 'Brembo', part: '09.C937.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.C937.11', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zimmermann', part: '610.3731.20', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31400569', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The <b>345 × 30 mm</b> vented front disc (minimum thickness <b>27.5 mm</b>) — Volvo\'s XC90 specification sheet gives 345 mm front discs for every in-scope engine. ATE\'s disc data ties Volvo <b>31400569</b> to Brembo <b>09.C937.11</b> for the XC90 II, and Zimmermann\'s <b>610.3731.20</b> is its Coat Z disc for the same car. <b>Disclosed alternate:</b> a second 345 × 30 mm disc, Brembo 09.C936.11, also appears for XC90 II cars in catalog data, but its OE number could not be tied from a primary source — confirm by VIN if a supplier substitutes it. <b>Scope warning:</b> the 366 mm front disc (engine B4204T35) is a different part and is held. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-rotors', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Rear Brake Rotors — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6, 320 mm)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31400779',
+        rows: [
+          { brand: 'Brembo', part: '09.C939.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.C939.11', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zimmermann', part: '610.3730.20', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31400779', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The <b>320 × 20 mm</b> VENTED rear disc (minimum thickness <b>17.5 mm</b>) — Volvo\'s XC90 specification sheet gives 320 mm rear discs for every in-scope engine. ATE\'s disc data ties Volvo <b>31400779</b> (later number 31687441) to Brembo <b>09.C939.11</b> for the XC90 II, and Zimmermann\'s <b>610.3730.20</b> is its disc for the same fitment. <b>Disclosed alternate:</b> cross lists also show a second 320 mm family, Volvo 31400778 / Brembo 09.C938.11, on XC90 II cars — same dimensions, different OE family, so confirm by VIN before ordering. <b>Scope warning:</b> the 340 mm rear disc (engine B4204T35) is a different part and is held. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'wiper-blades', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+        title: 'Front Wiper Blades — 2016–2024 Volvo XC90 (24″ driver / 20″ passenger)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31349377 (front set; current number 32341610)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: '31349377 (Front set, 24in + 20in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31349377 (Front set, 24in + 20in)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pair only: <b>24 in driver side, 20 in passenger side</b>, 19 mm push-button arms. Trico\'s own catalog data lists its XC90 front blades against Volvo OE numbers <b>31349377 and 32341610</b> (the same set family; 32282838 also appears for this set) in exactly those two sizes, and Bosch\'s XC90 front set agrees on 24 + 20 in. <b>Washer-jet warning:</b> many XC90s spray washer fluid from nozzles ON the wiper arms — Trico\'s fitment note for this car says to check for spray-nozzle interference, so buy blades made for the XC90\'s washer-arm design, not a universal blade that blocks the jets. <b>Held:</b> the rear blade is not in this entry — published sizes conflict (13 vs 14 in) with no primary source to settle it. No verified specific listing yet — grey rows.'
+      },
+      // Batch 215 — built 2026-12-07 (see batch215-entries.txt).
+// Batch 215 (Chrysler Pacifica 2017-2026 DEPTH x10 — follow-up to Batch 210; research batch215-research-pacifica-depth.md — belt numbers from the Pacifica belt guide + Continental/Dayco 6PK2013 cross (gas 05281261AA) and FCA TSB 09-004-23 Rev. A via NHTSA (Hybrid 05281296AA, tensioner 05281615AA); thermostat 68217305AH and water pump 68237801AB from Pacifica-specific Pentastar guides with supersession chains; coils 68223569AD from OEM Mopar product data naming Pacifica 2017-2026; alternator amperage split 160A 56029731AA / 180A 56029732AC / 220A 56029733AC corroborated by FCA generator bulletin 9100338; engine-oil spec and the 2017-2020 bulb numbers read directly from the Pacifica owner's-manual tables. HELD: rear brake pads (D1901 shape solid, no primary source names the Mopar OE number), front + rear rotors (OE candidates rest on single secondary / VIN-specific sources), starter (no primary number reached), PCV valve (interval verified, number not), oil filter housing assembly (no picker category exists for it). ALL ROWS GREY) built 2026-12-07.
+      {
+        partId: 'serpentine-belt', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2017, y1: 2026,
+        title: 'Serpentine Belt — 2017–2026 Chrysler Pacifica (3.6L V6, gas)',
+        oemBrand: 'Mopar (OEM)', oemPart: '05281261AA',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '05281261AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '05281261AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front accessory drive belt, gas vans only — it drives the alternator, A/C compressor and the water pump. The Pacifica belt data names Mopar <b>05281261AA</b> for the gas engine (also written 5281261AA — the leading zero is Mopar formatting, same part), and the belt makers\' cross for this belt (the 6PK2013 family) lists the same Chrysler number. <b>Split warning:</b> the Hybrid takes a DIFFERENT, shorter belt (05281296AA — see the Hybrid entry); the two do not swap. Chrysler\'s schedule: inspect the belt, tensioner and idlers at every service and replace the belt at 150,000 miles or 10 years. A squealing Hybrid-era fix does not apply here — that campaign was Hybrid-only. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'serpentine-belt', make: 'Chrysler', model: 'Pacifica', motor: 'Hybrid', engine: '3.6L V6 Hybrid', y0: 2017, y1: 2026,
+        title: 'Serpentine Belt — 2017–2026 Chrysler Pacifica Hybrid (3.6L V6)',
+        oemBrand: 'Mopar (OEM)', oemPart: '05281296AA',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '05281296AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '05281296AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front accessory drive belt, Hybrid only — shorter than the gas van\'s belt because the Hybrid\'s accessory layout differs. FCA\'s own bulletin (TSB 09-004-23 Rev. A) names <b>05281296AA</b> as the CORRECT belt for the Pacifica Hybrid, paired with tensioner <b>05281615AA</b> (also written 5281296AA — same part). <b>Known issue:</b> on 2022–2023 Hybrids a squealing belt can be Customer Satisfaction Notification <b>47A</b> — the dealer fits two added idler pulleys, a new tensioner and a new belt (kit CCZP47A1AA) free; ask before paying for a belt job on those years. <b>Split warning:</b> gas vans take 05281261AA instead — do not swap them. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'thermostat', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Thermostat & Housing Assembly — 2017–2026 Chrysler Pacifica (3.6L V6, gas + Hybrid)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68217305AH',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68217305AH', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68217305AH', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Pacifica\'s thermostat is NOT a loose thermostat — it is an electronically controlled (heated) thermostat built into its housing, sold only as the complete assembly: thermostat, housing, seal and heater in one unit. Current Mopar number <b>68217305AH</b>, superseding 68217305AD / AF / AG (any of those suffixes on a box is the same job; AH is the latest). The classic failure is the heater element burning out — code <b>P0597</b> — or the housing weeping coolant. The housing has the system bleeder screw on it; refill with the Mopar OAT coolant in this catalog and bleed before road-testing. Dorman\'s cross for this assembly is 902-3114. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'water-pump', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Water Pump — 2017–2026 Chrysler Pacifica (3.6L V6, gas + Hybrid)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68237801AB',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68237801AB', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68237801AB', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Belt-driven mechanical pump — the main engine pump is the SAME for the gas van and the Hybrid (the Hybrid\'s extra battery and power-electronics loops use separate electric pumps; do not confuse them with this one). Mopar <b>68237801AB</b> supersedes 68237801AA. FCA issued a leak-inspection procedure for this pump family (STAR S2307000002) — a weep at the pump is the usual failure, not a sudden stop. The passenger-side engine-mount bracket must come off to change it, and the serpentine belt comes off first, so a tired belt and the thermostat housing are smart while-you-are-in-there companions. <b>Confirm the number against your VIN before ordering</b> — transverse Pentastar pumps look alike across models. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'ignition-coils', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Ignition Coils — 2017–2026 Chrysler Pacifica (3.6L V6, gas + Hybrid)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68223569AD',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68223569AD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68223569AD', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Coil-on-plug — one coil per cylinder, six total, sold EACH. Mopar <b>68223569AD</b> is the current coil for the Pacifica\'s upgraded Pentastar, superseding 68223569AB and 68223569AC; OEM Mopar product data names the Pacifica 2017–2026 for this exact number. <b>Trap:</b> the earlier Pentastar coil family (5149168AJ era) does NOT fit the Pacifica\'s PUG engine even though both are \"3.6L coils.\" Diagnose before replacing: swap the suspect coil to another cylinder and see whether the misfire code follows it. The rear bank hides under the intake plenum — budget plenum gaskets if you are doing rear-bank coils or plugs. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'alternator', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2017, y1: 2026,
+        title: 'Alternator — 2017–2026 Chrysler Pacifica (3.6L V6, gas)',
+        oemBrand: 'Mopar (OEM)', oemPart: '56029733AC (220 Amp)',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '56029733AC (220 Amp)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '56029733AC (220 Amp)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Gas vans only — the Hybrid has NO belt-driven alternator (a DC-DC converter charges its 12V system). <b>Three amperages were fitted, and they do not swap blindly:</b> 160 Amp = <b>56029731AA</b>, 180 Amp = <b>56029732AC</b> (supersedes AB), 220 Amp = <b>56029733AC</b> (supersedes AB; the number on this entry). Higher trims with rear A/C and heavy electrical loads usually carry the 220A unit. <b>Match the amperage printed on your old alternator\'s label, or confirm by VIN, before ordering</b> — the wrong rating causes charging faults. FCA\'s generator bulletin (9100338) covers this alternator family: check the 2-way field/sense connector and the B+ stud connection before condemning the unit. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'engine-oil', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Engine Oil — 2017–2026 Chrysler Pacifica (3.6L V6, gas + Hybrid)',
+        oemBrand: 'Mopar spec', oemPart: 'SAE 0W-20 (MS-6395), 5.0 qt',
+        rows: [
+          { brand: 'Engine oil spec', part: '0W-20 full synthetic (MS-6395)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Engine oil spec', part: '0W-20 full synthetic (MS-6395)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Pacifica owner\'s-manual specification for BOTH the gas 3.6L and the Hybrid\'s 3.6L: <b>SAE 0W-20 full synthetic meeting Chrysler MS-6395</b>, <b>5.0 qt with the filter</b>. <b>Trap:</b> other Pentastar vehicles take 6.0 qt — the Pacifica takes five; overfilling by copying a Grand Cherokee or Wrangler spec is the classic mistake. Never exceed 12 months between changes even on the Hybrid, where the gas engine may rarely run. The filter is the Mopar 68191349AC cartridge in this catalog. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'headlight-bulb', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2020,
+        title: 'Headlight Bulbs — 2017–2020 Chrysler Pacifica (by housing type)',
+        oemBrand: 'Bulb spec (owner\'s manual)', oemPart: '9005HL+ / H11LL / D3S by housing',
+        rows: [
+          { brand: 'By bulb number', part: '9005 (projector low / all high beams)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'By bulb number', part: 'H11 (reflector low beam)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From the Pacifica owner\'s-manual Exterior Bulbs table (the 2017, 2019 and 2020 books agree) — the low beam depends on which headlamp your van was built with: <b>projector halogen low beam = 9005HL+</b>, <b>reflector halogen low beam = H11LL</b>, <b>HID low beam = D3S</b>, and <b>ALL high beams = 9005LL</b>. Read the number off the bulb coming out before ordering — trim names alone do not settle which housing a van has. <b>Scope note:</b> 2021-and-newer Pacificas use LED headlamps serviced at the dealer, so this entry stops at 2020 on purpose. Never touch a halogen bulb\'s glass with bare fingers. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-light-bulb', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2020,
+        title: 'Brake / Stop-Turn Bulb — 2017–2020 Chrysler Pacifica (W21/5WLL)',
+        oemBrand: 'Bulb spec (owner\'s manual)', oemPart: 'W21/5WLL',
+        rows: [
+          { brand: 'By bulb number', part: 'W21/5WLL', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'By bulb number', part: 'W21/5WLL', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From the Pacifica owner\'s-manual Exterior Bulbs table: the replaceable stop/turn bulb in the bodyside tail lamp is <b>W21/5WLL</b> (a dual-filament wedge bulb — one bulb does stop and turn). The liftgate backup lamp is a <b>W21W</b>. Everything else at the rear — tail, side-marker running light and the high stop lamp — is LED and serviced at the dealer as an assembly, so if a tail LIGHT (not the stop/turn) is out, a bulb will not fix it. <b>Scope note:</b> scoped 2017–2020 with the manual bulb tables; later vans are LED at the rear. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'fog-light', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2020,
+        title: 'Fog Lamp Bulb — 2017–2020 Chrysler Pacifica (H11LL, halogen fog lamps)',
+        oemBrand: 'Bulb spec (owner\'s manual)', oemPart: 'H11LL',
+        rows: [
+          { brand: 'By bulb number', part: 'H11LL', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'By bulb number', part: 'H11LL', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From the Pacifica owner\'s-manual Exterior Bulbs table: vans with HALOGEN front fog lamps take an <b>H11LL</b> bulb, reached by peeling back the front wheel liner. <b>Split warning:</b> vans with LED fog lamps have no replaceable bulb — the lamp is serviced at the dealer as an assembly — so check which lamp your van has before ordering a bulb. Scoped 2017–2020 with the manual bulb tables. No verified specific listing yet — grey rows.'
+      },
+      // Batch 216 — built 2026-12-07 (see batch216-entries.txt).
+// Batch 216 (Volvo S60 2019-2024 SPA x11 — oil filter, engine air, cabin, spark plugs, coolant spec, brake fluid spec, transmission fluid spec, 12V battery, front pads QUALIFIER 322/345, rear pads BOTH DESIGNS, rear rotors 302-only; research batch216-research-s60.md — MANN-FILTER HU 8014 z applicability naming S60 III (224) B3/B4/B5 with Volvo OE 31372212/32140029, MANN C 29 021 / Volvo 31370089 catalog data naming S60 III, MANN-FILTER's own CUK 34 003 page listing S60 III (OE family 31404470/31407747), VolvoPartsGiant supersession 32290011 replacing 31673604/31380014 for S60 T5/T6/B5/T8 with NGK 95660 = ILZKAR8J8SY cross, S60 owner's manual spec pages for coolant / brake fluid / AW1 transmission fluid, Volvo Support S60 starter + support battery tables, Brembo catalog data for front pads P 86 028 / P 86 027 and rear pads P 86 030 (OE 31423653) + P 86 029 (OE 31471265) both fitted to S60 III, Brembo 08.D249.11 / Volvo 31423721 rear disc fitted to S60 III. HELD: front rotors (no S60-named OE/Brembo disc line verified; XC60's 31400569 NOT assumed across), rear rotors 320 mm, wiper blades (no primary set line + AquaBlade variants), coolant concentrate bottle 31439721 for S60 (XC60-verified only), support-battery entry. ALL ROWS GREY) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Volvo S60 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31372212 / 32140029',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 8014 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31372212', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element in the housing on top of the engine — every US S60 III (T5, T6, B5) uses this same filter. MANN-FILTER\'s applicability data fits its <b>HU 8014 z</b> to the <b>S60 III</b> by name and pairs it with Volvo OE numbers <b>31372212 and 32140029</b>. <b>Oil spec:</b> Volvo\'s S60 pages require <b>VCC RBS0-2AE 0W-20</b> full synthetic — about <b>5.6 litres</b> with filter on the T5/T6 cars, about <b>6.1 litres</b> on the B5 mild hybrid; check your engine code before filling. <b>Trap:</b> 30788490 is the older-generation Volvo filter — it does not fit this car. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'engine-air-filter', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 Volvo S60 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31370089',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 29 021', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31370089', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element in the air box — one element for every S60 III engine. Catalog data for Volvo <b>31370089</b> names the <b>S60 III</b> alongside the XC60 II and XC90 II, and MANN\'s own <b>C 29 021</b> (about 285 × 234 × 60 mm) is the element against that OE number, with S60 III fitments recorded for it. <b>Trap:</b> the 2011–2018 S60 takes a different, larger panel — do not order by the S60 name alone. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'cabin-air-filter', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 Volvo S60 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31407747',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CU 34 003', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31407747', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The filter sits under the passenger side of the dash. MANN-FILTER\'s own product page lists the <b>S60 III</b> as a main application for its <b>CU 34 003</b> family (337 × 238 × 41 mm; the activated-carbon version is <b>CUK 34 003</b>), and the OE cross list for that family gives Volvo <b>31407747</b> (with 31404470 in the same list) for the 2019+ S60. <b>Trap:</b> cars equipped with Volvo\'s Advanced Air Cleaner use a DIFFERENT filter — order by VIN if your car has it. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'spark-plugs', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 Volvo S60 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '32290011 (kit of 4; replaces 31673604)',
+        rows: [
+          { brand: 'NGK', part: '95660 (ILZKAR8J8SY)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '32290011 (kit of 4)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One plug per cylinder, four total, under individual coils. The current Genuine Volvo kit for the S60\'s T5, T6, B5 and T8 cars is <b>32290011</b> — it <b>replaces 31673604 and 31380014</b>, so a box with either older number is the same plug family, not a wrong part. NGK\'s <b>95660 (ILZKAR8J8SY)</b> cross-lists those Volvo numbers and is fitted to the S60 III by name in NGK fitment data. The plugs come pre-gapped — check, don\'t re-gap the fine-wire electrode. IPD and FCP Euro list <b>18 Nm</b> torque for this kit on the four-cylinder; follow the figure printed with the plugs you buy if it differs. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — 2019–2024 Volvo S60 (all engines)',
+        oemBrand: 'Volvo (OEM spec)', oemPart: 'Volvo-approved ready-mixed coolant',
+        rows: [
+          { brand: 'Volvo (OEM)', part: 'Volvo-approved coolant (ready-mixed)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: 'Volvo-approved coolant (ready-mixed)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the S60 owner\'s manual prescribes <b>ready-mixed coolant approved by Volvo</b>; if you use concentrate, mix it <b>50% with water of approved quality</b>. The T8 / Recharge has MORE THAN ONE cooling circuit (engine plus hybrid components) — top up only the circuit you opened, and never mix in a universal coolant: Volvo warns non-approved coolant can impair the cooling system and damage the engine. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Brake Fluid — 2019–2024 Volvo S60',
+        oemBrand: 'Volvo (OEM spec)', oemPart: 'Volvo Original Brake Fluid (DOT 4 / DOT 5.1 / ISO 4925 Class 6)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: 'Volvo Original Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: 'Volvo Original Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the S60 owner\'s manual specifies <b>Volvo Original brake fluid, or an equivalent meeting DOT 4, DOT 5.1 and ISO 4925 Class 6 combined</b> (a low-viscosity fluid — plain DOT 4 off the shelf is not automatically the same thing). <b>Never DOT 5 silicone</b>, and never mix types. Volvo treats brake-fluid work as workshop work because the car\'s brake assistance depends on it. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'transmission-fluid', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Transmission Fluid — 2019–2024 Volvo S60 (automatic)',
+        oemBrand: 'Volvo (OEM spec)', oemPart: 'AW1',
+        rows: [
+          { brand: 'Volvo (OEM spec)', part: 'AW1 automatic transmission fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM spec)', part: 'AW1 automatic transmission fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the S60 owner\'s manual\'s specification pages prescribe exactly one fluid for the automatic transmission: <b>AW1</b>. Do not substitute a generic multi-vehicle ATF on the strength of a bottle label alone — if an aftermarket fluid does not name the AW1 specification, it is not verified for this gearbox. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: '12V Battery — 2019–2024 Volvo S60 (all engines)',
+        oemBrand: 'Volvo spec (AGM)', oemPart: 'H7 AGM (80Ah) or H8 AGM (95Ah)',
+        rows: [
+          { brand: 'Volvo spec', part: 'H7 AGM (12V-80Ah, 800 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'H8 AGM (12V-95Ah, 850 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The main 12-volt battery lives in the CARGO area / trunk (jump-start posts are under the hood). Volvo\'s own S60 starter-battery page lists TWO AGM fitments by equipment: <b>H7 — 80 Ah, 800 CCA, 315 × 175 × 190 mm</b> and <b>H8 — 95 Ah, 850 CCA, 353 × 175 × 190 mm</b> (the T8 Twin Engine manual prints the H8 row only). Volvo\'s own caution: replace with the <b>same size, cold-start capacity and type as the label on your current battery</b> — AGM only, never a plain flooded battery in this start/stop car. Separate part: most cars also carry a small <b>support battery</b> in the engine bay (AGM, 12V, 10 Ah, 170 CCA, per Volvo\'s S60 support-battery page) — B5 mild hybrids carry a 48V battery instead. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-pads', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads — 2019–2024 Volvo S60',
+        oemBrand: 'Brembo (catalog)', oemPart: 'P 86 028 (322 mm) / P 86 027 (345 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 028 (322 mm discs)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 028 (322 mm discs)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your S60 have? (disc size)',
+          helpText: 'Volvo built this car with TWO different front brakes that do NOT interchange — different calipers, pad shapes and discs, fitted by equipment, not by engine: the same T5 can wear either. Measure the front disc diameter across the face: about 322 mm (the 17-inch brake) or about 345 mm (the 18-inch brake, the common US fitment). The brake size is also on the build data a Volvo parts counter can read from your VIN.',
+          options: [
+            { label: '322 mm discs — 17″ brake', useEntry: true },
+            { label: '345 mm discs — 18″ brake (most US cars)', oemBrand: 'Volvo (OEM)', oemPart: '31445975 (family — FMSI D1865)',
+              rows: [
+                { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31445975', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 345 mm car: pad shape <b>FMSI D1865</b>, OE family <b>31445975 / 31445976</b> — Brembo\'s catalog data ties exactly those OE numbers to its <b>P 86 027</b> and fits that pad to the S60 III by name.' }
+          ]
+        },
+        companion: 'The 322 mm car (17-inch brake): pad shape <b>FMSI D1924</b>, OE family <b>31423651 / 31423652</b> — Brembo\'s <b>P 86 028</b>, fitted to the S60 III by name in Brembo applicability data (B3 / B4 / B5 / T4 / T5 / T8 cars). <b>Not this entry:</b> the T8 Polestar Engineered car wears a larger front brake — its pads are held until a primary number verifies. The two pad families are NOT interchangeable — measure the disc first, then order. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-pads', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Rear Brake Pads — 2019–2024 Volvo S60',
+        oemBrand: 'Volvo (OEM)', oemPart: '31423653 (family — Brembo P 86 030)',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 030', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 030', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31423653', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Both-designs warning:</b> TWO different rear pad families are catalogued for the S60 III and they do NOT interchange. The family headlined here — OE <b>31423653 / 31423654</b> (later numbers 31665837 / 31687502 / 32287430), WVA <b>22568 / 22582</b> — is tied to the S60 III by name in Brembo\'s, Textar\'s and Bosch\'s catalog data as its <b>P 86 030</b> / 2258201 / 0 986 424 802 rear set. The second family — OE <b>31471265 / 31471266</b>, Brembo <b>P 86 029</b> (the XC60\'s rear pad) — also cross-lists the S60 III. <b>Compare the shape of your old pads (or the OE number on them) before ordering</b> — do not order by the S60 name alone. <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-rotors', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Rear Brake Rotors — 2019–2024 Volvo S60 (302 mm solid discs)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31423721',
+        rows: [
+          { brand: 'Brembo', part: '08.D249.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '08.D249.11', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31423721', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The <b>302 × 12 mm SOLID</b> rear disc, OE <b>31423721</b> — Brembo\'s own listing heads its <b>08.D249.11</b> with exactly that OE number and fits it to the S60 III by name (T4 / T5 / T6 / T8 cars). <b>Scope warning:</b> some S60s — the T6/T8 Twin Engine cars among them — wear a <b>320 mm VENTED</b> rear disc instead; that disc is held until its OE number verifies for the S60 by name, so if your rear disc measures about 320 mm and is vented, this entry is NOT your part. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      // Batch 217 — built 2026-12-07 (see batch217-entries.txt).
+// Batch 217 (Genesis G80 (DH) 2017-2020 x11 — oil filter 3.8, oil filter 3.3T, cabin, plugs 3.3T, coolant spec, brake fluid spec, transmission fluid spec, differential fluid spec, front pads, rear pads 2017-only, wipers; research batch217-research-g80.md — Genesis owner's manuals 2017/2019 (lubricants table: 3.3T oil 7.29 qt ACEA A5, coolant 3.3T 10.4 / 3.8 8.88 / 5.0 12.57-11.94 qt, ATF SP-IV-RR 9.72 qt, brake fluid FMVSS116 DOT-3 or DOT-4, diff GL-5 75W/85), Purolator LX11934 fitment table naming 'Genesis G80 2017-2020 V6 3.8L' with FRAM CH11934 cross to OE 26320-3CKB0, Interfil coverage naming '18-20 Genesis G80 3.3L' for the 26320-3LTA0 cartridge family, genuine plug chain 18852-09070 / NGK 97976 naming G80 3.3T (from Batch 213 research), FRAM CF10735 cabin chain naming G80 with OE 97133-3M000, Brembo P 30 070 OE list incl. 58101-B1A00 and P30079N fitment naming 2017 G80 (rear OE 58302-3MA30), wiper guides + ANCO/Bosch fitments naming G80 2017-2020 at 26/16 in. HELD: engine air filter (28113-B1000 supplier-only), 5.0 oil filter, 3.8/5.0 plugs, rear pads 2018-2020, all rotors, battery (Varta EU AGM 105Ah 394mm vs DH conventional 95Ah 353mm conflict, no US record). ALL ROWS GREY) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Genesis', model: 'G80', motor: 'Gas', engine: '3.8L GDI V6', y0: 2017, y1: 2020,
+        title: 'Oil Filter (Cartridge) — 2017–2020 Genesis G80 (3.8L GDI V6)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26320-3CKB0',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '26320-3CKB0', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '26320-3CKB0', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element in a reusable housing (service kit S26320-3CKB0) — Purolator\'s application table for its LX11934 / FRAM <b>CH11934</b> cartridge names the <b>Genesis G80 2017–2020, V6 3.8L</b> by name, and the maker cross data for that cartridge gives the Genesis/Hyundai OE number as <b>26320-3CKB0</b> (MAHLE OX355/3D, MANN HU 719/3 x). Engine oil per the Genesis manual: <b>ACEA A5</b> grade (see the SAE chart in the book for weight). <b>Traps:</b> the 3.3 twin-turbo takes a different cartridge (separate entry), and the 5.0 V8 filter is NOT verified — do not assume this cartridge fits the V8. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'oil-filter', make: 'Genesis', model: 'G80', motor: 'Gas', engine: '3.3L T-GDI V6', y0: 2018, y1: 2020,
+        title: 'Oil Filter (Cartridge) — 2018–2020 Genesis G80 (3.3L T-GDI V6)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26320-3LTA0',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '26320-3LTA0', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '26320-3LTA0', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element — the same Lambda II twin-turbo cartridge as the G70/Stinger 3.3T: manufacturer late-model coverage names the <b>2018–2020 Genesis G80 3.3L</b> for this filter family and the OE cross for the G80 3.3T is Hyundai <b>26320-3LTA0</b>. Engine oil per the Genesis manual: <b>ACEA A5</b>, <b>7.29 US qt</b> drain-and-refill; oil and filter every <b>6,000 miles</b> on the turbo car (the 3.8/5.0 schedule is 7,500). <b>Trap:</b> the 3.8 car\'s CH11934-family cartridge (26320-3CKB0) is a different element — the two V6s do not share a filter. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'cabin-air-filter', make: 'Genesis', model: 'G80', y0: 2017, y1: 2020,
+        title: 'Cabin Air Filter — 2017–2020 Genesis G80 (all engines)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '97133-3M000',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '97133-3M000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '97133-3M000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box (the manual\'s climate-control air filter; Genesis schedules it yearly). The FRAM <b>CF10735</b> cabin chain fits the <b>Genesis G80 from 2017</b> by name, and its OE cross list includes <b>97133-3M000</b> — the Genesis-sedan (DH) cabin number in that family. <b>Disclosure:</b> that cross family lumps several Hyundai/Kia cabin numbers (it is the same family that conflicts on the G70), so compare the old element\'s size and the number printed on it before ordering. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'spark-plugs', make: 'Genesis', model: 'G80', motor: 'Gas', engine: '3.3L T-GDI V6', y0: 2018, y1: 2020,
+        title: 'Spark Plugs — 2018–2020 Genesis G80 (3.3L T-GDI V6)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '18852-09070',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '18852-09070', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '18852-09070', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The genuine Hyundai plug for the 3.3 twin-turbo is <b>18852-09070</b> — the plug inside is NGK stock <b>97976</b>, made for Hyundai/Kia/Genesis dealers only; the genuine listing for this number names the <b>G80 3.3T</b> alongside the G70/G90/Stinger 3.3T cars (verified in the Batch 213 research). 6 plugs, iridium, replace at <b>42,000 miles</b> per the Genesis schedule — the turbo car gets the short interval. <b>Held:</b> the 3.8 and 5.0 plug numbers are NOT published — the only candidate found rests on a low-quality aggregator, so confirm the number on the plug that comes out of a 3.8/5.0 car. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'Genesis', model: 'G80', y0: 2017, y1: 2020,
+        title: 'Coolant / Antifreeze — 2017–2020 Genesis G80 (all engines)',
+        oemBrand: 'Genesis/Hyundai (OEM spec)', oemPart: 'Ethylene Glycol (for aluminum radiator)',
+        rows: [
+          { brand: 'Genesis/Hyundai (OEM)', part: 'Ethylene Glycol Coolant (aluminum radiator)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis/Hyundai (OEM)', part: 'Ethylene Glycol Coolant (aluminum radiator)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the G80 manual\'s lubricants table calls for a <b>mixture of antifreeze and water, ethylene glycol base coolant for an aluminum radiator</b>. Capacities: 3.3 T-GDI <b>10.4 US qt</b>, 3.8 GDI <b>8.88 US qt</b>, 5.0 GDI <b>12.57 US qt (2WD) / 11.94 US qt (AWD)</b>. First change at <b>120,000 miles or 120 months</b>, then every 30,000 miles / 24 months. No bottle number was tied to the G80 by name this pass, so the entry headlines the verified spec rather than a guessed bottle. <b>Traps:</b> never universal/green or orange OAT coolant, never mix chemistries. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Genesis', model: 'G80', y0: 2017, y1: 2020,
+        title: 'Brake Fluid (DOT 3 or DOT 4) — 2017–2020 Genesis G80 (all engines)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'FMVSS116 DOT-3 or DOT-4',
+        rows: [
+          { brand: 'Genesis (OEM)', part: 'DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM)', part: 'DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the G80 manual\'s lubricants table calls for brake fluid <b>FMVSS116 DOT-3 or DOT-4</b> (0.74–0.85 US qt in the system); the manual text says to use only hydraulic brake fluid conforming to DOT 3 or DOT 4. DOT 4 is the better fill (higher boiling point) and mixes safely with DOT 3 — check the reservoir cap, it is the final word. <b>Trap:</b> never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'transmission-fluid', make: 'Genesis', model: 'G80', y0: 2017, y1: 2020,
+        title: 'Transmission Fluid (ATF SP-IV-RR) — 2017–2020 Genesis G80 (8-speed automatic)',
+        oemBrand: 'Genesis/Hyundai (OEM spec)', oemPart: 'GS ATF SP-IV-RR',
+        rows: [
+          { brand: 'Genesis/Hyundai (OEM)', part: 'GS ATF SP-IV-RR', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis/Hyundai (OEM)', part: 'GS ATF SP-IV-RR', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the G80 manual\'s lubricants table: <b>GS ATF SP-IV-RR — Genesis/Hyundai genuine ATF SP-IV-RR, or another brand meeting that specification approved by Genesis</b>; total capacity <b>9.72 US qt (9.2 L)</b> (a service fill takes less). Genesis schedules no ATF service under normal use. <b>Traps:</b> SP-IV-RR is the rear-drive 8-speed fluid — NOT interchangeable with front-drive SP-IV/SP4M-1, and generic "multi-vehicle ATF" is not the spec. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'differential-fluid', make: 'Genesis', model: 'G80', y0: 2017, y1: 2020,
+        title: 'Differential / Transfer Case Fluid — 2017–2020 Genesis G80',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'Hypoid Gear Oil API GL-5 SAE 75W/85',
+        rows: [
+          { brand: 'Genesis (OEM)', part: 'Hypoid Gear Oil API GL-5 SAE 75W/85', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM)', part: 'Hypoid Gear Oil API GL-5 SAE 75W/85', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the G80 manual\'s lubricants table: front (AWD) and rear differentials take <b>HYPOID GEAR OIL API GL-5 SAE 75W/85</b> (SK HK SYN GEAR OIL 75W85 or equivalent) — front <b>0.74 US qt</b>, rear <b>1.48 US qt</b>. The AWD transfer case is separate: <b>0.65 US qt of SHELL TF0870B</b> — do not put gear oil in the transfer case or ATF in the differentials. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-pads', make: 'Genesis', model: 'G80', y0: 2017, y1: 2020,
+        title: 'Front Brake Pads — 2017–2020 Genesis G80 (all engines)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '58101-B1A00',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '58101-B1A00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '58101-B1A00', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'FMSI <b>D1815</b> shape, Mando calipers — Brembo\'s catalog for its P 30 070 (WVA 25757–25759) cross-lists Hyundai <b>58101-B1A00</b>, the DH-chassis front pad number in that family (maker crosses Akebono ACT1815, Wagner ZD1432). <b>Caution:</b> that Brembo family lumps several Hyundai/Kia front pads — confirm by VIN before ordering, and note the 3.3T Sport\'s brake package was not separately verified this pass. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-pads', make: 'Genesis', model: 'G80', y0: 2017, y1: 2017,
+        title: 'Rear Brake Pads — 2017 Genesis G80',
+        oemBrand: 'Hyundai (OEM)', oemPart: '58302-3MA30',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '58302-3MA30', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '58302-3MA30', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Scoped to <b>2017 only</b>: Brembo\'s PRIME fitment (its P30079N) names the <b>2017 Genesis G80</b> by name for this rear pad, FMSI <b>D1551</b>, and its cross gives the OE number as Hyundai <b>58302-3MA30</b> (Akebono ACT1551, Wagner ZD1551). <b>Held years:</b> the 2018–2020 rear pad is NOT published — Brembo\'s later fitment (P30063N, D1284 family) lumps several 58302 OE numbers with no DH-specific tie, so a 2018–2020 car confirms by VIN. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'wiper-blades', make: 'Genesis', model: 'G80', y0: 2017, y1: 2020,
+        title: 'Wiper Blades — 2017–2020 Genesis G80',
+        oemBrand: 'Genesis (OEM sizes)', oemPart: '26 in (driver) / 16 in (passenger)',
+        rows: [
+          { brand: 'Genesis (OEM sizes)', part: '26 in driver blade', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM sizes)', part: '16 in passenger blade', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Driver side takes a <b>26-inch</b> blade, passenger side a <b>16-inch</b> blade, hook arms, no rear blade (sedan) — the size guides for the DH car agree on 26/16, and ANCO/Bosch fitment tables name the <b>Genesis G80 2017–2020</b> for both the 26 in and the 16 in blade. Any quality 26 in + 16 in hook-fit pair matches the factory sizes. No Genesis OE blade part number was verified this pass, so the entry headlines the verified sizes rather than a guessed number. No verified specific listing yet — grey rows.'
+      },
+      // Batch 218 — built 2026-12-07 (see batch218-entries.txt).
+// Batch 218 (Volvo XC40 2019-2024 NEW MODEL x12 — oil filter, engine air, cabin QUALIFIER MC02/MC04-MC05, spark plugs, coolant spec, brake fluid spec, 12V battery, front pads QUALIFIER 322/345, rear pads, front rotors 322-only, rear rotors, front wiper blades; research batch218-research-xc40.md — CMA platform (type 536), NOT SPA: MANN-FILTER application guide naming the XC40 T5 (air C 24 051/1, oil HU 8014 z), cross data tying MANN C 24 051/1 to Volvo OE 32146443, Volvo US parts catalog cabin 31497285 (MC02) / 32226484 (MC04/MC05), VolvoPartsGiant fitment of plug kit 32290011 to XC40 T4/T5/B4/B5 with NGK 95660 cross, Volvo Support XC40 pages for coolant, brake fluid and the H6 AGM battery table, Brembo catalog data naming the XC40 (536) for P86033N / P 86 027 / P 86 032 / 09.D251.11 / 08.D893.11, Volvo TJ 36169.2.0 (type 536 included) for the rear comfort pad 32287447, dealer catalog wiper kit 32341612 superseding 31662390. HELD: rear wiper blade (no OE number verified), 345 mm front disc OE number, 322-car front pad Volvo OE number, cabin aftermarket cross (blog 'CUK 27 009' is a Renault-family filter — rejected), PHEV Twin Engine items, engine-oil spec entry. ALL ROWS GREY) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Volvo XC40 (T4 / T5 / B4 / B5)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31372212 / 32140029',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 8014 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31372212', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element in the housing on top of the engine — the XC40\'s 2.0L Drive-E four uses the same filter family as the other modern Volvos, verified for THIS car: MANN-FILTER\'s own application guide lists the <b>XC40 T5 AWD</b> against its <b>HU 8014 z</b>, and MANN\'s OEM data pairs that filter with Volvo OE numbers <b>31372212 and 32140029</b>. <b>Trap:</b> 30788490 is the older P3-era Volvo filter — it does not fit this car. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'engine-air-filter', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 Volvo XC40 (T4 / T5 / B4 / B5)',
+        oemBrand: 'Volvo (OEM)', oemPart: '32146443',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 24 051/1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '32146443', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element in the air box. The XC40 is a CMA-platform car and does <b>NOT</b> take the XC60\'s SPA air filter — MANN-FILTER\'s application guide lists the XC40 T5 against its <b>C 24 051/1</b>, and cross-reference data ties that MANN number to Volvo OE <b>32146443</b> (31474521 is in the same family). <b>Trap:</b> the plug-in hybrid XC40 takes a different element (31474821) — this entry is for the gas and mild-hybrid cars. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'cabin-air-filter', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 Volvo XC40 (T4 / T5 / B4 / B5)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31497285 (multi filter, variant MC02)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: '31497285 (Multi Filter, MC02)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31497285 (Multi Filter, MC02)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The filter sits behind the glovebox. Volvo\'s US parts catalog lists <b>31497285</b> as the cabin filter for the 2019–2024 gas and mild-hybrid XC40 with climate variant code <b>MC02</b>. <b>Variant warning:</b> cars with variant code <b>MC04 or MC05</b> take a DIFFERENT filter, <b>32226484</b> — the variant is equipment data, not something you can see on the old filter, so order by VIN if there is any doubt. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'spark-plugs', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 Volvo XC40 (T4 / T5 / B4 / B5)',
+        oemBrand: 'Volvo (OEM)', oemPart: '32290011 (kit of 4; replaces 31673604)',
+        rows: [
+          { brand: 'NGK', part: '95660 (ILKER7A8EGS)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '32290011 (kit of 4)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One plug per cylinder, four total, under individual coils. VolvoPartsGiant lists the Genuine Volvo kit <b>32290011</b> for the 2019–2025 XC40 T4, T5, B4 and B5 — it <b>replaces 31673604 and 31380014</b>, so a box with either older number is the same plug family, not a wrong part. NGK\'s <b>95660</b> cross-lists those Volvo numbers in its own OE data. Plugs come pre-gapped at <b>0.7 mm (0.028 in)</b> — check, don\'t re-gap the fine-wire electrode. IPD and FCP Euro list <b>18 Nm</b> torque for this kit on the VEA four-cylinder. Volvo schedules plugs at 60,000 miles. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — 2019–2024 Volvo XC40 (T4 / T5 / B4 / B5)',
+        oemBrand: 'Volvo (OEM spec)', oemPart: 'Volvo-approved ready-mixed coolant (concentrate 31439721)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: '31439721 (Concentrate, mix 50/50)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31439721 (Concentrate, mix 50/50)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Volvo\'s own XC40 support pages prescribe <b>ready-mixed coolant approved by Volvo</b>; if you use concentrate, mix it <b>50% with water of approved quality</b>. The Genuine concentrate is <b>31439721</b>. Never mix in a universal coolant: Volvo warns non-approved coolant can impair the cooling system and damage the engine. (The plug-in hybrid XC40 has additional cooling circuits — it is not covered by this entry.) No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Brake Fluid — 2019–2024 Volvo XC40',
+        oemBrand: 'Volvo (OEM spec)', oemPart: 'Volvo Original Brake Fluid (DOT 4 / DOT 5.1 / ISO 4925 Class 6)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: 'Volvo Original Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: 'Volvo Original Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Volvo\'s XC40 support pages specify <b>Volvo Original brake fluid, or an equivalent meeting DOT 4, DOT 5.1 and ISO 4925 Class 6 combined</b> (a low-viscosity fluid — plain DOT 4 off the shelf is not automatically the same thing). <b>Never DOT 5 silicone</b>, and never mix types. Volvo recommends brake-fluid work be entrusted to a workshop. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: '12V Battery — 2019–2024 Volvo XC40 (T4 / T5 / B4 / B5)',
+        oemBrand: 'Volvo spec (AGM)', oemPart: 'H6 AGM (70Ah)',
+        rows: [
+          { brand: 'Volvo spec', part: 'H6 AGM (12V-70Ah, 760 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'H6 AGM (12V-70Ah, 760 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The starter battery lives in the ENGINE compartment on the XC40 (not the cargo area like its bigger brothers). The XC40 owner\'s manual\'s battery table lists one size: <b>H6 AGM — 70 Ah, 760 CCA, 278 × 175 × 190 mm</b>. <b>Disclosure:</b> some markets and later spec pages list an H6 <b>EFB</b> battery (680/720 CCA) in the same case — replace with the <b>same size, cold-start capacity and type as the label on your current battery</b>, exactly as the manual instructs. Separate part: the car also carries a small <b>support battery</b> (AGM, 12V, 10 Ah, 170 CCA); B4/B5 mild hybrids add a 48V battery. The plug-in hybrid\'s larger 80 Ah battery is not covered here. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-pads', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads — 2019–2024 Volvo XC40',
+        oemBrand: 'Brembo (catalog)', oemPart: 'P86033N (322 mm) / P 86 027 (345 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: 'P86033N (NAO, 322 mm discs)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P86033N (NAO, 322 mm discs)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your XC40 have? (disc size)',
+          helpText: 'Volvo built this car with TWO different front brakes that do NOT interchange — different calipers, pad shapes and discs, fitted by equipment, not by badge: US-market T4/T5 cars wear the 322 mm brake, while some versions (notably certain AWD and Polestar-equipped cars) wear a 345 mm brake. Measure the front disc diameter across the face: about 322 mm or about 345 mm settles it. The brake size is also on the build data a Volvo parts counter can read from your VIN.',
+          options: [
+            { label: '322 mm discs (US T4 / T5 cars)', useEntry: true },
+            { label: '345 mm discs', oemBrand: 'Volvo (OEM)', oemPart: '31445975 / 31499905 (family)',
+              rows: [
+                { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31499905', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 345 mm car: OE family <b>31445975 / 31499905</b> (31445976 / 31499906 / 31665288 in the same family) — Brembo\'s own catalog ties exactly those OE numbers to its <b>P 86 027</b> and lists the XC40 (536) among its applications.' }
+          ]
+        },
+        companion: 'The 322 mm car — the standard US fitment: Brembo\'s North American NAO pad for the 2019–2022 XC40 T4/T5 is <b>P86033N</b> (pad shape FMSI D2137 in US kit data). No single Genuine Volvo number for this pad verified yet, so the entry headlines the Brembo catalog number. The two pad families are NOT interchangeable — measure the disc first, then order. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-pads', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Rear Brake Pads — 2019–2024 Volvo XC40',
+        oemBrand: 'Volvo (OEM)', oemPart: '32276933 (family — FMSI D2136)',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 032', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '32287447 (Comfort pad, RC02)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The XC40\'s rear pad is its OWN part — not the XC60\'s rear pad, even though the cars share a brand: shape <b>FMSI D2136</b> (WVA 20510), OE family <b>31471471 / 31687033 / 32276933 / 32276934</b> — Brembo\'s catalog ties them to its <b>P 86 032</b> and fits it to the XC40 across T4 / T5 / B4 / B5. <b>Volvo\'s own fix for sticky, noisy rear pads:</b> Technical Journal TJ 36169 (Volvo Car USA, vehicle list includes the XC40 type 536) replaces problem rear pads with the <b>comfort pad 32287447</b> (variant RC02). <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-rotors', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Front Brake Rotors — 2019–2024 Volvo XC40 (322 mm brakes)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31423724 (family)',
+        rows: [
+          { brand: 'Brembo', part: '09.D251.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.D251.11', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zimmermann', part: '610.3725.20', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31423724', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The <b>322 × 28 mm</b> vented front disc (minimum thickness <b>25.5 mm</b>) for XC40s on the standard brake — the US T4/T5 fitment. Brembo\'s catalog data ties its <b>09.D251.11</b> to the Volvo OE family <b>31423724 / 31471413 / 31665446 / 32217561 / 32233185 / 32254356 / 32300122</b> and lists the XC40 (536) T4 and B4 among its applications; Zimmermann\'s <b>610.3725.20</b> is its Coat Z disc in the same cross list. <b>Scope warning:</b> XC40s on the 345 mm front brake wear a larger disc — that disc is held until its OE number verifies, so if your front disc measures about 345 mm this entry is NOT your part. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-rotors', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Rear Brake Rotors — 2019–2024 Volvo XC40',
+        oemBrand: 'Volvo (OEM)', oemPart: '31471476 / 32300124',
+        rows: [
+          { brand: 'Brembo', part: '08.D893.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '08.D893.11', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zimmermann', part: '610.3734.20', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31471476', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The <b>302 × 12 mm SOLID</b> rear disc, OE <b>31471476</b> (later number <b>32300124</b>) — Brembo\'s <b>08.D893.11</b> cross-lists exactly those OE numbers and is catalogued for the XC40 2019–2024 across T4 / T5 / B4 / B5; Zimmermann\'s <b>610.3734.20</b> is its disc for the same fitment. <b>Disclosure:</b> some early fitment data shows a smaller 280 mm rear disc on certain cars — if your rear disc does not measure about 302 mm, order by VIN instead. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'wiper-blades-front', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'Front Wiper Blades — 2019–2024 Volvo XC40',
+        oemBrand: 'Volvo (OEM)', oemPart: '32341612 (kit, both sides; replaces 31662390)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: '32341612 (Front kit)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '3 397 007 297 (Aerotwin set)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '32341612 (Front kit)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'A matched front pair: <b>24 in driver side, 20 in passenger side</b>. The current Genuine Volvo kit is <b>32341612</b> — dealer catalogs show it <b>supersedes 31662390</b>, so either number on the box is the right kit. Bosch\'s Aerotwin set <b>3 397 007 297</b> cross-lists the old Volvo kit number for the XC40 (536) in Denso/Bosch catalog data. The XC40\'s washer jets are integrated in the wiper arms on many cars — the blades themselves are a standard push-button fit. (Rear blade held this pass: the 14 in size is consistent but no Genuine number verified yet.) No verified specific listing yet — grey rows.'
+      },
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
