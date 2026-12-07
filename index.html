@@ -458,7 +458,7 @@
         { id: 'pump-mounting-gasket', name: 'Water Pump Mounting Gasket' }, { id: 'radiator-hose-seal', name: 'Radiator Hose O-Ring', aka: ['Radiator Hose Seal', 'Quick-Connect O-Ring'] },
         { id: 'heater-hose-connector', name: 'Heater Hose Connector & Clip', aka: ['Heater Hose Fitting', 'Heater Inlet Fitting', 'Quick-Connect Fitting', 'Coolant Elbows'] } ] },
       { name: 'Brakes', parts: [
-        { id: 'front-brake-pads', name: 'Front Brake Pads' }, { id: 'rear-brake-pads', name: 'Rear Brake Pads' },
+        { id: 'front-brake-pads', name: 'Front Brake Pads' }, { id: 'rear-brake-pads', name: 'Rear Brake Pads' }, { id: 'rear-brake-shoes', name: 'Rear Brake Shoes' },
         { id: 'front-brake-rotors', name: 'Front Brake Rotors' }, { id: 'rear-brake-rotors', name: 'Rear Brake Rotors' },
         { id: 'brake-caliper', name: 'Brake Caliper' }, { id: 'brake-hose', name: 'Brake Hose' },
         { id: 'brake-master-cylinder', name: 'Brake Master Cylinder' }, { id: 'brake-booster', name: 'Brake Booster' },
@@ -23118,7 +23118,7 @@
           { brand: 'FRAM', part: 'PH10575', price: '—', where: 'eBay', nolisting: true },
           { brand: 'GM (OEM)', part: '12707246', price: '—', where: 'eBay', nolisting: true }
         ],
-        companion: 'Spin-on filter — <b>ACDelco PF63 / GM 12707246</b>, verified FOR THE ESCALADE BY NAME in its own owner\'s-manual parts table (2023 manual p.420, identical in 2024/2025): "Oil Filter — 6.2L V8 Engine (L87) — 12707246 — PF63". No year split 2021–2025. Maker crosses verified against the Escalade 6.2L by name: <b>WIX WL10255</b> (WIX 57502 is the older number for the same filter), <b>FRAM PH10575</b>. Oil: <b>dexos1 0W-20, 8.0 qt with filter</b>. <b>Recall note:</b> 2021–2024 trucks remedied under GM recall 25V-274 get a new fill cap calling for <b>0W-40 dexosR</b> — the cap on your engine is the record of which grade to use; the filter does not change. <b>Trap:</b> PF64 listings for this truck are wrong (that is a Corvette-family filter).'
+        companion: 'Spin-on filter — <b>ACDelco PF63 / GM 12707246</b>, verified FOR THE ESCALADE BY NAME in its own owner\'s-manual parts table (2023 manual p.420, identical in 2024/2025): "Oil Filter — 6.2L V8 Engine (L87) — 12707246 — PF63". <b>2021 note:</b> the 2021 owner\'s manual (GM 84266974 B, verified on Cadillac\'s own site in the 2026-12-07 check rotation) prints this filter as <b>PF63E / GM 12690385</b> — the original factory number for 2021; GM superseded it to the PF63 / 12707246 above, which is the current service filter for the whole 2021–2025 run. Maker crosses verified against the Escalade 6.2L by name: <b>WIX WL10255</b> (WIX 57502 is the older number for the same filter), <b>FRAM PH10575</b>. Oil: <b>dexos1 0W-20, 8.0 qt with filter</b>. <b>Recall note:</b> 2021–2024 trucks remedied under GM recall 25V-274 get a new fill cap calling for <b>0W-40 dexosR</b> — the cap on your engine is the record of which grade to use; the filter does not change. <b>Trap:</b> PF64 listings for this truck are wrong (that is a Corvette-family filter).'
       },
       {
         partId: 'engine-air-filter', make: 'Cadillac', model: 'Escalade', y0: 2021, y1: 2025,
@@ -23154,7 +23154,7 @@
           { brand: 'FRAM', part: 'CF11966', price: '—', where: 'eBay', nolisting: true },
           { brand: 'WIX', part: '24211', price: '—', where: 'eBay', nolisting: true }
         ],
-        companion: 'Behind the glove box — <b>ACDelco CF206C / GM 13540923</b>, the single number in the Escalade manual\'s parts table for every year 2021–2025 (2023 p.420; same 2024/2025). <b>Why other catalogs show different numbers:</b> GM\'s own interchange data puts 13540923 in the same group as 13508023 (ACDelco CF185) — <b>FRAM CF11966</b> (whose fitment names the 2021–2025 Escalade by name) and <b>WIX 24211</b> are that same physical filter, not a competing part. One entry on purpose: order by any of these numbers and you get the filter this truck takes.'
+        companion: 'Behind the glove box — <b>ACDelco CF206C / GM 13540923</b>, the current service number in the Escalade manual\'s parts table (2023 p.420; same 2024/2025). <b>2021 note:</b> the 2021 manual (GM 84266974 B) prints this filter as <b>CF185 / GM 13508023</b> — the original 2021 number for this same filter (see the interchange note below). <b>Why other catalogs show different numbers:</b> GM\'s own interchange data puts 13540923 in the same group as 13508023 (ACDelco CF185) — <b>FRAM CF11966</b> (whose fitment names the 2021–2025 Escalade by name) and <b>WIX 24211</b> are that same physical filter, not a competing part. One entry on purpose: order by any of these numbers and you get the filter this truck takes.'
       },
       {
         partId: 'spark-plugs', make: 'Cadillac', model: 'Escalade', y0: 2021, y1: 2025,
@@ -25409,7 +25409,785 @@
           { brand: 'WIX', part: 'WA10807', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'The Hybrid\'s own element per Toyota catalog data — the catalog also shows <b>17801-77050</b> for the same Hybrid application. <b>Trap:</b> the gas 2.5L Camry takes 17801-F0050, a different filter — do not order the gas filter for a Hybrid. No verified listing yet — grey rows.'
+      },
+// Batch 190 (Toyota Prius Prime 2017-22 x8 — NEW submodel 'Prius Prime', motor 'Plug-In Hybrid' + Toyota Prius Plug-In 2012-15 x9 — NEW submodel 'Prius Plug-In', motor 'Plug-In Hybrid'; research 2026-12-07: Prime plugs split DENSO FC16HR-C9 2017 -> FC16HR-CY9 2018-22 in the Prime owner's manuals themselves, coolant capacities 6.3 / 1.6 qt differ from the liftback's 6.2 / 1.5, front pads split 04465-47080 -> 04465-12670 (D2176) at 2020 per DRiV application data, battery H4 / 00544-H4052-470 per Toyota's battery chart as quoted for the Prime; Plug-In plugs DENSO SC20HR11 in its own manuals, coolant 7.6 / 2.2 qt, AISIN WPT-190 named for Prius Plug-In by AISIN's own listing, cabin 87139-30040 via FRAM's own application list naming the Plug-In. Live rows reuse ONLY verified /itm/ and /dp/ catalog listings for the exact same OEM number — Gen3 search-link rows were NOT reused, those parts are grey here. HELD: Prime water pump, wipers both cars) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+        title: 'Oil Filter — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA6',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0044AZ426?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/163360448443?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        qualifier: {
+          question: 'Which oil filter is on your Prius Prime — a cartridge housing or a spin-on can?',
+          helpText: 'The Prime was built with <b>both</b> filter styles — owners report the change happened during 2017 production, and no public Toyota source pins the exact month, so look at what is on your car: a housing whose cap opens to swap a paper element, or a metal spin-on can. They do <b>not</b> interchange.',
+          options: [
+            { label: 'Cartridge housing', useEntry: true },
+            { label: 'Spin-on can', oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+                { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+              ],
+              note: 'Spin-on cars take <b>90915-YZZN1</b> (production 90915-10003; previous service number 90915-YZZF2).' }
+          ]
+        },
+        companion: 'Same two filter designs as the 2016–2022 Prius liftback, verified for the Prime — Prime owners report both styles on 2017 cars. Cartridge cars take the paper element <b>04152-YZZA6</b> (production 04152-37010) in the reusable housing.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+        title: 'Engine Air Filter — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-21060',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-21060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-21060', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA11426', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The same element as the 2016–2022 liftback — the FRAM CA11426 application data names the Prius Prime 2017–2022 for this filter. <b>Trap:</b> the 2012–2015 Prius Plug-In element (17801-37021) is a different filter — the Prime is a Gen4 car, not a Gen3. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+        title: 'Cabin Air Filter — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The charcoal cabin filter — aftermarket application data (FRAM CF12157 class) names the Prius Prime 2017–2022 in this same 87139-58010 family as the liftback. Behind the glove box. <b>Trap:</b> the older Plug-In\'s CF10285-size filter does not fit the Prime. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+        title: 'Spark Plugs — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01298',
+        rows: [
+          { brand: 'DENSO', part: 'FC16HR-C9', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'FC16HR-C9', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01298', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which model year is your Prius Prime?',
+          helpText: 'The Prime\'s own owner\'s manuals split the plug by year: the <b>2017</b> manual names <b>DENSO FC16HR-C9</b>, the <b>2018 and 2019</b> manuals name <b>DENSO FC16HR-CY9</b>. Both are the same Toyota number (90919-01298) in a DENSO box.',
+          options: [
+            { label: '2017', useEntry: true },
+            { label: '2018–2022', oemBrand: 'Toyota (OEM)', oemPart: '90919-01298',
+              rows: [
+                { brand: 'DENSO', part: 'FC16HR-CY9', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'DENSO', part: 'FC16HR-CY9', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2018–2022 cars take <b>DENSO FC16HR-CY9</b> under the same Toyota number 90919-01298, per the Prime owner\'s manuals. No verified listing yet — grey rows.' }
+          ]
+        },
+        companion: 'Set of 4, iridium, gap 0.035 in (0.9 mm) per the Prime manuals — do not re-gap. Because the Prime\'s engine runs less than a liftback\'s, plugs often outlast the schedule — check condition before replacing on time alone. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+        title: 'Coolant / Antifreeze — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink) per the Prime owner\'s manual. Capacities: engine <b>6.3 qt</b>, power control unit (inverter) <b>1.6 qt</b> — slightly MORE than the liftback\'s 6.2 / 1.5 qt, so do not copy liftback fill figures. Do not mix with green coolant.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+        title: '12V Auxiliary Battery — 2017–2022 Toyota Prius Prime',
+        oemBrand: 'BCI Group', oemPart: 'H4 (140R / LN1)',
+        rows: [
+          { brand: 'Toyota TrueStart', part: '00544-H4052-470', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota TrueStart', part: '00544-H4052-470', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Group size <b>H4 / LN1 (140R)</b> — Toyota\'s battery application chart gives the Prime the same TrueStart service number <b>00544-H4052-470</b> as the Gen4 liftback, a <b>flooded</b> vented battery, NOT the S46B24R AGM the older Prius generations (including the 2012–2015 Plug-In) take. <b>Prime trap:</b> a Prime left plugged in or parked for long stretches still drains this 12V battery — a dead 12V means no READY, even with a full charge cable reading. No verified listing yet — grey rows. This is the 12-volt auxiliary battery, not the hybrid pack.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+        title: 'Front Brake Pads — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-47080',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-47080', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-47080', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'TRW', part: 'GDB4173', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which model year is your Prius Prime?',
+          helpText: 'The Prime\'s front pad <b>changes shape mid-run</b> — this is the Prime-only split the liftback does not have. Application data from the pad makers (DRiV/Wagner) fits the later <b>D2176</b> pad to the Prius Prime for <b>2020–2022 only</b>; 2017–2019 cars take the liftback pad.',
+          options: [
+            { label: '2017–2019', useEntry: true },
+            { label: '2020–2022', oemBrand: 'Toyota (OEM)', oemPart: '04465-12670',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '04465-12670', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04465-12670', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later Prime cars take <b>04465-12670</b> (pad shape D2176, also crossed as 04465-02460 / 04465-02480). It does NOT interchange with the 2017–2019 pad. No verified listing yet — grey rows.' }
+          ]
+        },
+        companion: 'Early Prime cars share the liftback front pad <b>04465-47080</b>. <b>Trap:</b> ordering liftback pads for a 2020–2022 Prime gets the wrong shape. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+        title: 'Rear Brake Pads — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-47101',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-47101', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-47101', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'When was your Prius Prime built?',
+          helpText: 'Toyota\'s FMPC splits this rear pad at <b>December 2018</b> production (the liftback split — the pad makers\' application data, DRiV D1423 / Bosch BE1354H class, fits one rear pad shape to the whole 2017–2022 Prime run). The build month is on the driver-door jamb sticker.',
+          options: [
+            { label: 'Built before December 2018', useEntry: true },
+            { label: 'Built December 2018 or later', oemBrand: 'Toyota (OEM)', oemPart: '04466-47110',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '04466-47110', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04466-47110', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later cars take <b>04466-47110</b>. No verified listing yet — grey rows.' }
+          ]
+        },
+        companion: 'Early cars take <b>04466-47101</b>. Unlike the front, the Prime rear pad follows the liftback. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,
+        title: 'Oil Filter (Cartridge) — 2012–2015 Toyota Prius Plug-In (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA6',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0044AZ426?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/163360448443?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CH10358', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/206631548351?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'A <b>cartridge element</b> (factory number 04152-37010; 04152-YZZA6 is the service number) inside the reusable housing — the Plug-In is a Gen3 car and takes the Gen3 liftback filter for its whole run, with NO spin-on variant. <b>Trap:</b> the later Prius Prime got a spin-on option — the 2012–2015 Plug-In never did.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,
+        title: 'Engine Air Filter — 2012–2015 Toyota Prius Plug-In (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-37021',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-37021', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-37021', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA10741', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>17801-37021</b> (it replaces 17801-37020) — the FRAM CA10741 application data names the Prius Plug-In 2012–2015 for this element, the same as the Gen3 liftback and Prius v. <b>Trap:</b> the Prius Prime element (17801-21060) is a different filter. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,
+        title: 'Cabin Air Filter — 2012–2015 Toyota Prius Plug-In (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-30040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-30040', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/356299641621?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/277787237133?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '24483', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/168044034239?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'FRAM\'s own application list for the CF10285 names the <b>Prius Plug-In 2012–2015</b> by name — the same cabin filter as the Gen3 liftback. Behind the glove box. <b>Trap:</b> the Prius Prime cabin filter (87139-58010 / CF12157 size) does not fit this car.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,
+        title: 'Spark Plugs — 2012–2015 Toyota Prius Plug-In (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01253',
+        rows: [
+          { brand: 'DENSO', part: 'SC20HR11', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/407351963205?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'DENSO', part: 'SC20HR11', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B002FOO8JS?tag=redemptionm06-20' }
+        ],
+        companion: 'The Plug-In\'s own owner\'s manuals (2012, 2013, 2014 and 2015 books all checked) name the <b>DENSO SC20HR11</b> (Toyota 90919-01253) for the whole run — no mid-run plug change on this car. Set of 4, iridium, gap 0.043 in — do not adjust the gap. Toyota later superseded it with the hotter 90919-01275 / SC16HR11, which is also a correct service plug.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,
+        title: 'Coolant / Antifreeze — 2012–2015 Toyota Prius Plug-In (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink) per the Plug-In owner\'s manual. Capacities: engine <b>7.6 qt</b>, power control unit <b>2.2 qt</b> — LESS inverter coolant than the Gen3 liftback book figure, so use the Plug-In numbers, not the liftback\'s. Do not mix with green coolant.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,
+        title: '12V Auxiliary Battery — 2012–2015 Toyota Prius Plug-In',
+        oemBrand: 'BCI Group', oemPart: 'S46B24R (AGM)',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-S46B24R', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/188212543891?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Group <b>S46B24R</b> AGM, in the rear cargo area — the same auxiliary battery as the Gen3 liftback (Toyota\'s application chart lists S46B24R for 2010–2015 Prius). <b>Trap:</b> the later Prius Prime takes a completely different flooded H4 battery — do not cross-order between the two plug-in cars. AGM only, and keep the vent tube connected. This is the 12-volt auxiliary battery, not the plug-in traction pack.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,
+        title: 'Front Brake Pads — 2012–2015 Toyota Prius Plug-In (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-47070',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-47070', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-47070', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'ACT1184A', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: 'Toyota\'s number is <b>04465-47070</b> (it supersedes 04465-47060) — the Gen3 liftback pad; the Plug-In is the same Gen3 brake. The Akebono ACT1184A (D1184) is the OE friction maker\'s pad for this car. The Gen3 rows already in this catalog for this number are old search links, so they were NOT copied here — grey rows until a verified specific listing is pinned. Shim and fitting kits are separate Toyota numbers and are not in the pad box.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,
+        title: 'Rear Brake Pads — 2012–2015 Toyota Prius Plug-In (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-47101',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-47101', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-47101', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'ACT1354', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: 'Toyota\'s number is <b>04466-47101</b> (supersedes 04466-47100; the earliest production variants -47020/-47030/-47040 all sub forward to it) — DRiV\'s application data fits this rear pad shape (D1423 / D1354 family) to the Prius Plug-In 2012–2015 by name. The Akebono ACT1354 is the OE friction maker\'s pad. Grey rows — the Gen3 catalog rows for this number are old search links and were not copied. The parking brake is a separate drum-in-hat setup inside the rear rotor — these pads are the service brake only.'
+      },
+      {
+        partId: 'water-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius Plug-In', motor: 'Plug-In Hybrid', y0: 2012, y1: 2015,
+        title: 'Engine Water Pump (Electric) — 2012–2015 Toyota Prius Plug-In (1.8L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '161A0-29015',
+        rows: [
+          { brand: 'AISIN', part: 'WPT-190', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00DUR65LI?tag=redemptionm06-20' }
+        ],
+        companion: 'This pump is <b>electric</b> — no belt, no pulley. Toyota number <b>161A0-29015</b> (supersedes 161A0-39015); AISIN — the OE maker — lists its <b>WPT-190</b> for the Prius Plug-In 2012–2015 by name in its own product listing. This is the ENGINE pump; the smaller inverter pump is a different part. The AISIN row is the exact pump De buys and installs himself.'
+      },
+// Batch 191 (Toyota Prius liftback Gen5 2023-26 x7 — submodel 'Prius'; research 2026-12-07: oil 90915-YZZN1 spin-on per Toyota TSB T-SB-0104-21 Rev2 naming 2023-24 Prius M20A-FXS + autoparts.toyota.com, air 17801-24040 per FILTRON catalog for Prius 2.0 M20A-FXS 01/2023-, cabin 87139-28020 per Service Pro/FRAM catalogs naming 2023-25 Prius 2.0L Hybrid (FRAM CF12157 live row reused), plugs 90919-01289 = DENSO FC16HR-Q8 gap 0.8 mm per 2024 Prius owner's manual, coolant SLLC 00272-SLLC2 per owner's manual + Toyota recall doc, battery LN1/H4 45 Ah per owner's manual with 28800- number HELD, wipers 28in/18in per Bosch catalog + Toyota FMPC 2023 wiper guide; HELD: front pads, rear pads — no primary source ties any 04465/04466 number to MXWH60) built 2026-12-07.
+      // Batch 191 cont. (Toyota Prius c DEPTH 2012-19 x7 — submodel 'Prius c'; research 2026-12-07 from PartSouq Toyota EPC for NHP10, Prius c owner's manuals, GS Yuasa catalog, Toyota wiper chart: front pads 04465-52320 / D1184, rear DRUM shoes qualifier 04495-52120 -> 04495-52121 at Apr 2014, water pump 161A0-29015 / AISIN WPT-190 verified for Prius c by PartSouq EPC (Aqua/NHP10) + AISIN naming Prius C — the Batch 186 hold is RELEASED, battery S34B20R / 28800-21181 (NOT the liftback S46B24R), wipers 28in/14in per Toyota chart with RH 85212-52220 + rear 85242-52090 from EPC, ATF WS 00289-ATFWS 3.5 qt per manual, brake fluid SAE J1703 / DOT 3 per manual) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Oil Filter — 2023–2026 Toyota Prius (2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '51394', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/306723609712?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'A <b>spin-on can</b> filter for the whole Gen5 run — Toyota\'s TSB T-SB-0104-21 lists <b>90915-YZZN1</b> for the 2023+ Prius (M20A-FXS engine). The assembly-line filter 90915-10009 is the previous version of this same service filter. <b>Trap:</b> the 2016–2022 Prius was built with BOTH a cartridge element and a spin-on — Gen5 is spin-on only.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Engine Air Filter — 2023–2026 Toyota Prius (2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-24040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-24040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-24040', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FILTRON', part: 'AP 178/6', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified for the Gen5 Prius (2.0L M20A-FXS, from 01/2023) in FILTRON\'s maker catalog, which cross-references Toyota <b>17801-24040</b>. A supersession to 17801-F2060 is reported by secondary sources but is NOT confirmed on a Toyota primary page, so it is not printed as settled. <b>Trap:</b> the Gen4 Prius element (17801-21060) is a different filter — do not carry it over. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Cabin Air Filter — 2023–2026 Toyota Prius (2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-28020',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-28020', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-28020', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker catalogs (Service Pro applications; FRAM\'s CF12157 fitment runs Prius 2016–2026) name the <b>2023+ Prius 2.0L Hybrid by name</b> for element <b>87139-28020</b> — this is one Gen4 number that genuinely carries into Gen5, verified for this car rather than assumed. Behind the glove box.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Spark Plugs — 2023–2026 Toyota Prius (2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: 'DENSO', part: 'FC16HR-Q8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'FC16HR-Q8', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01289', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The factory plug is the <b>DENSO FC16HR-Q8</b> iridium, named in the Gen5 Prius owner\'s manual (Toyota 90919-01289 is the same plug in a Toyota box). Set of 4. Factory gap: <b>0.8 mm (0.031 in)</b> — iridium plugs are not re-gapped. <b>Trap:</b> the Gen4 plugs (FC16HR-C9 / FC16HR-CY9, 90919-01298) are different plugs for the 1.8L car. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Coolant / Antifreeze — 2023–2026 Toyota Prius (2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink) per the Gen5 Prius owner\'s manual — it fills BOTH the engine circuit and the power control unit (inverter) circuit. Do not mix with green coolant.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: '12V Auxiliary Battery — 2023–2026 Toyota Prius',
+        oemBrand: 'BCI Group', oemPart: 'LN1 (H4 / 140R)',
+        rows: [
+          { brand: 'Toyota TrueStart', part: '00544-H4052-470', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota TrueStart', part: '00544-H4052-470', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Case size <b>LN1</b> per the Gen5 Prius owner\'s manual — minimum <b>45 Ah</b> (20-hour rate) and <b>285 A CCA</b>, a vented calcium battery in the right side of the luggage compartment. LN1 is the DIN size equal to BCI <b>H4 / 140R</b>, the same group as the 2016–2022 Prius. No Toyota 28800- factory battery number is published here: secondary sources conflict on it, so it stays unverified. This is the 12-volt auxiliary battery, not the hybrid pack. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Wiper Blades — 2023–2026 Toyota Prius (2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '85212-YZZTM-L1 (driver SightLine)',
+        rows: [
+          { brand: 'Bosch', part: 'ICON 28AOE (driver, 28 in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'ICON 28AOE (driver, 28 in)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'ICON 18OE (passenger, 18 in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'ICON 18OE (passenger, 18 in)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pair — <b>driver 28 in, passenger 18 in</b>. Bosch\'s catalog names the Gen5 Prius for the ICON 28AOE / 18OE pair, and Toyota\'s own FMPC 2023 wiper guide lists the MXWH60/65 Prius driver blade at <b>700 mm (28 in)</b>, SightLine service number <b>85212-YZZTM-L1</b>. <b>Trap:</b> 26 in / 16 in charts circulating for this car are the Gen4 sizes. Toyota blade-assembly numbers and the rear blade size were not pinned to a primary source this pass, so they are not printed. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Front Brake Pads — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-52320',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-52320', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-52320', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'ACT1184', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified for the Prius c (NHP10) in Toyota\'s EPC for the full production run. Pad shape <b>D1184</b> (Akebono ACT1184, the OE friction maker\'s set). <b>Trap:</b> sellers pair 04465-52260 with this car, but Toyota\'s EPC for 52260 lists NO Prius c / Aqua application — do not order it for a Prius c. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-shoes', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Rear Brake Shoes (Drum) — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04495-52121',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04495-52121', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04495-52121', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'When was your Prius c built?',
+          helpText: 'Toyota\'s EPC splits the Prius c rear shoe kit at <b>April 2014</b> production. The build month is on the driver-door jamb sticker.',
+          options: [
+            { label: 'Built April 2014 or later', useEntry: true },
+            { label: 'Built before April 2014', oemBrand: 'Toyota (OEM)', oemPart: '04495-52120',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '04495-52120', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04495-52120', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Early cars (2011-12 – 2014-04 production) take <b>04495-52120</b>. No verified listing yet — grey rows.' }
+          ]
+        },
+        companion: 'The Prius c has rear <b>DRUM</b> brakes (9 in drum) — shoes, not pads; Toyota\'s own Prius c product information specs front disc / rear drum. Both shoe kits carry the same NBK LN521 lining mark in the EPC. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'water-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Engine Water Pump (Electric) — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '161A0-29015',
+        rows: [
+          { brand: 'AISIN', part: 'WPT-190', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00DUR65LI?tag=redemptionm06-20' }
+        ],
+        companion: 'This pump is <b>electric</b> — no belt, no pulley. Toyota\'s EPC lists <b>161A0-29015</b> (supersedes 161A0-39015) for the NHP10 Aqua / Prius c, and AISIN — the OE maker — names the <b>Prius C</b> for its <b>WPT-190</b>. This is the ENGINE pump; the inverter has its own pump. The AISIN row is the exact pump De buys and installs himself.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: '12V Auxiliary Battery — 2012–2019 Toyota Prius c',
+        oemBrand: 'Toyota (OEM)', oemPart: '28800-21181',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '28800-21181', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '28800-21181', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Group <b>S34B20R</b> AGM — GS Yuasa\'s catalog (the battery maker) maps S34B20R to the Aqua / Prius c, and Toyota\'s EPC ties <b>28800-21181</b> to the S34B20R size on the Prius c through 2017-06 production (the factory number for the last production stretch is not confirmed, so check the group printed on your fitted battery). The battery sits under the rear right seat. <b>Trap:</b> the liftback Prius group S46B24R does NOT fit the Prius c. This is the 12-volt auxiliary battery, not the hybrid pack. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Wiper Blades — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '85212-52220 (RH) / 85242-52090 (rear)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '85212-YZZL1-TM (driver SightLine, 28 in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '85212-52220 (passenger, 14 in)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '85242-52090 (rear)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Toyota\'s own wiper fitment chart for the Prius c: <b>driver 700 mm (28 in), passenger 350 mm (14 in)</b> — an unusually lopsided pair, so measure before substituting. Passenger blade <b>85212-52220</b> and rear blade <b>85242-52090</b> are from Toyota\'s EPC for the Prius c (NHP10); the driver row uses Toyota\'s SightLine service number from the chart because the NA driver assembly number was not separately confirmed in the EPC this pass, and no rear blade length is printed — it was not pinned to a primary source. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Transmission Fluid (ATF WS) — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'AISIN', part: 'ATF-0WS', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: 'The hybrid transaxle takes <b>Toyota ATF WS only</b> (00289-ATFWS) per the Prius c owner\'s manual — capacity <b>3.5 qt</b>. The manual warns that any fluid other than Toyota Genuine ATF WS may ultimately damage the hybrid transmission. AISIN\'s ATF-0WS is the WS fluid from the transaxle\'s own maker. <b>Traps:</b> CVT fluid (TC/FE) and ATF Type T-IV are NOT substitutes for WS. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Brake Fluid — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec per the Prius c owner\'s manual: <b>SAE J1703 or FMVSS No.116 DOT 3</b>. Toyota\'s DOT 3 bottle is <b>00475-1BF03</b> (the Amazon row above reuses the verified listing already carried in this catalog for this exact bottle). Use only newly opened fluid — brake fluid absorbs moisture from the air — and <b>never DOT 5 silicone</b>.'
+      },
+// Batch 192 (hybrid back-extension audit — Hyundai Santa Fe Hybrid + Kia Sorento Hybrid 2021-2023 backfill (catalog hybrid entries started 2024), Toyota Corolla Hybrid 2020-2024 NEW motor-tagged entries (picker model is 'Corolla' — there is no 'Corolla Hybrid' picker model), Toyota RAV4 Hybrid 2019-2024 + Highlander Hybrid 2020-2024 hybrid-specific depth where the gas entries exist but the hybrid differs or was uncovered; research 2026-12-07: every number verified FOR THE NAMED CAR/ENGINE — WIX application data (WL10473 / WA11259 via PartsGeek WIX catalog data), ECOGARD maker data for 26350-2M000, NGK application data for SILZKR8J8GS/95077 naming the Santa Fe IV (TM) and Sorento IV (MQ4) 1.6 T-GDI Hybrid variants by name, Toyota parts-catalog tables for the Corolla Hybrid (oil 90915-YZZN1 / air 17801-21060 / cabin 87139-0R030 / plugs 90919-01298), the 2020 Corolla Hybrid owner's manual OM12K81U (DENSO FC16HR-CY9, gap 0.9 mm), JS Filters maker catalog (Corolla ZWE211 2ZR-FXE air A21031 cross 17801-21060), and the catalog's own verified 17801-F0020 hybrid-element data (FRAM CA12289 / WIX WA10807) for the RAV4/Highlander Hybrids. Live rows reuse ONLY verified listings already in-catalog for the exact numbers; all other rows grey nolisting, ZERO new search links, ZERO invented ASINs/eBay IDs) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Hyundai', model: 'Santa Fe', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2023,
+        title: 'Oil Filter — 2021–2023 Hyundai Santa Fe (1.6L Turbo Hybrid)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26350-2M000',
+        rows: [
+          { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
+          { brand: 'Hyundai/Kia (OEM)', part: '26350-2M000', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10473', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE service kit — Hyundai <b>26350-2M000</b>, the SAME kit as the 2024–2025 Santa Fe Hybrid in this catalog: the 1.6T Hybrid launched in this TM generation for 2021 with this cartridge, and WIX\'s <b>WL10473</b> cross plus ECOGARD\'s maker data for its <b>S11830</b> replacement both tie this kit to the Hyundai/Kia 1.6L applications including the Santa Fe 1.6. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. Oil is <b>0W-20</b> full synthetic on this engine. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine. Cabin filter is NOT duplicated here — the untagged 2021–2023 Santa Fe cabin entry (97133-L1000) already covers the Hybrid.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Hyundai', model: 'Santa Fe', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2023,
+        title: 'Engine Air Filter — 2021–2023 Hyundai Santa Fe (1.6L Turbo Hybrid)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '28113-L5100',
+        rows: [
+          { brand: 'Hyundai/Kia (OEM)', part: '28113-L5100', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12817', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA11259', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Hyundai <b>28113-L5100</b>, the Hybrid-only element, and NOT just a 2024+ MX5 part: WIX\'s application data for its cross <b>WA11259</b> (OE number 28113-L5100) names the <b>2021–2026 Santa Fe 1.6L Full Hybrid</b> year by year, and FRAM\'s cross is <b>CA12817</b>. Cross data also shows the alternate number <b>28113-P0400</b> for this same hybrid element. <b>Trap:</b> the gas car\'s 28113-L1000 does NOT fit the Hybrid.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Hyundai', model: 'Santa Fe', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2023,
+        title: 'Spark Plugs — 2021–2023 Hyundai Santa Fe (1.6L Turbo Hybrid)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '18875-08085',
+        rows: [
+          { brand: 'Hyundai/Kia (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B08LH4ZL1Z?tag=redemptionm06-20' },
+          { brand: 'NGK', part: '95077 (SILZKR8J8GS)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '18875-08085', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4, Laser Iridium, gap 0.7–0.8 mm. Hyundai <b>18875-08085</b> = <b>NGK SILZKR8J8GS (stock 95077)</b> — the same plug this catalog verified for the Smartstream 1.6 T-GDi in the Sonata/K5, and NGK application data names the <b>Santa Fe IV (TM) 1.6 T-GDI Hybrid (G4FP/G4FT)</b> for this plug by name. <b>Warning:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit this engine despite retailer listings.'
+      },
+      {
+        partId: 'oil-filter', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2023,
+        title: 'Oil Filter — 2021–2023 Kia Sorento (1.6L Turbo Hybrid)',
+        oemBrand: 'Kia (OEM)', oemPart: '26350-2M000',
+        rows: [
+          { brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
+            url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
+          { brand: 'Hyundai/Kia (OEM)', part: '26350-2M000', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WL10473', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b>, the SAME kit as the 2024–2025 Sorento Hybrid in this catalog: the MQ4 Sorento Hybrid launched for 2021 on this 1.6T cartridge, and WIX\'s <b>WL10473</b> cross plus ECOGARD\'s <b>S11830</b> maker data tie the kit to the Hyundai/Kia 1.6L applications including the Sorento 1.6. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine. Cabin filter is NOT duplicated here — the untagged 2021–2025 Sorento MQ4 cabin entry (97133-L1000) already covers the Hybrid.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2023,
+        title: 'Engine Air Filter — 2021–2023 Kia Sorento (1.6L Turbo Hybrid)',
+        oemBrand: 'Kia (OEM)', oemPart: '28113-L5100',
+        rows: [
+          { brand: 'Hyundai/Kia (OEM)', part: '28113-L5100', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12817', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA11259', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Kia <b>28113-L5100</b>, the Hybrid-only element shared with the Santa Fe Hybrid: the hybrid cross family for this car is <b>28113-L5100 / 28113-P0400</b> with maker crosses <b>FRAM CA12817</b> and <b>WIX WA11259</b>, and hybrid application data names the <b>Sorento Hybrid 1.6L from 2021</b>. This closes the Sorento Hybrid air gap held since Batch 92. <b>Trap:</b> the gas car\'s 28113-L1000 does NOT fit the Hybrid.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2023,
+        title: 'Spark Plugs — 2021–2023 Kia Sorento (1.6L Turbo Hybrid)',
+        oemBrand: 'Kia (OEM)', oemPart: '18875-08085',
+        rows: [
+          { brand: 'Hyundai/Kia (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B08LH4ZL1Z?tag=redemptionm06-20' },
+          { brand: 'NGK', part: '95077 (SILZKR8J8GS)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '18875-08085', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4, Laser Iridium, gap 0.7–0.8 mm. Kia <b>18875-08085</b> = <b>NGK SILZKR8J8GS (stock 95077)</b> — the same plug this catalog verified for the Smartstream 1.6 T-GDi in the Sonata/K5, and NGK application data names the <b>Sorento IV (MQ4) 1.6 T-GDi Hybrid (G4FT)</b> for this plug by name. This closes the Sorento plugs gap held since Batch 92 for the Hybrid (gas MQ4 plugs stay held). <b>Warning:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit this engine.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Toyota Corolla Hybrid (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-10009', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/137285297504?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Spin-on filter — Toyota\'s parts catalog lists <b>90915-YZZN1</b> for the Corolla Hybrid (frame ZWE211, 2ZR-FXE), the same service number as the gas Corolla in this catalog; it replaces the factory OE number 90915-10009, and either fits. Unlike the Gen4 Prius on the same engine family, the Corolla Hybrid catalog shows NO cartridge variant — but look at what is on your car before ordering if a prior owner reports a housing. Oil is <b>SAE 0W-16</b>, 4.4 qt with filter, per the Corolla Hybrid owner\'s manual.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Toyota Corolla Hybrid (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-21060',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-21060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-21060', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA11426', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-21060</b>, verified FOR THE COROLLA HYBRID BY NAME: Toyota\'s parts-catalog table for the Corolla (ZWE211, 2ZR-FXE) lists 17801-21060 for the hybrid, JS Filters\' maker catalog assigns its A21031 (cross 17801-21060) to the Corolla 2ZR-FXE, and WIX application data ties OE 17801-21060 to the Corolla Hybrid 1.8L. It is the SAME element as the 2016–2022 Prius in this catalog (maker cross <b>FRAM CA11426</b>) — the hybrid has its own air cleaner case, so <b>the gas Corolla\'s 17801-F0020 / 17801-77050 does NOT fit it</b>. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Toyota Corolla Hybrid (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0R030',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — Toyota\'s parts catalog lists the standard element <b>87139-0R030</b> for the Corolla Hybrid, with build-origin deodorizing options in the same housing: <b>87139-58010</b> (Japan-built cars — the number the gas Corolla entry in this catalog headlines) and <b>87139-0E040</b> (North America-built cars). Same housing, any of the three fits; <b>FRAM CF12157</b> crosses the family (per this catalog\'s Corolla Cross cabin data). Order the number printed on your fitted filter if it differs. No verified listing yet for the 0R030 headline — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Toyota Corolla Hybrid (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01298',
+        rows: [
+          { brand: 'DENSO', part: 'FC16HR-CY9', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'FC16HR-CY9', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01298', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4, iridium — the Corolla Hybrid owner\'s manual (OM12K81U) specifies <b>DENSO FC16HR-CY9</b> by name for the 2ZR-FXE, gap <b>0.035 in. (0.9 mm)</b>, do not adjust; Toyota\'s parts catalog pairs it with <b>90919-01298</b> for this car — the same Toyota number as the Gen4 Prius in this catalog, whose later cars take this same CY9 type. Replace at 120,000 miles. <b>Traps:</b> the gas 1.8L\'s FC16HR-Q8 / 90919-01289 and the 2.0L\'s FC20HR-Q8 / 90919-01297 are different plugs. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Toyota Corolla Hybrid (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b>, per the Corolla Hybrid owner\'s manual — it feeds BOTH the engine loop and the separate hybrid inverter/power-control loop, and both take the same pink SLLC. The Zerex row is a <b>concentrate</b> — mix 50/50 with distilled water before filling; the Toyota bottle is premixed and ready to pour. No system capacities are printed here — none were verified for this car in this batch, so check the manual\'s Specifications chapter for your year. Do not mix with green coolant.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020',
+        rows: [
+          { brand: 'FRAM', part: 'CA12289', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B09F6YNL4K?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-F0020', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA10807', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'EPAuto', part: 'GP586', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-F0020</b> (production number 17801-77050, service number 17801-YZZ16), the HYBRID element the gas RAV4 entry in this catalog has pointed to since Batch 46, now with its own entry: FRAM\'s <b>CA12289</b> fitment family and WIX\'s <b>WA10807</b> cross cover the 2019–2024 RAV4 Hybrid 2.5L by name. FRAM Amazon row first. <b>Warning:</b> 17801-F0050 is the GAS car\'s filter and does NOT fit the hybrid — combo listings blur this split in both directions. Oil and plugs are NOT duplicated here — the untagged 2019–2024 RAV4 entries already carry the hybrid\'s same 90915-YZZN1 filter and 90919-01289 plugs.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020',
+        rows: [
+          { brand: 'FRAM', part: 'CA12289', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B09F6YNL4K?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '17801-F0020', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA10807', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'EPAuto', part: 'GP586', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Toyota <b>17801-F0020</b> (production number 17801-77050, service number 17801-YZZ16), the HYBRID element the gas Highlander entry in this catalog has pointed to since its build, now with its own entry: the FRAM <b>CA12289</b> / WIX <b>WA10807</b> hybrid fitment family names the 2020–2024 Highlander Hybrid 2.5L. FRAM Amazon row first. <b>Warning:</b> 17801-F0050 is the GAS car\'s filter and does NOT fit the hybrid.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-10009', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/137285297504?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Spin-on filter — <b>90915-YZZN1</b> for the Hybrid\'s A25A-FXS 2.5L, the same verified hybrid spin-on this catalog carries for the RAV4 Hybrid / Grand Highlander Hybrid family (Toyota\'s catalog table lists YZZN1 for the 2019–2024 RAV4 gas, hybrid and Prime alike). It replaces the factory OE number 90915-10009, and either fits. <b>Trap:</b> the 2020–2022 V6 Highlander\'s cartridge 04152-YZZA1 does NOT fit the Hybrid — do not order the gas V6 filter for this car.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: 'DENSO', part: 'FC16HR-Q8', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NGK', part: '96210 (DILKAR6T8)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01289', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4, iridium. The factory plug is the <b>DENSO FC16HR-Q8</b> (DENSO stock 3524; Toyota <b>90919-01289</b> is the same plug in a Toyota box) — Toyota\'s parts-catalog table lists 90919-01289 for the 2019–2024 RAV4 gas, hybrid and Prime, and DENSO\'s own catalog ties FC16HR-Q8 to this hybrid\'s engine code A25A-FXS (the verification this catalog used for the RX 350h). Factory gap: <b>0.031 in. (0.8 mm)</b> — do not adjust. Verified NGK equivalent: <b>DILKAR6T8</b> (stock 96210). <b>Trap:</b> the V6 Highlander\'s 90919-01263 is a different plug.'
+      },
+// Batch 193 (Toyota Sienna 2021-2024 Hybrid DEPTH x8 + Toyota Venza 2021-2024 Hybrid DEPTH x8 = 16 entries; the standard four for BOTH cars already exist live — Sienna Hybrid x4 from Batch 90 (oil 90915-YZZN1, air 17801-F0020, cabin 87139-58010, plugs 90919-01289) and Venza x4 from Batch 62 (oil 90915-YZZN1, air 17801-F0020, cabin 87139-0E040, plugs 90919-01289) — so this batch adds ONLY the depth categories and duplicates nothing. SOURCES: Sienna and Venza owner\'s manuals (coolant type + capacities, ATF WS + capacities, DOT 3 / DOT 4 brake-fluid spec, 12V battery case size LN2 with per-car Ah/CCA floors, battery location); Toyota\'s own FMPC-based Brake Pads chart (toyotapartsandservice.com, 2022 updates, \'Based on Toyota FMPC\') for every pad number — Sienna 4#AXLH rows from Nov 2020 production (front production 04465-02560, TCMC 04465-AZ219, shim 04945-02320, rotor 43512-08060; rear production 04466-02460, shim 04946-02180, rotor 42431-08050) and Venza HV85..AXUH rows from Jul 2020 production (front production 04465-33480, TCMC 04465-AZ227, shim 04945-33300, rotor 43512-33150; rear production 04466-42080, TCMC 04466-AZ214, shim 04946-33090, rotor 42431-78010); Toyota dealer wiper-size guide (Wilsonville Toyota) for Sienna 26/20/12 and Venza 26/16 front, with the Venza 14 in rear corroborated by Bosch\'s rear-blade application data for the 2022 Venza. LIVE ROW REUSE ONLY: the 00272-SLLC2 coolant rows (Zerex 910234 eBay itm/307221139831 + SLLC2 eBay itm/257181680796), the 00475-1BF03 Amazon row (B00AKYP15A) and the H5/LN2 battery rows (Weize B0BXSPTMX2 Amazon + Interstate MTX-47/H5 eBay itm/186489583692 + TrueStart grey) are copied EXACTLY from live entries for those same numbers/groups; ATF WS has NO verified specific listing anywhere in this catalog (only old search-link rows, which are not reused), so its rows are grey; all pad and wiper rows grey — ZERO new search links, ZERO invented ASINs or item IDs. HELD: Toyota wiper-blade assembly numbers for both cars (sizes verified, assembly numbers not pinned to a primary source), and both cars\' factory 28800- battery numbers (secondary sources conflict — see batch193-entries.txt) built 2026-12-07.
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Coolant / Antifreeze — 2021–2024 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b>, per the Sienna Hybrid owner\'s manual — and this van has TWO loops that both take it: the gasoline-engine loop at <b>11.4 qt (10.8 L)</b> and the separate power control unit (inverter) loop at <b>2.0 qt (1.9 L)</b>. The loops share the coolant type but are filled and bled separately, and the inverter loop must be bled with its pump running after service. The Zerex is a <b>concentrate</b> — mix 50/50 with distilled water; the Toyota bottle is ready-to-pour premix. <b>Trap:</b> green conventional coolant is the wrong chemistry for this van.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Transmission Fluid (ATF WS) — 2021–2024 Toyota Sienna (Hybrid 2.5L eCVT)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'AISIN', part: 'ATF-0WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The hybrid transaxle (eCVT) takes <b>Toyota Genuine ATF WS only</b> — bottle <b>00289-ATFWS</b> — per the Sienna Hybrid owner\'s manual, which lists the hybrid transmission at <b>4.6 qt (4.4 L)</b> reference capacity and warns that any other fluid can cause noise, vibration or transmission damage. <b>AISIN ATF-0WS</b> is AISIN\'s own WS-spec fluid (AISIN builds Toyota hybrid transaxles). Despite the \'eCVT\' name this is NOT a belt-CVT fluid car — never substitute CVT fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Rear Electric Motor Fluid (ATF WS, AWD) — 2021–2024 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'AWD models only: the rear differential is a sealed <b>rear electric motor</b> unit, and the Sienna Hybrid owner\'s manual specs it separately from the front transaxle — <b>1.8 qt (1.7 L)</b> of the same <b>Toyota Genuine ATF WS</b> (00289-ATFWS). It is not hypoid gear oil and takes no friction modifier. FWD vans have no rear unit and do not need this fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Brake Fluid — 2021–2024 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified in the Sienna Hybrid owner\'s manual: <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade meets the factory spec for this van. Toyota\'s own DOT 3 bottle is <b>00475-1BF03</b> (the Amazon row above reuses the verified listing already carried in this catalog for this exact bottle). Use only newly opened fluid — brake fluid absorbs moisture from the air — and <b>never DOT 5 silicone</b>, which meets neither spec.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: '12V Auxiliary Battery — 2021–2024 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'BCI Group', oemPart: 'H5 (47 / LN2)',
+        rows: [
+          { brand: 'Weize', part: 'Platinum AGM — Group 47 (H5)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0BXSPTMX2?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00544-H5061-540 (TrueStart H5)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-47/H5', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/186489583692?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'This is the 12-volt <b>auxiliary</b> battery — not the hybrid traction pack. It lives in the <b>right-hand side of the luggage compartment</b>. The Sienna Hybrid owner\'s manual sets the replacement spec by name: case size <b>LN2</b> (the H5 / Group 47 case), 20-hour capacity <b>60 Ah or greater</b>, performance rating <b>563 A or greater</b>, European-regulation type, with a handle, and the vent/exhaust hose and plug reattached after the swap — check any replacement\'s label against those floors before buying. The group rows above reuse the verified listings already carried in this catalog for this exact H5/LN2 group. <b>Trap:</b> the old van\'s Group 24F battery does NOT fit this generation. Toyota\'s factory 28800- number for this battery is held — secondary sources conflict on it, so none is printed.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Front Brake Pads — 2021–2024 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-02560',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-02560', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-02560', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pad kit <b>04465-02560</b> — the production number Toyota\'s own FMPC-based brake-pad chart lists for the Sienna hybrid (model code 4#AXLH) from November 2020 production onward, with shim kit <b>04945-02320</b> and front rotor <b>43512-08060</b>; Toyota\'s TCMC premium service kit for the same pad is <b>04465-AZ219</b>. <b>Traps:</b> this number is NOT carried over from the old van — and do not order by pad shape alone, because several Toyota models share look-alike pads with different compounds and hardware. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Rear Brake Pads — 2021–2024 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-02460',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-02460', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-02460', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pad kit <b>04466-02460</b> — the production number Toyota\'s own FMPC-based brake-pad chart lists for the Sienna hybrid (model code 4#AXLH) from November 2020 production onward, with fit kit <b>04948-02180</b>, shim kit <b>04946-02180</b> and rear rotor <b>42431-08050</b>. The rear calipers carry the electric parking brake — the EPB must be put in service mode before the pistons are wound back. Regenerative braking does most of the slowing on this van, so rear pads often outlast fronts — measure before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Wiper Blades — 2021–2024 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '26 in (driver) / 20 in (passenger) / 12 in (rear)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Driver blade — 26 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Passenger blade — 20 in', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Rear blade — 12 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Toyota\'s dealer wiper-size guide for the 2021–2025 Sienna: <b>26 in driver, 20 in passenger, 12 in rear</b>. Any quality beam or hybrid blade in those three sizes with the standard hook fitting matches the factory set. <b>Trap:</b> the 2011–2020 van took a 28 in driver and a 16 in rear — neither carries over. Toyota\'s blade assembly numbers for this generation are held (not pinned to a primary source), so order by size. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Venza', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Coolant / Antifreeze — 2021–2024 Toyota Venza (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b>, per the Venza owner\'s manual — in TWO loops that both take it: the gasoline-engine loop at <b>7.0 qt (6.6 L)</b> and the separate power control unit (inverter) loop at <b>2.1 qt (2.0 L)</b>. The loops share the coolant type but are filled and bled separately, and the inverter loop must be bled with its pump running after service. The Zerex is a <b>concentrate</b> — mix 50/50 with distilled water; the Toyota bottle is ready-to-pour premix. <b>Trap:</b> green conventional coolant is the wrong chemistry for this car.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Venza', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Transmission Fluid (ATF WS) — 2021–2024 Toyota Venza (Hybrid 2.5L eCVT)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'AISIN', part: 'ATF-0WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The hybrid transaxle (eCVT) takes <b>Toyota Genuine ATF WS only</b> — bottle <b>00289-ATFWS</b> — per the Venza owner\'s manual, which lists the hybrid transmission at <b>4.1 qt (3.9 L)</b> reference capacity and warns that any other fluid can cause noise, vibration or transmission damage. <b>AISIN ATF-0WS</b> is AISIN\'s own WS-spec fluid (AISIN builds Toyota hybrid transaxles). Despite the \'eCVT\' name this is NOT a belt-CVT fluid car — never substitute CVT fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Toyota', model: 'Venza', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Rear Electric Motor Fluid (ATF WS, AWD) — 2021–2024 Toyota Venza (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Every US Venza is AWD, and its rear axle is a sealed <b>rear electric motor</b> unit with no driveshaft from the front. The Venza owner\'s manual specs it separately from the front transaxle — <b>1.8 qt (1.7 L)</b> of the same <b>Toyota Genuine ATF WS</b> (00289-ATFWS). It is not hypoid gear oil and takes no friction modifier. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Venza', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Brake Fluid — 2021–2024 Toyota Venza (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified in the Venza owner\'s manual: <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade meets the factory spec for this car. Toyota\'s own DOT 3 bottle is <b>00475-1BF03</b> (the Amazon row above reuses the verified listing already carried in this catalog for this exact bottle). Use only newly opened fluid — brake fluid absorbs moisture from the air — and <b>never DOT 5 silicone</b>, which meets neither spec.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Venza', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: '12V Auxiliary Battery — 2021–2024 Toyota Venza (Hybrid 2.5L)',
+        oemBrand: 'BCI Group', oemPart: 'H5 (47 / LN2)',
+        rows: [
+          { brand: 'Weize', part: 'Platinum AGM — Group 47 (H5)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0BXSPTMX2?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00544-H5061-540 (TrueStart H5)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-47/H5', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/186489583692?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'This is the 12-volt <b>auxiliary</b> battery — not the hybrid traction pack. The Venza owner\'s manual sets the replacement spec by name: case size <b>LN2</b> (the H5 / Group 47 case), 20-hour capacity <b>55 Ah or greater</b>, performance rating <b>345 A or greater</b>, a European-regulation ventilation-type calcium battery with a handle. Toyota\'s TrueStart service battery for this group is <b>00544-H5061-540</b> (Toyota\'s own autoparts.toyota.com product page for that number). The group rows above reuse the verified listings already carried in this catalog for this exact H5/LN2 group. <b>Trap:</b> the 2009–2015 first-generation Venza battery does NOT fit this car. Toyota\'s factory 28800- number is held — no primary read pinned it, so none is printed.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Venza', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Front Brake Pads — 2021–2024 Toyota Venza (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-33480',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-33480', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-33480', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pad kit <b>04465-33480</b> — the production number Toyota\'s own FMPC-based brake-pad chart lists for the Venza (model code HV85..AXUH) from July 2020 production onward, with shim kit <b>04945-33300</b> and front rotor <b>43512-33150</b>; Toyota\'s TCMC premium service kit for the same pad is <b>04465-AZ227</b>. The Venza is Japan-built, so there is no North-America-built alternate number for this car. <b>Trap:</b> 04465-0E060 is the North-America-built RAV4\'s version of this pad family — the Venza\'s chart number is 33480, so order 33480. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Venza', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Rear Brake Pads — 2021–2024 Toyota Venza (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-42080',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-42080', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-42080', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pad kit <b>04466-42080</b> — the production number Toyota\'s own FMPC-based brake-pad chart lists for the Venza (model code HV85..AXUH) from July 2020 production onward, with shim kit <b>04946-33090</b> and rear rotor <b>42431-78010</b>; Toyota\'s TCMC premium service kit for the same pad is <b>04466-AZ214</b>. The rear calipers carry the electric parking brake — the EPB must be put in service mode before the pistons are wound back. Regenerative braking does most of the slowing on this car, so rear pads often outlast fronts — measure before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Venza', motor: 'Hybrid', y0: 2021, y1: 2024,
+        title: 'Wiper Blades — 2021–2024 Toyota Venza (Hybrid 2.5L)',
+        oemBrand: 'Toyota (OEM)', oemPart: '26 in (driver) / 16 in (passenger) / 14 in (rear)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Driver blade — 26 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Passenger blade — 16 in', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Rear blade — 14 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front sizes from Toyota\'s dealer wiper-size guide for the 2021–2024 Venza: <b>26 in driver, 16 in passenger</b> — the same front pair as its RAV4 Hybrid sibling — with a <b>14 in rear</b> blade (Bosch\'s rear-blade application data for the Venza agrees). Any quality beam or hybrid blade in those sizes with the standard hook fitting matches the factory set. <b>Trap:</b> the 2009–2015 first-generation Venza took a 22 in passenger blade — it does NOT fit this car. Toyota\'s blade assembly numbers for this generation are held (not pinned to a primary source), so order by size. No verified specific listing yet — grey rows.'
       }
+
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
