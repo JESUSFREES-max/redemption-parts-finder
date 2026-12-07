@@ -422,7 +422,7 @@
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Taos', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI', 'Golf R'],
       'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X3 M40i', 'X4', 'X4 M40i', 'X5', 'X6', 'X7', 'Z4 M40i', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe', 'X7 M60i', 'X5 M60i', 'X6 M60i'],
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'GLC 63 AMG', 'GLE 63 AMG', 'GLS 63 AMG', 'C 43 AMG', 'GLE 53 AMG'],
-      'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'LX 600', 'TX 350', 'TX 500h', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h'],
+      'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'LX 600', 'TX 350', 'TX 500h', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h', 'CT 200h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
       'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5', 'SQ7', 'SQ8', 'RS Q8', 'RS 6 Avant']
@@ -24966,6 +24966,449 @@
           { brand: 'Bosch', part: 'ICON 20A (passenger, 20 in)', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Front pair — <b>driver 24 in, passenger 20 in</b>. Bosch application data (ICON fitment tables) names the Enclave 2018–2026 for the <b>ICON 24A</b> driver blade and <b>ICON 20A</b> passenger blade, so the sizes carry into this generation unchanged. The owner manual prints no blade sizes (it refers you to the dealer). No verified ICON listing exists in this catalog yet — grey rows.'
+      },
+      // Batch 186 (Toyota Prius c 2012-19 x5 — NEW submodel 'Prius c'; research 2026-12-07: oil 90915-YZZN1 spin-on from autoparts.toyota.com, air 17801-21060 from Toyota FMPC, cabin 87139-07020, plugs DENSO FK16R-A8 / 90919-01265 from the owner's manual + DENSO catalog, coolant SLLC 00272-SLLC2; HELD: water pump, wiper sizes, 12V battery group) built 2026-12-07.
+      // Batch 187 (Toyota Prius v 2012-17 x9 — NEW submodel 'Prius v'; research 2026-12-07 from Toyota EPC US catalogue 225410 ZVW41: oil 04152-YZZA6 cartridge, air 17801-37021, cabin qualifier 87139-50100 / 87139-52040, plugs qualifier 90919-01253 -> 90919-01275 at Apr 2015, front pads qualifier 04465-42200 / 04465-42160, rear pads qualifier 04466-47051 / 04466-47050, coolant SLLC, battery 28800-21171 S46B24R, wiper blades 85222-47040 / 85212-47060 / 85242-12090; HELD: wiper inch sizes, rear-pad aftermarket cross) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Oil Filter — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '51394', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/306723609712?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'A <b>spin-on can</b> filter — the Prius c kept the spin-on its whole run. Toyota\'s previous number for this same filter is <b>90915-YZZF2</b>. <b>Trap:</b> the 2010–2015 Prius liftback takes a cartridge element (04152-YZZA6) — it does NOT fit the Prius c.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Engine Air Filter — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-21060',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-21060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-21060', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA11426', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA10000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified in Toyota\'s own Fast Moving Parts Catalog for the Prius c (NHP10). <b>Note:</b> the Prius c shares this filter with the 2016+ Prius liftback — NOT with the 2010–2015 liftback sold alongside it (17801-37021). No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Cabin Air Filter — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-07020',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-07020', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/174137138296?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
+          { brand: 'WIX', part: '24511', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The filter sits behind the glove box. Service numbers <b>87139-52040 / 87139-YZZ20</b> are the same filter family. <b>Trap:</b> the 2016+ liftback cabin filter (87139-58010) does not fit the Prius c.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Spark Plugs — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01265',
+        rows: [
+          { brand: 'DENSO', part: 'FK16R-A8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'FK16R-A8', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01265', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The factory plug is the <b>DENSO FK16R-A8</b> iridium (Toyota 90919-01265 is the same plug in a Toyota box), named in the Prius c owner\'s manual and DENSO\'s catalog. Set of 4. Factory gap: <b>0.8 mm (0.03 in)</b> — iridium plugs are not re-gapped. <b>Trap:</b> the liftback plugs (SC20HR11 / SC16HR11 / FC16HR families) are different plugs. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Coolant / Antifreeze — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink) per the Prius c owner\'s manual — it fills BOTH the engine circuit and the inverter (power control unit) circuit. Do not mix with green coolant.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Oil Filter (Cartridge) — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA6',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0044AZ426?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/163360448443?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CH10358', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/206631548351?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'A <b>cartridge element</b> (factory number 04152-37010; 04152-YZZA6 is the service number) inside the reusable housing — verified for the Prius v in Toyota\'s EPC. <b>Trap:</b> the spin-on 90915-YZZN1 does NOT fit the Prius v.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Engine Air Filter — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-37021',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-37021', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-37021', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA10741', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified for the Prius v (ZVW41) in Toyota\'s EPC — the same element as the 2010–2015 liftback, verified for this car by name, not assumed. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Cabin Air Filter — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-50100',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-50100', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/365215003854?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/277787237133?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' }
+        ],
+        qualifier: {
+          question: 'Which cabin filter type does your Prius v have — deodorant (charcoal) or pollen?',
+          helpText: 'Toyota\'s EPC lists <b>two</b> cabin filters for the Prius v in parallel: a charcoal <b>deodorant</b> filter and a plain <b>pollen</b> filter. They swap into the same slot — pick the type you want; the part numbers differ.',
+          options: [
+            { label: 'Deodorant (charcoal)', useEntry: true },
+            { label: 'Pollen (plain)', oemBrand: 'Toyota (OEM)', oemPart: '87139-52040',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '87139-52040', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '87139-52040', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The plain pollen filter is <b>87139-52040</b> for the full run. No verified listing yet — grey rows.' }
+          ]
+        },
+        companion: 'Deodorant cars built before May 2012 take <b>87139-50060</b>, which interchanges to the 87139-50100 above. <b>Trap:</b> retail listings claim 87139-07020 fits the Prius v — Toyota\'s EPC for this car lists no 070xx cabin filter, so it is not sold here for the Prius v.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Spark Plugs — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01253',
+        rows: [
+          { brand: 'DENSO', part: 'SC20HR11', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/407351963205?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'DENSO', part: 'SC20HR11', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B002FOO8JS?tag=redemptionm06-20' }
+        ],
+        qualifier: {
+          question: 'When was your Prius v built?',
+          helpText: 'Toyota changed the Prius v plug in <b>April 2015 production</b> (Toyota EPC). The build month is on the driver-door jamb sticker. Both plugs are iridium, set of 4, gap 0.043 in — do not adjust the gap.',
+          options: [
+            { label: 'Built before April 2015', useEntry: true },
+            { label: 'Built April 2015 or later', oemBrand: 'Toyota (OEM)', oemPart: '90919-01275',
+              rows: [
+                { brand: 'DENSO', part: 'SC16HR11', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'DENSO', part: 'SC16HR11', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The later plug is <b>90919-01275 = DENSO SC16HR11</b> (a hotter plug). Toyota\'s EPC interchanges 01253 to 01275 from June 2015, so 01275 is also the current service plug for earlier cars. No verified listing yet — grey rows.' }
+          ]
+        },
+        companion: 'The early factory plug is the <b>DENSO SC20HR11</b> (Toyota 90919-01253), named in the Prius v owner\'s manual.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Front Brake Pads — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-42200',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-42200', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-42200', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'When was your Prius v built?',
+          helpText: 'The first Prius v cars (to <b>September 2012</b> production) carry a different front pad number in Toyota\'s EPC. 04465-42200 is Toyota\'s current service number for the whole range, so it is the safe order for any Prius v.',
+          options: [
+            { label: 'Built September 2012 or later', useEntry: true },
+            { label: 'Built before September 2012', oemBrand: 'Toyota (OEM)', oemPart: '04465-42160',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '04465-42160', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04465-42160', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Early cars list <b>04465-42160</b>; Toyota interchanged it to <b>04465-42200</b> as the service number, so either number resolves to the 42200 pad set in practice.' }
+          ]
+        },
+        companion: 'Pad shape <b>D1210</b> — the Prius v uses a DIFFERENT front pad from the Prius liftback. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Rear Brake Pads — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-47051',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-47051', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-47051', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'When was your Prius v built?',
+          helpText: 'Toyota\'s EPC splits the Prius v rear pad at <b>May 2015</b> production. The build month is on the driver-door jamb sticker.',
+          options: [
+            { label: 'Built May 2015 or later', useEntry: true },
+            { label: 'Built before May 2015', oemBrand: 'Toyota (OEM)', oemPart: '04466-47050',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '04466-47050', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04466-47050', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Early cars take <b>04466-47050</b>. No verified listing yet — grey rows.' }
+          ]
+        },
+        companion: '<b>Trap:</b> the Prius liftback rear pad (04466-47020) is a different pad — do not order liftback rear pads for a Prius v. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Coolant / Antifreeze — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink) per the Prius v owner\'s manual. Capacities: engine <b>7.3 qt</b>, power control unit (inverter) <b>2.9 qt</b>. Do not mix with green coolant.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: '12V Auxiliary Battery — 2012–2017 Toyota Prius v',
+        oemBrand: 'BCI Group', oemPart: 'S46B24R (AGM)',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-S46B24R', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/188212543891?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota\'s EPC number for this battery is <b>28800-21171</b>, group <b>S46B24R</b>. This is the 12-volt <b>auxiliary</b> battery in the rear cargo area — not the hybrid pack. AGM only, and keep the vent tube connected.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Wiper Blades — 2012–2017 Toyota Prius v',
+        oemBrand: 'Toyota (OEM)', oemPart: '85222-47040 (LH) / 85212-47060 (RH)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '85222-47040 (driver)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '85212-47060 (passenger)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '85242-12090 (rear)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Blade assembly numbers from Toyota\'s EPC for the Prius v (ZVW41), including the wagon\'s rear blade <b>85242-12090</b>. The owner\'s manual publishes no blade lengths and retailer inch-size charts conflict for this car, so no inch sizes are printed here — order by the Toyota numbers. No verified listing yet — grey rows.'
+      },
+      // Batch 188 (Toyota Prius liftback Gen4 2016-22 x8 — submodel 'Prius'; research 2026-12-07: oil BOTH-DESIGNS qualifier cartridge 04152-YZZA6 vs spin-on 90915-YZZN1 with the changeover month HELD, air 17801-21060, cabin 87139-58010 charcoal per TSB T-SB-0142-13, plugs 90919-01298 qualifier FC16HR-C9 -> FC16HR-CY9 per Toyota FMPC, coolant SLLC, battery group H4/LN1 per FMPC TrueStart chart with factory 28800- numbers HELD, front pads 04465-47080 FMPC incl. AWD-e, rear pads qualifier 04466-47101 -> 04466-47110 at Dec 2018 FMPC) built 2026-12-07.
+      // Batch 189 (Lexus CT 200h 2011-17 x7 — NEW picker model 'CT 200h' + Toyota Camry Hybrid air x1; research 2026-12-07: CT oil 04152-YZZA6, air 17801-37021, cabin 87139-50100, plugs 90919-01253/SC20HR11 with SC16HR11 supersession noted, water pump 161A0-29015 / AISIN WPT-190 verified BY NAME by AISIN for CT 200h — the WPT-190 Amazon row is De's Gold Pick ASIN so the badge carries to this car, coolant SLLC2 per Lexus bulletin, battery group S46B24R with S34B20R variant disclosed and 28800- number HELD; Camry Hybrid air 17801-F0020 with 17801-77050 alternate and gas F0050 trap) built 2026-12-07.
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Oil Filter — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA6',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0044AZ426?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/163360448443?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        qualifier: {
+          question: 'Which oil filter is on your Prius — a cartridge housing or a spin-on can?',
+          helpText: 'Toyota built the 2016–2022 Prius with <b>both</b> filter styles across the run and the changeover month is not pinned in Toyota\'s public catalog data — look at what is on your car: a housing whose cap opens to swap a paper element, or a metal spin-on can. They do <b>not</b> interchange.',
+          options: [
+            { label: 'Cartridge housing', useEntry: true },
+            { label: 'Spin-on can', oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+                { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+              ],
+              note: 'Spin-on cars take <b>90915-YZZN1</b> (production 90915-10003; previous service number 90915-YZZF2).' }
+          ]
+        },
+        companion: 'Cartridge cars take the paper element <b>04152-YZZA6</b> (production 04152-37010) in the reusable housing. Answer the filter-style question above and order the style on your car.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Engine Air Filter — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-21060',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-21060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-21060', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA11426', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Same element as the Prius c. <b>Trap:</b> the 2010–2015 Prius element (17801-37021) is a different filter. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Cabin Air Filter — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The charcoal (high-performance) cabin filter per Toyota TSB T-SB-0142-13 for the 2016–2017 Prius, carried through 2022 in Toyota\'s catalog data. Behind the glove box. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Spark Plugs — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01298',
+        rows: [
+          { brand: 'DENSO', part: 'FC16HR-C9', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'FC16HR-C9', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01298', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which model years?',
+          helpText: 'One Toyota number (<b>90919-01298</b>) covers the whole run, but Toyota\'s FMPC spark-plug chart changes the DENSO type mid-run: <b>FC16HR-C9</b> for 2016–2018, <b>FC16HR-CY9</b> from 2018. Either DENSO type is the same Toyota plug in a DENSO box.',
+          options: [
+            { label: '2016–2018', useEntry: true },
+            { label: '2019–2022 (and late 2018)', oemBrand: 'Toyota (OEM)', oemPart: '90919-01298',
+              rows: [
+                { brand: 'DENSO', part: 'FC16HR-CY9', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'DENSO', part: 'FC16HR-CY9', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later cars take <b>DENSO FC16HR-CY9</b> under the same Toyota number 90919-01298. No verified listing yet — grey rows.' }
+          ]
+        },
+        companion: 'Set of 4, iridium, gap 0.8–0.9 mm — do not re-gap. <b>Trap:</b> 90919-01289 / FC16HR-Q8 is the 2023+ Prius (2.0L) plug, not this car. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Coolant / Antifreeze — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink) per the owner\'s manual. Capacities: engine <b>6.2 qt</b>, power control unit (inverter) <b>1.5 qt</b>. Do not mix with green coolant.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: '12V Auxiliary Battery — 2016–2022 Toyota Prius',
+        oemBrand: 'BCI Group', oemPart: 'H4 (140R / LN1)',
+        rows: [
+          { brand: 'Toyota TrueStart', part: '00544-H4052-470', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota TrueStart', part: '00544-H4052-470', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Group size <b>H4 / LN1 (140R)</b> per Toyota\'s FMPC TrueStart battery chart for the 2016+ Prius (incl. AWD-e) — a <b>flooded</b> vented battery, NOT the S46B24R AGM the older Prius generations take. The TrueStart service number is from Toyota\'s battery application chart; no verified listing yet — grey rows. This is the 12-volt auxiliary battery, not the hybrid pack.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Front Brake Pads — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-47080',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-47080', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-47080', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'TRW', part: 'GDB4173', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified in Toyota\'s FMPC for the 2016–2022 Prius including <b>AWD-e</b> (same pad). Shim kit 04945-47030, fitting kit 04947-42050. <b>Trap:</b> the Prius Prime front-pad split (04465-12670) is Prime-only — the liftback does not split. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Rear Brake Pads — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-47101',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-47101', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-47101', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'When was your Prius built?',
+          helpText: 'Toyota\'s FMPC splits the 2016–2022 Prius rear pad at <b>December 2018</b> production. The build month is on the driver-door jamb sticker.',
+          options: [
+            { label: 'Built before December 2018', useEntry: true },
+            { label: 'Built December 2018 or later', oemBrand: 'Toyota (OEM)', oemPart: '04466-47110',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '04466-47110', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04466-47110', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later cars (incl. AWD-e) take <b>04466-47110</b>. Shim kit 04946-47070 either way. No verified listing yet — grey rows.' }
+          ]
+        },
+        companion: 'Early cars take <b>04466-47101</b>. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+        title: 'Oil Filter (Cartridge) — 2011–2017 Lexus CT 200h (1.8L Hybrid)',
+        oemBrand: 'Lexus (OEM)', oemPart: '04152-YZZA6',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0044AZ426?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/163360448443?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CH10358', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/206631548351?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'A <b>cartridge element</b> (production number 04152-37010) — the same element as the Gen3 Prius, verified for the CT 200h by name in manufacturer catalogs. <b>Trap:</b> a 04152-YZZA4 claim circulates for this car — no primary source supports it; do not use it.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+        title: 'Engine Air Filter — 2011–2017 Lexus CT 200h (1.8L Hybrid)',
+        oemBrand: 'Lexus (OEM)', oemPart: '17801-37021',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '17801-37021', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '17801-37021', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA10741', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: '49320', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The same element as the Gen3 Prius / Prius v, verified for the CT 200h by name. No verified listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+        title: 'Cabin Air Filter — 2011–2017 Lexus CT 200h (1.8L Hybrid)',
+        oemBrand: 'Lexus (OEM)', oemPart: '87139-50100',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-50100', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/365215003854?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' }
+        ],
+        companion: 'HKS\'s manufacturer fitment for the CT 200h lists <b>87139-50100</b> with the 87139-52040 / 87139-52020 variants for the same slot. <b>Note:</b> the CT\'s factory cabin number differs from the Gen3 Prius number even though the FRAM CF10285-size filter crosses both.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+        title: 'Spark Plugs — 2011–2017 Lexus CT 200h (1.8L Hybrid)',
+        oemBrand: 'Lexus (OEM)', oemPart: '90919-01253',
+        rows: [
+          { brand: 'DENSO', part: 'SC20HR11', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/407351963205?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'DENSO', part: 'SC20HR11', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B002FOO8JS?tag=redemptionm06-20' }
+        ],
+        companion: 'The CT 200h owner\'s manuals name the <b>DENSO SC20HR11</b> (Toyota 90919-01253); the 2016–2017 manuals ALSO list the hotter <b>SC16HR11</b> (90919-01275) — Toyota superseded the plug, so either is a correct service plug; check what is fitted if matching exactly. Set of 4, iridium, gap 0.043 in — do not re-gap.'
+      },
+      {
+        partId: 'water-pump', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+        title: 'Engine Water Pump (Electric) — 2011–2017 Lexus CT 200h (1.8L Hybrid)',
+        oemBrand: 'Lexus (OEM)', oemPart: '161A0-29015',
+        rows: [
+          { brand: 'AISIN', part: 'WPT-190', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00DUR65LI?tag=redemptionm06-20' }
+        ],
+        companion: 'This pump is <b>electric</b> — no belt, no pulley. Lexus number <b>161A0-29015</b> (supersedes 161A0-39015); AISIN — the OE maker — lists its <b>WPT-190</b> for the CT 200h by name. This is the ENGINE pump; the smaller inverter pump is a different part. The AISIN row is the exact pump De buys and installs himself.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+        title: 'Coolant / Antifreeze — 2011–2017 Lexus CT 200h (1.8L Hybrid)',
+        oemBrand: 'Lexus (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink) — Lexus\'s own service bulletin for the CT 200h lists 00272-SLLC2 by name. It fills both the engine and inverter circuits. Do not mix with green coolant.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+        title: '12V Auxiliary Battery — 2011–2017 Lexus CT 200h',
+        oemBrand: 'BCI Group', oemPart: 'S46B24R (AGM)',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-S46B24R', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/188212543891?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Group <b>S46B24R</b> per the CT 200h owner\'s manual, vented AGM in the right-rear luggage compartment. <b>Check before you buy:</b> the manual also lists an <b>S34B20R</b> variant — read the group printed on your fitted battery and order that group. No Lexus 28800- battery number is published here: secondary sources conflict on it, so it stays unverified. This is the 12-volt auxiliary battery, not the hybrid pack.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+        title: 'Engine Air Filter — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-F0020', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-F0020', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA12289', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'WIX', part: 'WA10807', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Hybrid\'s own element per Toyota catalog data — the catalog also shows <b>17801-77050</b> for the same Hybrid application. <b>Trap:</b> the gas 2.5L Camry takes 17801-F0050, a different filter — do not order the gas filter for a Hybrid. No verified listing yet — grey rows.'
       }
     ];
     var PARTS = {};
