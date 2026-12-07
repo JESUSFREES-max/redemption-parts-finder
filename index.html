@@ -26908,6 +26908,423 @@
         ],
         companion: 'From the Terrain manuals\' own parts tables (2018 + 2019): ACDelco <b>TP1016</b> / GM <b>84186990</b>. The filter sits on the passenger side in front of the rear tire; drain water at every oil change and replace per the fuel-filter monitor or every two years. <b>Conflict disclosed:</b> later ACDelco/WIX catalog data points to a TP1020 (WIX WF10509, a taller ~114 mm element) for this application, and the same-engine Cruze takes a third filter (TP1015) — no GM supersession document was found, so the manual number stands as this entry\'s OEM number, but <b>compare the old element\'s height before ordering</b>. Never order TP1015 for a Terrain. Diesel scope 2018–2019 only (see the oil-filter entry). No verified specific listing yet — grey rows.'
       }
+,
+// Batch 202 (Hyundai Palisade 2020-2025 3.8L x5 + Kia Telluride 2020-2025 3.8L x5 = 10 new entries; research batch202-research-palisade-telluride.md — Palisade + Telluride owner's manuals read directly year by year (2020/2022/2023/2025 Palisade; 2021/2022/2025 Telluride), Interstate's own MTX-94R/H7 data + OPTIMA's Palisade page for the battery group. REAL SPLITS found: Palisade brake fluid changes at 2023 (DOT-4 -> DOT-4 LV), Telluride brake fluid changes at 2022 (DOT-3 or DOT-4 -> DOT-4 LV) — the twins split in DIFFERENT years. ATF is one entry per car: SP-IV is renamed SP4M-1 mid-run (Kia's 2022 manual headlines 'ATF SP-IV(M1)' while recommending SP4M-1 brands); the Palisade 2023-manual SP-IV/SP4M-1 conflict is DISCLOSED on the entry. Palisade coolant-capacity manual conflict (8.9 L vs 11.79/11.98 L) DISCLOSED, not hidden. HELD: Telluride cabin (4th pass, conflict unchanged), plugs both cars (M14 vs M12 thread conflict, NGK finder not text-readable), front/rear pads both cars (maker crosses lump five OE numbers), wipers both cars (no primary size/number). ALL ROWS GREY except the Weize 94R Amazon rows — ASIN B0CBQ4GR6T already verified in this catalog for the same Group 94R AGM battery) built 2026-12-07.
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Coolant / Antifreeze — 2020–2025 Hyundai Palisade (3.8L V6)',
+        oemBrand: 'Hyundai (OEM spec)', oemPart: 'Phosphate-Based Ethylene Glycol (P-HOAT)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'Phosphate-Based Ethylene Glycol Coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'Phosphate-Based Ethylene Glycol Coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — every Palisade manual (2020–2025) says the same chemistry: a <b>mixture of antifreeze and water — phosphate-based ethylene glycol coolant for an aluminum radiator</b> (the pink P-HOAT family). First change at <b>120,000 miles or 10 years</b>, then every 30,000 miles / 24 months. <b>Capacity conflict disclosed:</b> the 2020–2022 US manuals print <b>8.9 L</b> while the 2023–2025 manuals print <b>11.79 L</b> (no trailer) / <b>11.98 L</b> (with trailer) — the twin Telluride prints 12.2 L in every year, which supports the later figure, but Hyundai\'s own books disagree, so fill and top up by the reservoir level marks, never by a printed number alone. <b>Traps:</b> never green/universal coolant, never mix chemistries, use only distilled/deionized water for mixing. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
+        title: 'Brake Fluid (DOT 4) — 2020–2022 Hyundai Palisade (3.8L V6)',
+        oemBrand: 'Hyundai (OEM spec)', oemPart: 'DOT 4 (FMVSS 116 DOT-4)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2020–2022 Palisade manuals\' fluids table calls for <b>FMVSS 116 DOT-4</b> brake fluid (the maintenance chapter allows DOT 3 or DOT 4 for level checks — the spec table headline is DOT-4, so DOT 4 is what goes in). This is a real year split: 2023–2025 Palisades take DOT 4 LV (separate entry) — most web guides claiming one fluid for the whole run are wrong on one side or the other. Check the reservoir cap — it is the final word. Never DOT 5 silicone.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Brake Fluid (DOT 4 LV) — 2023–2025 Hyundai Palisade (3.8L V6)',
+        oemBrand: 'Hyundai (OEM spec)', oemPart: 'DOT 4 LV (SAE J1704 / ISO 4925 Class-6)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2023, 2024 and 2025 Palisade manuals\' fluids tables all call for <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — the low-viscosity DOT 4 the ABS/ESC system is tuned for. Earlier Palisades (2020–2022) take plain DOT 4 — do not carry the old spec forward. Hyundai\'s footnote: use genuine-spec fluid to maintain the best braking and ABS/ESC performance. Reservoir cap is the final check; never DOT 5 silicone.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Transmission Fluid (ATF SP-IV / SP4M-1) — 2020–2025 Hyundai Palisade (3.8L V6, 8-Speed)',
+        oemBrand: 'Hyundai (OEM spec)', oemPart: 'ATF SP-IV / SP4M-1',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'ATF SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 8-speed automatic takes <b>7.0 L</b> total of Hyundai\'s SP-IV-family fluid. The name changes mid-run, and the manuals prove it: the 2022 manual lists <b>MICHANG / SK / NOCA ATF SP-IV and Hyundai genuine ATF SP-IV</b>, while the 2024–2025 manuals list the same suppliers as <b>ATF SP4M-1</b> — SP4M-1 is the renamed successor spec for the same fluid family (Kia\'s twin manual headlines it \'ATF SP-IV(M1)\'). <b>Conflict disclosed:</b> two 2023-manual reads disagree (one prints SP-IV brands, one SP4M-1) — either genuine-spec bottle is the fluid this entry names; a generic \'SP-IV compatible\' fluid is not. No service is required under normal use; the severe schedule changes it. Level is set by temperature with the engine running — dealer-level procedure, not a dipstick check. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: '12V Battery — 2020–2025 Hyundai Palisade (3.8L V6)',
+        oemBrand: 'BCI Group', oemPart: '94R (H7) AGM',
+        rows: [
+          { brand: 'Weize', part: 'Platinum AGM — Group 94R (H7)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0CBQ4GR6T?tag=redemptionm06-20' },
+          { brand: 'Interstate', part: 'MTX-94R/H7', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Every Palisade year takes the same battery: <b>BCI Group 94R (H7), AGM, 800 CCA or higher</b> — Interstate\'s own data makes its 94R/H7 an 80 Ah / 850 CCA AGM (MTX-94R/H7), and OPTIMA\'s own Palisade page confirms the car \'comes with an H7 (Group 94R) battery\'. AGM is the factory type (idle stop-and-go) — do not replace it with a flooded battery. The <b>R</b> means reversed terminals versus a plain Group 94. The label on the battery in the car is the final check before ordering.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2025,
+        title: 'Coolant / Antifreeze — 2020–2025 Kia Telluride (3.8L V6)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'Phosphate-Based Ethylene Glycol (P-HOAT)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Phosphate-Based Ethylene Glycol Coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Phosphate-Based Ethylene Glycol Coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Telluride manuals are consistent where the Palisade\'s are not: <b>approx. 12.2 L (12.9 US qt)</b> of <b>ethylene glycol coolant for an aluminum radiator</b> in the 2021 and 2022 manuals, and the 2023–2025 manuals add the chemistry word — <b>phosphate-based</b> ethylene glycol (the pink P-HOAT family). First change at <b>120,000 miles or 10 years</b>, then every 30,000 miles / 24 months (2020–2021 books) or 24,000 miles / 24 months (2022–2025 books). <b>Traps:</b> never green/universal coolant, never mix chemistries, only distilled water for mixing, keep the mix between 35% and 60% antifreeze. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2021,
+        title: 'Brake Fluid (DOT 3 or DOT 4) — 2020–2021 Kia Telluride (3.8L V6)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'DOT 3 or DOT 4 (FMVSS)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2020–2021 Telluride manuals call for brake fluid meeting <b>FMVSS DOT-3 or DOT-4</b> (reservoir approx. 0.46 L); DOT 4 is the row shown because it covers the spec and matches what the car was filled with. This is a real year split, and it falls in a DIFFERENT year than the twin Palisade\'s: 2022–2025 Tellurides take DOT 4 LV (separate entry). Check the reservoir cap — it is the final word. Never DOT 5 silicone.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'Telluride', y0: 2022, y1: 2025,
+        title: 'Brake Fluid (DOT 4 LV) — 2022–2025 Kia Telluride (3.8L V6)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'DOT 4 LV (SAE J1704 / ISO 4925 Class-6)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2022 Telluride manual\'s fluids table (read directly) calls for <b>SAE J1704 DOT-4 LV, ISO 4925 CLASS-6, FMVSS 116 DOT-4</b>, reservoir 0.44–0.48 L, and the 2023–2025 manuals print the same spec — the low-viscosity DOT 4 the ABS/ESC system is tuned for. Note the split year: the Telluride moved to DOT 4 LV in <b>2022</b>, a year before the Palisade did — do not copy the twin\'s years. Kia\'s footnote: use genuine-spec fluid for the best brake and ABS/ESC performance. Reservoir cap is the final check; never DOT 5 silicone.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2025,
+        title: 'Transmission Fluid (ATF SP-IV(M1) / SP4M-1) — 2020–2025 Kia Telluride (3.8L V6, 8-Speed)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'ATF SP-IV(M1) / SP4M-1',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'ATF SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 8-speed automatic takes <b>7.0 L</b> total, and Kia\'s manuals show the spec being renamed in plain sight: the 2021 manual lists <b>ATF SP-IV</b> (SK, MICHANG), the 2022 manual headlines <b>\'ATF SP-IV(M1)\'</b> while recommending <b>SK / MICHANG / S-OIL ATF SP4M-1</b> brands, and the 2025 manual lists SP4M-1 outright — one fluid family, two labels. Kia TSB TRA 046\'s level-check procedure also runs on ATF SP4M-1. Kia warns that even a fluid \'marked as compatible\' can cause shift deterioration and transmission failure — use only the genuine spec. No service under normal use; severe use replaces it (60,000 miles in the 2020–2021 books, 56,000 in the 2022–2025 books). Level is set at 50–60 °C with the engine running — dealer-level procedure. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2025,
+        title: '12V Battery — 2020–2025 Kia Telluride (3.8L V6)',
+        oemBrand: 'BCI Group', oemPart: '94R (H7) AGM',
+        rows: [
+          { brand: 'Weize', part: 'Platinum AGM — Group 94R (H7)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0CBQ4GR6T?tag=redemptionm06-20' },
+          { brand: 'Interstate', part: 'MTX-94R/H7', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Every Telluride year takes the same battery as its Hyundai twin: <b>BCI Group 94R (H7), AGM, 800 CCA or higher</b> — verified for the Telluride by name in battery application data (Interstate\'s MTX-94R/H7 is the 80 Ah / 850 CCA AGM in this group). AGM is the factory type (idle stop-and-go) — do not replace it with a flooded battery. The <b>R</b> means reversed terminals versus a plain Group 94. The label on the battery in the car is the final check before ordering.'
+      },
+// Batch 203 (Honda Passport 2019-2025 + Honda Ridgeline 2017-2025 DEPTH x10; research batch203-research-passport-ridgeline.md — Passport 2025 + Ridgeline 2017/2018/2019/2020/2021/2022 owner's manuals read directly for every fluid spec; cabin element from the Honda dealer-catalog supersession already carried for the Pilot (factory 80292-TZ5-A41 -> service part 80292-SDA-407) with FRAM CF10134 / WIX 24815 maker catalogs naming BOTH cars; Passport battery from the manual's AGM callout + Interstate's own application data (H6/48 AGM, 760 CCA). Ridgeline ATF SPLITS at 2020: Honda 6-speed DW-1 2017-2019 (manuals print 3.3 qt) vs ZF 9-speed Type 3.1 2020-2025 (2021 manual prints 3.7 qt); Passport is 9-speed ONLY, one Type 3.1 entry (2025 manual, 3.5 qt). HELD and NOT in this file: Ridgeline battery (Interstate Ridgeline application line not read directly + factory chemistry split unscoped), wiper blades both cars (passenger-size conflict 22 vs 24 in, no primary confirmation), front/rear brake pads both cars (no Honda/Akebono catalog number retrieved). Live rows reuse ONLY ASINs already in index.html for the same part: EPAuto CP134 B014TZAUU6 (80292-SDA-407 entries) + Weize Group 48 B0BXSQDNVZ; all other rows GREY) built 2026-12-07.
+      {
+        partId: 'cabin-air-filter', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Cabin Air Filter — 2019–2025 Honda Passport (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: '80292-SDA-407',
+        rows: [
+          { brand: 'EPAuto', part: 'CP134 (80292-SDA-407)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B014TZAUU6?tag=redemptionm06-20' },
+          { brand: 'Honda (OEM)', part: '80292-SDA-407', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — swaps in minutes with no tools. These Passports left the factory with element <b>80292-TZ5-A41</b>; Honda\'s current service part for the same element is <b>80292-SDA-407</b> (the supersession this catalog already carries for the Pilot, whose cabin housing this car shares). FRAM\'s own catalog crosses it as <b>CF10134</b> and WIX as <b>24815</b>, both naming the Passport 2019–2025. The EPAuto Amazon row is the same verified listing this site already runs for this element on other Hondas. <b>Trap:</b> the all-new 2026 Passport takes a different filter (80292-TYA-A41) — this entry stops at 2025.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Coolant / Antifreeze — 2019–2025 Honda Passport (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: 'OL999-9011',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Honda <b>Long Life Antifreeze/Coolant Type 2</b> (blue, 50/50 premixed, 1-gallon bottle <b>OL999-9011</b>), the coolant the Passport owner\'s manuals specify (2025 manual: change capacity <b>1.96 US gal</b> including the reserve tank). The bottle number is named in American Honda bulletin 17-009. No aftermarket row: no maker-catalog-verified equivalent was confirmed for this car, so the OEM rows stand alone rather than carry one in on inference. Never mix in green or universal coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Transmission Fluid (ATF Type 3.1) — 2019–2025 Honda Passport (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: '08200-9017',
+        rows: [
+          { brand: 'Honda (OEM)', part: '08200-9017', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '08200-9017', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Every 2019–2025 Passport has the <b>ZF 9-speed</b> automatic — there is no 6-speed Passport — and Honda specifies <b>ATF Type 3.1</b>, quart <b>08200-9017</b> (the 2025 owner\'s manual prints "Honda ATF-TYPE 3.1 or higher," change capacity <b>3.5 US qt</b>; the bottle number is named in the manuals and American Honda bulletin 17-009). <b>Do NOT use ATF DW-1</b> (the older 6-speed fluid) and do NOT use Type 2.0 — that fluid belongs to the 2026+ Passport\'s 10-speed. Honda-fluid rows only: no maker equivalent has been verified for this fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Brake Fluid (DOT 3) — 2019–2025 Honda Passport (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: 'DOT 3 (Honda Heavy Duty)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'DOT 3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'DOT 3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Passport owner\'s manuals specify <b>Honda Heavy Duty Brake Fluid DOT 3</b>. Honda prints no bottle number in the manual, so the entry headline stays the spec. Replace <b>every 3 years regardless of mileage</b> (Maintenance Minder sub item 7). DOT 3 or DOT 4 from a sealed container is the manual\'s temporary top-up allowance only — flush back to DOT 3; <b>never DOT 5 silicone</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: '12V Battery — 2019–2025 Honda Passport (3.5L V6)',
+        oemBrand: 'BCI Group', oemPart: '48 / H6 (AGM)',
+        rows: [
+          { brand: 'Weize', part: 'Platinum AGM — Group 48 (H6)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0BXSQDNVZ?tag=redemptionm06-20' },
+          { brand: 'Interstate', part: 'MTX-48/H6', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BCI <b>Group 48 / H6</b>, and it must be an <b>AGM</b> — the Passport owner\'s manual states the installed battery is an AGM type that needs a compatible charger (idle-stop equipped). Interstate\'s own application data lists a single fitment for this car: H6 (48) AGM at <b>760 CCA</b> (their MTX-48/H6). The Weize Amazon row is the same Group 48 AGM listing this catalog already runs on other cars. Match the group size on your old battery\'s top label before ordering.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Honda', model: 'Ridgeline', y0: 2017, y1: 2025,
+        title: 'Cabin Air Filter — 2017–2025 Honda Ridgeline (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: '80292-SDA-407',
+        rows: [
+          { brand: 'EPAuto', part: 'CP134 (80292-SDA-407)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B014TZAUU6?tag=redemptionm06-20' },
+          { brand: 'Honda (OEM)', part: '80292-SDA-407', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — swaps in minutes with no tools. These Ridgelines left the factory with element <b>80292-TZ5-A41</b>; Honda\'s current service part for the same element is <b>80292-SDA-407</b> (the supersession this catalog already carries for the Pilot, whose cabin housing this truck shares). FRAM\'s own catalog crosses it as <b>CF10134</b> and WIX as <b>24815</b>, both naming the Ridgeline 2017–2025. The EPAuto Amazon row is the same verified listing this site already runs for this element on other Hondas. One element serves the whole second-generation run, the 2024 refresh included.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Honda', model: 'Ridgeline', y0: 2017, y1: 2025,
+        title: 'Coolant / Antifreeze — 2017–2025 Honda Ridgeline (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: 'OL999-9011',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Honda <b>Long Life Antifreeze/Coolant Type 2</b> (blue, 50/50 premixed, 1-gallon bottle <b>OL999-9011</b>), the coolant the Ridgeline owner\'s manuals specify (2021 manual: change capacity <b>1.96 US gal</b> including the reserve tank). The bottle number is named in American Honda bulletin 17-009. No aftermarket row: no maker-catalog-verified equivalent was confirmed for this truck, so the OEM rows stand alone. Never mix in green or universal coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Honda', model: 'Ridgeline', y0: 2017, y1: 2019,
+        title: 'Transmission Fluid (ATF DW-1) — 2017–2019 Honda Ridgeline (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: '08200-9008',
+        rows: [
+          { brand: 'Honda (OEM)', part: '08200-9008', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '08200-9008', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2017–2019 Ridgeline has Honda\'s <b>6-speed</b> automatic, and its owner\'s manuals (2017, 2018 and 2019 read directly) specify <b>Honda ATF DW-1</b>, quart <b>08200-9008</b>, change capacity <b>3.3 US qt</b>. <b>Year split:</b> the 2020+ Ridgeline switched to the ZF 9-speed and takes ATF Type 3.1 instead (separate entry) — the two fluids are <b>not interchangeable</b>. Honda-fluid rows only: no maker equivalent has been verified for DW-1 in this truck. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Honda', model: 'Ridgeline', y0: 2020, y1: 2025,
+        title: 'Transmission Fluid (ATF Type 3.1) — 2020–2025 Honda Ridgeline (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: '08200-9017',
+        rows: [
+          { brand: 'Honda (OEM)', part: '08200-9017', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '08200-9017', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From 2020 the Ridgeline has the <b>ZF 9-speed</b> automatic, and its owner\'s manuals specify <b>Honda ATF-TYPE 3.1 or higher</b>, quart <b>08200-9017</b> (2021 manual: change capacity <b>3.7 US qt</b> — note this truck takes a little more than the same gearbox in the Pilot/Passport). <b>Do NOT use ATF DW-1</b> — that is the 2017–2019 6-speed fluid (separate entry), and the two are not interchangeable. Honda-fluid rows only: no maker equivalent has been verified for this fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Honda', model: 'Ridgeline', y0: 2017, y1: 2025,
+        title: 'Brake Fluid (DOT 3) — 2017–2025 Honda Ridgeline (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: 'DOT 3 (Honda Heavy Duty)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'DOT 3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'DOT 3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Ridgeline owner\'s manuals (2017–2022 read directly) specify <b>Honda Heavy Duty Brake Fluid DOT 3</b>. Honda prints no bottle number in the manual, so the entry headline stays the spec. Replace <b>every 3 years regardless of mileage</b> (Maintenance Minder sub item 7). DOT 3 or DOT 4 from a sealed container is the manual\'s temporary top-up allowance only — flush back to DOT 3; <b>never DOT 5 silicone</b>. No verified specific listing yet — grey rows.'
+      },
+// Batch 204 (Subaru Ascent 2019-25 FA24 depth x5 + Subaru WRX 2022-24 FA24 depth x5 = 10 new entries; research batch204-research-ascent-wrx.md — Ascent + WRX owner's manuals read directly (fluids / coolant / gear-oil spec tables), Subaru of America bulletins + retailer announcements hosted on NHTSA (WRK-21R CVT fluid table, 06-92-24R front brake parts, Oct 2021 SOA821B600 battery announcement), OPTIMA's own WRX battery application data. Ascent battery scoped 2019-2021 = the years Subaru's announcement names; Ascent front pads scoped 2019-2024 = TSB 06-92-24R applicability, BOTH pad designs disclosed. HELD and NOT in this batch: Ascent wipers (26/20 vs 26/17 source conflict), Ascent rear pads, Ascent battery 2022-25, WRX front/rear pads (D2045 shape corroborated but no primary dealer catalog pins the VB OE kit number), WRX CVT fluid number (manual says consult dealer only), PCV both cars. ALL NEW ROWS GREY — no verified ASIN for these parts exists in the catalog yet) built 2026-12-07.
+      {
+        partId: 'coolant-antifreeze', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+        title: 'Coolant / Antifreeze — 2019–2025 Subaru Ascent (2.4L Turbo)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA868V9272 (Super Coolant)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA868V9272', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA868V9272', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Ascent owner\'s manual coolant table calls for <b>SUBARU SUPER COOLANT</b> only, capacity <b>11.7 US qt (11.1 liters)</b>. The genuine jug is <b>SOA868V9272</b> — blue, 50/50 premixed, 1 gallon, superseding SOA868V9270. Factory fill is long-life: first replacement at 137,500 miles / 11 years per Subaru\'s maintenance schedule, then every 75,000 miles. <b>Traps:</b> do not mix with green or universal coolant — mixing shortens the service life to the other coolant\'s interval; and the blue Asian-vehicle jugs are the only aftermarket chemistry family that matches — never the orange DEX-COOL type. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+        title: 'Brake Fluid (DOT 3 or DOT 4) — 2019–2025 Subaru Ascent',
+        oemBrand: 'Subaru (OEM spec)', oemPart: 'DOT 3 or DOT 4 (FMVSS No. 116)',
+        rows: [
+          { brand: 'Subaru (OEM spec)', part: 'DOT 3 or DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM spec)', part: 'DOT 3 or DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Ascent owner\'s manual fluids table calls for <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid. Subaru\'s own cautions in the same manual: <b>never mix DOT 3 and DOT 4</b>, never mix different brands, and use only fluid from a sealed container. The reservoir cap is the final check. Replace per Subaru\'s schedule (30,000 miles / 30 months in the maintenance booklet); never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'transmission-fluid', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+        title: 'Transmission Fluid (CVT, High Torque CVTF-LV) — 2019–2025 Subaru Ascent (2.4L Turbo)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA748V0300 (High Torque CVTF-LV)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA748V0300', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA748V0300', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Ascent is CVT-only — a high-torque TR690 Lineartronic. The owner\'s manual prints no fluid name (it says consult your Subaru dealer) with total capacity <b>12.7 US qt with the air-cooled CVTF cooler / 12.3 US qt without</b>. The fluid itself is named in Subaru of America\'s own bulletin WRK-21R: <b>High Torque CVTF-LV, SOA748V0300</b> (5-gallon pail; the quart warranty part is SOA635312). <b>Traps:</b> this is NOT the regular CVTF-II (SOA748V0200) used in the smaller TR580 cars, and no universal CVT fluid is a substitute — the wrong fluid is a documented cause of chain slip on this transmission. Dealer-level fill procedure (fluid temperature check) applies. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2021,
+        title: '12V Car Battery (Group 35, EFB) — 2019–2021 Subaru Ascent',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA821B600 (EFB)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA821B600', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA821B600', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Subaru of America\'s October 2021 retailer announcement changed the recommended replacement battery for 2019–2021 Ascents from the SOA821B200 flooded battery to the <b>SOA821B600 Enhanced Flooded Battery (EFB)</b> — the EFB is the one to buy. The tray takes a <b>BCI Group 35</b> battery (fitment data naming the 2019–2022 Ascent), so any quality Group 35 EFB/AGM matches the Subaru unit\'s footprint — match the group on the old battery\'s top label before ordering. <b>Note:</b> a later Subaru bulletin (07-219-23R) offers a larger alternative battery (SOA821B900) that needs a different tray, rod and cover — it is not a drop-in. Scoped 2019–2021, the years Subaru\'s announcement names; 2022–2025 battery data is held, not guessed. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-pads', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads — 2019–2024 Subaru Ascent (2.4L Turbo)',
+        oemBrand: 'Subaru (OEM)', oemPart: '26296XC02A',
+        rows: [
+          { brand: 'Subaru (OEM)', part: '26296XC02A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: '26296XC02A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Two designs — read before ordering.</b> Subaru Service Bulletin 06-92-24R (front brake pulsation/squeal, warranty extended to 8 years / 150,000 miles on 2019–2024 cars built before January 11, 2024) names the current front pad kit <b>26296XC02A</b>, paired with the new front disc <b>26300XC01A</b> and tie bar 26261XC000; the latest pads may be used on cars after VIN <b>R3417029</b>. The earlier design-change kit is <b>26296XC00D</b> (Subaru bulletin 06-78-20R, production from VIN M3443275) — cars that never got the bulletin repair may still carry that generation of pads and rotors, and the bulletin repair replaces pads, rotors and tie bars as a set. Confirm by VIN at a Subaru dealer which generation your car has before ordering pads alone. Scoped 2019–2024 = the bulletin\'s applicability; the 2025 number is held. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Subaru WRX (2.4L Turbo)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA868V9272 (Super Coolant)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA868V9272', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA868V9272', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the WRX owner\'s manual coolant table calls for <b>SUBARU SUPER COOLANT</b> only. Capacity splits by transmission: <b>9.0 US qt (8.5 liters) manual / 9.2 US qt (8.7 liters) CVT</b>. The genuine jug is <b>SOA868V9272</b> — blue, 50/50 premixed, 1 gallon, superseding SOA868V9270. Factory fill is long-life (first replacement 137,500 miles / 11 years per Subaru\'s schedule, then every 75,000 miles). <b>Traps:</b> never mix with green/universal coolant, and never use an orange DEX-COOL type jug — blue Asian-vehicle chemistry only. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Brake Fluid (DOT 3 or DOT 4) — 2022–2024 Subaru WRX',
+        oemBrand: 'Subaru (OEM spec)', oemPart: 'DOT 3 or DOT 4 (FMVSS No. 116)',
+        rows: [
+          { brand: 'Subaru (OEM spec)', part: 'DOT 3 or DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM spec)', part: 'DOT 3 or DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the WRX owner\'s manual fluids table calls for <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid. On <b>manual-transmission cars the clutch fluid is the same DOT 3 or DOT 4 spec</b> (shared reservoir family — the manual lists clutch fluid with the identical specification). Never mix DOT 3 and DOT 4 or different brands, use only a sealed container, and let the reservoir cap be the final check. Replace per Subaru\'s schedule (30,000 miles in the maintenance booklet); never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'transmission-fluid', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Transmission Fluid (Manual Gear Oil, Extra MT) — 2022–2024 Subaru WRX (6-Speed Manual)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA748V0100 (Extra MT)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA748V0100 (Extra MT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA748V0100 (Extra MT)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Manual-transmission cars only.</b> The WRX owner\'s manual gear-oil table specifies <b>SUBARU Extra MT</b> as the factory fill for the 6-speed manual, capacity <b>3.5 US qt</b>; Subaru\'s bulletin fluids table lists Extra MT as <b>SOA748V0100</b> (5-gallon pail; quart part SOA635300) — it is sold through dealers, which is why the rows are grey. The manual\'s permitted alternative is API GL-5 (75W-90), with Subaru\'s own warning that it <b>detracts from driveability and fuel efficiency</b>. The same table gives the differentials: front differential (CVT models) 1.3 US qt and rear differential 0.8 US qt, both Extra MT / GL-5 (75W-90). <b>CVT (Subaru Performance Transmission) cars take a completely different fluid</b> — the manual names no part number for it (dealer only), so no CVT fluid number is published here rather than copying the Ascent\'s. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'wiper-blades', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Wiper Blades — 2022–2024 Subaru WRX',
+        oemBrand: 'Subaru (OEM spec)', oemPart: '26 in / 16 in',
+        rows: [
+          { brand: 'Subaru (OEM spec)', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM spec)', part: '16 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — sizes: <b>26 in driver, 16 in passenger</b>, all years 2022–2024; the WRX is a sedan with <b>no rear wiper</b>. Subaru\'s owner\'s manual prints no blade lengths, so this entry is headlined by the verified sizes (maker/retailer fitment data agree on 26/16 for the VB car) rather than an OE blade number, which is withheld instead of guessed. Any quality beam or hybrid blade in those two lengths with the car\'s hook/push-button fitting matches — measure the old blades if a listing disagrees. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: '12V Car Battery (Group 35) — 2022–2024 Subaru WRX',
+        oemBrand: 'BCI Group', oemPart: '35',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-35 (Group 35)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-35 (Group 35)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The WRX takes a <b>BCI Group 35</b> battery — OPTIMA\'s own WRX application data states the WRX battery size has remained Group 35 through its production run, and Group 35 application lists name the WRX through 2024 explicitly. Match the group on the old battery\'s top label before ordering and keep the terminal layout the same way round. Subaru\'s own boxed battery number for the VB WRX was not verified from a Subaru source this run, so it is withheld rather than guessed — the group size is the verified spec. No verified specific listing yet — grey rows.'
+      },
+// Batch 205 (Mazda CX-90 2024-25 + CX-70 2025 DEPTH x9 — coolant x2, brake fluid x2, 12V battery x4, CX-90 engine air filter x1; research batch205-research-cx90-cx70.md — CX-90/CX-70 owner's manuals read directly (Lubricant Quality + Electrical System tables), Mazda FL-22 bulletin 01-002/16 for bottle 0000-77-508E-20, Mazda Service Alert SA-029-25a for the PHEV Q-85 battery, WIX application data pairing WA12004 with OE PXFV133A0 for the CX-90 in both engines. Brake-fluid entries publish NO DOT grade — neither manual prints one, and secondary sources conflict (disclosed on the entries). HELD: oil filters all (Batch 93 conflict unresolved — PY8W/1WPY vs MAHLE OC338 vs 51348-family, no primary by-name line), CX-70 engine air filter (only a non-primary guide names it), wiper blades both cars (Bosch maker fitment 26/17/12 vs a Mazda dealer's Bosch guide at 26/20/14). ALL ROWS GREY) built 2026-12-07.
+      {
+        partId: 'coolant-antifreeze', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Coolant / Antifreeze — 2024–2025 Mazda CX-90 (all engines)',
+        oemBrand: 'Mazda (OEM spec)', oemPart: 'FL-22 (Mazda 0000-77-508E-20)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20 (FL-22 Premix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20 (FL-22 Premix)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the CX-90 owner\'s manual\'s Lubricant Quality table (both the 3.3L book and the PHEV book, read directly) says <b>FL-22 type</b> coolant, and Mazda\'s FL-22 bulletin names the pre-mixed gallon bottle <b>0000-77-508E-20</b> — it goes in as-is, <b>do NOT add water</b>. Capacities differ by powertrain: <b>3.3L engine 10.0 L</b> (11.1 L on the large-towing-capacity spec) plus a separate <b>5.4 L charge-air-cooler circuit</b>; <b>PHEV engine 9.2 L plus a 6.5 L EV-system circuit</b>. First replacement at 120,000 miles / 10 years, then every 60,000 miles / 5 years. <b>Traps:</b> the cap carries an FL22 mark for a reason — Mazda warns coolant other than FL-22 can seriously damage the engine and cooling system; never mix in universal or green IAT coolant. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Coolant / Antifreeze — 2025 Mazda CX-70 (all engines)',
+        oemBrand: 'Mazda (OEM spec)', oemPart: 'FL-22 (Mazda 0000-77-508E-20)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20 (FL-22 Premix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20 (FL-22 Premix)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the CX-70\'s OWN manual, not copied from the CX-90: its Lubricant Quality table says <b>FL-22 type</b>, and Mazda\'s FL-22 bulletin names the pre-mixed gallon bottle <b>0000-77-508E-20</b> — it goes in as-is, <b>do NOT add water</b>. Capacities from the CX-70 book: <b>3.3L engine 10.0 L</b> (11.1 L large-towing spec) plus <b>5.4 L for the charge-air-cooler circuit</b>; <b>PHEV engine 9.2 L</b> (its EV-system circuit is separate). First replacement at 120,000 miles / 120 months, then every 60,000 miles / 60 months. <b>Traps:</b> Mazda warns coolant other than FL-22 can seriously damage the engine and cooling system; never mix chemistries. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Mazda CX-90',
+        oemBrand: 'Mazda (OEM spec)', oemPart: 'Mazda Genuine Brake Fluid or equivalent',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Mazda Genuine Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Mazda Genuine Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the CX-90 owner\'s manual\'s Lubricant Quality table (read directly) specifies <b>"Mazda Genuine Brake Fluid or equivalent"</b> and prints <b>no DOT grade</b>. <b>Conflict disclosed:</b> secondary guides variously claim DOT 3 or DOT 4 for this car, but Mazda\'s own book names neither, so no grade is printed here — the specification molded on your reservoir cap is the final word, and any bottle you buy must match it. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Brake Fluid — 2025 Mazda CX-70',
+        oemBrand: 'Mazda (OEM spec)', oemPart: 'Mazda Genuine Brake Fluid or equivalent',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Mazda Genuine Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Mazda Genuine Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the CX-70\'s OWN manual: its Lubricant Quality table specifies <b>"Mazda Genuine Brake Fluid or equivalent"</b> and prints <b>no DOT grade</b>, and its maintenance schedule replaces the brake fluid every <b>20,000 miles or 24 months</b>. <b>Conflict disclosed:</b> secondary guides claim DOT 3 or DOT 4 for this platform, but Mazda\'s book names neither — the specification molded on your reservoir cap is the final word. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Mazda', model: 'CX-90', motor: 'Gas', engine: '3.3L Turbo', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Mazda CX-90 (3.3L Turbo)',
+        oemBrand: 'JIS Size', oemPart: '75D23L or 80D26L (12V-65Ah)',
+        rows: [
+          { brand: 'Mazda spec', part: '75D23L (12V-65Ah/20HR)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: '80D26L (12V-65Ah/20HR)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This is the 12-volt lead-acid battery (not the 48V M Hybrid Boost battery). The CX-90 owner\'s manual\'s Electrical System table lists <b>75D23L (12V-65Ah/20HR) or 80D26L (12V-65Ah/20HR)</b> for the e-SKYACTIV G — Mazda fitted BOTH sizes, in different trays, so the two do not swap blindly: <b>match the size printed on your current battery\'s label</b> and replace with equal or higher performance, per the manual\'s own note (Mazda\'s service data rates the D23 battery at 465 CCA). No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Mazda', model: 'CX-90', motor: 'Plug-In Hybrid', engine: '2.5L PHEV', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Mazda CX-90 (2.5L PHEV)',
+        oemBrand: 'JIS Size', oemPart: 'Q-85 (12V-65Ah)',
+        rows: [
+          { brand: 'Mazda spec', part: 'Q-85 (12V-65Ah/20HR, 520 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'Q-85 (12V-65Ah/20HR, 520 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This is the 12-volt lead-acid battery (not the high-voltage PHEV pack). Mazda\'s Service Alert SA-029-25a specifies the CX-90 PHEV\'s lead-acid battery as <b>Q-85 (JIS), 12V, 65Ah/20HR, 520 CCA, for stop/start</b> — a stop/start-rated (EFB-class) battery, maintenance-free on this car. <b>Trap:</b> the 3.3L Turbo\'s 75D23L / 80D26L is a different battery — a plain flooded battery in a Q-85 car will not hold up to stop/start duty. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Mazda', model: 'CX-70', motor: 'Gas', engine: '3.3L Turbo', y0: 2025, y1: 2025,
+        title: '12V Battery — 2025 Mazda CX-70 (3.3L Turbo)',
+        oemBrand: 'JIS Size', oemPart: '75D23L or 80D26L (12V-65Ah)',
+        rows: [
+          { brand: 'Mazda spec', part: '75D23L (12V-65Ah/20HR)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: '80D26L (12V-65Ah/20HR)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This is the 12-volt lead-acid battery (not the 48V M Hybrid Boost battery). Verified in the CX-70\'s OWN manual specifications, by name: <b>U.S.A. and Canada — 75D23L (12V-65Ah/20HR) or 80D26L (12V-65Ah/20HR)</b> (Mexico cars: 75D23L only). Mazda fitted BOTH sizes in different trays, so <b>match the size printed on your current battery\'s label</b> and replace with equal or higher performance, per the manual\'s note. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Mazda', model: 'CX-70', motor: 'Plug-In Hybrid', engine: '2.5L PHEV', y0: 2025, y1: 2025,
+        title: '12V Battery — 2025 Mazda CX-70 (2.5L PHEV)',
+        oemBrand: 'JIS Size', oemPart: 'Q-85 (12V-65Ah)',
+        rows: [
+          { brand: 'Mazda spec', part: 'Q-85 (12V-65Ah/20HR, 520 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'Q-85 (12V-65Ah/20HR, 520 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This is the 12-volt lead-acid battery (not the high-voltage PHEV pack). Mazda\'s Service Alert SA-029-25a names the CX-70 PHEV alongside the CX-90 PHEV and specifies its lead-acid battery as <b>Q-85 (JIS), 12V, 65Ah/20HR, 520 CCA, for stop/start</b> — a stop/start-rated (EFB-class) battery, maintenance-free on this car. <b>Trap:</b> the 3.3L Turbo\'s 75D23L / 80D26L is a different battery and does not substitute. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'engine-air-filter', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Engine Air Filter — 2024–2025 Mazda CX-90 (all engines)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'PXFV-13-3A0',
+        rows: [
+          { brand: 'WIX', part: 'WA12004', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'PXFV-13-3A0', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element in the air box — one element for BOTH engines. WIX\'s application data pairs its <b>WA12004</b> with OE number <b>PXFV-13-3A0</b> and fits it to the CX-90 in both the 3.3L Turbo and the 2.5L PHEV. Mazda schedules replacement every 30,000 miles or 36 months. <b>Traps:</b> PXFV-13-3AYA is the complete air-cleaner HOUSING, not the element — do not order it for a filter change; the CX-5 / CX-9 elements do not fit this car. The CX-70 takes this same housing family, but no primary source named the CX-70 for this element yet, so the CX-70 entry is held rather than copied. No verified specific listing yet — grey rows.'
+      }
 
     ];
     var PARTS = {};
