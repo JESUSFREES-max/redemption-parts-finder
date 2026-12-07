@@ -425,7 +425,10 @@
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'LX 600', 'TX 350', 'TX 500h', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h', 'CT 200h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5', 'SQ7', 'SQ8', 'RS Q8', 'RS 6 Avant']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5', 'SQ7', 'SQ8', 'RS Q8', 'RS 6 Avant'],
+      'Chrysler': ['Pacifica'],
+      'Volvo': ['XC60'],
+      'Mitsubishi': ['Outlander']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -27325,6 +27328,530 @@
         ],
         companion: 'Panel element in the air box — one element for BOTH engines. WIX\'s application data pairs its <b>WA12004</b> with OE number <b>PXFV-13-3A0</b> and fits it to the CX-90 in both the 3.3L Turbo and the 2.5L PHEV. Mazda schedules replacement every 30,000 miles or 36 months. <b>Traps:</b> PXFV-13-3AYA is the complete air-cleaner HOUSING, not the element — do not order it for a filter change; the CX-5 / CX-9 elements do not fit this car. The CX-70 takes this same housing family, but no primary source named the CX-70 for this element yet, so the CX-70 entry is held rather than copied. No verified specific listing yet — grey rows.'
       }
+,
+      // Batch 206: Prius c front rotors + inverter pump (2) — built 2026-12-07.
+{
+        partId: 'front-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Front Brake Rotors — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '43512-52120',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '43512-52120', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '43512-52120', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Vented front rotor, <b>255 mm</b> diameter × 22 mm thick (minimum thickness 19 mm), Toyota <b>43512-52120</b>. The rear axle is drums — there is no rear rotor on this car. Match the 255 mm diameter against your old rotor before ordering. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'inverter-water-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Inverter Water Pump — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'G9040-52010',
+        rows: [
+          { brand: 'AISIN', part: 'WQT-001', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01D0JZBSS?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: 'G9040-52010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The electric pump on the inverter\'s own pink-coolant loop, Toyota <b>G9040-52010</b> — named for the Prius C in Toyota\'s own listing data. A failing pump logs code <b>P0A93</b> and lets the inverter overheat. First pick is the <b>AISIN WQT-001</b> — AISIN is the OE maker, and its interchange covers G9040-52010. The inverter loop must be bled with the pump running after service. (Careful: WQT-800 looks similar but fits the older 2004–2009 Prius — not this car.)'
+      },
+      // Batch 208: Prius Gen4 rotors + wipers (3) — built 2026-12-07.
+{
+        partId: 'front-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Front Brake Rotors — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '43512-47060',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '43512-47060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '43512-47060', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Vented front disc, sold each — two per car. Verified for the 2016–2022 Prius in Toyota EPC-derived fitment data by chassis code (ZVW50 / ZVW51 / ZVW55), including the <b>AWD-e</b> cars — FWD and AWD-e take the same front disc. <b>Trap:</b> the 2010–2015 Prius front rotor <b>43512-47040</b> does NOT fit this car (its fitment stops at 2015) even though older Prius brake write-ups point at it — the Gen4 disc is <b>43512-47060</b>. Regenerative braking does most of the stopping on this car, so these rotors more often die of rust and under-use corrosion than of wear — inspect the inner face before reusing. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Rear Brake Rotors — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '42431-12310',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '42431-12310', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '42431-12310', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Solid rear disc, 259 mm, sold each — two per car. This is the one brake number that genuinely carries over from the Gen3 car: Toyota EPC-derived fitment data lists <b>42431-12310</b> for the Prius continuously 2010–2022, naming the Gen4 chassis codes (ZVW50 / ZVW51 / ZVW55) and the AWD-e cars; it replaces the earlier number 42431-02200. <b>Gen4 difference that matters:</b> the parking brake on this car is an <b>electric motor on the rear caliper</b>, not the Gen3\'s drum-in-hat — put the electric parking brake in maintenance mode and wind the piston back properly; never force it straight in. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Wiper Blades — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '85222-47130',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '85222-47130 (Driver, 28 in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '85222-47130 (Driver, 28 in)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '85212-47130 (Passenger, 16 in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '85212-47130 (Passenger, 16 in)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '85242-47071 (Rear, 16 in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '85242-47071 (Rear, 16 in)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes: <b>28 in driver, 16 in passenger, 16 in rear</b>. The Toyota blade numbers and sizes come from TRICO\'s manufacturer OE cross data for this car: driver <b>85222-47130</b>, passenger <b>85212-47130</b>, rear <b>85242-47071</b> (the rear number supersedes 85242-47070; both appear in TRICO\'s OE line). The fronts are push-button beam blades and the rear is a Roc Lock 2 fitting — a generic hook-arm rear blade will not clip on. <b>Trap:</b> the Gen3 car\'s blades (26 in / 19 in) and its numbers do not carry over. No verified specific listing yet — grey rows.'
+      },
+      // Batch 209: Prius Prime Gen5 (4) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2023, y1: 2026,
+        title: 'Oil Filter — 2023–2026 Toyota Prius Prime (2.0L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'WIX', part: '51394', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/306723609712?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Prime-specific scope, verified by name: the Prime runs the SAME 2.0L M20A-FXS engine and the same spin-on filter — Toyota parts data and the NAPA buyer\'s guide for 90915-YZZN1 both list the Prius Prime for this filter (factory-fill 90915-10009 supersedes to 90915-YZZN1). Oil is <b>SAE 0W-16</b>. <b>Trap:</b> the 2017–2022 Prime\'s cartridge-era parts do not carry over. Rows reused from this catalog\'s verified listings for this exact filter number.'
+      },
+{
+        partId: 'spark-plugs', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2023, y1: 2026,
+        title: 'Spark Plugs — 2023–2026 Toyota Prius Prime (2.0L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: 'DENSO', part: 'FC16HR-Q8', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/237181918164?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/407349204318?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Prime-specific scope, verified by name: Toyota parts data names <b>90919-01289</b> for the 2023–2025 Prius Prime\'s M20A-FXS — the same <b>DENSO FC16HR-Q8</b> iridium as the liftback. Set of 4. Factory gap: <b>0.031 in. (0.8 mm)</b> — do NOT adjust iridium plugs. <b>Trap:</b> the 2017–2022 Prime (1.8L) takes a different plug. Rows reused from this catalog\'s verified listings for this exact plug number.'
+      },
+{
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2023, y1: 2026,
+        title: 'Cabin Air Filter — 2023–2026 Toyota Prius Prime (2.0L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-28020',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-28020', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-28020', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Prime-specific scope, verified by name: maker application data (Service Pro eCatalog, FRAM CF12157 family) lists the <b>2023–2024 Prius Prime 2.0L</b> for the <b>87139-28020</b> filter family — the Prime shares the liftback\'s cabin housing and filter (deodorizing type 87139-76020). Behind the glove box. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2023, y1: 2026,
+        title: 'Coolant / Antifreeze — 2023–2026 Toyota Prius Prime (2.0L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Prime-specific scope: Toyota\'s TIS repair manual RM41D0U covers the 2023–2024 Prius and Prius Prime as one book, and the Prime runs the same <b>Super Long Life Coolant</b> (pink), 00272-SLLC2, in its engine and inverter circuits. Do not mix with green coolant. Rows reused from this catalog\'s verified listings for this exact coolant number.'
+      },
+      // Batch 210: Chrysler Pacifica (11) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Oil Filter (Cartridge) — 2017–2026 Chrysler Pacifica (3.6L V6, gas + Hybrid)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68191349AC',
+        rows: [
+          { brand: 'Mopar', part: '68191349AC', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
+          { brand: 'WIX', part: 'WL10010', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/293938240233?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Cartridge element in the housing on top of the engine (also sold as Mopar MO-349) — the same cartridge this catalog lists for the Grand Cherokee and Wrangler 3.6L, verified FOR THE PACIFICA in the owner\'s-manual specs for both the gas van and the Hybrid. Oil is <b>SAE 0W-20 full synthetic (MS-6395)</b>, and the Pacifica takes <b>5.0 qt</b> with the filter — NOT the 6.0 qt of the other Pentastars. Change at least every 12 months even on the Hybrid, where the gas engine may rarely run. <b>Trap:</b> the 2011–2013 Pentastar cartridge (MO-744) does not fit — never mix them. Rows reused from this catalog\'s verified listings for this exact filter number.'
+      }
+,
+      {
+        partId: 'engine-air-filter', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Engine Air Filter — 2017–2026 Chrysler Pacifica (3.6L V6, gas + Hybrid)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68235291AB',
+        rows: [
+          { brand: 'Premium Guard', part: 'PA99498', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68235291AB', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element in the air box, shared by the gas van and the Hybrid. Premium Guard\'s own data crosses its PA99498 to OE <b>68235291AB</b> for the 2017–2025 Pacifica, and the dealer manual summary leads with the same number. <b>Two-number note:</b> the Mopar catalog ALSO lists <b>68214516AA</b> for this car (Stellantis\'s bproauto guide uses it as the OE reference) — the two are both genuinely cataloged, so <b>match the number printed on your old element, or confirm by VIN</b>, before ordering. Replace every 30,000 miles. <b>Trap:</b> the old Town & Country / Grand Caravan elements do not fit the Pacifica. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'cabin-air-filter', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2021,
+        title: 'Cabin Air Filter — 2017–2021 Chrysler Pacifica',
+        oemBrand: 'Mopar (OEM)', oemPart: '68308950AB',
+        rows: [
+          { brand: 'WIX', part: 'WP10316', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68308950AB', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — install with the airflow arrow pointing toward the floor, per the owner\'s manual. Manufacturer application data names Mopar <b>68308950AB</b> for the 2017–2022 Pacifica (crosses: FRAM CF12283, WIX WP10316). <b>Split warning:</b> 2022-and-newer vans take a different element (68597396AA — see the 2022–2026 entry); 2022 is the overlap year in the sources, so match the number on your old filter. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'cabin-air-filter', make: 'Chrysler', model: 'Pacifica', y0: 2022, y1: 2026,
+        title: 'Cabin Air Filter — 2022–2026 Chrysler Pacifica',
+        oemBrand: 'Mopar (OEM)', oemPart: '68597396AA',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68597396AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68597396AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — install with the airflow arrow pointing toward the floor. The dealer manual summary names Mopar <b>68597396AA</b> as the cabin filter for the 2022–2025 Pacifica (the 2026 book carries the same maintenance plan). Chrysler schedules replacement every 12,000 miles on the late books. <b>Split warning:</b> 2017–2021 vans take 68308950AB instead — see the early entry; on a 2022, match the number printed on the old element. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'spark-plugs', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Spark Plugs — 2017–2026 Chrysler Pacifica (3.6L V6, gas + Hybrid)',
+        oemBrand: 'Mopar (OEM)', oemPart: 'SP225755AB',
+        rows: [
+          { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/116143346967?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'NGK', part: '7751', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B002QCT4AC?tag=redemptionm06-20' },
+          { brand: 'Mopar', part: 'SP225755AB', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/147565027726?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Set of 6, iridium. The Pacifica owner\'s-manual specs name Mopar <b>SP225755AB</b> for BOTH the gas 3.6L and the Hybrid\'s Atkinson-cycle 3.6L, replaced at <b>100,000 miles (mileage-based only)</b> — the Pacifica launched on the upgraded Pentastar, so it takes the later PUG plug from its first year, unlike the 2014–2015 Grand Cherokee. The <b>NGK 7751 (ILZKR7B11)</b> is the NGK equivalent. Check the gap against the under-hood emissions label before installing. <b>Trap:</b> SP149125AE is the earlier Pentastar plug — not the Pacifica plug. Rows reused from this catalog\'s verified listings for this exact plug number.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Coolant / Antifreeze — 2017–2026 Chrysler Pacifica (gas + Hybrid)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68163849AB',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68163849AB (50/50 Premix)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B017DP43ZC?tag=redemptionm06-20' },
+          { brand: 'Mopar (OEM)', part: '68163848AB (Concentrate)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B017DP433O?tag=redemptionm06-20' }
+        ],
+        companion: 'Mopar <b>10-Year/150,000-Mile OAT</b> coolant meeting spec <b>MS.90032</b> — the fluid the Pacifica manuals name for the engine loop and, on the Hybrid, for the battery and power-electronics loops too (all three loops take the same OAT, mixed with deionized or distilled water; Hybrid loop service needs dealer special tools). Flush and replace at 10 years or 150,000 miles. Premix <b>68163849AB</b> leads (ready to pour); concentrate <b>68163848AB</b> makes two gallons at 50/50. <b>Traps:</b> never mix OAT with the older HOAT (Mopar 5-year) fluid; Dex-Cool is not MS.90032. Rows reused from this catalog\'s verified listings for these exact bottle numbers.'
+      }
+,
+      {
+        partId: 'transmission-fluid', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Transmission Fluid — 2017–2026 Chrysler Pacifica (948TE 9-speed + Hybrid eFlite)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68218925AB',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68218925AB (1L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68218925AB (1L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Pacifica manuals name <b>Mopar ZF 8 & 9 Speed ATF</b> for BOTH transmissions: the gas van\'s 948TE 9-speed automatic and the Hybrid\'s eFlite electrically variable transmission. The bottle is <b>68218925AB</b> (1-liter) per Mopar\'s own chemical catalog. Neither transmission has a scheduled fluid change in the maintenance plan. <b>Trap:</b> ATF+4 is NOT this fluid — it belongs to older Chrysler automatics, whatever a generic guide says; the 9-speed and the eFlite take the ZF fluid only. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Brake Fluid — 2017–2026 Chrysler Pacifica (gas + Hybrid)',
+        oemBrand: 'Mopar (OEM)', oemPart: '04318080AD (DOT 3)',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '04318080AD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '04318080AD', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Pacifica owner\'s-manual chassis-fluids spec is <b>Mopar DOT 3 (SAE J1703)</b> for both the gas van and the Hybrid, and the manuals set no fixed replacement interval (pads, rotors and hoses are inspected at every oil-change service). The bottle is Mopar\'s single DOT 3 / J1703 product, <b>04318080AD</b> — the same bottle this catalog carries for the Wagoneer. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-pads', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Front Brake Pads — 2017–2026 Chrysler Pacifica',
+        oemBrand: 'Mopar (OEM)', oemPart: '68159579AC',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68159579AC', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68159579AC', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front axle set for the 330 mm (13.0 in) front rotors. Brembo\'s own catalog crosses its D1589-shape pad to Chrysler <b>68159579AA / AB / AC</b> and fits it to the Pacifica from 2017 — AC is the current suffix. The same pad family serves the gas van and the Hybrid. <b>Notes:</b> the rear pads are a different shape (FMSI D1901) and are held in this catalog until a primary source names their Mopar number — do not order the front set for the rear. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2017, y1: 2026,
+        title: '12V Battery — 2017–2026 Chrysler Pacifica (3.6L V6, gas)',
+        oemBrand: 'BCI Group', oemPart: 'H6 (Group 48) AGM — ESS models',
+        rows: [
+          { brand: 'BCI Group', part: 'H6 (Group 48) AGM, 650 CCA class', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BCI Group', part: 'H7 (Group 94R), non-ESS models', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from Interstate\'s application guide. <b>Pacifica gas vans with Engine Stop-Start (ESS) carry TWO 12V batteries:</b> a main <b>H6 (Group 48) AGM, ~650 CCA</b> under the hood PLUS a small <b>AUX14 (Group 400) auxiliary battery</b> that powers the electrics during auto-stops. A dying aux battery is the classic cause of the <b>"Service Stop/Start" warning</b> — and it drags the main battery down with it, so test both (aux isolated) and expect to replace them as a pair. Vans WITHOUT stop-start take a single <b>H7 (Group 94R)</b> main battery instead — the two setups do not swap, so match the group size on your current battery\'s label. The Hybrid\'s 12V battery is a separate entry, held until a manufacturer guide names its size. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'wiper-blades', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+        title: 'Wiper Blades — 2017–2026 Chrysler Pacifica',
+        oemBrand: 'Size spec', oemPart: '26 in driver / 20 in passenger',
+        rows: [
+          { brand: 'By size', part: '26 in (driver side)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'By size', part: '20 in (passenger side)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front blades are <b>26 in driver / 20 in passenger</b>, hook-fit — agreed by the Bosch and AutoZone Pacifica fitment guides across 2017–2026, gas and Hybrid alike; order any quality beam blade by size. <b>Rear blade — conflict disclosed:</b> published guides disagree on the liftgate blade (<b>12 in vs 14 in</b>), so no rear size is printed here as settled — measure the blade coming off your van and match it. No verified specific listing yet — grey rows.'
+      },
+      // Batch 211: Volvo XC60 (11) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: 'Oil Filter — 2018–2026 Volvo XC60 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31372212 / 32140029',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 8014 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31372212', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element in the housing on top of the engine — every US XC60 II (T5, T6, B5, B6, T8) uses this same filter. MANN-FILTER\'s own data pairs its <b>HU 8014 z</b> with Volvo OE numbers <b>31372212 and 32140029</b> (31372214 is in the same family) and fits it to the XC60 II. <b>Trap:</b> 30788490 is the FIRST-generation (2009–2017) XC60 filter — it does not fit this car. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'engine-air-filter', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: 'Engine Air Filter — 2018–2026 Volvo XC60 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31370089',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 29 021', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31370089', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element in the air box — one element for every XC60 II engine. Volvo\'s US parts catalog lists <b>31370089</b> as the air filter insert for the SPA cars including the 2018+ XC60, and MANN\'s own catalog lists its <b>C 29 021</b> against that OE number (about 285 × 234 × 60 mm). <b>Trap:</b> the 2009–2017 XC60 takes a different panel — do not order by the XC60 name alone. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'cabin-air-filter', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: 'Cabin Air Filter — 2018–2026 Volvo XC60 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31407748 (multi / activated carbon)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: '31407748 (Multi Filter)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31407748 (Multi Filter)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The filter sits under the passenger side of the dash. Volvo sells TWO filters for this same housing: the <b>multi filter 31407748</b> (activated carbon — the one headlined here; dealer sites show it superseded by <b>32462532</b>) and the standard particle filter <b>31407747</b> — either drops in, the carbon one is the better buy. <b>Trap:</b> cars equipped with Volvo\'s Advanced Air Cleaner use a DIFFERENT filter — order by VIN if your car has it. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'spark-plugs', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: 'Spark Plugs — 2018–2026 Volvo XC60 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '32290011 (kit of 4; replaces 31673604)',
+        rows: [
+          { brand: 'NGK', part: '95660 (ILKER7A8EGS)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '32290011 (kit of 4)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One plug per cylinder, four total, under individual coils. The current Genuine Volvo kit is <b>32290011</b> — it <b>replaces 31673604 and 31380014</b>, so a box with either older number is the same plug family, not a wrong part. NGK\'s <b>95660</b> cross-lists the Volvo numbers in its own OE data. Plugs come pre-gapped at <b>0.7 mm (0.028 in)</b> — check, don\'t re-gap the fine-wire electrode. <b>Torque conflict disclosed:</b> IPD/FCP list 18 Nm for this kit while a secondary spec page claims 28 Nm — follow the figure printed with the plugs you buy. Volvo schedules plugs at 60,000 miles. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: 'Coolant / Antifreeze — 2018–2026 Volvo XC60 (all engines)',
+        oemBrand: 'Volvo (OEM spec)', oemPart: 'Volvo-approved ready-mixed coolant (concentrate 31439721)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: '31439721 (Concentrate, mix 50/50)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31439721 (Concentrate, mix 50/50)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Volvo\'s own XC60 support pages prescribe <b>ready-mixed coolant approved by Volvo</b>; if you use concentrate, mix it <b>50% with water of approved quality</b>. The Genuine concentrate is <b>31439721</b>. The T8 / Recharge has MORE THAN ONE cooling circuit (engine plus hybrid components) — top up only the circuit you opened, and never mix in a universal coolant: Volvo warns non-approved coolant can impair the cooling system and damage the engine. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'brake-fluid', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: 'Brake Fluid — 2018–2026 Volvo XC60',
+        oemBrand: 'Volvo (OEM spec)', oemPart: 'Volvo Original Brake Fluid (DOT 4 / DOT 5.1 / ISO 4925 Class 6)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: 'Volvo Original Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: 'Volvo Original Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the XC60 owner\'s manual specifies <b>Volvo Original brake fluid, or an equivalent meeting DOT 4, DOT 5.1 and ISO 4925 Class 6 combined</b> (a low-viscosity fluid — plain DOT 4 off the shelf is not automatically the same thing). <b>Never DOT 5 silicone</b>, and never mix types. Volvo treats brake-fluid work as workshop work because the car\'s brake-by-wire assistance depends on it. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: '12V Battery — 2018–2026 Volvo XC60 (all engines)',
+        oemBrand: 'Volvo spec (AGM)', oemPart: 'H7 AGM (80Ah) or H8 AGM (95Ah)',
+        rows: [
+          { brand: 'Volvo spec', part: 'H7 AGM (12V-80Ah, 800 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'H8 AGM (12V-95Ah, 850 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The main 12-volt battery lives in the CARGO area (jump-start posts are under the hood). The XC60 owner\'s manual\'s battery table lists TWO AGM fitments by equipment: <b>H7 — 80 Ah, 800 CCA, 315 × 175 × 190 mm</b> and <b>H8 — 95 Ah, 850 CCA, 353 × 175 × 190 mm</b>. The manual\'s own caution: replace with the <b>same size, cold-start capacity and type as the label on your current battery</b> — AGM only, never a plain flooded battery in this start/stop car. Separate part: most cars also carry a small <b>support battery</b> in the engine bay (AGM, 12V, 10 Ah, 170 CCA) — B5/B6 mild hybrids carry a 48V battery instead. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-pads', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: 'Front Brake Pads — 2018–2026 Volvo XC60',
+        oemBrand: 'Brembo (catalog)', oemPart: 'P 86 028 (322 mm) / P 86 027 (345 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 028 (322 mm discs)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 028 (322 mm discs)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your XC60 have? (disc size)',
+          helpText: 'Volvo built this car with TWO different front brakes that do NOT interchange — different calipers, pad shapes and discs, fitted by equipment, not by engine: the same T5 can wear either. Measure the front disc diameter across the face: about 322 mm (the 17-inch brake) or about 345 mm (the 18-inch brake, the common US fitment). The brake size is also on the build data a Volvo parts counter can read from your VIN.',
+          options: [
+            { label: '322 mm discs — 17″ brake', useEntry: true },
+            { label: '345 mm discs — 18″ brake (most US cars)', oemBrand: 'Volvo (OEM)', oemPart: '31445975 (family — FMSI D1865)',
+              rows: [
+                { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31445975', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 345 mm car: pad shape <b>FMSI D1865</b>, OE family <b>31445975 / 31445976</b> (31476722 / 31476723 are in the same family) — Brembo\'s own catalog ties exactly those OE numbers to its <b>P 86 027</b>. Disc: 345 × 30 mm (see the front rotor entry).' }
+          ]
+        },
+        companion: 'The 322 mm car (17-inch brake): pad shape <b>FMSI D1924</b>, OE family <b>31423651 / 31423652</b> — Brembo\'s own catalog ties those OE numbers to its <b>P 86 028</b>, and Bendix\'s application data fits the same pad to the XC60 II across T5 / T6 / T8 / B5 / B6 with 322 mm rotors. <b>Not this entry:</b> the T8 Polestar Engineered car wears a larger 366 mm front brake — its pads are held until a primary number verifies. The two pad families are NOT interchangeable — measure the disc first, then order. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-pads', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: 'Rear Brake Pads — 2018–2026 Volvo XC60',
+        oemBrand: 'Volvo (OEM)', oemPart: '31471265 (family — FMSI D1821)',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 029', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 029', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '32287447 (Comfort pad, RC02)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One rear pad serves the XC60 II rear brake in both disc sizes: shape <b>FMSI D1821</b>, OE family <b>31471265 / 31471266</b> (later numbers 32233035 / 32287446 sit in the same cross list) — Brembo\'s own catalog ties them to its <b>P 86 029</b>. <b>Volvo\'s own fix for noisy rear pads:</b> Technical Journal TJ 36169 (Volvo Car USA) replaces squealing rear pads with the <b>comfort pad 32287447</b> (variant RC02) — if your rears sing, that is the set to ask for. <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-rotors', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: 'Front Brake Rotors — 2018–2026 Volvo XC60 (345 mm / 18″ brakes)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31400569',
+        rows: [
+          { brand: 'Brembo', part: '09.C937.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.C937.11', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zimmermann', part: '610.3726.20', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31400569', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The <b>345 × 30 mm</b> vented front disc (minimum thickness <b>27.5 mm</b>) for XC60s on the 18-inch brake — the common US fitment. ATE\'s disc data ties Volvo <b>31400569</b> to Brembo <b>09.C937.11</b> for the XC60 II, and Zimmermann\'s <b>610.3726.20</b> is its Coat Z disc for the same car. <b>Scope warning:</b> XC60s on the 17-inch brake wear a 322 mm front disc instead — that disc is held until its OE number verifies, so if your front disc measures about 322 mm this entry is NOT your part; the T8 Polestar Engineered 366 mm disc is likewise held. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-rotors', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+        title: 'Rear Brake Rotors — 2018–2026 Volvo XC60',
+        oemBrand: 'Volvo (OEM)', oemPart: '31423721 (302 mm) / 31400779 (320 mm) — pick your disc size below',
+        rows: [
+          { brand: 'Brembo', part: '08.D249.11 (302 mm solid)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '08.D249.11 (302 mm solid)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31423721', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which rear discs does your XC60 have? (disc size)',
+          helpText: 'The XC60 II rear brake comes in two sizes that do NOT interchange: a 302 mm SOLID disc and a 320 mm VENTED disc. Measure the rear disc diameter across the face — about 302 mm or about 320 mm settles it; vented-vs-solid is visible through the wheel. The rear PADS are the same either way; the discs are not.',
+          options: [
+            { label: '302 mm solid disc', useEntry: true },
+            { label: '320 mm vented disc', oemBrand: 'Volvo (OEM)', oemPart: '31400779',
+              rows: [
+                { brand: 'Brembo', part: '09.C939.11', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: '09.C939.11', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Zimmermann', part: '610.3728.20', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31400779', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 320 × 20 mm VENTED rear disc (minimum thickness 17.5 mm), OE <b>31400779</b> (later number 31687441) — ATE\'s disc data ties that OE number to Brembo <b>09.C939.11</b>, and Zimmermann\'s <b>610.3728.20</b> is its disc for the same XC60 II fitment.' }
+          ]
+        },
+        companion: 'The <b>302 × 12 mm SOLID</b> rear disc, OE <b>31423721</b> — Brembo\'s own listing heads its <b>08.D249.11</b> with exactly that OE number and fits it to the XC60 II by name. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      // Batch 212: Mitsubishi Outlander (12) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Mitsubishi', model: 'Outlander', y0: 2014, y1: 2020,
+        title: 'Oil Filter — 2014–2020 Mitsubishi Outlander (all engines)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MZ690072',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MZ690072', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MZ690072', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One filter for BOTH engines — Genuine Mitsubishi application data lists <b>MZ690072</b> for the Outlander &amp; Outlander Sport 2007–2025, all engines, and the Prime Guard application guide lists the same two-can choice (POF4610 or POF4612) for the 2014–2017 Outlander in both the 2.4L and the 3.0L. <b>CRITICAL TRAP:</b> the fatter <b>MZ690116</b> can that fills most Mitsubishi filter listings must <b>NEVER go on the 3.0L V6</b> — a Mitsubishi dealer confirmed on a documented 2014 V6 case that the fat can cannot be fully tightened past the 6B31\'s oil drain spout, worked loose, and cost the engine its oil. The skinny MZ690072 is the only can verified for both engines, so it is the single pick here. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'engine-air-filter', make: 'Mitsubishi', model: 'Outlander', y0: 2014, y1: 2020,
+        title: 'Engine Air Filter — 2014–2020 Mitsubishi Outlander (all engines)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '1500A513',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: '1500A513', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '1500A513', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element in the air box — one element for BOTH engines (fitment data for this element names the 2014–2020 Outlander in 2.4L and 3.0L). <b>1500A513</b> is the current Mitsubishi catalog number; the element the factory actually fitted is stamped <b>MR968274</b> (Denso-made, photographed on 2014–2021 2.4L cars), and the manufacturer cross lists (WIX WA9783, FRAM CA10910) tie the two numbers to the same element — either number on the box is the right filter. <b>Trap:</b> 1500A023 is the PREVIOUS-generation (2007–2013) Outlander / Lancer element and does not fit this car. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'cabin-air-filter', make: 'Mitsubishi', model: 'Outlander', y0: 2014, y1: 2020,
+        title: 'Cabin Air Filter — 2014–2020 Mitsubishi Outlander (all engines)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '7803A112',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: '7803A112', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '7803A112', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box. This car takes ONE cabin element across the whole run: FRAM\'s catalog (its CF10140) and the Mopar OE cross lists group Mitsubishi <b>7803A004 / 7803A005 / 7803A043 / 7803A109 / 7803A112</b> as the same element fitting the Outlander 2007–2020 — those are supersessions of one filter, and <b>7803A112</b> is the current number in the chain, so any of those numbers on a box is the same part. The same element also crosses to the Nissan 27277-4M400 family, which is why Nissan-branded listings fit. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'spark-plugs', make: 'Mitsubishi', model: 'Outlander', motor: 'Gas', engine: '2.4L 4J12', y0: 2014, y1: 2020,
+        title: 'Spark Plugs — 2014–2020 Mitsubishi Outlander (2.4L 4J12)',
+        oemBrand: 'NGK (OEM spec)', oemPart: 'DILKR6D11G',
+        rows: [
+          { brand: 'NGK', part: 'DILKR6D11G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILKR6D11G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Outlander owner\'s manual\'s Engine specifications table (the 2014 book and the 2018/2019 book, read directly) names <b>NGK DILKR6D11G</b> for the 2.4L, gap <b>.040 to .043 in (1.0 to 1.1 mm)</b> — 4 plugs, iridium. The Mitsubishi-boxed version of this plug is <b>1822A088</b> (NGK stock no. 95264). <b>Trap:</b> the US 2.4L in THIS Outlander is the <b>4J12</b>, not the 4B12 in the smaller Outlander Sport — the 4B12\'s FR5EI-family plugs do not apply here even though most listings just say \"2.4L Mitsubishi.\" No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'spark-plugs', make: 'Mitsubishi', model: 'Outlander', motor: 'Gas', engine: '3.0L V6 6B31', y0: 2014, y1: 2020,
+        title: 'Spark Plugs — 2014–2020 Mitsubishi Outlander (3.0L V6 6B31)',
+        oemBrand: 'NGK (OEM spec)', oemPart: 'DILKR7C11',
+        rows: [
+          { brand: 'NGK', part: 'DILKR7C11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILKR7C11', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'GT models only. The manual\'s Engine specifications table names a DIFFERENT plug for the V6: <b>NGK DILKR7C11</b> (NGK stock no. 94731), gap <b>.040 to .043 in (1.0 to 1.1 mm)</b> — 6 plugs, iridium. <b>Traps:</b> do not substitute the 2.4L\'s DILKR6D11G — same gap, different plug; and the rear bank hides under the intake plenum, so budget the plenum gaskets and labor before starting the job. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'coolant-antifreeze', make: 'Mitsubishi', model: 'Outlander', y0: 2014, y1: 2020,
+        title: 'Coolant / Antifreeze — 2014–2020 Mitsubishi Outlander (all engines)',
+        oemBrand: 'Mitsubishi DiaQueen', oemPart: 'MZ320125 (Super Long Life Coolant Premium)',
+        rows: [
+          { brand: 'Mitsubishi DiaQueen', part: 'MZ320125 (Super Long Life Coolant Premium, 1 gal premix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi DiaQueen', part: 'MZ320125 (Super Long Life Coolant Premium, 1 gal premix)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the US owner\'s manual says to use <b>\"Mitsubishi Motors Genuine Super Long Life Coolant Premium\"</b> or an equivalent high-quality ethylene-glycol HOAT coolant (non-silicate, non-amine, non-nitrate, non-borate), and Mitsubishi\'s own PDI fluid tables name the bottle: <b>DiaQueen Super Long Life Coolant Premium, MZ320125</b>, a 50/50 premix gallon — it goes in as-is, <b>do NOT add water</b>. The manual\'s concentration rule: 50% protection above -31 °F (-35 °C), 60% below it. <b>Trap:</b> never mix in green IAT or universal coolant, and never top off with plain water. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'transmission-fluid', make: 'Mitsubishi', model: 'Outlander', motor: 'Gas', engine: '2.4L 4J12', y0: 2014, y1: 2020,
+        title: 'CVT Fluid — 2014–2020 Mitsubishi Outlander (2.4L, CVT)',
+        oemBrand: 'Mitsubishi DiaQueen', oemPart: 'CVTF-J4 (MZ320262, 4L)',
+        rows: [
+          { brand: 'Mitsubishi DiaQueen', part: 'MZ320262 (CVTF-J4, 4L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi DiaQueen', part: 'MZ320262 (CVTF-J4, 4L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the US owner\'s manual is absolute: <b>use only \"Mitsubishi Motors Genuine CVTF-J4\"</b> in the CVT (Mitsubishi\'s own Outlander service pages also allow CVTF-J4+); the 4-litre jug is <b>MZ320262</b>, and Mitsubishi\'s PDI fluid table lists CVT Fluid J4 under <b>MZ320185</b>. Total CVT capacity is 6.9 litres per the manual\'s fluid table — a drain-and-fill takes less. <b>Traps:</b> NEVER put ATF or manual-gear oil in this CVT, and the older CVTF-J1 is superseded by J4; the 3.0L GT does NOT use this fluid at all — its 6-speed automatic takes Mitsubishi ATF-J3 (see the research notes; its bottle number is held pending a clean tie). No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Mitsubishi', model: 'Outlander', motor: 'Gas', engine: '2.4L 4J12', y0: 2014, y1: 2020,
+        title: '12V Battery — 2014–2020 Mitsubishi Outlander (2.4L 4J12)',
+        oemBrand: 'JIS Size', oemPart: '75D23L',
+        rows: [
+          { brand: 'Mitsubishi spec', part: '75D23L', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi spec', part: '75D23L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The owner\'s manual\'s Engine specifications page prints the battery by engine, in both the 2014 book and the 2018 book: <b>2.4 liter models — 75D23L</b> (JIS case, 12 volt). <b>Match the size printed on your current battery\'s label</b> and replace with equal or higher performance. <b>Trap:</b> the V6 car takes the bigger 80D26L in a longer tray — the two sizes do not swap blindly. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'car-battery-12v', make: 'Mitsubishi', model: 'Outlander', motor: 'Gas', engine: '3.0L V6 6B31', y0: 2014, y1: 2020,
+        title: '12V Battery — 2014–2020 Mitsubishi Outlander (3.0L V6 6B31)',
+        oemBrand: 'JIS Size', oemPart: '80D26L',
+        rows: [
+          { brand: 'Mitsubishi spec', part: '80D26L', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi spec', part: '80D26L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'GT models only. The manual\'s battery line (2014 book and 2018 book, read directly): <b>3.0 liter models — 80D26L</b> (JIS case, 12 volt) — a longer D26 case than the 2.4L car\'s 75D23L, in a different tray, so <b>match the size printed on your current battery\'s label</b> rather than ordering the 4-cylinder size. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'front-brake-pads', make: 'Mitsubishi', model: 'Outlander', y0: 2014, y1: 2020,
+        title: 'Front Brake Pads — 2014–2020 Mitsubishi Outlander (all engines)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '4605A795',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: '4605A795', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '4605A795', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'FMSI <b>D866</b> shape, 145 x 55 mm, Akebono calipers, ceramic OE material — Brembo\'s catalog (its P 54 030X, WVA 23584) fits this shape to the Outlander including the third generation and lists <b>4605A795</b> in its Mitsubishi OE family, and the US catalogs agree on the shape (Raybestos\' front set for the 2016 Outlander replaces PGD866C). <b>Both-designs note:</b> Mitsubishi\'s number family for this one shape runs long by year — 4605A795 / 4605A879 / 4605B163 appear across the run — so confirm by VIN before ordering; the shape, not the suffix, is what must match. Gas models as researched; the PHEV is not covered by this entry. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-pads', make: 'Mitsubishi', model: 'Outlander', y0: 2014, y1: 2020,
+        title: 'Rear Brake Pads — 2014–2020 Mitsubishi Outlander (all engines)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '4605A998',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: '4605A998', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '4605A998', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'FMSI <b>D1679</b> shape (Akebono\'s ACT1679 is the OE-supplier cross). ATE\'s rear-pad catalog (13.0460-5654.2, Mando brake system) fits this set to the Outlander 2012– and lists the Mitsubishi OE family <b>4605A998 → 4605B071 / 4605B805 / 4605B914</b> — supersessions of the same pad, shared with the ASX and the Mazda 6 rear (Mazda GHY9-26-48Z family). <b>Trap:</b> on cars with the electric parking brake, put the EPB in service mode before pushing the rear pistons back, or the caliper motors get damaged. Gas models as researched; the PHEV is not covered by this entry. No verified specific listing yet — grey rows.'
+      }
+,
+      {
+        partId: 'rear-brake-rotors', make: 'Mitsubishi', model: 'Outlander', y0: 2014, y1: 2020,
+        title: 'Rear Brake Rotors — 2014–2020 Mitsubishi Outlander (all engines)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '4615A168 (supersedes 4615A125)',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: '4615A168', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '4615A168', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Solid rear disc, sold EACH (one per side). Brembo\'s catalog (its 08.N267.11) fits this rotor to the <b>2014–2020 Outlander by name</b> and crosses it to Mitsubishi <b>4615A125 / 4615A142 / 4615A168</b> — supersessions of the same disc; discard thickness <b>8.4 mm</b>, center bore 69 mm. <b>Trap:</b> the front discs are a different, vented 294 mm part — and the front OE number is held out of this batch on purpose (its cross family spans three Outlander generations; see the research notes) rather than guessed. No verified specific listing yet — grey rows.'
+      },
 
     ];
     var PARTS = {};
