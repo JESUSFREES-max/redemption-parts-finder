@@ -414,12 +414,12 @@
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI', 'Golf R'],
-      'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X3 M40i', 'X4', 'X5', 'X6', 'X7', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe'],
+      'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X3 M40i', 'X4', 'X4 M40i', 'X5', 'X6', 'X7', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe'],
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'C 43 AMG'],
-      'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'TX 350', 'GX 460', 'NX 350', 'NX 250', 'NX 350h'],
+      'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'TX 350', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
       'Infiniti': ['Q50', 'Q60'],
-      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5', 'SQ7']
+      'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5', 'SQ7', 'SQ8']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -690,7 +690,24 @@
           { brand: 'WIX', part: '51394', price: 'See today\'s price', where: 'eBay',
             url: 'https://www.ebay.com/itm/306723609712?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
         ],
-        companion: '<b>Check before you buy:</b> 2016–2019 Corollas came with BOTH filter styles. If your car has a cartridge housing instead of a spin-on can, you need Toyota <b>04152-YZZA6</b> — look at what is on the car first.'
+        qualifier: {
+          question: 'Which oil filter is on your Corolla — a spin-on can or a cartridge housing?',
+          helpText: 'Toyota built the 2016–2019 1.8L Corolla with <b>both</b> filter styles, and they do <b>not</b> interchange. Look at what is on your car before ordering: a metal spin-on can that unscrews whole, or a housing under the engine whose cap opens to swap a paper element.',
+          options: [
+            { label: 'Spin-on can', useEntry: true },
+            { label: 'Cartridge housing', oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA6',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'Amazon',
+                  url: 'https://www.amazon.com/dp/B0044AZ426?tag=redemptionm06-20' },
+                { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://www.ebay.com/itm/163360448443?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+                { brand: 'WIX', part: '57064', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://www.ebay.com/itm/276044828294?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+              ],
+              note: 'Cartridge cars take the paper element <b>04152-YZZA6</b> (WIX <b>57064</b>) inside the reusable housing — the same verified rows this site lists for the 2014–2015 Corolla.' }
+          ]
+        },
+        companion: '<b>Check before you buy:</b> 2016–2019 Corollas came with BOTH filter styles — answer the filter-style question above and order the style that is on your car.'
       },
       {
         partId: 'engine-air-filter', make: 'Toyota', model: 'Corolla', y0: 2009, y1: 2019,
@@ -2828,7 +2845,22 @@
           { brand: 'Interstate', part: 'MTX-48/H6', price: 'See today\'s price', where: 'eBay',
             url: 'https://www.ebay.com/itm/186489583686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
         ],
-        companion: 'The 3.6L JL\'s factory battery is the Mopar 56029758AB, a Group H6 AGM. Start-stop JLs also carry a small auxiliary battery next to the main one — if the start-stop light is on, plan on replacing both together. A few non-start-stop builds take an H7 instead — check your label if yours has no start-stop.'
+        qualifier: {
+          question: 'Does your Wrangler have engine start-stop (ESS)?',
+          helpText: 'Start-stop 3.6L JLs take the Group <b>H6</b> battery listed here; builds <b>without</b> start-stop take the larger Group <b>H7 (94R)</b> instead. The group size is printed on your current battery\'s label — check it before ordering, and replace AGM with AGM either way.',
+          options: [
+            { label: 'Yes — start-stop (ESS)', useEntry: true },
+            { label: 'No start-stop', oemBrand: 'BCI Group', oemPart: 'H7 (94R) AGM',
+              rows: [
+                { brand: 'Weize', part: 'Platinum AGM — Group 94R (H7)', price: 'See today\'s price', where: 'Amazon',
+                  url: 'https://www.amazon.com/dp/B0CBQ4GR6T?tag=redemptionm06-20' },
+                { brand: 'Interstate', part: 'MTX-94R-H7', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://www.ebay.com/itm/188138619852?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+              ],
+              note: 'Non-start-stop builds take the larger <b>Group H7 (94R)</b> AGM — the same verified rows this site lists for the Ram 1500 and Grand Cherokee H7 fitments.' }
+          ]
+        },
+        companion: 'The 3.6L JL\'s factory battery is the Mopar 56029758AB, a Group H6 AGM. Start-stop JLs also carry a small auxiliary battery next to the main one — if the start-stop light is on, plan on replacing both together. Non-start-stop builds take the larger H7 (94R) instead — answer the start-stop question above.'
       },
       {
         partId: 'car-battery-12v', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
@@ -16382,8 +16414,8 @@
           { brand: 'Victor Reinz', part: '71-37511-00', price: '—', where: 'eBay', nolisting: true },
           { brand: 'Genuine VW/Audi', part: '06F253039F', price: '—', where: 'Amazon', nolisting: true }
         ],
-        sizeNote: '<b>Size:</b> flat multi-layer steel gasket — no O-ring dimensions. <b>In sets:</b> included (×1) in FCP Euro\'s and ECS Tuning\'s CAEB turbocharger installation kits.',
-        companion: 'The multi-layer steel gasket between the cylinder head and the integrated exhaust manifold / turbocharger. Single-use — it comes off with the turbo and never goes back on. Crosses: <b>Elring 150.860</b>, Victor Reinz 71-37511-00, Mahle MS19407.'
+        sizeNote: '<b>Size:</b> flat gasket — no O-ring dimensions. <b>In sets:</b> included (×1) in FCP Euro\'s and ECS Tuning\'s CAEB turbocharger installation kits.',
+        companion: 'The gasket between the cylinder head and the integrated exhaust manifold / turbocharger. Single-use — it comes off with the turbo and never goes back on. Crosses: <b>Elring 150.860</b>, Victor Reinz 71-37511-00, Mahle MS19407.'
       },
       {
         partId: 'turbo-outlet-gasket', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
@@ -17295,16 +17327,27 @@
       },
       {
         partId: 'head-gasket-set', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
-        title: 'Head Gasket Set (MLS Head Gaskets) — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+        title: 'Head Gasket Sets \u2014 Both Designs (Verify Yours) + MLS Options \u2014 1995\u20131999 Chevrolet Monte Carlo (3.1L V6)',
         oemBrand: 'Fel-Pro', oemPart: 'HS 9957 PT-2',
         rows: [
-          { brand: 'Fel-Pro', part: 'HS 9957 PT-2', price: 'See listing', where: 'eBay',
+          { brand: 'Cometic', part: 'C5220-051 MLS head gasket (sold each \u2014 2 required; fits either design)', price: '\u2014', where: 'Amazon', nolisting: true },
+          { brand: 'Cometic', part: 'C5220-051 MLS head gasket (sold each \u2014 2 required; fits either design)', price: '\u2014', where: 'eBay', nolisting: true },
+          { brand: 'Fel-Pro', part: 'HST 9957 PT-2 problem-solver bundle (2nd design \u2014 PermaTorqueSD head set + PermaDryPlus intake set in one box)', price: 'See listing', where: 'eBay',
+            url: 'https://www.ebay.com/itm/226662124156?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Fel-Pro', part: 'HST 9957 PT-2 problem-solver bundle (2nd design)', price: '\u2014', where: 'Amazon', nolisting: true },
+          { brand: 'Fel-Pro', part: 'HS 9957 PT-2 (2nd design \u2014 roller rockers)', price: 'See listing', where: 'eBay',
             url: 'https://www.ebay.com/itm/234577898117?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-          { brand: 'Fel-Pro', part: 'HS 9957 PT-2', price: '—', where: 'Amazon', nolisting: true },
-          { brand: 'Cometic', part: 'C5220-051 (MLS, sold each — 2 required)', price: '—', where: 'Amazon', nolisting: true },
-          { brand: 'Cometic', part: 'C5220-051 (MLS, sold each — 2 required)', price: '—', where: 'eBay', nolisting: true }
+          { brand: 'Fel-Pro', part: 'HS 9957 PT-2 (2nd design \u2014 roller rockers)', price: '\u2014', where: 'Amazon', nolisting: true },
+          { brand: 'Mahle', part: 'HS54059B (2nd design \u2014 roller rockers)', price: 'See listing', where: 'eBay',
+            url: 'https://www.ebay.com/itm/274638785655?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Mahle', part: 'HS54059B (2nd design \u2014 roller rockers)', price: '\u2014', where: 'Amazon', nolisting: true },
+          { brand: 'Fel-Pro', part: 'HS 9957 PT (1st design \u2014 ball & pivot rockers)', price: 'See listing', where: 'eBay',
+            url: 'https://www.ebay.com/itm/126472594703?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Fel-Pro', part: 'HS 9957 PT (1st design \u2014 ball & pivot rockers)', price: '\u2014', where: 'Amazon', nolisting: true },
+          { brand: 'Mahle', part: 'HS54059 (1st design \u2014 ball & pivot rockers)', price: '\u2014', where: 'eBay', nolisting: true },
+          { brand: 'Mahle', part: 'HS54059 (1st design \u2014 ball & pivot rockers)', price: '\u2014', where: 'Amazon', nolisting: true }
         ],
-        companion: 'The head gaskets for this engine are Fel-Pro <b>9957 PT</b> — and they are <b>multi-layer steel (MLS)</b>: O\'Reilly\'s Fel-Pro spec data for 9957 PT lists Head Gasket Material: Multi-Layer Steel (MLS), 3.655 in bore, 0.058 in thick, and CarParts lists the set\'s gasket material as PermaTorqueMLS. They come in the head set <b>Fel-Pro HS 9957 PT-2</b>, which also includes intake gaskets, PermaDry molded-rubber valve cover gaskets, premium valve stem seals, the upper intake (plenum) gasket and the throttle body gasket (Fel-Pro\'s own HST application chart + Summit Racing\'s contents data). NOT in the box: exhaust manifold gaskets and head bolts — the bolts are one-time-use and have their own entry on this car. <b>Which set — the suffix is the part:</b> HS 9957 PT-2 is the LATER design, for factory roller rockers with pushrod guides on the intake gaskets; Fel-Pro\'s chart assigns it to the 1993–1999 3.1L VIN "M", which is this car. <b>HS 9957 PT</b> (no -2) is the early ball-and-pivot-rocker design, and <b>HS 9957 PT-1</b> fits the 1999–2003 VIN "J" engine — neither fits a 1999 Monte Carlo 3.1L VIN M. A performance MLS alternative exists — <b>Cometic C5220-040 / C5220-051</b> (91mm bore, for the L82; Cometic fitment data covers the Monte Carlo 1995–1999) at about $100 per gasket from speed shops — but no verified Amazon listing and only an overpriced eBay listing were found for it, so its rows are grey for now. Amazon likewise shows no verified genuine Fel-Pro listing for the HS set (only no-name clone sets cross-referencing the number), so that row is grey too — grey means unverified, not unavailable. The eBay row was verified on the listing itself Dec 6, 2026.'
+        companion: '<b>Which design? Verify before ordering.</b> This engine was built two ways, and the head sets differ ONLY in their intake gaskets: <b>2nd design</b> = roller rocker arms, intake gaskets WITH pushrod guides molded in; <b>1st design</b> = stamped ball-and-pivot rockers, intake gaskets without guides. Pull a valve cover and look at the rockers, or compare the old intake gaskets. The makers catalog the 1st-design sets for this car only through 1996 and the 2nd-design sets across 1995\u20131999, so a 1999 should be 2nd design \u2014 but engines get swapped, so check, don\'t assume. <b>CORRECTED \u2014 twice.</b> An earlier version of this entry called the Fel-Pro head gaskets MLS, citing a retailer spec page; that claim was then retracted outright \u2014 and the retraction overshot. The full record: From Fel-Pro\'s own data (the Fel-Pro Head Gasket Technologies page, which defines PermaTorque as a steel core with graphite or reinforced-fiber facing and Blue Stripe coating, and PermaTorque MLS as a separate full-hard multi-layer stainless-steel line; Summit\'s Fel-Pro listing for the 9957 PT gasket likewise calls it \u201cSteel Core Laminate\u201d), the 9957 PT head gasket is <b>PermaTorque steel-core laminate</b> \u2014 the blue gasket in the listing photos. Fel-Pro\'s own HST Quick Reference tops this engine out at the HST 9957 PT-2 bundle (PermaTorqueSD head set + PermaDryPlus intake set) \u2014 and <b>that bundle is the set the parts stores sell as the MLS set</b>: O\'Reilly\'s listing for the 9957PT gasket, fed by Fel-Pro\'s own catalog data, gives its material as \u201cMulti-Layer Steel (MLS).\u201d The two Fel-Pro sources conflict \u2014 the store feed says MLS, the technology page describes a steel-core laminate \u2014 so both are disclosed here rather than settled by assertion. <b>Mahle / Victor Reinz:</b> HS54059B (2nd design) and HS54059 (1st design) use the Mahle 54059 head gasket \u2014 <b>graphite composite</b> per Mahle-fed spec data (AutoZone: \u201cGasket Material: Graphite\u201d; O\'Reilly: \u201cMAHLE Composite Cylinder Head Gasket \u2014 54059\u201d). Mahle\'s notes say the B set \u201cContains Premium Grade Intake Manifold Gaskets\u201d; O\'Reilly\'s contents data for HS54059B shows valve stem seals NOT included, where the Fel-Pro sets include premium stem seals. <b>GM Genuine 12590863</b> (sold each, about $50\u201355) is graphite/steel per GM\'s own parts data \u2014 GM never sold an MLS gasket or a complete top-end set for this engine. <b>The only gasket its maker catalogs as true multi-layer stainless steel is the Cometic C5220-051</b> \u2014 Cometic\'s own catalog: \u201cMLS Head Gasket - 3.1L 1993-99,\u201d multi-layer stainless steel, 91mm bore, .051 in, sold each (2 required), about $106 each at Summit/JEGS. MLS needs a smooth deck: Cometic calls for a surface finish of 50 Ra or finer on the head and block. Its rows are grey: no US Amazon listing exists (an overseas Amazon mirror only), and the only eBay listing is an Australian import at about $300 per gasket delivered \u2014 grey means unverified or unfair, not unavailable. Cometic sells no complete top-end kit for this engine \u2014 pair the Cometic pair with a design-correct set below for the remaining seals. <b>Traps:</b> Fel-Pro <b>HS 9957 PT-1</b> fits the 1999\u20132003 VIN \u201cJ\u201d engine \u2014 NOT this car. <b>The HST 9957 PT-2 bundle</b> (rows above) is the premium one-box route \u2014 PermaTorqueSD head set + the PermaDryPlus MS 98004 T intake set + upper intake and throttle body gaskets in one box (Fel-Pro HST Quick Reference); if you buy it, this car\'s separate intake-set entry is already covered \u2014 don\'t buy both. Store pricing: about $190 at O\'Reilly (an actual customer purchase, Dec 2026) and $218.99 at AutoZone; the verified eBay item is $211.30. The standard HS set + separate MS set stays the cheaper route ($97.71 at the verified listings) with standard-duty head gaskets. <b>Budget tier, honestly:</b> DNJ HGS3146 is 1st-design ONLY (1993\u20131996 applications \u2014 it does not cover a 2nd-design car); Enginetech C189HS-B (about $104\u2013122) ships with the 1st-design intake gasket, so roller-rocker cars must add intake gasket IC189; APEX AHS3101 publishes no manufacturer material data. Head bolts are in NO set \u2014 they are one-time-use and have their own entry on this car; the Fel-Pro set also leaves out the exhaust manifold gaskets. Listings verified Dec 6, 2026 \u2014 eBay items on the listings themselves (the HST item\'s UPC 614046894914 matches Fel-Pro\'s catalog UPC for the set); Amazon greys after shopping + mirror hunts \u2014 for the HST, Buycott\'s UPC page links only an Amazon search page and no tiendamia/desertcart/ubuy mirror shows an ASIN, so no genuine Amazon listing was found.'
       },
       {
         partId: 'head-bolt-set', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
@@ -19063,7 +19106,22 @@
           { brand: 'MAHLE', part: 'OX 1238D', price: '—', where: 'eBay', nolisting: true },
           { brand: 'MANN-FILTER', part: 'HU 6012 z KIT', price: '—', where: 'eBay', nolisting: true }
         ],
-        companion: 'CARTRIDGE element kit (with seals) — BMW <b>11428593186</b> for the transverse-engine F48: a genuine-BMW listing names this kit for the F48 X1 (2016–2019 and LCI 2018–2022) with the B46 engine, and Febi 170546 crosses to the same OE number for the X1 (F48). Maker-verified crosses: <b>MAHLE OX 1238D</b> (MAHLE\'s own launch bulletin names the X1 (F48)) and <b>MANN HU 6012 z KIT</b>. <b>Housing caveat:</b> cars with the earlier MAHLE filter housing take the MANN HU 6015 z KIT instead — check the housing maker before ordering the MANN row. <b>Big trap:</b> BMW 11428575211 (MANN HU 6014/1 z family) is the LONGITUDINAL B48/B58 filter used by the rear-drive cars — it does NOT fit this transverse X1, despite flooding generic "B48" searches.'
+        qualifier: {
+          question: 'Which filter housing does your X1 have?',
+          helpText: 'BMW fitted two different filter housings during this car\'s run, and the elements do <b>not</b> interchange. The housing maker is marked on the housing itself: cars with the earlier <b>MAHLE</b> housing take element <b>11428570590</b>; the later housing takes <b>11428593186</b>. Check the marking before ordering.',
+          options: [
+            { label: 'Later housing — 11428593186', useEntry: true },
+            { label: 'Earlier MAHLE housing — 11428570590', oemBrand: 'BMW', oemPart: '11428570590',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'HU 6015 z KIT', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'HU 6015 z KIT', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'BMW', part: '11428570590', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'BMW', part: '11428570590', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Earlier-housing cars take BMW <b>11428570590</b> (MANN-FILTER <b>HU 6015 z KIT</b>). No verified in-stock listing was confirmed for these rows in the 2026-12-06 design audit — the one US listing found was out of stock — so they stay grey until a live listing verifies.' }
+          ]
+        },
+        companion: 'CARTRIDGE element kit (with seals) — BMW <b>11428593186</b> for the transverse-engine F48: a genuine-BMW listing names this kit for the F48 X1 (2016–2019 and LCI 2018–2022) with the B46 engine, and Febi 170546 crosses to the same OE number for the X1 (F48). Maker-verified crosses: <b>MAHLE OX 1238D</b> (MAHLE\'s own launch bulletin names the X1 (F48)) and <b>MANN HU 6012 z KIT</b>. <b>Housing caveat:</b> cars with the earlier MAHLE filter housing take the MANN HU 6015 z KIT instead — answer the housing question above before ordering. <b>Big trap:</b> BMW 11428575211 (MANN HU 6014/1 z family) is the LONGITUDINAL B48/B58 filter used by the rear-drive cars — it does NOT fit this transverse X1, despite flooding generic "B48" searches.'
       },
       {
         partId: 'engine-air-filter', make: 'BMW', model: 'X1', y0: 2016, y1: 2022,
@@ -21765,6 +21823,318 @@
           { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Spec: <b>DOT 4 LV</b> (low-viscosity DOT 4, ISO 4925 Class 6) — BMW\'s own product documentation for the genuine 1-litre bottle <b>83132405977</b> states it meets ISO 4925 Class 6 / SAE J1704 / FMVSS 116 DOT 3 &amp; DOT 4, and BMW dealer-catalog service data pairs this DOT 4 LV with the G01-era service program. Maker cross: <b>Pentosin DOT 4 LV</b> (its published BMW reference list includes the earlier BMW LV bottle number 83132184843 this bottle supersedes in the 1 L size). <b>Traps:</b> ordinary non-LV DOT 4 is not the specified fluid for the G01\'s DSC/ABS hydraulics, and silicone DOT 5 is never approved by BMW.'
+      }
+,
+{
+        partId: 'headlight-assembly', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+        title: 'Headlight Assembly — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+        oemBrand: 'GM Genuine', oemPart: '10420375 (Left) / 10420376 (Right)',
+        rows: [
+          { brand: 'GM Genuine', part: '10420375', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine', part: '10420375', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'TYC', part: '20-3388-00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'TYC', part: '20-3388-00', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which side do you need?',
+          helpText: 'Left is the driver side, right is the passenger side (US cars). The two lamps are mirror images and do <b>not</b> interchange. Side assignment here rests on the TYC Genera cross numbers plus the PartsLink convention (GM2502xxx = left, GM2503xxx = right), confirmed by Go-Parts\' Lumina/Monte Carlo headlight guide.',
+          options: [
+            { label: 'Left (driver side)', useEntry: true },
+            { label: 'Right (passenger side)', oemBrand: 'GM Genuine', oemPart: '10420376',
+              rows: [
+                { brand: 'GM Genuine', part: '10420376', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'GM Genuine', part: '10420376', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'TYC', part: '20-3387-00', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'TYC', part: '20-3387-00', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Right (passenger) lamp: GM <b>10420376</b>, PartsLink <b>GM2503139</b>, TYC <b>20-3387-00</b>.' }
+          ]
+        },
+        companion: 'Composite headlamp assembly for the 1995–1999 Monte Carlo (shared with the 1995–2001 Lumina). Left: GM <b>10420375</b> / PartsLink GM2502139 / TYC <b>20-3388-00</b>. Right: GM <b>10420376</b> / PartsLink GM2503139 / TYC <b>20-3387-00</b> — TYC\'s own Genera cross data carries both GM numbers. All rows are grey for now: a genuine hunt found no verified specific Amazon or eBay listing for either TYC number, so the numbers are catalog-verified and the listings are the follow-up hunt (logged in demand-gaps.md). <b>Trap:</b> a GMPartsGiant page snippet showing 10356098 for this car could not be established for 1995–99 — do not order that number for this generation.'
+      },
+      {
+        partId: 'tail-light-assembly', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1997, y1: 1999,
+        title: 'Tail Light Assembly — 1997–1999 Chevrolet Monte Carlo (3.1L V6)',
+        oemBrand: 'GM Genuine', oemPart: '5978585 / 5978586 (pair)',
+        rows: [
+          { brand: 'GM Genuine', part: '5978585 / 5978586', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine', part: '5978585 / 5978586', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which side do you need?',
+          helpText: 'Left is the driver side, right is the passenger side. PartsLink numbers split by side (GM2800138 left / GM2801138 right), but no source found assigns which of the GM pair 5978585 / 5978586 is left vs right — <b>check the number stamped on your old lamp</b> before ordering.',
+          options: [
+            { label: 'Left (driver side)', useEntry: true },
+            { label: 'Right (passenger side)', oemBrand: 'GM Genuine', oemPart: '5978585 / 5978586 (pair)',
+              rows: [
+                { brand: 'GM Genuine', part: '5978585 / 5978586', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'GM Genuine', part: '5978585 / 5978586', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Right (passenger) lamp: PartsLink <b>GM2801138</b>. The GM OE pair is <b>5978585 / 5978586</b> — which of the two is the right side is not confirmed in any source found, so match the number stamped on the old lamp.' }
+          ]
+        },
+        companion: 'The 1997–1999 Monte Carlo uses ONLY the amber-section LTZ-style tail lamp (GM pair <b>5978585 / 5978586</b>; PartsLink GM2800138 left / GM2801138 right) — per Go-Parts\' Lumina/Monte Carlo tail-light guide. <b>Does NOT fit:</b> the all-red Base/LS Lumina lamps (5976387 / 5976388) are a different design and are shown here as a warning only, never as an option. The 1995–96 Monte Carlo lamp is a different design again and is not covered by this entry. All rows grey — no verified specific listing was found (an eBay result for 5978585 led to a 2000–05 lamp, MPN 10326669 — wrong generation).'
+      },
+      {
+        partId: 'side-mirror', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+        title: 'Side Mirror — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+        oemBrand: 'Dorman', oemPart: '955-038 (Left, Power)',
+        rows: [
+          { brand: 'Dorman', part: '955-038', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Dorman', part: '955-038', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which mirror — side and type?',
+          helpText: 'This car came with TWO mirror designs: <b>power</b> (mirror switch on the door) and <b>manual cable</b> (a small joystick/knob on the door). Check which your car has before ordering — the designs do not interchange. All four numbers are from Dorman\'s own Side View Mirrors catalog for the 1995–1999 Monte Carlo. The GM OE mirror number could not be verified from a primary source, so the Dorman numbers lead.',
+          options: [
+            { label: 'Left (driver) — Power', useEntry: true },
+            { label: 'Right (passenger) — Power', oemBrand: 'Dorman', oemPart: '955-039',
+              rows: [
+                { brand: 'Dorman', part: '955-039', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Dorman', part: '955-039', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Right (passenger) power mirror: Dorman <b>955-039</b>, black.' },
+            { label: 'Left (driver) — Manual cable', oemBrand: 'Dorman', oemPart: '955-040',
+              rows: [
+                { brand: 'Dorman', part: '955-040', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Dorman', part: '955-040', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Left (driver) manual cable-controlled mirror: Dorman <b>955-040</b>, black.' },
+            { label: 'Right (passenger) — Manual cable', oemBrand: 'Dorman', oemPart: '955-041',
+              rows: [
+                { brand: 'Dorman', part: '955-041', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Dorman', part: '955-041', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Right (passenger) manual cable-controlled mirror: Dorman <b>955-041</b>, black.' }
+          ]
+        },
+        companion: 'Both mirror designs are presented, per the both-designs rule: power — Dorman <b>955-038</b> left / <b>955-039</b> right; manual cable — <b>955-040</b> left / <b>955-041</b> right (Dorman\'s own mirror catalog, Monte Carlo 1995–99). <b>Trap:</b> GM numbers 15764759 / 15764760 floating in mirror search results are C/K pickup truck mirrors — they do NOT fit this car. All rows grey — no verified specific listing was found for any of the four numbers.'
+      },
+      {
+        partId: 'door-lock-actuator', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+        title: 'Door Lock Actuator — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+        oemBrand: 'Dorman', oemPart: '746-017 (Left)',
+        rows: [
+          { brand: 'Dorman', part: '746-017', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Dorman', part: '746-017', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which door?',
+          helpText: 'Left is the driver door, right is the passenger door. The actuators are side-specific. Both numbers are from Dorman\'s own Door Lock Actuator catalog (Monte Carlo 1995–2006 applications).',
+          options: [
+            { label: 'Left (driver door)', useEntry: true },
+            { label: 'Right (passenger door)', oemBrand: 'Dorman', oemPart: '746-011',
+              rows: [
+                { brand: 'Dorman', part: '746-011', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Dorman', part: '746-011', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Right (passenger) actuator: Dorman <b>746-011</b> (GM cross 22149540 per Advance Auto\'s Monte Carlo door data).' }
+          ]
+        },
+        companion: 'Left (driver): Dorman <b>746-017</b>. Right (passenger): Dorman <b>746-011</b> — both from Dorman\'s own actuator catalog naming the Monte Carlo 1995–2006. <b>Trap:</b> Amazon search results conflate 746-017 with Dorman 41017 linkage clips (ASIN B002ES5CQ8) — those clips are NOT the actuator; that ASIN is deliberately not used. All rows grey — no verified specific listing was found for either actuator number.'
+      },
+{
+        partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Audi SQ8 (4M, 4.0L V8 TFSI, DCUE)',
+        oemBrand: 'MANN-FILTER', oemPart: 'HU 7049 z',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B09X37ZCDQ?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1184D', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/127989634526?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Genuine VW/Audi', part: '06M115561H', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '06M198405F (Filter Kit)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — verified FOR THE SQ8 BY NAME: MAHLE application data for <b>OX 1184D</b> names the <b>SQ8 quattro, 507 hp, 2020–</b> and gives OE refs 06M115561E / 06M115561H / kit 06M198405F, with MANN <b>HU 7049 z</b> as its cross. Oil: <b>VW 511 00, 0W-40</b> (5W-40 also approved), <b>9.5 L</b> with filter. <b>Conflicts disclosed:</b> MAHLE North America also lists an OX1348 for this car on a 2022 sheet — it conflicts with the TecDoc-verified OX 1184D, so OX1348 is not published; the FRAM cross is not printed either (CH12288 vs CH12129ECO conflict, carried from the SQ7 research). <b>Traps:</b> 079… numbers are the old 4.2 V8, 06E… is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Audi', model: 'SQ8', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Audi SQ8 (4M, 4.0L V8 TFSI)',
+        oemBrand: 'Genuine VW/Audi', oemPart: '4M0133843D',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: '4M0133843D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: '4M0133843D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3295/8', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Engine airbox element — Audi <b>4M0133843D</b> (the D/E/G suffix family; exact suffix by VIN), verified FOR THE SQ8 BY NAME: MAHLE cross data for <b>LX 3295/8</b> carries engine code <b>DCUE</b> — this car\'s own V8 code. One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap:</b> <b>4M0133843C / MANN C 38 011 is the V6-only element</b> (2.0 TFSI and 3.0 TFSI/TDI) and does NOT fit the V8.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Audi', model: 'SQ8', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Audi SQ8 (4M)',
+        oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter type?',
+          helpText: 'Same housing, two media: the basic dust-and-pollen element (MANN <b>CU 31 003</b>) or the activated-charcoal version (MANN <b>CUK 31 003</b> — the charcoal one is the better pick for odor and exhaust fumes; the premium anti-allergen FP 31 003 fits the same housing). Audi OE family is <b>4M0819439</b> (A/B/C suffixes all appear in cross data — the exact current US suffix is held, so the verified MANN numbers lead). Verified at 4M platform level: MANN\'s own data lists the Q8 (4M) for CUK 31 003 / FP 31 003, and the SQ8 shares that body and housing.',
+          options: [
+            { label: 'Charcoal (CUK 31 003)', useEntry: true },
+            { label: 'Basic dust & pollen (CU 31 003)', oemBrand: 'MANN-FILTER', oemPart: 'CU 31 003',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Basic dust-and-pollen element for the same 4M0819439 housing.' }
+          ]
+        },
+        companion: 'Below the glove compartment, 311 × 220 × 31 mm. Audi OE family <b>4M0819439</b>; MANN charcoal <b>CUK 31 003</b> leads, basic <b>CU 31 003</b> is the other verified option, premium FP 31 003 fits the same housing. All rows grey — the 31 003 family has no verified specific listing in the catalog yet.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Audi', model: 'SQ8', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Audi SQ8 (4M, 4.0L V8 TFSI)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'G12E0501GRTU',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+          { brand: 'Genuine VW/Audi', part: 'G12E0501GRTU', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/406192844454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: '<b>G12evo</b> coolant (VW TL 774-L) for every year of this car — Audi TSB 19-19-98 puts model year 2019+ on G12evo, and the SQ8 starts in 2020, so there is no G13 split year here. Genuine premix gallon <b>G12E0501GRTU</b> (50/50, ready to use); concentrate is G12E100M2. <b>Trap:</b> Zerex G40 is rated TL 774-G (G12++), NOT TL 774-L — it is not presented as the exact G12evo equivalent, so the genuine rows lead.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Audi', model: 'SQ8', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Audi SQ8 (4M)',
+        oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3',
+        rows: [
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual — the SQ8\'s own model family — with Audi\'s all-model 501 14 wording behind it. Genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number. Change every <b>2 years</b>. All rows grey — no verified specific listing for this bottle yet.'
+      },
+{
+        partId: 'oil-filter', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Lexus GX 550 (3.4L V6 Twin-Turbo, V35A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN3',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN3', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257253457997?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'PH4386', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'K&N', part: 'HP-1003', price: '—', where: 'Amazon', nolisting: true }
+        ],
+        companion: 'SPIN-ON canister filter — factory number <b>90915-10010</b>, parts-counter number <b>90915-YZZN3</b> (same DENSO-made filter; both are stated correct for the V35A in Lexus/Toyota catalog data). Maker crosses verified for the GX 550 by name: FRAM PH4386 family (FRAM\'s own page lists the GX550 2024) and K&N <b>HP-1003</b> (K&N fitment 2024–2026). Oil: <b>0W-20</b> ILSAC GF-6A, <b>7.7 qt</b> with filter; the filter sits behind the front skid plate. <b>Traps:</b> the GX 460\'s cartridge element 04152-YZZA3 does NOT fit this truck, and 90915-YZZN1 is a different (non-V35A) filter despite generic search results. The eBay row is a genuine-filter 10-pack — the verified specific listing found for this number.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Lexus GX 550 (3.4L V6 Twin-Turbo)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-60030',
+        rows: [
+          { brand: 'Premium Guard', part: 'PC99474X', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B08CMP45H2?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-60030', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-60030', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box; replace every <b>30,000 mi</b> per the Lexus schedule. Standard pollen element <b>87139-60030</b>; the premium activated-carbon <b>87139-30110</b> fits the same housing. Premium Guard\'s own fit list for <b>PC99474X</b> names the 2024–2025 GX550 explicitly, so that verified Amazon row leads. <b>Trap:</b> the GX 460 takes 87139-50100 — a different filter.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Spark Plugs — 2024–2025 Lexus GX 550 (3.4L V6 Twin-Turbo, V35A-FTS)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01295',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90919-01295', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01295', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'DENSO', part: 'EC22HPR-D7', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'EC22HPR-D7', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Six plugs. OE <b>90919-01295</b> = <b>DENSO EC22HPR-D7</b> (DENSO trade no. 3523) — the Lexus FMPC chart ties that plug to the V35A-FTS, and Toyota\'s V35A service data specifies it. Gap <b>0.7 mm (0.028 in)</b> — do NOT adjust. Replace every <b>40,000 mi</b>. <b>Traps:</b> 90919-01210 and 90919-01247 are older V8/2GR plugs — not for this engine. All rows grey on purpose: counterfeit risk on this plug is high, and no listing with an exact brand+MPN match from an established seller verified this pass — only buy a listing that names EC22HPR-D7 / 90919-01295 exactly.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Coolant / Antifreeze — 2024–2025 Lexus GX 550 (3.4L V6 Twin-Turbo)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0071N5DM4?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> — the PINK premix gallon <b>00272-SLLC2</b> (50/50 US), per the GX 550 owner\'s-manual spec (non-silicate, non-amine, non-nitrite, non-borate HOAT). Engine circuit 13.8 qt; the intercooler has its own 3.9 qt circuit using the same coolant. First change 100,000 mi / 120 months, then every 50,000 mi / 60 months. <b>Trap:</b> 00272-1LLAC-01 is the older RED Long Life concentrate — not this truck\'s coolant.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Lexus GX 550',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec per the owner\'s manual: <b>FMVSS No.116 DOT 3</b> (or SAE J1703). Genuine Toyota bottle <b>00475-1BF03</b>, 12 oz — the Amazon row is the genuine bottle sold by Amazon.com with the exact model number. Any DOT 3 fluid meeting FMVSS 116 / SAE J1703 meets the spec. <b>Never DOT 5</b> (silicone) in this system.'
+      }
+,
+{
+        partId: 'oil-filter', make: 'BMW', model: 'X4 M40i', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 BMW X4 M40i (G02, 3.0L Turbo, B58TU)',
+        oemBrand: 'BMW (OEM)', oemPart: '11428583898',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6022 z', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07FBVHG3Z?tag=redemptionm06-20' },
+          { brand: 'MANN-FILTER', part: 'HU 6022 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '11428583898', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1146 D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE kit — BMW <b>11428583898</b>, verified FOR THE X4 M40i BY NAME: FCP\'s B58TU filter-service scope is titled for the G01 X3 and <b>G02 X4 M40i</b>, and TecDoc cross data for this OE names the B58 + G01/G02 chassis. Maker crosses: <b>MANN HU 6022 z</b> (Amazon row reuses the verified listing already carried in this catalog for this exact filter — first pick) and <b>MAHLE OX 1146 D</b>. The 2022 LCI / 48V cars take the same filter. <b>Traps:</b> 11428092620 / HU 6032 z is the S58 X4 M Competition filter, and the 30i\'s B48 cartridge 11428575211 does NOT fit the B58.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'BMW', model: 'X4 M40i', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 BMW X4 M40i (G02, 3.0L Turbo, B58TU)',
+        oemBrand: 'BMW (OEM)', oemPart: '13718581691',
+        rows: [
+          { brand: 'BMW (OEM)', part: '13718581691', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '13718581691', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 27 331', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Dinan', part: 'D401-0049', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter (269 × 213 × 41 mm) — BMW <b>13718581691</b>, verified FOR THE X4 M40i BY NAME: Dinan\'s maker fitment for its cross <b>D401-0049</b> lists the <b>2020–2025 X4 M40i</b> year by year with this OEM number as its cross, for the G01/G02 B58 stock air box. It does NOT differ from the X3 M40i element — that was checked, not assumed. Maker cross: <b>MANN C 27 331</b>. <b>Traps:</b> 13718577171 / C 28 038 is the X4 30i (B48) element, and the M340i\'s 13718635102 does NOT fit the G02 airbox.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'BMW', model: 'X4 M40i', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 BMW X4 M40i (G02)',
+        oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+        rows: [
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>, verified FOR THE X4 M40i BY NAME: TecDoc fitment data for this OE lists the X4 xDrive M40i explicitly. Maker crosses: <b>MANN CUK 30 007</b> (charcoal), <b>CU 30 007</b> (particle), MAHLE LAK 1398. The whole 2020–2024 scope takes this filter.'
+      },
+      {
+        partId: 'spark-plugs', make: 'BMW', model: 'X4 M40i', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 BMW X4 M40i (G02, 3.0L Turbo, B58TU)',
+        oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+        rows: [
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Iridium plugs, set of 6 — BMW <b>12122455258</b> = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>), verified FOR THE X4 M40i BY NAME: B58 generation data compiled from NGK sources names the <b>G01/G02 X3 and X4 M40i</b> for this plug, and the whole 2020–2024 scope is B58TU. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug — correct for the 2018–2019 X4 M40i, WRONG for 2020–2024; those earlier cars are deliberately out of this entry\'s scope.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'BMW', model: 'X4 M40i', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 BMW X4 M40i (G02, B58TU)',
+        oemBrand: 'BMW (OEM)', oemPart: '83192468442',
+        rows: [
+          { brand: 'BMW (OEM)', part: '83192468442 (HT-12 Green, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '83192468442 (HT-12 Green, 1 gal)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Zerex (Valvoline)', part: 'HT-12 Green', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>BMW LC-18 — Frostox HT-12, GREEN</b> (Si-OAT), mixed <b>1:1</b> with water. HT-12 has been BMW\'s factory fill since January 2018 and is required for 2017+ cars — every G02 postdates the changeover, and BMW service literature names <b>Valvoline HT-12 Coolant Green</b> (the Zerex HT-12) among the antifreezes released by name. US 1-gallon canister <b>83192468442</b>. <b>Rule:</b> HT-12 may go into a car filled with blue G48, but <b>G48 blue (82141467704) must NOT be added to an HT-12-filled car</b> — blue is not headlined here.'
+      },
+      {
+        partId: 'brake-fluid', make: 'BMW', model: 'X4 M40i', y0: 2020, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2020–2024 BMW X4 M40i (G02)',
+        oemBrand: 'BMW (OEM)', oemPart: '83132405977',
+        rows: [
+          { brand: 'BMW (OEM)', part: '83132405977', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMW (OEM)', part: '83132405977', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec: <b>DOT 4 LV</b> (low-viscosity DOT 4, ISO 4925 Class 6) — X4 M40i service data names the DOT 4 spec, and BMW AG\'s own part table identifies <b>83132405977</b> as the 1-litre DOT 4 LV bottle (ISO 4925 Class 6). Maker cross: <b>Pentosin DOT 4 LV</b>. <b>Traps:</b> ordinary non-LV DOT 4 is not the specified fluid for this car\'s DSC/ABS hydraulics, and silicone DOT 5 is never approved by BMW.'
       }
 
     ];
