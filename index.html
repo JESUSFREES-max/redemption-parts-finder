@@ -6645,16 +6645,14 @@
       {
         partId: 'cabin-air-filter', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
         title: 'Cabin Air Filter — 2020–2024 Toyota Highlander (gas)',
-        oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
         rows: [
           { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
             url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
-          { brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
-            url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-0E040+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
-            url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
         ],
-        companion: 'Behind the glove box. CHANGED from the old car\'s 87139-07020 — the 2020+ Highlander takes <b>87139-0E040</b> (the charcoal version is 87139-58010). The FRAM CF12157 Amazon row is first pick: same verified filter, faster shipping. The old CF10285 does NOT fit this generation.'
+        companion: 'Behind the glove box. CORRECTED 2026-12-07: the factory element for the 2020+ Highlander (gas AND hybrid) is the deodorant filter <b>87139-58010</b> (service replacement 87139-YZZ93) — verified by Toyota\'s FMPC cabin chart and the PartSouq EPC cooler-unit diagram, which list 58010 as the only filter for this car. This entry originally headlined 87139-0E040, which is the North-America-built Camry-family filter — that was backwards. The FRAM CF12157 Amazon row is first pick: same verified filter housing fit, faster shipping. The old CF10285 does NOT fit this generation.'
       },
       {
         partId: 'spark-plugs', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2022,
@@ -26187,7 +26185,573 @@
         ],
         companion: 'Front sizes from Toyota\'s dealer wiper-size guide for the 2021–2024 Venza: <b>26 in driver, 16 in passenger</b> — the same front pair as its RAV4 Hybrid sibling — with a <b>14 in rear</b> blade (Bosch\'s rear-blade application data for the Venza agrees). Any quality beam or hybrid blade in those sizes with the standard hook fitting matches the factory set. <b>Trap:</b> the 2009–2015 first-generation Venza took a 22 in passenger blade — it does NOT fit this car. Toyota\'s blade assembly numbers for this generation are held (not pinned to a primary source), so order by size. No verified specific listing yet — grey rows.'
       }
-
+,
+// Batch 194 (Toyota Prius v 2012-17 DEPTH x13 + Prius Gen5 liftback 2023-26 brakes x4 = 17 entries; research batch194-research-priusv-gen5.md — Prius v numbers from Toyota EPC US catalogue 225410 ZVW41 PNC pages + Prius v owner manual + AISIN maker data; Gen5 pads/rotors from Toyota FMPC Brake Pads chart 2025 edition, column order calibrated against EPC-verified Prius v / Gen3 rows in the same chart. LIVE ROW REUSE ONLY: AISIN WPT-190 Amazon B00DUR65LI (Gold Pick ASIN) + AISIN WQT-001 Amazon B01D0JZBSS + brake-fluid Amazon B00AKYP15A, copied exactly for the same parts; eBay search-link rows from sibling entries were NOT reused (grey instead) so the catalog search-link count does not grow. HELD: Prius v rear-pad tail number 04466-47093 (FMPC vs EPC conflict — live Batch 187 entry unchanged), Gen5 aftermarket pad crosses (no maker OE cross read), Prius v drive belt VERIFIED NON-EXISTENT (electric pump, no belt group in the EPC)) built 2026-12-07.
+      {
+        partId: 'front-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Front Brake Rotors — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '43512-42040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '43512-42040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '43512-42040', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front disc <b>43512-42040</b> — Toyota EPC (ZVW41) PNC 43512 for the full production span, and Toyota\'s FMPC brake chart pairs it with the Prius v front pad 04465-42200. <b>Trap:</b> the Prius liftback front rotor is 43512-47040 — a different rotor that does NOT fit the v. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Rear Brake Rotors — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '42431-47080',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '42431-47080', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '42431-47080', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear disc <b>42431-47080</b> — Toyota EPC (ZVW41) PNC 42431, agreed by the FMPC chart in all three Prius v rear rows. It is a drum-in-hat rotor: the parking-brake shoes ride inside it (see the parking shoe entry). <b>Trap:</b> the liftback rear rotor is 42431-12310 — different part. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'water-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Engine Water Pump (Electric) — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '161A0-29015',
+        rows: [
+          { brand: 'AISIN', part: 'WPT-190', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00DUR65LI?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '161A0-29015', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This pump is <b>electric</b> — no belt, no pulley (this engine has no accessory belt at all). Toyota EPC number <b>161A0-29015</b> for April 2012 production onward; the first months of 2012 production carried 161A0-39015, which 29015 supersedes as the service number. First pick is the <b>AISIN WPT-190</b> — AISIN names the Prius V for this pump in its own product title, AISIN is the OE maker, and this is the exact pump De buys and installs himself. Renew the pump gasket <b>16271-37020</b> with it (separate entry). This is the ENGINE loop pump; the inverter has its own pump.'
+      },
+      {
+        partId: 'pump-mounting-gasket', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Water Pump Gasket — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '16271-37020',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '16271-37020', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '16271-37020', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The seal between the electric engine water pump and the engine — Toyota EPC PNC 16271, <b>16271-37020</b>, full production span. It is disturbed by every water-pump job on this car, so it is a line item with the pump (161A0-29015 / AISIN WPT-190), never a reuse. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'inverter-water-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Inverter Water Pump — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'G9040-52010',
+        rows: [
+          { brand: 'AISIN', part: 'WQT-001', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01D0JZBSS?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: 'G9040-52010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'When was your Prius v built?',
+          helpText: 'Only the first months of Prius v production (September–November 2011 builds, sold as early 2012 models) carry a different inverter pump number in Toyota\'s EPC. The build month is on the driver-door jamb sticker.',
+          options: [
+            { label: 'Built December 2011 or later', useEntry: true },
+            { label: 'Built before December 2011', oemBrand: 'Toyota (OEM)', oemPart: 'G9040-47090',
+              rows: [
+                { brand: 'AISIN', part: 'WQT-001', price: 'See today\'s price', where: 'Amazon',
+                  url: 'https://www.amazon.com/dp/B01D0JZBSS?tag=redemptionm06-20' },
+                { brand: 'Toyota (OEM)', part: 'G9040-47090', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Earliest cars only: <b>G9040-47090</b>. AISIN interchanges 47090 and 52010 as one pump family under <b>WQT-001</b>, so the AISIN row is the same either way.' }
+          ]
+        },
+        companion: 'The inverter loop pump — Toyota EPC PNC G9040: <b>G9040-52010</b> from December 2011 production onward. <b>AISIN WQT-001</b> carries both Prius v numbers in its verified interchange family. <b>Trap:</b> G9020-47031 is the 2004–2009 Prius pump — NOT this car. A failed inverter pump overheats the inverter even though the engine temperature looks fine.'
+      },
+      {
+        partId: 'thermostat', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Thermostat (Water Inlet Sub-Assembly) — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '16031-37010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '16031-37010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '16031-37010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Toyota does NOT sell a separate thermostat valve for this car: the EPC lists the thermostat only as the <b>water inlet sub-assembly with thermostat, 16031-37010</b> — housing and thermostat are one integrated part, so nothing is missing from this entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'pcv-valve', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'PCV Valve — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '12204-37010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '12204-37010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '12204-37010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Toyota <b>12204-37010</b> — EPC PNC 12204 for the ZVW41, verified in this car\'s own EPC (the same number as the Gen3 liftback, but confirmed here, not assumed). A sticking PCV feeds this engine family\'s oil-use and EGR carbon problems, so it is cheap insurance on a high-mile car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Transmission Fluid (ATF WS) — 2012–2017 Toyota Prius v (1.8L Hybrid eCVT)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'AISIN', part: 'ATF-0WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The hybrid transaxle takes <b>Toyota Genuine ATF WS only</b> — bottle <b>00289-ATFWS</b> — per the Prius v owner\'s manual, which lists the transmission at <b>3.6 qt (3.4 L)</b> reference capacity and warns that any other fluid may damage the transaxle. <b>AISIN ATF-0WS</b> is AISIN\'s own WS-spec fluid. Despite the eCVT name this is NOT a belt-CVT fluid car — never substitute CVT fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Brake Fluid — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified in the Prius v owner\'s manual: <b>SAE J1703 or FMVSS No.116 DOT 3 — DOT 3 only for this car</b> (the v manual does not approve DOT 4; do not copy the newer Toyotas\' DOT 3-or-4 wording onto this entry). Toyota\'s own DOT 3 bottle is <b>00475-1BF03</b>. Use only newly opened fluid — brake fluid absorbs moisture from the air — and never DOT 5 silicone.'
+      },
+      {
+        partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Front Wheel Bearing & Hub Assembly — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '43550-42010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '43550-42010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '43550-42010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front hub and bearing assembly <b>43550-42010</b> — Toyota EPC gives this ONE number for both front sides (PNC 43501C right and 43502C left), full production span. A humming that changes with steering load is this bearing; diagnose the corner before ordering — the part is per-corner. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Rear Wheel Bearing & Hub Assembly — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '42450-47050',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '42450-47050', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '42450-47050', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear hub and bearing assembly <b>42450-47050</b> — Toyota EPC gives this ONE number for both rear sides (PNC 42450A right and 42450B left), full production span. Diagnose the corner before ordering — the part is per-corner. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-shoes', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Parking Brake Shoes (Drum-in-Hat) — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '46540-47010 / 46550-47010 / 46590-47010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '46540-47010 (No.1 shoe, both sides)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '46550-47010 (No.2 shoe, right)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '46590-47010 (No.2 shoe, left)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'These are the PARKING brake shoes inside the rear rotor\'s drum hat — NOT the rear service pads (a separate entry). Toyota EPC: the No.1 shoe is <b>46540-47010 on both sides</b>, but the No.2 shoe DIFFERS by side — <b>46550-47010 right, 46590-47010 left</b>. A full car set is 46540-47010 ×2 + 46550-47010 ×1 + 46590-47010 ×1. Factory lining wear limit is 1.0 mm. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Front Brake Pads — 2023–2026 Toyota Prius (Gen5, 2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-12670',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-12670', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-12670', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Is your Prius front-wheel drive or AWD?',
+          helpText: 'The Gen5 Prius takes TWO different front pads by drivetrain — Toyota\'s FMPC brake chart lists them by chassis: MXWH60 (FWD) vs MXWH65 (AWD). The Prius Prime (2023+) shares the AWD car\'s 04465-16130 pad. Check your door-jamb label or VIN if you are not sure.',
+          options: [
+            { label: 'Front-wheel drive (FWD)', useEntry: true },
+            { label: 'All-wheel drive (AWD)', oemBrand: 'Toyota (OEM)', oemPart: '04465-16130',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '04465-16130', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04465-16130', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'AWD cars take <b>04465-16130</b>, with shim kit 04945-33300 and the bigger front rotor 43512-33150. The 2023+ Prius Prime uses this same pad.' }
+          ]
+        },
+        companion: 'FWD pad kit <b>04465-12670</b> — Toyota\'s own FMPC brake chart (2025 edition) for chassis 60MXWH from December 2022 production, with fit kit 04947-47030, shim kit 04945-12120 and front rotor 43512-52170. <b>Trap:</b> 04465-02570 / D2076 circulating online for the 2023 Prius is a Camry/RAV4 pad per the same Toyota chart — a retailer aggregation error; do NOT order it for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Rear Brake Pads — 2023–2026 Toyota Prius (Gen5, 2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-42080',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-42080', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-42080', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad kit <b>04466-42080</b> — ONE number for both Gen5 chassis (60 and 65 MXWH) in Toyota\'s FMPC brake chart, from December 2022 production, with fit kit 04948-12071, shim kit 04946-02120 and rear rotor 42431-78010. The rear calipers carry the electric parking brake — put the EPB in service mode before winding the pistons back. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Front Brake Rotors — 2023–2026 Toyota Prius (Gen5, 2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '43512-52170',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '43512-52170', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '43512-52170', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Is your Prius front-wheel drive or AWD?',
+          helpText: 'The front rotor splits with the front pads by chassis in Toyota\'s FMPC brake chart: MXWH60 (FWD) vs MXWH65 (AWD).',
+          options: [
+            { label: 'Front-wheel drive (FWD)', useEntry: true },
+            { label: 'All-wheel drive (AWD)', oemBrand: 'Toyota (OEM)', oemPart: '43512-33150',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '43512-33150', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '43512-33150', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'AWD cars take front rotor <b>43512-33150</b>, paired with pad 04465-16130.' }
+          ]
+        },
+        companion: 'FWD front disc <b>43512-52170</b>, from the same FMPC chart rows as the Gen5 pads. Rotors split by drivetrain exactly like the pads — match the rotor to your pad number. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Rear Brake Rotors — 2023–2026 Toyota Prius (Gen5, 2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '42431-78010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '42431-78010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '42431-78010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear disc <b>42431-78010</b> — one number for both Gen5 chassis in Toyota\'s FMPC brake chart, paired with rear pad 04466-42080. No verified specific listing yet — grey rows.'
+      },
+// Batch 195 (Toyota Highlander Hybrid 2020-24 DEPTH x9 = 9 entries + a check-rotation CORRECTION to the live gas Highlander cabin entry; research batch195-research-highlander-hybrid.md — Toyota Highlander HV owner manuals, Toyota FMPC charts (cabin 2024, brake pads 2024, TrueStart batteries 2024, wiper blades 2023), PartSouq EPC AXUH cooler-unit diagram, Toyota T-SB-0021-26. Cabin 87139-58010 verified by TWO primary sources (FMPC + EPC) — this RELEASES the Batch 192 hold, with a different number than the held retailer-sourced draft (87139-0E040 would have been WRONG). CORRECTION in the same merge: the live 2020-24 gas Highlander cabin entry headline changes 87139-0E040 -> 87139-58010 (FMPC + EPC show 58010 is the factory element for GSU7# gas and AXUH7# hybrid alike; its 0E040 eBay search row becomes a grey row, so the catalog eBay search-link count drops by one). LIVE ROW REUSE ONLY: coolant pair, brake-fluid Amazon B00AKYP15A, H5/LN2 battery rows, FRAM CF12157 Amazon B07B155581 — copied exactly for the same numbers/groups. HELD: Highlander Hybrid water pump (16032-25010 vs 16032-F0011 date split unverified — do not print a clean single number), Akebono/ADVICS pad crosses, factory wiper assembly numbers, 2023-24 factory battery number, 2024 rear wiper size (entry scoped 2020-2023 for wipers)) built 2026-12-07.
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — the factory element is the deodorant filter <b>87139-58010</b> (Toyota service replacement 87139-YZZ93), verified by TWO Toyota primary sources: the FMPC cabin-filter chart (Highlander gas AND hybrid rows, 2020–2022 and 2023–, both 58010) and the PartSouq EPC cooler-unit diagram for AXUH (58010 is the only filter in every production split). FRAM <b>CF12157</b> fits this housing. <b>Trap:</b> 87139-0E040 is the North-America-built Camry-family filter — it is NOT the Highlander\'s factory number, whatever combo listings say.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b> — Toyota T-SB-0021-26 ties this bottle to the 2020–2024 Highlander HV by name. TWO loops, both SLLC: engine <b>10.5 qt (9.9 L)</b> and power control unit (inverter) <b>2.0 qt (1.9 L)</b>, per the Highlander HV owner\'s manual — note these differ from the Sienna and Venza figures; do not copy a sibling\'s capacities. The Zerex is a concentrate — mix 50/50 with distilled water; the Toyota bottle is premix.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: 'Transmission Fluid (ATF WS) — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid eCVT)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'AISIN', part: 'ATF-0WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The hybrid transaxle takes <b>Toyota Genuine ATF WS only</b> — bottle <b>00289-ATFWS</b>. Reference capacity SPLITS by year in the owner\'s manuals: <b>2020–2023: 4.6 qt (4.4 L)</b>; <b>2024: 4.2 qt (4.0 L)</b> — do not use the early figure on a 2024. <b>AISIN ATF-0WS</b> is AISIN\'s own WS-spec fluid. Despite the eCVT name this is NOT a belt-CVT fluid car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: 'Rear Electric Motor Fluid (ATF WS, AWD) — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'AWD models only: the rear differential is a sealed <b>rear electric motor</b> unit, spec\'d separately in the Highlander HV owner\'s manual at <b>1.8 qt (1.7 L)</b> of the same <b>Toyota Genuine ATF WS</b> (00289-ATFWS), all years. It is not hypoid gear oil. FWD hybrids have no rear unit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified in the Highlander HV owner\'s manual: <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade meets the factory spec. Toyota\'s own bottle is DOT 3, <b>00475-1BF03</b> (the Amazon row reuses the verified listing already carried in this catalog for this bottle). Use only newly opened fluid, and never DOT 5 silicone.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: '12V Auxiliary Battery — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'BCI Group', oemPart: 'H5 (47 / LN2)',
+        rows: [
+          { brand: 'Weize', part: 'Platinum AGM — Group 47 (H5)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0BXSPTMX2?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00544-H5061-540 (TrueStart H5)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-47/H5', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/186489583692?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'This is the 12-volt <b>auxiliary</b> battery — not the hybrid traction pack. It lives in the <b>right-hand side of the luggage compartment</b>. The Highlander HV owner\'s manual sets the spec: case size <b>LN2</b> (the H5 / Group 47 case), 20-hour capacity <b>55 Ah or greater</b>, performance rating <b>345 A or greater</b>, central-degassing (European-regulation) type, vent hose and plug reattached after the swap. Toyota\'s FMPC TrueStart chart pins the factory battery <b>28800-0P091</b> for 2020–2022 cars; the 2023–24 factory number is held (the chart row is ambiguous), so order by the LN2 spec. <b>Trap:</b> the gas Highlander\'s H6/LN3 battery does NOT apply to the hybrid. The group rows reuse verified listings already carried in this catalog for this exact H5/LN2 group.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: 'Front Brake Pads — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-02530',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-02530', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-02530', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pad kit <b>04465-02530</b> — Toyota\'s FMPC brake chart lists it on the JOINT AXUH7#/GSU7# row: in this generation the hybrid and the gas Highlander SHARE front brakes — there is no hybrid-specific pad. Shim kit 04945-02311, fit kit 04947-0E010, front rotor 43512-0E060; Toyota\'s TCMC premium service kit is 04465-AZ229. <b>Traps:</b> the Sienna\'s 04465-02560 is a sibling, not this car; previous-generation Highlander pads do not carry over. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+        title: 'Rear Brake Pads — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-02430',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-02430', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-02430', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pad kit <b>04466-02430</b> — the same joint AXUH7#/GSU7# FMPC row (hybrid and gas share rear brakes too), with shim kit 04946-02160, fit kit 04948-02180 and rear rotor 42431-0E070; Toyota\'s TCMC premium service kit is 04466-AZ216. The rear calipers carry the electric parking brake — put the EPB in service mode before winding the pistons back. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2023,
+        title: 'Wiper Blades — 2020–2023 Toyota Highlander Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '26 in (driver) / 18 in (passenger) / 10 in (rear)',
+        rows: [
+          { brand: 'Toyota SightLine', part: '85212-YZZK1-TM (driver, 26 in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota SightLine', part: '85212-YZZD1-TM (passenger, 18 in)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota SightLine', part: '85242-YZZRC-TM (rear, 10 in)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes and SightLine service numbers from Toyota\'s own wiper-blades chart (Highlander/HV row, 2020–): <b>26 in driver, 18 in passenger, 10 in rear</b> — the chart lists whole-blade replacement (no inserts). Gas and hybrid share the row. This entry is scoped to 2023 because a dealer guide claims a 12 in rear for 2024 against Toyota\'s own 10 in chart row — that conflict is unresolved, so 2024 is held rather than guessed. Factory assembly numbers are held too; order by size or SightLine number. No verified specific listing yet — grey rows.'
+      },
+// Batch 196 (Toyota RAV4 Hybrid 2019-24 DEPTH x9 + RAV4 Prime 2021-24 x2 = 11 entries; research batch196-research-rav4-hybrid.md — RAV4 Hybrid/Prime owner manuals, Toyota FMPC brake chart 2024 + Wiper Blades chart 2025, PartSouq EPC AXAH54 cooler-unit diagram, Toyota TCMC Bulletin 2024-001, AISIN Aug 2022 product announcement for WPT-207. Cabin 87139-0R030/58010 EPC-verified for 2018-12 to 2020-09 production; the 2021-24 extension rests on Toyota dealer-reference summaries and is DISCLOSED in-entry. LIVE ROW REUSE ONLY: coolant pair, brake-fluid Amazon B00AKYP15A, FRAM CF12157 Amazon B07B155581, H5 battery rows — copied exactly for the same numbers/groups; pad crosses ACT2076/ACT1879 are maker-catalog numbers carried as GREY rows (no listing invented). HELD: RAV4 inverter pump (all numbers secondary), Prime rear pads 04466-F4020 (FMPC text-layer garble — needs a VIN check), water pump 2023-24 extension, wiper assembly numbers, H5 TrueStart service number, Prime water pump) built 2026-12-07.
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0R030',
+        rows: [
+          { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your RAV4 take?',
+          helpText: 'Toyota\'s EPC lists TWO filters for this housing: the standard pollen filter and the deodorant filter. Both fit the same housing — the deodorant version is the upgrade. The old filter\'s label shows which one your car came with.',
+          options: [
+            { label: 'Standard pollen filter', useEntry: true },
+            { label: 'Deodorant filter (upgrade)', oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+              rows: [
+                { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+                  url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+                { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Deodorant filter <b>87139-58010</b> — the EPC\'s second listed filter for this housing (spec: DEODORANT FILTER).' }
+          ]
+        },
+        companion: 'Behind the glove box. Toyota\'s EPC (RAV4 cooler-unit diagram, AXAH54 named) lists <b>87139-0R030</b> (pollen) and <b>87139-58010</b> (deodorant) for this housing — the diagram read covers December 2018–September 2020 production; Toyota dealer references carry the same pair through 2024, disclosed here rather than hidden. FRAM <b>CF12157</b> is the aftermarket fit for this housing. <b>Trap:</b> 87139-0E040 sits in the same aftermarket interchange lists but is a Camry-family filter — it is NOT on the RAV4 EPC diagram.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b>, in TWO loops that both take it. Capacities SPLIT by year in the RAV4 Hybrid owner\'s manuals — <b>2019–2021: engine 7.1 qt, inverter (power control unit) 2.1 qt; 2022–2024: engine 6.4 qt, inverter 1.7 qt</b> — do not use one figure for the whole run. The loops are filled and bled separately. The Zerex is a concentrate — mix 50/50 with distilled water; the Toyota bottle is premix. <b>Trap:</b> 00272-1LLAC-01 is the old RED Long Life concentrate — not SLLC.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
+        title: 'Transmission Fluid (ATF WS) — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid eCVT)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'AISIN', part: 'ATF-0WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The hybrid transaxle takes <b>Toyota Genuine ATF WS only</b> — quart bottle <b>00289-ATFWS</b> (Toyota\'s own bulletin parts lists carry this number for ATF WS; there is no Toyota gallon SKU — multi-packs are bundles of quarts). Reference capacity <b>4.1 qt (3.9 L)</b> per the RAV4 Hybrid owner\'s manual, which warns any other fluid can cause noise, vibration or damage. <b>AISIN ATF-0WS</b> is AISIN\'s own WS-spec fluid. This power-split eCVT is NOT a belt-CVT — never use CVT fluid, and note the newer Toyotas\' e-Transaxle Fluid TE does NOT apply to this generation. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
+        title: 'Rear Electric Motor Fluid (ATF WS, AWD) — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The rear differential is a sealed <b>rear electric motor</b> unit with its OWN fill: <b>1.8 qt (1.7 L)</b> of the same <b>Toyota Genuine ATF WS</b>, per the RAV4 Hybrid owner\'s manual. A front-transaxle-only service is incomplete on these AWD cars. It is not hypoid gear oil. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
+        title: 'Brake Fluid — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified in the RAV4 Hybrid owner\'s manual: <b>FMVSS No.116 DOT 3 or SAE J1703 / DOT 4 or SAE J1704</b> — DOT 3 OR DOT 4; summaries that say DOT 3 only drop the manual\'s DOT 4 allowance. Toyota\'s own bottle is DOT 3, <b>00475-1BF03</b>. Use only newly opened fluid, and never DOT 5 silicone.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
+        title: '12V Auxiliary Battery — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        oemBrand: 'BCI Group', oemPart: 'H4 (140R / LN1)',
+        rows: [
+          { brand: 'Toyota TrueStart', part: '00544-H4470-TS (H4)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota TrueStart', part: '00544-H4470-TS (H4)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which case size is your old battery?',
+          helpText: 'The RAV4 Hybrid manual lists BOTH case sizes for this car — the size is on the old battery\'s top label, and the manual\'s rule is: same case size as the battery fitted. If the sizes differ, the battery cannot be properly secured. The battery lives in the right-hand side of the luggage compartment, NOT under the hood.',
+          options: [
+            { label: 'LN1 / H4 case (45 Ah or more, 285 CCA or more)', useEntry: true },
+            { label: 'LN2 / H5 case (55 Ah or more, 345 CCA or more)', oemBrand: 'BCI Group', oemPart: 'H5 (47 / LN2)',
+              rows: [
+                { brand: 'Weize', part: 'Platinum AGM — Group 47 (H5)', price: 'See today\'s price', where: 'Amazon',
+                  url: 'https://www.amazon.com/dp/B0BXSPTMX2?tag=redemptionm06-20' },
+                { brand: 'Toyota (OEM)', part: '00544-H5061-540 (TrueStart H5)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Interstate', part: 'MTX-47/H5', price: 'See today\'s price', where: 'eBay',
+                  url: 'https://www.ebay.com/itm/186489583692?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+              ],
+              note: 'The bigger LN2/H5 case — Toyota\'s TrueStart H5 service number for the RAV4 is held (not pinned to a primary source), so the H5 rows reuse this catalog\'s verified H5 group listings. RAV4 Prime cars take THIS size only.' }
+          ]
+        },
+        companion: 'This is the 12-volt <b>auxiliary</b> battery — a vented calcium battery (no primary Toyota source calls it AGM) in the <b>right-hand side of the luggage compartment</b>; reattach the exhaust hose and plug after the swap, or hydrogen can leak into the cabin. Toyota TCMC Bulletin 2024-001 verifies the TrueStart <b>00544-H4470-TS</b> (H4, 470 CCA) for the 2019+ RAV4 HV by name. The factory 28800- number is held. <b>Trap:</b> the gas RAV4\'s under-hood H6 battery does NOT serve as the hybrid aux spec.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-33480',
+        rows: [
+          { brand: 'Akebono', part: 'ACT2076 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-33480', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Where was your RAV4 built?',
+          helpText: 'The ONLY front-pad split on this car is build origin — hybrid and gas take the SAME pads (Toyota FMPC chart rows are identical). Check the first character of the VIN: J = Japan-built; 2 or 4 = North America-built. The rotor and hardware kits split WITH the pad — do not mix origins.',
+          options: [
+            { label: 'Japan-built (VIN starts with J)', useEntry: true },
+            { label: 'North America-built (VIN starts with 2 or 4)', oemBrand: 'Toyota (OEM)', oemPart: '04465-0E060',
+              rows: [
+                { brand: 'Akebono', part: 'ACT2076 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04465-0E060', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'North America-built cars take <b>04465-0E060</b>, with rotor 43512-06200 and fit kit 04945-0E071. The pad SHAPE (FMSI D2076, Akebono ACT2076) is shared — the Toyota compound and hardware are what split by origin, so order your origin\'s Toyota number.' }
+          ]
+        },
+        companion: 'Japan-built pad kit <b>04465-33480</b> — Toyota\'s FMPC brake chart, with rotor 43512-33150 and shim kit 04945-33300 (fit kit changes to 04945-42100 from June 2022 production; the pad does not). Toyota\'s TCMC premium service kit for this pad is 04465-AZ227. Maker cross: Akebono ProACT <b>ACT2076</b> (FMSI D2076). <b>RAV4 Prime cars take completely different front brakes</b> — see the Prime entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
+        title: 'Rear Brake Pads — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-42080',
+        rows: [
+          { brand: 'Akebono', part: 'ACT1879 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-42080', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Where was your RAV4 built?',
+          helpText: 'Rear pads split by build origin exactly like the fronts (Toyota FMPC chart; hybrid = gas). First VIN character: J = Japan-built; 2 or 4 = North America-built. The rear ROTOR also splits by origin (42431-78010 Japan vs 42431-06180 North America) even though the shim and fit kits are shared.',
+          options: [
+            { label: 'Japan-built (VIN starts with J)', useEntry: true },
+            { label: 'North America-built (VIN starts with 2 or 4)', oemBrand: 'Toyota (OEM)', oemPart: '04466-02380',
+              rows: [
+                { brand: 'Akebono', part: 'ACT1879 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04466-02380', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'North America-built cars take <b>04466-02380</b>, with rear rotor 42431-06180. The pad shape (FMSI D1879, Akebono ACT1879) crosses both Toyota numbers — the compound/spec is what splits, so order your origin\'s number.' }
+          ]
+        },
+        companion: 'Japan-built rear pad kit <b>04466-42080</b> — Toyota\'s FMPC brake chart, with rear rotor 42431-78010; shim kit 04948-33060 and fit kit 04946-02120 are shared across origins. The rear calipers carry the electric parking brake — put the EPB in service mode before retracting the pistons; never force them back. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
+        title: 'Wiper Blades — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '26 in (driver) / 16 in (passenger) / 12 in (rear)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Driver blade — 26 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Passenger blade — 16 in', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Rear blade — 12 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Toyota\'s own Wiper Blades 2025 chart (RAV4 HV row, chassis AXAH named): <b>26 in driver, 16 in passenger, 12 in rear</b> — the rear is 12 in for the whole run (a 10 in rear claim is the previous generation\'s size). Any quality beam or hybrid blade in those sizes with the standard hook fitting matches. Toyota\'s factory blade assembly numbers for this generation are held (not pinned to a primary source), so order by size. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'water-pump', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2022,
+        title: 'Engine Water Pump (Electric) — 2019–2022 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '16032-25010',
+        rows: [
+          { brand: 'AISIN', part: 'WPT-207', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '16032-25010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The A25A engine water pump is <b>ELECTRIC</b> and integrated with the water inlet/thermostat housing — Toyota catalogs it under PNC 16032, NOT the 161A0 pump family. <b>AISIN\'s own product announcement</b> (August 2022) verifies its <b>WPT-207</b> for the RAV4 2019–2022 against OEM references 16032-25010 / 16032-F0010 / 16032-F0011 / 16032-F0012 — one interchangeable family; the exact supersession order is held, so any of the four numbers resolves to the WPT-207. Scoped to 2022 because AISIN\'s announcement caps there; the 2023–24 extension is held, not guessed. <b>Trap:</b> 161A0-29015 / AISIN WPT-190 is the PRIUS-family pump — it does NOT fit this car. The hybrid\'s separate inverter pump is a different part, and its numbers are held (secondary sources only). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'RAV4', motor: 'Plug-In Hybrid', engine: '2.5L Plug-In Hybrid', y0: 2021, y1: 2024,
+        title: 'Coolant / Antifreeze — 2021–2024 Toyota RAV4 Prime (2.5L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b> — the Prime takes MORE than the Hybrid: engine loop <b>8.7 qt (8.2 L)</b> and power control unit loop <b>2.1 qt (2.0 L)</b> for ALL years, per the RAV4 Prime owner\'s manuals. Never share the Hybrid\'s capacity line (7.1→6.4 / 2.1→1.7 qt) with a Prime. The Zerex is a concentrate — mix 50/50 with distilled water; the Toyota bottle is premix.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'RAV4', motor: 'Plug-In Hybrid', engine: '2.5L Plug-In Hybrid', y0: 2021, y1: 2024,
+        title: 'Front Brake Pads — 2021–2024 Toyota RAV4 Prime (2.5L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-48230',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-48230', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-48230', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'When was your RAV4 Prime built?',
+          helpText: 'The Prime\'s front pad changed at <b>December 2021 production</b> — which cuts across the 2021/2022 model-year boundary, so order by BUILD DATE (driver-door jamb sticker), not model year. All Primes are Japan-built; there is no build-origin split on this car. The front rotor changes WITH the pad.',
+          options: [
+            { label: 'Built June 2020 – November 2021', useEntry: true },
+            { label: 'Built December 2021 or later', oemBrand: 'Toyota (OEM)', oemPart: '04465-78020',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '04465-78020', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04465-78020', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later cars take <b>04465-78020</b>, with shim kit 04947-48080, fit kit 04945-48190 and front rotor <b>43512-42070</b> — the rotor changes with the pad, so do not pair the new pad with the early rotor.' }
+          ]
+        },
+        companion: 'The Prime has COMPLETELY different front brakes from the RAV4 Hybrid — a bigger Highlander/Sienna-family set (Toyota FMPC chart, AXAP54 section). Early pad <b>04465-48230</b> runs with shim kit 04947-48080, fit kit 04945-48170 and rotor 43512-48140. Pad shape FMSI D1324. <b>Trap:</b> the Hybrid\'s ACT2076 / 04465-33480 family does NOT fit the Prime. No verified specific listing yet — grey rows.'
+      },
+// Batch 197 (Toyota Crown 2023-25 coolant x2 + brake fluid x1 + battery x1, Crown Signia 2025 battery x1 = 5 entries; research batch197-research-crown.md — 2023/2024 Crown owner manuals, 2025 Crown Signia owner manual, Toyota chemical catalog data for 00272-SLLC2, Toyota NHTSA-filed recall parts tables for 00475-1BF03. LIVE ROW REUSE ONLY: coolant pair, brake-fluid Amazon B00AKYP15A, H6/Group 48 battery rows (Weize B0BXSQDNVZ + Interstate MTX-48/H6 itm/186489583686) — copied exactly for the same numbers/groups. HELD: Crown front pads 04465-30520 (cross-catalog grade only, no EPC page sighted — strict verified-only holds it), Crown rear pads, Crown wipers (no Crown row in Toyota FMPC wiper chart), both cars\' Toyota-box battery numbers, Signia coolant/brake fluid (Signia manual fluid pages not sighted), Signia oil/air/pads/wipers) built 2026-12-07.
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Toyota Crown (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b>, per the Crown owner\'s manual — TWO loops: engine <b>6.3 qt (6.0 L)</b> and power control unit <b>1.9 qt (1.8 L)</b> for the 2.5L Hybrid. The Hybrid MAX capacities are DIFFERENT (9.7 / 5.5 qt — see the MAX entry); do not merge them. The Zerex is a concentrate — mix 50/50 with distilled water; the Toyota bottle is premix. <b>Trap:</b> Zerex Asian RED and the old red Long Life concentrate are not the SLLC spec.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Crown Hybrid MAX', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/307221139831?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b>, per the Crown owner\'s manual — the turbo Hybrid MAX drinks more: engine <b>9.7 qt (9.2 L)</b> and intercooler/power control unit <b>5.5 qt (5.2 L)</b>. The 2.5L Hybrid capacities (6.3 / 1.9 qt) do NOT apply here. The Zerex is a concentrate — mix 50/50 with distilled water; the Toyota bottle is premix.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Crown', y0: 2023, y1: 2025,
+        title: 'Brake Fluid — 2023–2025 Toyota Crown (both engines)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec verified in the Crown owner\'s manuals: <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade meets spec, for both Crown engines. Toyota\'s own bottle is DOT 3, <b>00475-1BF03</b> (documented as Toyota Genuine DOT 3 Brake Fluid in Toyota\'s own NHTSA-filed recall parts tables). Use only newly opened fluid, and never DOT 5 silicone.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Crown', y0: 2023, y1: 2025,
+        title: '12V Battery — 2023–2025 Toyota Crown (both engines)',
+        oemBrand: 'BCI Group', oemPart: 'H6 (48 / LN3)',
+        rows: [
+          { brand: 'Weize', part: 'Platinum AGM — Group 48 (H6)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0BXSQDNVZ?tag=redemptionm06-20' },
+          { brand: 'Interstate', part: 'MTX-48/H6', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/186489583686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Replacement spec from the Crown owner\'s manual itself: a European-regulation battery in the <b>LN3 case (= H6 / Group 48)</b>, 20-hour capacity <b>70 Ah or greater</b>, performance rating <b>600 CCA or greater</b> — same spec for both engines. Toyota\'s boxed battery number for this car is held (no primary source found), so order by the LN3 spec and check the replacement\'s label against those floors. <b>Trap:</b> battery-guide sites claiming Group 35 or 24F for the 2023+ Crown contradict the manual — do not use them. This is the 12V battery, not the NiMH traction battery. The group rows reuse verified listings already carried in this catalog for this exact H6 group.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: '12V Battery — 2025 Toyota Crown Signia (2.5L Hybrid)',
+        oemBrand: 'BCI Group', oemPart: 'H6 (48 / LN3)',
+        rows: [
+          { brand: 'Weize', part: 'Platinum AGM — Group 48 (H6)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0BXSQDNVZ?tag=redemptionm06-20' },
+          { brand: 'Interstate', part: 'MTX-48/H6', price: 'See today\'s price', where: 'eBay',
+            url: 'https://www.ebay.com/itm/186489583686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+        ],
+        companion: 'Replacement spec from the Crown Signia\'s OWN owner\'s manual: a European-regulation battery in the <b>LN3 case (= H6 / Group 48)</b>, 20-hour capacity <b>70 Ah or greater</b>, performance rating <b>600 CCA or greater</b> — the same spec wording as the Crown sedan, verified here from the Signia manual itself, not carried over. Toyota\'s boxed battery number is held (no primary source found), so order by the LN3 spec. This is the 12V battery, not the hybrid traction battery. The group rows reuse verified listings already carried in this catalog for this exact H6 group.'
+      }
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
