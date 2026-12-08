@@ -429,7 +429,12 @@
       'Chrysler': ['Pacifica'],
       'Volvo': ['XC60', 'XC90', 'XC40', 'S60', 'V60', 'S90', 'V90'],
       'Mitsubishi': ['Outlander', 'Outlander PHEV', 'Eclipse Cross'],
-      'Genesis': ['G70', 'G80', 'G90', 'GV60', 'GV70', 'GV80']
+      'Genesis': ['G70', 'G80', 'G90', 'GV60', 'GV70', 'GV80'],
+      'Porsche': ['Macan'],
+      'Tesla': ['Model 3', 'Model Y'],
+      'Land Rover': ['Discovery Sport', 'Range Rover Evoque'],
+      'Alfa Romeo': ['Giulia', 'Stelvio'],
+      'MINI': ['Cooper Hardtop', 'Countryman']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -32873,6 +32878,1333 @@
           { brand: 'Lexus spec', part: 'LN4 (80 Ah+, 689 CCA+)', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Size/spec entry from the owner\'s manual battery specification: <b>LN4 case</b>, at least <b>80 Ah</b> (20-hour rate) and <b>689 CCA</b>. After a battery swap, the power back door (and the moonroof and running boards if fitted) must be re-initialized. <b>Held:</b> no Lexus 28800- battery number was verified, so none is published — match LN4 + the ratings. <b>Trap:</b> the Land Cruiser hybrid on the same platform takes the smaller LN3 case — do not cross the two. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-brake-rotors', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Front Brake Rotors — 2017–2024 Volvo V90 / V90 Cross Country',
+        oemBrand: 'Volvo (OEM)', oemPart: '31423724 (322 mm) / 31400568 (345 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: '09.D251.11 (322 mm discs)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.D251.11 (322 mm discs)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31423724', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your V90 have? (disc size)',
+          helpText: 'Volvo built this car with TWO different front brakes that do NOT interchange — different calipers, pad shapes and discs, fitted by equipment, not by engine. Measure the front disc diameter across the face: about 322 mm or about 345 mm (the common US fitment). The brake size is also on the build data a Volvo parts counter can read from your VIN. This is the same split as the front brake pads entry — the disc and pads must match.',
+          options: [
+            { label: '322 mm discs', useEntry: true },
+            { label: '345 mm discs (most US cars)', oemBrand: 'Volvo (OEM)', oemPart: '31400568',
+              rows: [
+                { brand: 'Brembo', part: '09.C936.11', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: '09.C936.11', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31400568', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 345 mm car: the <b>345 × 30 mm</b> vented front disc (minimum thickness <b>27.5 mm</b>), OE <b>31400568</b> — Brembo catalog data ties that OE number to its <b>09.C936.11</b> and fits it to the V90 II by name. <b>Warning:</b> the XC60\'s 345 mm disc (31400569 / Brembo 09.C937.11) is a DIFFERENT disc — same diameter, not the same part; do not order by diameter alone.' }
+          ]
+        },
+        companion: 'The 322 mm car: the <b>322 × 28 mm</b> vented front disc (minimum thickness <b>25.5 mm</b>), OE <b>31423724</b> — Brembo catalog data ties that OE number to its <b>09.D251.11</b> and fits it to the <b>V90 II</b> by name. <b>Not this entry:</b> the Polestar Engineered car wears a larger front brake — its disc is held until a primary number verifies. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Rear Brake Rotors — 2017–2024 Volvo V90 / V90 Cross Country',
+        oemBrand: 'Volvo (OEM)', oemPart: '31423721 (302 mm) / 31400778 (320 mm) — pick your disc size below',
+        rows: [
+          { brand: 'Brembo', part: '08.D249.11 (302 mm solid)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '08.D249.11 (302 mm solid)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31423721', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which rear discs does your V90 have? (disc size)',
+          helpText: 'The V90 rear brake comes in two sizes that do NOT interchange: a 302 mm SOLID disc and a 320 mm VENTED disc. Measure the rear disc diameter across the face — about 302 mm or about 320 mm settles it; vented-vs-solid is visible through the wheel. The rear PADS come in two families either way (see the rear pads entry); the discs are not interchangeable.',
+          options: [
+            { label: '302 mm solid disc', useEntry: true },
+            { label: '320 mm vented disc', oemBrand: 'Volvo (OEM)', oemPart: '31400778',
+              rows: [
+                { brand: 'Brembo', part: '09.C938.11', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: '09.C938.11', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31400778', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 320 × 20 mm VENTED rear disc (minimum thickness 17.5 mm), OE <b>31400778</b> — Brembo catalog data ties that OE number to its <b>09.C938.11</b> and fits it to the V90 II Estate by name. <b>Warning:</b> the XC60\'s 320 mm rear disc is 31400779 / Brembo 09.C939.11 — a DIFFERENT disc; do not copy the XC60 number across.' }
+          ]
+        },
+        companion: 'The <b>302 × 12 mm SOLID</b> rear disc, OE <b>31423721</b> — Brembo catalog data heads its <b>08.D249.11</b> with exactly that OE number and fits it to the <b>V90 II Estate</b> by name. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Front Wiper Blades — 2017–2024 Volvo V90 / V90 Cross Country (24″ driver / 20″ passenger)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31349377 (front set; current number 32341610)',
+        rows: [
+          { brand: 'Volvo (OEM)', part: '31349377 (Front set, 24in + 20in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31349377 (Front set, 24in + 20in)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pair only: <b>24 in driver side, 20 in passenger side</b>, 19 mm push-button arms. TRICO\'s own Exact Fit catalog data for the V90 gives exactly those two sizes against Volvo OE numbers <b>31349377 and 32341610</b> (the same set family carried on the XC90 entry). <b>Washer-jet warning:</b> many of these cars spray washer fluid from nozzles ON the wiper arms — check for spray-nozzle interference and buy blades made for this washer-arm design, not a universal blade that blocks the jets. <b>Held:</b> the rear blade is not in this entry — published sizes conflict (14 vs 15 in) with no primary source to settle it. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Transmission Fluid — 2017–2024 Volvo S90 (automatic)',
+        oemBrand: 'Volvo (OEM spec)', oemPart: 'AW1',
+        rows: [
+          { brand: 'Volvo (OEM spec)', part: 'AW1 automatic transmission fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM spec)', part: 'AW1 automatic transmission fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the S90 owner\'s manual\'s specification pages prescribe exactly one fluid for the automatic transmission: <b>AW1</b> (verified in the 2018 S90 manual). Do not substitute a generic multi-vehicle ATF on the strength of a bottle label alone — if an aftermarket fluid does not name the AW1 specification, it is not verified for this gearbox. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Porsche', model: 'Macan', engine: '2.0L Turbo', y0: 2015, y1: 2024,
+        title: 'Oil Filter — 2015–2024 Porsche Macan (2.0L Turbo, Base / T)',
+        oemBrand: 'Porsche (OEM)', oemPart: '95811556201',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6013 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1217D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '95811556201', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge for the 2.0L EA888 car only — Porsche <b>95811556201</b> (VW-group form 06L115562B), cross-verified by MAHLE\'s own table for OX 1217D naming the Macan, and MANN HU 6013 z. <b>Trap:</b> the V6 Macans take two DIFFERENT cartridges (see the V6 entries) — three cartridges exist under this one model name. A new housing O-ring comes with the MANN/MAHLE kits — always fit it. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Porsche', model: 'Macan', engine: '3.0L / 3.6L V6 (2015-2018)', y0: 2015, y1: 2018,
+        title: 'Oil Filter — 2015–2018 Porsche Macan S / GTS / Turbo (3.0L / 3.6L Porsche V6)',
+        oemBrand: 'Porsche (OEM)', oemPart: '94810722200',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 9001 x', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 9001 x', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 254 D4', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '94810722200', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge for the first-generation Porsche V6 cars — <b>94810722200</b>. <b>Conflict disclosed:</b> MANN\'s HU 9001 x cross table ALSO lists 0PB115466, the later EA839 cartridge (next entry) — retailer "consolidated cartridge" listings blur the two. Order by VIN or by the number printed on the old cartridge. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Porsche', model: 'Macan', engine: '3.0L / 2.9L V6 (2019-2024)', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Porsche Macan S / GTS / Turbo (3.0L / 2.9L EA839 V6)',
+        oemBrand: 'Porsche (OEM)', oemPart: '0PB115466',
+        rows: [
+          { brand: 'MAHLE', part: 'Oil filter kit for 0PB115466', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'Oil filter kit for 0PB115466', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '0PB115466', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge for the EA839 V6 cars — <b>0PB115466</b> (the housing O-ring 0PB115499A is sold separately in Porsche channels). <b>Trap:</b> do NOT substitute the 2015–2018 cartridge 94810722200 — different seal geometry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: 'Engine Air Filter — 2015–2024 Porsche Macan (all engines — two designs)',
+        oemBrand: 'Porsche (OEM)', oemPart: '95B129620 (standard) / 95B129620A (heavy-duty) — both designs below',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 26 026', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 26 026', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hengst', part: 'E1315L', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '95B129620', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Porsche\'s PET lists TWO elements for this housing: standard <b>95B129620</b> (later suffix B) and heavy-duty <b>95B129620A</b> for dusty conditions — check the number on the old element; either fits the same box. Crosses verified for 95B129620: MANN C 26 026, Hengst E1315L, K&N E-0660. <b>Quantity trap:</b> the 2.0L uses ONE element; the 2015–2018 V6 cars have TWO airboxes (left + right) — order two. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: 'Cabin Air Filter — 2015–2024 Porsche Macan',
+        oemBrand: 'Porsche (OEM)', oemPart: 'PAB81943920 (carbon; VW-group form 8K0819439B)',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 2450 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 2450 (carbon)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LAK 386', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: 'PAB81943920', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The factory-fit type for US Macans is the ACTIVATED-CARBON element — MANN <b>CUK 2450</b> (the plain pollen element is CU 2450; the carbon element is grey/dark media, the pollen one is white — check the old element). MANN\'s catalog fits CUK 2450 to the Macan by name against OE 8K0819439B. The filter lives below the glove compartment. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Porsche', model: 'Macan', engine: '2.0L Turbo', y0: 2015, y1: 2021,
+        title: 'Spark Plugs — 2015–2021 Porsche Macan (2.0L Turbo, Base)',
+        oemBrand: 'Porsche (OEM)', oemPart: '95890560100',
+        rows: [
+          { brand: 'NGK', part: '95125', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '95125', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NGK', part: '94833 (PLFER7A8EG)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '95890560100', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. Porsche <b>95890560100</b> (VW form 06K905601B/D); NGK\'s interchange ties its <b>95125</b> to that number for the Macan 2.0L, and NGK catalog data scopes <b>94833</b> to the Macan through 2021. <b>Held:</b> the 2022–2024 Gen-4 2.0L plug was not separately verified — 2022+ cars confirm by VIN. <b>Rejected:</b> an aggregator\'s "all engines" plug 95817022190 is corroborated by NO maker source — do not order it. Plugs are pre-gapped; gap figures conflict between catalog entries, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Porsche', model: 'Macan', engine: '3.0L / 3.6L V6 (2015-2018)', y0: 2015, y1: 2018,
+        title: 'Spark Plugs — 2015–2018 Porsche Macan S / GTS / Turbo (3.0L / 3.6L Porsche V6)',
+        oemBrand: 'Porsche (OEM)', oemPart: '99917023590',
+        rows: [
+          { brand: 'Bosch', part: 'FR5NPP332S', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'FR5NPP332S', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '99917023590', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6. Porsche <b>99917023590</b> (supersedes 99917023390) — the plug is made by Bosch as <b>FR5NPP332S</b>, per Bosch catalog data for the 2015–2018 Macan. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Porsche', model: 'Macan', engine: '3.0L / 2.9L V6 (2019-2024)', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 Porsche Macan S / GTS / Turbo (3.0L / 2.9L EA839 V6)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9A790560150',
+        rows: [
+          { brand: 'NGK', part: '93560 (SILKGR9A7ES)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '93560 (SILKGR9A7ES)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9A790560150', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6. Porsche <b>9A790560150</b> — NGK <b>93560 / SILKGR9A7ES</b> cross-references that Porsche number for the Macan in NGK data. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: 'Coolant / Antifreeze — 2015–2024 Porsche Macan (G13 spec, bottle number held)',
+        oemBrand: 'Porsche spec', oemPart: 'G13 (VW TL 774 J), pink — genuine bottle number held',
+        rows: [
+          { brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Macan\'s cooling system takes <b>G13 (VW TL 774 J)</b> pink/violet coolant, concentrate mixed 50/50 with distilled water (G12++ is the earlier approved fill and is miscible). <b>Never</b> mix with conventional green coolant — silicate gel risk. <b>Held:</b> the genuine Porsche bottle number was not confirmed against a Porsche/PET source this pass, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: 'Brake Fluid — 2015–2024 Porsche Macan (DOT 4)',
+        oemBrand: 'Porsche (OEM)', oemPart: '00004321082',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '00004321082', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '00004321082', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Porsche <b>00004321082</b> DOT 4 — Porsche\'s PET data lists this bottle for the Macan 95B by name. Change every <b>2 years</b> regardless of mileage per the Macan service schedule; DOT 4 LV (low-viscosity) is the correct modern fill for the ABS/PSM system. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: 'PDK Transmission Fluid — 2015–2024 Porsche Macan (clutch chamber — read the warning)',
+        oemBrand: 'Porsche (OEM)', oemPart: '00004330513 (later number 00004330634 — both disclosed)',
+        rows: [
+          { brand: 'Pentosin', part: 'FFL-3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Pentosin', part: 'FFL-3', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '00004330513', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>DUAL-CHAMBER WARNING:</b> the Macan\'s PDK (DL501/0B5 family) has TWO separate fluids that must never be mixed — the CLUTCH/hydraulic chamber takes this PDK fluid (Porsche <b>00004330513</b>, Pentosin FFL-3 chemistry; the later bottle <b>00004330634</b> appears in 2021–2024 service guidance — order by VIN), while the GEAR/differential chamber takes a separate synthetic 75W-90 gear oil, and the transfer case takes its own fluid (00004330563). Putting gear oil in the clutch chamber, or vice versa, destroys the transmission. Service fill ~6.5–7 L, level set at 30–40 °C with a scan tool; PDK fluid + filters every 40,000 miles. Never use a generic ATF/DSG fluid that does not name FFL-3 / VW G 052 529 A2. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: '12V Battery — 2015–2024 Porsche Macan (AGM only — two case sizes, read the label)',
+        oemBrand: 'Porsche spec', oemPart: 'AGM — H8/L5 (~92-95 Ah) or H7 (facelift reports) — genuine number held',
+        rows: [
+          { brand: 'Porsche spec', part: 'AGM battery (match the old label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'AGM battery (match the old label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Macan uses an <b>AGM battery only</b>, and per the Porsche service manual the replacement\'s serial number, part number, size and manufacturer MUST be registered with the PIWIS tester after fitting — registration is required, not optional. <b>Both sizes disclosed:</b> H8/L5 case (353 × 175 × 190 mm, ~92–95 Ah, 850 A — the Varta 595901085 family) is the catalogued fitment, while H7 is reported for 2020–2024 facelift cars — the sources conflict, so read the group size and Ah off the old battery\'s top label before ordering. <b>Held:</b> no genuine Porsche battery number was verified this pass (the circulating VW-form 000915105DL is NOT published as a Porsche number). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: 'Front Brake Pads — 2015–2024 Porsche Macan (steel brakes — three designs by brake option)',
+        oemBrand: 'Porsche (OEM)', oemPart: '95B698151H (Base 345 mm) — pick your brake below',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '95B698151H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '95B698151H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your Macan have? (caliper colour / disc size)',
+          helpText: 'Macan front brakes vary by brake OPTION (PR code), not by model name alone. Tell them apart by caliper colour and disc diameter: Base cars wear BLACK calipers over 345 mm discs; S cars wear SILVER calipers over 350 mm discs; GTS/Turbo cars wear RED calipers over 360 mm discs. The PR sticker in the service book / build sheet settles it. PCCB (YELLOW calipers) and PSCB (WHITE calipers) cars take different parts that are NOT listed here.',
+          options: [
+            { label: 'Base — black calipers, 345 mm', useEntry: true },
+            { label: 'S — silver calipers, 350 mm', oemBrand: 'Porsche (OEM)', oemPart: '95B698151AS',
+              rows: [
+                { brand: 'Porsche (OEM)', part: '95B698151AS', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Porsche (OEM)', part: '95B698151AS', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The S car: pad set <b>95B698151AS</b> (current form; earlier 95B698151S, which replaced the early 95B698151E in a 2017 pad revision), wear sensor 95B907253.' },
+            { label: 'GTS / Turbo — red calipers, 360 mm', oemBrand: 'Porsche (OEM)', oemPart: '95B698151BB',
+              rows: [
+                { brand: 'Porsche (OEM)', part: '95B698151BB', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Porsche (OEM)', part: '95B698151BB', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The GTS/Turbo car: pad set <b>95B698151BB</b> (supersedes 95B698151C), wear sensor 95B907253 (Turbo Performance Package: 95B907253D).' }
+          ]
+        },
+        companion: 'The Base car: pad set <b>95B698151H</b>, wear sensor 95B907253A (later E). These OEM numbers rest on a PET-compiled guide cross-checked against Macan S invoice data — confirm by VIN/PR code at the parts counter before ordering. <b>Held:</b> specific Textar/Brembo/Pagid aftermarket pad numbers per PR code — no maker catalog page tying one to a Macan PR code was captured this pass, so the rows stay OEM-only. PCCB and PSCB cars are excluded. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: 'Rear Brake Pads — 2015–2024 Porsche Macan (330 mm steel rear brakes)',
+        oemBrand: 'Porsche (OEM)', oemPart: 'PAB698451 (2019+ form 95B698451H)',
+        rows: [
+          { brand: 'Brembo', part: 'P 85 150', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 85 150', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: 'PAB698451', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear set <b>PAB698451</b> (earlier form 9A769845100; the 2019+ cars\' service form is 95B698451H) — Brembo\'s cross data ties its <b>P 85 150</b> to PAB698451 / 9A769845100. Wear sensor: 95B907637F (later G) on 2019+ cars; earlier cars use the PAB615121 sensor family — order by VIN. <b>Trap:</b> the Turbo\'s 356 mm rear brakes take a different set — not this one. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: 'Front Brake Rotors — 2015–2024 Porsche Macan (steel brakes — side-specific, pick your brake)',
+        oemBrand: 'Porsche (OEM)', oemPart: '95B615301T / 95B615302R (S 2015-2018, 350 mm) — pick your brake below',
+        rows: [
+          { brand: 'Bosch', part: '0 986 479 D26 (350 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '0 986 479 D26 (350 mm)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '95B615301T (left) / 95B615302R (right)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your Macan have? (disc size)',
+          helpText: 'Front discs are SIDE-SPECIFIC on the S/GTS/Turbo (left and right differ) and split by brake option: S 2015–2018 = 350 mm, S 2019+ = 350 mm with the AB-suffix discs, GTS/Turbo = 360 mm. Measure the disc and check the caliper colour (silver = S, red = GTS/Turbo). The Base car\'s 345 mm disc number is held (see the note) — do not order an S disc for a Base car.',
+          options: [
+            { label: 'S 2015–2018 — 350 mm', useEntry: true },
+            { label: 'S 2019+ — 350 mm (AB discs)', oemBrand: 'Porsche (OEM)', oemPart: '95B615301AB / 95B615302AB',
+              rows: [
+                { brand: 'Bosch', part: '0 986 479 D26 (350 mm)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Bosch', part: '0 986 479 D26 (350 mm)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Porsche (OEM)', part: '95B615301AB / 95B615302AB', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2019+ S car: left <b>95B615301AB</b> / right <b>95B615302AB</b> — Bosch\'s 0 986 479 D26 cross lists the 95B615301 family incl. the AB suffix for the Macan.' },
+            { label: 'GTS / Turbo — 360 mm', oemBrand: 'Porsche (OEM)', oemPart: '95B615301E / G / J family (left)',
+              rows: [
+                { brand: 'Zimmermann', part: '460.1554.20 (front left, 360 mm)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: '09.D938.11 (360 mm)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Porsche (OEM)', part: '95B615301E / G / J family', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The GTS/Turbo car: 360 × 36 mm discs, OE family <b>95B615301E/G/J</b> (left; the right is the 302 counterpart) — Zimmermann\'s 460.1554.20 and Brembo\'s 09.D938.11 both cross that OE family for the Macan in maker data.' }
+          ]
+        },
+        companion: 'The 2015–2018 S car: left <b>95B615301T</b> / right <b>95B615302R</b>, 350 × 34 mm. <b>Held:</b> the Base car\'s 345 mm front disc — size and PR code verified, the Porsche number was not captured this pass, so no Base disc number is published. PCCB/PSCB discs are different parts, not listed. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: 'Rear Brake Rotors — 2015–2024 Porsche Macan Base / S / GTS (330 mm steel)',
+        oemBrand: 'Porsche (OEM)', oemPart: '95B615601G',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '95B615601G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '95B615601G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear disc <b>95B615601G</b> — 330 × 22 mm, the same part both sides, for the Base/S/GTS steel-brake cars. <b>Trap:</b> the first-generation Turbo\'s rear discs are 356 mm — a different part whose number is held this pass; PCCB/PSCB excluded. Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+        title: 'Wiper Blades — 2015–2024 Porsche Macan (95B; 24″ / 20″ front, 15″ rear)',
+        oemBrand: 'Porsche (OEM)', oemPart: '95B998001 (front set; later form 95B998001A)',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '95B998001 (front set)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '95B998001 (front set)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front set <b>95B998001</b> — driver 24 in / 600 mm, passenger 20 in / 500 mm, slim 19 mm push-button arms; TRICO\'s Exact Fit data cites OE 95B998001 for both blades, and Bosch is the OE blade maker. The rear blade is 15 in / 375 mm — its Porsche number is held this pass, so match the size. <b>Note:</b> the 2024+ ELECTRIC Macan is a different car — not this entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2020,
+        title: 'Engine Oil — 2015–2020 Porsche Macan (Porsche A40, 0W-40 / 5W-40)',
+        oemBrand: 'Porsche spec', oemPart: 'Porsche A40 — SAE 0W-40 or 5W-40',
+        rows: [
+          { brand: 'Porsche spec', part: 'A40 0W-40 / 5W-40', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'A40 0W-40 / 5W-40', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — cars through model year 2020 take <b>Porsche A40</b> oil (0W-40 or 5W-40) per Porsche\'s own approved-oils certificate. <b>Warning:</b> from MY2021 the spec CHANGED to C20/C30 0W- oils (next entry) — do not carry A40 forward, and do not put 0W-20 in a pre-2021 V6. Fill to the electronic level readout, never to a printed capacity alone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Porsche', model: 'Macan', y0: 2021, y1: 2024,
+        title: 'Engine Oil — 2021–2024 Porsche Macan (Porsche C20 / C30 — split by engine)',
+        oemBrand: 'Porsche spec', oemPart: 'C20 0W-20 (2.0L + 3.0L) / C30 0W-30 (2.9L GTS / Turbo)',
+        rows: [
+          { brand: 'Porsche spec', part: 'C20 0W-20 / C30 0W-30 (by engine)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'C20 0W-20 / C30 0W-30 (by engine)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Porsche\'s Manufacturer\'s Certificate for the Macan from MY2021 allocates: 2.0L and 3.0L cars = <b>C20, SAE 0W-20</b>; 2.9L GTS/Turbo = <b>C30, SAE 0W-30</b> — "from MY2021, only 0W-… oils may be used." Check the spec printed in YOUR year\'s manual / door sticker. <b>Warning:</b> pre-2021 cars take A40 (previous entry) — the two eras do not interchange. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'cabin-air-filter', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter (pair) — 2017–2024 Tesla Model 3',
+        oemBrand: 'Tesla (OEM)', oemPart: '1107681-00-A (pair; -00-B / -00-C revisions)',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'FP 25 015 (set of 2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 25 015 (set of 2)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12774', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1107681-00-A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The in-cabin filter is a PAIR — two stacked elements (Tesla <b>1107681-00-A</b>, revisions -00-B/-00-C) in the passenger-footwell HVAC module; ordering one filter is half a job. MANN/FRAM cross data names the Model 3 AND Model Y together against this number (MANN FP 25 015 / CUK 25015/1-2, FRAM CF12774, WIX WP10016). Replace every 2 years per Tesla\'s DIY guide. <b>Warning:</b> orange high-voltage cables sit on the filter cover — Tesla\'s own procedure carries an injury warning. <b>Highland note:</b> a distinct 2024 filter number is hinted in maker data but was NOT verified from a Tesla source — check the number on the old filters. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Tesla', model: 'Model Y', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter (pair) — 2020–2024 Tesla Model Y',
+        oemBrand: 'Tesla (OEM)', oemPart: '1107681-00-A (pair; -00-B / -00-C revisions)',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'FP 25 015 (set of 2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 25 015 (set of 2)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12774', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1107681-00-A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The in-cabin filter is a PAIR — two stacked elements (Tesla <b>1107681-00-A</b>, revisions -00-B/-00-C) in the passenger-footwell HVAC module; ordering one filter is half a job. MANN/FRAM cross data names the Model Y AND Model 3 together against this number (MANN FP 25 015 / CUK 25015/1-2, FRAM CF12774, WIX WP10016). Replace every 2 years per Tesla\'s DIY guide. <b>Warning:</b> orange high-voltage cables sit on the filter cover — Tesla\'s own procedure carries an injury warning. <b>Highland note:</b> a distinct 2024 filter number is hinted in maker data but was NOT verified from a Tesla source — check the number on the old filters. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Tesla', model: 'Model Y', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'HEPA + Carbon Filter Set — 2020–2024 Tesla Model Y (factory HEPA cars only)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1658375-00-A (HEPA) + 1658376-00-A (carbon); Tesla Shop kit 1896189-00-A',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1896189-00-A (HEPA + carbon kit)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1896189-00-A (HEPA + carbon kit)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Febi', part: '182566', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For Model Ys WITH the factory HEPA / Bioweapon Defense Mode housing ONLY (factory-fit from ~2021; retrofit kits exist for earlier cars): the under-frunk set is HEPA <b>1658375-00-A/-B</b> plus carbon pre-filter <b>1658376-00-A</b>; Tesla Shop sells the service kit <b>1896189-00-A</b> (2x HEPA + 2x carbon, 3-year interval). This is a DIFFERENT service from the in-cabin pair — neither replaces the other. <b>Model 3 has NO factory HEPA system</b> — do not order this for a Model 3. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
+        title: 'Wiper Blades — 2017–2024 Tesla Model 3 (26″ / 19″ — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: '26 in driver / 19 in passenger (blade number held)',
+        rows: [
+          { brand: 'Tesla spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: '19 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Tesla\'s own DIY guide: driver blade <b>26 in / 650 mm</b>, passenger <b>19 in / 475 mm</b>, push-button tab fitting; replace at least yearly. <b>Trap:</b> the internet\'s 28/18 pairing is the Model S, not this car. Wiper-arm tab design changed on cars built from ~2024 — check build date for aftermarket adapters. <b>Held:</b> the Tesla blade part number (a Shop SKU appears in a URL but no catalog page tied it to a side/revision, so none is published). No rear wiper. Grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Tesla', model: 'Model Y', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Wiper Blades — 2020–2024 Tesla Model Y (26″ / 20″ — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: '26 in driver / 20 in passenger (blade number held)',
+        rows: [
+          { brand: 'Tesla spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: '20 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — driver blade <b>26 in / 650 mm</b>, passenger <b>20 in / 500 mm</b> per Tesla\'s Model Y service documentation. <b>Trap:</b> the passenger side DIFFERS from the Model 3 (19 in) — a \'Model 3/Y wiper set\' sold as one pairing is wrong for one of the two cars. <b>Held:</b> the Tesla blade part number (not verified from a Tesla catalog page this pass). Grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2021,
+        title: '12V Battery (lead-acid cars) — 2017–2021 Tesla Model 3',
+        oemBrand: 'Tesla (OEM)', oemPart: '1129182-00-B (AtlasBX 85B24LS, 45 Ah)',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1129182-00-B (85B24LS, 45 Ah)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1129182-00-B (85B24LS, 45 Ah)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For LEAD-ACID cars only (built through ~2021): Tesla <b>1129182-00-B</b> — an AtlasBX (Hankook) <b>85B24LS</b>, 12V, 45 Ah flooded battery (Clarios/Varta supplied the same spec as the alternate factory source). Tesla\'s Service Manual names both suppliers and warns: swapping AtlasBX for Clarios (or back) requires software 2023.32+ AND a configuration update. <b>Trap:</b> cars built from ~late 2021 take a completely different LITHIUM low-voltage battery (separate entry) — a 12V lead-acid battery will not work in them. Check Controls > Software > Additional Vehicle Information before ordering. A later lead-acid number (1585792-00-B) appears in supplier listings only — held, not published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Tesla', model: 'Model Y', motor: 'Electric', y0: 2020, y1: 2021,
+        title: '12V Battery (lead-acid cars) — 2020–2021 Tesla Model Y',
+        oemBrand: 'Tesla (OEM)', oemPart: '1129182-00-B (AtlasBX 85B24LS, 45 Ah)',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1129182-00-B (85B24LS, 45 Ah)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1129182-00-B (85B24LS, 45 Ah)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For LEAD-ACID cars only (built through ~2021): Tesla <b>1129182-00-B</b> — an AtlasBX (Hankook) <b>85B24LS</b>, 12V, 45 Ah flooded battery (Clarios/Varta supplied the same spec as the alternate factory source). Tesla\'s Service Manual names both suppliers and warns: swapping AtlasBX for Clarios (or back) requires software 2023.32+ AND a configuration update. <b>Trap:</b> cars built from ~late 2021 take a completely different LITHIUM low-voltage battery (separate entry) — a 12V lead-acid battery will not work in them. Check Controls > Software > Additional Vehicle Information before ordering. A later lead-acid number (1585792-00-B) appears in supplier listings only — held, not published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Low-Voltage Battery (lithium cars) — 2022–2024 Tesla Model 3 (spec — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: 'Lithium-ion 15.5-16V, 6.9 Ah (part number held)',
+        rows: [
+          { brand: 'Tesla spec', part: 'Lithium LV battery (16V)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Lithium LV battery (16V)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — cars built from ~late 2021 use a proprietary LITHIUM-ION low-voltage battery: <b>15.5–16V, 6.9 Ah</b> per Tesla\'s manuals (some 2024 HW4 cars: 14.4V / 12 Ah LFP — an LFP car can take the NMC unit, not the reverse). It is NOT interchangeable with the 12V lead-acid battery, and Tesla publishes no owner DIY procedure for it — Tesla says attempt LV battery recovery (Toolbox) before replacing. <b>Held:</b> the lithium unit\'s Tesla part number — no Tesla source retrieved this pass publishes it, and the lead-acid number 1129182-00-B must NOT be used for it (one secondary source mislabels it — rejected). Grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Tesla', model: 'Model Y', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Low-Voltage Battery (lithium cars) — 2022–2024 Tesla Model Y (spec — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: 'Lithium-ion 15.5-16V, 6.9 Ah (part number held)',
+        rows: [
+          { brand: 'Tesla spec', part: 'Lithium LV battery (16V)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Lithium LV battery (16V)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — cars built from ~late 2021 use a proprietary LITHIUM-ION low-voltage battery: <b>15.5–16V, 6.9 Ah</b> per Tesla\'s manuals (some 2024 HW4 cars: 14.4V / 12 Ah LFP — an LFP car can take the NMC unit, not the reverse). It is NOT interchangeable with the 12V lead-acid battery, and Tesla publishes no owner DIY procedure for it — Tesla says attempt LV battery recovery (Toolbox) before replacing. <b>Held:</b> the lithium unit\'s Tesla part number — no Tesla source retrieved this pass publishes it, and the lead-acid number 1129182-00-B must NOT be used for it (one secondary source mislabels it — rejected). Grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
+        title: 'Brake Fluid — 2017–2024 Tesla Model 3 (DOT 4)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1012041-10-C',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1012041-10-C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1012041-10-C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Tesla <b>1012041-10-C</b> — DOT 4, BASF Hydraulan 404, the APPROVED fluid in Tesla\'s Service Manual Fluids table. <b>The cap lies by omission:</b> the filler cap is marked \'DOT 3\' — Tesla\'s manual says that is only the MINIMUM requirement. Never DOT 5 (silicone). About 750 mL–1 L for a flush (approximate). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Tesla', model: 'Model Y', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Tesla Model Y (DOT 4)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1012041-10-C',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1012041-10-C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1012041-10-C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Tesla <b>1012041-10-C</b> — DOT 4, BASF Hydraulan 404, the APPROVED fluid in Tesla\'s Service Manual Fluids table. <b>The cap lies by omission:</b> the filler cap is marked \'DOT 3\' — Tesla\'s manual says that is only the MINIMUM requirement. Never DOT 5 (silicone). About 750 mL–1 L for a flush (approximate). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
+        title: 'Coolant — 2017–2024 Tesla Model 3 (G-48)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1029320-00-A',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1029320-00-A (G-48, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1029320-00-A (G-48, 1 gal)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Valvoline Zerex', part: 'G48 (861583 concentrate)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Battery/drive coolant <b>1029320-00-A</b> — <b>G-48</b> ethylene-glycol HOAT, blue, 50/50 premix (\'do not add water\'; concentration must stay 50–60%). Valvoline\'s Zerex G48 states it meets Tesla\'s spec (its concentrate 861583 must be mixed 50/50 — the premix jug is a different SKU). <b>Warnings:</b> Tesla\'s manual says do NOT remove the filler cap or top up — low coolant means contact Tesla; this is a spec entry, not a top-up invitation. Texas-built Model Ys from Oct 2024 use ORANGE HTF-LS instead — never mix the two. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Tesla', model: 'Model Y', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Coolant — 2020–2024 Tesla Model Y (G-48)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1029320-00-A',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1029320-00-A (G-48, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1029320-00-A (G-48, 1 gal)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Valvoline Zerex', part: 'G48 (861583 concentrate)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Battery/drive coolant <b>1029320-00-A</b> — <b>G-48</b> ethylene-glycol HOAT, blue, 50/50 premix (\'do not add water\'; concentration must stay 50–60%). Valvoline\'s Zerex G48 states it meets Tesla\'s spec (its concentrate 861583 must be mixed 50/50 — the premix jug is a different SKU). <b>Warnings:</b> Tesla\'s manual says do NOT remove the filler cap or top up — low coolant means contact Tesla; this is a spec entry, not a top-up invitation. Texas-built Model Ys from Oct 2024 use ORANGE HTF-LS instead — never mix the two. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
+        title: 'Front Brake Pads — 2017–2024 Tesla Model 3 (verify Base vs Performance)',
+        oemBrand: 'Tesla (OEM)', oemPart: '8008242-00-A / -00-B / -00-C / -00-D family',
+        rows: [
+          { brand: 'Brembo', part: 'P09029', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P09029', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '8008242-00 family', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad kit family <b>8008242-00-A through -00-D</b> — Brembo\'s cross data (P09029) lists that family for the Model 3 front axle. <b>Conflict disclosed:</b> an EPC-compiled table labels -00-C as the Performance \'Sport\' kit, while Brembo treats the family as the standard front set — so VERIFY Base vs Performance by VIN / rotor diameter before ordering (Base front rotor 320 mm, Performance 355 mm). Pad thickness: new 10 mm, service limit ~2.8 mm (non-Performance). <b>Model Y brakes are DIFFERENT parts</b> — nothing here fits a Model Y. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
+        title: 'Front Brake Rotors — 2017–2024 Tesla Model 3 (Base, 320 mm)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1044611-00-D',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1044611-00-D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1044611-00-D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Centric', part: '121.52004', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Base front rotor <b>1044611-00-D</b> — 320 × 25 mm cast iron (service limit 23 mm), for every RWD and Long Range car WITHOUT the Performance Upgrade Package. <b>Trap:</b> the Performance rotor is 1044616-00-D (355 mm, two-piece) — a different part; and Model Y front rotors are 355 mm — do not cross the models. Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
+        title: 'Rear Brake Rotors — 2017–2024 Tesla Model 3 (Base, 335 mm)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1044631-00-D',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1044631-00-D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1044631-00-D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Base rear rotor <b>1044631-00-D</b> — 335 × 20 mm cast iron (service limit 18 mm). <b>Trap:</b> the Performance rear rotor 1044636-00-D is ALSO 335 mm but a two-piece bimaterial part — diameter alone does not identify the rotor. Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
+        title: 'Key Fob Battery — 2017–2024 Tesla Model 3 (CR2032)',
+        oemBrand: 'Tesla spec', oemPart: 'CR2032 3V',
+        rows: [
+          { brand: 'Tesla spec', part: 'CR2032 3V', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'CR2032 3V', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The accessory key fob takes ONE <b>CR2032 3V</b> cell, \'+\' side up — Tesla Shop\'s Model 3/Y Key Fob page and both Owner\'s Manuals verify it for both models by name. Battery life ~1 year. <b>Traps:</b> Model X fob = CR2354, 2021+ Model S fob = CR2330 — do not import other Teslas\' cells. (Most cars use key cards + phone key; the fob is an accessory.) No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Tesla', model: 'Model Y', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Key Fob Battery — 2020–2024 Tesla Model Y (CR2032)',
+        oemBrand: 'Tesla spec', oemPart: 'CR2032 3V',
+        rows: [
+          { brand: 'Tesla spec', part: 'CR2032 3V', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'CR2032 3V', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The accessory key fob takes ONE <b>CR2032 3V</b> cell, \'+\' side up — Tesla Shop\'s Model 3/Y Key Fob page and both Owner\'s Manuals verify it for both models by name. Battery life ~1 year. <b>Traps:</b> Model X fob = CR2354, 2021+ Model S fob = CR2330 — do not import other Teslas\' cells. (Most cars use key cards + phone key; the fob is an accessory.) No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L GTDi', y0: 2015, y1: 2017,
+        title: 'Oil Filter — 2015–2017 Land Rover Discovery Sport (2.0L GTDi, spin-on)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR096524',
+        rows: [
+          { brand: 'Land Rover (OEM)', part: 'LR096524', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR096524', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON canister for the Ford-derived 2.0 GTDi (2015–2017) — <b>LR096524</b> (supersedes LR025306), from Land Rover\'s own Trade Parts Catalogue. <b>Trap:</b> the Ingenium cars take a completely different CARTRIDGE (next entry) — Land Rover\'s trade catalogue prints only this number against \'2.0TP\' and does not separate the Ingenium, which is exactly how the wrong filter gets ordered. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
+        title: 'Oil Filter — 2018–2023 Land Rover Discovery Sport (2.0L Ingenium, cartridge)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR073669',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element for the 2.0 Ingenium petrol (2018–2023) — <b>LR073669</b> (Jaguar form JDE37128), verified for the Ingenium Discovery Sport by name in specialist fitment data with MANN HU 6024 z / MAHLE OX 1138D maker crosses. The same cartridge also serves the Ingenium diesel — it is NOT a diesel-only part. <b>Trap:</b> 2015–2017 GTDi cars take the spin-on LR096524, not this cartridge. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L GTDi', y0: 2015, y1: 2017,
+        title: 'Engine Air Filter — 2015–2017 Land Rover Discovery Sport (2.0L GTDi)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR029078',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 29 006', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 29 006', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3246', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR029078', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element for the GTDi car — <b>LR029078</b> from Land Rover\'s Trade Parts Catalogue (which flags it \'check fitment with retailer\'). <b>Trap:</b> the split is by ENGINE, not just year — Ingenium cars (incl. early Ingenium diesels) take LR071942. Check which engine is in the car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
+        title: 'Engine Air Filter — 2018–2023 Land Rover Discovery Sport (2.0L Ingenium)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR071942',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 28 022', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 022', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4392', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR071942', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element for the Ingenium car — <b>LR071942</b> (Jaguar form T2H8107), with MANN C 28 022 / MAHLE LX 4392 maker crosses naming this element. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
+        title: 'Cabin Air Filter — 2015–2023 Land Rover Discovery Sport (VIN split — both designs)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR056138 (up to VIN KH999999) — pick by VIN below',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 2733 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 2733 (carbon)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR056138', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'What does your Discovery Sport VIN end with? (cabin filter split)',
+          helpText: 'The cabin filter splits by VIN, NOT by model year: cars up to VIN KH999999 take one filter, facelift cars from LH000001 take a different one. The VIN is on the driver door jamb sticker and the windshield plate. Do not convert the split to a calendar year — check the VIN.',
+          options: [
+            { label: 'Up to KH999999 (pre-facelift)', useEntry: true },
+            { label: 'LH000001 on (facelift)', oemBrand: 'Land Rover (OEM)', oemPart: 'LR115835 (carbon) / LR115784 (plain)',
+              rows: [
+                { brand: 'MANN-FILTER', part: 'CUK 28016 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'CUK 28016 (carbon)', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MAHLE', part: 'LAK 1137', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR115835', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The facelift car: carbon <b>LR115835</b> / plain LR115784 (272 x 194 x 44 mm) — Purflux maker sheets name the Discovery Sport and the Evoque II (L551) together for these numbers, with MANN CU/CUK 28016 and MAHLE LA/LAK 1137 crosses.' }
+          ]
+        },
+        companion: 'Pre-facelift cars (VIN up to KH999999): <b>LR056138</b>, MANN CU/CUK/FP 2733 family. <b>Trap:</b> LR036369 sold everywhere as a Discovery Sport cabin filter is actually a Discovery 5 / Range Rover Sport filter — do NOT order it for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L GTDi', y0: 2015, y1: 2017,
+        title: 'Spark Plugs — 2015–2017 Land Rover Discovery Sport (2.0L GTDi, 14 mm)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR123892',
+        rows: [
+          { brand: 'NGK', part: 'ILTR6G8G (96621)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'ILTR6G8G (96621)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR123892', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. GTDi plug <b>LR123892</b> — NGK\'s application list ties the 14 mm <b>ILTR6G8G</b> to the Discovery Sport 2.0 EcoBoost 2014–2017 by name. <b>Trap:</b> LR032080, attached to \'Discovery\' all over gap websites, is the 5.0 V8 plug for the big Discovery — NOT this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
+        title: 'Spark Plugs — 2018–2023 Land Rover Discovery Sport (2.0L Ingenium, 12 mm)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR091617',
+        rows: [
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR091617', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. Ingenium plug <b>LR091617</b> — a 12 mm plug (NGK <b>SILZKAR8G7Y</b>, factory gap 0.7 mm per NGK spec data); NGK\'s list names the Discovery Sport 1,997 cc car for it. <b>The plug DIAMETER is the tell:</b> GTDi = 14 mm, Ingenium = 12 mm — the two do not interchange. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
+        title: 'Coolant / Antifreeze — 2015–2023 Land Rover Discovery Sport (STJLR.651.5003)',
+        oemBrand: 'Land Rover spec', oemPart: 'STJLR.651.5003 (50/50 OAT)',
+        rows: [
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — JLR specification <b>STJLR.651.5003</b>, a 50/50 mix of water and long-life OAT antifreeze year-round, from JLR\'s own TOPIx handbook fluids page. Colour is typically orange/pink — do NOT buy by colour. <b>Never</b> top up with conventional antifreeze. The concentrate bottle STC50529 appears in trade consumables listings (not handbook-verified). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+        title: 'Coolant / Antifreeze — 2019–2023 Land Rover Range Rover Evoque (STJLR.651.5003)',
+        oemBrand: 'Land Rover spec', oemPart: 'STJLR.651.5003 (50/50 OAT)',
+        rows: [
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — JLR specification <b>STJLR.651.5003</b>, a 50/50 mix of water and long-life OAT antifreeze year-round, from JLR\'s own TOPIx handbook fluids page. Colour is typically orange/pink — do NOT buy by colour. <b>Never</b> top up with conventional antifreeze. The concentrate bottle STC50529 appears in trade consumables listings (not handbook-verified). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
+        title: 'Brake Fluid — 2015–2023 Land Rover Discovery Sport (DOT 4, ISO 4925 Class 6)',
+        oemBrand: 'Land Rover spec', oemPart: 'DOT 4 ISO 4925 Class 6',
+        rows: [
+          { brand: 'Land Rover spec', part: 'DOT 4 Class 6 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'DOT 4 Class 6 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT 4 meeting ISO 4925 Class 6</b> (low-viscosity), Land Rover brake fluid recommended, per the current JLR handbook fluid table. <b>Honest scope:</b> that table is a JLR-wide handbook spec, not an L550/L551-specific page — flagged here as such. Trade listings carry the bottle as LR052652 (500 ml). Replace on a time schedule regardless of mileage. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+        title: 'Brake Fluid — 2019–2023 Land Rover Range Rover Evoque (DOT 4, ISO 4925 Class 6)',
+        oemBrand: 'Land Rover spec', oemPart: 'DOT 4 ISO 4925 Class 6',
+        rows: [
+          { brand: 'Land Rover spec', part: 'DOT 4 Class 6 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'DOT 4 Class 6 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT 4 meeting ISO 4925 Class 6</b> (low-viscosity), Land Rover brake fluid recommended, per the current JLR handbook fluid table. <b>Honest scope:</b> that table is a JLR-wide handbook spec, not an L550/L551-specific page — flagged here as such. Trade listings carry the bottle as LR052652 (500 ml). Replace on a time schedule regardless of mileage. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
+        title: 'Transmission Fluid — 2015–2023 Land Rover Discovery Sport (ZF 9HP, LifeguardFluid 9)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR023288 (ZF LifeguardFluid 9)',
+        rows: [
+          { brand: 'ZF', part: 'LifeguardFluid 9', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: 'LifeguardFluid 9', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR023288', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the ZF 9-speed (9HP48 pre-facelift; facelift US listings name the 9HP50 — same 9HP family) takes <b>ZF LifeguardFluid 9</b> ONLY, per ZF\'s own product position; the Land Rover bottle is <b>LR023288</b> (maker-PDS-grade evidence, flagged as such). ZF recommends a change at 150,000 km despite \'lifetime fill\' language. <b>Trap:</b> TYK500050 quoted on some 9HP pages is Land Rover\'s OLDER ATF 402 bottle — the claims conflict and TYK500050 is held, not published as the 9HP fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+        title: 'Transmission Fluid — 2019–2023 Land Rover Range Rover Evoque (ZF 9HP, LifeguardFluid 9)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR023288 (ZF LifeguardFluid 9)',
+        rows: [
+          { brand: 'ZF', part: 'LifeguardFluid 9', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: 'LifeguardFluid 9', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR023288', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the ZF 9-speed (9HP48 pre-facelift; facelift US listings name the 9HP50 — same 9HP family) takes <b>ZF LifeguardFluid 9</b> ONLY, per ZF\'s own product position; the Land Rover bottle is <b>LR023288</b> (maker-PDS-grade evidence, flagged as such). ZF recommends a change at 150,000 km despite \'lifetime fill\' language. <b>Trap:</b> TYK500050 quoted on some 9HP pages is Land Rover\'s OLDER ATF 402 bottle — the claims conflict and TYK500050 is held, not published as the 9HP fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
+        title: '12V Battery — 2015–2023 Land Rover Discovery Sport (H7/94R AGM spec — OEM number held)',
+        oemBrand: 'Land Rover spec', oemPart: 'H7 / 94R AGM, 80 Ah, 800 A (EN) — LR number held',
+        rows: [
+          { brand: 'Land Rover spec', part: 'H7/94R AGM 80 Ah', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'H7/94R AGM 80 Ah', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Varta\'s OE catalogue data for this car: <b>AGM, 80 Ah, 800 A (EN), 315 x 175 x 190 mm, positive right</b> — US group H7/94R AGM. The handbook confirms the car is fitted with \'either an AGM battery or a low maintenance battery\' — never present a flooded battery as the default. <b>Held:</b> Land Rover\'s trade catalogue lists TWO battery numbers (LR038128 and LR091092) side by side with no capacity split, so which LR number is this AGM is unresolved — none is published; match the spec and the old label. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
+        title: 'Front Brake Pads — 2015–2023 Land Rover Discovery Sport (brake-size split)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR128263 (17 in brakes, 325 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: 'P 44 026', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 44 026', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR128263', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your Discovery Sport have? (brake size)',
+          helpText: 'Front pads split by BRAKE PACKAGE, not trim: the 17-inch brake (325 mm front discs) and the 18-inch brake take different pads. Measure the front disc diameter across the face — about 325 mm settles the common car. When in doubt, the brake size is on the build data a Land Rover parts counter can read from your VIN.',
+          options: [
+            { label: '17 in brakes (325 mm discs)', useEntry: true },
+            { label: '18 in brakes', oemBrand: 'Land Rover (OEM)', oemPart: 'LR091308',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR091308', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR091308', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 18-inch brake car: <b>LR091308</b>, from Land Rover\'s Trade Parts Catalogue (the size mapping comes from the same catalogue\'s Evoque section, which maps these identical numbers by size: 17 in = LR128263, 18 in = LR091308). No maker cross was verified for this pad this pass — OEM rows only.' }
+          ]
+        },
+        companion: 'The 17-inch brake car (325 mm discs): <b>LR128263</b> — Brembo\'s application data fits its <b>P 44 026</b> to the Discovery Sport \'for brake disc diameter 325 mm; Brake Size 17in\' with LR128263 among its primary OE references. <b>Trap:</b> Brembo P 44 023 / P 44 022 belong to the big Range Rover / Discovery 5 systems — not this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
+        title: 'Rear Brake Pads — 2015–2023 Land Rover Discovery Sport (VIN x brake size — US cars are AWD)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR123010 (pre-facelift AWD) — pick by VIN / brake size below',
+        rows: [
+          { brand: 'Land Rover (OEM)', part: 'LR123010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR123010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which rear pads does your Discovery Sport take? (VIN + brake size)',
+          helpText: 'Rear pads split by VIN first (up to KH999999 vs LH000001 on), then by brake size on facelift cars. US cars are AWD. The VIN is on the driver door jamb sticker; brake size is measurable at the rear disc.',
+          options: [
+            { label: 'Up to KH999999, AWD', useEntry: true },
+            { label: 'LH000001 on, 16 in brakes', oemBrand: 'Land Rover (OEM)', oemPart: 'LR123519',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR123519', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR123519', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Facelift car with 16-inch rear brakes: <b>LR123519</b> per Land Rover\'s Trade Parts Catalogue.' },
+            { label: 'LH000001 on, 17 in brakes', oemBrand: 'Land Rover (OEM)', oemPart: 'LR123595',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR123595', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR123595', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Facelift car with 17-inch rear brakes: <b>LR123595</b> per Land Rover\'s Trade Parts Catalogue.' }
+          ]
+        },
+        companion: 'US cars are AWD: pre-facelift (VIN up to KH999999) AWD cars take <b>LR123010</b>, from Land Rover\'s Trade Parts Catalogue. (The FWD row LR110327 is EU-market context, not a US fitment.) No maker cross was confirmed to maker standard this pass — OEM rows only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
+        title: 'Front Brake Rotors — 2015–2023 Land Rover Discovery Sport (brake-size split)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR059122 (17 in brakes, 325 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: '09.C207.11 (325 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.C207.11 (325 mm)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR059122', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your Discovery Sport have? (disc size)',
+          helpText: 'Measure the front disc diameter: about 325 mm = the 17-inch brake; the 18-inch brake takes a different disc. Same split as the front pads entry — discs and pads must match.',
+          options: [
+            { label: '17 in brakes (325 mm)', useEntry: true },
+            { label: '18 in brakes', oemBrand: 'Land Rover (OEM)', oemPart: 'LR083647',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR083647', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR083647', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 18-inch brake car: <b>LR083647</b> per Land Rover\'s Trade Parts Catalogue. No cross verified this pass — OEM rows only.' }
+          ]
+        },
+        companion: 'The 17-inch brake car: <b>LR059122</b>, 325 x 30 mm (minimum thickness 28 mm) — Brembo\'s application data names the Discovery Sport at 325 mm for its 09.C207.11 (listed as a dimension-verified alternative; the Brembo-to-LR059122 cross itself was not printed on the Brembo source). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
+        title: 'Rear Brake Rotors — 2015–2023 Land Rover Discovery Sport (brake size x VIN)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR061388 (16 in, up to KH999999) — pick below',
+        rows: [
+          { brand: 'Land Rover (OEM)', part: 'LR061388', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR061388', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which rear discs does your Discovery Sport have? (brake size + VIN)',
+          helpText: 'Rear discs split by brake size (16 in vs 17 in) AND by VIN (up to KH999999 vs LH000001 on). Check both: the VIN is on the door jamb sticker, the brake size is measurable at the disc.',
+          options: [
+            { label: '16 in, up to KH999999', useEntry: true },
+            { label: '16 in, LH000001 on', oemBrand: 'Land Rover (OEM)', oemPart: 'LR114560',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR114560', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR114560', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '16-inch rear brakes, facelift VIN: <b>LR114560</b>.' },
+            { label: '17 in, up to KH999999', oemBrand: 'Land Rover (OEM)', oemPart: 'LR090699',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR090699', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR090699', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '17-inch rear brakes, pre-facelift VIN: <b>LR090699</b>.' },
+            { label: '17 in, LH000001 on', oemBrand: 'Land Rover (OEM)', oemPart: 'LR114564',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR114564', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR114564', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '17-inch rear brakes, facelift VIN: <b>LR114564</b>.' }
+          ]
+        },
+        companion: 'Four genuine variants exist (brake size x VIN) — all from Land Rover\'s Trade Parts Catalogue; no maker cross was verified this pass, so OEM rows only. Measure the fitted disc before ordering. Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2019,
+        title: 'Wiper Blades — 2015–2019 Land Rover Discovery Sport',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR082685 (front LH) / LR064423 (front RH) / LR064430 (rear)',
+        rows: [
+          { brand: 'Land Rover (OEM)', part: 'LR082685 / LR064423 / LR064430', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR082685 / LR064423 / LR064430', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front left <b>LR082685</b>, front right <b>LR064423</b>, rear <b>LR064430</b> — all from Land Rover\'s Trade Parts Catalogue wiper page for this car. <b>Held:</b> facelift (2020–2023) blade numbers — the catalogue ends at 2019 and carry-over was not verified, so this entry stops at 2019. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
+        title: 'Engine Oil — 2018–2023 Land Rover Discovery Sport (2.0L Ingenium, 0W-20)',
+        oemBrand: 'Land Rover spec', oemPart: 'SAE 0W-20 — STJLR.51.5122 (superseded by STJLR.03.5006)',
+        rows: [
+          { brand: 'Land Rover spec', part: '0W-20 STJLR.03.5006', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: '0W-20 STJLR.03.5006', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Ingenium petrol takes <b>SAE 0W-20 meeting STJLR.51.5122</b>; JLR\'s service note supersedes that approval with <b>STJLR.03.5006</b> — any oil carrying the current STJLR.03.5006 approval is the correct fill. <b>Capacity held:</b> platform sources conflict (7.4 qt vs 5.1 qt), so no capacity is printed — fill to the level check. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L GTDi', y0: 2015, y1: 2017,
+        title: 'Engine Oil — 2015–2017 Land Rover Discovery Sport (2.0L GTDi, 5W-20 — verify in your manual)',
+        oemBrand: 'Land Rover spec', oemPart: 'SAE 5W-20 — STJLR.03.5003 family (see note)',
+        rows: [
+          { brand: 'Land Rover spec', part: '5W-20 (see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: '5W-20 (see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry with an honest flag: oil-spec references assign the GTDi car <b>SAE 5W-20, STJLR.03.5003 family</b>, but that rests on a secondary compilation — the L550 handbook lubricants page was not captured this pass. <b>Check your owner\'s manual before buying</b>; the Ingenium cars take a different oil entirely (0W-20, previous entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+        title: 'Oil Filter — 2019–2023 Land Rover Range Rover Evoque (2.0L Ingenium, cartridge)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR073669',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE <b>LR073669</b> (Jaguar form JDE37128) — maker cross fitment (Blue Print) lists the L551 Evoque 2.0 P200/P300 MHEV rows under this number, with MANN HU 6024 z / MAHLE OX 1138D crosses. Evidence note: the L551 verification is maker-cross fitment, not a JLR catalogue page for L551. <b>Trap:</b> the GTDi spin-on LR096524 was never fitted to the L551 — do not carry it across. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+        title: 'Engine Air Filter — 2019–2023 Land Rover Range Rover Evoque (2.0L Ingenium)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR071942',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 28 022', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 022', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4392', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR071942', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element <b>LR071942</b> (Jaguar form T2H8107) — a maker listing names the \'new Range Rover Evoque 2019 onward 2.0 Turbo\' for this number with MANN C 28 022 / MAHLE LX 4392 crosses. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+        title: 'Cabin Air Filter — 2019–2023 Land Rover Range Rover Evoque (L551)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR115835 (carbon) / LR115784 (plain)',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 28016 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 28016 (carbon)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LAK 1137', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR115835', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Carbon <b>LR115835</b> / plain <b>LR115784</b> (272 x 194 x 44 mm) — Purflux\'s own maker sheets name \'LAND ROVER DISCOVERY SPORT, RANGE ROVER EVOQUE II (L551)\' together for these numbers: a genuinely shared, by-name verified entry. Crosses: MANN CU/CUK 28016, MAHLE LA/LAK 1137. <b>Trap:</b> LR036369 is a Discovery 5 filter — not this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+        title: 'Spark Plugs — 2019–2023 Land Rover Range Rover Evoque (2.0L Ingenium, 12 mm)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR091617',
+        rows: [
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR091617', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. <b>LR091617</b> — the platform\'s Ingenium plug (12 mm, NGK <b>SILZKAR8G7Y</b>); the L551\'s only US engine is the Ingenium 2.0, and the verification is at engine level (NGK application data + the platform\'s trade-catalogue number), noted honestly. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+        title: 'Engine Oil — 2019–2023 Land Rover Range Rover Evoque (2.0L Ingenium, 0W-20)',
+        oemBrand: 'Land Rover spec', oemPart: 'SAE 0W-20 — STJLR.51.5122 (superseded by STJLR.03.5006)',
+        rows: [
+          { brand: 'Land Rover spec', part: '0W-20 STJLR.03.5006', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: '0W-20 STJLR.03.5006', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>SAE 0W-20 meeting STJLR.51.5122</b>, superseded by <b>STJLR.03.5006</b> (JLR handbook line + supersession note; specialist kit data lists the Evoque for the same oil). <b>Capacity held:</b> sources conflict (7.4 qt platform kit vs 5.1 qt L551 guide) — no capacity printed; fill to the level check. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+        title: 'Front Brake Pads — 2019–2023 Land Rover Range Rover Evoque (325 mm / 17 in package only)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR128263 (325 mm package)',
+        rows: [
+          { brand: 'Brembo', part: 'P 44 026', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 44 026', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR128263', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For the 325 mm (17-inch) front brake package ONLY: <b>LR128263</b> — Brembo\'s fitment for P 44 026 names the Range Rover Evoque 2 (L551) and lists LR128263 among its primary OE references. <b>Measure the disc:</b> the L551\'s larger-brake front pads are HELD (no L551-named primary source — the Discovery Sport\'s 18-inch number was NOT imported without one). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Alfa Romeo', model: 'Giulia', engine: '2.0L Turbo', y0: 2017, y1: 2024,
+        title: 'Oil Filter — 2017–2024 Alfa Romeo Giulia (2.0L Turbo, spin-on)',
+        oemBrand: 'Mopar', oemPart: '4892339AA',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'W 7030', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'W 7030', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OC 614', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mopar', part: '4892339AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON filter for the 2.0L — Mopar <b>4892339AA</b>; MANN\'s European applications catalog and MAHLE\'s filter catalog both name the Giulia 2.0 for their crosses (W 7030 / OC 614). <b>Trap:</b> the 2.9 Quadrifoglio takes a CARTRIDGE (separate entry) — and huge generic cross lists (PF48 etc.) are NOT Alfa-specific; only the maker-catalog crosses above are verified for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Alfa Romeo', model: 'Stelvio', engine: '2.0L Turbo', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Alfa Romeo Stelvio (2.0L Turbo, spin-on)',
+        oemBrand: 'Mopar', oemPart: '4892339AA',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'W 7030', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'W 7030', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OC 614', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mopar', part: '4892339AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SPIN-ON filter for the 2.0L — Mopar <b>4892339AA</b>; MANN\'s European applications catalog and MAHLE\'s filter catalog both name the Giulia/Stelvio 2.0 for their crosses (W 7030 / OC 614). <b>Trap:</b> the 2.9 Quadrifoglio takes a CARTRIDGE (separate entry) — and huge generic cross lists (PF48 etc.) are NOT Alfa-specific; only the maker-catalog crosses above are verified for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Alfa Romeo', model: 'Giulia', engine: '2.9L V6 Quadrifoglio', y0: 2017, y1: 2024,
+        title: 'Oil Filter — 2017–2024 Alfa Romeo Giulia Quadrifoglio (2.9L V6, cartridge)',
+        oemBrand: 'Alfa Romeo (OEM)', oemPart: '670050200 / 670050201',
+        rows: [
+          { brand: 'UFI', part: '25.285.00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'UFI', part: '25.285.00', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Alfa Romeo (OEM)', part: '670050200 / 670050201', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element for the 2.9 Quadrifoglio — Alfa <b>670050200 / 670050201</b> (Mopar 68335191AA), from UFI\'s own product news naming \'Giulia (952) - Stelvio (949)\' for its 25.285.00. <b>Trap:</b> a blog-cited \'68310875AA\' for this filter is corroborated by NO primary source — do not use it. Check cartridge vs spin-on by engine before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Alfa Romeo', model: 'Stelvio', engine: '2.9L V6 Quadrifoglio', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Alfa Romeo Stelvio Quadrifoglio (2.9L V6, cartridge)',
+        oemBrand: 'Alfa Romeo (OEM)', oemPart: '670050200 / 670050201',
+        rows: [
+          { brand: 'UFI', part: '25.285.00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'UFI', part: '25.285.00', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Alfa Romeo (OEM)', part: '670050200 / 670050201', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element for the 2.9 Quadrifoglio — Alfa <b>670050200 / 670050201</b> (Mopar 68335191AA), from UFI\'s own product news naming \'Giulia (952) - Stelvio (949)\' for its 25.285.00. <b>Trap:</b> a blog-cited \'68310875AA\' for this filter is corroborated by NO primary source — do not use it. Check cartridge vs spin-on by engine before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Alfa Romeo', model: 'Giulia', engine: '2.0L Turbo', y0: 2017, y1: 2024,
+        title: 'Engine Air Filter — 2017–2024 Alfa Romeo Giulia (2.0L Turbo)',
+        oemBrand: 'Alfa Romeo (OEM)', oemPart: '50534420',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 36 031', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 36 031', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4414', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Alfa Romeo (OEM)', part: '50534420', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Giulia 2.0 element — MANN\'s catalog gives <b>C 36 031</b> for this car; MAHLE LX 4414 cross-lists against OE 50534420. <b>Conflict disclosed:</b> MAHLE\'s US catalog also shows LX 2792 for 2017–2018 Giulia 2.0 — the EU TecDoc number LX 4414 is better supported for the 952; verify by VIN if a supplier substitutes LX 2792. <b>Held:</b> Stelvio and 2.9 air filters — no source naming them by model was captured, so they are NOT shared from this entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Alfa Romeo', model: 'Giulia', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter — 2017–2024 Alfa Romeo Giulia',
+        oemBrand: 'MANN-FILTER', oemPart: 'CUK 32 008 (carbon) / FP 32 008',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 32 008 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 32 008 (carbon)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'MANN\'s catalog gives the Giulia cabin filter as <b>CUK 32 008</b> (activated carbon) / FP 32 008 (FreciousPlus). The Alfa-box number was not verified this pass. <b>Not shared:</b> the Stelvio cabin filter was not verified by a source naming the Stelvio — do not assume this filter fits it. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Alfa Romeo', model: 'Giulia', engine: '2.0L Turbo', y0: 2017, y1: 2024,
+        title: 'Spark Plugs — 2017–2024 Alfa Romeo Giulia (2.0L Turbo)',
+        oemBrand: 'NGK', oemPart: 'ILZKR7G7G (90219)',
+        rows: [
+          { brand: 'NGK', part: 'ILZKR7G7G (90219)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'ILZKR7G7G (90219)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. NGK <b>ILZKR7G7G</b> (stock 90219, Laser Iridium) — NGK\'s own 2024 catalogue application table names the Giulia 2.0 for it. <b>Held:</b> the Mopar plug number (a circulating \'68310344AA\' appears only on SEO-spam pages that conflate the 2.0 and 2.9 into one plug — rejected). Gap/torque figures from blogs are not from a primary source and are not printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Alfa Romeo', model: 'Stelvio', engine: '2.0L Turbo', y0: 2018, y1: 2024,
+        title: 'Spark Plugs — 2018–2024 Alfa Romeo Stelvio (2.0L Turbo)',
+        oemBrand: 'NGK', oemPart: 'ILZKR7G7G (90219)',
+        rows: [
+          { brand: 'NGK', part: 'ILZKR7G7G (90219)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'ILZKR7G7G (90219)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. NGK <b>ILZKR7G7G</b> (stock 90219, Laser Iridium) — NGK\'s own 2024 catalogue application table names the Alfa Romeo 2.0 (2017 on) for it. <b>Held:</b> the Mopar plug number (a circulating \'68310344AA\' appears only on SEO-spam pages that conflate the 2.0 and 2.9 into one plug — rejected). Gap/torque figures from blogs are not from a primary source and are not printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Alfa Romeo', model: 'Giulia', engine: '2.9L V6 Quadrifoglio', y0: 2017, y1: 2024,
+        title: 'Spark Plugs — 2017–2024 Alfa Romeo Giulia Quadrifoglio (2.9L V6)',
+        oemBrand: 'NGK', oemPart: 'LKAR8AP7JDS (96748)',
+        rows: [
+          { brand: 'NGK', part: 'LKAR8AP7JDS (96748)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'LKAR8AP7JDS (96748)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6. NGK <b>LKAR8AP7JDS</b> (stock 96748) — NGK\'s 2024 catalogue new-additions list names \'ALFA ROMEO 2.9 (2016 on)\' for it. Interval 30,000 mi per owner\'s-manual summaries. <b>Rejected:</b> blog-cited SILKAR8C6DS for the Quadrifoglio is NOT in the NGK catalogue evidence — unverified, do not order it. The Mopar plug number is held (see the 2.0 entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Alfa Romeo', model: 'Stelvio', engine: '2.9L V6 Quadrifoglio', y0: 2018, y1: 2024,
+        title: 'Spark Plugs — 2018–2024 Alfa Romeo Stelvio Quadrifoglio (2.9L V6)',
+        oemBrand: 'NGK', oemPart: 'LKAR8AP7JDS (96748)',
+        rows: [
+          { brand: 'NGK', part: 'LKAR8AP7JDS (96748)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'LKAR8AP7JDS (96748)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6. NGK <b>LKAR8AP7JDS</b> (stock 96748) — NGK\'s 2024 catalogue new-additions list names \'ALFA ROMEO 2.9 (2016 on)\' for it. Interval 30,000 mi per owner\'s-manual summaries. <b>Rejected:</b> blog-cited SILKAR8C6DS for the Quadrifoglio is NOT in the NGK catalogue evidence — unverified, do not order it. The Mopar plug number is held (see the 2.0 entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Alfa Romeo', model: 'Giulia', y0: 2017, y1: 2024,
+        title: 'Coolant / Antifreeze — 2017–2024 Alfa Romeo Giulia (MS.90032 OAT)',
+        oemBrand: 'Mopar', oemPart: '68163849AB (50/50) / 68163848AB (concentrate)',
+        rows: [
+          { brand: 'Mopar', part: '68163849AB (50/50 premix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: '68163849AB (50/50 premix)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mopar', part: '68163848AB (concentrate)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'OAT coolant to <b>MS.90032</b> (CUNA NC 956-16 / ASTM D3306) — Mopar <b>68163849AB</b> 50/50 premix or <b>68163848AB</b> concentrate, from the owner\'s-manual fluids tables (identical for both engines) and Mopar\'s own chemical catalog. Capacities: 2.0 engine 8.6 L + intercooler 4.3 L; 2.9 engine 11.2 L + intercooler 5.5 L. The intercooler circuit uses the same spec. Do NOT mix formulations. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Alfa Romeo', model: 'Stelvio', y0: 2018, y1: 2024,
+        title: 'Coolant / Antifreeze — 2018–2024 Alfa Romeo Stelvio (MS.90032 OAT)',
+        oemBrand: 'Mopar', oemPart: '68163849AB (50/50) / 68163848AB (concentrate)',
+        rows: [
+          { brand: 'Mopar', part: '68163849AB (50/50 premix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: '68163849AB (50/50 premix)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mopar', part: '68163848AB (concentrate)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'OAT coolant to <b>MS.90032</b> (CUNA NC 956-16 / ASTM D3306) — Mopar <b>68163849AB</b> 50/50 premix or <b>68163848AB</b> concentrate, from the owner\'s-manual fluids tables (identical for both engines) and Mopar\'s own chemical catalog. Capacities: see the manual for your engine — the spec is shared, capacities differ by engine. The intercooler circuit uses the same spec. Do NOT mix formulations. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Alfa Romeo', model: 'Giulia', y0: 2017, y1: 2024,
+        title: 'Brake Fluid — 2017–2024 Alfa Romeo Giulia (DOT 4, MS.90039)',
+        oemBrand: 'Alfa Romeo spec', oemPart: 'DOT 4 MS.90039',
+        rows: [
+          { brand: 'Alfa Romeo spec', part: 'DOT 4 MS.90039', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Alfa Romeo spec', part: 'DOT 4 MS.90039', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT 4, MS.90039</b>, from the owner\'s-manual chassis-fluids tables (identical for the 2.0 and 2.9). Hydraulic circuit ~0.9 qt. <b>Note:</b> performance shops recommend DOT 4 LV — the manual says DOT 4 MS.90039, and the manual governs here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Alfa Romeo', model: 'Stelvio', y0: 2018, y1: 2024,
+        title: 'Brake Fluid — 2018–2024 Alfa Romeo Stelvio (DOT 4, MS.90039)',
+        oemBrand: 'Alfa Romeo spec', oemPart: 'DOT 4 MS.90039',
+        rows: [
+          { brand: 'Alfa Romeo spec', part: 'DOT 4 MS.90039', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Alfa Romeo spec', part: 'DOT 4 MS.90039', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT 4, MS.90039</b>, from the owner\'s-manual chassis-fluids tables (identical for the 2.0 and 2.9). Hydraulic circuit ~0.9 qt. <b>Note:</b> performance shops recommend DOT 4 LV — the manual says DOT 4 MS.90039, and the manual governs here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Alfa Romeo', model: 'Giulia', y0: 2017, y1: 2024,
+        title: 'Transmission Fluid — 2017–2024 Alfa Romeo Giulia (ZF 8HP)',
+        oemBrand: 'Alfa Romeo spec', oemPart: 'ZF 8HP synthetic ATF (LifeguardFluid 8 family; bottle number held)',
+        rows: [
+          { brand: 'Alfa Romeo spec', part: 'ZF 8HP ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Alfa Romeo spec', part: 'ZF 8HP ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the ZF 8-speed takes the manual\'s specified synthetic ATF for the ZF 8HP family (the Mopar ZF 8 & 9 Speed ATF / ZF LifeguardFluid 8 family). <b>Traps:</b> (a) the manual lumps both engines under \'8HP50\' wording, but the Quadrifoglio hardware is the 8HP75 — same fluid family; (b) the Mopar bottle number was NOT confirmed in a primary source this pass and is held; (c) NEVER ATF+4. Capacities (2.0): 9.9 qt RWD / 9.8 qt AWD per the 2023 manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Alfa Romeo', model: 'Stelvio', y0: 2018, y1: 2024,
+        title: 'Transmission Fluid — 2018–2024 Alfa Romeo Stelvio (ZF 8HP)',
+        oemBrand: 'Alfa Romeo spec', oemPart: 'ZF 8HP synthetic ATF (LifeguardFluid 8 family; bottle number held)',
+        rows: [
+          { brand: 'Alfa Romeo spec', part: 'ZF 8HP ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Alfa Romeo spec', part: 'ZF 8HP ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the ZF 8-speed takes the manual\'s specified synthetic ATF for the ZF 8HP family (the Mopar ZF 8 & 9 Speed ATF / ZF LifeguardFluid 8 family). <b>Traps:</b> (a) the manual lumps both engines under \'8HP50\' wording, but the Quadrifoglio hardware is the 8HP75 — same fluid family; (b) the Mopar bottle number was NOT confirmed in a primary source this pass and is held; (c) NEVER ATF+4. Capacities (2.0): 9.9 qt RWD / 9.8 qt AWD per the 2023 manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Alfa Romeo', model: 'Giulia', y0: 2017, y1: 2024,
+        title: 'Engine Oil — 2017–2024 Alfa Romeo Giulia (specs split by engine — read both)',
+        oemBrand: 'Alfa Romeo spec', oemPart: '2.0L: 0W-30 MS-13340 / 2.9L: see below',
+        rows: [
+          { brand: 'Alfa Romeo spec', part: 'Engine oil (spec by engine)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Alfa Romeo spec', part: 'Engine oil (spec by engine)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, BOTH designs presented: <b>2.0L</b> — SAE <b>0W-30</b>, ILSAC GF-6/API, <b>MS-13340</b>, 5.5 qt (manual). <b>2.9L Quadrifoglio</b> — EARLY manuals (2017–2018): SAE <b>0W-40</b>, spec 9.55535-Z2, MS-12991; LATER manuals (2021): SAE <b>5W-40</b>, ACEA C3, 9.55535-GH2, MS-12991; 7.2 qt either way. The exact changeover year was NOT pinned by a primary source — check YOUR year\'s manual and match it; do not settle on one spec for all QVs. <b>Trap:</b> the 2.0 MultiAir unit is oil-pressure-actuated — wrong viscosity/spec is a known failure path; no generic 5W-30 substitution. <b>Held:</b> Stelvio engine-oil entries (Stelvio manuals not separately verified this pass). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Alfa Romeo', model: 'Giulia', y0: 2017, y1: 2024,
+        title: 'Wiper Blades — 2017–2024 Alfa Romeo Giulia (Bosch A 318 S set)',
+        oemBrand: 'Bosch', oemPart: 'A 318 S (front set)',
+        rows: [
+          { brand: 'Bosch', part: 'A 318 S', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'A 318 S', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front set <b>Bosch AeroTwin A 318 S</b> — Bosch\'s own catalog application for the Giulia (952); singles are AP 24 U + AP 18 U. <b>Trap:</b> size charts disagree (24 vs 25 in driver) — order the SET number, not inches alone. The Stelvio takes a DIFFERENT set (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Alfa Romeo', model: 'Stelvio', y0: 2018, y1: 2024,
+        title: 'Wiper Blades — 2018–2024 Alfa Romeo Stelvio (Bosch A 863 S + rear A 310 H)',
+        oemBrand: 'Bosch', oemPart: 'A 863 S (front set) / A 310 H (rear)',
+        rows: [
+          { brand: 'Bosch', part: 'A 863 S', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'A 863 S', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'A 310 H (rear)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front set <b>Bosch AeroTwin A 863 S</b> (26/18 in) + rear <b>A 310 H</b> — Bosch\'s catalog application for the Stelvio. <b>Trap:</b> the Giulia\'s set does NOT fit — the sizes differ; do not share across the two cars. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Oil Filter — 2014–2024 MINI Cooper Hardtop (F56)',
+        oemBrand: 'MINI (OEM)', oemPart: '11428570590',
+        rows: [
+          { brand: 'MINI (OEM)', part: '11428570590', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI (OEM)', part: '11428570590', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element <b>11428570590</b> — from MINI\'s own Service Information bulletin SI M11 01 17, whose parts table lists this filter and whose model list names the Hardtop AND the Countryman with the B36/B38/B46/B48 engines. <b>Held:</b> the MANN/MAHLE crosses and the later supersession 11428593186 rest on secondary compilations only this pass — not printed. The R56-era filter 11427512446 is a different, older part. Housing is separate. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'MINI', model: 'Countryman', y0: 2017, y1: 2024,
+        title: 'Oil Filter — 2017–2024 MINI Countryman (F60)',
+        oemBrand: 'MINI (OEM)', oemPart: '11428570590',
+        rows: [
+          { brand: 'MINI (OEM)', part: '11428570590', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI (OEM)', part: '11428570590', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element <b>11428570590</b> — from MINI\'s own Service Information bulletin SI M11 01 17, whose parts table lists this filter and whose model list names the Hardtop AND the Countryman with the B36/B38/B46/B48 engines. <b>Held:</b> the MANN/MAHLE crosses and the later supersession 11428593186 rest on secondary compilations only this pass — not printed. The R56-era filter 11427512446 is a different, older part. Housing is separate. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Engine Air Filter — 2014–2024 MINI Cooper Hardtop (F56)',
+        oemBrand: 'MINI (OEM)', oemPart: '13718513944',
+        rows: [
+          { brand: 'MAHLE', part: 'LX 4060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4060', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MINI (OEM)', part: '13718513944', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element <b>13718513944</b> — Dinan\'s fitment data and the Genuine/Hengst catalog name this chassis for it, with MAHLE LX 4060 as the maker cross. <b>Both-numbers warning:</b> a second OE number, 13717619267, travels with it in Bosch cross data (MANN splits them C 22 017 vs C 22 018) and their relationship was NOT proven this pass — verify by VIN; do not treat them as proven interchangeable. An F60-only claim (13718616079) from one aggregator was rejected. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'MINI', model: 'Countryman', y0: 2017, y1: 2024,
+        title: 'Engine Air Filter — 2017–2024 MINI Countryman (F60)',
+        oemBrand: 'MINI (OEM)', oemPart: '13718513944',
+        rows: [
+          { brand: 'MAHLE', part: 'LX 4060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4060', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MINI (OEM)', part: '13718513944', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element <b>13718513944</b> — Dinan\'s fitment data and the Genuine/Hengst catalog name this chassis for it, with MAHLE LX 4060 as the maker cross. <b>Both-numbers warning:</b> a second OE number, 13717619267, travels with it in Bosch cross data (MANN splits them C 22 017 vs C 22 018) and their relationship was NOT proven this pass — verify by VIN; do not treat them as proven interchangeable. An F60-only claim (13718616079) from one aggregator was rejected. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Cabin Air Filter (pair) — 2014–2024 MINI Cooper Hardtop (F56)',
+        oemBrand: 'MINI (OEM)', oemPart: '64116835404',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 23 015-2 (carbon, pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 23 015-2 (carbon, pair)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LA 1156/S', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MINI (OEM)', part: '64116835404', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter <b>64116835404</b> — sold as a PAIR (the -2 sets); a single-element listing is the wrong product. DENSO\'s maker bulletin names this chassis for the number; MANN CU/CUK 23 015-2 and MAHLE LA 1156/S cross it. (DENSO data also writes the number with a 64 31 prefix — same 6835404 core; the 64 11 form is published.) No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'MINI', model: 'Countryman', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter (pair) — 2017–2024 MINI Countryman (F60)',
+        oemBrand: 'MINI (OEM)', oemPart: '64116835404',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 23 015-2 (carbon, pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 23 015-2 (carbon, pair)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LA 1156/S', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MINI (OEM)', part: '64116835404', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin microfilter <b>64116835404</b> — sold as a PAIR (the -2 sets); a single-element listing is the wrong product. DENSO\'s maker bulletin names this chassis for the number; MANN CU/CUK 23 015-2 and MAHLE LA 1156/S cross it. (DENSO data also writes the number with a 64 31 prefix — same 6835404 core; the 64 11 form is published.) No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Rear Brake Pads (not JCW) — 2014–2024 MINI Cooper Hardtop (F56)',
+        oemBrand: 'MINI (OEM)', oemPart: '34216859917',
+        rows: [
+          { brand: 'Brembo', part: 'P 06 094', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 06 094', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MINI (OEM)', part: '34216859917', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pads <b>34216859917</b> (febi/Brembo P 06 094 cross data names this chassis; TRW GDB2063 / Textar 2533101 carry the same OE group) — for base and S cars. <b>Traps:</b> JCW cars and any car with the larger rear brake option do NOT take this pad — verify by VIN/brake code. The wear sensor is a separate part, not in the pad box in most crosses. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'MINI', model: 'Countryman', y0: 2017, y1: 2024,
+        title: 'Rear Brake Pads (not JCW) — 2017–2024 MINI Countryman (F60)',
+        oemBrand: 'MINI (OEM)', oemPart: '34216859917',
+        rows: [
+          { brand: 'Brembo', part: 'P 06 094', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 06 094', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MINI (OEM)', part: '34216859917', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pads <b>34216859917</b> (febi/Brembo P 06 094 cross data names this chassis; TRW GDB2063 / Textar 2533101 carry the same OE group) — for base and S cars. <b>Traps:</b> JCW cars and any car with the larger rear brake option do NOT take this pad — verify by VIN/brake code. The wear sensor is a separate part, not in the pad box in most crosses. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2014–2024 MINI Cooper Hardtop (F56)',
+        oemBrand: 'MINI (OEM)', oemPart: '83132405977',
+        rows: [
+          { brand: 'MINI (OEM)', part: '83132405977 (DOT 4 LV, 1 L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI (OEM)', part: '83132405977 (DOT 4 LV, 1 L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT 4 Low Viscosity (ISO 4925 Class 6)</b> ONLY: BMW Service Information states \'only low viscosity DOT4 brake fluids that have been approved by BMW may be used — vehicles concerned: All BMW, MINI and Rolls-Royce.\' Genuine bottle <b>83132405977</b>. Regular (non-LV) DOT 4 and DOT 5 silicone are both WRONG. The older R56-era bottle 83130402513 was not verified here — do not carry it over. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'MINI', model: 'Countryman', y0: 2017, y1: 2024,
+        title: 'Brake Fluid (DOT 4 LV) — 2017–2024 MINI Countryman (F60)',
+        oemBrand: 'MINI (OEM)', oemPart: '83132405977',
+        rows: [
+          { brand: 'MINI (OEM)', part: '83132405977 (DOT 4 LV, 1 L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI (OEM)', part: '83132405977 (DOT 4 LV, 1 L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT 4 Low Viscosity (ISO 4925 Class 6)</b> ONLY: BMW Service Information states \'only low viscosity DOT4 brake fluids that have been approved by BMW may be used — vehicles concerned: All BMW, MINI and Rolls-Royce.\' Genuine bottle <b>83132405977</b>. Regular (non-LV) DOT 4 and DOT 5 silicone are both WRONG. The older R56-era bottle 83130402513 was not verified here — do not carry it over. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Coolant (G48 vs HT-12 — match your car) — 2014–2024 MINI Cooper Hardtop (F56)',
+        oemBrand: 'MINI spec', oemPart: 'LC-87 G48 (early) / LC-18 HT-12 (later)',
+        rows: [
+          { brand: 'MINI (OEM)', part: '83192468442 (HT-12, green, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI (OEM)', part: '83192468442 (HT-12, green, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH designs — a production split: earlier cars are factory-filled with blue-green <b>LC-87 / G48</b>; later cars with green <b>LC-18 / Frostox HT-12</b> (BMW\'s SI: HT-12 introduced 03/2018, factory fill on some series from 07/2018; US gallon bottle 83192468442). <b>The exact MINI changeover was NOT verified model-by-model</b> — check the expansion-tank cap sticker / fluid colour and match like-for-like: HT-12 may top up/replace G48, but G48 must NOT be added to an HT-12 system. Valvoline HT-12 is approved by BMW/MINI by name. Colour alone is not proof (early HT-12 was also sold magenta in some markets). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'MINI', model: 'Countryman', y0: 2017, y1: 2024,
+        title: 'Coolant (G48 vs HT-12 — match your car) — 2017–2024 MINI Countryman (F60)',
+        oemBrand: 'MINI spec', oemPart: 'LC-87 G48 (early) / LC-18 HT-12 (later)',
+        rows: [
+          { brand: 'MINI (OEM)', part: '83192468442 (HT-12, green, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI (OEM)', part: '83192468442 (HT-12, green, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH designs — a production split: earlier cars are factory-filled with blue-green <b>LC-87 / G48</b>; later cars with green <b>LC-18 / Frostox HT-12</b> (BMW\'s SI: HT-12 introduced 03/2018, factory fill on some series from 07/2018; US gallon bottle 83192468442). <b>The exact MINI changeover was NOT verified model-by-model</b> — check the expansion-tank cap sticker / fluid colour and match like-for-like: HT-12 may top up/replace G48, but G48 must NOT be added to an HT-12 system. Valvoline HT-12 is approved by BMW/MINI by name. Colour alone is not proof (early HT-12 was also sold magenta in some markets). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Automatic Transmission Fluid (Aisin Steptronic — ATF 6) — 2014–2024 MINI Cooper Hardtop (F56)',
+        oemBrand: 'MINI (OEM)', oemPart: '83222355599',
+        rows: [
+          { brand: 'MINI (OEM)', part: '83222355599 (ATF 6, 1 L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI (OEM)', part: '83222355599 (ATF 6, 1 L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For the Aisin Steptronic cars (6-speed GA6F21AW / 8-speed GA8F22AW): <b>ATF 6, bottle 83222355599</b> — the Genuine part\'s fitment names this chassis. <b>Big trap — NOT one fluid for all MINIs:</b> 2019-on cars with the 7-speed DUAL-CLUTCH take a dedicated DCT fluid whose number is HELD (never put ATF 6 in a DCT); a retailer table\'s \'ATF 6HP\' claim for early Cooper S 6-speeds conflicts with the Genuine fitment — resolve by the transmission code on the car, never by model name. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'MINI', model: 'Countryman', y0: 2017, y1: 2024,
+        title: 'Automatic Transmission Fluid (Aisin Steptronic — ATF 6) — 2017–2024 MINI Countryman (F60)',
+        oemBrand: 'MINI (OEM)', oemPart: '83222355599',
+        rows: [
+          { brand: 'MINI (OEM)', part: '83222355599 (ATF 6, 1 L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI (OEM)', part: '83222355599 (ATF 6, 1 L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For the Aisin Steptronic cars (6-speed GA6F21AW / 8-speed GA8F22AW): <b>ATF 6, bottle 83222355599</b> — the Genuine part\'s fitment names this chassis. <b>Big trap — NOT one fluid for all MINIs:</b> 2019-on cars with the 7-speed DUAL-CLUTCH take a dedicated DCT fluid whose number is HELD (never put ATF 6 in a DCT); a retailer table\'s \'ATF 6HP\' claim for early Cooper S 6-speeds conflicts with the Genuine fitment — resolve by the transmission code on the car, never by model name. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Spark Plugs — 2014–2024 MINI Cooper Hardtop (F56, B38 + B46/B48)',
+        oemBrand: 'MINI (OEM)', oemPart: '12120040551',
+        rows: [
+          { brand: 'NGK', part: 'SILZKBR8D8S', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKBR8D8S', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MINI (OEM)', part: '12120040551', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Plug <b>12120040551</b> with NGK <b>SILZKBR8D8S</b> / Bosch ZR5TPP330 equivalents, from NGK/Bosch cross data compiled for this car\'s B38/B46/B48 engines (source-strength note: found in NGK-application compilations, not an NGK page fetched directly — the rows stay grey until re-confirmed in NGK\'s catalog). A 14 mm bi-hex thin-wall socket is required — a normal 5/8 plug socket will not fit. Gap/torque figures in compilations are single-source and are NOT printed. The R56 N14/N18 plug family is a different plug — never cross-list. Verify by VIN on late cars. <b>Held:</b> the same plug for the Countryman — no source naming the F60 for it was fetched, so it is not copied across. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Engine Oil — 2014–2024 MINI Cooper Hardtop (F56 — spec era split)',
+        oemBrand: 'MINI spec', oemPart: 'LL-01 / LL-01 FE / LL-14 FE+ (early manuals) / LL-17 FE+ 0W-20 (2024 manual)',
+        rows: [
+          { brand: 'MINI spec', part: 'Engine oil (match your manual era)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI spec', part: 'Engine oil (match your manual era)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH eras presented: the 2016 manual approves <b>BMW Longlife-01, Longlife-01 FE or Longlife-14 FE+</b> (0W-40/0W-30/5W-40/5W-30/0W-20/5W-20); the 2024 manual specifies <b>Longlife-17 FE+</b>, SAE 0W-20. The changeover year was not pinned — use the spec on the engine-compartment sign / your manual. Factory oil of the early era: MINI 83212365955 (LL14FE+ 0W-20). Capacities from MINI\'s own bulletin: B36/B38 4.25 L; B46/B48 5.5 L. Never print LL-04 (a diesel-market spec) for US gasoline cars. <b>Held:</b> a separate Countryman oil entry (no F60-naming source fetched). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2022,
+        title: 'Manual Transmission Fluid — 2014–2022 MINI Cooper Hardtop (F56, 6-speed manual)',
+        oemBrand: 'MINI (OEM)', oemPart: '83222409710 (MTF-LT-5)',
+        rows: [
+          { brand: 'MINI (OEM)', part: '83222409710 (MTF-LT-5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI (OEM)', part: '83222409710 (MTF-LT-5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Manual cars: <b>MTF-LT-5, bottle 83222409710</b> (or equivalent 75W-80 GL-4), capacity 1.7 qt — from a reputable MINI/BMW parts-house application table (grey-row grade; re-confirm against ISTA operating fluids before any non-grey use). Do NOT substitute MTF-LT-3/LT-4-era numbers or generic 75W-90 GL-5; R56 cars used different fluids (MTF-94 era). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: '12V Battery — 2014–2024 MINI Cooper Hardtop (F56 — two AGM sizes by equipment)',
+        oemBrand: 'MINI spec', oemPart: 'AGM 70 Ah / 760 A or AGM 80 Ah / 800 A (MINI number held)',
+        rows: [
+          { brand: 'MINI spec', part: 'AGM battery (match the old label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI spec', part: 'AGM battery (match the old label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH designs (equipment split), from Varta\'s application data for this car: standard equipment = <b>AGM 70 Ah, 760 A (EN), 278 x 175 x 190 mm</b>; higher electrical equipment = <b>AGM 80 Ah, 800 A (EN), 315 x 175 x 190 mm</b>. The two sizes are NOT interchangeable in the tray — measure the fitted battery / read its label. The car has start-stop: a conventional battery will not do, and the replacement must be REGISTERED to the car. If the label says AGM, never downgrade to EFB. <b>Held:</b> the genuine MINI battery part number (not verified this pass). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Front Brake Pads — 2014–2024 MINI Cooper Hardtop (F56 — Cooper vs Cooper S designs)',
+        oemBrand: 'MINI (OEM)', oemPart: '34106884224 (Cooper, 280 mm) — pick your car below',
+        rows: [
+          { brand: 'Brembo', part: 'P 06 097', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 06 097', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MINI (OEM)', part: '34106884224', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Cooper or Cooper S? (front pad designs differ)',
+          helpText: 'The two cars wear DIFFERENT front pad shapes: base Cooper = 280 mm front discs (D1875 shape); Cooper S = larger discs and a different shape. Tell them apart by the model badge / disc diameter. JCW Brembo cars are not covered by either option.',
+          options: [
+            { label: 'Cooper (280 mm discs)', useEntry: true },
+            { label: 'Cooper S (larger discs)', oemBrand: 'MINI (OEM)', oemPart: '34106860019',
+              rows: [
+                { brand: 'Brembo', part: 'P 06 093', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 06 093', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'MINI (OEM)', part: '34106860019', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The Cooper S: <b>34106860019</b> (with 34106884492 in the same OE group), Brembo <b>P 06 093</b> / Textar 2561701 in maker cross data for the F-series MINI platform.' }
+          ]
+        },
+        companion: 'The base Cooper (280 mm front discs): <b>34106884224</b>, Brembo <b>P 06 097</b> (FMSI D1875) — maker cross data groups that OE family for this chassis. The wear sensor is a separate part. JCW factory-Brembo cars take NEITHER design here — held. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Front Brake Rotors — 2014–2024 MINI Cooper Hardtop (F56 — size spec, OE number held)',
+        oemBrand: 'MINI spec', oemPart: 'Cooper ~280 mm / Cooper S 294 x 22 mm / JCW 335 x 30 mm (OE numbers held)',
+        rows: [
+          { brand: 'MINI spec', part: 'Front rotor (match your size)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI spec', part: 'Front rotor (match your size)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SIZE entry — front rotors split by trim: base Cooper ~<b>280 mm</b>, Cooper S <b>294 x 22 mm</b>, JCW <b>335 x 30 mm</b> (Brembo 4-piston). <b>Held:</b> the genuine MINI disc numbers — the Brembo disc pages found this pass were R56-era numbers (4-lug cars; the F56 is 5-lug), and publishing them would be a wrong-part error. Measure your disc and order by diameter + the pad shape from the pads entry. Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Rear Brake Rotors — 2014–2024 MINI Cooper Hardtop (F56, 259 mm)',
+        oemBrand: 'Brembo', oemPart: '08.C745.11 (259 mm) — MINI OE number held',
+        rows: [
+          { brand: 'Brembo', part: '08.C745.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '08.C745.11', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear disc <b>259 x 10 mm solid</b> (minimum 8.4 mm) across F56 trims, 5x112 bolt pattern — Brembo\'s own data catalogues its <b>08.C745.11</b> for this car at exactly that size. <b>Held:</b> the genuine MINI rear-disc number (not sourced this pass); the R56 rear disc family is a different 4-lug car — do not carry it over. Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
+        title: 'Wiper Blades — 2014–2024 MINI Cooper Hardtop (F56 — 19 in + 18 in pair, rear ~10 in)',
+        oemBrand: 'MINI spec', oemPart: '19 in + 18 in front pair (OE set number held)',
+        rows: [
+          { brand: 'MINI spec', part: '19 in + 18 in (pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MINI spec', part: '19 in + 18 in (pair)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Size entry — sources agree the F56 front pair is a <b>19 in + 18 in</b> combination and the rear blade is ~10 in, but they CONFLICT on which side gets the 19 (one guide: 18 driver / 19 passenger; compilations reverse it) — so match the blade coming off the car, one of each size. <b>Held:</b> the genuine MINI wiper-set number, and all Countryman wiper data (the F60 uses its own fitment, unverified this pass — do not use these sizes for it). No verified specific listing yet — grey rows.'
       }
     ];
     var PARTS = {};
