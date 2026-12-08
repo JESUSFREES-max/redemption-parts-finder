@@ -405,9 +405,9 @@
     var MAKES_MODELS = {
       'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR Corolla', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser', 'bZ4X'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'Civic Si', 'Civic Type R', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport', 'Prologue'],
-      'Ford': ['F-150', 'F-250 Super Duty', 'F-350 Super Duty', 'F-450 Super Duty', 'F-550 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger', 'Transit'],
-      'Chevrolet': ['Express', 'Silverado 1500', 'Silverado 2500HD', 'Silverado 3500HD', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer', 'Monte Carlo'],
-      'GMC': ['Savana', 'Sierra 1500', 'Sierra 2500HD', 'Sierra 3500HD', 'Acadia', 'Yukon', 'Yukon XL', 'Canyon', 'Terrain'],
+      'Ford': ['Mustang Mach-E', 'F-150 Lightning', 'F-150', 'F-250 Super Duty', 'F-350 Super Duty', 'F-450 Super Duty', 'F-550 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger', 'Transit'],
+      'Chevrolet': ['Equinox EV', 'Express', 'Silverado 1500', 'Silverado 2500HD', 'Silverado 3500HD', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer', 'Monte Carlo'],
+      'GMC': ['Hummer EV Pickup', 'Savana', 'Sierra 1500', 'Sierra 2500HD', 'Sierra 3500HD', 'Acadia', 'Yukon', 'Yukon XL', 'Canyon', 'Terrain'],
       'Buick': ['Encore', 'Envision', 'Encore GX', 'Envista', 'Enclave'],
       'Ram': ['1500', '2500', '3500', 'ProMaster'],
       'Dodge': ['Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Hornet', 'Journey'],
@@ -417,11 +417,11 @@
       'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Ioniq 5', 'Ioniq 6', 'Palisade', 'Kona', 'Venue'],
       'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival', 'Niro', 'EV6', 'EV9'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
-      'Cadillac': ['Escalade', 'XT5', 'XT6', 'XT4', 'CT4', 'CT5'],
+      'Cadillac': ['Lyriq', 'Escalade', 'XT5', 'XT6', 'XT4', 'CT4', 'CT5'],
       'Lincoln': ['Navigator', 'Corsair', 'Nautilus', 'Aviator'],
-      'Volkswagen': ['Jetta', 'Passat', 'Tiguan', 'Taos', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI', 'Golf R'],
+      'Volkswagen': ['ID.4', 'Jetta', 'Passat', 'Tiguan', 'Taos', 'Atlas', 'Atlas Cross Sport', 'Golf', 'Golf GTI', 'Golf R'],
       'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X3 M40i', 'X4', 'X4 M40i', 'X5', 'X6', 'X7', 'Z4 M40i', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe', 'X7 M60i', 'X5 M60i', 'X6 M60i'],
-      'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'GLC 63 AMG', 'GLE 63 AMG', 'GLS 63 AMG', 'C 43 AMG', 'GLE 53 AMG'],
+      'Mercedes-Benz': ['G-Class', 'EQB', 'A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'GLC 63 AMG', 'GLE 63 AMG', 'GLS 63 AMG', 'C 43 AMG', 'GLE 53 AMG'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'LX 600', 'TX 350', 'TX 500h', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h', 'CT 200h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX', 'ZDX'],
       'Infiniti': ['Q50', 'Q60', 'QX50', 'QX55', 'QX60', 'QX80'],
@@ -430,13 +430,15 @@
       'Volvo': ['XC60', 'XC90', 'XC40', 'S60', 'V60', 'S90', 'V90'],
       'Mitsubishi': ['Outlander', 'Outlander PHEV', 'Eclipse Cross'],
       'Genesis': ['G70', 'G80', 'G90', 'GV60', 'GV70', 'GV80'],
-      'Porsche': ['Macan', 'Cayenne', 'Panamera'],
+      'Porsche': ['Macan', 'Cayenne', 'Panamera', 'Taycan', '911'],
       'Tesla': ['Model 3', 'Model Y', 'Model S', 'Model X', 'Cybertruck'],
       'Land Rover': ['Discovery Sport', 'Range Rover Evoque', 'Defender', 'Range Rover Sport', 'Range Rover', 'Discovery'],
       'Alfa Romeo': ['Giulia', 'Stelvio', 'Tonale'],
       'MINI': ['Cooper Hardtop', 'Countryman'],
       'Jaguar': ['F-Pace', 'E-Pace'],
-      'Rivian': ['R1T', 'R1S']
+      'Rivian': ['R1T', 'R1S'],
+      'Lucid': ['Air'],
+      'Polestar': ['2']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -38899,6 +38901,1110 @@
           { brand: 'Dodge spec', part: 'Front brake pads (Brembo brakes)', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Spec entry — <b>held honestly: no pad number is printed for this car yet.</b> These Challengers left the factory with two completely different front brake systems: <b>base cars (SXT, R/T) use sliding calipers</b> (the caliper floats on pins), while <b>Brembo-equipped cars — Scat Pack, SRT 392, Hellcat, and T/A or R/T cars with the Brembo brake package — use large fixed Brembo calipers</b> with a much bigger pad that does not interchange with the base pad in either direction. Brembo\'s own catalog shows the base-system pad as its own shape family, separate from its performance-caliper pads — but no primary source retrieved this pass scopes a pad number cleanly to the 2015–2023 base cars by name, so the number stays held rather than guessed. <b>How to tell which you have:</b> look through the wheel spokes — a fixed Brembo caliper is a big, smooth, usually painted caliper with the Brembo name on it and no visible slide pins; the base caliper is a smaller unpainted casting. Identify the caliper first, then order. No verified specific listing yet — grey rows.'
+      },
+
+      // Batch 280: Ford Mustang Mach-E + F-150 Lightning (18) — built 2026-12-08.
+{
+        partId: 'cabin-air-filter', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2022,
+        title: 'Cabin Air Filter — 2021–2022 Ford Mustang Mach-E (Motorcraft FP-89)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-89',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FP-89', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FP-89', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Motorcraft Parts table in the 2021 and 2022 Mustang Mach-E Owner\'s Manuals lists the cabin air filter as <b>FP-89</b>. It lives behind the glove compartment and Ford\'s schedule replaces it <b>every 20,000 miles</b> (more often in dust). <b>Trap:</b> Ford changed this filter mid-run — 2023 cars take FP-99 and 2024 cars FP-100-A (separate entry) — so a listing that sells one Mach-E cabin filter for every year is wrong for at least two of the years. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2023, y1: 2024,
+        title: 'Cabin Air Filter — 2023–2024 Ford Mustang Mach-E (FP-99 for 2023 / FP-100-A for 2024 — check the year)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-99 (2023) / FP-100-A (2024)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FP-99 (2023)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FP-100-A (2024)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH-DESIGNS entry — Ford changed this filter twice in four years, so match the number to the model year: the 2023 Owner\'s Manual\'s Motorcraft table lists <b>FP-99</b>, and the 2024 manual lists <b>FP-100-A</b> (Ford notes FP-100-A interchanges with FP-100 and FP-99, but order the number your year calls for). The filter sits behind the glove compartment; Ford\'s interval is <b>every 20,000 miles</b>. <b>Trap:</b> FP-89 is the 2021–2022 filter (separate entry) — the early number does not carry through the run. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2023,
+        title: '12V Battery — 2021–2023 Ford Mustang Mach-E (Motorcraft BHAGM-H3 / BAGM-H3 — Group H3 AGM)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'BHAGM-H3 (2021–2022) / BAGM-H3 (2023)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'BAGM-H3 (Group H3 AGM)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'BHAGM-H3 (Group H3 AGM)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Even a full EV runs on a small 12V battery — it powers the computers, locks and contactors, and a dead one leaves the car unresponsive with a full traction battery. The manuals\' Motorcraft tables list it as <b>BHAGM-H3</b> (2021–2022 manuals) / <b>BAGM-H3</b> (2023 manual) — the same <b>Group H3 AGM</b> battery (35 Ah / 380 CCA class), under the front trunk panels on the driver\'s side. <b>Traps:</b> it must stay an <b>AGM</b> — Ford\'s managed charging is calibrated for it, and a larger H4 or a lithium 12V upsets that calibration; and the bumper emergency leads only pop the front trunk — they do not charge this battery. <b>Scope note:</b> the 2024 Motorcraft table was not retrieved this pass, so this entry is scoped to the years verified. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2023,
+        title: 'Wiper Blades — 2021–2023 Ford Mustang Mach-E (WW-2432 driver / WW-2052 passenger / WW-1207 rear)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'WW-2432 (driver) / WW-2052 (passenger) / WW-1207 (rear)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'WW-2432 (driver side)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'WW-2052 (passenger side)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Three different blades, all printed in the manuals\' Motorcraft tables (identical in the 2021, 2022 and 2023 books): <b>WW-2432 driver side (24 in), WW-2052 passenger side (20 in), and WW-1207 for the rear window (12 in)</b> — this car HAS a rear wiper, and it is its own small blade. Washer fluid is Motorcraft Premium Windshield Wash Concentrate <b>ZC-32-B2</b> (spec WSS-M14P19-A), fill as required. <b>Trap:</b> do not borrow the gas Mustang\'s blade sizes — the Mach-E is a different body with different glass. <b>Scope note:</b> the 2024 Motorcraft table was not retrieved this pass. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Coolant / Antifreeze — 2021–2024 Ford Mustang Mach-E (Motorcraft Yellow VC-13DL-G, WSS-M97B57-A2)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'VC-13DL-G (Yellow Prediluted, WSS-M97B57-A2)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G (50/50 prediluted)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G (50/50 prediluted)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One coolant for the whole car: <b>Motorcraft Yellow Prediluted Antifreeze/Coolant VC-13DL-G</b>, meeting Ford spec <b>WSS-M97B57-A2</b> — it is sold ready-to-pour, do not add water. The plumbing changed mid-run: <b>2021–2023 cars have TWO loops</b> — the high-voltage battery loop takes <b>8.57 qt (3P battery) or 9.54 qt (4P battery)</b> and the motor/electronics loop <b>6.07 qt (RWD) or 7.00 qt (AWD)</b> — while <b>2024 cars run a single loop: 14.79 qt (RWD), 15.85 qt (AWD), 16.38 qt (GT)</b>. First change at <b>10 years / 200,000 miles</b>, then every 5 years / 100,000 miles. <b>Trap:</b> the older Motorcraft ORANGE coolant (VC-3) is a different chemistry — Yellow is the only fill this car takes, and topping one loop does not fill the other on the two-loop cars. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Brake Fluid — 2021–2024 Ford Mustang Mach-E (Motorcraft DOT 4 LV PM-20, WSS-M6C65-A2)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'PM-20 (DOT 4 LV, WSS-M6C65-A2)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'PM-20 (DOT 4 LV High Performance)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'PM-20 (DOT 4 LV High Performance)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Mach-E takes <b>Motorcraft DOT 4 LV High Performance Brake Fluid PM-20</b>, meeting Ford spec <b>WSS-M6C65-A2</b> (the low-viscosity DOT 4 the ABS/stability system is calibrated for; ISO 4925 Class 6 is the equivalent standard). Ford\'s schedule changes it <b>every 3 years regardless of mileage</b> — easy to miss on an EV that otherwise barely visits a shop, and regenerative braking means the pedal can feel fine while the fluid is full of water. <b>Traps:</b> plain DOT 3 or regular DOT 4 is not the spec, and DOT 5 silicone never goes in this system. Pour from a freshly opened bottle only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2023,
+        title: 'A/C Refrigerant — 2021–2023 Ford Mustang Mach-E (R-1234yf YN-33-A, 21 oz + POE oil YN-34)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'YN-33-A (R-1234yf) / YN-34 (POE oil)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'YN-33-A (R-1234yf refrigerant)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'YN-34 (R-1234yf POE oil)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the Owner\'s Manual\'s A/C capacity table: the system takes <b>R-1234yf refrigerant, Motorcraft YN-33-A (spec WSS-M17B21-A), 21 oz (0.6 kg)</b> for all variants, with <b>4.7 fl oz (140 ml) of Motorcraft R-1234yf POE oil YN-34</b> (spec WSS-M2C31-B2). On this EV the A/C is not just cabin comfort — the climate system also cools the high-voltage battery, so a weak charge costs range as well as cold air. <b>Traps:</b> R-134a is NOT interchangeable with R-1234yf (different fittings, different oil, flammability class), and the oil is POE, not the PAG oil an R-134a system uses. A/C service is qualified-personnel work — the manual carries a high-pressure warning. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'reduction-gear-fluid', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Electric Drive (Reduction Gear) Fluid — 2021–2024 Ford Mustang Mach-E (Motorcraft MERCON ULV XT-12-QULV)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'XT-12-QULV (MERCON ULV, WSS-M2C949-A)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'XT-12-QULV (MERCON ULV)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'XT-12-QULV (MERCON ULV)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — there is no engine oil and no conventional gearbox, but each drive unit\'s reduction gears and bearings run in fluid: <b>Motorcraft MERCON ULV Automatic Transmission Fluid, XT-12-QULV</b>, meeting Ford spec <b>WSS-M2C949-A</b> — the same fluid Ford specifies for its electric drive units (the F-150 Lightning manual prints this exact spec for its drive system). Ford\'s schedule replaces the electric drive assembly fluid at <b>10 years / 150,000 miles</b>; the owner\'s manual has no dipstick and routes the check/change through service. <b>Traps:</b> this is an ultra-low-viscosity ATF, NOT gear oil — a heavy 75W-90 in a drive unit adds drag and heat — and MERCON V / LV are different specs that do not substitute for ULV. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Front Brake Pads — 2021–2024 Ford Mustang Mach-E (base vs GT Brembo split — pad number held)',
+        oemBrand: 'Ford spec', oemPart: 'Front pad set (number held — caliper split)',
+        rows: [
+          { brand: 'Ford spec', part: 'Front brake pads (base brakes)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'Front brake pads (GT / Brembo brakes)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no pad number is printed for this car yet.</b> Two different front brake systems left the factory on this model: <b>base cars (Select, Premium, California Route 1) use sliding calipers</b>, while <b>GT cars carry Brembo-branded front brakes</b> (Ford\'s own order guide lists them) with a larger pad that does not interchange with the base pad. Brembo\'s own catalog covers the Mach-E GT separately — but no primary source retrieved this pass scopes a pad number cleanly to the 2021–2024 base cars by name, so the number stays held rather than guessed. Regenerative braking does most of the slowing, so pads last a long time — but the rotors still rust and the pads still age; inspect them at every tire rotation (10,000 miles). <b>How to tell which you have:</b> a big painted caliper with the Brembo name is the GT system; a plain unpainted sliding caliper is the base system. Identify the caliper first, then order. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Ford F-150 Lightning (Motorcraft FP-92)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-92',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FP-92', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FP-92', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Motorcraft Parts table in the F-150 Lightning Owner\'s Manual lists the cabin air filter as <b>FP-92</b> (Ford engineering number KL3Z-19N619-AA) — the electric truck shares its cab and HVAC box with the gas F-150, and this is the same filter. It sits behind the glove compartment, and Ford\'s schedule replaces it <b>every 20,000 miles</b>, sooner in dust — a work truck on gravel and job sites plugs it early. <b>Trap:</b> do not let the shared cab talk you into gas-truck engine parts — this filter is one of the few things that genuinely carries over; the Lightning has no engine air filter at all. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2022, y1: 2024,
+        title: '12V Battery — 2022–2024 Ford F-150 Lightning (Motorcraft BHAGM-H3 — Group H3 AGM)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'BHAGM-H3 (Group H3 AGM)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'BHAGM-H3 (Group H3 AGM)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'BHAGM-H3 (Group H3 AGM)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The surprise under the front trunk: this truck\'s 12V battery is NOT the big gas-F-150 battery. The Lightning manual\'s Motorcraft table lists <b>BHAGM-H3</b> — a small <b>Group H3 AGM</b>, the same battery the Mustang Mach-E uses — because it only runs the computers, locks and contactors; the traction battery does the heavy work. A weak one produces a cascade of voltage faults and a truck that will not wake up, and Ford\'s system expects an AGM of this size for its battery-monitoring calibration. <b>Traps:</b> do not substitute the gas F-150\'s Group 48/H6 or Group 65 battery — it is the wrong battery for this truck in both size and spec — and do not fit a larger H4 hoping for more reserve; the charging calibration is set for the H3. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Wiper Blades — 2022–2024 Ford F-150 Lightning (WW-2208 — 22 in, both sides)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'WW-2208 (driver and passenger)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'WW-2208 (driver side)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'WW-2208 (passenger side)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The simple one: the manual\'s Motorcraft table lists <b>WW-2208 on BOTH sides</b> — a matched pair of <b>22 in</b> blades, the same glass and arms as the gas F-150 of these years. No rear wiper on a pickup. Washer fluid is Motorcraft Premium Windshield Wash Concentrate <b>ZC-32-B2</b> (spec WSS-M14P19-A) — see the washer-fluid entry. <b>Trap:</b> older F-150 generations take different Motorcraft blades (WW-2247 / WW-2248 era) — the Lightning is the 2021-up body, and WW-2208 is its number. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Ford F-150 Lightning (Motorcraft Yellow VC-13DL-G, WSS-M97B57-A2)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'VC-13DL-G (Yellow Prediluted, WSS-M97B57-A2)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G (50/50 prediluted)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G (50/50 prediluted)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One cooling system cools the battery, motors and power electronics, and it takes only <b>Motorcraft Yellow Prediluted Antifreeze/Coolant VC-13DL-G</b> (spec <b>WSS-M97B57-A2</b>) — sold ready-to-pour, do not dilute. Total capacity depends on the truck\'s build, from the manual: <b>14.5 qt</b> (standard-range battery, 2.4 kW Pro Power Onboard), <b>15.4 qt</b> (standard range, 9.6 kW), <b>15.9 qt</b> (extended range, 2.4 kW), <b>16.8 qt</b> (extended range, 9.6 kW). First change at <b>10 years / 200,000 miles</b>, then every 5 years / 100,000 miles. <b>Trap:</b> Motorcraft ORANGE (VC-3) from the older gas trucks is a different chemistry — never mix it in; a low or contaminated fill shows up as reduced power and reduced range before it shows up as a warning. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Ford F-150 Lightning (Motorcraft DOT 4 LV PM-20, WSS-M6C65-A2)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'PM-20 (DOT 4 LV, WSS-M6C65-A2)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'PM-20 (DOT 4 LV High Performance)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'PM-20 (DOT 4 LV High Performance)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Lightning Owner\'s Manual\'s brake-fluid page reads: use <b>Motorcraft DOT 4 LV High Performance Brake Fluid PM-20</b>, meeting <b>WSS-M6C65-A2</b> (or ISO 4925 Class 6), fill as required. Ford\'s schedule changes brake fluid <b>every 3 years</b> — on a heavy electric truck that tows, this is the service item that matters most and gets skipped most, because regenerative braking hides tired fluid until a long downhill with a trailer asks the friction brakes for everything. <b>Traps:</b> regular DOT 3/DOT 4 is not the LV spec the ABS module is calibrated for, DOT 5 silicone never belongs in this system, and fluid goes in from a sealed bottle only — the manual warns contamination can damage the system. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'A/C Refrigerant — 2022–2024 Ford F-150 Lightning (R-1234yf YN-33-A + POE oil YN-34 — two charges)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'YN-33-A (R-1234yf) / YN-34 (POE oil)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'YN-33-A (R-1234yf refrigerant)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'YN-34 (R-1234yf POE oil)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the manual\'s A/C capacity table — this truck has TWO refrigerant charges to keep straight: the <b>cabin system takes 27 oz (0.765 kg) of R-1234yf</b> (Motorcraft <b>YN-33-A</b>, spec WSS-M17B21-A) with 6.1 fl oz (180 ml) of POE oil — <b>21.5 oz (0.61 kg) on Max Trailer Tow trucks</b> — and the separate <b>battery cooling system takes 11 oz (0.312 kg)</b> with 4.7 fl oz (140 ml) of oil. The oil for both is <b>Motorcraft R-1234yf POE oil YN-34</b> (spec WSS-M2C31-B2). <b>Traps:</b> quoting one charge for the whole truck underfills it; R-134a never substitutes for R-1234yf; and a battery-cooling charge problem shows up as charging and power limits, not just warm cabin air. Qualified-personnel service only — the manual carries a high-pressure warning. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'washer-fluid', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Windshield Washer Fluid — 2022–2024 Ford F-150 Lightning (Motorcraft ZC-32-B2, WSS-M14P19-A)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'ZC-32-B2 (Premium Wash Concentrate, WSS-M14P19-A)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'ZC-32-B2 (concentrate with bitterant)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'ZC-32-B2 (concentrate with bitterant)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the manual\'s washer-fluid page specifies <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant, ZC-32-B2</b>, meeting Ford spec <b>WSS-M14P19-A</b>, capacity simply \'fill as required.\' It is a CONCENTRATE — mix it with water per the bottle directions for your climate rather than pouring it in straight, and in freezing weather use a winter mix before the reservoir and lines freeze, not after. Plain water alone leaves the glass smeared and can freeze in the lines. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'reduction-gear-fluid', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Electric Drive (Reduction Gear) Fluid — 2022–2024 Ford F-150 Lightning (Motorcraft MERCON ULV XT-12-QULV)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'XT-12-QULV (MERCON ULV, WSS-M2C949-A)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'XT-12-QULV (MERCON ULV)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'XT-12-QULV (MERCON ULV)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Ford\'s own Lightning manual literature specifies the drive system fluid as <b>Motorcraft MERCON ULV Automatic Transmission Fluid, XT-12-QULV</b>, meeting spec <b>WSS-M2C949-A</b>, and the scheduled maintenance replaces the <b>electric drive assembly fluid AND filter at 10 years / 150,000 miles</b>. There are two drive units (front and rear motors) and no dipstick — level and condition are service checks, not owner checks. <b>Traps:</b> MERCON ULV is an ultra-low-viscosity ATF, not gear oil and not the MERCON LV (XT-10-QLVC) the gas trucks\' transmissions use — the two specs do not substitute for each other — and a gas F-150 transmission service kit has nothing to do with this truck. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Front Brake Pads — 2022–2024 Ford F-150 Lightning (pad number held — BEV-specific brakes)',
+        oemBrand: 'Ford spec', oemPart: 'Front pad set (number held — BEV-specific)',
+        rows: [
+          { brand: 'Ford spec', part: 'Front brake pads (Lightning BEV)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'Front brake pads (Lightning BEV)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no pad number is printed for this truck yet.</b> The Lightning is a far heavier truck than the gas F-150 on the same cab, and its friction brakes are specified for the electric truck — regenerative braking does most everyday slowing, but the pads and rotors still have to stop the full weight, trailer included, when the battery cannot take regen (full charge, cold pack, or a fault). No primary source retrieved this pass scopes a Lightning front pad number cleanly by name, and the gas F-150\'s pad numbers were NOT borrowed to fill the gap — that is exactly the substitution this entry exists to prevent. Inspect pads and rotors at every tire rotation; on regen-heavy trucks the rotors corrode and the pad hardware seizes long before the friction material wears out. Order by VIN once a maker catalog number is verified. No verified specific listing yet — grey rows.'
+      },
+      // Batch 281: Volkswagen ID.4 + Chevrolet Equinox EV (18) — built 2026-12-08.
+{
+        partId: 'cabin-air-filter', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Cabin Air Filter — 2021–2024 Volkswagen ID.4 (VW 1EA819669)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '1EA819669',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '1EA819669', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 36 006 (FreciousPlus)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The ID.4\'s one cabin filter — there is NO engine air filter on this car, so this is the only air filter it takes. VW number <b>1EA819669</b>: the Purflux catalog sheet for its AHH733 crosses <b>VAG 1EA819669</b> and names the ID.4 (E21) by name, with the same sheet crossing MANN-FILTER <b>FP 36 006</b> and WIX <b>WP2237</b>; the element measures about 360 x 174 x 30 mm and lives under the plenum cover in the front compartment, not behind the glovebox. <b>Traps:</b> 1ED819644 / 1ED819653 numbers belong to the Chinese-market ID.4 X / Crozz cabin-filter set — do not let a listing sell them as the US car\'s filter — and the two-filter kits sold for this car pair this element with an intake pre-filter, so check what is actually in the box. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Coolant / Antifreeze — 2021–2024 Volkswagen ID.4 (VW G12evo, TL 774-L — violet)',
+        oemBrand: 'Volkswagen spec', oemPart: 'G12evo coolant additive (VW TL 774-L)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'G12evo (TL 774-L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'G12evo (TL 774-L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the ID.4 Owner\'s Manual (Coolant): the system is factory-filled with specially prepared water plus <b>at least 40% G12evo coolant additive (TL 774-L)</b>, violet in colour, and refills must keep that 40% minimum (never above 55%) with distilled water for optimum corrosion protection. One coolant circuit serves the motor, power electronics and — through a chiller — the high-voltage battery, so the spec matters beyond freeze protection. <b>Traps:</b> G13 (TL 774-J) and the older G12 family are different additives — VW\'s current service coolant is G12evo, and colour alone is not a spec; and never top up with plain water or an unlabelled \'European\' coolant. <b>Held:</b> the US G12evo bottle number — a gallon premix candidate circulates in secondary sources but was not verified from a VW source this pass, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Brake Fluid — 2021–2024 Volkswagen ID.4 (VW 501 14 — DOT 4 Class 6)',
+        oemBrand: 'Volkswagen spec', oemPart: 'VW 501 14 (DOT 4, ISO 4925 Class 6)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'Brake fluid to VW 501 14', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'Brake fluid to VW 501 14', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Volkswagen\'s brake-fluid standard for this car is <b>VW 501 14</b>, a low-viscosity DOT 4 fluid meeting ISO 4925 Class 6 / FMVSS 116 DOT 4; the ID.4 owner\'s literature directs owners to that VW standard for the brake system. The low-viscosity Class 6 part is the point: the ABS/ESC modulator on an EV cycles fast in cold weather, and a thick generic DOT 4 is not the same fluid even though the DOT number matches. VW\'s standing service interval for brake fluid on this platform is every 2 years regardless of mileage — regenerative braking means the pedal gets little use while the fluid still absorbs water. <b>Never use DOT 5 (silicone)</b> and never reuse bled fluid. No VW bottle number was verified for this car from a primary source this pass, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2021, y1: 2021,
+        title: '12V Battery — 2021 Volkswagen ID.4 (VW service-action battery 000915105FA)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '000915105FA (000-915-105-FA DSP)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '000915105FA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '000915105FA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Scoped to <b>2021 cars</b> on purpose: Volkswagen\'s own Service Action 97FY bulletin for the 2021 ID.4 update package specifies the more robust replacement 12V battery as <b>000-915-105-FA DSP</b> (criteria 01, one per car, drop-shipped) — that is the verified number for a 2021 car being brought up to the updated spec. The ID.4 Owner\'s Manual adds the standing rules for ANY year: only maintenance-free batteries meeting <b>TL 825 06 and VW 750 73</b> (dated October 2014 or later), same size / output / safety spec as the original, vent opening on the negative-terminal side — and the new battery must be coded/adapted to the car. <b>Held for 2022–2024:</b> no primary source retrieved this pass prints the later cars\' battery number (application catalogs show more than one small H4/140R-class fitment by PR code), so for a 2022+ car read the part number and PR code off the old battery\'s label before ordering. A dead 12V battery immobilises this car even with a full traction battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Wiper Blades — 2021–2024 Volkswagen ID.4 (28 in driver / 18 in passenger / 12 in rear — OEM numbers held)',
+        oemBrand: 'Blade size spec', oemPart: '28 in (driver) / 18 in (passenger) / 12 in (rear)',
+        rows: [
+          { brand: 'Blade size spec', part: '28 in blade (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Blade size spec', part: '18 in blade (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Size entry — front pair is uneven: <b>28 in driver, 18 in passenger</b>, plus a <b>12 in rear</b> blade on the liftgate. Bosch\'s ICON application data names the ID.4 2021–2024 for its 28 in driver blade, and the 28/18 front + 12 rear set pairing is the one the ID.4 replacement sets are built to. Put the wipers in the service position (infotainment / stalk procedure in the manual) before lifting the arms — the arms cannot be folded up from the parked position without it, and the manual warns the factory blades\' graphite coating is what keeps them quiet. <b>Trap:</b> a conflicting 24 in driver size circulates in generic size guides for this car — measure the old blades; the 28/18 pairing is the application-data fitment. VW publishes no wiper part number in the owner\'s literature, so none is printed here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Front Brake Pads — 2021–2024 Volkswagen ID.4 (pad number held — rotor-size split)',
+        oemBrand: 'Volkswagen spec', oemPart: 'Front pad set (number held — brake split)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'Front brake pads (confirm rotor size first)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'Front brake pads (confirm rotor size first)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no pad number is printed for this car yet.</b> The ID.4\'s front brakes are vented discs, but published specification data for this car shows TWO front rotor diameters across the run — about <b>13.4 in on the standard cars and 14.1 in on the larger-battery / AWD cars</b> — and different rotors mean different pads that do not interchange. No primary VW source retrieved this pass scopes a pad number cleanly to the US ID.4 by name, so the number stays held rather than guessed from European MEB listings (the same platform wears different brake packages by market). <b>How to order safely:</b> measure the front rotor diameter (or read the brake PR codes on the vehicle data sticker) before buying any pad set. Regenerative braking does most of the slowing, so these pads age out and corrode more often than they wear out — inspect for rust-jacking and seized slide hardware at every tire rotation. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-shoes', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Rear Brake Shoes (Drum Brakes) — 2021–2024 Volkswagen ID.4 (11 in rear drums — shoe number held)',
+        oemBrand: 'Volkswagen spec', oemPart: 'Rear drum brake shoes (number held)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'Rear brake shoes (drum)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'Rear brake shoes (drum)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The trap this entry exists to kill: <b>the US ID.4 has rear DRUM brakes, not rear discs</b> — every published specification for the car (RWD and AWD alike) lists front disc / rear drum, with an <b>11 in rear drum</b> that also houses the electric parking brake. There are no rear pads and no rear rotors to buy for this car, whatever a generic \'ID.4 rear brake pads\' listing claims — a rear disc conversion is a modification, not a service part. VW chose sealed drums here because regenerative braking does most rear-axle slowing and drums stay corrosion-free sitting unused. <b>Held:</b> the shoe part number — the drum system is verified, but no primary source retrieved this pass prints the US car\'s shoe number, so none is guessed. Service is inspection-led: drums are pulled to check shoe thickness and wheel-cylinder / actuator condition. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'A/C Refrigerant — 2021–2024 Volkswagen ID.4 (R1234yf — or R744 CO2 on heat-pump cars: check the label)',
+        oemBrand: 'Volkswagen spec', oemPart: 'R1234yf (standard cars) / R744 CO2 (heat-pump cars)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'R1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'R744 (CO2) — heat-pump cars, shop service only', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH-DESIGNS entry — Volkswagen\'s own MEB training (Self-Study Program 881213, Air Conditioning and Heat Pump in MEB Vehicles) states it plainly: the ID.4\'s standard 1-zone and 2-zone Climatronic systems use <b>R1234yf</b>, while the optional <b>heat-pump system uses R744 (CO2)</b> as its refrigerant — and Canadian cars offered the heat pump at launch while US cars initially did not. The two systems are NOT interchangeable in any part: R744 runs at many times R1234yf\'s pressure, with its own compressor, lines and service equipment. <b>How to tell which you have:</b> read the refrigerant label under the hood — it names the refrigerant and charge; never guess from the trim name. The A/C circuit also cools the high-voltage battery through a chiller, so a refrigerant fault is a battery-cooling fault, not just a comfort fault. R744 service is trained-shop work only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Key Fob Battery — 2021–2024 Volkswagen ID.4 (CR2032 coin cell)',
+        oemBrand: 'Battery spec', oemPart: 'CR2032 (3V lithium coin cell)',
+        rows: [
+          { brand: 'Battery spec', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Battery spec', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The ID.4\'s remote key takes ONE <b>CR2032</b> 3V lithium coin cell — the same cell Volkswagen\'s dealer guidance gives for its current pod-style keys with the retractable emergency key. Swap: press the side button, pull the emergency key out, use its slot to pop the back cover, and note which face of the old cell points up before lifting it out — the new cell goes in the same way round. <b>Check anyway:</b> the cell type is printed on the old battery itself; if yours reads anything other than CR2032, the old cell wins. A weak fob cell on this car shows up as shrinking range and a \'key battery low\' cluster message long before it strands you — and with a fully dead cell the car can still be started by holding the key at the reader position per the manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Chevrolet Equinox EV (GM 13540923 / ACDelco CF206C)',
+        oemBrand: 'ACDelco GM Original Equipment', oemPart: 'GM 13540923 (ACDelco CF206C)',
+        rows: [
+          { brand: 'ACDelco GM Original Equipment', part: 'CF206C (GM 13540923)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco GM Original Equipment', part: 'CF206C (GM 13540923)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From the car\'s own book: the 2024 Equinox EV Owner\'s Manual (Maintenance Replacement Parts, p. 328) lists the Passenger Compartment Air Filter as <b>GM 13540923, ACDelco CF206C</b> — that table is the authority for this car. There is NO engine air filter on this EV; this cabin element is the only air filter it takes, and Chevrolet\'s EV maintenance guidance calls for replacing it about annually / every 12,000 miles (the manual\'s own schedule runs it at 22,500-mile-class intervals — follow the book for your car). <b>Trap:</b> the GAS Equinox takes a different cabin filter (the CF11966 / WIX 24211 family), and some maker cross lists carry that gas-car filter over to the EV by name — where a cross disagrees with GM\'s own EV manual table, the manual wins: order CF206C / 13540923, and compare the number printed on the old filter when it comes out. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Wiper Blades — 2024–2025 Chevrolet Equinox EV (GM 86579487 30 in / 86579489 22 in / rear 85118765 12 in)',
+        oemBrand: 'GM Genuine Parts', oemPart: '86579487 (driver) / 86579489 (passenger) / 85118765 (rear)',
+        rows: [
+          { brand: 'GM Genuine Parts', part: '86579487 (30 in, driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: '86579489 (22 in, passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'All three numbers come straight from the 2024 Equinox EV Owner\'s Manual (Maintenance Replacement Parts, p. 328): <b>driver side 75 cm (30 in) — GM 86579487; passenger side 57.5 cm (22 in) — GM 86579489; rear 30 cm (12 in) — GM 85118765</b>, with no ACDelco equivalent printed for any of them. This is a much bigger front pair than the gas Equinox wears (24 in / 18 in) — the two cars share a name and almost nothing else, so never order \'Equinox\' blades without the EV numbers. <b>Conflict disclosed:</b> one retailer fitment page lists a 13.2 in rear blade (42709518) for this car — GM\'s own manual table says 12 in / 85118765, and the manual outranks the retailer; measure the old rear blade if it disagrees. The EV uses a factory-specific wiper-arm connector, so an aftermarket blade that will not click securely into the arm is the wrong blade even at the right length. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Coolant / Antifreeze — 2024–2025 Chevrolet Equinox EV (ACDelco Premix DEX-COOL + de-ionized water ONLY)',
+        oemBrand: 'ACDelco (GM)', oemPart: 'ACDelco Premix (50/50 DEX-COOL + de-ionized water; GMW18270 / GMW3420)',
+        rows: [
+          { brand: 'ACDelco (GM)', part: 'Premix DEX-COOL (de-ionized, EV)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (GM)', part: 'Premix DEX-COOL (de-ionized, EV)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry with a trap that can disable the car — the Equinox EV Owner\'s Manual (Vehicle Care / Coolant, and Recommended Fluids p. 327) is explicit: GM electric-vehicle cooling systems require a <b>50/50 mix of DEX-COOL and DE-IONIZED water, sold as ACDelco Premix</b>, meeting GM standards GMW18270 and GMW3420 — and it warns in plain words: <b>do NOT use DEX-COOL mixed with tap water or distilled water in an EV cooling system</b>, because it can damage / contaminate the system and the vehicle could become disabled. That makes the ordinary gas-car DEX-COOL premix bottle (mixed with drinkable water) the WRONG product here even though the DEX-COOL name matches — the EV premix is a different bottle; buy it by the EV / de-ionized wording, from a dealer if in doubt. The coolant serves the battery and power electronics as well as the cabin heat loop, is dealer-service work per the manual, and is designed to last 5 years / 150,000 miles. <b>Held:</b> the EV premix bottle\'s GM part number — not printed in the manual and not verified from a GM source this pass, so none is guessed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Chevrolet Equinox EV (GM-approved DOT 4)',
+        oemBrand: 'Chevrolet spec', oemPart: 'GM approved DOT 4 hydraulic brake fluid',
+        rows: [
+          { brand: 'Chevrolet spec', part: 'DOT 4 brake fluid (GM approved)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: 'DOT 4 brake fluid (GM approved)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Equinox EV Owner\'s Manual says it twice: Vehicle Care reads \'use only <b>GM approved DOT 4 brake fluid</b> from a clean, sealed container,\' and the Recommended Fluids table (p. 327) lists \'Hydraulic Brake System — GM approved DOT 4 Hydraulic Brake Fluid.\' Note this EV steps UP a grade from the DOT 3 that older GM cars (and the gas-car fleet generally) call for — do not pour DOT 3 from the shelf stock out of habit, and never use DOT 5 silicone. GM\'s maintenance schedule for this car puts brake-fluid replacement on a time cycle (the manual\'s schedule; Chevrolet EV guidance runs 2–3 years / about 5 years by edition — follow your car\'s book), because the fluid absorbs water while regenerative braking leaves the pedal barely used. No GM bottle number is printed here — the manual specifies the fluid by approval, not by bottle. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Electric Drive Unit Fluid — 2024–2025 Chevrolet Equinox EV (DEXRON ULV ATF)',
+        oemBrand: 'Chevrolet spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid',
+        rows: [
+          { brand: 'Chevrolet spec', part: 'DEXRON ULV ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: 'DEXRON ULV ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — there is no \'transmission\' to service in the gas-car sense, but the single-speed electric drive unit is a gearbox with fluid in it, and the Equinox EV Owner\'s Manual\'s Recommended Fluids table (p. 327) names that fluid exactly: <b>Electric Drive Unit — DEXRON ULV Automatic Transmission Fluid</b>. ULV is GM\'s ultra-low-viscosity DEXRON — it is NOT interchangeable with the DEXRON-VI that fills GM\'s gas-car automatics, and a bottle that just says \'DEXRON\' is not close enough. The manual gives no owner service interval or fill procedure for the drive unit (it sits in the dealer-service column with the cooling systems), so treat this entry as the spec to hand a shop, not a DIY invitation: opening the drive unit is high-voltage-adjacent work. No ACDelco bottle number was verified for this fluid from a GM source this pass, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Chevrolet Equinox EV (AGM/VRLA — ACDelco EREV LN2, GM 88866188)',
+        oemBrand: 'ACDelco (GM)', oemPart: 'GM 88866188 (ACDelco Silver EREV AGM, BCI Group LN2)',
+        rows: [
+          { brand: 'ACDelco (GM)', part: '88866188 (EREV AGM LN2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (GM)', part: '88866188 (EREV AGM LN2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Two GM sources agree on this one. The Equinox EV Owner\'s Manual: the 12V battery is an <b>Absorbent Glass Mat (AGM) / VRLA</b> battery, maintenance-free — \'installation of a standard 12-volt battery will result in reduced 12-volt battery life\' — charge it only on the AGM setting (14.8V limit), and \'refer to the replacement number shown on the original battery label\' when replacing. Chevrolet\'s own Accessories catalog then names the service battery for this car: the <b>ACDelco Silver EREV AGM, BCI Group LN2, GM part 88866188</b> (24-month warranty), whose fitment table lists the Equinox EV (LT) 2024–2027 by name alongside the Blazer EV. <b>Traps:</b> the gas Equinox\'s big Group 48/H6-class batteries do not belong in this car — the EV takes the compact LN2 EREV battery — and a generic \'H7 / 760 CCA\' figure circulating in spec roundups for this car was NOT confirmed by any GM source and is not used here. A dead 12V battery immobilises the EV even with a full traction battery, because the contactors need 12V to close. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Front Brake Pads — 2024–2025 Chevrolet Equinox EV (FMSI D2371 shape — GM number held)',
+        oemBrand: 'GM spec', oemPart: 'Front pad set, FMSI D2371 shape (GM number held)',
+        rows: [
+          { brand: 'Bendix', part: 'CFC2371 (D2371 shape)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Front brake pads (D2371 shape)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Shape-verified entry — the friction makers\' own catalog data names the Equinox EV 2024–2026 for the <b>FMSI D2371</b> front pad shape (Dynamic Friction\'s catalog: ceramic set, FMSI 9600-D2371, hardware and shims included; Bendix sells the same shape as its <b>CFC2371</b> front ceramic set and names the Equinox EV). The car wears 17 in front sliding-caliper discs with DuraLife rotors and full regenerative braking, so the pads are long-lived — the service reality is corrosion and seized hardware from disuse, which is why Chevrolet guidance includes annual brake inspection and cleaning. <b>Held:</b> the GM Genuine / ACDelco pad number — no GM source retrieved this pass prints it for the EV, so the OEM number stays held rather than borrowed from the Blazer EV or the gas Equinox, whose pads do not interchange with these. Order by the D2371 shape and confirm against the old pads. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Rear Brake Pads — 2024–2025 Chevrolet Equinox EV (rear discs + electric parking brake — pad number held)',
+        oemBrand: 'GM spec', oemPart: 'Rear pad set (number held)',
+        rows: [
+          { brand: 'GM spec', part: 'Rear brake pads (confirm shape first)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Rear brake pads (confirm shape first)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no rear pad number or shape is printed for this car yet.</b> What IS verified: unlike its Volkswagen ID.4 rival, the Equinox EV is a <b>four-wheel-disc</b> car — 17 in rear sliding-caliper discs with DuraLife rotors per the car\'s published specification — with an electric parking brake built into the rear calipers, so rear pad service needs the calipers put into service mode / retracted electronically before the pistons will move; never force them back with a clamp. Neither a GM source nor a friction maker\'s own catalog retrieved this pass scopes a rear pad shape cleanly to the Equinox EV by name (the front D2371 shape IS verified — see the front entry — but the rear shape is a different part and was not assumed from it), so the number stays held. <b>Trap:</b> Bosch BE2374H and the other D2374-family rear pads widely listed for \'Equinox\' are GAS Equinox pads — the name match is the trap; do not order them for the EV on a name alone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'A/C Refrigerant — 2024–2025 Chevrolet Equinox EV (R1234yf — confirm on the underhood label)',
+        oemBrand: 'Chevrolet spec', oemPart: 'R1234yf (charge type/amount on the underhood label)',
+        rows: [
+          { brand: 'Chevrolet spec', part: 'R1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: 'R1234yf refrigerant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Equinox EV Owner\'s Manual itself refuses to print the refrigerant in the book: its Capacities table says \'for the air conditioning system refrigerant charge type and amount, see the refrigerant label under the hood,\' and its Climate Controls section adds that every vehicle carries that underhood label identifying its refrigerant and that the system \'should only be serviced by trained and certified technicians.\' Platform sources for GM\'s Ultium EVs (the Equinox EV\'s family — Blazer EV, Lyriq and the rest) consistently service these systems with <b>R1234yf</b>, and GM\'s own R1234yf service bulletin framework covers its R1234yf-equipped fleet — but the label on YOUR car is the final authority, so read it before any service. On this car the refrigerant loop is also the battery\'s cooling and heat-pump heating system (Ultium Energy Recovery), so a refrigerant-charge fault (e.g. DTC P0534) can cut DC fast charging and raise high-voltage warnings — it is never just a comfort issue, and topping up without finding the leak only buys the fault back. No verified specific listing yet — grey rows.'
+      },
+      // Batch 282: Cadillac Lyriq + GMC Hummer EV Pickup (18) — built 2026-12-08.
+{
+        partId: 'cabin-air-filter', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Cadillac Lyriq (GM 13540923 / ACDelco CF206C)',
+        oemBrand: 'GM (OEM)', oemPart: '13540923 (ACDelco CF206C)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'CF206C (GM 13540923)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: '13540923', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Passenger compartment air filter — the Lyriq Owner\'s Manual\'s Maintenance Replacement Parts table (printed in the 2023 and 2024 manuals) lists GM <b>13540923</b> / ACDelco <b>CF206C</b> for this car by name. Replace every <b>22,500 miles or 24 months</b>, sooner in heavy traffic, dust or poor air quality. <b>Trap:</b> ACDelco <b>CF185</b> (GM 13508023) is the cabin filter for the Hummer EV and a long list of other GM cars — it is NOT this car\'s filter, and GM-family habit will sell you the wrong one; the Lyriq takes the CF206C. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Wiper Blades — 2023–2025 Cadillac Lyriq (26 in driver / 18 in passenger)',
+        oemBrand: 'GM (OEM)', oemPart: '84732989 (driver) / 84732990 (passenger)',
+        rows: [
+          { brand: 'GM (OEM)', part: '84732989 (26 in, driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: '84732990 (18 in, passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Uneven pair from the Lyriq manual\'s own parts table: driver side <b>66 cm (26 in)</b>, GM <b>84732989</b>; passenger side <b>46 cm (18 in)</b>, GM <b>84732990</b> — neither blade carries an ACDelco number in the manual (shown as —). The two sides do NOT interchange. The Lyriq has <b>no rear wiper</b> in the manual\'s table — do not let a three-blade \'full set\' listing add one. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Coolant — 2023–2025 Cadillac Lyriq (ACDelco Premix DEX-COOL 50/50 — dealer service)',
+        oemBrand: 'GM spec', oemPart: 'ACDelco Premix (50/50 DEX-COOL + de-ionized water)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'Premix DEX-COOL 50/50 (de-ionized)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'Premix DEX-COOL 50/50 (de-ionized)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — there is no engine, but the battery and power-electronics coolant circuits are filled with one specified product. The Lyriq manual\'s Recommended Fluids table reads: <b>\'Use only ACDelco Premix (50/50 mixture of de-ionized water and DEX-COOL Coolant).\'</b> The 2023 manual puts total cooling-system capacity at <b>10.8 L (11.4 qt)</b> across the circuits, and the schedule drains and fills the circuits at <b>150,000 miles or 5 years</b>. <b>Traps:</b> DEX-COOL CONCENTRATE mixed with tap or even distilled water is not the specified product — the premix is made with DE-IONIZED water for the high-voltage cooling loops — and the manual treats circuit service as qualified-technician work (the caps are tamper-resistant). No bottle number is printed here: the manual names the premix but prints no bottle number, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Brake Fluid — 2023–2025 Cadillac Lyriq (GM approved DOT 4)',
+        oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 hydraulic brake fluid',
+        rows: [
+          { brand: 'GM spec', part: 'DOT 4 brake fluid (GM approved)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'DOT 4 brake fluid (GM approved)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Lyriq manual\'s Recommended Fluids table specifies <b>GM approved DOT 4 Hydraulic Brake Fluid</b> for the hydraulic brake system, and the maintenance schedule replaces the brake fluid on a <b>5-year</b> cycle. <b>Traps:</b> most older GM cars take DOT 3 — this EV takes <b>DOT 4</b>, so do not top it up from GM habit — and never use DOT 5 (silicone), a different chemistry that does not belong in this system. Regenerative braking does most of the stopping, but the hydraulic fluid still ages by absorbing moisture. No bottle number was verified for this car from a primary source this pass, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Electric Drive Unit Fluid — 2023–2025 Cadillac Lyriq (DEXRON ULV)',
+        oemBrand: 'GM spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'DEXRON ULV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'DEXRON ULV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Lyriq has no transmission in the gas-car sense; its electric drive unit(s) are lubricated with <b>DEXRON ULV Automatic Transmission Fluid</b>, the fluid the manual\'s Recommended Fluids table names for the Electric Drive Unit. Dual-motor (eAWD) cars have <b>TWO</b> drive units — front and rear — each with its own fluid. The schedule changes the fluid on the <b>severe-service schedule at 45,000 miles</b>; no normal-service interval is printed. <b>Serious trap:</b> DEXRON-VI is NOT a substitute — ULV is a different, lower-viscosity fluid family, and the wrong fluid can damage the drive unit. Drive-unit fluid service is normally dealer-level work. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2023, y1: 2025,
+        title: '12V Battery — 2023–2025 Cadillac Lyriq (Group 47 / H5 AGM — ACDelco 47AGM)',
+        oemBrand: 'ACDelco application data', oemPart: 'BCI Group 47 (H5 / LN2), AGM — ACDelco 47AGM',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '47AGM (Group 47 AGM)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '47AGM (Group 47 AGM)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Application-data entry — the Lyriq still runs a 12V low-voltage battery for its computers and controls (separate from the high-voltage Ultium pack). ACDelco\'s application data for this car names its <b>47AGM</b>: <b>BCI Group 47 (H5 / LN2)</b>, AGM, with the car\'s minimum requirement at <b>600 CCA / 100 RC</b> — Deka and Exide application listings naming the Lyriq agree on Group 47/H5, AGM-required and the same OE ratings. <b>AGM is required</b> — the listings state an AGM valve-regulated battery must be fitted, and the battery is vented to outside the car; do not fit a flooded battery. As always, the group size and ratings printed on the battery coming out win if they disagree. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Tires — 2023–2025 Cadillac Lyriq (265/50R20 or 275/40R22 — self-sealing)',
+        oemBrand: 'Cadillac spec', oemPart: '265/50R20 (20 in wheels) / 275/40R22 (22 in wheels), self-sealing',
+        rows: [
+          { brand: 'Cadillac spec', part: '265/50R20 (self-sealing)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Cadillac spec', part: '275/40R22 (self-sealing)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes from GM\'s own Lyriq specification sheets (2023, 2024 and 2026 sheets agree): <b>265/50R20 all-season, self-sealing</b> on the standard 20 in wheels, and <b>275/40R22 all-season low-profile, self-sealing</b> on the optional 22 in wheels. The Lyriq manual is explicit that a replacement tire must be a <b>self-sealing tire</b> — the car carries no spare. Rotate every <b>7,500 miles</b> per the maintenance schedule, and always confirm the size on the driver-door tire placard before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Lug Nuts / Wheel Nut Torque — 2023–2025 Cadillac Lyriq (140 lb ft)',
+        oemBrand: 'Cadillac spec', oemPart: 'Wheel nut torque 140 lb ft (190 N·m) — nut part number held',
+        rows: [
+          { brand: 'Cadillac spec', part: 'Wheel nuts (torque 140 lb ft)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Cadillac spec', part: 'Wheel nuts (torque 140 lb ft)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Torque entry — the Lyriq manual\'s Capacities and Specifications table specifies <b>wheel nut torque 190 N·m (140 lb ft)</b> — far above the ~100 lb ft of a gas Cadillac crossover, so do not torque this car from habit. Tighten in a star pattern with a torque wrench. <b>Held:</b> the wheel-nut part number and thread size were not verified from a GM source this pass, so no nut is specified here — match the nuts on the car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Key Fob (Remote Key) Battery — 2023–2025 Cadillac Lyriq (CR2450)',
+        oemBrand: 'Cadillac spec', oemPart: 'CR2450 (lithium)',
+        rows: [
+          { brand: 'Cadillac spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Cadillac spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Lyriq manual\'s remote-key Battery Replacement section reads: <b>\'Insert the new battery, positive side facing up. Replace with a CR2450 or equivalent battery.\'</b> <b>Trap:</b> most GM fobs take a CR2032 — this one does NOT; it takes the larger, thicker <b>CR2450</b>, and a CR2032 dropped in will sit loose and cut out. If the fob battery dies completely, the manual\'s start procedure is to place the remote key in the rear cupholder, buttons facing down, then press the brake and POWER. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 GMC Hummer EV Pickup (GM 13508023 / ACDelco CF185)',
+        oemBrand: 'GM (OEM)', oemPart: '13508023 (ACDelco CF185)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'CF185 (GM 13508023)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: '13508023', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Passenger compartment air filter — the Hummer EV manual\'s Maintenance Replacement Parts table lists GM <b>13508023</b> / ACDelco <b>CF185</b>, and the SAME table appears in the 2022, 2023 and 2024 manuals, so one filter covers the run. Replace every <b>22,500 miles or 24 months</b>, sooner in heavy traffic, dust or poor air quality. <b>Trap:</b> the Cadillac Lyriq — the Hummer\'s Ultium platform-mate — takes a DIFFERENT filter (CF206C / 13540923); platform-mates do not share this part, so do not order by platform. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Wiper Blades — 2022–2025 GMC Hummer EV Pickup (THREE blades — 14 in, GM 86816403)',
+        oemBrand: 'GM (OEM)', oemPart: '86816403 (all three positions)',
+        rows: [
+          { brand: 'GM (OEM)', part: '86816403 (14 in — one blade)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: '86816403 (14 in — one blade)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This truck has <b>THREE</b> windshield wipers — driver, CENTER and passenger — and the Hummer EV manual\'s parts table gives all three positions the same blade: <b>360 mm (14 in)</b>, GM <b>86816403</b>, no ACDelco number (shown as —). A full change takes <b>three of the same blade</b>. <b>Traps:</b> a standard two-blade \'pair\' listing leaves the center wiper old, and full-size-truck blade sizes (22 in and up) do not fit this windshield — the three short blades are how the wide, upright glass gets covered. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Coolant — 2022–2025 GMC Hummer EV Pickup (ACDelco Premix DEX-COOL 50/50 — dealer service)',
+        oemBrand: 'GM spec', oemPart: 'ACDelco Premix (50/50 DEX-COOL + de-ionized water)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'Premix DEX-COOL 50/50 (de-ionized)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'Premix DEX-COOL 50/50 (de-ionized)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — there is no engine, but the battery and power-electronics coolant circuits are filled with one specified product. The Hummer EV manual\'s Recommended Fluids table reads: <b>\'Use only ACDelco Premix (50/50 mixture of de-ionized water and DEX-COOL Coolant).\'</b> The schedule drains and fills the cooling system at <b>150,000 miles or 6 years</b>. <b>Traps:</b> DEX-COOL CONCENTRATE mixed with tap or even distilled water is not the specified product — the premix is made with DE-IONIZED water for the high-voltage cooling loops — and circuit service is qualified-technician work. No bottle number is printed here: the manual names the premix but prints no bottle number, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Brake Fluid — 2022–2025 GMC Hummer EV Pickup (GM approved DOT 4)',
+        oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 hydraulic brake fluid',
+        rows: [
+          { brand: 'GM spec', part: 'DOT 4 brake fluid (GM approved)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'DOT 4 brake fluid (GM approved)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Hummer EV manual\'s Recommended Fluids table specifies <b>GM approved DOT 4 Hydraulic Brake Fluid</b>, and the schedule replaces the brake fluid <b>every five years</b>. On a truck this heavy — over 9,000 lb in early trims — the hydraulic brakes are the backup to regenerative braking, not an afterthought. <b>Traps:</b> most older GM trucks take DOT 3 — this EV takes <b>DOT 4</b> — and never use DOT 5 (silicone), a different chemistry. No bottle number was verified for this truck from a primary source this pass, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Electric Drive Unit Fluid — 2022–2025 GMC Hummer EV Pickup (DEXRON ULV)',
+        oemBrand: 'GM spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'DEXRON ULV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'DEXRON ULV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Hummer EV has no gas-truck transmission; its electric drive units are lubricated with <b>DEXRON ULV Automatic Transmission Fluid</b>, the fluid the manual\'s Recommended Fluids table names for the Electric Drive Unit. Depending on trim there are <b>two or three motors in two drive units</b> (front and rear) — each unit has its own fluid. The manual schedules drive-unit fluid service on the <b>severe-service schedule at 45,000 miles</b>; no normal-service interval is printed. <b>Serious trap:</b> DEXRON-VI is NOT a substitute — ULV is a different, lower-viscosity fluid family, and the wrong fluid can damage the drive unit. Service is normally dealer-level work. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'washer-fluid', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Windshield Washer Fluid — 2022–2025 GMC Hummer EV Pickup (spec)',
+        oemBrand: 'GM spec', oemPart: 'Automotive windshield washer fluid (regional freeze protection)',
+        rows: [
+          { brand: 'GM spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Hummer EV manual\'s Recommended Fluids table specifies <b>automotive windshield washer fluid that meets regional freeze protection requirements</b> — with THREE wipers sweeping a wide, upright windshield, this truck works its washer system hard, and plain water is not a substitute (it freezes and cleans poorly). GM publishes no washer-fluid part number in the manual, so none is printed here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Tires — 2022–2025 GMC Hummer EV Pickup (LT305/55R22 or LT305/70R18 — 35 in)',
+        oemBrand: 'GMC spec', oemPart: 'LT305/55R22 (22 in wheels) / LT305/70R18 (Extreme Off-Road Package)',
+        rows: [
+          { brand: 'GMC spec', part: 'LT305/55R22', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'LT305/70R18', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes from GMC\'s own Hummer EV Pickup data: the standard fitment is <b>LT305/55R22 Goodyear Wrangler Territory AT</b> on 22 in wheels, and trucks with the <b>Extreme Off-Road Package</b> run <b>LT305/70R18 Goodyear Wrangler Territory MT</b> on 18 in wheels — both are 35 in tires, but they do NOT interchange across wheel sizes. There is <b>no spare</b> as standard — the truck carries a tire inflator kit — so a sidewall failure means a tow, not a change. Rotate every <b>7,500 miles</b> per the maintenance schedule, and always confirm the size on the driver-door tire placard before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Lug Nuts / Wheel Nut Torque — 2022–2025 GMC Hummer EV Pickup (140 lb ft)',
+        oemBrand: 'GMC spec', oemPart: 'Wheel nut torque 140 lb ft (190 N·m) — nut part number held',
+        rows: [
+          { brand: 'GMC spec', part: 'Wheel nuts (torque 140 lb ft)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'Wheel nuts (torque 140 lb ft)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Torque entry — the Hummer EV manuals\' Capacities and Specifications tables specify <b>wheel nut torque 190 N·m (140 lb ft)</b>, the same figure in the 2022 through 2026 manuals. On a 9,000 lb truck on 35 in tires, under-torqued nuts are a wheel-off risk — tighten in a star pattern with a torque wrench and re-check after the first miles. <b>Held:</b> the wheel-nut part number and thread size were not verified from a GM source this pass, so no nut is specified here — match the nuts on the truck. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Key Fob (Remote Key) Battery — 2022–2025 GMC Hummer EV Pickup (CR2032)',
+        oemBrand: 'GMC spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'GMC spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Hummer EV manual\'s remote-key Battery Replacement section reads: <b>\'Insert the new battery, positive side toward the back cover. Replace with a CR2032 or equivalent battery.\'</b> <b>Trap:</b> the Cadillac Lyriq — this truck\'s Ultium platform-mate — takes a CR2450, NOT a CR2032; the two GM EV fobs do not share a cell, so do not order by platform. If the fob battery dies completely, the manual\'s start procedure is to place the remote key in the rear cupholder, then press the brake pedal and POWER. No verified specific listing yet — grey rows.'
+      },
+      // Batch 283: Porsche Taycan + 911 (992) (18) — built 2026-12-08.
+{
+        partId: 'cabin-air-filter', make: 'Porsche', model: 'Taycan', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Porsche Taycan (particle filter — genuine number held)',
+        oemBrand: 'Porsche spec', oemPart: 'Particle filter element (genuine number held — see note)',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'FP 32 007 (FreciousPlus)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 32 007 (FreciousPlus)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Porsche\'s Taycan Maintenance booklet lists <b>\'Particle filter: replace filter element\'</b> on the service schedule (every 2 years / 20,000 miles class), and the factory-fit type is an activated-carbon element. MANN-FILTER\'s <b>FP 32 007</b> FreciousPlus cross data for this filter family lists the Taycan pre-filter numbers <b>9J1820155A / 9J1820155B</b> alongside the Panamera 971819429 family, and Corteco\'s maker data fits its Taycan application to the same 317 x 225 x 32 mm element family. <b>Held, honestly:</b> the genuine Porsche number for the Taycan\'s main cabin element was not confirmed against a Porsche/PET source this pass, so none is printed — order by the MANN number and compare the old element\'s size and number before fitting. <b>Trap:</b> the Taycan is NOT the Macan/Cayenne car — their cabin elements (PAB81943920 / PAB81943900) are different parts. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Porsche', model: 'Taycan', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Porsche Taycan (Porsche DOT 4, 00004321082)',
+        oemBrand: 'Porsche (OEM)', oemPart: '00004321082',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '00004321082 (DOT 4 LV, 1 L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '00004321082 (DOT 4 LV, 1 L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Porsche <b>00004321082</b> — the Taycan Maintenance booklet instructs <b>\'Change brake fluid (use only original Porsche brake fluid)\'</b> every <b>2 years</b>, and 00004321082 is Porsche\'s current original DOT 4 LV bottle, the same bottle verified in this catalog for the Macan from PET data and for the Cayenne 9Y0 from Porsche\'s own ATI bulletin. The Taycan owner\'s manual is explicit: <b>do not change the brake fluid yourself</b> — the car blends regenerative and friction braking, and the system is bled with Porsche test equipment. Do not use DOT 5 silicone, and do not substitute the older Porsche fluid 00004330552. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Porsche', model: 'Taycan', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Porsche Taycan (G12++ / VW TL 774 G spec, bottle number held)',
+        oemBrand: 'Porsche spec', oemPart: 'G12++ (VW TL 774 G), pink — genuine bottle number held',
+        rows: [
+          { brand: 'Porsche spec', part: 'G12++ / TL 774 G coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'G12++ / TL 774 G coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Taycan owner\'s manual\'s Coolant chapter specifies the fill by its VW standard: <b>G12++ / VW TL 774 G</b>, pink, mixed 50/50 with distilled water. This coolant serves the battery, motors and power-electronics thermal circuits — there is no engine, but the cooling system is just as chemistry-critical. The manual notes the coolant reservoir is pressurised and contains hot coolant even on an EV. <b>Never</b> mix with conventional green coolant — silicate gel risk. <b>Held:</b> the genuine Porsche bottle number was not confirmed against a Porsche/PET source this pass, so none is published. <b>Note:</b> this differs from the G13 (TL 774 J) spec carried for Porsche\'s combustion cars in this catalog — do not carry a G13 assumption onto the Taycan without checking your car\'s manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Porsche', model: 'Taycan', motor: 'Electric', y0: 2020, y1: 2024,
+        title: '12V Battery — 2020–2024 Porsche Taycan (LITHIUM LiFePO4 — not AGM, genuine number held)',
+        oemBrand: 'Porsche spec', oemPart: '12V lithium (LiFePO4) — genuine number held, match the old label',
+        rows: [
+          { brand: 'Porsche spec', part: '12V lithium battery (match the old label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: '12V lithium battery (match the old label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Chemistry warning — the Taycan owner\'s manual has a dedicated <b>\'12-volt battery\'</b> chapter for a <b>12-volt LITHIUM battery</b>: it is automatically disconnected from the vehicle electrical system when its charge runs low (and reconnected when charged), it lives <b>under a plastic cover in the front luggage compartment</b>, and Porsche directs that removal/installation is qualified-workshop work only. <b>Traps:</b> a conventional lead-acid or AGM battery is the WRONG chemistry for this car — AGM listings carried over from Porsche\'s combustion cars must not be fitted — and the high-voltage traction battery is a completely separate, Porsche-network-only component, not this part. <b>Held:</b> the genuine Porsche battery number (the circulating 9J1915105-family candidate rests on marketplace listings only, no Porsche/PET source this pass), so none is printed — match the number and rating on the old battery\'s label and order by VIN. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Porsche', model: 'Taycan', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Front Brake Pads — 2020–2024 Porsche Taycan (standard steel brake, OE 9J1698151J)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9J1698151J (standard steel brake)',
+        rows: [
+          { brand: 'Brembo', part: 'P65017 (WVA 24553 / D1349 shape)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P65017 (WVA 24553 / D1349 shape)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9J1698151J', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Standard steel-brake car: pad set <b>9J1698151J</b> — PET data (teile.com, Taycan 9J1 front disc brake page) lists it as the front pad set for the standard brake, Taycan 2020-today. The maker shape behind it is the big Brembo D1349 family: Brembo\'s <b>P65017</b> application data names the Taycan (Base / 4S / Turbo, 2020–2024) at the front axle, not for carbon-ceramic discs, and Zimmermann\'s 24553 cross lists the 9J1698151 family (incl. suffix D) for the Taycan. <b>Two other brakes exist and do NOT interchange:</b> PSCB cars (white calipers) take pad <b>9J1698151M</b>, and PCCB cars (yellow calipers, ceramic discs) take their own parts — neither is this entry. Because regenerative braking does most of the slowing, Taycan pads often die of corrosion and age rather than wear — inspect the discs with the pads. The wear sensor is a separate part. Confirm by PR code/VIN before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Porsche', model: 'Taycan', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Rear Brake Pads — 2020–2024 Porsche Taycan (OE family 9J1698451A, Brembo P 65 031)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9J1698451A (family A / F — Turbo cars: 9J1698451L)',
+        rows: [
+          { brand: 'Brembo', part: 'P 65 031 (WVA 25691)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 65 031 (WVA 25691)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9J1698451A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Main rear family: OEM <b>9J1698451A / F</b> → Brembo <b>P 65 031</b> (WVA 25691, 187 x 82 mm, prepared for a wear indicator, not for carbon-ceramic discs) — Brembo\'s application data fits P 65 031 to the Taycan (Y1A) sedan and Cross Turismo across Base / 4S / GTS / Turbo for PR numbers 2EP / 2EV against exactly those OE references. <b>Second design disclosed:</b> PET data lists a separate Turbo rear set, <b>9J1698451L</b> (teile.com, Taycan 9J1 rear disc brake — Turbo page) — if your car is a Turbo/Turbo S, verify which suffix your VIN takes before ordering; the suffixes are revisions/families of the rear set, not a guarantee of interchange. Electric parking brake: put the rear brakes in service mode before pushing the pistons back. PCCB cars excluded. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Porsche', model: 'Taycan', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Front Brake Rotors — 2020–2024 Porsche Taycan (standard steel brake, 360 mm — left 9J1615301A)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9J1615301A (left, 360 x 36 mm) — right side by VIN',
+        rows: [
+          { brand: 'Zimmermann', part: '460.4553.54 (left)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Zimmermann', part: '460.4553.54 (left)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9J1615301A (left)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Standard steel-brake front disc, <b>360 x 36 mm</b>, directional and side-specific: left <b>9J1615301A</b> — Porsche\'s own Technical Information WPT0 (filed with NHTSA) lists 9J1615301A as the front-axle-left brake disc for Taycan cars with the integrated-carrier steel brake (M-No. 1LR / 1LS), and Zimmermann\'s maker data for its <b>460.4553.54</b> left disc (360 mm, min. thickness 34 mm) cross-references exactly 9J1 615 301 A for the Taycan. <b>Held:</b> the right-side OE number was not captured in a primary source this pass — order the right disc by VIN as the A-suffix counterpart, never by guessing the 302 form. <b>Excluded:</b> PSCB discs are a different, coated part (PET front disc PAD615301, left, for the white/black-caliper 19-inch brake) and PCCB ceramic discs are different again — neither is this entry. Sold each — replace in pairs, and check Taycan discs for corrosion scoring, not just thickness. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Porsche', model: 'Taycan', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Rear Brake Rotors — 2020–2024 Porsche Taycan (standard steel brake, 358 mm — disc number held)',
+        oemBrand: 'Porsche spec', oemPart: 'Rear disc, 358 mm steel (genuine number held — see note)',
+        rows: [
+          { brand: 'Porsche spec', part: 'Rear brake disc 358 mm (match the old disc)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'Rear brake disc 358 mm (match the old disc)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no rear disc number is printed for this car yet.</b> What is verified: the standard-brake Taycan (Base / 4 / 4S) runs <b>358 mm internally vented rear discs</b> with 4-piston fixed calipers (Porsche\'s own model data for the car), against 360 mm fronts. No primary or PET source retrieved this pass scopes a rear disc part number cleanly to the 2020–2024 Taycan by name, so the number stays held rather than guessed from the shared J1-platform Audi e-tron GT parts bin — Taycan and e-tron GT parts must never be assumed interchangeable without a part-number check. <b>Excluded:</b> PSCB rear discs (365 mm class) and PCCB rear discs (410 mm class) are different parts. On an EV the rear discs corrode from disuse long before they wear thin — a scored, rust-ridged disc is a replacement, not a machining candidate. Order by VIN at a Porsche counter until the number verifies. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Porsche', model: 'Taycan', motor: 'Electric', y0: 2020, y1: 2024,
+        title: 'Wiper Blades — 2020–2024 Porsche Taycan (26 in driver / 20 in passenger)',
+        oemBrand: 'Blade size spec', oemPart: '26 in (driver) / 20 in (passenger) — genuine set number held',
+        rows: [
+          { brand: 'Bosch', part: 'Clear Advantage set 26 in + 20 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Clear Advantage set 26 in + 20 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pair of two different sizes: <b>26 in driver side, 20 in passenger side</b> — Bosch\'s Clear Advantage front set is listed for the Taycan by year at exactly 26 in + 20 in, and independent Bosch ICON fitment data for the Taycan agrees on 26 in / 20 in. The Taycan owner\'s manual requires the wipers be put in the service position before blades are changed — follow it, because the arms rest below the hood edge. Cross Turismo / Sport Turismo cars have a rear blade — its size and Porsche number are held this pass, so match the old rear blade. <b>Held:</b> the genuine Porsche front wiper-set number — not verified from a Porsche source this pass, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Porsche', model: '911', engine: '3.0L Carrera', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Porsche 911 (992 — Carrera 3.0L, OE 0PB115351A)',
+        oemBrand: 'Porsche (OEM)', oemPart: '0PB115351A',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '0PB115351A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '0PB115351A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge for the 3.0L twin-turbo Carrera cars (Carrera / 4 / S / 4S / GTS / Targa / Dakar): Porsche <b>0PB115351A</b> (base form 0PB115351) — the genuine-Porsche catalog data for the 992 Carrera lists this cartridge (MAHLE is the maker brand on the same listing), and Porsche\'s own Technical Information for the flat-six family names 0PB115351 as the oil filter, 1 piece. Fit the new housing O-ring supplied for the housing at every change. <b>Trap — second design in the same model:</b> the 3.8L Turbo / Turbo S cars take a DIFFERENT cartridge, <b>0PB115466</b> (the EA839-family element also used by the Macan V6 in this catalog) — the two do not interchange, so a Turbo owner must not order this entry\'s number. The GT3\'s filter was not verified this pass and is not printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Porsche', model: '911', engine: '3.0L Carrera', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Porsche 911 (992 — Carrera 3.0L, OE 992129620)',
+        oemBrand: 'Porsche (OEM)', oemPart: '992129620 (later form 992129620A)',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '992129620', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '992129620', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element <b>992129620</b> (later suffix A) — the genuine-Porsche catalog lists 992129620 and 992129620A for the 911 (992) 2020–2024 by name; BMC\'s performance cross for this car is its FB01075 set. Porsche\'s schedule replaces the engine air filter every <b>40,000 miles / 4 years</b>. <b>Trap — Turbo cars differ:</b> the 3.8L Turbo / Turbo S uses a left + right PAIR (992129620B left / 992129620C right in the genuine catalog data for the 992 Turbo) — a Turbo takes two elements, not this single one, so check which side and how many before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Porsche', model: '911', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filters — 2020–2024 Porsche 911 (992 — TWO elements: 992819429 intake + 9P1819631 blower)',
+        oemBrand: 'Porsche (OEM)', oemPart: '992819429 (air intake housing) + 9P1819631 (blower housing)',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '992819429 (intake housing element)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '992819429 (intake housing element)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9P1819631 (blower housing element)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'TWO-element entry — the 992, like the 991 before it, filters the cabin air in <b>two places</b>, and changing only one leaves the job half done: (1) the cowl / air-intake-housing element <b>992819429</b> (PET body page 813-20 \'Particle filter, cowl panel cover\' for the 992; the MANN-made version is the -M63 listing in the genuine catalog data), and (2) the blower-housing element <b>9P1819631</b> (genuine Porsche; the maker version is MicronAir). Porsche\'s schedule replaces the particle filter at the intermediate service (20,000 miles / 2 years class). <b>Trap:</b> listings that sell \'the\' 992 cabin filter as a single element are only ever selling one of these two — check which housing you are opening before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Porsche', model: '911', engine: '3.0L Carrera', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Porsche 911 (992 — Carrera 3.0L, OE 0PB905612, set of 6)',
+        oemBrand: 'Porsche (OEM)', oemPart: '0PB905612 (Bosch ZR5NPP332S)',
+        rows: [
+          { brand: 'Bosch', part: 'ZR5NPP332S', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'ZR5NPP332S', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '0PB905612', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6, Carrera-family cars only (Carrera / 4 / S / 4S / GTS / Targa, 2020–2024). Porsche <b>0PB905612</b> is the Bosch <b>ZR5NPP332S</b> — the genuine-Porsche listing for 0PB905612 names the plug as Bosch ZR-5-NPP-332-SBP and scopes it to the 911 (992) 2020–2024 Carrera range by name. A 14 mm bi-hex (12-point) thin-wall socket is required. Porsche\'s schedule: plugs every <b>30,000 miles / 3 years</b> on the 992. Plugs arrive pre-gapped (the factory setting reported for this plug is 0.028 in — check, do not bend the fine-wire electrode). <b>Out of scope:</b> the GT3 takes its own plug (9GT905612A, verified for the GT3 only) and the 3.8L Turbo\'s plug number was not verified this pass — neither is printed here, and this Carrera plug must not be stretched to either car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Porsche', model: '911', engine: '3.0L Carrera', y0: 2020, y1: 2024,
+        title: 'Engine Oil — 2020–2024 Porsche 911 (992 — Carrera, Porsche C40, 0W-40)',
+        oemBrand: 'Porsche spec', oemPart: 'Porsche C40 — SAE 0W-40',
+        rows: [
+          { brand: 'Porsche spec', part: 'C40 0W-40', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'C40 0W-40', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 992 Carrera takes <b>Porsche C40</b> oil (VW 511 00 class), SAE <b>0W-40</b>: Porsche\'s own approved-oils allocation puts the 992 Carrera on C40 from its first model year, and the genuine-catalog oil-change kits for this car are built with a C40 0W-40 oil. Porsche\'s rule from MY2021 is that <b>only 0W- oils may be used</b> — a 5W-40 that was fine in a 991 is not the answer here. Fill is about <b>8.3 L with the filter</b> per the factory service data, but fill to the electronic level readout, never to a printed capacity alone. Change every 10,000 miles / 1 year. <b>Out of scope:</b> the GT3 / GT3 RS takes the separate <b>C40 GT</b> approval — do not apply this entry to a GT car. The oil-spec sticker / manual for your exact year outranks this table. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Porsche', model: '911', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Porsche 911 (992, G13 spec, bottle number held)',
+        oemBrand: 'Porsche spec', oemPart: 'G13 (VW TL 774 J), pink — genuine bottle number held',
+        rows: [
+          { brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 992\'s cooling system takes <b>G13 (VW TL 774 J)</b> pink/violet coolant, concentrate mixed 50/50 with distilled water (G12++ is the earlier approved fill and is miscible) — the same spec verified for the Macan and Panamera entries in this catalog. <b>Never</b> mix with conventional green coolant — silicate gel risk. <b>Held:</b> the genuine Porsche bottle number was not confirmed against a Porsche/PET source this pass, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Porsche', model: '911', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Porsche 911 (992, Porsche DOT 4)',
+        oemBrand: 'Porsche (OEM)', oemPart: '00004321082',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '00004321082 (DOT 4 LV, 1 L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '00004321082 (DOT 4 LV, 1 L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Porsche <b>00004321082</b> — Porsche\'s current original DOT 4 LV bottle, verified in this catalog for the Macan from PET data and for the Cayenne 9Y0 from Porsche\'s own ATI bulletin (which states that generation must use only the new Porsche AfterSales brake fluid); the 992\'s factory schedule changes brake fluid every <b>2 years</b> regardless of mileage. Do not use DOT 5 silicone, and do not substitute the older Porsche fluid 00004330552. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Porsche', model: '911', y0: 2020, y1: 2024,
+        title: '12V Battery — 2020–2024 Porsche 911 (992 — AGM 70/80 Ah OR LiFePO4 60 Ah, match your car)',
+        oemBrand: 'Porsche (OEM)', oemPart: '992915105A (AGM 70 Ah) / 992915105B (AGM 80 Ah) — lithium cars differ, see note',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '992915105A (AGM 70 Ah)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '992915105B (AGM 80 Ah)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Two-concepts entry — Porsche\'s own Service Information for the 992 states the car uses <b>two battery concepts</b>: a 12V <b>AGM lead battery</b> as the basic version, and a <b>LiFePO4 (lithium-iron-phosphate) battery</b> on cars with rear-axle steering and in cold-region markets. AGM cars: <b>992915105A</b> is the 70 Ah battery and <b>992915105B</b> the 80 Ah (the B battery is carried in the genuine-Porsche catalog). Lithium cars take a <b>60 Ah LiFePO4</b> battery (278 x 175 x 190 mm, with a data/LIN plug on the battery itself) — its genuine number varies by build and is held here, so lithium cars order by VIN. <b>Traps:</b> the two chemistries do NOT interchange — Porsche states fitting an AGM battery to a lithium-built car is not permitted — and after fitting, the new battery\'s serial number, part number, size and manufacturer MUST be registered in the gateway control unit with the PIWIS tester. The battery lives in the front luggage compartment under a plastic cover. Read the old battery\'s label before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Porsche', model: '911', engine: '3.0L Carrera', y0: 2020, y1: 2024,
+        title: 'Front Brake Pads — 2020–2024 Porsche 911 (992 — Carrera steel brakes, OE family 992698151G)',
+        oemBrand: 'Porsche (OEM)', oemPart: '992698151G (family — incl. 992698075F service form)',
+        rows: [
+          { brand: 'Brembo', part: 'P 65 041', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 65 041', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '992698151G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Carrera steel-brake front set, OEM family <b>992698151G</b> (with the 992698075F service form and the shared 9P1698151 family): Metelli\'s own datasheet for its 1254.0 set lists the 911 (992) 3.0 Carrera / S / GTS / Targa cars at the front axle, Brembo system, against OE 992698075F and 992698151G, and the Brembo shape for the family is <b>P 65 041</b> (TEXTAR 2598301 shape family). Porsche\'s own parts-withdrawal Technical Information for this car names a sibling suffix, 992698151F — the suffix letter moves with revisions, so confirm your car\'s suffix by VIN/PR code before ordering. Base Carrera cars run 330 mm front discs with 4-piston calipers; S/GTS cars run the larger brake — the PR sticker settles which pad your car takes, and when in doubt compare the shape of the pad coming off the car. <b>Excluded:</b> PSCB (white calipers) and PCCB (yellow calipers) cars take different parts that are NOT listed here. The wear sensor is a separate part. No verified specific listing yet — grey rows.'
+      },
+      // Batch 284: Mercedes-Benz G-Class + EQB (18) — built 2026-12-08.
+{
+        partId: 'oil-filter', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
+        title: 'Oil Filter (Cartridge Element) — 2019–2024 Mercedes-Benz G-Class (G 550 M176 + AMG G 63 M177)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A1761800800',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A1761800800', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hengst', part: 'E155H01 D122', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Paper cartridge element — BOTH V8s in this truck take the same one: Genuine Mercedes <b>A1761800800</b> (176 180 08 00), the M176/M177 element. Hengst\'s application data lists its <b>E155H01 D122</b> for the G63 AMG against this OE number, Mahle\'s cross for the element is OX 1236D, and FCP Euro lists the Genuine 176 180 08 00 element for the 2019–2024 G 550. On the W463A the filter housing sits on the underside of the engine by the sump — the skid plate comes off first. <b>Traps:</b> A2781800009 is the OLDER M278/M157 element — it belongs to the 2012–2018 5.5L G 63, and listings cross it sloppily onto this truck; it is not the W463A element. The 2025-on G 63 takes yet another element again — this entry stops at 2024. Oil: 10.0 US qt with the filter on both engines (see the engine-oil entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
+        title: 'Engine Air Filters (Pair) — 2019–2024 Mercedes-Benz AMG G 63 (M177 — left + right elements)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A1770940000 (left) + A1770940100 (right)',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A1770940000 (left)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'A1770940100 (right)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The M177 breathes through TWO separate panel elements, one per bank, and they are NOT interchangeable side to side: <b>A1770940000</b> is the left element, <b>A1770940100</b> the right — both carried as Genuine Mercedes and as Mann for the W463A G 63 in the specialist catalog data. Always replace them as a pair. <b>Held for the G 550:</b> the M176 G 550\'s element number is NOT printed here — FCP Euro lists a Genuine A1770940104 for the 2019–2024 G 550, but no manufacturer catalog retrieved this pass scopes an M176 element by name, so the G 550 number stays held rather than borrowed from this pair (aftermarket application data does show one panel pair serving both G-Class V8s, so expect this to close on a maker-catalog pass). <b>Trap:</b> A2780940004 is the old M278 5.5L car\'s element — different filter, do not let a 2012–2018 listing sell it to a W463A. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter (Fresh-Air Intake Housing) — 2019–2024 Mercedes-Benz G-Class (W463A)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A4638301102',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A4638301102', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-Filter', part: 'CU 25 002', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The W463A\'s main cabin filter lives in the fresh-air intake housing: Genuine Mercedes <b>A4638301102</b>. Maker cross data ties this number to the <b>MANN CU 25 002</b> family (Hengst E3900LI, Mahle LA 877) — the same element family the M176.980/M177.980 cars use — and the specialist W463A catalog carries it as Genuine and as Mann for this truck. <b>Note:</b> this truck also has a second, recirculation-side cabin element in the blower housing — its number was not verified from a primary source this pass, so it is held off this entry rather than guessed; change the intake-housing filter first, it is the one that loads up. <b>Trap:</b> A4638300018 belongs to the OLD W463 — the earlier truck\'s filter does not fit the 2019-on housing. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 Mercedes-Benz G-Class (G 550 M176 + AMG G 63 M177 — set of 8)',
+        oemBrand: 'NGK', oemPart: 'SILZKFR8F7S (97566)',
+        rows: [
+          { brand: 'NGK', part: '97566 (SILZKFR8F7S)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '97566 (SILZKFR8F7S)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of <b>8</b>. The factory plug for both W463A V8s is the <b>NGK SILZKFR8F7S</b> Laser Iridium, NGK stock <b>97566</b>: NGK\'s own 2024 catalogue lists \'G CLASS 463 Series 4.0 G63 AMG M177.980 06/18→ SILZKFR8F7S 97566 X 8\', and NGK fitment data names the 2016–2020 G 550 (the W463A M176 car) for the same plug. Factory gap <b>0.7 mm (0.028 in)</b> — the plug ships preset; do not lever on the fine iridium tip to re-gap. <b>Traps:</b> NGK 95875 (SILZKFR8D7S) looks near-identical in listings but is the M270/M276-family plug, NOT this V8\'s; and the Mercedes-boxed number for this plug was not verified from a primary source this pass (the candidate seen sits only in a no-name marketplace listing), so no Mercedes number is printed — buy the NGK number above. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
+        title: 'Engine Oil — 2019–2024 Mercedes-Benz G-Class (G 550: MB 229.52/229.61, 0W-40 only / AMG G 63: MB 229.5/229.51, 0W-40 or 5W-40 — 10.0 US qt)',
+        oemBrand: 'Mercedes-Benz spec', oemPart: 'G 550: MB 229.52 / 229.61 · AMG G 63: MB 229.5 / 229.51',
+        rows: [
+          { brand: 'Mercedes-Benz spec', part: 'MB 229.52 / 229.61 oil, SAE 0W-40 (G 550)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz spec', part: 'MB 229.5 / 229.51 oil, SAE 0W-40 or 5W-40 (AMG G 63)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the two V8s take DIFFERENT approvals, and the manuals are explicit. <b>G 550 (M176):</b> the G-Class Owner\'s Manual specifies <b>MB 229.52 or 229.61</b> and says \'Use only SAE 0W-40 viscosity class engine oils\' — no other viscosity is approved for this engine. <b>AMG G 63 (M177):</b> the AMG supplement specifies <b>MB 229.5* / 229.51</b> (MY21 book; the MY24 book prints 229.51) in <b>SAE 0W-40 or 5W-40 only</b>. Capacity is the same on both: <b>10.0 US qt (9.5 l) with the filter</b>, confirmed for the M176 in model 463 by Mercedes\' own workshop document AP18.00-P-0101GE (9.5 l). The approval printed on the bottle is what counts — a 0W-40 without the MB approval for YOUR engine is the wrong oil. <b>Out of scope:</b> the 2025-on G 550 (inline-six) and G 580 (electric) are different vehicles with different service needs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — 2019–2024 Mercedes-Benz G-Class (premixed, MB 325.6 pink — G 550 15.9 US qt / AMG G 63 14.5 US qt)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'Premixed coolant MB 325.6 (pink)',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'MB 325.6 premixed coolant (pink)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'MB 325.6 premixed coolant (pink)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Use only coolant <b>premixed with the required antifreeze protection</b> and approved for Mercedes-Benz (the manuals point to the Specifications for Operating Fluids 320.1); the coolant Mercedes sells for these trucks is the <b>pink MB 325.6</b>. Antifreeze proportion: minimum 50% (protection to about -35°F / -37°C), maximum 55% (to about -49°F / -45°C). Capacities differ by engine, from the manuals\' own technical-data tables: <b>G 550 = 15.9 US qt (15.0 l)</b> engine coolant; <b>AMG G 63 = 14.5 US qt (13.7 l)</b>. <b>Disclosed conflict:</b> secondary compilations print 14.9 US qt for the G 550 — that is the 2018 car\'s figure; the 2019 manual\'s 15.9 US qt is used here. <b>Never mix</b> the pink 325.6 with the older blue MB 325.0 coolant from the previous-generation truck. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
+        title: 'Brake Fluid — 2019–2024 Mercedes-Benz G-Class (MB-Approval 331.0 — DOT 4 Plus)',
+        oemBrand: 'Mercedes-Benz spec', oemPart: 'MB-Approval 331.0 (DOT 4 Plus)',
+        rows: [
+          { brand: 'Mercedes-Benz spec', part: 'Brake fluid, MB-Approval 331.0', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz spec', part: 'Brake fluid, MB-Approval 331.0', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the G-Class Owner\'s Manual reads: \'Only use a brake fluid approved by Mercedes-Benz according to MB-Freigabe or MB-Approval <b>331.0</b>.\' The Genuine Mercedes fluid sold against 331.0 is its <b>DOT 4 Plus</b> (a low-viscosity DOT 4 class fluid) — that approval number on the bottle, not the DOT grade alone, is the spec to match. Mercedes has the fluid renewed at the specified intervals (the maintenance schedule calls for it every 2 years) because brake fluid constantly absorbs moisture from the air and its boiling point falls. Pour from a freshly opened bottle, never reuse bled fluid, and never use DOT 5 (silicone) — different chemistry, not approved for this system. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
+        title: '12V Battery — 2019–2024 Mercedes-Benz G-Class (Group 49 / H8 AGM, 92 Ah, 850 CCA — under the cargo floor)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A0019828208 (Group 49 / H8 AGM, 92 Ah, 850 CCA)',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A0019828208', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate application data', part: 'MTX-49/H8 (Group 49 / H8 AGM, 95 Ah, 900 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The W463A\'s main 12V battery is NOT under the hood — it lives <b>under the cargo-compartment floor</b> (the floor panel comes up on its four Torx T-40 tie-down bolts); the posts under the hood are jump/charge points only. The factory battery is a Varta-built AGM, Mercedes <b>A0019828208</b>, rated <b>92 Ah / 850 CCA</b> in the big <b>Group 49 (H8 / L5)</b> case — Interstate\'s own line for that group is the MTX-49/H8 AGM (95 Ah, 900 CCA). It is an AGM battery: replace like-for-like AGM, never a flooded battery, and expect the truck to want the replacement registered/coded. <b>Check the label anyway:</b> one repair-data source prints a different Mercedes number (A0009828708) for this truck — the group size, AGM type and ratings above are the verified core, and the label on the battery coming out wins over any catalog line, this one included. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads — 2019–2024 Mercedes-Benz G-Class (G 550 vs AMG G 63 split — pad number held)',
+        oemBrand: 'Mercedes-Benz spec', oemPart: 'Front pad set (number held — brake-system split)',
+        rows: [
+          { brand: 'Mercedes-Benz spec', part: 'Front brake pads (G 550 brakes)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz spec', part: 'Front brake pads (AMG G 63 brakes)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no pad number is printed for this truck yet.</b> The two W463A models run completely different front brakes: the <b>G 550</b> uses the standard steel brake system, while the <b>AMG G 63</b> uses much larger AMG high-performance brakes (bigger discs, bigger fixed calipers, a much bigger pad) — and G 63s optioned with AMG carbon-ceramic brakes are a third system again. None of these pads interchange. No primary or Brembo-catalog source retrieved this pass scopes a pad shape cleanly to the W463A cars by name, so the numbers stay held rather than guessed. <b>How to tell what you have:</b> read the caliper through the wheel spokes — the AMG caliper is a large painted fixed caliper with AMG lettering; carbon-ceramic cars have gold calipers and visibly different (dark, marbled) discs. Identify the system first, then order by VIN. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 Mercedes-Benz EQB (combination filter, A2478300800)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'A2478300800',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'A2478300800', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Febi Bilstein', part: '107833', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Activated-carbon combination filter — the EQB shares its cabin filter with the rest of the MFA2 family (A-Class, GLA, GLB, EQA): Genuine Mercedes <b>A2478300800</b>, in the OE family 2478300800 / 2478301702 / 2478307203. Febi Bilstein\'s own application data names the <b>EQB (243)</b> for its <b>107833</b> charcoal filter against OE 247 830 08 00 (256 x 231 x 39 mm element). Same filter on the EQB 250+, 300 and 350 — there is no engine variant to split. <b>Trap:</b> the earlier MFA1 cars (2013–2018 A/CLA/GLA) take a different, smaller element — do not let a first-generation A-Class listing sell it to an EQB. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+        title: '12V Battery — 2022–2025 Mercedes-Benz EQB (spec — group size and rating held)',
+        oemBrand: 'Mercedes-Benz spec', oemPart: '12V battery (group size / Ah held — not published in owner\'s literature)',
+        rows: [
+          { brand: 'Mercedes-Benz spec', part: '12V battery (match the label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz spec', part: '12V battery (match the label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no group size, Ah rating or Mercedes battery number is printed for this car yet.</b> The EQB still runs a conventional 12V battery alongside the high-voltage pack — it powers the car\'s control units, lights and locks, and the high-voltage battery is monitored through it (Mercedes warns not to disconnect the 12V battery during storage for exactly that reason). But the EQB Operator\'s Manual publishes NO group size or rating for it and directs replacement to a qualified specialist workshop, and no battery maker\'s application data retrieved this pass scopes the EQB by name — so the number stays held rather than borrowed from the gas GLB, whose battery is not assumed to be this car\'s. <b>How to buy one:</b> read the group size and ratings printed on the old battery\'s top label and match them exactly; a label that disagrees with any catalog line wins. A weak 12V battery on an EQB shows up as a car that will not wake or charge, long before it shows up as a cranking problem — there is no starter motor to warn you. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Brake Fluid — 2022–2025 Mercedes-Benz EQB (MB-Approval 331.0 — DOT 4 Plus)',
+        oemBrand: 'Mercedes-Benz spec', oemPart: 'MB-Approval 331.0 (DOT 4 Plus)',
+        rows: [
+          { brand: 'Mercedes-Benz spec', part: 'Brake fluid, MB-Approval 331.0', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz spec', part: 'Brake fluid, MB-Approval 331.0', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the EQB Operator\'s Manual (Operating fluids) reads: \'Only use a brake fluid approved by Mercedes-Benz according to MB-Freigabe or MB-Approval <b>331.0</b>.\' The Genuine Mercedes fluid sold against 331.0 is its <b>DOT 4 Plus</b> low-viscosity DOT 4 class fluid — match the approval number on the bottle, not just the DOT grade. Yes, an EV still needs brake-fluid service: regenerative braking means the friction brakes work less, not that the fluid ages less — it constantly absorbs moisture from the air, its boiling point falls, and Mercedes has it renewed at the specified intervals. Pour from a freshly opened bottle, never reuse bled fluid, and never use DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Coolant / Antifreeze — 2022–2025 Mercedes-Benz EQB (premixed approved coolant — 18.4 US qt)',
+        oemBrand: 'Mercedes-Benz spec', oemPart: 'Premixed coolant per MB Specifications for Operating Fluids 320.1',
+        rows: [
+          { brand: 'Mercedes-Benz spec', part: 'Premixed approved coolant (MB spec 320.1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz spec', part: 'Premixed approved coolant (MB spec 320.1)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — there is no engine, but there IS a cooling system: one circuit cools the electric motors, power electronics and high-voltage battery. The EQB Operator\'s Manual: \'Only use coolant that has been <b>premixed</b> with the required antifreeze protection\' and approved for Mercedes-Benz, per the <b>Mercedes-Benz Specifications for Operating Fluids 320.1</b> (the BeVo listing) — no sheet number beyond that is printed here, because the manual itself names the specification document, not a retail bottle number. Antifreeze proportion: minimum 50% (protection to about -35°F / -37°C), maximum 55% (to about -49°F / -45°C). Total capacity, all EQB models: <b>18.4 US qt (17.4 l)</b>. Mercedes has the coolant renewed at the specified intervals at a qualified specialist workshop — on an EV, degraded coolant is a battery-life problem, not just an overheating problem. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Key Fob Battery — 2022–2025 Mercedes-Benz EQB (CR 2032, 3 V)',
+        oemBrand: 'Mercedes-Benz spec', oemPart: 'CR 2032 (3 V cell)',
+        rows: [
+          { brand: 'Mercedes-Benz spec', part: 'CR 2032 cell battery', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz spec', part: 'CR 2032 cell battery', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Straight from the EQB Operator\'s Manual\'s key-battery section: <b>\'You require a CR 2032 3 V cell battery.\'</b> One cell per SmartKey; the manual\'s procedure slides the emergency key out and opens the battery cover on the back of the key. A fading key shows up as a shrinking unlock range and a \'replace key battery\' display message — and a fully flat key can still start the car by placing the key in the marked stowage-area spot, per the manual. <b>Trap:</b> older Mercedes keys took CR 2025 cells, which are thinner — a 2025 will rattle and lose contact in this key; the manual\'s cell is the 2032. Never let a child handle the cell — the manual carries a swallowed-battery warning for this exact battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'washer-fluid', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Windshield Washer Fluid — 2022–2025 Mercedes-Benz EQB (MB SummerFit / MB WinterFit)',
+        oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'MB SummerFit (above freezing) / MB WinterFit (below freezing)',
+        rows: [
+          { brand: 'Mercedes-Benz (OEM)', part: 'MB SummerFit washer concentrate', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz (OEM)', part: 'MB WinterFit washer concentrate', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the EQB Operator\'s Manual names the fluids outright: \'Above freezing point: e.g. <b>MB SummerFit</b>; below freezing point: e.g. <b>MB WinterFit</b>\', mixed with water at the ratio on the concentrate container, all year round. Three manual warnings worth printing: <b>do not mix</b> MB SummerFit and MB WinterFit with other windshield washer fluids; <b>do not use distilled or de-ionised water</b> — it can trigger the fill-level sensor erroneously; and use only fluid also suitable for plastic surfaces, because unsuitable fluid can damage the exterior lighting. Washer concentrate is highly flammable — keep it off hot components. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'A/C Refrigerant & Compressor Oil — 2022–2025 Mercedes-Benz EQB (R-1234yf, 670 ± 10 g)',
+        oemBrand: 'Mercedes-Benz spec', oemPart: 'R-1234yf, 23.6 ± 0.4 oz (670 ± 10 g); PAG oil 4.2 ± 0.4 oz (120 ± 10 g)',
+        rows: [
+          { brand: 'Mercedes-Benz spec', part: 'R-1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz spec', part: 'R-1234yf refrigerant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the EQB Operator\'s Manual (Technical data): \'Your vehicle\'s climate control system is filled with the refrigerant <b>R-1234yf</b>\' and \'Use only R-1234yf refrigerant.\' Full charge, all EQB models: <b>23.6 ± 0.4 oz (670 ± 10 g)</b>; refrigerant compressor (PAG) oil charge <b>4.2 ± 0.4 oz (120 ± 10 g)</b>, and only with Mercedes-approved compressor oil — never mix compressor oils. The refrigerant type is also printed on the information label inside the hood. On this car the A/C is not just comfort: the climate system is tied into high-voltage battery thermal management, so a wrong or low charge matters beyond a warm cabin. SAE J639 applies and Mercedes restricts A/C work to a qualified specialist workshop — professional recovery/recharge equipment only, never a parts-store R-134a can (R-134a is the wrong refrigerant for this system). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Front Brake Pads — 2022–2025 Mercedes-Benz EQB (pad number held — maker pass pending)',
+        oemBrand: 'Mercedes-Benz spec', oemPart: 'Front pad set (number held)',
+        rows: [
+          { brand: 'Mercedes-Benz spec', part: 'Front brake pads (EQB 250+)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz spec', part: 'Front brake pads (EQB 300 / 350 4MATIC)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no pad number is printed for this car yet.</b> No Brembo or other maker-catalog source retrieved this pass scopes a front pad shape cleanly to the X243 EQB by name, so the number stays held rather than borrowed from the gas GLB — the EQB is a much heavier car than the GLB (roughly 4,500–4,900 lb on the same platform) and EV brake specs are not assumed across. The EQB range also spans a front-drive single-motor car (250+) and two dual-motor 4MATIC cars (300/350), so confirm the exact variant before ordering anything. The manual does give the owner a wear check (\'Checking the brakepad thickness\') and the car carries a brake-pad wear indicator — when it lights, the pads are due, full stop. Regenerative braking stretches pad life a long way on these cars, which makes corrosion and seized hardware, not wear, the usual reason a set gets replaced. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Tires — 2022–2025 Mercedes-Benz EQB (235/55R18 / 235/50R19 / 235/45R20)',
+        oemBrand: 'Mercedes-Benz spec', oemPart: '235/55R18 (18 in) / 235/50R19 (19 in) / 235/45R20 (20 in)',
+        rows: [
+          { brand: 'Mercedes-Benz spec', part: '235/55R18 tire', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mercedes-Benz spec', part: '235/50R19 tire', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes, square at all four corners: <b>235/55R18</b> on the standard 18 in wheels (the EQB 250+\'s standard fitment), <b>235/50R19</b> on 19 in wheels (standard on the EQB 350 4MATIC), and <b>235/45R20</b> on the optional 20 in wheels — the three sizes carried in the car\'s type-approval data (factory wheels 7.5Jx18 / 7.5Jx19 / 8.5Jx20). Buy <b>XL (extra load)</b> rated tires: this is a heavy EV (roughly 4,500–4,900 lb), and many US cars shipped on extended-mobility (run-flat-type) tires with a TIREFIT kit instead of a spare. Wheel bolts are M14 x 1.5 on a 5x112 pattern; the manual\'s wheel-bolt torque is 150 Nm (111 lb-ft), tightened in two passes (80 Nm first). Always confirm size, load index and pressure against the tire-information label in the driver\'s door opening — the label, not this entry, is the final word for your car. No verified specific listing yet — grey rows.'
+      },
+      // Batch 285: Lucid Air + Polestar 2 (19) — built 2026-12-08.
+{
+        partId: 'key-fob-battery', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Key Fob Battery — 2022–2025 Lucid Air (CR2032)',
+        oemBrand: 'Lucid spec', oemPart: 'CR2032 (3 V coin cell)',
+        rows: [
+          { brand: 'Lucid spec', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lucid spec', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Lucid Air key fob takes a <b>CR2032</b> — stated in the Owner\'s Manual (\'The key fob battery is type CR2032\') and confirmed on Lucid\'s own DIY Service page (\'Your key fob uses a CR2032 battery\'). The car warns you with a Key Fob Battery Low message on the Glass Cockpit; Lucid\'s maintenance schedule replaces the fob battery <b>every year or 12,000 miles</b>. The manual warns there is a risk of explosion if an incorrect battery is installed — fit only the specified cell. <b>Also on this car:</b> each sun visor carries three more CR2032 cells for its vanity lights (replace all three together, per the manual). <b>Trap:</b> the Lucid key CARD and the mobile (phone) key have no battery at all — only the fob does. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Brake Fluid — 2022–2025 Lucid Air (DOT 4)',
+        oemBrand: 'Lucid spec', oemPart: 'DOT 4',
+        rows: [
+          { brand: 'Lucid spec', part: 'DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lucid spec', part: 'DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Owner\'s Manual\'s Checking Brake Fluid procedure ends: fill to between MIN and MAX \'using a clean funnel and <b>brake fluid meeting specification DOT4</b>\'. Only ever use new fluid from a sealed, air-tight container — never previously used or previously opened fluid (the manual\'s own warning). Replacement interval from Lucid\'s Maintenance Schedule: <b>every 2 years or 24,000 miles</b>. Brake fluid damages paint — soak up spills immediately and wash with car shampoo and water. No Lucid bottle part number is published in the owner\'s literature, so none is printed. Never DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Coolant — 2022–2025 Lucid Air (spec held — coolant check every 3 years / 36,000 miles)',
+        oemBrand: 'Lucid spec', oemPart: 'Coolant product held — no owner-serviceable spec published',
+        rows: [
+          { brand: 'Lucid spec', part: 'Coolant (product held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lucid spec', part: 'Coolant (product held)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no coolant product or spec name is printed for this car.</b> What Lucid itself publishes: the Maintenance Schedule calls for a <b>coolant CHECK every 3 years or 36,000 miles</b> (a check, not a scheduled replacement), and Lucid\'s own Emergency Response Guide describes the high-voltage pack as liquid-cooled with a <b>glycol-based coolant that appears orange</b> in color. The Owner\'s Manual publishes no coolant brand, spec code or bottle number for owner top-up — this is a sealed thermal system (battery, motors and cabin share it), so coolant service is Lucid Service Center work. <b>Traps:</b> do not pour a generic \'EV coolant\', a Tesla G-48 / HTF-LS product, or any color-matched orange coolant into this car on a color match alone — none of those is verified for the Air. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
+        title: '12V Batteries — 2022–2025 Lucid Air (TWO deep-cycle batteries, 18 Ah each — part number held)',
+        oemBrand: 'Lucid spec', oemPart: 'Deep Cycle, 12V, 18 Ah x2 (part number held)',
+        rows: [
+          { brand: 'Lucid spec', part: '12V deep-cycle battery, 18 Ah (x2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lucid spec', part: '12V deep-cycle battery, 18 Ah (x2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — this car has <b>TWO</b> 12V batteries, not one. The Owner\'s Manual\'s Technical Data is explicit: <b>Type: Deep Cycle; Quantity: 2; Rating: 18 Ah; 12V, negative (-) ground</b>. Lucid\'s Emergency Response Guide locates them: one under the rear seat cushion, the other in the trunk under the right-side access panel — they run the restraint system, locks, screens and lights, and the high-voltage pack maintains them. The manual warns the 12V batteries \'are replaced ONLY with identical parts or parts approved by Lucid\', and the Maintenance Schedule puts replacement at <b>every 4 years or 48,000 miles</b>. <b>Held:</b> the Lucid part number and any BCI group size — Lucid publishes neither in the owner\'s literature, and third-party \'Group H7\' claims for this car were NOT verified from a Lucid source, so no group is printed. <b>Trap:</b> ordering ONE standard car battery for an Air leaves the second, hidden battery to fail on its own schedule. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filters — 2022–2025 Lucid Air (TWO filters — part number held)',
+        oemBrand: 'Lucid spec', oemPart: 'Cabin air filters x2 (part number held)',
+        rows: [
+          { brand: 'Lucid spec', part: 'Cabin air filter (x2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lucid spec', part: 'Cabin air filter (x2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Owner\'s Manual: \'Your vehicle has <b>two cabin air filters</b> installed that prevent pollen, industrial fall-out, road dust, and other particles from entering the vehicle via the vents.\' Replace <b>every year or every 12,000 miles</b>, whichever comes sooner — Lucid suggests changing them just before pollen season, and more often in dusty or sandy areas; skipping the change reduces airflow into the cabin. There is NO engine air filter on this car (no combustion engine). <b>Held:</b> the filter part number — Lucid publishes none in the owner\'s literature, and the maker number seen in a third-party how-to was not verified from that maker\'s own catalog for the Air this pass, so it is not printed. <b>Trap:</b> a listing selling a SINGLE Air cabin filter is selling half the job — this car takes two. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Wiper Blades — 2022–2025 Lucid Air (blade size + part number held)',
+        oemBrand: 'Lucid spec', oemPart: 'Wiper blades (size + part number held)',
+        rows: [
+          { brand: 'Lucid spec', part: 'Front wiper blade (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lucid spec', part: 'Front wiper blade (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: neither a blade length nor a part number is printed for this car yet.</b> The Owner\'s Manual\'s Replacing Wiper Blades procedure carries one fitment rule: \'Only install wiper blades that are <b>the same length and identical to the original specification</b>\' — but the manual itself prints no lengths, and no Lucid source retrieved this pass publishes them, so the sizes circulating on wiper-size aggregator sites are NOT printed here as fact. Lucid\'s Maintenance Schedule replaces the blades <b>every year or 12,000 miles</b>, and Lucid\'s service plan lists \'wiper insert replacement\' — the rubber insert, not necessarily a whole blade assembly. The sedan has <b>no rear wiper</b>. Measure the blades coming off the car (or read their printed size) before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Tires — 2022–2025 Lucid Air (245/45R19 / 245/40R20 / staggered 21 in — check your wheel size)',
+        oemBrand: 'Lucid spec', oemPart: '245/45R19 102Y (19 in) / 245/40R20 (20 in) / 245/35R21 + 265/35R21 (21 in)',
+        rows: [
+          { brand: 'Pirelli', part: 'P Zero All Season 245/45R19 102Y', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Michelin', part: 'Pilot Sport EV 245/40R20', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Pirelli', part: 'P Zero 245/35R21 (front) / 265/35R21 (rear)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes from the Owner\'s Manual\'s Wheel and Tire Specifications and Lucid\'s own model Technical Specifications: <b>19 in — Pirelli P Zero All Season, 245/45R19 XL 102Y at all four corners</b>; <b>21 in — Pirelli P Zero Summer, STAGGERED: 245/35R21 HL 99Y front, 265/35R21 HL 103Y rear</b>. <b>BOTH-DESIGNS on 20 in — read your trim:</b> Lucid\'s own spec sheets split the 20 in Michelin fitment two ways — the <b>Pure (rear-drive) runs 245/40R20 at all four corners</b>, while the <b>Touring / Grand Touring run 245/40R20 front with a wider 265/40R20 rear</b>. So a 20 in car may or may not be staggered — check the rear sidewalls before ordering a pair. All of these are Lucid-specific-compound tires (the manual and spec sheets say so); a same-size generic tire is not the factory specification. Pressures live on the Tire and Loading Information label on the left door pillar — the manual defers to that label, so no psi figure is printed here. <b>Trap:</b> staggered cars cannot rotate front-to-back, and the manual\'s rotation line applies to 19 in wheels only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Lug Nuts / Wheel Nut Torque — 2022–2025 Lucid Air (150 Nm, 21 mm socket)',
+        oemBrand: 'Lucid spec', oemPart: 'Lug nut torque 150 Nm, socket 21 mm',
+        rows: [
+          { brand: 'Lucid spec', part: 'Lug nuts (torque 150 Nm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lucid spec', part: 'Lug nuts (torque 150 Nm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — from the Owner\'s Manual\'s Wheel and Tire Specifications: <b>lug nut torque 150 Nm</b> (about 111 lb-ft) and <b>lug nut socket size 21 mm</b>. Factory wheels behind those nuts: 19 in cars run 19x8 in front and rear; 21 in cars run a staggered 21x8.5 in front / 21x9.5 in rear (20 in cars: 20x8.5 / 20x9.5). <b>Traps:</b> 150 Nm is NOT the Tesla figure (129 lb-ft / 175 Nm on Tesla cars is a different spec in the other direction) and it is not a generic-EV number either — torque to THIS car\'s 150 Nm with a torque wrench, and re-check after the first miles on a refitted wheel. The lug nut\'s own Lucid part number is not published in the owner\'s literature, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Front Brake Pads — 2022–2025 Lucid Air (380 mm disc, six-piston fixed caliper — pad number held)',
+        oemBrand: 'Lucid spec', oemPart: 'Front pad set (number held — see disc/caliper spec)',
+        rows: [
+          { brand: 'Lucid spec', part: 'Front brake pads (standard brakes)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lucid spec', part: 'Front brake pads (carbon-ceramic brakes)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no pad number is printed for this car yet.</b> What Lucid\'s own specifications verify: the standard front brake is a <b>380 mm ventilated disc with a six-piston FIXED caliper</b> (rear: 375 mm, four-piston fixed) — a big fixed-caliper system, not a sliding-caliper car. The Owner\'s Manual also carries a separate <b>Carbon Ceramic Brakes</b> section (Sapphire / carbon-ceramic-equipped cars) — those pads and discs are a completely different, non-interchangeable system, and the manual even prescribes a brake cooldown drive after hard use on them. No Lucid source retrieved this pass publishes a pad part number for either system, and no pad maker\'s own catalog was verified naming the Air, so the number stays held rather than guessed from the disc diameter. <b>How to tell which you have:</b> carbon-ceramic discs have a distinctive dark, marbled composite look and the calipers/discs are sized well beyond the steel setup — identify the system before ordering anything. Regenerative braking does most of the slowing — inspect for corrosion as well as wear. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
+        title: 'Key Battery — 2021–2025 Polestar 2 (CR2032, 3 V — standard key only)',
+        oemBrand: 'Polestar spec', oemPart: 'CR2032, 3 V (standard key)',
+        rows: [
+          { brand: 'Polestar spec', part: 'CR2032, 3 V coin cell', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Polestar spec', part: 'CR2032, 3 V coin cell', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Polestar\'s own manual page (Replacing the key\'s battery): \'Use batteries with the designation <b>CR2032, 3 V</b>\' — fitted positive (+) side up, under the battery cover you turn counter-clockwise to OPEN. Replace it when the panel shows \'Vehicle key battery low\' or the locks stop responding within about 20 metres. <b>Trap — the OTHER key has no replaceable battery:</b> the buttonless key (Key Tag / Key Fob) supplied with the car is sealed — Polestar states its battery <b>cannot be replaced</b>; a discharged tag is a service-center job, and the tag must be deleted from the car because it can still be used to back-up start it. Polestar also recommends key batteries meeting UN Manual of Tests and Criteria Part III, sub-section 38.3. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
+        title: 'Brake Fluid — 2021–2025 Polestar 2 (DOT 4 + 5.1 + ISO 4925 Class 6)',
+        oemBrand: 'Polestar spec', oemPart: 'DOT 4 / 5.1 / ISO 4925 Class 6 (combined grade)',
+        rows: [
+          { brand: 'Polestar spec', part: 'Brake fluid (DOT 4/5.1, ISO 4925 Class 6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Polestar spec', part: 'Brake fluid (DOT 4/5.1, ISO 4925 Class 6)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Polestar\'s own Brake fluid – specifications page for this car reads: \'Prescribed grade: <b>Brake fluid that fulfils a combination of Dot 4, 5.1 and ISO 4925 class 6</b>.\' That is a low-viscosity Class 6 requirement on top of the DOT grades — a plain DOT 4 bottle that does not claim ISO 4925 Class 6 does NOT meet this car\'s spec, and neither does a plain DOT 5.1. Never DOT 5 (silicone) — a different chemistry entirely. Polestar recommends brake fluid be changed or filled by an authorised Polestar workshop. No Polestar bottle part number is printed here — none was verified from a Polestar source this pass. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
+        title: 'Coolant — 2021–2025 Polestar 2 (closed system — do NOT open or add fluid; product held)',
+        oemBrand: 'Polestar spec', oemPart: 'Coolant product held — closed system, technician service only',
+        rows: [
+          { brand: 'Polestar spec', part: 'Coolant (product held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Polestar spec', part: 'Coolant (product held)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Polestar\'s own Coolant page for this car is unusually blunt, and it IS the specification: the system \'regulates the temperature of the electric drive and passenger compartment\', it \'is a <b>closed system and all maintenance must be performed by a trained technician</b>\', and — in Polestar\'s own Important box — \' <b>Do not open the coolant tank cap and do not add any fluids. This could cause damage that is not covered by the warranty.</b>\' The coolant contains ethylene glycol, inhibitor and water; a coolant-service warning message means contact a workshop as soon as possible. <b>Held:</b> any product name or spec code — Polestar publishes none for owner use on this car. <b>Trap:</b> this car shares Volvo\'s CMA platform, and Volvo-badged coolant (including VCS-family products) is NOT verified for the Polestar 2 by any source naming this car — do not carry a Volvo coolant across on platform logic alone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'reduction-gear-fluid', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
+        title: 'Drive Unit / Gearbox Fluid — 2021–2025 Polestar 2 (BOT350 M3)',
+        oemBrand: 'Polestar spec', oemPart: 'BOT350 M3',
+        rows: [
+          { brand: 'Polestar spec', part: 'BOT350 M3 gearbox fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Polestar spec', part: 'BOT350 M3 gearbox fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the manual\'s Specifications section (Automatic gearbox) reads: \'Prescribed transmission fluid: <b>BOT350 M3</b>.\' On this electric car that fluid serves the single-speed drive-unit gearboxes (front and, on dual-motor cars, rear) — there is no conventional automatic transmission and no ATF service in the gas-car sense. BOT350 M3 is the fluid designation Polestar prints for the Polestar 2 itself — it is printed here from THIS car\'s manual, not borrowed from a Volvo page, even though the CMA platform is shared. No fill capacity is published in the owner\'s literature retrieved this pass, so none is printed, and no bottle part number was verified. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
+        title: '12V Battery — 2021–2025 Polestar 2 (match the old battery\'s decal — group size held)',
+        oemBrand: 'Polestar spec', oemPart: '12V battery (group size held — match decal)',
+        rows: [
+          { brand: 'Polestar spec', part: '12V battery (match decal spec)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Polestar spec', part: '12V battery (match decal spec)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the manual\'s battery instruction for this car is the fitment rule: \'If replacing the battery, make sure you replace it with a battery of the <b>same size, cold start capacity and type as the original battery (see the decal on the battery)</b>\', and Polestar directs owners to Polestar Customer Support for battery replacements. <b>Held:</b> the BCI group size and the Polestar part number — no Polestar source retrieved this pass prints either one for this car, so no group is stated here. <b>Trap:</b> do not order a Volvo XC40 battery for this car on CMA-platform logic — the platform is shared, but no source naming the Polestar 2 verifies that the Volvo battery\'s size and rating are this car\'s; the decal on YOUR old battery is the authority Polestar itself points to. A dead 12V battery on this EV disables the car even with a full traction battery — test it before condemning anything else. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
+        title: 'Cabin Air Filter — 2021–2025 Polestar 2 (part number held)',
+        oemBrand: 'Polestar spec', oemPart: 'Cabin air filter (part number held)',
+        rows: [
+          { brand: 'Polestar spec', part: 'Cabin air filter', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Polestar spec', part: 'Cabin air filter', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no cabin filter part number is printed for this car yet.</b> The car filters its cabin air through the climate system (cars with the Plus pack / air quality system add a dedicated PM2.5 particulate filter and sensor, per Polestar\'s own specifications), and filter replacement rides Polestar\'s service programme — Polestar includes scheduled maintenance for the first 3 years / 30,000 miles on this car. No Polestar source retrieved this pass publishes the filter\'s part number, and no filter maker\'s own catalog naming the Polestar 2 was verified this pass. <b>Trap:</b> the Volvo XC40 / C40 cabin filter is widely assumed to fit because the CMA platform is shared — that cross was NOT verified from a source naming the Polestar 2, so it is not printed here; a Volvo-numbered listing is a lead to verify, not a fitment. There is no engine air filter on this car (no combustion engine). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
+        title: 'Wiper Blades — 2021–2025 Polestar 2 (blade size + part number held)',
+        oemBrand: 'Polestar spec', oemPart: 'Wiper blades (size + part number held)',
+        rows: [
+          { brand: 'Polestar spec', part: 'Front wiper blade (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Polestar spec', part: 'Front wiper blade (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: neither a blade length nor a part number is printed for this car yet.</b> Polestar\'s own service plan for this car includes fitting new wiper blades inside its scheduled maintenance, and the manual covers wiper-blade replacement as a service procedure — but no Polestar page or manual section retrieved this pass publishes the blade lengths or a part number, so the sizes on wiper-size aggregator sites are NOT printed here as fact. The fastback has <b>no rear wiper</b>. Measure the blades coming off the car (or read the size printed on them) before ordering. <b>Trap:</b> do not assume the Volvo XC40\'s blade sizes carry over on platform logic — unverified for this car by name. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
+        title: 'Tires — 2021–2025 Polestar 2 (245/45R19 / 245/40R20 — same size, DIFFERENT front/rear wheels)',
+        oemBrand: 'Polestar spec', oemPart: '245/45R19 (19 in) / 245/40R20 (20 in), front and rear',
+        rows: [
+          { brand: 'Polestar spec', part: '245/45R19 tire', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Polestar spec', part: '245/40R20 tire', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Approved sizes from the manual\'s Specifications (Approved wheel and tyre sizes): <b>245/45R19</b> and <b>245/40R20</b> — the SAME tire size front and rear on both fitments. <b>The trap is the wheels, not the tires:</b> the front and rear RIMS are different — front <b>8x19x50 / 8x20x50</b>, rear <b>9x19x53 / 9x20x53</b> (wider, different offset) — and the manual states it outright: \' <b>The front wheels must not switch places with the rear wheels, and vice versa.</b>\' So despite identical tire sizes this is NOT a square setup you can rotate front-to-back as complete wheel assemblies. Performance-pack cars run the 20 in size (Polestar\'s own spec page: 245/40R20 front and rear on 20 in Performance forged wheels). Respect the manual\'s minimum permitted tyre load index and speed rating, and confirm pressures against the car\'s tyre-pressure label. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
+        title: 'Wheel Bolts / Lug Torque — 2021–2025 Polestar 2 (140 Nm / 103 ft. lbs.)',
+        oemBrand: 'Polestar spec', oemPart: 'Wheel bolt torque 140 Nm (103 ft. lbs.)',
+        rows: [
+          { brand: 'Polestar spec', part: 'Wheel bolts (torque 140 Nm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Polestar spec', part: 'Wheel bolts (torque 140 Nm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — this car uses wheel BOLTS, not lug nuts. Polestar\'s own Changing wheels / Wheel bolts pages for this car: tighten the bolts in a <b>crisscross pattern to 140 Nm (103 ft. lbs.)</b> and check with a torque wrench; \'The wheel bolts should be tightened to 140 Nm (103 ft. lbs.). Over-tightening or under-tightening could damage the threaded joints.\' Two more of Polestar\'s own rules: do <b>NOT grease the wheel bolt threads</b>, and the bolts \'may need to be tightened again several days after a wheel change\' — schedule the re-check. For locking bolts, engage the key fully in the code grooves before turning. The bolt\'s own Polestar part number is not published in the owner\'s literature retrieved this pass, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
+        title: 'Front Brake Pads — 2021–2025 Polestar 2 (standard 345 mm vs Performance-pack Brembo 375 mm — pad number held)',
+        oemBrand: 'Polestar spec', oemPart: 'Front pad set (number held — brake-system split)',
+        rows: [
+          { brand: 'Polestar spec', part: 'Front brake pads (standard brakes)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Polestar spec', part: 'Front brake pads (Performance pack Brembo)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>held honestly: no pad number is printed for this car yet.</b> Polestar\'s own specifications verify TWO different front brake systems on this car: standard cars run <b>345x30 mm front discs</b> (340x20 mm rear) with two-piston aluminium calipers, while <b>Performance-pack cars run Swedish-gold Brembo four-piston fixed calipers on 375x35 mm front discs</b> (340x20 mm rear, drilled) with Öhlins dampers in the same pack. The two systems\' pads do not interchange. No Polestar source retrieved this pass publishes a pad part number for either system, and no pad maker\'s own catalog naming the Polestar 2 was verified this pass. <b>How to tell which you have:</b> the gold Brembo calipers and drilled discs are visible through the wheel spokes — if the calipers are gold and say Brembo, it is the Performance system. <b>Trap:</b> Volvo XC40 brake listings are not verified for this car by name, platform sharing notwithstanding. Regenerative braking does most of the slowing — inspect for corrosion as well as wear. No verified specific listing yet — grey rows.'
       },
 
     ];
