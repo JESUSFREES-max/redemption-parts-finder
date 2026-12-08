@@ -424,11 +424,11 @@
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'GLC 63 AMG', 'GLE 63 AMG', 'GLS 63 AMG', 'C 43 AMG', 'GLE 53 AMG'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'LX 600', 'TX 350', 'TX 500h', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h', 'CT 200h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
-      'Infiniti': ['Q50', 'Q60'],
+      'Infiniti': ['Q50', 'Q60', 'QX50', 'QX55'],
       'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5', 'SQ7', 'SQ8', 'RS Q8', 'RS 6 Avant'],
       'Chrysler': ['Pacifica'],
       'Volvo': ['XC60', 'XC90', 'XC40', 'S60', 'V60'],
-      'Mitsubishi': ['Outlander', 'Eclipse Cross'],
+      'Mitsubishi': ['Outlander', 'Outlander PHEV', 'Eclipse Cross'],
       'Genesis': ['G70', 'G80', 'GV70', 'GV80']
     };
 
@@ -500,12 +500,12 @@
         { id: 'transmission-filter', name: 'Transmission Filter' }, { id: 'torque-converter', name: 'Torque Converter' },
         { id: 'complete-transmission', name: 'Complete Transmission' },
         { id: 'u-joint', name: 'Universal Joint (U-Joint)' },
-        { id: 'differential-fluid', name: 'Differential Fluid' }, { id: 'transmission-mount', name: 'Transmission Mount' }, { id: 'shift-cable', name: 'Shift Cable' },
+        { id: 'differential-fluid', name: 'Differential Fluid' }, { id: 'rear-differential-fluid', name: 'Rear Differential Fluid' }, { id: 'transmission-mount', name: 'Transmission Mount' }, { id: 'shift-cable', name: 'Shift Cable' },
         { id: 'transmission-axle-seal', name: 'Transmission Axle Seal (Front Diff)' }, { id: 'transmission-output-seal', name: 'Transmission Output Shaft Seal' },
         { id: 'transmission-pump-seal', name: 'Transmission Front Pump Seal' } ] },
       { name: 'Filters & Fluids', parts: [
         { id: 'oil-filter', name: 'Oil Filter' }, { id: 'engine-air-filter', name: 'Engine Air Filter' },
-        { id: 'cabin-air-filter', name: 'Cabin Air Filter' }, { id: 'engine-oil', name: 'Engine Oil' },
+        { id: 'cabin-air-filter', name: 'Cabin Air Filter' }, { id: 'rear-cabin-air-filter', name: 'Rear Cabin Air Filter' }, { id: 'engine-oil', name: 'Engine Oil' },
         { id: 'coolant-antifreeze', name: 'Coolant / Antifreeze' }, { id: 'transmission-fluid', name: 'Transmission Fluid' }, { id: 'brake-fluid', name: 'Brake Fluid' },
         { id: 'power-steering-fluid', name: 'Power Steering Fluid' }, { id: 'washer-fluid', name: 'Windshield Washer Fluid' } ] },
       { name: 'Belts & Hoses', parts: [
@@ -29090,6 +29090,813 @@
           { brand: 'Brembo', part: 'P 54 063 / P 54 062 (see note)', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: ' <b>Both designs:</b> Mitsubishi TSB-21-35A-002 confirms US cars exist with BOTH rear brakes — manual parking brake cars take the <b>4605B560/562/987/989 family</b> (Brembo P 54 063); electric parking brake cars take <b>4605B997</b> (Brembo P 54 062). How to tell: a lever/handbrake = manual family; a switch/button = electric family. On EPB cars put the brake in service mode before pushing pistons back. No verified specific listing yet — grey rows.'
+      },
+
+      // Batch 226: Mitsubishi Outlander PHEV (15) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: 'Oil Filter — 2018–2022 Mitsubishi Outlander PHEV (2.0L / 2.4L PHEV)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MZ690072',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MZ690072', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MZ690072', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on can — Mitsubishi <b>MZ690072</b>: Mitsubishi application data lists this filter for the Outlander &amp; Outlander Sport 2007–2025, all engines, and FRAM\'s own catalog names the Outlander PHEV 2018–24 in its 7317 spin-on family for these 4-cylinder engines. One filter covers both PHEV engines (2.0L 4B11 and 2.4L 4B12). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: 'Engine Air Filter — 2018–2022 Mitsubishi Outlander PHEV',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '1500A513',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: '1500A513', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '1500A513', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element — Mitsubishi <b>1500A513</b>; the factory-fitted element is stamped <b>MR968274</b>, and the manufacturer cross lists (WIX WA9783 / FRAM CA10910) tie the two numbers to the same element fitted to the Outlander 2012–2022 — the PHEV shares this air box with the gas car. <b>Trap:</b> 1500A023 is the previous-generation (2007–2013) element and does not fit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: 'Cabin Air Filter — 2018–2022 Mitsubishi Outlander PHEV',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '7803A112',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: '7803A112', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '7803A112', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glovebox — Mitsubishi <b>7803A112</b>, head of the FRAM CF10140 / WIX 49363 family (supersession chain 7803A004 → 7803A109 → 7803A112); TYC application data names the Outlander PHEV 2018–2022 for this element. <b>Trap:</b> the 2023+ PHEV is a different platform and does NOT take this filter. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: 'Spark Plugs — 2018–2022 Mitsubishi Outlander PHEV (2.0L / 2.4L)',
+        oemBrand: 'NGK (factory spec)', oemPart: 'DIFR5E11',
+        rows: [
+          { brand: 'NGK', part: 'DIFR5E11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DIFR5E11', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the US Outlander PHEV owner manuals (2019 and 2022 books, read directly) name <b>NGK DIFR5E11</b> for both PHEV engines, gap <b>.040–.043 in (1.0–1.1 mm)</b>. The plug did not change when the engine went from the 2.0L 4B11 (2018–2020) to the 2.4L 4B12 (2021–2022). <b>Trap:</b> the 2023+ PHEV takes a completely different plug (SILMAR6G8GS, smaller gap) — see the 2023 entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: 'Coolant / Antifreeze — 2018–2022 Mitsubishi Outlander PHEV',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MZ320125 (DiaQueen Super Long Life Coolant Premium)',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MZ320125', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MZ320125', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Mitsubishi <b>DiaQueen Super Long Life Coolant Premium, MZ320125</b> — named for the Outlander PHEV in the MMNA PDI TSBs for 2018, 2019 and 2022 (NHTSA). This one coolant serves the engine loop (7.9 qt incl. reserve on the 2022 book) AND the rear-motor coolant loop (6.9 qt). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: 'Brake Fluid — 2018–2022 Mitsubishi Outlander PHEV',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MZ311987 (DOT 3 or DOT 4)',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MZ311987', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MZ311987', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Mitsubishi brake fluid <b>MZ311987</b> — the MMNA PDI TSBs naming the Outlander PHEV specify <b>DOT 3 or DOT 4</b>, and the 2022 owner manual capacity table confirms it. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: '12V Auxiliary Battery — 2018–2022 Mitsubishi Outlander PHEV',
+        oemBrand: 'Mitsubishi spec', oemPart: 'S46B24L(S)',
+        rows: [
+          { brand: 'Mitsubishi spec', part: 'S46B24L(S)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi spec', part: 'S46B24L(S)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'US manual specification: <b>S46B24L(S)</b>, 36 Ah (5HR) — the small 12V auxiliary battery in the luggage area that boots the PHEV system (the 2019 and 2022 PHEV owner manuals both spec it). <b>Trap:</b> this is NOT a BCI group-size battery and NOT the gas Outlander\'s battery — match the S46B24L(S) label on the old battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: 'Front Brake Pads — 2018–2022 Mitsubishi Outlander PHEV',
+        oemBrand: 'Power Stop (catalog fitment)', oemPart: 'Z23-530 (FMSI D530)',
+        rows: [
+          { brand: 'Power Stop', part: 'Z23-530', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Power Stop', part: 'Z23-530', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pads, FMSI <b>D530</b> shape — Power Stop\'s fitment data names the Outlander PHEV 2018–2022 for its <b>Z23-530</b>, and Dynamic Friction\'s catalog independently fits its 1551-0530-00 front set to the same PHEV years/trims. No Mitsubishi boxed OE number was cleanly verified for this shape on the PHEV, so the catalog-verified Power Stop number is headlined. <b>Trap:</b> the PHEV front pad is NOT the gas Outlander\'s D866 shape — do not order gas-Outlander front pads for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: 'Rear Brake Pads — 2018–2022 Mitsubishi Outlander PHEV',
+        oemBrand: 'Power Stop (catalog fitment)', oemPart: 'Z23-2135 (FMSI D2135)',
+        rows: [
+          { brand: 'Power Stop', part: 'Z23-2135', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Power Stop', part: 'Z23-2135', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pads, FMSI <b>D2135</b> shape — Power Stop\'s fitment data names the Outlander PHEV for its <b>Z23-2135</b> (the same shape serves the Eclipse Cross rear). Scoped to the 2018–2022 generation here. <b>Trap:</b> this car has an electric parking brake — put the EPB in service mode before pushing the rear pistons back, or the caliper motors get damaged. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: 'Transaxle Fluid — 2018–2022 Mitsubishi Outlander PHEV (twin-motor, no CVT)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MZ320200 (DiaQueen ATF SP III)',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MZ320200', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MZ320200', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — this car has <b>NO CVT</b>: twin-motor single-speed transaxles take <b>DiaQueen ATF SP III, MZ320200</b> (front 3.66 qt / rear 0.90 qt on the 2022 manual; every PHEV PDI TSB directs ATF SPIII MZ320200 for the transaxle check). <b>Separate circuit:</b> the FRONT MOTOR fluid is Mitsubishi Genuine <b>CVTF-J4</b> (2.3 qt; PDI bottle MZ320185) — the two fluids do NOT interchange. <b>Traps:</b> never CVTF-J4 in the transaxles, and the gas Outlander\'s CVT service does not apply to this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2023, y1: 2023,
+        title: 'Spark Plugs — 2023 Mitsubishi Outlander PHEV (2.4L, new generation)',
+        oemBrand: 'NGK (factory spec)', oemPart: 'SILMAR6G8GS',
+        rows: [
+          { brand: 'NGK', part: 'SILMAR6G8GS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILMAR6G8GS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the 2023 Outlander PHEV owner manual Specifications name <b>NGK SILMAR6G8GS</b> for the new-generation car\'s 2.4L 4B12, gap <b>.028–.031 in (0.7–0.8 mm)</b>. <b>Trap:</b> completely different plug and gap from the 2018–2022 PHEV\'s DIFR5E11 — the generations do not interchange. Scoped to 2023: the 2024–2025 manual was not verified this pass, so those years are not lumped in. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2023, y1: 2023,
+        title: '12V Auxiliary Battery — 2023 Mitsubishi Outlander PHEV',
+        oemBrand: 'Mitsubishi spec', oemPart: 'L1 CONV (50 Ah)',
+        rows: [
+          { brand: 'Mitsubishi spec', part: 'L1 CONV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi spec', part: 'L1 CONV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '2023 owner manual specification: auxiliary battery <b>Type L1 CONV</b>, capacity <b>50 Ah (20HR)</b>, <b>420 A CCA (EN)</b>. <b>Trap:</b> not interchangeable with the 2018–2022 PHEV\'s S46B24L(S) auxiliary battery. Scoped to 2023 — 2024–2025 not yet verified. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2023, y1: 2023,
+        title: 'Coolant / Antifreeze — 2023 Mitsubishi Outlander PHEV',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MZ320125 (DiaQueen Super Long Life Coolant Premium)',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MZ320125', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MZ320125', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Mitsubishi <b>DiaQueen Super Long Life Coolant Premium, MZ320125</b> — named for the 2023 Outlander PHEV in its MMNA PDI TSB (Oct 2022, NHTSA) Parts Information, the same bottle as the earlier PHEV. Scoped to 2023 — 2024–2025 not yet verified. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2023, y1: 2023,
+        title: 'Brake Fluid — 2023 Mitsubishi Outlander PHEV',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MZ311987 (DOT 3 or DOT 4)',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MZ311987', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MZ311987', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Mitsubishi brake fluid <b>MZ311987</b> — the 2023 Outlander PHEV PDI TSB lists Brake Fluid (DOT3 or DOT4) MZ311987, and the 2023 manual specifies Mitsubishi Genuine Brake Fluid Super4 (DOT 4) or a DOT 3/DOT 4 conforming fluid. Never DOT 5 silicone. Scoped to 2023 — 2024–2025 not yet verified. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Mitsubishi', model: 'Outlander PHEV', motor: 'Plug-In Hybrid', y0: 2023, y1: 2023,
+        title: 'Transaxle Fluid — 2023 Mitsubishi Outlander PHEV (twin-motor, no CVT)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MZ320200 (DiaQueen ATF SP III)',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MZ320200', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MZ320200', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the new-generation PHEV still has <b>NO CVT</b>: its twin-motor transaxle check in the 2023 PDI TSB directs <b>DiaQueen ATF SP III, MZ320200</b>, and the same TSB lists <b>CVT Fluid J4 MZ320185</b> separately (for the oil cooler circuit) — the two fluids do NOT interchange. Scoped to 2023 — 2024–2025 not yet verified. No verified specific listing yet — grey rows.'
+      },
+      // Batch 227: Infiniti QX50/QX55 (14) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
+        title: 'Oil Filter — 2019–2025 Infiniti QX50 (2.0L VC-Turbo)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1E',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '15208-65F1E', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '15208-65F1E', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Nissan <b>15208-65F1E</b>, the current OEM filter for the KR20DDET VC-Turbo, superseding 15208-65F0E (named in Infiniti recall documentation for this engine). <b>Warning:</b> the widely sold 15208-65F0E is NOT a valid substitute for this engine family — Nissan bulletin NPSB/24-808 states its relief-valve pressure is wrong for KR20 engines and can cause premature wear. Buy the 65F1-series filter. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
+        title: 'Cabin Air Filter — 2019–2025 Infiniti QX50',
+        oemBrand: 'Infiniti (OEM)', oemPart: '27277-5NA1A',
+        rows: [
+          { brand: 'Infiniti (OEM)', part: '27277-5NA1A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Infiniti (OEM)', part: '27277-5NA1A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glovebox — Infiniti <b>27277-5NA1A</b>, in the 27277-6CA0A/-6CA1A family (Febi 44664 manufacturer catalog data naming the QX50; FRAM cross CF12552). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
+        title: 'Spark Plugs — 2019–2025 Infiniti QX50 (2.0L VC-Turbo)',
+        oemBrand: 'NGK (factory spec)', oemPart: 'DILKAR7N9HG',
+        rows: [
+          { brand: 'NGK', part: 'DILKAR7N9HG', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILKAR7N9HG', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the QX50 owner manual Specifications name <b>NGK DILKAR7N9HG</b> for the KR20DDET, gap <b>0.035 in (0.9 mm)</b>. No Nissan boxed number was verified, so the NGK type is headlined. Ignore listings claiming a 0.028 in gap plug for this car — they contradict the manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
+        title: 'Coolant / Antifreeze — 2019–2025 Infiniti QX50',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P (Long Life Blue)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Nissan <b>Long Life Antifreeze/Coolant (blue), pre-diluted, 999MP-L25500P</b> — the manual names the blue Genuine NISSAN coolant for the QX50 (system capacity 7.7 L with reservoir); the bottle number comes from Nissan campaign bulletins. Do not mix with green coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
+        title: 'Brake Fluid — 2019–2025 Infiniti QX50',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-A4100P (DOT 3)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-A4100P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-A4100P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Nissan <b>Super Heavy Duty Brake Fluid, 999MP-A4100P</b> — the QX50 manual specifies Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent <b>DOT 3</b>; Nissan bulletins give this bottle number. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
+        title: '12V Battery — 2019–2025 Infiniti QX50 (US)',
+        oemBrand: 'Infiniti spec', oemPart: 'Group 48 (H6) AGM',
+        rows: [
+          { brand: 'Infiniti spec', part: 'Group 48 (H6) AGM', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Infiniti spec', part: 'Group 48 (H6) AGM', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment records for the 2019–2025 QX50: <b>Group 48 (H6), AGM, ~760 CCA</b> (e.g. Marathon 9AGM48 application data naming this car). Match your current battery label before buying. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
+        title: 'Front Brake Pads — 2019–2025 Infiniti QX50',
+        oemBrand: 'Infiniti (OEM)', oemPart: 'D1060-5NA0A',
+        rows: [
+          { brand: 'Brembo', part: 'P 56 106', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Infiniti (OEM)', part: 'D1060-5NA0A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pads, FMSI <b>D1736</b> — OE head <b>D1060-5NA0A</b>, converged in Brembo P 56 106 catalog data naming the QX50 (Akebono cross ACT1736) and Bendix SBC1736 fitment for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
+        title: 'Rear Brake Pads — 2019–2025 Infiniti QX50',
+        oemBrand: 'Infiniti (OEM)', oemPart: 'D4060-5NA0A',
+        rows: [
+          { brand: 'Brembo', part: 'P56130N (see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Infiniti (OEM)', part: 'D4060-5NA0A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pads, FMSI <b>D2191</b> — OE <b>D4060-5NA0A</b> with Brembo cross P56130N, from friction-manufacturer catalog data for the QX50 (J55) 2.0T. The car has an electric parking brake — put it in service mode before pushing the rear pistons back. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Infiniti', model: 'QX55', y0: 2022, y1: 2025,
+        title: 'Oil Filter — 2022–2025 Infiniti QX55 (2.0L VC-Turbo)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1E',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '15208-65F1E', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '15208-65F1E', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Nissan <b>15208-65F1E</b>, named for the QX55 by name in Infiniti recall documentation for the KR20DDET VC-Turbo (supersedes 15208-65F0E). <b>Warning:</b> Nissan bulletin NPSB/24-808 states the widely sold 15208-65F0E is NOT a valid substitute for this engine family (wrong relief-valve pressure). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Infiniti', model: 'QX55', y0: 2022, y1: 2025,
+        title: 'Spark Plugs — 2022–2025 Infiniti QX55 (2.0L VC-Turbo)',
+        oemBrand: 'NGK (factory spec)', oemPart: 'DILKAR7N9HG',
+        rows: [
+          { brand: 'NGK', part: 'DILKAR7N9HG', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILKAR7N9HG', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the QX55 owner manual Specifications name <b>NGK DILKAR7N9HG</b> for the KR20DDET, gap <b>0.035 in (0.9 mm)</b> — verified in the QX55 manual itself, not assumed from the QX50. No Nissan boxed number was verified, so the NGK type is headlined. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Infiniti', model: 'QX55', y0: 2022, y1: 2025,
+        title: 'Coolant / Antifreeze — 2022–2025 Infiniti QX55',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P (Long Life Blue)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Nissan <b>Long Life Antifreeze/Coolant (blue), pre-diluted, 999MP-L25500P</b> — the QX55 manual names the blue Genuine NISSAN coolant for this car (system capacity 7.7 L with reservoir); the bottle number comes from Nissan campaign bulletins. Do not mix with green coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Infiniti', model: 'QX55', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 Infiniti QX55',
+        oemBrand: 'Infiniti (OEM)', oemPart: '27277-5NA1A',
+        rows: [
+          { brand: 'Infiniti (OEM)', part: '27277-5NA1A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Infiniti (OEM)', part: '27277-5NA1A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glovebox — Infiniti <b>27277-5NA1A</b>. Verified for the QX55 by name: a filter manufacturer application flyer lists QX55 (22-25) on this cabin-filter application, and the EPAuto CP552 (FRAM CF12552 cross) listing is titled for the QX55 with 27277-5NA1A in its OEM block. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Infiniti', model: 'QX55', y0: 2022, y1: 2025,
+        title: 'Front Brake Pads — 2022–2025 Infiniti QX55',
+        oemBrand: 'Bendix (verified fitment)', oemPart: 'SBC1736 (FMSI D1736)',
+        rows: [
+          { brand: 'Bendix', part: 'SBC1736', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bendix', part: 'SBC1736', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pads, FMSI <b>D1736</b> — Bendix Premium <b>SBC1736</b> fitment data names the <b>2022–2025 Infiniti QX55</b> by name. Disclosure: the Infiniti boxed pad number was verified for the QX50 (D1060-5NA0A) but NOT separately for the QX55, so this entry headlines the verified Bendix fitment instead of assuming the QX50 number carries over. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Infiniti', model: 'QX55', y0: 2022, y1: 2022,
+        title: '12V Battery — 2022 Infiniti QX55 (US)',
+        oemBrand: 'Infiniti spec', oemPart: 'Group 48 (H6) AGM',
+        rows: [
+          { brand: 'Infiniti spec', part: 'Group 48 (H6) AGM', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Infiniti spec', part: 'Group 48 (H6) AGM', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Group 48 (H6), AGM, ~760 CCA</b> — Marathon 9AGM48 application data names the <b>2022 QX55</b> specifically. Scoped to 2022 only: 2023–2025 QX55 battery fitment was not verified by name this pass, so it is not assumed from the QX50. Match your current battery label. No verified specific listing yet — grey rows.'
+      },
+      // Batch 228: Kia Carnival + Hyundai Kona depth (16) — built 2026-12-07.
+{
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2025,
+        title: 'Coolant / Antifreeze — 2022–2025 Kia Carnival (3.5L V6)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'Phosphate-based ethylene glycol (P-HOAT)',
+        rows: [
+          { brand: 'Kia (OEM spec)', part: 'Phosphate-based ethylene glycol (P-HOAT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM spec)', part: 'Phosphate-based ethylene glycol (P-HOAT)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Kia Carnival owner manual Recommended Lubricants table specifies a <b>phosphate-based ethylene glycol coolant</b>, capacity <b>9.93 US qt (9.4 L)</b> — the pink P-HOAT family. The manual protects the aluminum engine with this chemistry only: never alcohol/methanol coolant, and keep the mix between 35% and 60% antifreeze. The Kia bottled-coolant number (UM020-CH263 pink) is documented as a Kia Genuine product but its listing does not name the Carnival, so it is NOT headlined here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2025,
+        title: 'Brake Fluid — 2022–2025 Kia Carnival (3.5L V6)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)',
+        rows: [
+          { brand: 'Kia (OEM spec)', part: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM spec)', part: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Carnival owner manual specifies brake fluid to <b>SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO 4925 CLASS-6</b> — the low-viscosity DOT-4 the ABS/ESC system is calibrated for. Plain DOT 3 is NOT the spec for this van, and never use DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2025,
+        title: 'Transmission Fluid (Automatic) — 2022–2025 Kia Carnival (3.5L V6, 8-speed auto)',
+        oemBrand: 'Kia (OEM)', oemPart: 'Kia Genuine ATF SP4M-1',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Kia Genuine ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Kia Genuine ATF SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Carnival owner manual Recommended Lubricants table names the 8-speed automatic fluid as <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1, or Kia Genuine ATF SP4M-1</b>, capacity <b>7.40 US qt (7.0 L)</b>. <b>Trap:</b> SP4M-1 is a different, newer spec than the older ATF SP-IV — do not substitute SP-IV, Dexron, or a universal CVT/ATF fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2025,
+        title: '12V Battery — 2022–2025 Kia Carnival (3.5L V6)',
+        oemBrand: 'Kia spec', oemPart: '94R (H7) AGM',
+        rows: [
+          { brand: 'Kia spec', part: '94R (H7) AGM', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '94R (H7) AGM', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Battery application records name the 2022–present Carnival as <b>Group 94R (H7), AGM, ~800–850 CCA</b> — the same case as its Sorento/Telluride platform mates in this catalog. Kia\'s own US specifications split capacity by equipment (80 Ah/660 CCA without the power liftgate, 90 Ah/850 CCA with it), so match the label on the battery fitted to your van and replace AGM with AGM. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter (Front) — 2022–2025 Kia Carnival (3.5L V6)',
+        oemBrand: 'Kia (OEM)', oemPart: '97133-R0000',
+        rows: [
+          { brand: 'Kia (OEM)', part: '97133-R0000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '97133-R0000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'FRONT filter, behind the glove box — Kia <b>97133-R0000</b>. This resolves the Batch 95 hold: JS Filters\' manufacturer application catalog assigns its AC0243 (crossing 97133-R0000) to the KA4 Carnival 3.5L (engines G6DT/G6DU) by name. <b>This is a two-filter van</b> — the rear climate system takes a different filter, listed separately in this catalog. <b>Trap:</b> the FRAM CF12820 family pointedly omits the Carnival and does not fit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-cabin-air-filter', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter (Rear) — 2022–2025 Kia Carnival (3.5L V6)',
+        oemBrand: 'Kia (OEM)', oemPart: '97133-R0500',
+        rows: [
+          { brand: 'Kia (OEM)', part: '97133-R0500', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '97133-R0500', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'REAR filter — the Carnival\'s rear climate system (access panel in the rear cargo side wall, airflow arrow pointing toward the tailgate) takes Kia <b>97133-R0500</b>, cross FRAM CF12968; listings naming the 2022–2025 Carnival 3.5L carry this number, and the Kia manual confirms the van has a separate rear climate control air filter. It is NOT interchangeable with the front 97133-R0000. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2025,
+        title: 'Front Brake Pads — 2022–2025 Kia Carnival (3.5L V6)',
+        oemBrand: 'Power Stop (maker fitment)', oemPart: '17-2392 (FMSI D2392)',
+        rows: [
+          { brand: 'Power Stop', part: '17-2392', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Power Stop', part: '17-2392', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pads, FMSI <b>D2392</b> — Power Stop\'s fitment data names the 2022 Kia Carnival for its <b>17-2392</b> (Z17) / 16-2392 (Z16) sets. The Kia boxed pad-kit number could not be verified in a Kia EPC/dealer source, so the maker number is headlined and the OE number is held rather than guessed. <b>Trap:</b> Brembo P30095 / 58101-A9A00 belongs to the previous Sedona/Carnival (FMSI D1814) — it does NOT fit the KA4. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Hyundai', model: 'Kona', y0: 2024, y1: 2025,
+        title: 'Engine Air Filter — 2024–2025 Hyundai Kona (2.0L + 1.6L Turbo)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '28113-AA100',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '28113-AA100', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '28113-AA100', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Hyundai <b>28113-AA100</b>, shared with the 2021+ Elantra; fitment data naming the 2024–2026 Kona in BOTH 2.0L and 1.6L carries this number, and this catalog\'s 2018–2023 Kona entry already flags 28113-AA100 as the 2024+ car\'s filter. <b>Traps:</b> the old Kona\'s 28113-F2000 and the Tucson\'s 28113-D3100 do NOT fit the new-generation car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Hyundai', model: 'Kona', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Hyundai Kona (2.0L + 1.6L Turbo)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — Hyundai <b>97133-L1000</b>. WIX-family catalog data (WP10651 cross family) lists the application as 2024–2027 Kona 1.6L and 2.0L by name, and Premium Guard\'s PC99594 data names the 2024–2026 Kona in both engines against 97133-L1000. <b>Trap:</b> the old Kona\'s 97133-D1000 does NOT fit the new-generation car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Hyundai', model: 'Kona', engine: '2.0L', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Hyundai Kona 2.0L',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26350-2J000',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '26350-2J000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '26350-2J000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element — not a spin-on. Hyundai <b>26350-2J000</b>: Premium Guard\'s manufacturer fitment names the Kona 2022–2025 for its PG99602EX cross, and Premium Guard\'s own listing gives 26350-2J000 as that filter\'s OEM number; the Kona 2.0L Atkinson is the Elantra 2.0L powertrain twin. <b>Traps:</b> the old Kona 2.0L spin-on 26300-35505 and the 2.5L cars\' 26350-2S000 cartridge do NOT fit this engine. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Hyundai', model: 'Kona', engine: '1.6L Turbo', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Hyundai Kona 1.6L Turbo — CHECK YOUR FILTER TYPE',
+        oemBrand: 'Premium Guard (maker fitment)', oemPart: 'PG99518EX (spin-on, US cars)',
+        rows: [
+          { brand: 'Premium Guard', part: 'PG99518EX', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Premium Guard', part: 'PG99518EX', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Two filter families exist for the 1.6 T-GDi — check what is on your car before ordering.</b> US non-hybrid 1.6T cars (8-speed automatic) take a SPIN-ON filter: Premium Guard\'s manufacturer fitment names the Kona 2022–2025 for <b>PG99518EX</b>, the same fitment family as the K5 1.6L / Tucson 1.6T. Separately, FRAM-group (Purflux) catalog data assigns a CARTRIDGE, Hyundai/Kia <b>26350-2M000</b> (FRAM CH12782ECO), to the Kona 1.6 T-Gdi in hybrid-family applications. How to tell: a metal spin-on can under the engine = PG99518EX family; a plastic cartridge cap on top of the housing = 26350-2M000. The Hyundai boxed number for the US spin-on is held rather than guessed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Kona', y0: 2024, y1: 2025,
+        title: 'Coolant / Antifreeze — 2024–2025 Hyundai Kona (2.0L + 1.6L Turbo)',
+        oemBrand: 'Hyundai (OEM spec)', oemPart: 'Ethylene glycol for aluminum radiator',
+        rows: [
+          { brand: 'Hyundai (OEM spec)', part: 'Ethylene glycol for aluminum radiator', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM spec)', part: 'Ethylene glycol for aluminum radiator', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2024 Kona owner manual specifies a <b>mixture of antifreeze and distilled water (ethylene glycol base coolant for aluminum radiator)</b> — the phosphate-based (P-HOAT) chemistry. Capacity differs by engine: <b>2.0L ≈ 6.9 US qt (6.7 L) 2WD / 7.1 US qt (6.9 L) AWD; 1.6T 9.0 US qt (8.5 L)</b>. Never mix hard water in, and do not use alcohol/methanol coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Kona', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Hyundai Kona (2.0L + 1.6L Turbo)',
+        oemBrand: 'Hyundai (OEM spec)', oemPart: 'DOT-4',
+        rows: [
+          { brand: 'Hyundai (OEM spec)', part: 'DOT-4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM spec)', part: 'DOT-4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The US 2024 Kona owner manual Recommended Lubricants table specifies brake fluid as <b>DOT-4</b>, as needed. (The Kona Electric book\'s DOT-4 LV / Class-6 wording is for the EV and is not headlined for the gas cars.) Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Kona', engine: '1.6L Turbo', y0: 2024, y1: 2025,
+        title: 'Transmission Fluid (Automatic) — 2024–2025 Hyundai Kona (1.6L Turbo, 8-speed auto)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'Hyundai Genuine ATF SP-IV',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'Hyundai Genuine ATF SP-IV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'Hyundai Genuine ATF SP-IV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'US 1.6T cars use an 8-speed AUTOMATIC (not the DCT sold in other markets). The 2024 Kona owner manual names its fluid as <b>SK ATF SP-IV, MICHANG ATF SP-IV, NOCA ATF SP-IV, or Hyundai Genuine ATF SP-IV</b>, capacity <b>6.8 US qt (6.5 L)</b>. Do not use DCT fluid, CVT fluid, or SP4M-1 in this gearbox. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Kona', engine: '2.0L', y0: 2024, y1: 2025,
+        title: 'IVT Fluid — 2024–2025 Hyundai Kona (2.0L, Intelligent Variable Transmission)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'Hyundai Genuine SP-CVT1',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'Hyundai Genuine SP-CVT1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'Hyundai Genuine SP-CVT1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2.0L car\'s IVT (Hyundai\'s CVT) takes its own fluid — the 2024 Kona owner manual names <b>MICHANG SP-CVT1 or Hyundai Genuine SP-CVT1</b>. <b>Trap:</b> this is NOT the 1.6T\'s ATF SP-IV and not a generic CVT fluid; the two Kona gearboxes use different fluids. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Hyundai', model: 'Kona', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Hyundai Kona (2.0L + 1.6L Turbo)',
+        oemBrand: 'Hyundai spec', oemPart: 'CMF60L-DIN (60 Ah)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'CMF60L-DIN (60 Ah)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'CMF60L-DIN (60 Ah)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Kona owner manual battery specification is Hyundai model <b>CMF60L-DIN</b>: <b>60 Ah (20HR), 550 A cold-cranking (SAE/EN), 92-minute reserve</b> — a DIN-case (H5/L2 family) battery. Match the label on the battery fitted to your car before buying. No verified specific listing yet — grey rows.'
+      },
+      // Batch 229: Acura MDX/RDX depth (16) — built 2026-12-07.
+{
+        partId: 'coolant-antifreeze', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
+        title: 'Coolant / Antifreeze — 2022–2025 Acura MDX (3.5L V6)',
+        oemBrand: 'Acura (OEM)', oemPart: 'OL999-9011 (Long Life Antifreeze/Coolant Type 2)',
+        rows: [
+          { brand: 'Acura (OEM)', part: 'OL999-9011', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: 'OL999-9011', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Premixed 50/50, blue — the MDX owner\'s manual specifies <b>Acura Long Life Antifreeze/Coolant Type 2</b>; Honda TSB parts data names the Type 2 gallon bottle as <b>OL999-9011</b>. Never mix green conventional coolant in. Type S (3.0L Turbo) takes the same Type 2 spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
+        title: 'Brake Fluid — 2022–2025 Acura MDX',
+        oemBrand: 'Acura (OEM)', oemPart: '08798-9008 (Heavy Duty Brake Fluid DOT 3)',
+        rows: [
+          { brand: 'Acura (OEM)', part: '08798-9008', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: '08798-9008', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The manual specifies <b>Acura Heavy Duty Brake Fluid DOT 3</b> — Honda service information names the DOT 3 bottle as <b>08798-9008</b>. DOT 4 from a sealed container is a temporary top-up only per Honda practice; never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
+        title: 'Automatic Transmission Fluid — 2022–2025 Acura MDX (10-Speed Automatic)',
+        oemBrand: 'Acura (OEM)', oemPart: '08200-9015 (ATF-Type 2.0)',
+        rows: [
+          { brand: 'Acura (OEM)', part: '08200-9015', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: '08200-9015', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2023 and 2024 MDX owner\'s manuals specify <b>Acura ATF-Type 2.0</b> for this 10-speed (change capacity 4.5 US qt 2WD / 5.1 US qt AWD) — Honda\'s own SDS identifies the ATF Type 2.0 quart as <b>08200-9015</b>. <b>Warnings:</b> do NOT use ATF-Type 3.1 (08200-9017, the 2014–2020 MDX 9-speed fluid), DW-1, or any universal ATF — the types are not interchangeable and the manual forbids mixing. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
+        title: 'Rear Differential Fluid (SH-AWD) — 2022–2025 Acura MDX',
+        oemBrand: 'Acura (OEM)', oemPart: '08200-9007 (DPSF-II)',
+        rows: [
+          { brand: 'Acura (OEM)', part: '08200-9007', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: '08200-9007', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SH-AWD models only — the manual specifies <b>Acura DPSF-II</b>, change capacity <b>1.76 US qt (1.67 L)</b>; Honda service information names the Dual Pump Fluid II bottle as <b>08200-9007</b>. This is a clutch-pack fluid, not ordinary gear oil — do not substitute 75W-90. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Acura', model: 'MDX', y0: 2022, y1: 2024,
+        title: 'Front Brake Pads — 2022–2024 Acura MDX (3.5L V6)',
+        oemBrand: 'MAGMA (maker catalog)', oemPart: 'PSD2418C',
+        rows: [
+          { brand: 'MAGMA', part: 'PSD2418C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAGMA', part: 'PSD2418C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front ceramic pads — brake maker MAGMA\'s own catalog names the <b>2022–2024 MDX 3.5L</b> for its <b>PSD2418C</b> Pro-Series ceramic set. The Acura-box pad-set number was not primary-verified in this pass, so the maker number headlines and the OEM number is held rather than guessed. <b>Type S is a different brake</b> (MAGMA lists it separately) — not covered here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Acura', model: 'MDX', y0: 2022, y1: 2024,
+        title: 'Rear Brake Pads — 2022–2024 Acura MDX (3.5L V6)',
+        oemBrand: 'MAGMA (maker catalog)', oemPart: 'PSD2397C',
+        rows: [
+          { brand: 'MAGMA', part: 'PSD2397C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAGMA', part: 'PSD2397C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear ceramic pads — MAGMA\'s own catalog names the <b>2022–2024 MDX</b> for its <b>PSD2397C</b> Pro-Series ceramic set. Electric parking brake: put the rear brakes in service mode before pushing the pistons back. The Acura-box pad-set number is held (not primary-verified this pass). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Acura', model: 'MDX', y0: 2022, y1: 2024,
+        title: 'Front Brake Rotors — 2022–2024 Acura MDX (3.5L V6)',
+        oemBrand: 'MAGMA (maker catalog)', oemPart: 'PMR265126',
+        rows: [
+          { brand: 'MAGMA', part: 'PMR265126', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAGMA', part: 'PMR265126', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front rotors, sold each — MAGMA\'s own catalog names the <b>2022–2024 MDX</b> (and 2023–2024 Honda Pilot) for its <b>PMR265126</b> Premium rotor. <b>Type S takes a different front rotor</b> (MAGMA PMR265125) — not covered here. The Acura-box disc number is held (not primary-verified this pass). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Acura', model: 'MDX', y0: 2022, y1: 2024,
+        title: 'Rear Brake Rotors — 2022–2024 Acura MDX (3.5L V6)',
+        oemBrand: 'MAGMA (maker catalog)', oemPart: 'PMR265127',
+        rows: [
+          { brand: 'MAGMA', part: 'PMR265127', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAGMA', part: 'PMR265127', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear rotors, sold each — MAGMA\'s own catalog names the <b>2022–2024 MDX</b> for its <b>PMR265127</b> Premium rotor. The Acura-box disc number is held (not primary-verified this pass). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Acura', model: 'RDX', y0: 2019, y1: 2025,
+        title: 'Coolant / Antifreeze — 2019–2025 Acura RDX (2.0L Turbo)',
+        oemBrand: 'Acura (OEM)', oemPart: 'OL999-9011 (Long Life Antifreeze/Coolant Type 2)',
+        rows: [
+          { brand: 'Acura (OEM)', part: 'OL999-9011', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: 'OL999-9011', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Premixed 50/50, blue — the RDX owner\'s manual specifies <b>Acura Long Life Antifreeze/Coolant Type 2</b>, total capacity <b>1.50 US gal (5.69 L)</b> including the reserve tank; Honda TSB parts data names the Type 2 gallon bottle as <b>OL999-9011</b>. Never mix green conventional coolant in. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Acura', model: 'RDX', y0: 2019, y1: 2025,
+        title: 'Brake Fluid — 2019–2025 Acura RDX',
+        oemBrand: 'Acura (OEM)', oemPart: '08798-9008 (Heavy Duty Brake Fluid DOT 3)',
+        rows: [
+          { brand: 'Acura (OEM)', part: '08798-9008', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: '08798-9008', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The RDX owner\'s manual specifies <b>Acura Heavy Duty Brake Fluid DOT 3</b> — Honda service information names the DOT 3 bottle as <b>08798-9008</b>. DOT 4 from a sealed container is a temporary top-up only; never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Acura', model: 'RDX', y0: 2019, y1: 2025,
+        title: 'Automatic Transmission Fluid — 2019–2025 Acura RDX (2.0L Turbo, 10-Speed Automatic)',
+        oemBrand: 'Acura (OEM)', oemPart: '08200-9015 (ATF-Type 2.0)',
+        rows: [
+          { brand: 'Acura (OEM)', part: '08200-9015', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: '08200-9015', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The RDX owner\'s manual specifies <b>Acura ATF-Type 2.0</b> for this 10-speed and forbids mixing (change capacity 4.5 US qt 2WD / 5.1 US qt AWD) — Honda\'s own SDS identifies the ATF Type 2.0 quart as <b>08200-9015</b>. <b>Warnings:</b> do NOT use DW-1 (the 2013–2018 RDX fluid), ATF-Type 3.1, or any universal ATF. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Acura', model: 'RDX', y0: 2019, y1: 2025,
+        title: 'Rear Differential Fluid (SH-AWD) — 2019–2025 Acura RDX (2.0L Turbo)',
+        oemBrand: 'Acura (OEM)', oemPart: '08200-9007 (DPSF-II)',
+        rows: [
+          { brand: 'Acura (OEM)', part: '08200-9007', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: '08200-9007', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'SH-AWD models only — the RDX owner\'s manual specifies <b>Acura DPSF-II</b>, change capacity <b>1.76 US qt (1.67 L)</b>; Honda service information names the Dual Pump Fluid II bottle as <b>08200-9007</b>. This is a clutch-pack fluid, not ordinary gear oil — do not substitute 75W-90. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Acura', model: 'RDX', y0: 2019, y1: 2025,
+        title: 'Front Brake Pads — 2019–2025 Acura RDX (2.0L Turbo)',
+        oemBrand: 'Acura (OEM)', oemPart: '45022-TJB-A01',
+        rows: [
+          { brand: 'Acura (OEM)', part: '45022-TJB-A01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: '45022-TJB-A01', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad set, FMSI <b>D1521</b> shape family — Acura <b>45022-TJB-A01</b>: brake maker NiBK\'s own cross catalog lists the TJB-A00/-A01/-A04 numbers in one family and names the <b>RDX 2.0L (K20C4) from 05/2018</b> for that family, and Acura TSB 19-053 confirms the TJB front-brake family on the 2019–2024 RDX. Confirm the suffix on the old set/VIN on 2025 cars (the family\'s -A04 suffix appears for the latest cars). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Acura', model: 'RDX', y0: 2019, y1: 2025,
+        title: 'Rear Brake Pads — 2019–2025 Acura RDX (2.0L Turbo)',
+        oemBrand: 'Acura (OEM)', oemPart: '43022-TJB-A04',
+        rows: [
+          { brand: 'Acura (OEM)', part: '43022-TJB-A04', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: '43022-TJB-A04', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad set, FMSI <b>D1878</b> shape family — Acura <b>43022-TJB-A04</b> is named in Acura\'s own Service Bulletin 19-053 parts information for the 2019–2024 RDX rear-brake squeal repair (the bulletin pairs it with the rear discs below). Electric parking brake: use service mode before pushing pistons back. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Acura', model: 'RDX', y0: 2019, y1: 2025,
+        title: 'Front Brake Rotors — 2019–2025 Acura RDX (2.0L Turbo)',
+        oemBrand: 'Acura (OEM)', oemPart: '45251-TJB-A02',
+        rows: [
+          { brand: 'Acura (OEM)', part: '45251-TJB-A02', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: '45251-TJB-A02', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front brake discs, sold each — Acura <b>45251-TJB-A02</b> is the failed-part (front disc) number in Acura Service Bulletin 19-053 for the 2019–2024 RDX. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Acura', model: 'RDX', y0: 2019, y1: 2025,
+        title: 'Rear Brake Rotors — 2019–2025 Acura RDX (2.0L Turbo)',
+        oemBrand: 'Acura (OEM)', oemPart: '42510-TJB-A10',
+        rows: [
+          { brand: 'Acura (OEM)', part: '42510-TJB-A10', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: '42510-TJB-A10', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear brake discs, sold each (2 per axle) — Acura <b>42510-TJB-A10</b> is named in Acura Service Bulletin 19-053 parts information for the 2019–2024 RDX, replaced together with the rear pads above in that repair. No verified specific listing yet — grey rows.'
+      },
+      // Batch 230: Volvo S60/V60 front rotors (2) — built 2026-12-07.
+{
+        partId: 'front-brake-rotors', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
+        title: 'Front Brake Rotors — 2019–2024 Volvo S60',
+        oemBrand: 'Volvo (OEM)', oemPart: '31423724 (322 mm) / 31400568 (345 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: '09.D251.11 (322 mm discs)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.D251.11 (322 mm discs)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31423724', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your S60 have? (disc size)',
+          helpText: 'Volvo built this car with TWO different front brakes that do NOT interchange — different calipers, pad shapes and discs, fitted by equipment, not by engine: the same T5 can wear either. Measure the front disc diameter across the face: about 322 mm (the 17-inch brake) or about 345 mm (the 18-inch brake, the common US fitment). The brake size is also on the build data a Volvo parts counter can read from your VIN. This is the same split as the front brake pads entry — the disc and pads must match.',
+          options: [
+            { label: '322 mm discs — 17″ brake', useEntry: true },
+            { label: '345 mm discs — 18″ brake (most US cars)', oemBrand: 'Volvo (OEM)', oemPart: '31400568',
+              rows: [
+                { brand: 'Brembo', part: '09.C936.11', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: '09.C936.11', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31400568', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 345 mm car: the <b>345 × 30 mm</b> vented front disc (minimum thickness <b>27.5 mm</b>), OE <b>31400568</b> — Brembo\'s catalog data ties that OE number to its <b>09.C936.11</b> and fits it to the S60 III by name. <b>Warning:</b> the XC60\'s 345 mm disc (31400569 / Brembo 09.C937.11) is a DIFFERENT disc — same diameter, not the same part; do not order by diameter alone.' }
+          ]
+        },
+        companion: 'The 322 mm car (17-inch brake): the <b>322 × 28 mm</b> vented front disc (minimum thickness <b>25.5 mm</b>), OE <b>31423724</b> (family 31471413 / 31665446 / 32217561 / 32233185) — Brembo\'s catalog data ties those OE numbers to its <b>09.D251.11</b> and fits it to the S60 III by name (T4 / T5 / T6 / T8 cars). <b>Not this entry:</b> the T8 Polestar Engineered car wears a larger front brake — its disc is held until a primary number verifies. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Volvo', model: 'V60', y0: 2019, y1: 2024,
+        title: 'Front Brake Rotors — 2019–2024 Volvo V60 (SPA)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31423724 (322 mm) / 31400568 (345 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: '09.D251.11 (322 mm discs)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.D251.11 (322 mm discs)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31423724', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your V60 have? (disc size)',
+          helpText: 'Volvo built this car with TWO different front brakes that do NOT interchange — different calipers, pad shapes and discs, fitted by equipment, not by engine. Measure the front disc diameter across the face: about 322 mm (the 17-inch brake) or about 345 mm (the 18-inch brake, the common US fitment). The brake size is also on the build data a Volvo parts counter can read from your VIN. This is the same split as the front brake pads entry — the disc and pads must match.',
+          options: [
+            { label: '322 mm discs — 17″ brake', useEntry: true },
+            { label: '345 mm discs — 18″ brake (most US cars)', oemBrand: 'Volvo (OEM)', oemPart: '31400568',
+              rows: [
+                { brand: 'Brembo', part: '09.C936.11', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: '09.C936.11', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31400568', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 345 mm car: the <b>345 × 30 mm</b> vented front disc (minimum thickness <b>27.5 mm</b>), OE <b>31400568</b> — Brembo\'s catalog data ties that OE number to its <b>09.C936.11</b> and fits it to the V60 II by name. <b>Warning:</b> the XC60\'s 345 mm disc (31400569 / Brembo 09.C937.11) is a DIFFERENT disc — same diameter, not the same part; do not order by diameter alone.' }
+          ]
+        },
+        companion: 'The 322 mm car (17-inch brake): the <b>322 × 28 mm</b> vented front disc (minimum thickness <b>25.5 mm</b>), OE <b>31423724</b> (family 31471413 / 31665446 / 32217561 / 32233185) — Brembo\'s catalog data ties those OE numbers to its <b>09.D251.11</b> and fits it to the V60 II by name (T5 / T6 / T8 cars). <b>Not this entry:</b> the Polestar Engineered car wears a larger front brake — its disc is held until a primary number verifies. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      // Batch 231: Mazda CX-50 depth (14) — built 2026-12-07.
+{
+        partId: 'spark-plugs', make: 'Mazda', model: 'CX-50', engine: '2.5L Turbo', y0: 2023, y1: 2025,
+        title: 'Spark Plugs — 2023–2025 Mazda CX-50 (2.5L Turbo)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'PY8V-18-110',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'PY8V-18-110', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'PY8V-18-110', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Mazda USA CX-50 owner manuals (2023 and 2025, Specifications) name <b>PY8V-18-110</b> for SKYACTIV-G 2.5T. <b>Traps:</b> NGK ILKAR7L11 (94124) belongs to the non-turbo PE5R family and does NOT fit the turbo; the NGK DILKAR7M8 lead is retailer-only and is held, not published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mazda', model: 'CX-50', engine: '2.5L', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Mazda CX-50 (2.5L Non-Turbo)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'P5SP-18-110',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'P5SP-18-110', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'P5SP-18-110', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the 2025 CX-50 owner manual (Specifications) changes the 2.5L non-turbo plug to <b>P5SP-18-110</b>. <b>Do not back-apply:</b> 2023–2024 cars take PE5R-18-110 (already listed separately), and no NGK cross for P5SP-18-110 has been verified in the NGK catalog — the PE5R cross does not transfer. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mazda', model: 'CX-50', engine: '2.5L', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Mazda CX-50 (2.5L Non-Turbo)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'PE01-14-302B',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'PE01-14-302B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'PE01-14-302B', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — WIX manufacturer catalog data for the 2025 CX-50 2.5L (VIN M) lists OE number <b>PE01-14-302B</b>, the current step of the PE01-14-302 chain; PE01-14-302A / 1WPE-14-302 (the 2023–2024 entry) are its superseded predecessors. <b>Traps:</b> the 2025 Hybrid takes CWA1-14-302, and the 2.5T filter number is held unverified — neither is this filter. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Mazda', model: 'CX-50', y0: 2025, y1: 2025,
+        title: 'Cabin Air Filter — 2025 Mazda CX-50 (incl. Hybrid)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'BDGF-61-J6X',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'BDGF-61-J6X', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'BDGF-61-J6X', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — WIX catalog data (WP10545) lists OE <b>BDGF-61-J6X</b> for the 2025 CX-50 in BOTH the 2.5L gas and the 2.5 Hybrid (FHEV) fitments, so the 2023–2024 cabin filter carries into 2025 unchanged, Hybrid included. <b>Trap:</b> KD45-61-J6X is the CX-5 cabin filter — different car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mazda', model: 'CX-50', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Mazda CX-50 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'CWA1-14-302',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'CWA1-14-302', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'CWA1-14-302', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'WIX manufacturer catalog data for the 2025 CX-50 Hybrid (FHEV) lists OE number <b>CWA1-14-302</b> — a Toyota-pattern filter for the Hybrid powertrain, confirmed by two catalog entries on the same page. <b>Trap:</b> the gas cars take the PE01-14-302 family — it does NOT fit the Hybrid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Mazda', model: 'CX-50', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+        title: 'Engine Air Filter — 2025 Mazda CX-50 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'CW01-13-3A0A',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'CW01-13-3A0A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'CW01-13-3A0A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — WIX manufacturer catalog data for the 2025 CX-50 Hybrid (FHEV) lists OE number <b>CW01-13-3A0A</b> (prefix CW01 — a CWA1-13-3A0 guess would be wrong). <b>Trap:</b> the gas cars take PAH9-13-3A0A — the Hybrid element is different. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mazda', model: 'CX-50', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Mazda CX-50 Hybrid (2.5L Hybrid)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'CWA1-18-110',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'CWA1-18-110', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'CWA1-18-110', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Mazda Service Alert <b>SA-010-25a</b> (applicable model: 2025 CX-50 Hybrid) states: use Mazda Genuine spark plugs <b>CWA1-18-110</b>, which Mazda itself equates to <b>DENSO FC16HR-Q8</b>. Neither gas-engine plug (PE5R / P5SP / PY8V) fits the Hybrid engine. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Mazda', model: 'CX-50', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Mazda CX-50 (FL-22)',
+        oemBrand: 'Mazda (OEM)', oemPart: '0000-77-508E-20 (FL-22)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CX-50 owner manuals specify <b>FL-22 type</b> coolant — if the FL22 mark is on or near the cap, use FL-22 only; other coolants may cause serious damage. Capacities: 2023–24 2.5L 6.8 L, 2025 2.5L 8.0 L, 2.5T 8.4 L plus a separate 1.6 L charge-air-cooler circuit. Bottle <b>0000-77-508E-20</b> is Mazda genuine pre-mixed FL-22 per Mazda TSB parts data (that bulletin predates the CX-50 and does not name it — the FL-22 spec itself is what the CX-50 manual verifies). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Mazda', model: 'CX-50', y0: 2023, y1: 2025,
+        title: 'Brake Fluid — 2023–2025 Mazda CX-50 (DOT 3)',
+        oemBrand: 'Mazda (OEM)', oemPart: '0000-77-130E-20 (DOT 3)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-77-130E-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-77-130E-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CX-50 owner manuals (2023, 2025, 2026 Lubricant Quality tables, identical wording) specify <b>SAE J1703 or FMVSS116 DOT-3</b> — NOT DOT 4, and never DOT 5 silicone. Bottle <b>0000-77-130E-20</b> is the genuine Mazda DOT 3 product per Mazda SDS data (the SDS does not name the CX-50 — the DOT-3 spec is what the CX-50 manual verifies). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Mazda', model: 'CX-50', y0: 2023, y1: 2024,
+        title: 'Transmission Fluid (ATF) — 2023–2024 Mazda CX-50 (ATF FZ)',
+        oemBrand: 'Mazda (OEM)', oemPart: '0000-FZ-113E-01 (ATF FZ)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-FZ-113E-01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-FZ-113E-01', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2023 CX-50 manual specifies <b>Mazda Genuine ATF FZ</b> for BOTH engines (capacity 7.7 L 2.5L / 8.0 L 2.5T). Bottle <b>0000-FZ-113E-01</b> (1 qt) is the ATF FZ part number in Mazda Service Alert SA-079-24 parts data (bulletin does not name the CX-50). Mazda notes periodic ATF replacement is unnecessary and there is no owner dipstick — level check is a shop procedure. <b>Warning:</b> 2025 non-turbo cars switch to ATF A7 — see the 2025 entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Mazda', model: 'CX-50', y0: 2025, y1: 2025,
+        title: 'Transmission Fluid (ATF) — 2025 Mazda CX-50 — A7 (2.5L) / FZ (2.5T)',
+        oemBrand: 'Mazda (OEM)', oemPart: '0000-A7-115-QT (ATF A7, 2.5L) / 0000-FZ-113E-01 (ATF FZ, 2.5T)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-A7-115-QT', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-A7-115-QT', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>2025 split — check your engine:</b> the 2025 CX-50 manual specifies <b>ATF A7</b> for the 2.5L non-turbo (bottle 0000-A7-115-QT, per Mazda TSB 05-005-23 parts data) and keeps <b>ATF FZ</b> for the 2.5T (bottle 0000-FZ-113E-01). A7 and FZ are different fluids — Mazda sells separate torque converters for each — so do NOT put FZ in a 2025 non-turbo car even though 2023–2024 non-turbo cars take FZ. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Mazda', model: 'CX-50', y0: 2023, y1: 2025,
+        title: '12V Battery — 2023–2025 Mazda CX-50 (LN2 / LN3)',
+        oemBrand: 'Mazda spec', oemPart: 'LN2 (no i-stop) / LN3 (i-stop, EFB)',
+        rows: [
+          { brand: 'Mazda spec', part: 'LN2 / LN3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'LN2 / LN3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Mazda sizes this battery in EN terms, not BCI groups: CX-50 manual (Electrical System) — <b>without i-stop: LN2 (12V-60Ah/20HR); with i-stop: LN3 (12V-72Ah/20HR)</b>, LN3 in EFB type on i-stop cars; replace with equal or higher performance. Industry cross-reference (not a Mazda claim): LN2 = H5 / Group 47, LN3 = H6 / Group 48 — so a Group 47 fits only the non-i-stop cars. No Mazda OEM battery part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Mazda', model: 'CX-50', y0: 2023, y1: 2025,
+        title: 'Front Brake Pads — 2023–2025 Mazda CX-50 (Non-Hybrid)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'VAY0-33-28ZA',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'VAY0-33-28ZA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'VAY0-33-28ZA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad sub-set <b>VAY0-33-28ZA</b> — Mazda TSB 04-001/26 Parts Information, applicable to 2023–2025 CX-50 (non-hybrid), VINs below 7MMVA******364431 (built before April 26, 2025). This is the current modified pad (changed chamfer, inner-pad premature-wear fix); the earlier bulletin suffix was VAY0-33-28Z. <b>Hybrid cars take VCY7-33-28ZA — different set.</b> No Brembo catalog number naming the CX-50 was verified. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Mazda', model: 'CX-50', y0: 2023, y1: 2025,
+        title: 'Rear Brake Pads — 2023–2025 Mazda CX-50',
+        oemBrand: 'Mazda (OEM)', oemPart: 'VAY0-26-43ZB',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'VAY0-26-43ZB', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'VAY0-26-43ZB', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad set <b>VAY0-26-43ZB</b> — Mazda bulletin (07/03/2025) Parts Information, applicable to 2023–2025 CX-50 including the 2025 Hybrid. This is the current modified rear pad (electric-parking-brake sticking/clunk fix); only the ZB suffix is verified — the pre-modification base number is not published. Put the EPB in service mode before pushing pistons back. No Brembo catalog number naming the CX-50 was verified. No verified specific listing yet — grey rows.'
       },
 
     ];
