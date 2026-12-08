@@ -404,7 +404,7 @@
     // ================= DATA =================
     var MAKES_MODELS = {
       'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR Corolla', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser', 'bZ4X'],
-      'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'Civic Si', 'Civic Type R', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
+      'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'Civic Si', 'Civic Type R', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport', 'Prologue'],
       'Ford': ['F-150', 'F-250 Super Duty', 'F-350 Super Duty', 'F-450 Super Duty', 'F-550 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger', 'Transit'],
       'Chevrolet': ['Express', 'Silverado 1500', 'Silverado 2500HD', 'Silverado 3500HD', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer', 'Monte Carlo'],
       'GMC': ['Savana', 'Sierra 1500', 'Sierra 2500HD', 'Sierra 3500HD', 'Acadia', 'Yukon', 'Yukon XL', 'Canyon', 'Terrain'],
@@ -414,8 +414,8 @@
       'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Gladiator', 'Renegade', 'Wagoneer'],
       'Nissan': ['Altima', 'Sentra', 'Rogue', 'Kicks', 'Versa', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX', 'Solterra'],
-      'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Ioniq 5', 'Palisade', 'Kona', 'Venue'],
-      'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival', 'Niro', 'EV6'],
+      'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Ioniq 5', 'Ioniq 6', 'Palisade', 'Kona', 'Venue'],
+      'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival', 'Niro', 'EV6', 'EV9'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Cadillac': ['Escalade', 'XT5', 'XT6', 'XT4', 'CT4', 'CT5'],
       'Lincoln': ['Navigator', 'Corsair', 'Nautilus', 'Aviator'],
@@ -423,13 +423,13 @@
       'BMW': ['2 Series', '2 Series Gran Coupe', '3 Series', '4 Series', '5 Series', '7 Series', 'X1', 'X2', 'X3', 'X3 M40i', 'X4', 'X4 M40i', 'X5', 'X6', 'X7', 'Z4 M40i', 'M240i', 'M340i', 'M440i', 'M440i Gran Coupe', 'X7 M60i', 'X5 M60i', 'X6 M60i'],
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'GLC 63 AMG', 'GLE 63 AMG', 'GLS 63 AMG', 'C 43 AMG', 'GLE 53 AMG'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'LX 600', 'TX 350', 'TX 500h', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h', 'CT 200h'],
-      'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX'],
+      'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX', 'ZDX'],
       'Infiniti': ['Q50', 'Q60', 'QX50', 'QX55'],
       'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5', 'SQ7', 'SQ8', 'RS Q8', 'RS 6 Avant'],
       'Chrysler': ['Pacifica'],
-      'Volvo': ['XC60', 'XC90', 'XC40', 'S60', 'V60'],
+      'Volvo': ['XC60', 'XC90', 'XC40', 'S60', 'V60', 'S90', 'V90'],
       'Mitsubishi': ['Outlander', 'Outlander PHEV', 'Eclipse Cross'],
-      'Genesis': ['G70', 'G80', 'GV70', 'GV80']
+      'Genesis': ['G70', 'G80', 'G90', 'GV60', 'GV70', 'GV80']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -31721,7 +31721,1159 @@
         ],
         companion: 'Spec entry (the oil companion to this car\'s existing filter/air/cabin/plug entries) — the Forte manuals (2020, 2021 and 2023 read directly) specify <b>5W-20 full synthetic, API/ILSAC Latest</b>, drain & refill <b>4.0 L / 4.2 qt</b>. <b>Trap:</b> aggregator pages claiming 0W-20 / 4.4 qt for the 2022–24 cars conflict with every manual checked — do not use them. No bottle part number is published — Kia does not verify one in the manuals. No verified specific listing yet — grey rows.'
       },
-
+// Batch 244 entries — Hyundai Ioniq 6 2023-2025 (CE, Electric) x8 + Kia EV9 2024-2025 (MV, Electric) x8 = 16 entries. Researched 2026-12-07. See batch244-research.md
+// Both are NEW picker models — no prior EV9 or Ioniq 6 coverage existed in the catalog (grep count 0 for both), so nothing is duplicated.
+// EVs have NO engine oil, oil filter, spark plugs, or engine air filter — none fabricated. EV service parts only.
+// HELD, not built (see batch244-research.md for detail): Ioniq 6 front + rear brake pad OE numbers (no primary/manufacturer-catalog verification found); EV9 front + rear brake pad OE numbers (same); EV9 ICCU part number (Kia TSB ELE339/SA570 verifies the ICCU service action on 2024 EV9 but the fetched TSB text names no part number — the EV9 ICCU entry below is a number-held service-action entry); EV9 OEM wiper blade part numbers (sizes verified, blade numbers not); EV9 front/rear brake rotor part numbers (Kia regional spec sheet gives disc sizes 360x30 / 345x20 for a non-US market — not published for US cars); Ioniq 6 low-conductivity coolant bottle number (the Ioniq 6 manual lists ONE phosphate-based coolant spec — the Ioniq 5 UM022-CH270 bottle was NOT carried over); EV9 coolant bottle part number (none verified).
+      {
+        partId: 'cabin-air-filter', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Hyundai Ioniq 6',
+        oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — manufacturer catalog application data (Premium Guard / PUREFLOW PC99594X application sheet, which lists the 2023–2025 Ioniq 6 Electric by name, and the WIX WP10651 cross family) gives OE <b>97133-L1000</b> for this car — the same element as the Ioniq 5, EV6 and EV9; the family also lists 97133-N9100 / 97133-N9000 alternates, so match the number printed on the old filter before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2023, y1: 2025,
+        title: '12V Auxiliary Battery — 2023–2025 Hyundai Ioniq 6 (CMF60L-DIN)',
+        oemBrand: 'Hyundai spec', oemPart: 'CMF60L-DIN (12V-60Ah, 550 A)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'CMF60L-DIN', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'CMF60L-DIN', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This is the small 12V battery that wakes the car up — NOT the high-voltage drive battery. The Ioniq 6 owner manual battery-capacity label (2025 manual) names the Hyundai battery model <b>CMF60L-DIN: 12 V, 60 Ah (20HR), 550 A cold-test current (SAE/EN), RC 92 min</b>, maintenance-free calcium type. <b>Do not copy the Ioniq 5 label blindly</b> — the Ioniq 5 manual names the sibling CMF60L-BCI; match the model and ratings on the label of the battery already in the car. A weak 12V battery is the first suspect when an E-GMP car will not start or throws power-supply warnings. No Hyundai OEM battery part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Brake Fluid — 2023–2025 Hyundai Ioniq 6 (DOT-4 LV)',
+        oemBrand: 'Hyundai spec', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Ioniq 6 owner manual Recommended Lubricants table specifies <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — the low-viscosity DOT-4 LV, not plain DOT 3 and never DOT 5 silicone. Regenerative braking does not make the fluid last longer — it still absorbs water. No Hyundai bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Coolant — 2023–2025 Hyundai Ioniq 6 (Phosphate-Based Ethylene Glycol, EV)',
+        oemBrand: 'Hyundai spec', oemPart: 'Designated EV coolant (phosphate-based ethylene glycol)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'EV coolant (phosphate-based)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'EV coolant (phosphate-based)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Ioniq 6 owner manual specifies a <b>mixture of antifreeze and water — phosphate-based ethylene glycol coolant for aluminum radiator</b> — and warns that a different type of coolant or water may damage the electrical components. The manual lists ONE coolant spec for this car (unlike the Ioniq 5\'s separate low-conductivity battery circuit — do not borrow the Ioniq 5 UM022-CH270 bottle number for this car). Total capacity is large because the battery and power electronics share the thermal system: <b>Standard battery ≈16.8–17.6 L, Extended battery ≈18.8–19.6 L</b>, varying with 2WD/AWD and heat pump (owner manual lubricants table). No Hyundai coolant bottle part number was verified for the Ioniq 6 — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'reduction-gear-fluid', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Reduction Gear Fluid — 2023–2025 Hyundai Ioniq 6 (SP4M-1)',
+        oemBrand: 'Hyundai spec', oemPart: 'HK ATF 65 SP4M-1 (spec)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'No transmission in the usual sense — each drive unit has a single-speed reduction gear, and the Ioniq 6 owner manual specifies <b>HK ATF 65 SP4M-1</b> for it. Capacities: 2WD rear unit <b>3.4–3.5 L</b>; AWD adds a front unit at <b>3.2–3.3 L</b> (rear stays 3.4–3.5 L). Do NOT substitute ordinary gear oil or a generic ATF — the spec is SP4M-1 only. No Hyundai bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Front Wiper Blades — 2023–2025 Hyundai Ioniq 6 (26 in / 18 in)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '98350-S1000 (driver) / 98360-Q5000 (passenger)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '98350-S1000 / 98360-Q5000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '98350-S1000 / 98360-Q5000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Driver blade 26 in, passenger blade 18 in, standard 9x3 hook arms — TRICO manufacturer catalog application data for the Ioniq 6 names OE <b>98350-S1000</b> (26 in, driver) and <b>98360-Q5000</b> (18 in, passenger), the same blade numbers as the Ioniq 5; Bosch catalog fitments for the car agree on 26 in / 18 in. The Ioniq 6 is a sedan and has <b>NO rear wiper</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Key Fob (Smart Key) Battery — 2023–2025 Hyundai Ioniq 6 (CR2450)',
+        oemBrand: 'Hyundai spec', oemPart: 'CR2450 (lithium)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2023 Ioniq 6 owner manual\'s smart-key battery replacement section states it plainly: <b>Battery Type: CR2450</b>. <b>Trap:</b> most Hyundai fobs take the thinner CR2032 — this E-GMP smart key does NOT; it takes the larger, thicker CR2450, + side up. No reprogramming is needed after a battery swap. No verified specific listing pinned yet — grey rows.'
+      },
+      {
+        partId: 'iccu', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'ICCU — Integrated Charging Control Unit — 2023–2025 Hyundai Ioniq 6',
+        oemBrand: 'Hyundai Mobis (OEM)', oemPart: '36400-1XAA0',
+        rows: [
+          { brand: 'Hyundai Mobis (OEM)', part: '36400-1XAA0', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai Mobis (OEM)', part: '36400-1XAA0', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The ICCU is the box that charges the 12V battery from the high-voltage pack and runs AC charging — when it fails the car shows “Stop vehicle and check power supply” (DTC P1A9096) and loses drive power as the 12V battery drains. Mobis ICCU <b>36400-1XAA0</b> is the E-GMP unit named for this platform in the NHTSA Recall 24V-868 (Hyundai campaign 272) coverage, which explicitly includes the <b>2023–2025 Ioniq 6</b>. <b>Before buying one:</b> these cars are recall-covered — dealers inspect, update the ICCU software and replace the ICCU and its fuse free when it has failed, so check recall status by VIN first, and confirm the part number by VIN before ordering. This is a dealer-level high-voltage job, not a driveway swap. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Kia EV9',
+        oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
+        rows: [
+          { brand: 'Kia (OEM)', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter (Kia calls it the climate control air filter) — manufacturer catalog application data (Premium Guard / PUREFLOW PC99594X application sheet, which lists the 2024–2026 EV9 Electric by name and states it replaces 97133-L1000; the same element family as the WIX WP10651 cross) gives OE <b>97133-L1000</b>, shared with the EV6 and Ioniq 5/6; the family also lists 97133-N9100 / 97133-N9000 alternates, so match the number printed on the old filter before ordering. Kia\'s schedule replaces it every 15,000 miles / 12 months (EV9 owner manual maintenance schedule). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2025,
+        title: '12V Auxiliary Battery — 2024–2025 Kia EV9 (12V, 60 Ah AGM)',
+        oemBrand: 'Kia spec', oemPart: '12V 60 Ah AGM (label model held)',
+        rows: [
+          { brand: 'Kia spec', part: '60 Ah AGM', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '60 Ah AGM', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The small 12V battery under the front trunk — NOT the high-voltage drive battery. Kia\'s published EV9 specification table lists <b>12V battery capacity 60 Ah</b> for every trim, and Kia dealer service data describes the unit as an <b>AGM</b> battery — replace it with an AGM of equal or higher performance, not a plain flooded battery, and match the ratings on the label of the battery already in the car. <b>Honest note:</b> the EV9 owner manual\'s battery-label page prints its values only in the label illustration, which could not be read as text in this pass, so no Kia battery model name (the EV6\'s manual names AGM60L-DIN) is published for the EV9 until that label is verified. A tired 12V battery is the first check when an EV9 will not wake up. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Kia EV9 (DOT-4 LV)',
+        oemBrand: 'Kia spec', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)',
+        rows: [
+          { brand: 'Kia spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The EV9 owner manual Recommended Lubricants table specifies <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — low-viscosity DOT-4 LV only; never DOT 5 silicone. Kia schedule: inspect every 8,000 miles / 12 months, replace every <b>48,000 miles / 48 months</b> (EV9 owner manual maintenance schedule). Regenerative braking does not make the fluid last longer — it still absorbs water. No Kia bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Coolant — 2024–2025 Kia EV9 (Phosphate-Based Ethylene Glycol, EV)',
+        oemBrand: 'Kia spec', oemPart: 'Designated EV coolant (phosphate-based ethylene glycol)',
+        rows: [
+          { brand: 'Kia spec', part: 'EV coolant (phosphate-based)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'EV coolant (phosphate-based)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The EV9 owner manual specifies a <b>phosphate-based ethylene glycol</b> coolant for the EV cooling system and warns that a different type of coolant or water may damage the electrical components. Total system capacity is big because the battery and power electronics share the thermal system: <b>≈20.5 L (2WD) / ≈20.9 L (AWD)</b> per the owner manual lubricants table. First replacement at <b>120,000 miles / 120 months</b>, then every 24,000 miles / 24 months (EV9 owner manual maintenance schedule). <b>Do not borrow the Ioniq 5 blue low-conductivity bottle number for this car</b> — no Kia coolant bottle part number was verified for the EV9, so none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'reduction-gear-fluid', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Reduction Gear Fluid — 2024–2025 Kia EV9 (SP4M-1)',
+        oemBrand: 'Kia spec', oemPart: 'Kia Genuine ATF SP4M-1 (spec)',
+        rows: [
+          { brand: 'Kia spec', part: 'SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'No transmission in the usual sense — each drive unit has a single-speed reduction gear, and the EV9 owner manual names the approved fluids directly: <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1, or Kia Genuine ATF SP4M-1</b>. Capacities differ from the smaller E-GMP cars: the EV9 rear unit takes <b>4.1–4.2 L</b>; AWD adds a front unit at <b>3.2–3.3 L</b>. Normal-use schedule is inspect every 32,000 miles / 48 months. Do not substitute a generic ATF or gear oil. No Kia bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Wiper Blades — 2024–2025 Kia EV9 (26 in / 18 in front, 11 in rear)',
+        oemBrand: 'Kia spec', oemPart: '26 in driver / 18 in passenger / 11 in rear (blade numbers held)',
+        rows: [
+          { brand: 'Kia spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '18 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front sizes from manufacturer catalog fitments: TRICO\'s application list puts its 26 in + 18 in pack on the 2024–2025 EV9, and Bosch catalog fitments for the EV9 agree — <b>driver 26 in, passenger 18 in</b>, hook-style arms. Wiper size guides also list an <b>11 in rear blade</b> — that rear size rests on a single guide source in this pass, so match it against the old rear blade before ordering. <b>Held:</b> the Kia OEM blade part numbers were not verified for the EV9, so none is published (do not assume the Ioniq 5/6 blade numbers carry over). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Key Fob (Smart Key) Battery — 2024–2025 Kia EV9 (CR2450)',
+        oemBrand: 'Kia spec', oemPart: 'CR2450 (lithium)',
+        rows: [
+          { brand: 'Kia spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The EV9 owner manual\'s smart-key battery replacement procedure specifies a <b>CR2450</b> 3V lithium cell. <b>Trap:</b> Kia folding/remote keys take CR2032 — the EV9 smart key does NOT; it takes the larger, thicker CR2450, and installing it with the wrong polarity will discharge it and leave the key unusable. No reprogramming is needed after a battery swap. No verified specific listing pinned yet — grey rows.'
+      },
+      {
+        partId: 'iccu', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2024,
+        title: 'ICCU — Integrated Charging Control Unit — 2024 Kia EV9 (Service Action SA570)',
+        oemBrand: 'Kia (OEM)', oemPart: 'ICCU assembly (part number held)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'ICCU assembly', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'ICCU assembly', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Service-action entry — the ICCU charges the 12V battery from the high-voltage pack and runs AC (Level 1/2) charging. Kia TSB ELE339 (Service Action <b>SA570</b>) covers certain <b>2024 EV9 (MV) built Sep 25, 2023 – Jan 11, 2024</b>: a temperature-sensing disparity during AC charging can damage the ICCU (DTCs P1E011C / P1E0211 / P1E1300 / P1E0C73), leaving the car unable to AC-charge while DC fast charging still works; the remedy is a VCU software upgrade and ICCU replacement when those DTCs are stored, performed under the service action. <b>Held:</b> the TSB text names no ICCU part number, so none is published here — do not borrow the Hyundai 36400-1XAA0 number for this car. Check campaign status by VIN at a Kia dealer before buying anything; this is a dealer-level high-voltage job, not a driveway swap. No verified specific listing yet — grey rows.'
+      },
+// Batch 245 entries — Genesis GV60 2023-2025 (JW EV, NEW picker model) x9 + Genesis G90 2017-2022 (HI, 3.3T/5.0, NEW picker model) x10 = 19 entries. Researched 2026-12-07. See batch245-research.md
+// Existing coverage checked: NO GV60 or G90 entries existed (Genesis picker carried only G70/G80/GV70/GV80). GV70/GV80 numbers were NOT copied — every number below is verified FOR the GV60 or G90 itself.
+// Picker note: 'GV60' and 'G90' must be added to the Genesis model list in MODELS when this batch merges.
+// HELD, not built: GV60 — single US OEM cabin variant (family verified, variant not), coolant split capacities + genuine bottle number (00232-19113 BSC-2 is TSB-verified only for Kona EV/Ioniq Electric), 12V battery OEM 37110- number + BCI group, Performance AWD front pad 58101-CUA10, front-pad FMSI shape by trim. G90 — 5.0 oil filter 26320-3F500 (verified only for DH Genesis sedan), engine air filters (both engines), cabin single OEM number, spark plugs (both engines — OEM/cross/gap unverified), brake pad OEM numbers, battery OEM 37110- number. All logged in batch245-research.md.
+      {
+        partId: 'cabin-air-filter', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Genesis GV60 (EV)',
+        oemBrand: 'Hyundai/Genesis (OEM)', oemPart: '97133-L1000',
+        rows: [
+          { brand: 'Hyundai/Genesis (OEM)', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Genesis (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Genesis <b>97133-L1000</b> — the FRAM/Purflux (Sogefi) catalog names the <b>Genesis GV60 (JW)</b> by name for its CF12820 filter and crosses it to OEM 97133-L1000 (the same family also lists 97133-L1100 / 97133-N9000 as variant/supersession numbers for this housing). <b>Honest note:</b> which variant a US car left the factory with was not dealer-verified in this pass — match the number on the old filter. Replace every <b>15,000 mi / 12 mo</b> per the GV60 manual schedule. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Genesis GV60 (EV — two circuits, total capacity)',
+        oemBrand: 'Genesis spec', oemPart: 'Phosphate-based ethylene glycol (EV designated coolant)',
+        rows: [
+          { brand: 'Genesis spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the GV60 owner manual: <b>phosphate-based ethylene glycol</b> coolant for aluminum radiator. TOTAL capacity: <b>2WD 19.09 qt / 18.07 L; AWD Standard 18.10 qt / 17.13 L; AWD Performance 18.17 qt / 17.20 L</b>. The car has <b>TWO reservoirs — standard and low-conductivity coolant</b> — and the manual warns to use only designated coolant for electric vehicles; the two circuits are not interchangeable with pink ICE Genesis coolant. <b>Held:</b> the manual gives no per-circuit split and no genuine bottle number was verified for the GV60 (Hyundai 00232-19113 BSC-2 is TSB-verified only for Kona EV / Ioniq Electric — not published here). First change 120,000 mi / 120 mo, then every 25,000 mi / 24 mo. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Brake Fluid — 2023–2025 Genesis GV60 (DOT-4 LV / Class-6)',
+        oemBrand: 'Genesis spec', oemPart: 'DOT-4 LV / ISO 4925 Class-6',
+        rows: [
+          { brand: 'Genesis spec', part: 'DOT-4 LV brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: 'DOT-4 LV brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the GV60 owner manual: <b>SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO 4925 Class-6</b> — a low-viscosity fluid; plain DOT 4 does not automatically meet it. Genesis schedules replacement every <b>60,000 mi / 48 mo</b>. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'reduction-gear-fluid', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Reduction Gear Fluid — 2023–2025 Genesis GV60 (HK ATF 65 SP4M-1)',
+        oemBrand: 'Genesis spec', oemPart: 'HK ATF 65 SP4M-1 (spec)',
+        rows: [
+          { brand: 'Genesis spec', part: 'SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: 'SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'No transmission in the usual sense — each drive unit has a single-speed reduction gear, and the GV60 owner manual specifies <b>HK ATF 65 SP4M-1</b> for it. Capacities: <b>2WD rear 3.4–3.5 L; AWD front 3.2–3.3 L, rear 3.4–3.5 L</b>. Do NOT substitute ordinary gear oil or a generic ATF — the spec is SP4M-1 only. Normal use is inspect-only; severe-use replacement every 80,000 mi. No Genesis bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Wiper Blades — 2023–2025 Genesis GV60 (26 in / 18 in)',
+        oemBrand: 'Genesis spec', oemPart: '26 in driver / 18 in passenger (blade numbers held)',
+        rows: [
+          { brand: 'Genesis spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: '18 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from the Bosch wiper catalog data naming the GV60 2023–2025 (MicroEdge 40726 / Clear Advantage 26CA + 18CA): <b>driver 26 in, passenger 18 in</b>, hook fitment. There is <b>no rear wiper</b> on this car. Any quality 26 in + 18 in hook-fit pair matches the factory sizes. <b>Held:</b> the Genesis blade part numbers were not verified, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+        title: '12V Battery — 2023–2025 Genesis GV60 (AGM60L-DIN, 60 Ah / 640 CCA — label spec)',
+        oemBrand: 'Genesis spec', oemPart: 'AGM60L-DIN (12V AGM, 60 Ah, 640 CCA, RC 100)',
+        rows: [
+          { brand: 'Genesis spec', part: 'AGM60L-DIN (60 Ah AGM)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: 'AGM60L-DIN (60 Ah AGM)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Label-spec entry — the GV60 owner manual\'s battery-label decode names the fitted battery <b>AGM60L-DIN: 12V AGM, 60 Ah, CCA 640 A, RC 100 min</b>, a DIN-case maintenance-free AGM (charge only with an AGM charger). <b>Rejected:</b> battery-service sites claiming 70–80 Ah / H6–H7 / 700–800 CCA for this car contradict the Genesis manual label. <b>Held:</b> no OEM 37110- number and no BCI group were verified — match the label on the battery already in the car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Key Fob (Smart Key) Battery — 2023–2025 Genesis GV60 (CR2032)',
+        oemBrand: 'Genesis spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Genesis spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The GV60 smart key takes a single <b>CR2032</b> 3V lithium coin cell — confirmed by a Genesis dealer key-fob guide naming the GV60 by name and a GV60 (JW)-specific replacement guide. Replace only with the same type, + side up. No verified specific listing pinned yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Front Brake Pads — 2023–2025 Genesis GV60 (standard brakes)',
+        oemBrand: 'Hyundai/Genesis (OEM)', oemPart: '58101-CUA00',
+        rows: [
+          { brand: 'Hyundai/Genesis (OEM)', part: '58101-CUA00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Genesis (OEM)', part: '58101-CUA00', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad set <b>58101-CUA00</b> — Brembo\'s own catalog data for pad P 30 140 lists <b>GENESIS 58101-CUA00</b> among its OE numbers (CU is the GV60/JW application suffix). <b>Scope: standard brakes only.</b> The AWD Performance car\'s larger 4-piston front brakes take a different pad (candidate 58101-CUA10) that was NOT verified in this pass — confirm by VIN before ordering for a Performance car. <b>Honest note:</b> no Genesis dealer EPC page was fetched for this number, so a VIN check is the gold confirmation. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Rear Brake Pads — 2023–2025 Genesis GV60',
+        oemBrand: 'Hyundai/Genesis (OEM)', oemPart: '58302-CUA71',
+        rows: [
+          { brand: 'Hyundai/Genesis (OEM)', part: '58302-CUA71', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Genesis (OEM)', part: '58302-CUA71', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad set <b>58302-CUA71</b> — Brembo\'s catalog data for pad P 30 152 lists <b>GENESIS 58302-CUA71</b> among its OE numbers. Put the electric parking brake in service mode before pushing the rear pistons back. <b>Honest note:</b> verified by the manufacturer OE cross, one notch below a dealer EPC page — confirm by VIN. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Genesis', model: 'G90', engine: '3.3L Twin-Turbo V6', y0: 2017, y1: 2022,
+        title: 'Oil Filter — 2017–2022 Genesis G90 (3.3L Twin-Turbo V6)',
+        oemBrand: 'Hyundai/Genesis (OEM)', oemPart: '26320-3LTA0',
+        rows: [
+          { brand: 'Hyundai/Genesis (OEM)', part: '26320-3LTA0', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Genesis (OEM)', part: '26320-3LTA0', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge filter <b>26320-3LTA0</b> — the Purflux/Sogefi manufacturer catalog (bulletin PFX_1554) names the <b>Genesis G90 3.3 T-GDI</b> by name and cross-references Hyundai/Kia 26320-3LTA0 (also FRAM CH12240ECO / MAHLE OX1048D). <b>Trap:</b> 26320-3CKB0 is a different spin-on for non-turbo Lambda cars — not this engine. Engine oil: 5W-30 ACEA A5, 6.9 L (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Genesis', model: 'G90', engine: '3.3L Twin-Turbo V6', y0: 2017, y1: 2022,
+        title: 'Engine Oil — 2017–2022 Genesis G90 (3.3L Twin-Turbo V6 — 5W-30 ACEA A5)',
+        oemBrand: 'Genesis spec', oemPart: '5W-30 (ACEA A5 or above)',
+        rows: [
+          { brand: 'Genesis spec', part: '5W-30 full synthetic (ACEA A5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: '5W-30 full synthetic (ACEA A5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the G90 owner manual (Ch. 8): <b>SAE 5W-30, ACEA A5 or above</b> (if ACEA A5 is unavailable: API SM & ILSAC GF-4 or above, or ACEA A3), drain & refill <b>7.29 qt / 6.9 L</b>. <b>Trap:</b> aggregator pages claiming 7.7 qt and 5W-20 for this engine contradict the manual — do not use them. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Genesis', model: 'G90', engine: '5.0L V8', y0: 2017, y1: 2022,
+        title: 'Engine Oil — 2017–2022 Genesis G90 (5.0L V8 — 5W-20)',
+        oemBrand: 'Genesis spec', oemPart: '5W-20 (API SM / ILSAC GF-4 or above)',
+        rows: [
+          { brand: 'Genesis spec', part: '5W-20 full synthetic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: '5W-20 full synthetic', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the G90 owner manual (Ch. 8): <b>SAE 5W-20, API SM & ILSAC GF-4 or above</b>, drain & refill <b>8.45 qt / 8.0 L (2WD) or 9.72 qt / 9.2 L (AWD)</b> — the AWD car takes over a quart more, so check which drivetrain you have before buying oil. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Genesis', model: 'G90', y0: 2017, y1: 2022,
+        title: 'Coolant / Antifreeze — 2017–2022 Genesis G90 (phosphate-based ethylene glycol)',
+        oemBrand: 'Genesis spec', oemPart: 'Phosphate-based ethylene glycol (bottle number held)',
+        rows: [
+          { brand: 'Genesis spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the G90 owner manual (Ch. 8): <b>phosphate-based ethylene glycol</b> coolant for aluminum radiator (the 2020 manual shortens the wording to ethylene-glycol-based — same family). Capacities: <b>3.3T 10.36 qt / 9.8 L; 5.0 V8 12.68 qt / 12.0 L (2WD) or 12.05 qt / 11.4 L (AWD)</b>. Never mix green and pink families. <b>Held:</b> no genuine bottled number was verified for the HI G90, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Genesis', model: 'G90', y0: 2017, y1: 2022,
+        title: 'Brake Fluid — 2017–2022 Genesis G90 (DOT-4)',
+        oemBrand: 'Genesis spec', oemPart: 'FMVSS 116 DOT-4',
+        rows: [
+          { brand: 'Genesis spec', part: 'DOT-4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: 'DOT-4 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the G90 owner manuals (Ch. 8): the 2019 manual allows <b>FMVSS 116 DOT-3 or DOT-4</b>; the 2020 manual specifies <b>DOT-4 only</b>. DOT-4 satisfies every year of this range — use DOT-4. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Genesis', model: 'G90', y0: 2017, y1: 2022,
+        title: 'Transmission Fluid (8-Speed Auto) — 2017–2022 Genesis G90 (ATF SP-IV-RR)',
+        oemBrand: 'Hyundai/Genesis (OEM)', oemPart: '00232-19052 (ATF SP-IV-RR, 1 qt)',
+        rows: [
+          { brand: 'Hyundai/Genesis (OEM)', part: '00232-19052', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Genesis (OEM)', part: '00232-19052', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The G90 owner manual (Ch. 8) specifies <b>GS ATF SP-IV-RR / Genesis genuine ATF SP-IV-RR</b>, capacity <b>9.72 qt / 9.2 L</b>, for the rear-drive 8-speed. Genuine bottle <b>00232-19052</b> is corroborated by the fluid maker\'s own SP-IV-RR datasheet listing that Hyundai number. <b>Traps:</b> plain SP-IV (bottle 00232-19057) and SP-IV-M are DIFFERENT fluids — a Hyundai TSB case documents a dealer filling SP-IV-M in an 8-speed RWD car as the wrong fluid. Normal use is no-check/no-service; severe use replaces at 60,000 mi. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Genesis', model: 'G90', y0: 2017, y1: 2022,
+        title: '12V Battery — 2017–2022 Genesis G90 (Group 95R / H9 AGM, 950 CCA — size only)',
+        oemBrand: 'Genesis spec', oemPart: 'Group 95R / H9 AGM (950 CCA)',
+        rows: [
+          { brand: 'Genesis spec', part: 'Group 95R / H9 AGM', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: 'Group 95R / H9 AGM', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Size-only entry — battery-manufacturer catalog data (Exide/Deka/Bosch OE fitment for the 2017 G90, both engines) gives <b>Group 95R (H9), 950 CCA, AGM required, trunk-mounted</b>; the G90 manual confirms an AGM battery (charge only with an AGM charger). <b>Trap:</b> retailer pages headlining Group 49/H8 for this car conflict with the manufacturer OE data — the OE group is 95R/H9. <b>Held:</b> no OEM 37110- number was verified, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Genesis', model: 'G90', y0: 2017, y1: 2022,
+        title: 'Wiper Blades — 2017–2022 Genesis G90 (26 in / 18 in)',
+        oemBrand: 'Genesis spec', oemPart: '26 in driver / 18 in passenger (blade numbers held)',
+        rows: [
+          { brand: 'Genesis spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: '18 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from the Bosch wiper catalog naming the G90 (ICON 26OE / 18OE; same 26/18 split across Bosch lines, corroborated by NAPA Bosch fitment tables listing Genesis G90 2017–2025 for the 26 in driver blade): <b>driver 26 in, passenger 18 in</b>. <b>Trap:</b> generic \'Genesis sedans use 24 in\' content is wrong for the G90. <b>Held:</b> the Genesis blade part numbers were not verified, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Genesis', model: 'G90', y0: 2017, y1: 2022,
+        title: 'Key Fob (Smart Key) Battery — 2017–2022 Genesis G90 (CR2032)',
+        oemBrand: 'Genesis spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Genesis spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The G90 owner manuals (2017 and 2018 read directly, Smart Key battery section) specify verbatim: <b>Battery Type: CR2032</b>. Replace only with the same type. No verified specific listing pinned yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Genesis', model: 'G90', y0: 2017, y1: 2019,
+        title: 'Front Brake Pads — 2017–2019 Genesis G90 (Brembo P30132N fitment)',
+        oemBrand: 'Brembo', oemPart: 'P30132N (OEM number held)',
+        rows: [
+          { brand: 'Brembo', part: 'P30132N', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P30132N', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Aftermarket-number entry — Brembo <b>P30132N</b> (PRIME Ceramic) is cataloged for the <b>2017–2019 G90, both 3.3T and 5.0</b>. <b>Caution:</b> Genesis fits different front rotors by engine (14.8 in on the 5.0, 14.2 in on the 3.3T, per Genesis newsroom data), so confirm the pad by VIN/engine before ordering. <b>Held:</b> the OEM 58101- pad number was not verified from an OEM catalog, so none is published, and 2020–2022 front fitment was not confirmed in this pass — this entry is scoped 2017–2019. No verified specific listing yet — grey rows.'
+      },
+// Batch 246 entries — Honda Prologue 2024–2025 (NEW picker model, EV) x9 + Acura ZDX 2024 (NEW picker model, EV) x9. Researched 2026-12-07. See batch246-research.md
+// Both cars are GM Ultium-platform EVs built by GM for Honda/Acura. Every spec below comes from the Honda/Acura owner manual or an official Honda/Acura source, or a manufacturer catalog (FRAM/TRICO) naming the exact car. NO Chevy Blazer EV / Lyriq number was carried over on platform logic alone.
+// HELD, not built (see research file): front/rear brake pads and rotors for both cars (no Honda/Acura or brake-maker catalog number verified; ZDX Type S Brembo rotor diameter conflicts 15.3 vs 15.6 in between sources); Honda/Acura OEM cabin-filter part number (the panel is GM-sourced — the FRAM/WIX application numbers below are what verify); 12V battery group size and CCA (manuals say AGM + "refer to the label on the battery" only; secondary claims conflict — H5 vs H6/H7 on the Prologue, H7/760 CCA on the ZDX — none published); A/C refrigerant type and charge (both manuals defer to the underhood label — R-1234yf is NOT stated in either Honda/Acura manual and is not published); coolant capacity (both manuals say "See your dealer"); TPMS sensor OEM number (Honda 42753- numbers unverified for these cars); rear wiper blade sizes; electric-drive-unit fluid capacity.
+      {
+        partId: 'cabin-air-filter', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Honda Prologue (FRAM CF11966)',
+        oemBrand: 'FRAM', oemPart: 'CF11966 (Fresh Breeze)',
+        rows: [
+          { brand: 'FRAM', part: 'CF11966', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CF11966', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Passenger compartment air filter — <b>FRAM CF11966</b>: FRAM fitment data names the <b>Honda Prologue 2024–2026</b> for this panel (crosses: <b>WIX 24211 / WP10192</b>, NAPA 24211). The Honda owner manual schedules replacement every <b>22,500 mi / 24 months</b>. <b>Traps:</b> this is a GM-built car — the classic Honda cabin number <b>80292-SDA-407</b> (Accord/Civic/CR-V) does NOT fit, and no Honda 80292- number was verified for the Prologue, so none is published; the panel is the GM-sourced Ultium filter, verified here by the filter makers\' own applications. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Coolant / Antifreeze — 2024–2025 Honda Prologue (Long Life Coolant – Type PZ)',
+        oemBrand: 'Honda spec', oemPart: 'Long Life Anti-Freeze Coolant – Type PZ',
+        rows: [
+          { brand: 'Honda spec', part: 'Long Life Anti-Freeze Coolant – Type PZ', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'Long Life Anti-Freeze Coolant – Type PZ', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2024 Prologue owner manual\'s Recommended Fluids table (p.292) specifies <b>Long Life Anti-Freeze Coolant – Type PZ</b> for the vehicle coolant circuits. Drain and fill every <b>150,000 mi or 5 years</b>; the manual lists total capacity only as "See your dealer," so no capacity is published. <b>PLATFORM TRAP:</b> GM calls its Ultium coolant DEX-COOL, but the Honda manual never uses that name for this car — buy to the Honda <b>Type PZ</b> spec on the bottle, not a generic DEX-COOL claim. Coolant service on this car is dealer-level work (multiple circuits, vacuum fill). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Honda Prologue (Brake Fluid – Type PZ / DOT 4)',
+        oemBrand: 'Honda spec', oemPart: 'Brake Fluid – Type PZ (DOT 4)',
+        rows: [
+          { brand: 'Honda spec', part: 'Brake Fluid – Type PZ', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'DOT 4 hydraulic brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the owner manual\'s Recommended Fluids table specifies <b>Brake Fluid – Type PZ</b>, and the Brake Fluid section (p.240) states what to add: <b>only manufacturer approved DOT 4 Hydraulic Brake Fluid</b> from a clean, sealed container. Replace every <b>5 years</b> regardless of mileage. <b>Trap:</b> most gas Hondas run DOT 3 Honda fluid — this GM-built EV specifies DOT 4; do not top it with the DOT 3 bottle from a Civic job. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Electric Drive Unit Fluid — 2024–2025 Honda Prologue (BEVF – Type PZ)',
+        oemBrand: 'Honda spec', oemPart: 'BEVF – Type PZ',
+        rows: [
+          { brand: 'Honda spec', part: 'BEVF – Type PZ', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'BEVF – Type PZ', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — there is no automatic transmission and no ATF: the owner manual\'s Recommended Fluids table specifies <b>BEVF – Type PZ</b> for the electric drive unit(s). <b>No change interval under normal service</b>; change every <b>45,000 mi under severe service only</b> (heavy city traffic in hot weather, mountainous terrain, frequent towing, taxi/police/delivery use). Capacity is not published in the manual, so none is shown. <b>Trap:</b> never substitute ATF, CVT fluid, or a GM DEXRON product on platform logic — the Honda spec name is BEVF – Type PZ. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Honda Prologue (AGM — group size held)',
+        oemBrand: 'Honda spec', oemPart: 'AGM 12-volt (group size held — match the label)',
+        rows: [
+          { brand: 'Honda spec', part: 'AGM 12V battery', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'AGM 12V battery', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Type-only entry — the owner manual (p.241) states the Prologue has an <b>Absorbent Glass Mat (AGM) 12-volt battery</b>, maintenance free, and directs you to the <b>replacement number on the original battery label</b>; fitting a standard flooded battery shortens its life, and chargers should use the AGM setting (14.8 V limit). <b>Held:</b> the manual publishes no BCI group or CCA, and secondary fitment claims conflict (H5/Group 47 vs H6/H7), so no group size is published — match the group and rating printed on the battery in the car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Key Fob (Remote Key) Battery — 2024–2025 Honda Prologue (CR2450)',
+        oemBrand: 'Honda spec', oemPart: 'CR2450 (lithium)',
+        rows: [
+          { brand: 'Honda spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The owner manual\'s remote-key battery procedure states: "Replace with a <b>CR2450 Lithium</b> or equivalent battery," positive side facing up, under the sealed battery cover. <b>Trap:</b> nearly every other Honda fob takes a CR2032 — this GM-built car\'s fob does NOT; generic "Honda fob = CR2032" charts (and at least one Prologue spec aggregator) get this car wrong. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Wiper Blades — 2024–2025 Honda Prologue (26 in / 20 in)',
+        oemBrand: 'Honda spec', oemPart: '26 in driver / 20 in passenger (blade numbers held)',
+        rows: [
+          { brand: 'Honda spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: '20 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes: <b>driver 26 in, passenger 20 in</b>. TRICO\'s own fitment data lists its 20 in blades (e.g. 25-200, 56-200, 90-200) for the <b>Prologue 2024–2026</b> passenger side, and Prologue-specific front sets are cataloged 26 in + 20 in, top-lock fitment. The car also has a rear wiper — its size was not verified, so none is published. <b>Held:</b> no Honda blade part number was verified, so none is shown. The manual defers blade type to the dealer. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Tires — 2024–2025 Honda Prologue (255/60R19 or 275/45R21)',
+        oemBrand: 'Honda spec', oemPart: '255/60R19 109H / 275/45R21 107H',
+        rows: [
+          { brand: 'Honda spec', part: '255/60R19 109H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: '275/45R21 107H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes from Honda\'s official 2024 Prologue specification sheet: <b>255/60R19 109H</b> on 19 x 8.5 wheels (EX / EX-L) and <b>275/45R21 107H</b> on 21 x 9.5 wheels (Touring / Elite; self-sealing on the top trim). There is <b>no spare</b> — the car carries a tire repair kit. Rotate every <b>7,500 mi</b> per the owner manual schedule, and always confirm the size on the driver-door placard before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Lug Nuts / Wheel Nut Torque — 2024–2025 Honda Prologue (140 lbf·ft)',
+        oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 140 lbf·ft (190 N·m) — nut part number held',
+        rows: [
+          { brand: 'Honda spec', part: 'Wheel nuts (torque 140 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'Wheel nuts (torque 140 lbf·ft)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Torque entry — the owner manual\'s Technical Data (p.295) specifies <b>wheel nut torque 140 lbf·ft (190 N·m)</b> — far above the 80 lbf·ft of a gas Honda, so do not torque this car from Honda habit. <b>Held:</b> the wheel-nut part number and thread size were not verified from a Honda source, so no nut is specified here — match the nuts on the car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
+        title: 'Cabin Air Filter — 2024 Acura ZDX (FRAM CF11966)',
+        oemBrand: 'FRAM', oemPart: 'CF11966 (Fresh Breeze)',
+        rows: [
+          { brand: 'FRAM', part: 'CF11966', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CF11966', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Passenger compartment air filter — <b>FRAM CF11966</b>: FRAM fitment data names the <b>Acura ZDX 2024–2025</b> for this panel — the same GM-sourced Ultium panel as its platform-mate Prologue (crosses: <b>WIX 24211 / WP10192</b>). The Acura owner manual schedules replacement every <b>22,500 mi / 24 months</b>. <b>Traps:</b> the classic Acura/Honda cabin number <b>80292-SDA-407</b> does NOT fit this car, the 2010–2013 gas ZDX is a completely different vehicle, and no Acura 80292- number was verified for the 2024 ZDX — none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
+        title: 'Coolant / Antifreeze — 2024 Acura ZDX (Long Life Coolant – Type PZ)',
+        oemBrand: 'Acura spec', oemPart: 'Long Life Anti-Freeze Coolant – Type PZ',
+        rows: [
+          { brand: 'Acura spec', part: 'Long Life Anti-Freeze Coolant – Type PZ', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'Long Life Anti-Freeze Coolant – Type PZ', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2024 ZDX owner manual\'s Recommended Fluids table (p.316) specifies <b>Long Life Anti-Freeze Coolant – Type PZ</b> for the vehicle coolant circuits. Drain and fill every <b>150,000 mi or 5 years</b>; total capacity is listed only as "See your dealer," so no capacity is published. <b>PLATFORM TRAP:</b> GM calls its Ultium coolant DEX-COOL, but the Acura manual never uses that name for this car — buy to the Acura <b>Type PZ</b> spec. Coolant service is dealer-level work (multiple circuits, vacuum fill). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
+        title: 'Brake Fluid — 2024 Acura ZDX (Brake Fluid – Type PZ / DOT 4)',
+        oemBrand: 'Acura spec', oemPart: 'Brake Fluid – Type PZ (DOT 4)',
+        rows: [
+          { brand: 'Acura spec', part: 'Brake Fluid – Type PZ', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'DOT 4 hydraulic brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the owner manual\'s Recommended Fluids table specifies <b>Brake Fluid – Type PZ</b>, and the Brake Fluid section states to use only <b>manufacturer approved DOT 4 Hydraulic Brake Fluid</b> from a clean, sealed container. Replace every <b>5 years</b>. <b>Traps:</b> gas Acuras run DOT 3 — this GM-built EV specifies DOT 4; and at least one spec aggregator claims a 30,000 mi brake-fluid interval for this car, which contradicts the manual\'s 5-year rule — the manual wins. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
+        title: 'Electric Drive Unit Fluid — 2024 Acura ZDX (BEVF – Type PZ)',
+        oemBrand: 'Acura spec', oemPart: 'BEVF – Type PZ',
+        rows: [
+          { brand: 'Acura spec', part: 'BEVF – Type PZ', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'BEVF – Type PZ', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — there is no automatic transmission and no ATF: the owner manual\'s Recommended Fluids table specifies <b>BEVF – Type PZ</b> for the electric drive unit(s). <b>No change interval under normal service</b>; change every <b>45,000 mi under severe service only</b>. Capacity is not published in the manual, so none is shown. <b>Trap:</b> never substitute ATF or a GM DEXRON product on platform logic — the Acura spec name is BEVF – Type PZ. Applies to A-Spec (RWD single-motor and AWD dual-motor) and Type S. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
+        title: '12V Battery — 2024 Acura ZDX (AGM — group size held)',
+        oemBrand: 'Acura spec', oemPart: 'AGM 12-volt (group size held — match the label)',
+        rows: [
+          { brand: 'Acura spec', part: 'AGM 12V battery', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'AGM 12V battery', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Type-only entry — the owner manual (p.263) states the ZDX has an <b>Absorbent Glass Mat (AGM) 12-volt battery</b>, maintenance free, and directs you to the <b>replacement number on the original battery label</b>; fitting a standard flooded battery shortens its life, and chargers should use the AGM setting (14.8 V limit). <b>Held:</b> the manual publishes no BCI group or CCA — a secondary spec site claims Group H7 / 760 CCA for this car, but no Acura or battery-maker catalog verified it in this pass, so no group size is published; match the label on the battery in the car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
+        title: 'Key Fob (Remote Key) Battery — 2024 Acura ZDX (CR2450)',
+        oemBrand: 'Acura spec', oemPart: 'CR2450 (lithium)',
+        rows: [
+          { brand: 'Acura spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The owner manual\'s remote-key battery procedure (pp.12–13) states: "Replace with a <b>CR2450 Lithium</b> or equivalent battery," positive side facing up, under the sealed battery cover. <b>Trap:</b> generic Acura fob charts say CR2032 — true for gas Acuras, wrong for this GM-built EV. The ZDX also supports a key card, which has no replaceable battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
+        title: 'Wiper Blades — 2024 Acura ZDX (26 in / 18 in)',
+        oemBrand: 'Acura spec', oemPart: '26 in driver / 18 in passenger (blade numbers held)',
+        rows: [
+          { brand: 'Acura spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: '18 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes: <b>driver 26 in, passenger 18 in</b> — TRICO fitment data (via the NAPA catalog) lists TRICO\'s 26 in blades (Tech 19-260, Ice 35-260) and its 18 in Ice blade (35-180) for the <b>ZDX 2024–2025</b> specifically. <b>Traps:</b> do not use the 2010–2013 gas ZDX\'s sizes (a different car that shares only the name), and do not copy the platform-mate Prologue\'s 20 in passenger blade — the ZDX windshield takes an 18. The car also has a rear wiper — size not verified, none published. <b>Held:</b> no Acura blade part number was verified. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
+        title: 'Tires — 2024 Acura ZDX (A-Spec 265/50R20 / Type S 275/40R22)',
+        oemBrand: 'Acura spec', oemPart: '265/50R20 (A-Spec) / 275/40R22 (Type S)',
+        rows: [
+          { brand: 'Acura spec', part: '265/50R20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: '275/40R22', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes from Acura\'s official 2024 ZDX specifications: <b>A-Spec — 265/50R20</b> all-season self-sealing on 20 x 9 wheels; <b>Type S — 275/40R22</b> all-season self-sealing on 22 x 9.5 wheels (a summer tire in the same 275/40R22 size is the Type S performance option). Rotate every <b>7,500 mi</b> per the owner manual schedule, and confirm the size on the driver-door placard before ordering. <b>Trap:</b> at least one spec aggregator lists a 275/40R21 for this car — no Acura source supports a 21 in ZDX fitment; it does not exist. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
+        title: 'Lug Nuts / Wheel Nut Torque — 2024 Acura ZDX (140 lbf·ft)',
+        oemBrand: 'Acura spec', oemPart: 'Wheel nut torque 140 lbf·ft (190 N·m) — nut part number held',
+        rows: [
+          { brand: 'Acura spec', part: 'Wheel nuts (torque 140 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'Wheel nuts (torque 140 lbf·ft)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Torque entry — the owner manual\'s Technical Data (p.319) specifies <b>wheel nut torque 140 lbf·ft (190 N·m)</b> — far above the ~80 lbf·ft of a gas Acura, so do not torque this car from Acura habit. Applies to A-Spec and Type S. <b>Held:</b> the wheel-nut part number and thread size were not verified from an Acura source, so no nut is specified here — match the nuts on the car. No verified specific listing yet — grey rows.'
+      },
+// Batch 247 entries — Volvo S90 2017-2024 (SPA, NEW picker model) x11 + Volvo V90 / V90 Cross Country 2017-2024 (SPA, NEW picker model) x9 = 20 entries. Researched 2026-12-07. See batch247-research.md
+// PICKER: parent must add 'S90' and 'V90' to the Volvo model list. The V90 entries cover the V90 wagon and the V90 Cross Country (236) — how the US car was mainly sold.
+// HELD, not built: S90 wiper blades (OE set numbers verified only for V90/XC90 in TRICO data, not for the S90 by name in a primary/maker source; secondary guides agree 24 in / 20 in only); V90 rear wiper blade (14 in vs 15 in conflict, no primary OE line); coolant concentrate bottle 31439721 for both cars (XC60/V60-verified only this pass — spec entries only, same discipline as the S60 hold); T8/Recharge spark plugs (not separately verified — plug entries scoped to petrol cars); Polestar Engineered brakes; support battery as its own entry (specs verified, OE number not).
+// VERIFIED BUT NOT BUILT this pass (batch cap 20 — numbers ready in batch247-research.md for the next batch): V90 front rotors QUALIFIER (31423724 / Brembo 09.D251.11 322 mm; 31400568 / Brembo 09.C936.11 345 mm), V90 rear rotors QUALIFIER (31423721 / Brembo 08.D249.11 302 mm solid; 31400778 / Brembo 09.C938.11 320 mm vented), V90 front wiper set (TRICO Exact Fit data for the V90: 24 in / 20 in, OE 31349377 / 32341610).
+// TRAPS AVOIDED: cabin 31407748 (XC60/XC90 multi filter) NOT copied to S90/V90 — MANN\'s own CUK 34 003 page names S90 II / V90 II for the 31407747 family; front 345 mm rotor is 31400568 / 09.C936.11, NOT the XC60\'s 31400569 / 09.C937.11; rear 320 mm rotor is 31400778 / 09.C938.11, NOT the XC60\'s 31400779 / 09.C939.11; oil filter is MANN HU 8014 z, NOT the HU 9013 z / 32257032 a secondary guide claims.
+      {
+        partId: 'oil-filter', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Oil Filter — 2017–2024 Volvo S90 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31372212 / 32140029',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 8014 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31372212', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element in the housing on top of the engine — every US S90 (T5, T6, B5, B6) uses this same filter. MANN-FILTER\'s applicability data fits its <b>HU 8014 z</b> to the <b>S90 II (234)</b> by name and pairs it with Volvo OE numbers <b>31372212 and 32140029</b>. <b>Oil spec:</b> Volvo requires <b>VCC RBS0-2AE 0W-20</b> full synthetic. <b>Trap:</b> a secondary guide claims a different cartridge (HU 9013 z / 32257032) for this generation — it conflicts with MANN\'s own S90 applicability and is not used here; 30788490 is the older-generation Volvo filter and does not fit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Engine Air Filter — 2017–2024 Volvo S90 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31370089',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 29 021', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31370089', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element in the air box — one element for every S90 engine. WIX\'s own data gives its <b>WA10360</b> with original-equipment number <b>31370089</b> and fits it to the <b>S90 2.0L by name</b>; MANN\'s <b>C 29 021</b> (about 285 × 234 × 60 mm) is the element against that same OE number. <b>Trap:</b> the 1997–1998 S90 takes a completely different filter — do not order by the S90 name alone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter — 2017–2024 Volvo S90 (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31407747',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 34 003', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31407747', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The filter sits behind the glove box. MANN-FILTER\'s own <b>CUK 34 003</b> page lists its main application as <b>S90 II / V90 II</b> alongside the other SPA cars (337 × 238 × 41 mm), and the OE family for that filter is <b>31404470 / 31407747</b> — the number headlined here. <b>Trap — do NOT copy the XC60/XC90 number:</b> <b>31407748</b> is the multi filter published for the XC60 and XC90; it appears in no S90-named OE list, so it is not published for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Spark Plugs — 2017–2024 Volvo S90 (petrol engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '32290011 (kit of 4; replaces 31673604)',
+        rows: [
+          { brand: 'NGK', part: '95660 (ILZKAR8J8SY)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '32290011 (kit of 4)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One plug per cylinder, four total, under individual coils. NGK\'s fitment data for its <b>95660 (ILZKAR8J8SY)</b> names the <b>S90 II</b> (T4, T5 and B5 cars) by name, and NGK\'s OE cross ties 95660 to Volvo <b>31380014 / 31673604</b> — the numbers the current Genuine kit <b>32290011</b> replaces, so a box with an older number is the same plug family, not a wrong part. Torque <b>18 Nm</b>. <b>Gap note:</b> NGK lists the 95660 factory gap at 0.8 mm while the kit data in the sibling entries prints 0.7 mm — check the gap, never re-gap the fine-wire electrode. <b>Scope:</b> verified for the petrol cars; the T8 plug-in hybrid was not separately verified this pass. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Coolant / Antifreeze — 2017–2024 Volvo S90 (all engines)',
+        oemBrand: 'Volvo spec', oemPart: 'Volvo-approved ready-mixed coolant (concentrate mixed 50/50)',
+        rows: [
+          { brand: 'Volvo spec', part: 'Volvo-approved coolant (ready-mixed)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Volvo-approved coolant (ready-mixed)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Volvo\'s own S90 support pages prescribe <b>ready-mixed coolant approved by Volvo</b>; if you use concentrate, mix it <b>50% with water of approved quality</b>. Never mix in a universal coolant: Volvo warns non-approved coolant can impair the cooling system and damage the engine. The T8 / Recharge has more than one cooling circuit — top up only the circuit you opened. <b>Held:</b> the Genuine concentrate bottle number (31439721) was verified for the XC60/V60 but was NOT re-verified for the S90 by name this pass, so it is not printed here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Brake Fluid — 2017–2024 Volvo S90',
+        oemBrand: 'Volvo spec', oemPart: 'Volvo Original DOT 4 Class 6 (or equivalent)',
+        rows: [
+          { brand: 'Volvo spec', part: 'DOT 4 Class 6 / DOT 5.1 low-viscosity', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'DOT 4 Class 6 / DOT 5.1 low-viscosity', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the S90 owner\'s manual specifies <b>Volvo Original Dot 4 class 6 or equivalent</b> — an equivalent must meet <b>DOT 4, DOT 5.1 and ISO 4925 Class 6 combined</b> (a low-viscosity fluid; plain DOT 4 off the shelf is not automatically the same thing). <b>Never DOT 5 silicone</b>, and never mix types. Volvo treats brake-fluid work as workshop work. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: '12V Battery — 2017–2024 Volvo S90 (all engines)',
+        oemBrand: 'Volvo spec (AGM)', oemPart: 'H7 AGM (80Ah) or H8 AGM (95Ah)',
+        rows: [
+          { brand: 'Volvo spec', part: 'H7 / H8 AGM (match your label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'H7 / H8 AGM (match your label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The main 12-volt battery lives in the CARGO area (jump-start posts are under the hood). Volvo\'s own S90 starter-battery page lists TWO AGM fitments by equipment: <b>H7 — 80 Ah, 800 CCA, 315 × 175 × 190 mm</b> and <b>H8 — 95 Ah, 850 CCA, 353 × 175 × 190 mm</b>. Volvo\'s own caution: replace with the <b>same size, cold-start capacity and type as the label on your current battery</b> — AGM only, never a plain flooded battery in this start/stop car. Separate part: most cars also carry a small <b>support battery</b> in the engine bay (AGM, 12V, 10 Ah, 170 CCA) — B5/B6 mild hybrids carry a 48V battery instead. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Front Brake Pads — 2017–2024 Volvo S90',
+        oemBrand: 'Brembo (catalog)', oemPart: 'P 86 028 (322 mm) / P 86 027 (345 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 028 (322 mm discs)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 028 (322 mm discs)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your S90 have? (disc size)',
+          helpText: 'Volvo built this car with TWO different front brakes that do NOT interchange — different calipers, pad shapes and discs, fitted by equipment, not by engine: the same T5 can wear either. Measure the front disc diameter across the face: about 322 mm or about 345 mm (the common US fitment). The brake size is also on the build data a Volvo parts counter can read from your VIN.',
+          options: [
+            { label: '322 mm discs', useEntry: true },
+            { label: '345 mm discs (most US cars)', oemBrand: 'Volvo (OEM)', oemPart: '31445975 (family — FMSI D1865)',
+              rows: [
+                { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31445975', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 345 mm car: pad shape <b>FMSI D1865</b>, OE family <b>31445975 / 31445976</b> — Brembo catalog data ties exactly those OE numbers to its <b>P 86 027</b> and fits it to the S90 II by name. Disc: 345 × 30 mm (see the front rotor entry).' }
+          ]
+        },
+        companion: 'The 322 mm car: pad shape <b>FMSI D1924</b>, OE family <b>31423651 / 31423652</b> — Brembo catalog data ties those OE numbers to its <b>P 86 028</b> and fits it to the <b>S90 II</b> by name (T5 / T6 cars with 322 mm discs). <b>Not this entry:</b> the T8 Polestar Engineered car wears a larger front brake — its pads are held until a primary number verifies. The two pad families are NOT interchangeable — measure the disc first, then order. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Rear Brake Pads — 2017–2024 Volvo S90 — BOTH designs',
+        oemBrand: 'Brembo (catalog)', oemPart: 'P 86 029 (31471265 family) / P 86 030 (31423653 family)',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 029 / P 86 030 (compare old pads)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 029 / P 86 030 (compare old pads)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Both designs:</b> two rear pad families are S90-verified and do NOT interchange — Brembo <b>P 86 029</b> (OE family <b>31471265 / 31471266</b>, FMSI D1821) and Brembo <b>P 86 030</b> (OE family <b>31423653 / 31423654</b>), each fit-listed for the <b>S90 II</b> by name in maker catalog data. Compare the shape against your old pads, or order by VIN, before buying. <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Front Brake Rotors — 2017–2024 Volvo S90',
+        oemBrand: 'Volvo (OEM)', oemPart: '31423724 (322 mm) / 31400568 (345 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: '09.D251.11 (322 mm discs)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.D251.11 (322 mm discs)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31423724', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your S90 have? (disc size)',
+          helpText: 'Volvo built this car with TWO different front brakes that do NOT interchange — different calipers, pad shapes and discs, fitted by equipment, not by engine. Measure the front disc diameter across the face: about 322 mm or about 345 mm (the common US fitment). The brake size is also on the build data a Volvo parts counter can read from your VIN. This is the same split as the front brake pads entry — the disc and pads must match.',
+          options: [
+            { label: '322 mm discs', useEntry: true },
+            { label: '345 mm discs (most US cars)', oemBrand: 'Volvo (OEM)', oemPart: '31400568',
+              rows: [
+                { brand: 'Brembo', part: '09.C936.11', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: '09.C936.11', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31400568', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 345 mm car: the <b>345 × 30 mm</b> vented front disc (minimum thickness <b>27.5 mm</b>), OE <b>31400568</b> — Brembo catalog data ties that OE number to its <b>09.C936.11</b> and fits it to the S90 II by name. <b>Warning:</b> the XC60\'s 345 mm disc (31400569 / Brembo 09.C937.11) is a DIFFERENT disc — same diameter, not the same part; do not order by diameter alone.' }
+          ]
+        },
+        companion: 'The 322 mm car: the <b>322 × 28 mm</b> vented front disc (minimum thickness <b>25.5 mm</b>), OE <b>31423724</b> (family 31471413 / 31665446 / 32217561 / 32233185) — Brembo catalog data ties those OE numbers to its <b>09.D251.11</b> and fits it to the <b>S90 II</b> by name. <b>Not this entry:</b> the T8 Polestar Engineered car wears a larger front brake — its disc is held until a primary number verifies. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+        title: 'Rear Brake Rotors — 2017–2024 Volvo S90',
+        oemBrand: 'Volvo (OEM)', oemPart: '31423721 (302 mm) / 31400778 (320 mm) — pick your disc size below',
+        rows: [
+          { brand: 'Brembo', part: '08.D249.11 (302 mm solid)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '08.D249.11 (302 mm solid)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31423721', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which rear discs does your S90 have? (disc size)',
+          helpText: 'The S90 rear brake comes in two sizes that do NOT interchange: a 302 mm SOLID disc and a 320 mm VENTED disc. Measure the rear disc diameter across the face — about 302 mm or about 320 mm settles it; vented-vs-solid is visible through the wheel. The rear PADS come in two families either way (see the rear pads entry); the discs are not interchangeable.',
+          options: [
+            { label: '302 mm solid disc', useEntry: true },
+            { label: '320 mm vented disc', oemBrand: 'Volvo (OEM)', oemPart: '31400778',
+              rows: [
+                { brand: 'Brembo', part: '09.C938.11', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: '09.C938.11', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31400778', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 320 × 20 mm VENTED rear disc (minimum thickness 17.5 mm), OE <b>31400778</b> (family 31471816) — Brembo catalog data ties those OE numbers to its <b>09.C938.11</b> and fits it to the S90 II by name. <b>Warning:</b> the XC60\'s 320 mm rear disc is 31400779 / Brembo 09.C939.11 — a DIFFERENT disc; do not copy the XC60 number across.' }
+          ]
+        },
+        companion: 'The <b>302 × 12 mm SOLID</b> rear disc, OE <b>31423721</b> — Brembo catalog data heads its <b>08.D249.11</b> with exactly that OE number and fits it to the <b>S90 II</b> by name. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Oil Filter — 2017–2024 Volvo V90 / V90 Cross Country (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31372212 / 32140029',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 8014 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31372212', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element in the housing on top of the engine — every US V90 and V90 Cross Country (T5, T6, B5, B6) uses this same filter. MANN-FILTER\'s <b>HU 8014 z</b> compatibility data names the <b>V90 II Estate (235, 236)</b> by name, and MANN listing data names the V90 / V90 Cross Country for this filter with OEM equivalents <b>31372212-VOLVO / 32140029-VOLVO</b>. <b>Oil spec:</b> Volvo requires <b>VCC RBS0-2AE 0W-20</b> full synthetic. <b>Trap:</b> a secondary guide claims a different cartridge (HU 9013 z / 32257032) for this car — it conflicts with MANN\'s own V90 applicability and is not used here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Engine Air Filter — 2017–2024 Volvo V90 / V90 Cross Country (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31370089',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 29 021', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31370089', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel element in the air box — one element for every V90 engine. Catalog data headed for the <b>S90 II (234) / V90 II (235, 236)</b> gives the air filter OE number as <b>31370089</b> (about 285 × 234 × 60 mm), and MANN\'s <b>C 29 021</b> is the element against that OE number. <b>Trap:</b> the 1997–1998 V90 takes a completely different filter — do not order by the V90 name alone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter — 2017–2024 Volvo V90 / V90 Cross Country (all engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '31407747',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 34 003', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '31407747', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The filter sits behind the glove box. MANN-FILTER\'s own <b>CUK 34 003</b> page lists its main application as <b>S90 II / V90 II / V90 II Cross Country</b> (337 × 238 × 41 mm), and the OE family for that filter is <b>31404470 / 31407747</b> — the number headlined here; maker data fits the same filter to the V90 II Estate and Cross Country by name. <b>Trap — do NOT copy the XC60/XC90 number:</b> <b>31407748</b> is the multi filter published for the XC60 and XC90; it appears in no V90-named OE list, so it is not published for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Spark Plugs — 2017–2024 Volvo V90 / V90 Cross Country (petrol engines)',
+        oemBrand: 'Volvo (OEM)', oemPart: '32290011 (kit of 4; replaces 31673604)',
+        rows: [
+          { brand: 'NGK', part: '95660 (ILZKAR8J8SY)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo (OEM)', part: '32290011 (kit of 4)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One plug per cylinder, four total, under individual coils. The Genuine kit is <b>32290011</b> — it <b>replaces 31673604 and 31380014</b>, and NGK\'s OE cross ties its <b>95660 (ILZKAR8J8SY)</b> to exactly those Volvo numbers; the same kit is verified by name for the V90\'s S90 sibling, which shares this 2.0 petrol engine family. Torque <b>18 Nm</b>. Check the gap, never re-gap the fine-wire electrode. <b>Scope:</b> verified for the petrol cars; the T8 plug-in hybrid was not separately verified this pass. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Coolant / Antifreeze — 2017–2024 Volvo V90 / V90 Cross Country (all engines)',
+        oemBrand: 'Volvo spec', oemPart: 'Volvo-approved ready-mixed coolant (concentrate mixed 50/50)',
+        rows: [
+          { brand: 'Volvo spec', part: 'Volvo-approved coolant (ready-mixed)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Volvo-approved coolant (ready-mixed)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Volvo\'s own V90 support pages prescribe <b>Volvo-approved premixed coolant</b>; if concentrated coolant is used, mix it <b>50% with water of approved quality</b>. Never mix in a universal coolant: Volvo warns non-approved coolant can impair the cooling system and damage the engine. The T8 / Recharge has more than one cooling circuit — top up only the circuit you opened. <b>Held:</b> the Genuine concentrate bottle number (31439721) was verified for the XC60/V60 but was NOT re-verified for the V90 by name in a primary source this pass, so it is not printed here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Brake Fluid — 2017–2024 Volvo V90 / V90 Cross Country',
+        oemBrand: 'Volvo spec', oemPart: 'Volvo Original DOT 4 Class 6 (or equivalent)',
+        rows: [
+          { brand: 'Volvo spec', part: 'DOT 4 Class 6 / DOT 5.1 low-viscosity', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'DOT 4 Class 6 / DOT 5.1 low-viscosity', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Volvo\'s own V90 support pages specify <b>Volvo Original or an equivalent meeting DOT 4, DOT 5.1 and ISO 4925 Class 6 combined</b> (a low-viscosity fluid — plain DOT 4 off the shelf is not automatically the same thing), and the V90 owner\'s manual prints the same grade as <b>Volvo Original Dot 4 class 6</b>. <b>Never DOT 5 silicone</b>, and never mix types. Volvo treats brake-fluid work as workshop work. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: '12V Battery — 2017–2024 Volvo V90 / V90 Cross Country (all engines)',
+        oemBrand: 'Volvo spec (AGM)', oemPart: 'H7 AGM (80Ah) or H8 AGM (95Ah)',
+        rows: [
+          { brand: 'Volvo spec', part: 'H7 / H8 AGM (match your label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'H7 / H8 AGM (match your label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The main 12-volt battery lives in the CARGO area (jump-start posts are under the hood). Volvo\'s own V90 start-battery page lists TWO AGM fitments by equipment: <b>H7 — 80 Ah, 800 CCA, 315 × 175 × 190 mm</b> and <b>H8 — 95 Ah, 850 CCA, 353 × 175 × 190 mm</b>. <b>Disclosure:</b> the 2017 V90 manual\'s table shows the H7 row only — so exactly as Volvo instructs, replace with the <b>same size, cold-start capacity and type as the label on your current battery</b>; AGM only, never a plain flooded battery in this start/stop car. Separate part: most cars also carry a small <b>support battery</b> in the engine bay (AGM, 12V, 10 Ah, 170 CCA) — B5/B6 mild hybrids carry a 48V battery instead. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Front Brake Pads — 2017–2024 Volvo V90 / V90 Cross Country',
+        oemBrand: 'Brembo (catalog)', oemPart: 'P 86 028 (322 mm) / P 86 027 (345 mm) — pick your brake size below',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 028 (322 mm discs)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 028 (322 mm discs)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your V90 have? (disc size)',
+          helpText: 'Volvo built this car with TWO different front brakes that do NOT interchange — different calipers, pad shapes and discs, fitted by equipment, not by engine: the same T5 can wear either. Measure the front disc diameter across the face: about 322 mm or about 345 mm (the common US fitment). The brake size is also on the build data a Volvo parts counter can read from your VIN.',
+          options: [
+            { label: '322 mm discs', useEntry: true },
+            { label: '345 mm discs (most US cars)', oemBrand: 'Volvo (OEM)', oemPart: '31445975 (family — FMSI D1865)',
+              rows: [
+                { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 86 027', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Volvo (OEM)', part: '31445975', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 345 mm car: pad shape <b>FMSI D1865</b>, OE family <b>31445975 / 31445976</b> — Brembo catalog data ties exactly those OE numbers to its <b>P 86 027</b> and fits it to the V90 II Estate by name. Disc: 345 × 30 mm.' }
+          ]
+        },
+        companion: 'The 322 mm car: pad shape <b>FMSI D1924</b>, OE family <b>31423651 / 31423652</b> — Brembo catalog data ties those OE numbers to its <b>P 86 028</b> and lists the <b>V90 II and V90 II Cross Country</b> among its fitments. <b>Not this entry:</b> the T8 Polestar Engineered car wears a larger front brake — its pads are held until a primary number verifies. The two pad families are NOT interchangeable — measure the disc first, then order. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+        title: 'Rear Brake Pads — 2017–2024 Volvo V90 / V90 Cross Country — BOTH designs',
+        oemBrand: 'Brembo (catalog)', oemPart: 'P 86 029 (31471265 family) / P 86 030 (31423653 family)',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 029 / P 86 030 (compare old pads)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 029 / P 86 030 (compare old pads)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Both designs:</b> two rear pad families are verified for this SPA wagon generation and do NOT interchange — Brembo <b>P 86 029</b> (OE family <b>31471265 / 31471266</b>, FMSI D1821), whose Brembo fit list names the <b>V90, 2016–…</b> directly, and Brembo <b>P 86 030</b> (OE family <b>31423653 / 31423654</b>), the second family verified across the S60/V60/S90 cars that share this rear brake. Compare the shape against your old pads, or order by VIN, before buying. <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. No verified specific listing yet — grey rows.'
+      },
+// Batch 248 entries — Kia K4 2025-2026 depth x9 + Hyundai Venue 2020-2025 depth x7. Researched 2026-12-07. See batch248-research.md
+// Existing coverage NOT duplicated: K4 oil 2.0L 26350-2J001 / oil 1.6T 26350-2M000 / cabin 97133-L1000 (Batch 90); Venue oil cartridge 26350-2M000 / air 28113-K2100 / cabin 97133-D1000 (Batch 67).
+// HELD, not built: K4 engine air filter (candidate 28113-GG000 rests on one aggregator only — no primary source); K4 spark plugs BOTH engines (no primary source names a plug for the K4; intervals only); K4 front brake pads (no Venue/K4-named primary pad source fetched); Venue spark plugs (retailer conflict persists — NGK 92315 SILZKR7E11 OE-type claim vs NGK 93175 also listed for the Venue, and no Hyundai/NGK primary source names the Venue); Venue rear brake pads/shoes (trim-dependent disc/drum split unverified).
+      {
+        partId: 'engine-oil', make: 'Kia', model: 'K4', engine: '2.0L', y0: 2025, y1: 2026,
+        title: 'Engine Oil — 2025–2026 Kia K4 (2.0L — 0W-20 Full Synthetic)',
+        oemBrand: 'Kia spec', oemPart: '0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)',
+        rows: [
+          { brand: 'Kia spec', part: '0W-20 full synthetic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '0W-20 full synthetic', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the K4 owner\'s manual (Recommended Lubricants and Capacities) specifies <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> for the Smartstream G2.0, drain & refill <b>4.3 L / 4.5 US qt</b>. Change every 8,000 mi / 12 mo normal, 5,000 mi / 6 mo severe. <b>Trap:</b> do not carry over the Forte\'s 5W-20 — the K4 2.0L is a different engine family with a different oil spec. No bottle part number is published — Kia verifies none in the manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Kia', model: 'K4', engine: '1.6L Turbo', y0: 2025, y1: 2026,
+        title: 'Engine Oil — 2025–2026 Kia K4 (1.6L Turbo — 0W-20 Full Synthetic)',
+        oemBrand: 'Kia spec', oemPart: '0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)',
+        rows: [
+          { brand: 'Kia spec', part: '0W-20 full synthetic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '0W-20 full synthetic', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Turbo only.</b> The K4 owner\'s manual specifies the same <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> for the Smartstream G1.6 T-GDi, but the capacity differs: drain & refill <b>4.8 L / 5.07 US qt</b> (the existing oil-filter entry rounds this to 5.1 qt). <b>Trap:</b> the 2.0L\'s 4.5 qt fill underfills this engine — the two K4 engines take different amounts of the same oil. No bottle part number is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'K4', engine: '2.0L', y0: 2025, y1: 2026,
+        title: 'Coolant / Antifreeze — 2025–2026 Kia K4 (2.0L — phosphate-based ethylene glycol)',
+        oemBrand: 'Kia spec', oemPart: 'Phosphate-based ethylene glycol (bottle number held)',
+        rows: [
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene glycol', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene glycol', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the K4 owner\'s manual specifies a <b>phosphate-based ethylene glycol</b> coolant, capacity <b>6.0 L / 6.34 US qt</b> for the Smartstream G2.0. First change at 120,000 mi / 120 mo, then every 24,000 mi / 24 mo; mix only with deionized or soft water. <b>Held:</b> no bottle part number is published — Kia\'s UM020 CH263 pink coolant is verified only for other Kias, never tied to the K4 in a source fetched for this batch. <b>Trap:</b> the 1.6T takes more coolant (7.2 L) — see its own entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'K4', engine: '1.6L Turbo', y0: 2025, y1: 2026,
+        title: 'Coolant / Antifreeze — 2025–2026 Kia K4 (1.6L Turbo — phosphate-based ethylene glycol)',
+        oemBrand: 'Kia spec', oemPart: 'Phosphate-based ethylene glycol (bottle number held)',
+        rows: [
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene glycol', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene glycol', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Turbo only.</b> Same <b>phosphate-based ethylene glycol</b> type as the 2.0L per the K4 owner\'s manual, but capacity <b>7.2 L / 7.6 US qt</b> for the Smartstream G1.6 T-GDi — over a liter more than the 2.0L system. First change at 120,000 mi / 120 mo, then every 24,000 mi / 24 mo. <b>Held:</b> the bottle part number, for the same reason as the 2.0L entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'K4', engine: '2.0L', y0: 2025, y1: 2026,
+        title: 'Transmission Fluid (IVT) — 2025–2026 Kia K4 (2.0L — SP-CVT1)',
+        oemBrand: 'Kia spec', oemPart: 'SP-CVT1 (MICHANG SP-CVT1 / Kia Genuine ATF SP-CVT1)',
+        rows: [
+          { brand: 'Kia spec', part: 'SP-CVT1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'SP-CVT1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2.0L K4 runs the <b>IVT</b>; the owner\'s manual specifies <b>MICHANG SP-CVT1 / Kia Genuine ATF SP-CVT1</b>, capacity <b>6.5 L / 6.87 US qt</b>. No scheduled change under normal use; severe use (stop-and-go, towing, mountains, repeated cold short trips) calls for a change every 56,000 mi. <b>Warning:</b> the manual warns non-specified fluid — even if marked compatible — can cause shift deterioration and transmission failure. <b>Trap:</b> the 1.6T\'s SP4M-1 automatic fluid is a different fluid for a different gearbox — never swap them. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'K4', engine: '1.6L Turbo', y0: 2025, y1: 2026,
+        title: 'Transmission Fluid (8-Speed Automatic) — 2025–2026 Kia K4 (1.6L Turbo — ATF SP4M-1)',
+        oemBrand: 'Kia spec', oemPart: 'ATF SP4M-1 (SK / MICHANG / S-OIL ATF SP4M-1)',
+        rows: [
+          { brand: 'Kia spec', part: 'ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'ATF SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Turbo only</b> — the GT-Line\'s 8-speed automatic takes <b>Kia Genuine ATF SP4M-1</b> (SK ATF SP4M-1 / MICHANG ATF SP4M-1 / S-OIL ATF SP4M-1) per the owner\'s manual, capacity <b>6.5 L / 6.87 US qt</b>. No scheduled change under normal use; severe use every 56,000 mi. <b>Traps:</b> this is NOT the 2.0L\'s SP-CVT1 IVT fluid, and it is not the older SP-IV either — SP4M-1 is its own spec. The European K4\'s 7-speed DCT is a different gearbox and is not sold in the US — do not use DCT fluid data for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'K4', y0: 2025, y1: 2026,
+        title: 'Brake Fluid — 2025–2026 Kia K4 (DOT-4 LV)',
+        oemBrand: 'Kia spec', oemPart: 'SAE J1704 DOT-4 LV / ISO 4925 Class-6 / FMVSS 116 DOT-4',
+        rows: [
+          { brand: 'Kia spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, both engines — the K4 owner\'s manual specifies brake fluid meeting <b>SAE J1704 DOT-4 LV, ISO 4925 Class-6, FMVSS 116 DOT-4</b>, filled as required (no fixed capacity — the reservoir is topped to level). Inspect at every 8,000 mi / 12 mo service; replace every 48,000 mi / 48 mo. The manual asks for Kia genuine brake fluid to protect ABS/ESC performance. <b>Trap:</b> plain DOT-3 or non-LV DOT-4 is not the specified fluid — the LV (low-viscosity) Class-6 rating matters for the ABS/ESC modulator. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'K4', y0: 2025, y1: 2026,
+        title: '12V Battery — 2025–2026 Kia K4 (Group 47 / H5 AGM, size only)',
+        oemBrand: 'Kia spec', oemPart: 'Group 47 / H5 AGM (OE CCA 640)',
+        rows: [
+          { brand: 'Kia spec', part: 'Group 47 / H5 AGM', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'Group 47 / H5 AGM', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Size-only entry, both engines — application data for the 2025–2026 K4 (Deka/PartsGeek fitment) lists <b>BCI Group 47 / H5, AGM required, OE CCA 640</b> (the Deka 9A47 replacement is rated 660 CCA, RC 100). <b>Honest note:</b> no Kia 37110- battery number was verified for the K4 in this pass, so none is published — match group, AGM type and at least the OE CCA rating. <b>Trap:</b> a flooded battery is not a correct substitute where the fitment calls for AGM. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Kia', model: 'K4', y0: 2025, y1: 2026,
+        title: 'Wiper Blades — 2025–2026 Kia K4 (26 in / 16 in)',
+        oemBrand: 'Kia spec', oemPart: '26 in driver / 16 in passenger (blade numbers held)',
+        rows: [
+          { brand: 'Kia spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '16 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes: <b>driver 26 in, passenger 16 in</b> — Bosch application data (NAPA fitment for the Bosch 26 in blade) names the K4 2025–2026, and independent K4 size guides agree on the 26/16 pairing. The K4 is a sedan/hatchback with hook-fit arms and no rear blade on the sedan. Any quality 26 in + 16 in hook-fit pair matches the factory sizes. <b>Held:</b> the Kia blade part numbers were not verified, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+        title: 'Engine Oil — 2020–2025 Hyundai Venue (1.6L — 0W-20)',
+        oemBrand: 'Hyundai spec', oemPart: '0W-20 (API Latest / SN PLUS)',
+        rows: [
+          { brand: 'Hyundai spec', part: '0W-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '0W-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry (the oil companion to this car\'s existing oil-filter entry) — the Venue owner\'s manual specifies <b>SAE 0W-20, API Latest (SN PLUS as written)</b> for the Smartstream G1.6, drain & refill <b>4.02 US qt / 3.8 L</b>. Normal schedule: oil and filter every 7,500 mi / 12 mo; severe: 3,750 mi / 6 mo. No bottle part number is published — Hyundai verifies none in the manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+        title: 'Coolant / Antifreeze — 2020–2025 Hyundai Venue (1.6L — phosphate-based ethylene glycol)',
+        oemBrand: 'Hyundai spec', oemPart: 'Phosphate-based ethylene glycol (bottle number held)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Venue owner\'s manual specifies a <b>mixture of antifreeze and water (phosphate-based ethylene glycol coolant for aluminum radiator)</b>. Capacity splits by transmission: <b>manual 5.94 US qt / 5.62 L, IVT 6.32 US qt / 5.78 L</b>. First change at 120,000 mi / 10 yr, then every 30,000 mi / 24 mo. <b>Held:</b> no bottle part number is published — Hyundai\'s 00232-19098 Pink bottle was not tied to the Venue by a source fetched for this batch. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+        title: 'Transmission Fluid (IVT) — 2020–2025 Hyundai Venue (1.6L — SP-CVT1)',
+        oemBrand: 'Hyundai spec', oemPart: 'CVTF (SP-CVT1)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'SP-CVT1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'SP-CVT1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Almost every US Venue runs the <b>IVT</b>; the owner\'s manual specifies <b>CVTF (SP-CVT1)</b>, capacity <b>6.34 US qt / 6.7 L</b>, and warns that non-specified fluid (even if marked compatible) can cause shift deterioration, vibration and eventual transmission failure. No check/no service under normal use; severe use: replace every 60,000 mi. <b>Manual-transmission cars (2020–2021 base trim)</b> are different: <b>HK SYN MTF 70W / API GL-4 SAE 70W TGO-9, 1.59–1.69 US qt</b> — never put CVT fluid in the manual box or gear oil in the IVT. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+        title: 'Brake Fluid — 2020–2025 Hyundai Venue (1.6L — DOT-4 LV)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO 4925 Class-6',
+        rows: [
+          { brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Venue owner\'s manual specifies brake/clutch fluid meeting <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 Class-6</b>, capacity <b>0.74–0.85 US qt / 0.7–0.8 L</b> for the system. <b>Trap:</b> plain DOT-3 is not the specified fluid for this car — use a DOT-4 LV / Class-6 product. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+        title: '12V Battery — 2020–2025 Hyundai Venue (1.6L — Group 47 / H5, size only)',
+        oemBrand: 'Hyundai spec', oemPart: 'Group 47 / H5 (size only — type and CCA vary)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Group 47 / H5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Group 47 / H5', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Size-only entry — application data lists the Venue 2020–2025 as <b>BCI Group 47 / H5</b> across all years. <b>Honest note:</b> sources conflict on the rest — CCA figures run roughly 550–650 and the Venue is NOT listed as AGM-only (flooded and AGM both appear) — so no type, no CCA figure and no Hyundai 37110- number is published here. Match the group, type and rating on the battery already in the car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+        title: 'Wiper Blades — 2020–2025 Hyundai Venue (1.6L — 24 in / 18 in + rear)',
+        oemBrand: 'Hyundai spec', oemPart: '24 in driver / 18 in passenger / rear blade (numbers held)',
+        rows: [
+          { brand: 'Hyundai spec', part: '24 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '18 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front sizes: <b>driver 24 in, passenger 18 in</b>, hook-fit — Bosch application data (NAPA fitment for the Bosch 24 in blade) names the Venue 2020–2025, and Venue size guides agree on the 24/18 front pairing. The Venue also has a <b>rear blade</b>: most guides say 12 in, one says 11 in — that conflict is disclosed here and no rear size is headlined until a maker catalog settles it. Any quality 24 in + 18 in hook-fit pair matches the factory front sizes. <b>Held:</b> the Hyundai blade part numbers were not verified. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+        title: 'Front Brake Pads — 2020–2025 Hyundai Venue (1.6L)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '58101-K3A00',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '58101-K3A00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '58101-K3A00', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad set <b>58101-K3A00</b> — a genuine Mobis listing names this number FOR THE VENUE, and OE cross data places it in the FMSI <b>D2285</b> pad family (with Hyundai 58101-K2A00 / 58101-BWA00 and Kia 58101-K0A00). <b>Honest note:</b> the Mobis listing fetched is for India-market Venue production and no Hyundai EPC page was fetched in this pass, so confirm by VIN before ordering until a dealer-catalog check lands. Rear brakes are NOT covered here — Venue rear fitment splits by trim and was not verified. No verified specific listing yet — grey rows.'
+      },
+// Batch 249 entries — Toyota Land Cruiser 2024-2025 (J250, 2.4L Turbo Hybrid) depth x9 + Lexus GX 550 2024-2025 (3.4L V6 Twin-Turbo, V35A-FTS) depth x9. Researched 2026-12-07. See batch249-research.md
+// Existing coverage NOT duplicated: Land Cruiser (4) — oil-filter 90915-YZZN1, engine-air-filter 17801-31180, cabin-air-filter 87139-60030, spark-plugs 90919-A1008 (all y 2024-2026 in the live catalog). GX 550 (6) — oil-filter 90915-YZZN3, cabin-air-filter 87139-60030, spark-plugs 90919-01295, coolant-antifreeze 00272-SLLC2, brake-fluid 00475-1BF03, engine-air-filter 17801-31141 (all y 2024-2025).
+// HELD, not built: Land Cruiser front/rear brake rotors (no LC-specific primary number — the GX TSB disc 43512-0C040 is NOT assumed across; the Toyota Land Cruiser bulletin includes no discs), Land Cruiser rear brake pads, Land Cruiser rear differential capacity (front + transfer only verified), water pump + thermostat both cars, serpentine belts both cars, battery OEM part numbers both cars (manuals give case size + ratings only — entries are spec-only).
+// Rows are grey nolisting EXCEPT the two Land Cruiser fluid entries reusing the verified live Amazon listings already in this catalog for the exact same part numbers (00272-SLLC2 / 00475-1BF03, from the GX 550 entries).
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2024, y1: 2025,
+        title: 'Coolant / Antifreeze — 2024–2025 Toyota Land Cruiser (2.4L Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: "See today's price", where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0071N5DM4?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> — the PINK premix gallon <b>00272-SLLC2</b> (50/50 US), per the Land Cruiser owner\'s manual spec (non-silicate, non-amine, non-nitrite, non-borate HOAT). Engine circuit <b>12.2 qt</b> without rear A/C, <b>14.3 qt</b> with rear A/C; the hybrid power control unit has its own <b>2.5 qt</b> circuit on the same coolant. First change 100,000 mi / 120 months, then every 50,000 mi / 60 months. The Amazon row reuses the verified listing already carried in this catalog for this exact number. <b>Trap:</b> 00272-1LLAC-01 is the older RED Long Life concentrate — not this truck\'s coolant.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Toyota Land Cruiser',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: "See today's price", where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec per the owner\'s manual: <b>FMVSS No.116 DOT 3</b> (SAE J1703) or <b>DOT 4</b> (SAE J1704) — both are approved for this truck. Genuine Toyota bottle <b>00475-1BF03</b>, 12 oz; the Amazon row reuses the verified genuine-bottle listing already carried in this catalog for this exact number. <b>Never DOT 5</b> (silicone) in this system.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2024, y1: 2025,
+        title: 'Transmission Fluid (ATF WS) — 2024–2025 Toyota Land Cruiser (8-Speed Automatic)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The owner\'s manual specifies <b>Toyota Genuine ATF WS</b> only for the 8-speed automatic — any other fluid risks shift deterioration, vibration and transmission damage. US quart bottle <b>00289-ATFWS</b>; the 4-liter can is <b>08886-02305</b> (both numbers are Toyota\'s own ATF WS packaging per Toyota TSB TC009-03 and the bottle label). Level is set by the temperature/overflow procedure — there is no dipstick. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2025,
+        title: 'Front Brake Pads — 2024–2025 Toyota Land Cruiser (2.4L Turbo Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-34040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad kit <b>04465-34040</b> — the CURRENT kit in Toyota\'s front-brake-squeal bulletin for the Land Cruiser (T-SB-0006-26), which calls for this same kit, shim kit <b>04945-0C060</b> and caliper grease <b>08887-80609</b>; the twin Lexus bulletin L-SB-0036-24 Rev1 prints the supersession plainly: <b>04465-60380 is the PREVIOUS kit, 04465-34040 is the NEW one</b>. Order 04465-34040; a listing selling 04465-60380 is selling the superseded kit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2025,
+        title: 'Differential Fluid (Front) — 2024–2025 Toyota Land Cruiser (LT 75W-85 GL-5)',
+        oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 (bottle number held)',
+        rows: [
+          { brand: 'Toyota spec', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the owner\'s manual specifies <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5</b> for the front differential, capacity about <b>1.29 qt</b>, filled to the level plug. <b>Honest scope:</b> only the FRONT differential figure was verified from manual data in this pass — the rear differential capacity is held until a manual check lands, so do not carry this number to the rear axle. <b>Trap:</b> the transfer case takes a DIFFERENT oil (Transfer Gear Oil LF — separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2025,
+        title: 'Transfer Case Fluid — 2024–2025 Toyota Land Cruiser (Transfer Gear Oil LF)',
+        oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine Transfer Gear Oil LF (bottle number held)',
+        rows: [
+          { brand: 'Toyota spec', part: 'Transfer Gear Oil LF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Transfer Gear Oil LF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the owner\'s manual specifies <b>Toyota Genuine Transfer Gear Oil LF</b> for the transfer case, capacity about <b>1.48 qt</b>. This is a dedicated transfer-case oil — do NOT substitute differential gear oil or ATF. <b>Held:</b> the bottle part number was not verified, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2025,
+        title: 'Wiper Blades — 2024–2025 Toyota Land Cruiser (22 in / 20 in / 10 in rear)',
+        oemBrand: 'Toyota spec', oemPart: '22 in driver / 20 in passenger / 10 in rear (blade numbers held)',
+        rows: [
+          { brand: 'Toyota spec', part: '22 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '20 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes for the 250-series (J250) truck: <b>driver 22 in, passenger 20 in, rear 10 in</b> — the 250-series Prado/Land Cruiser wiper guides agree (Uniwiper 250 Series guide and the Prootto J250 chart). Any quality 22 in + 20 in hook-fit pair plus a 10 in rear blade matches the factory sizes. <b>Trap:</b> 24 in / 22 in charts are for the 200/300-series Land Cruiser — a different, bigger truck. <b>Held:</b> the Toyota blade part numbers were not verified, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Toyota Land Cruiser (LN3 case, 70 Ah / 600 CCA minimum)',
+        oemBrand: 'Toyota spec', oemPart: 'LN3 case (70 Ah or greater, CCA 600A or greater)',
+        rows: [
+          { brand: 'Toyota spec', part: 'LN3 (70 Ah+, 600 CCA+)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'LN3 (70 Ah+, 600 CCA+)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Size/spec entry straight from the owner\'s manual (p.624): use a 12-volt battery whose <b>case size is LN3</b>, with <b>20-hour capacity 70 Ah or greater</b> and <b>CCA 600A or greater</b>, a ventilation-type calcium battery with a handle — a different case size cannot be properly secured. This is the hybrid\'s 12V auxiliary battery (it does not start the engine the conventional way, but a weak one disables the hybrid system). <b>Held:</b> no Toyota 37110- battery number was verified, so none is published — match LN3 + the ratings. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2024, y1: 2025,
+        title: 'Engine Oil — 2024–2025 Toyota Land Cruiser (SAE 0W-20, 5.9 qt)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 0W-20 (ILSAC GF-6A)',
+        rows: [
+          { brand: 'Toyota spec', part: 'SAE 0W-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'SAE 0W-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the owner\'s manual specifies <b>SAE 0W-20</b> (ILSAC GF-6A) for the 2.4L turbo hybrid, capacity <b>5.9 qt with filter</b> (5.6 qt without). A heavier grade is allowed only until the next change, when 0W-20 must go back in. Pair with the oil-filter entry (90915-YZZN1). No verified specific listing pinned to this entry yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Front Brake Pads — 2024–2025 Lexus GX 550 (3.4L V6 Twin-Turbo)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-34040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad kit <b>04465-34040</b> — the NEW kit in Lexus bulletin <b>L-SB-0036-24 Rev1</b> (GX 550 applicability 2024–2025), which supersedes <b>04465-60380</b>; the same bulletin\'s kit includes shim kit <b>04945-0C060</b>, fitting kit <b>04947-60140</b> and caliper grease <b>08887-80609</b>. Order 04465-34040 — a listing selling 04465-60380 is selling the superseded squeal-prone kit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Front Brake Rotors — 2024–2025 Lexus GX 550 (43512-0C040, two required)',
+        oemBrand: 'Toyota (OEM)', oemPart: '43512-0C040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '43512-0C040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '43512-0C040', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front disc <b>43512-0C040</b>, <b>two required</b> (sold each) — the NEW disc in Lexus bulletin L-SB-0036-24 Rev1 for the 2024–2025 GX 550, superseding <b>43512-60290</b>; the bulletin pairs it with pad kit 04465-34040. The new disc is identified by the gold dot on the hat. <b>Trap:</b> 43512-60281 is a 4Runner disc from a different repair — not the GX bulletin number. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Rear Brake Pads — 2024–2025 Lexus GX 550 (3.4L V6 Twin-Turbo)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-57010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-57010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-57010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad kit <b>04466-57010</b> — Toyota\'s own Fast Moving Parts Catalog brake chart pairs this kit with rear disc 42431-60350 for this chassis family, and application data names 04466-57010 for the 2024+ GX 550. <b>Honest note:</b> the FMPC row dates this pairing from December 2024 production — on an early-2024 build, confirm by VIN before ordering. <b>Trap:</b> the GX 460\'s rear pads (04466-60140 family) do NOT fit this truck. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Rear Brake Rotors — 2024–2025 Lexus GX 550 (42431-60350, two required)',
+        oemBrand: 'Toyota (OEM)', oemPart: '42431-60350',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '42431-60350', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '42431-60350', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear disc <b>42431-60350</b>, <b>two required</b> (sold each) — the disc Toyota\'s Fast Moving Parts Catalog brake chart pairs with rear pad kit 04466-57010 for this chassis family; GX 550 rear-brake application data names the same number for the 2024+ truck. As with the rear pads, confirm by VIN on early-2024 builds. <b>Trap:</b> the GX 460\'s rear disc 42431-60311 does NOT fit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Transmission Fluid (ATF WS) — 2024–2025 Lexus GX 550 (10-Speed Automatic)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The owner\'s manual specifies <b>Toyota Genuine ATF WS</b> only for the 10-speed automatic — Lexus warns any other fluid can cause noise, vibration and transmission damage; total reference capacity <b>11.73 qt</b>. US quart bottle <b>00289-ATFWS</b>; the 4-liter can is <b>08886-02305</b>. Level is set by the temperature/overflow procedure — there is no dipstick, and Lexus directs replacement to the dealer. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Differential Fluid — 2024–2025 Lexus GX 550 (LT 75W-85 GL-5)',
+        oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 (bottle number held)',
+        rows: [
+          { brand: 'Toyota spec', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the owner\'s manual specifies <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5</b> for both axles: <b>front 1.23 qt</b>; <b>rear 7.22 qt</b> without the differential lock, <b>6.87 qt</b> with it (Overtrail locker trucks take the smaller fill). <b>Trap:</b> the transfer case takes a DIFFERENT oil (Transfer Gear Oil LF — separate entry), never this one. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Transfer Case Fluid — 2024–2025 Lexus GX 550 (Transfer Gear Oil LF 75W)',
+        oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine Transfer Gear Oil LF (bottle number held)',
+        rows: [
+          { brand: 'Toyota spec', part: 'Transfer Gear Oil LF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Transfer Gear Oil LF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the owner\'s manual specifies <b>Toyota Genuine Transfer Gear Oil LF, SAE 75W</b> for the full-time 4WD transfer case, capacity <b>1.88 qt</b>. This is a dedicated transfer-case oil — do NOT substitute differential gear oil or ATF. <b>Held:</b> the bottle part number was not verified, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: 'Wiper Blades — 2024–2025 Lexus GX 550 (22 in / 20 in / 10 in rear)',
+        oemBrand: 'Lexus spec', oemPart: '22 in driver / 20 in passenger / 10 in rear (blade numbers held)',
+        rows: [
+          { brand: 'Lexus spec', part: '22 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: '20 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes per the GX 550 specification data: <b>driver 22 in, passenger 20 in, rear 10 in</b> — ANCO\'s GX550 fitment independently confirms the 20 in front-right (passenger) blade. Any quality 22 in + 20 in hook-fit pair plus a 10 in rear blade matches the factory sizes. <b>Held:</b> the Lexus blade part numbers were not verified, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Lexus GX 550 (LN4 case, 80 Ah / 689 CCA minimum)',
+        oemBrand: 'Lexus spec', oemPart: 'LN4 case (at least 80 Ah, 689 CCA)',
+        rows: [
+          { brand: 'Lexus spec', part: 'LN4 (80 Ah+, 689 CCA+)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'LN4 (80 Ah+, 689 CCA+)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Size/spec entry from the owner\'s manual battery specification: <b>LN4 case</b>, at least <b>80 Ah</b> (20-hour rate) and <b>689 CCA</b>. After a battery swap, the power back door (and the moonroof and running boards if fitted) must be re-initialized. <b>Held:</b> no Lexus 28800- battery number was verified, so none is published — match LN4 + the ratings. <b>Trap:</b> the Land Cruiser hybrid on the same platform takes the smaller LN3 case — do not cross the two. No verified specific listing yet — grey rows.'
+      }
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
