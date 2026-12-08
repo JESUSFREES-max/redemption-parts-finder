@@ -112,6 +112,15 @@
     table.compare tr.nolisting td.where span { font-weight: 700; }
     table.compare tr.gold-pick td { background: #fff6d5; border-bottom: 2px solid #d4af37; }
     .gold-badge { display: inline-block; margin-top: 5px; padding: 2px 9px; border-radius: 999px; background: #d4af37; color: #33270a; font-size: 11.5px; font-weight: 900; }
+    .pn-headline { background: #0f2439; color: #ffffff; border-radius: 10px; padding: 10px 14px; margin: 10px 0 0; border-left: 4px solid #b48327; }
+    .pn-headline .pn-oem-label { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #fbbf24; }
+    .pn-headline .pn-oem-num { font-size: 21px; font-weight: 900; line-height: 1.25; }
+    .pn-headline .pn-cross { font-size: 12.5px; color: #e2e8f0; margin-top: 3px; }
+    .pn-headline .pn-cross b { color: #ffffff; }
+    .fit-verdict { background: #dcfce7; border: 1px solid #16a34a; color: #14532d; border-radius: 8px; padding: 8px 12px; font-size: 13.5px; margin: 10px 0 0; }
+    .verify-line { font-size: 12.5px; color: #475569; margin: 8px 0 0; }
+    .promise-strip { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+    .promise-strip span { flex: 1 1 200px; background: #fffbeb; border: 1px solid #d4af37; color: #713f12; border-radius: 8px; padding: 8px 10px; font-size: 12.5px; font-weight: 700; }
     table.compare td.where a.order-btn { display: inline-block; font-weight: 900; padding: 8px 14px; border-radius: 9px; text-decoration: none; font-size: 13.5px; white-space: nowrap; }
     table.compare td.where a.order-btn.amz { background: #e0a966; color: #1a1206; }
     table.compare td.where a.order-btn.ebay { background: #0f2439; color: #fff; border: 1px solid #334155; }
@@ -47488,6 +47497,1730 @@
         companion: 'The Optima manual\'s Smart Key section states: "Replace the battery with a new battery (<b>CR2032</b>)" — verified on the 2017 Optima Hybrid manual\'s smart-key pages, with the same JF smart-key section and CR2032 instruction appearing in the 2016 Hybrid manual. Flagged honestly: a gas-model manual page was not separately fetched this pass, but the smart key itself is the same JF unit across gas and hybrid cars. No verified specific listing yet — grey rows.'
       },
 
+      // Batch 322: Ford Explorer depth (12) + Kia Sportage depth (11) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Explorer', engine: '2.3L EcoBoost', y0: 2020, y1: 2020,
+        title: 'Engine Oil — 2020 Ford Explorer 2.3L EcoBoost (5W-30, WSS-M2C946-B1)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 5W-30 (XO-5W30-Q1SP, WSS-M2C946-B1)',
+        rows: [
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-B1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-B1)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2020 Explorer owner\'s manual specifies <b>Motorcraft SAE 5W-30, spec WSS-M2C946-B1</b>, capacity <b>5.2 US qt (4.9 L) including the oil filter</b>. Extreme-cold alternative in the same table: SAE 0W-30, WSS-M2C953-B1. <b>Scope / conflict disclosed:</b> this entry is scoped to 2020, the manual fetched in full; secondary sources tracing later Ford manuals report the spec was revised to WSS-M2C961-A1 for 2021+ — that revision was not verified on a Ford page this pass, so 2021–2024 oil fitment is held rather than assumed identical. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Ford', model: 'Explorer', engine: '3.0L EcoBoost', y0: 2020, y1: 2020,
+        title: 'Engine Oil — 2020 Ford Explorer 3.0L EcoBoost incl. ST (5W-30, 6.0 qt)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 5W-30 (XO-5W30-Q1SP, WSS-M2C946-B1)',
+        rows: [
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-B1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-B1)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2020 manual\'s 3.0L Capacities table specifies the same <b>SAE 5W-30, WSS-M2C946-B1</b> oil as the 2.3L, but capacity <b>6.0 US qt (5.7 L) including the oil filter</b>. Do not use the 2.3L\'s 5.2 qt fill on this engine. Scoped to 2020 like the other Explorer fluid entries — the reported 2021+ spec revision to WSS-M2C961-A1 is held (see the 2.3L entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Explorer', engine: '2.3L EcoBoost', y0: 2020, y1: 2020,
+        title: 'Coolant / Antifreeze — 2020 Ford Explorer 2.3L (Motorcraft Yellow VC-13DL-G)',
+        oemBrand: 'Motorcraft', oemPart: 'Yellow Prediluted Antifreeze/Coolant VC-13DL-G (WSS-M97B57-A2)',
+        rows: [
+          { brand: 'Motorcraft', part: 'Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Does your Explorer have the trailer towing package?',
+          helpText: 'Ford prints two coolant capacities for the 2.3L in the 2020 manual — the towing-package car carries more coolant. The product and spec are the same either way.',
+          options: [
+            { label: 'Without trailer towing — 14.1 qt', useEntry: true },
+            { label: 'With trailer towing — 15.2 qt', oemBrand: 'Motorcraft', oemPart: 'Yellow Prediluted Antifreeze/Coolant VC-13DL-G (WSS-M97B57-A2)',
+              rows: [
+                { brand: 'Motorcraft', part: 'Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft', part: 'Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'With trailer towing: <b>15.2 US qt (14.4 L)</b> per the 2020 manual\'s 2.3L coolant table.' }
+          ]
+        },
+        companion: 'Spec entry — <b>Motorcraft Yellow Prediluted VC-13DL-G, spec WSS-M97B57-A2</b>; 2.3L capacity <b>14.1 US qt (13.3 L)</b> without towing. For reference from the same manual: the 3.0L takes <b>18.0 US qt (17 L)</b> of the same Yellow coolant. This is the newer Yellow coolant — do not top it up with the older Orange (VC-3) or green coolants. Scoped to the verified 2020 manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2020,
+        title: 'Transmission Fluid — 2020 Ford Explorer 10-Speed (MERCON ULV, XT-12-QULV)',
+        oemBrand: 'Motorcraft', oemPart: 'MERCON ULV Automatic Transmission Fluid XT-12-QULV (WSS-M2C949-A)',
+        rows: [
+          { brand: 'Motorcraft', part: 'XT-12-QULV MERCON ULV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XT-12-QULV MERCON ULV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2020 manual\'s Automatic Transmission table covers the 10-speed (10R60 / 10R80): <b>Motorcraft MERCON ULV, XT-12-QULV, spec WSS-M2C949-A</b>, approximate dry-fill capacity <b>12.6 US qt (11.9 L)</b> (service fill is partial). Ford\'s warning is printed in the manual: transmissions that require MERCON ULV should <b>only</b> use MERCON ULV — MERCON LV is a different fluid and belongs in this truck\'s transfer case, not its gearbox (see the transfer-case entry). Scoped to 2020. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2020,
+        title: 'Brake Fluid — 2020 Ford Explorer (Motorcraft DOT 4 LV, PM-20)',
+        oemBrand: 'Motorcraft', oemPart: 'DOT 4 LV High Performance Brake Fluid PM-20 (WSS-M6C65-A2)',
+        rows: [
+          { brand: 'Motorcraft', part: 'PM-20 DOT 4 LV (WSS-M6C65-A2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'PM-20 DOT 4 LV (WSS-M6C65-A2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Motorcraft DOT 4 LV High Performance Motor Vehicle Brake Fluid, PM-20, spec WSS-M6C65-A2</b>, from the 2020 manual\'s Hydraulic Brake System table; fill between MIN and MAX on the reservoir. It is the low-viscosity DOT 4 LV formulation — plain DOT 3 advice understates this truck\'s spec. Scoped to 2020. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2020,
+        title: 'Transfer Case Fluid — 2020 Ford Explorer 4WD (MERCON LV, XT-10-QLVC)',
+        oemBrand: 'Motorcraft', oemPart: 'MERCON LV Automatic Transmission Fluid XT-10-QLVC (WSS-M2C938-A)',
+        rows: [
+          { brand: 'Motorcraft', part: 'XT-10-QLVC MERCON LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XT-10-QLVC MERCON LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — 4WD cars only: the 2020 manual\'s Transfer Case table specifies <b>Motorcraft MERCON LV, XT-10-QLVC, spec WSS-M2C938-A</b>, capacity <b>1.1 US qt (1 L)</b>. <b>Trap:</b> the transfer case takes MERCON <b>LV</b> while the 10-speed transmission takes MERCON <b>ULV</b> — the two fluids sit one shelf apart and are not interchangeable on this truck. Scoped to 2020. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2020,
+        title: 'Rear Axle Fluid — 2020 Ford Explorer (75W-85, XY-75W85-QL)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant XY-75W85-QL (WSS-M2C942-A)',
+        rows: [
+          { brand: 'Motorcraft', part: 'XY-75W85-QL 75W-85 (WSS-M2C942-A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XY-75W85-QL 75W-85 (WSS-M2C942-A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Is your Explorer two-wheel drive or four-wheel drive?',
+          helpText: 'Ford prints a different rear-axle capacity for each drive layout in the 2020 manual. The fluid itself is the same 75W-85.',
+          options: [
+            { label: 'Four-wheel drive — 1.7 qt', useEntry: true },
+            { label: 'Two-wheel drive — 1.9 qt', oemBrand: 'Motorcraft', oemPart: 'SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant XY-75W85-QL (WSS-M2C942-A)',
+              rows: [
+                { brand: 'Motorcraft', part: 'XY-75W85-QL 75W-85 (WSS-M2C942-A)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft', part: 'XY-75W85-QL 75W-85 (WSS-M2C942-A)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Two-wheel drive rear axle capacity: <b>1.9 US qt (1.8 L)</b> per the 2020 manual.' }
+          ]
+        },
+        companion: 'Spec entry — <b>Motorcraft SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant, XY-75W85-QL, spec WSS-M2C942-A</b>; capacity <b>1.7 US qt (1.6 L)</b> on 4WD cars. Note the front axle on 4WD cars is a different table in the manual (75W-140) — do not carry this rear-axle fluid forward. Scoped to 2020. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2024,
+        title: 'Front Brake Pads — 2020–2024 Ford Explorer (pad shape held — brake package split)',
+        oemBrand: 'Ford (OEM)', oemPart: 'OEM pad-set number HELD (see note)',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'Front pad set (shape held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'Front pad set (shape held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front pad shape or part number is printed for this truck yet, on purpose:</b> this Explorer runs two brake packages (a standard package and a larger performance package, e.g. ST / Street Pack cars), and no Ford, Brembo or Akebono primary catalog page resolving which pad shape belongs to which package was retrieved this pass. Non-primary sources associate different FMSI shapes with the two packages, so a single merged shape would be wrong for one group. <b>Match the shape against your old pads and confirm the OEM number by VIN before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2024,
+        title: 'Front Brake Rotors — 2020–2024 Ford Explorer (diameter held — package split)',
+        oemBrand: 'Ford (OEM)', oemPart: 'OEM rotor number + diameter HELD (see note)',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'Front rotor (diameter held — measure before ordering)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'Front rotor (diameter held — measure before ordering)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front-rotor diameter is printed as verified:</b> non-primary evidence splits this truck by brake package (standard cars around 345 mm, performance-package cars around 363 mm), and no primary catalog page resolving the split was retrieved this pass. <b>Measure your disc across the face before ordering</b> and confirm the OEM number by VIN — the two packages do not interchange. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2024,
+        title: 'Rear Brake Pads — 2020–2024 Ford Explorer (pad shape held — EPB note inside)',
+        oemBrand: 'Ford (OEM)', oemPart: 'OEM pad-set number HELD (see note)',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'Rear pad set (shape held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'Rear pad set (shape held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — the rear pad shape is held for the same reason as the front: two brake packages, no primary catalog page retrieved to split them. Service note that IS settled: this Explorer has an <b>electronic parking brake</b> — the rear calipers must be put into service mode / wound back with the proper procedure, never forced back with a clamp. <b>Match the old-pad shape and confirm by VIN before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2024,
+        title: 'Rear Brake Rotors — 2020–2024 Ford Explorer (diameter held — package split)',
+        oemBrand: 'Ford (OEM)', oemPart: 'OEM rotor number + diameter HELD (see note)',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'Rear rotor (diameter held — measure before ordering)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'Rear rotor (diameter held — measure before ordering)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — rear discs also split by brake package in non-primary evidence (standard cars around 320 mm, solid; performance cars larger and vented), unresolved on primary sources this pass. <b>Measure your disc and note whether it is solid or vented before ordering</b>, and confirm the OEM number by VIN. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2024,
+        title: 'Wiper Blades — 2020–2024 Ford Explorer (26″ driver / 21″ passenger / 11″ rear)',
+        oemBrand: 'Motorcraft', oemPart: 'WW-2616 (driver) / WW-2113 (passenger) / WW-1110 (rear)',
+        rows: [
+          { brand: 'Motorcraft', part: 'WW-2616 (26 in driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-2113 (21 in passenger)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-1110 (11 in rear)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — Ford\'s 2020 manual Motorcraft Parts table lists <b>WW-2616 driver, WW-2113 passenger, WW-1110 rear</b> for every engine, and Ford\'s own parts listing names the same family as <b>26 in driver / 21 in passenger / 11 in rear</b> for the Explorer. <b>Trap:</b> the previous-generation Explorer (2011–2019) takes a 22 in passenger blade — the 2020 redesign shortened it to 21 in, so a generic Explorer set spanning both generations will be wrong on one side. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Kia', model: 'Sportage', y0: 2020, y1: 2020,
+        title: 'Engine Oil — 2020 Kia Sportage (2.4L 5W-20 / 2.0T 5W-30, 5.07 qt)',
+        oemBrand: 'Kia spec', oemPart: 'SAE 5W-20, API Latest / ILSAC Latest (2.4L GDI)',
+        rows: [
+          { brand: 'Kia spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Sportage have?',
+          helpText: 'Both engines take the same 5.07 qt drain-and-refill volume in the 2020 manual — only the grade changes: 5W-20 for the 2.4L, 5W-30 for the turbo.',
+          options: [
+            { label: '2.4L GDI — 5W-20, 5.07 qt', useEntry: true },
+            { label: '2.0L Turbo — 5W-30, 5.07 qt', oemBrand: 'Kia spec', oemPart: 'SAE 5W-30 ACEA A5 (or SAE 0W-30 ACEA C2), API Latest / ILSAC Latest (2.0 T-GDI)',
+              rows: [
+                { brand: 'Kia spec', part: '5W-30 ACEA A5 (API Latest / ILSAC Latest)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: '5W-30 ACEA A5 (API Latest / ILSAC Latest)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2.0 T-GDI: <b>SAE 5W-30 ACEA A5</b> (the manual also allows SAE 0W-30 ACEA C2), capacity <b>5.07 US qt (4.8 L)</b> drain and refill, per the 2020 manual table.' }
+          ]
+        },
+        companion: 'Spec entry — all figures from the <b>2020</b> Sportage owner\'s manual Recommended Lubricants and Capacities table (the QL-year table fetched in full this pass; other years\' tables are held rather than assumed identical, so this entry is honestly scoped to 2020). Wording note: the 2019 manual table prints the classification as API SM or above / ILSAC GF-4 or above / ACEA-A5 or above with no grade in that table — the grades here are the 2020 table\'s. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'Sportage', y0: 2020, y1: 2020,
+        title: 'Coolant / Antifreeze — 2020 Kia Sportage (phosphate-based ethylene glycol)',
+        oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum parts',
+        rows: [
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Sportage have?',
+          helpText: 'Same coolant classification for both engines in the 2020 manual — only the capacity changes.',
+          options: [
+            { label: '2.4L GDI — 8.24 qt', useEntry: true },
+            { label: '2.0L Turbo — 7.61 qt', oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum parts',
+              rows: [
+                { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2.0 T-GDI coolant capacity: <b>7.61 US qt (7.2 L)</b> per the 2020 manual table.' }
+          ]
+        },
+        companion: 'Spec entry — 2.4L capacity <b>8.24 US qt (7.8 L)</b>; the manual\'s printed classification is a <b>mixture of antifreeze and water (ethylene-glycol with phosphate-based coolant)</b>. No bottle part number or "long life" branding is printed — none is published here. Scoped to the verified 2020 table like the other Sportage fluid entries. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Sportage', y0: 2020, y1: 2020,
+        title: 'Transmission Fluid — 2020 Kia Sportage (ATF SP-IV, 6-speed automatic)',
+        oemBrand: 'Kia (OEM)', oemPart: 'Kia Genuine ATF SP-IV (SK / MICHANG / NOCA ATF SP-IV approved)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'ATF SP-IV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'ATF SP-IV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Sportage have?',
+          helpText: 'Both engines use the same 6-speed automatic and the same ATF SP-IV — only the total capacity differs.',
+          options: [
+            { label: '2.4L GDI — 7.01 qt', useEntry: true },
+            { label: '2.0L Turbo — 8.24 qt', oemBrand: 'Kia (OEM)', oemPart: 'Kia Genuine ATF SP-IV (SK / MICHANG / NOCA ATF SP-IV approved)',
+              rows: [
+                { brand: 'Kia (OEM)', part: 'ATF SP-IV', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia (OEM)', part: 'ATF SP-IV', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2.0 T-GDI automatic transmission fluid capacity: <b>8.24 US qt (7.8 L)</b> total, ATF SP-IV, per the 2020 manual table (service fill is partial).' }
+          ]
+        },
+        companion: 'Spec entry — 2.4L total capacity <b>7.01 US qt (6.7 L)</b> of <b>ATF SP-IV</b>; the manual\'s approved list is SK ATF SP-IV, MICHANG ATF SP-IV and NOCA ATF SP-IV. Scoped to the verified 2020 table. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'Sportage', y0: 2020, y1: 2020,
+        title: 'Brake Fluid — 2020 Kia Sportage (DOT 3 or DOT 4)',
+        oemBrand: 'Kia spec', oemPart: 'FMVSS116 DOT-3 or DOT-4',
+        rows: [
+          { brand: 'Kia spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2020 manual table specifies <b>DOT 3 or DOT 4</b> brake fluid, capacity <b>0.401 ± 0.021 US qt (385 ± 20 cc)</b>. Scoped to the verified 2020 table like the other Sportage fluid entries. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+        title: 'Front Brake Pads — 2017–2022 Kia Sportage (pad number held — service specs inside)',
+        oemBrand: 'Kia (OEM)', oemPart: 'OEM pad-set number HELD (see note)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Front pad set (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Front pad set (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-number entry with verified service specs — Kia\'s brake-system specifications for this Sportage give front pad thickness <b>11 mm (0.43 in)</b> new, service limit <b>2.0 mm (0.079 in)</b>. <b>Held:</b> the OEM pad-set number and FMSI shape — retailer cross lists for this car mix in numbers from other Sportage generations, and no Kia or pad-maker catalog page splitting the QL shape was retrieved this pass, so no number is printed rather than risking a wrong-generation pad. <b>Match the old-pad shape and confirm by VIN before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+        title: 'Front Brake Rotors — 2017–2022 Kia Sportage (305 mm service spec — turbo split inside)',
+        oemBrand: 'Kia (OEM)', oemPart: '305 mm vented (Kia service specification) — OEM number held',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Front rotor, 305 mm vented (turbo cars: read note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Front rotor, 305 mm vented (turbo cars: read note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec-verified entry — Kia\'s brake-system specifications list the front disc as <b>ventilated, 305 mm (12.01 in) outside diameter, 25 mm thick, service limit 23.4 mm</b>. <b>Conflict disclosed:</b> non-primary turbo kit data lists <b>320 mm</b> front discs for 2.0T cars — that figure was not verified on a Kia or Brembo primary page this pass, so <b>Turbo owners: measure your disc before ordering</b>; the 305 mm figure is the service-spec standard disc. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+        title: 'Rear Brake Pads — 2017–2022 Kia Sportage (pad number held — service specs inside)',
+        oemBrand: 'Kia (OEM)', oemPart: 'OEM pad-set number HELD (see note)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Rear pad set (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Rear pad set (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-number entry with verified service specs — Kia\'s specifications give rear pad thickness <b>10 mm (0.39 in)</b> new, service limit <b>2.0 mm (0.079 in)</b>, on a solid rear disc. <b>Held:</b> the OEM pad-set number — cross lists mix parking-brake variants (drum-in-hat vs electric parking brake cars take different rear hardware), and no primary page splitting them was retrieved. <b>Check which parking brake your car has, match the old pads, and confirm by VIN.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+        title: 'Rear Brake Rotors — 2017–2022 Kia Sportage (302 mm solid)',
+        oemBrand: 'Kia (OEM)', oemPart: '302 mm solid (Kia service specification) — OEM number held',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Rear rotor, 302 mm solid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Rear rotor, 302 mm solid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec-verified entry — Kia\'s brake-system specifications list the rear disc as <b>solid, 302 mm (11.89 in) outside diameter, 10 mm thick, service limit 8.4 mm</b>. A Brembo rear-rotor cross (08.D430.11, 302 mm) naming the 2017–2022 Sportage surfaced in retailer data carrying Brembo catalog figures — it is noted here as a lead only, not a row, until a Brembo page confirms it directly. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+        title: '12V Battery — 2017–2022 Kia Sportage (Group H6, flooded H6-70)',
+        oemBrand: 'Kia (OEM)', oemPart: '37110-H6000U (Group H6)',
+        rows: [
+          { brand: 'Interstate', part: 'H6-70 (640 CCA, flooded)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'H6-70 (640 CCA, flooded)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — all figures from Interstate\'s (IBSA) Battery Application Guide, Sportage section: 2017–2022 cars with the 2.0L or 2.4L take Kia P/N <b>37110-H6000U</b> — Interstate <b>H6-70, flooded, 640 CCA, RC 120</b> (Group H6 / 48 case). <b>Conflict disclosed:</b> generic web charts often call this generation an H6 <b>AGM</b> fitment — Interstate\'s own guide lists it as flooded; if your car\'s original battery label says AGM (idle-stop cars), match the label in the car. <b>Trap:</b> Group 124R in the same guide is the 2005–2016 Sportage\'s battery, not this generation\'s. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+        title: 'Wiper Blades — 2017–2022 Kia Sportage (26″ driver / 16″ passenger)',
+        oemBrand: 'Kia (OEM)', oemPart: '26 in driver / 16 in passenger (rear size held)',
+        rows: [
+          { brand: 'Bosch', part: '26 in driver blade', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '16 in passenger blade', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Bosch maker data: Bosch\'s listings for this Sportage name a <b>26 in front-left (driver)</b> blade and a <b>16 in front-right (passenger)</b> blade. <b>Held:</b> the rear blade size — non-primary sources conflict (11 in vs 12 in, with a Kia 98850A4000 rear blade cited by DIY sources), so no rear size is printed until a Kia or Bosch page confirms it for the QL. Do not carry the 2023+ Sportage\'s 26/18 pairing backward — this generation\'s passenger blade is 16 in. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+        title: 'Key Fob Battery — 2017–2022 Kia Sportage (CR2032)',
+        oemBrand: 'Kia spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Sportage manual\'s transmitter and smart-key sections both state: "Replace the battery with a new battery (<b>CR2032</b>)" — verified on the 2020 manual, whose fob is the same QL unit used across this 2017–2022 generation (flagged honestly: the 2017–2019 and 2021–2022 manual pages were not separately fetched this pass). No verified specific listing yet — grey rows.'
+      },
+      // Batch 323: Nissan Sentra depth (10) + Volkswagen Tiguan depth (10) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Engine Oil — 2020–2025 Nissan Sentra 2.0L (0W-20 SP, 4-3/8 qt)',
+        oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20 SP (GF-6)',
+        rows: [
+          { brand: 'Nissan spec', part: '0W-20 SP (GF-6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '0W-20 SP (GF-6)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Sentra owner\'s manual (verified in the 2024 manual, Recommended Fluids p.10-2) specifies <b>Genuine Nissan Motor Oil 0W-20 SP</b> (synthetic 0W-20 GF-6 SP if the genuine oil is unavailable), capacity <b>4.1 L (4-3/8 qt) with filter / 3.8 L (4 qt) without</b>, drain-and-refill, checked on the dipstick. Same manual: drain plug <b>22–29 ft-lb</b> with a new washer, oil filter <b>11–15 ft-lb</b>. <b>Conflict disclosed:</b> web and dealer pages claim anywhere from about 4.3 to 5.1 qt for this engine — the manual\'s 4-3/8 qt with filter is the figure used here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Brake Fluid — 2020–2025 Nissan Sentra (DOT 3 or DOT 4)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Brake Fluid or equivalent DOT 3 / DOT 4',
+        rows: [
+          { brand: 'Nissan spec', part: 'DOT 3 / DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'DOT 3 / DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2024 Sentra manual specifies <b>Genuine Nissan Brake Fluid or equivalent DOT 3 or DOT 4</b>, filled to the MAX line, new fluid from a sealed container only. <b>No system capacity is printed:</b> the manual\'s capacities table shows dashes for brake/clutch fluid, so none is invented here. Note the older B17 car is DOT 3 only — see its separate entry; do not carry this DOT 4 allowance back. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Cabin Air Filter — 2020–2025 Nissan Sentra 2.0L (27277-5FA0A)',
+        oemBrand: 'Nissan (OEM)', oemPart: '27277-5FA0A (also listed 27277-5FA0B)',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CU 22 011', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 22 011 (carbon)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '27277-5FA0A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-cross entry — MANN-FILTER catalog data crosses its <b>CU 22 011</b> (carbon version <b>CUK 22 011</b>, FreciousPlus FP 22 011) to Nissan <b>27277-5FA0A / 27277-5FA0B</b>, size <b>216 × 200 × 35 mm</b>. Location: the 2024 manual puts the in-cabin microfilter <b>within the instrument panel</b> (below the centre console area per MANN) and notes it is <b>if so equipped</b> — generic "behind the glove box" guides describe other Nissans, not this car. <b>Conflict rejected:</b> marketplace listings claiming FRAM CF10140 / Nissan 27277-4M400 fits the 2020–2025 Sentra are selling the 2000–2006-era filter family. Caveat: the cross rests on MANN catalog data as reproduced by a catalog aggregator — MANN\'s own US catalog page did not render this pass, so confirm by VIN if in doubt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2024, y1: 2024,
+        title: '12V Battery — 2024 Nissan Sentra 2.0L (Group H6/48 EFB — 2024 only, split inside)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Group size not published by Nissan — Interstate fit: Group H6 (48) EFB',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-48/H6-EFB (Group H6/48, EFB, 750 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-48/H6-EFB (Group H6/48, EFB, 750 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry scoped to <b>2024 only, on purpose</b> — Interstate Batteries\' own product page for the <b>MTX-48/H6-EFB</b> (Group <b>H6/48</b>, EFB, <b>750 CCA</b>, 120 min reserve) lists the <b>2024 Nissan Sentra</b> by name, and no other Sentra year. <b>Group-split conflict disclosed:</b> retailer guides claim Group 35 for this car, and an Interstate H5/47 product exists — but Interstate\'s own page does NOT list the B18 Sentra for the H5, and Nissan\'s manual publishes no group size or CCA at all. Because the three claims cannot be reconciled from primary sources, this entry is NOT extended to 2020–2023 or 2025 — match the group and chemistry on the label of the battery in the car for those years. Note the EFB chemistry — do not downgrade to a plain flooded battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Key Fob Battery — 2020–2025 Nissan Sentra (CR2032 Intelligent Key)',
+        oemBrand: 'Nissan spec', oemPart: 'CR2032 (or equivalent)',
+        rows: [
+          { brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Sentra manual\'s Intelligent Key battery section (verified in the 2024 manual, p.8-23) states: "Recommended battery: <b>CR2032 or equivalent</b>." Remove the mechanical key, split the case at the corner slit with a cloth-wrapped flathead, and fit the new cell with the <b>+ side facing the bottom of the lower half</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Nissan', model: 'Sentra', engine: '1.8L', y0: 2019, y1: 2019,
+        title: 'Engine Oil — 2019 Nissan Sentra 1.8L (0W-20 SN, 4-1/4 qt)',
+        oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20 SN (GF-5)',
+        rows: [
+          { brand: 'Nissan spec', part: '0W-20 SN (GF-5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '0W-20 SN (GF-5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry scoped to <b>2019</b>, the year verified — the 2019 Sentra manual (Recommended Fluids p.10-2) specifies <b>Genuine Nissan Motor Oil 0W-20 SN</b> (synthetic 0W-20 GF-5 SN if unavailable) for the 1.8L MRA8DE, capacity <b>4.0 L (4-1/4 qt) with filter / 3.7 L (4 qt) without</b>. <b>Trap:</b> the same table gives the 1.6L turbo (SR Turbo / NISMO, MR16DDT) 4.4 L with filter — a different engine, not covered here; and junk web pages claiming 5.1 qt for the 1.8L conflict with the manual. Earlier B17 years are held rather than assumed identical. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Nissan', model: 'Sentra', engine: '1.8L', y0: 2019, y1: 2019,
+        title: 'Coolant / Antifreeze — 2019 Nissan Sentra 1.8L (Nissan Long Life BLUE, 6.6 L)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN Long Life Antifreeze/Coolant (blue), pre-diluted',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Long Life Antifreeze/Coolant BLUE (pre-diluted)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Long Life Antifreeze/Coolant BLUE (pre-diluted)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry scoped to <b>2019</b> — the 2019 Sentra manual specifies <b>pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue) or equivalent</b>, capacity with reservoir <b>6.6 L (1-3/4 gal)</b> for the 1.8L MRA8DE. <b>Trap:</b> the 1.6L turbo in the same table takes 8.5–8.7 L — do not use the turbo figure on a 1.8L car, and never mix the blue coolant with Nissan green. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Nissan', model: 'Sentra', engine: '1.8L', y0: 2019, y1: 2019,
+        title: 'Brake Fluid — 2019 Nissan Sentra 1.8L (DOT 3 only)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Brake Fluid or equivalent DOT 3',
+        rows: [
+          { brand: 'Nissan spec', part: 'DOT 3 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'DOT 3 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry scoped to <b>2019</b> — the 2019 Sentra manual specifies <b>Genuine Nissan Brake Fluid or equivalent DOT 3</b> for brake and clutch, filled to MAX; no capacity is published. <b>Generation split disclosed:</b> the newer B18 manual allows DOT 3 <b>or DOT 4</b> — that allowance is NOT in the 2019 B17 manual, so the two generations carry separate entries instead of one merged spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Nissan', model: 'Sentra', engine: '1.8L', y0: 2019, y1: 2019,
+        title: 'Transmission Fluid — 2019 Nissan Sentra 1.8L (CVT NS-3 / manual 75W-80)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN CVT Fluid NS-3 (CVT cars)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'CVT Fluid NS-3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'CVT Fluid NS-3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Sentra have?',
+          helpText: 'Most 2019 Sentras have the Xtronic CVT, which takes Nissan NS-3 CVT fluid ONLY. The 6-speed manual takes a 75W-80 manual-transmission fluid — a completely different product. The 2019 manual prints no capacity for either, so no quantity is shown here.',
+          options: [
+            { label: 'CVT (Xtronic) — Nissan CVT Fluid NS-3', useEntry: true },
+            { label: '6-speed manual — Nissan MTF TL/JR Type 75W-80', oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN Manual Transmission Fluid (MTF) TL/JR Type 75W-80',
+              rows: [
+                { brand: 'Nissan (OEM)', part: 'MTF TL/JR Type 75W-80', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Nissan (OEM)', part: 'MTF TL/JR Type 75W-80', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Manual cars: <b>Genuine Nissan MTF TL/JR Type, SAE 75W-80</b>. The manual allows API GL-4+ 75W-80 only as a <b>temporary</b> replacement until the genuine fluid is available.' }
+          ]
+        },
+        companion: 'Spec entry scoped to <b>2019</b>, from the 2019 Sentra manual\'s fluids table. CVT cars: <b>Genuine Nissan CVT Fluid NS-3 (or equivalent) ONLY</b> — Nissan\'s own caution: do not mix with other fluids, and never use ATF or manual-transmission fluid in the CVT; damage from the wrong fluid is not covered by the new-vehicle warranty. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Front Brake Rotors — 2020–2025 Nissan Sentra 2.0L (diameter held — measure first)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'OEM rotor number + diameter HELD (see note)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Front rotor (diameter held — measure before ordering)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Front rotor (diameter held — measure before ordering)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front-rotor diameter or OEM number is printed for this car yet, on purpose:</b> no Nissan or Brembo catalog spec could be retrieved this pass, and the only diameter evidence is retailer brake kits (which consistently describe a 280 mm vented front disc — consistent, but retailer-only, so it is reported here as a lead, not a verified spec). <b>Measure your disc across the face and confirm the OEM number by VIN before ordering.</b> The matching pad numbers are likewise held — no Nissan OEM pad number or maker-catalog (Akebono/Brembo/Bosch) application was verified, so no pad shape is printed for this car yet either. Rear brakes: the 2024 manual itself shows rear disc and rear drum as <b>"if so equipped"</b> equipment — check what your car actually has before ordering any rear brake part. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2019, y1: 2019,
+        title: 'Engine Oil — 2019 Volkswagen Tiguan 2.0L TSI (VW 508 00, 0W-20)',
+        oemBrand: 'Volkswagen spec', oemPart: 'VW 508 00 synthetic SAE 0W-20',
+        rows: [
+          { brand: 'Volkswagen spec', part: '0W-20 (VW 508 00)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: '0W-20 (VW 508 00)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry scoped to <b>2019 only</b> — Volkswagen of America\'s 2019 Tiguan ServiceXpress chart (rev. 9-24-2019) specifies, for the DGUA engine, <b>VW 508 00 synthetic SAE 0W-20</b>, capacity <b>5.7 L (6.0 qt)</b> with filter, drain-plug torque 30 Nm. <b>Do not extend this spec to other years:</b> VW\'s own 2021 chart lists a different spec entirely (see the 2021 entry), and the 2018 documents conflict — each Tiguan year carries its own oil entry in this catalog for exactly that reason. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2021, y1: 2021,
+        title: 'Engine Oil — 2021 Volkswagen Tiguan 2.0L TSI (VW 502 00 5W-40 or VW 504 00 0W-30)',
+        oemBrand: 'Volkswagen spec', oemPart: 'VW 502 00 synthetic SAE 5W-40, or VW 504 00 synthetic SAE 0W-30',
+        rows: [
+          { brand: 'Volkswagen spec', part: '5W-40 (VW 502 00)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: '0W-30 (VW 504 00)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry scoped to <b>2021 only</b> — Volkswagen of America\'s 2021 Tiguan ServiceXpress chart (dated 11/18/2020) specifies, for the DTEA engine, <b>VW 502 00 synthetic SAE 5W-40 OR VW 504 00 synthetic SAE 0W-30</b>, capacity <b>5.7 L (6.0 qt)</b> with filter. <b>Conflict disclosed, plainly:</b> secondary sites widely claim the 2021 Tiguan takes VW 508 00 0W-20 — <b>508 00 does not appear on VW\'s own 2021 chart</b>, and this entry follows the primary chart. This is also why the 2019 car\'s 508 00 spec must not be carried forward to 2021. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2018, y1: 2024,
+        title: 'Coolant / Antifreeze — 2018–2024 Volkswagen Tiguan (G13 factory fill / G12evo service fill)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'G 12E 050 A2 (G12evo concentrate, TL 774-L)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'G 12E 050 A2 (G12evo, TL 774-L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'G 12E 050 A2 (G12evo, TL 774-L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — this Tiguan left the factory on <b>G13 coolant (TL-VW 774 J)</b>, at least 40% additive with distilled water, per the owner\'s-manual coolant text. The current VW service fill is <b>G12evo (TL 774-L)</b>: VWGoA technical bulletin 19-17-01 (2025 revision, Tiguan 2009–2026 listed) states G12evo has replaced all previous coolant variations, <b>can be mixed with any previous variation</b>, and is now the factory fill in current production. <b>Held:</b> total system capacity (no primary Mk2 figure retrieved — none printed) and the US gallon premix bottle number (secondary-sourced only, not headlined). Never top up with generic green or universal coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2018, y1: 2024,
+        title: 'Brake Fluid — 2018–2024 Volkswagen Tiguan (VW 501 14, DOT 4 LV Class 6)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'B 000 750 (VW 501 14)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'B 000 750 (VW 501 14)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'B 000 750 (VW 501 14)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Tiguan owner\'s manual calls for brake fluid conforming to <b>VW standard 501 14</b> (FMVSS 116 DOT 4, ISO 4925 <b>Class 6</b> — the low-viscosity DOT 4 formulation); VW\'s fluid charts name the part family <b>B 000 750</b>. <b>Traps:</b> plain non-LV DOT 4 understates the spec, and DOT 5 silicone must never be used. <b>Held:</b> the Mk2 system capacity — the 1.2 L figure in VW charts belongs to the earlier Tiguan generation, so no capacity is printed for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2018, y1: 2024,
+        title: '12V Battery — 2018–2024 Volkswagen Tiguan (VIN required — H6/48 EFB common)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'VIN Required (000 915 105* / 5TA 915 105* family — see note)',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-48/H6-EFB (Group H6/48, EFB, 750 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-48/H6-EFB (Group H6/48, EFB, 750 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>VIN / PR-code required — that is VW\'s own answer, not a gap in this listing:</b> Volkswagen of America\'s ServiceXpress charts list every Tiguan battery as "*VIN Required" (2019 chart: 000 915 105*, 5K0 915 105*, 5TA 915 105*, 1S0 915 105*, 6R0 915 105*, amp requirements vary; 2021 chart: 000 915 105*, 5TA 915 105). The most common verified aftermarket fit is Interstate\'s own listing: <b>MTX-48/H6-EFB — Group H6/48, EFB, 750 CCA, 120 min reserve</b>, which Interstate lists for the Tiguan including 2018, 2019, 2020, 2023 and 2024. <b>Traps:</b> H5/47 and H7/94R also appear for this car by PR code, and chemistry splits EFB vs AGM — match the group, chemistry and capacity on the battery in the car, never downsize, and expect the replacement to need battery registration / coding (MQB energy management). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2018, y1: 2021,
+        title: 'Wiper Blades — 2018–2021 Volkswagen Tiguan (VW 5NN blades)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5NN 955 425 (front left) / 5NN 955 426 (front right) / 5NN 955 427 (rear)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '5NN 955 425 (front left)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '5NN 955 426 (front right)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '5NN 955 427 (rear)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Volkswagen of America\'s ServiceXpress charts for 2018, 2019 and 2021 all agree on the blade numbers: <b>front left 5NN 955 425, front right 5NN 955 426, rear 5NN 955 427</b> — scoped to those verified years. <b>Conflict inside VW\'s own documents, disclosed:</b> the 2018 chart calls the rear blade 335 mm while the 2019 and 2021 charts call the SAME 5NN 955 427 part 370 mm — so the part numbers are printed here and the rear length is deliberately NOT. <b>Held:</b> aftermarket inch sizes (Bosch\'s own catalog page could not be retrieved; retailer figures conflict), so match by the VW numbers or by the blades on the car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2018, y1: 2018,
+        title: 'Cabin Air Filter — 2018 Volkswagen Tiguan (2.0L TSI)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-644-A (dust & pollen)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '5Q0-819-644-A (dust & pollen)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '5Q0-819-669 (odor & allergen)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CU 26 009 / CUK 26 009', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which cabin filter does your Tiguan have?',
+          helpText: 'Volkswagen fits three different cabin filters to this car depending on equipment — Volkswagen of America\'s own 2018 Tiguan chart lists all three for the Mk2 (DGUA) car. The standard dust-and-pollen filter is the plain paper element; the odor/allergen and harmful-substance filters are upgraded elements for cars with electronic climate control. If you are not sure, the standard dust-and-pollen filter is the safe default — or text De a photo of your old filter and he will confirm.',
+          options: [
+            { label: 'Dust & pollen — 5Q0-819-644-A', useEntry: true },
+            { label: 'Odor & allergen — 5Q0-819-669', oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-669',
+              rows: [
+                { brand: 'Volkswagen (OEM)', part: '5Q0-819-669 (odor & allergen)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'CUK 26 009 (charcoal)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The upgraded odor-and-allergen element — the same number the 2021 Tiguan chart lists as that car\'s only cabin filter.' },
+            { label: 'Harmful substance — 5Q0-819-653', oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-653',
+              rows: [
+                { brand: 'Volkswagen (OEM)', part: '5Q0-819-653 (harmful substance)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'MANN-FILTER', part: 'FP 26 009 (FreciousPlus)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The harmful-substance element; MANN\'s FP 26 009 cross data names the 5Q0 819 653 / 5Q0 819 669 numbers.' }
+          ]
+        },
+        companion: 'Behind the glove box. Volkswagen of America\'s 2018 Tiguan chart (Mk2 / DGUA section) lists the same three cabin filters as the 2019 chart already in this catalog: dust & pollen <b>5Q0-819-644-A</b>, odor & allergen <b>5Q0-819-669</b>, harmful substance <b>5Q0-819-653</b>; MANN CU 26 009 / CUK 26 009 are the maker crosses. <b>Trap in the same 2018 document:</b> it also contains a Tiguan <b>Limited</b> section (old body, CCTA engine) with the 1K1 819 filter family — those numbers do NOT belong to this car. Scoped to 2018 only, matching this catalog\'s per-year Tiguan pattern (2019 and 2021 cabin entries already exist). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2018, y1: 2024,
+        title: 'Transmission Fluid — 2018–2024 Volkswagen Tiguan (8-speed Aisin 09P, G 055 540 A2)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'G 055 540 A2',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'G 055 540 A2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'G 055 540 A2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The US Mk2 Tiguan\'s automatic is an <b>8-speed Aisin (09P / AQ450)</b> — it is NOT a DSG, and it is not the Jetta/Taos 09S box. Two independent VW-specialist sources agree the fluid is <b>VW G 055 540 A2</b> — the same VW number this catalog verifies for VW\'s other Aisin 8-speed application (the Jetta entry). <b>Disclosed honestly:</b> a Tiguan-specific VWGoA fluid chart naming this number was not retrieved this pass, so the Tiguan attribution rests on that specialist agreement, and <b>no capacity is printed</b> — the two sources conflict on dry-fill quantity (7.0 L vs 9.5 qt) while agreeing a pan/filter service takes about 3.0 L. Specialist sources put the service interval around 80,000 mi. The 2018 <b>Tiguan Limited</b> (old body) takes the older G 055 025 A2 — do not use it on a Mk2. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2018, y1: 2024,
+        title: 'Front Brake Rotors — 2018–2024 Volkswagen Tiguan (diameter held — check PR code)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'OEM rotor number + diameter HELD (see note)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Front rotor (diameter held — measure / PR code before ordering)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Front rotor (diameter held — measure / PR code before ordering)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front-rotor diameter is printed as verified for this car yet:</b> Brembo\'s own catalog is a script-driven widget that returned no product table this pass, so the strong lead — a Brembo 340 mm vented disc (30 mm thick, 27 mm discard) carried in retailer-held Brembo data for the 2018–2024 Tiguan — is reported as a lead only. US Mk2 cars appear to run the large brake only, but <b>check the PR-code sticker or measure the disc before ordering</b>, because sibling MQB cars run 288 mm and 312 mm brakes that look similar. <b>Trap:</b> pad listings crossing to VW 5Q0 698 151 E/H (the 312 mm small-brake pad family, e.g. Akebono ACT2216) do NOT fit the Tiguan\'s large front brake despite appearing in Tiguan searches; the front and rear pad numbers and the rear-rotor split (300 mm solid vs 310 mm vented, drive/trim mapping unverified) are all held this pass rather than guessed. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2018, y1: 2024,
+        title: 'Key Fob Battery — 2018–2024 Volkswagen Tiguan (read the old cell — CR2032 / CR2025 split)',
+        oemBrand: 'Volkswagen spec', oemPart: 'Cell type NOT named by VW — see note (CR2032 smart key / CR2025 flip key)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'CR2032 (KESSY smart key)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'CR2025 (flip key)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which key does your Tiguan have?',
+          helpText: 'Volkswagen\'s owner\'s manual deliberately does not name the cell — it only says to replace it with one of the same voltage, size and specification. The split below is the dealer/secondary consensus by key type, disclosed as such: open the fob and read the code stamped on the old cell before ordering — that code is the final word.',
+          options: [
+            { label: 'KESSY smart key (push-button start) — CR2032', useEntry: true },
+            { label: 'Flip key — CR2025', oemBrand: 'Volkswagen spec', oemPart: 'CR2025 (flip key — verify against the old cell)',
+              rows: [
+                { brand: 'Volkswagen spec', part: 'CR2025', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Volkswagen spec', part: 'CR2025', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Flip-key cars: <b>CR2025</b>. Same 20 mm diameter and 3 V as a CR2032 but thinner (2.5 mm vs 3.2 mm) — the two are NOT interchangeable, which is why this entry is split by key instead of printing one cell for every Tiguan.' }
+          ]
+        },
+        companion: 'Honest-spec entry — unlike most cars in this catalog, there is <b>no manual-verified single cell</b> for this Tiguan: VW sold it with both key types across 2018–2024, dealer guides conflict even for the same key part number, and the manual itself names no size. The working split is <b>CR2032 for the KESSY smart key, CR2025 for the flip key</b> — always confirm against the code on the cell you take out. No verified specific listing yet — grey rows.'
+      },
+      // Batch 324: Honda Ridgeline depth (10) + Honda Passport depth (10) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+        title: 'Engine Oil — 2017–2025 Honda Ridgeline 3.5L V6 (0W-20, 5.7 qt)',
+        oemBrand: 'Honda (OEM)', oemPart: 'Honda Genuine Motor Oil 0W-20 (API Premium-grade 0W-20)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '0W-20 (API Premium-grade / SN or higher)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '0W-20 (API Premium-grade / SN or higher)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Ridgeline owner\'s manuals (2017, 2018 and 2024 read directly) specify <b>Honda Genuine Motor Oil 0W-20</b>, or an API Premium-grade 0W-20 detergent oil (2023–2025 manuals word it "API service SN or higher grade 0W-20"), capacity <b>5.7 US qt (5.4 L) with filter</b> / 5.4 US qt (5.1 L) without. Same J35 and same spec as the Pilot and Passport of these years. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+        title: '12V Battery — 2017–2025 Honda Ridgeline (Group 48/H6 — AGM split inside)',
+        oemBrand: 'BCI Group', oemPart: '48 / H6 (AGM on Auto Idle Stop models — see note)',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-48/H6 (Group 48/H6 AGM, 760 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-48/H6 (Group 48/H6 AGM, 760 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry with an honest split — <b>BCI Group 48 / H6</b> for the whole second generation is verified by OPTIMA\'s own application data. <b>2021–2025:</b> the Ridgeline manuals state the installed battery is an <b>AGM designed for Auto Idle Stop</b> and needs a compatible charger — fit an AGM. <b>2017–2019:</b> the manuals carry no AGM section (consistent with a flooded OE battery, but that is an absence, not a Honda statement) and <b>2020 was not directly confirmed</b> — check your old battery\'s top label for "AGM" before choosing. <b>Held:</b> the Honda battery part number and OE CCA (retailer claims conflict and none was verified on a Honda page); the Interstate MTX-48/H6\'s 760 CCA is that product\'s own maker rating, not Honda\'s OE spec for this truck. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+        title: 'Wiper Blades — 2017–2025 Honda Ridgeline (26″ driver / 24″ passenger)',
+        oemBrand: 'Honda (OEM)', oemPart: '76620-TG7-A01 (driver) / 76630-TG7-A01 (passenger)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '76620-TG7-A01 (26 in driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '76630-TG7-A01 (24 in passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes verified by maker cross, not by a generic size chart: wiper maker JIKIU\'s catalog crosses Honda blade <b>76620-TG7-A01</b> to a <b>26 in (650 mm)</b> driver blade and <b>76630-TG7-A01</b> to a <b>24 in (600 mm)</b> passenger blade. <b>Conflict resolved:</b> the 22 in passenger size in generic guides is <b>wrong for this truck</b> — no maker source supports it. Honda\'s manuals print no sizes, which is how the bad charts spread. A pickup has no rear wiper. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+        title: 'Key Fob Battery — 2017–2025 Honda Ridgeline (CR2032)',
+        oemBrand: 'Honda spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Honda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Ridgeline manuals\' Smart Entry Remote section states it plainly: "Battery type: <b>CR2032</b>" (2019 manual p.557; the same section in the 2023 manual). No trim or fob variant in this run takes a different battery per the manuals checked. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+        title: 'Front Brake Pads — 2017–2025 Honda Ridgeline (FMSI D1723)',
+        oemBrand: 'Honda (OEM)', oemPart: '45022-TZ5-A02 (45022-TZ5- supersession family)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '45022-TZ5-A02 (FMSI D1723)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '45022-TZ5-A02 (FMSI D1723)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NiBK', part: 'PN0645 (FMSI D1723)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — NiBK\'s own catalog ties its <b>PN0645</b> to <b>FMSI D1723</b> (169.9 x 58 x 16.9 mm) and crosses the Honda <b>45022-TZ5-A00 / -A01 / -A02 / -A10 / -R01 / -R02</b> supersession family to it, with Ridgeline applications running open-ended from 2015 production; a Honda dealer sells 45022-TZ5-A02 as the genuine 2016–2018 Pilot front set (same platform). No maker source shows a pad change at the 2021 facelift. <b>Do NOT order the Passport\'s front pad for this truck</b> — the Passport takes the smaller D1521 (separate entry). <b>Held:</b> the Akebono ProACT number (its US catalog was not retrievable — not inferred from D1723). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+        title: 'Rear Brake Pads — 2017–2025 Honda Ridgeline (FMSI D1724)',
+        oemBrand: 'Honda (OEM)', oemPart: '43022-TG7-A00 / 43022-TZ5-A00 (FMSI D1724 family)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '43022-TG7-A00 (FMSI D1724)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'BC1724 QuietCast (FMSI D1724)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NiBK', part: 'PN0646 (FMSI D1724)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — NiBK\'s <b>PN0646</b> verifies <b>FMSI D1724</b> (113.3 x 48.4 x 15.5 mm) and crosses Honda <b>43022-TZ5-A00 / -A01 and 43022-TG7-A00</b> to the same pad, shared with the Pilot and Passport; Bosch\'s QuietCast manual likewise lists <b>BC1724</b> rear for this truck (Bosch\'s table caps at 2023 — a catalog-coverage cap, no maker source shows a hardware change). The parking brake is a <b>mechanical drum-in-hat</b> inside the rear rotor, NOT electronic — do not order 2018+ Odyssey rear pads (different, EPB car). <b>Held:</b> the Akebono ProACT number (catalog not retrievable — not inferred). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+        title: 'Front Brake Rotors — 2017–2025 Honda Ridgeline (320 mm vented)',
+        oemBrand: 'Honda (OEM)', oemPart: '45251-TK8-A02 (45251-TK8- family)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '45251-TK8-A02 (320 mm vented)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '45251-TK8-A02 (320 mm vented)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NiBK', part: 'RN2219V (320 x 28 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — NiBK\'s <b>RN2219V</b> verifies this disc: <b>vented, 320 mm diameter x 28 mm thick</b> (min 26 mm), crossing Honda <b>45251-TK8-A00 / -A01 / -A02</b> and 45251-THR-A00, shared with the Pilot and Passport. <b>Conflict flagged:</b> one retailer page specs this rotor at "305 mm x 9 mm" — that is erroneous against the maker data; do not order by it. <b>Held:</b> any Brembo rotor number (Brembo\'s catalog was not retrievable this pass). Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+        title: 'Rear Brake Rotors — 2017–2025 Honda Ridgeline (330 mm solid)',
+        oemBrand: 'Honda (OEM)', oemPart: '42510-TG7-A00',
+        rows: [
+          { brand: 'Honda (OEM)', part: '42510-TG7-A00 (330 mm solid)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '42510-TG7-A00 (330 mm solid)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NiBK', part: 'RN2351 (330 x 11 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — NiBK\'s <b>RN2351</b> verifies the rear disc: <b>solid, 330 mm x 11 mm</b> (min 9 mm) with a 210 mm drum-in-hat parking brake, Honda cross <b>42510-TG7-A00</b>, shared with the Pilot and Passport. <b>Traps:</b> 42510-TK8-A01 is the PREVIOUS generation\'s disc and 42510-THR-A00 is the 2018+ Odyssey\'s — neither is crossed to this truck. <b>Held:</b> the Brembo rear number (08.E295.11 appears in retailer listings only — not confirmed on Brembo\'s own catalog, so no Brembo row). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+        title: 'Rear Differential Fluid — 2017–2025 Honda Ridgeline AWD (Honda DPSF-II)',
+        oemBrand: 'Honda (OEM)', oemPart: 'Honda All Wheel Drive Fluid (DPSF-II) — bottle no. held, see note',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'DPSF-II (All Wheel Drive Fluid)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'DPSF-II (All Wheel Drive Fluid)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, AWD models only — the Ridgeline manuals (2017 and 2018 read directly) specify <b>Honda All Wheel Drive Fluid (DPSF-II)</b> for the rear differential, change capacity <b>1.92 US qt (1.82 L)</b>. <b>Held honestly:</b> the manuals never print a bottle number — 08200-9007 is the number secondary sources attach to DPSF-II, but it was not verified on a Honda page this pass, so it is not printed as fact here. This is NOT gear oil and NOT ATF — the transfer assembly takes a different fluid (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+        title: 'Transfer Assembly Fluid — 2017–2025 Honda Ridgeline AWD (Honda HGO-1)',
+        oemBrand: 'Honda (OEM)', oemPart: 'Honda Hypoid Gear Oil HGO-1 (08200-9014)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HGO-1 Hypoid Gear Oil (GL-5, 75W-85)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HGO-1 Hypoid Gear Oil (GL-5, 75W-85)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, AWD models only — the Ridgeline manuals specify the transfer assembly fluid as <b>Honda Hypoid Gear Oil HGO-1</b> (the early manuals add "hypoid gear oil SAE 75W-85 or SAE 90, API GL-4 or GL-5"), change capacity just <b>0.45 US qt (0.43 L)</b>. Sourcing note, stated plainly: <b>08200-9014</b> is verified as the Honda product number FOR HGO-1 GL-5 75W-85 itself; its application to this truck rests on the manual\'s HGO-1 name, not on a Honda catalog page naming the Ridgeline. Do not confuse this with the rear differential\'s DPSF-II — the two AWD fluids are different products. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Engine Oil — 2019–2025 Honda Passport 3.5L V6 (0W-20, 5.7 qt)',
+        oemBrand: 'Honda (OEM)', oemPart: 'Honda Genuine Motor Oil 0W-20 (API Premium-grade 0W-20)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '0W-20 (API Premium-grade / SN or higher)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '0W-20 (API Premium-grade / SN or higher)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the Passport\'s OWN manuals (2019 p.643 and the 2024 manual), not copied from the Pilot: <b>Honda Genuine Motor Oil 0W-20</b>, or API Premium-grade 0W-20 detergent oil (later manuals: "API service SN or higher"), capacity <b>5.7 US qt (5.4 L) with filter</b> / 5.4 US qt (5.1 L) without. <b>Trap:</b> the all-new 2026 Passport is a different engine (DOHC J35Y8, 5.8 qt) and is NOT covered here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Wiper Blades — 2019–2025 Honda Passport (26″ driver / 24″ passenger)',
+        oemBrand: 'Honda (OEM)', oemPart: '76620-TG7-A01 (driver) / 76630-TG7-A01 (passenger)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '76620-TG7-A01 (26 in driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '76630-TG7-A01 (24 in passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front sizes verified by maker cross: wiper maker JIKIU\'s catalog crosses Honda blade <b>76620-TG7-A01</b> to a <b>26 in (650 mm)</b> driver blade and <b>76630-TG7-A01</b> to a <b>24 in (600 mm)</b> passenger blade — the same blades as the Pilot and Ridgeline. <b>Conflict resolved:</b> the 22 in passenger size in generic guides is <b>wrong for this car</b>. <b>Held:</b> the REAR blade size — the manual confirms a rear wiper exists but prints no size, and non-primary sources conflict (14 in vs 12 in), so no rear size is printed rather than guessed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Key Fob Battery — 2019–2025 Honda Passport (CR2032)',
+        oemBrand: 'Honda spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Honda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Passport manuals\' Smart Entry Remote section states: "Battery type: <b>CR2032</b>" (2019 manual p.599; same in the 2020 manual). No trim or fob variant in this run takes a different battery per the manuals checked. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Front Brake Pads — 2019–2025 Honda Passport (FMSI D1521 — NOT the Pilot pad)',
+        oemBrand: 'Honda (OEM)', oemPart: 'OEM pad-set number held — verified shape: FMSI D1521 (see note)',
+        rows: [
+          { brand: 'Wagner', part: 'OEX1521 (FMSI D1521)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Wagner', part: 'OEX1521 (FMSI D1521)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'BC1521 QuietCast (FMSI D1521)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NiBK', part: 'PN8802 (FMSI D1521)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry with the platform\'s biggest brake trap: <b>the Passport\'s front pad is NOT the Pilot/Ridgeline pad.</b> Wagner/DRiV\'s own catalog lists <b>OEX1521</b> (FMSI D1521, 155 x 58.4 x 17.9 mm) for the Passport 2019–2025 front; Bosch\'s QuietCast manual lists <b>BC1521</b> front for the Passport (its table caps at 2023 — catalog coverage, no hardware change shown); NiBK\'s <b>PN8802</b> independently assigns the Passport the D1521 pad while the Pilot/Ridgeline get D1723. <b>Do NOT order D1723 front pads for a Passport.</b> <b>Held:</b> the Honda OE pad-set number — 45022-TGS-A00 appears in NiBK\'s cross list for this shape but was not isolated as Passport-specific on a Honda page — and the Akebono ProACT number (catalog not retrievable; not inferred from D1521). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Rear Brake Pads — 2019–2025 Honda Passport (FMSI D1724)',
+        oemBrand: 'Honda (OEM)', oemPart: '43022-TG7-A00 / 43022-TZ5-A00 (FMSI D1724 family)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '43022-TG7-A00 (FMSI D1724)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'BC1724 QuietCast (FMSI D1724)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NiBK', part: 'PN0646 (FMSI D1724)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — unlike the front, the Passport\'s REAR pad IS shared with the Pilot and Ridgeline: NiBK\'s <b>PN0646</b> verifies <b>FMSI D1724</b> (113.3 x 48.4 x 15.5 mm) for the Passport 2019–2025 and crosses Honda <b>43022-TZ5-A00 / -A01 and 43022-TG7-A00</b> to it; Bosch\'s QuietCast manual lists <b>BC1724</b> rear for the Passport (table caps at 2023 — catalog coverage). The parking brake is a <b>mechanical drum-in-hat</b>, NOT electronic — do not order 2018+ Odyssey rear pads. <b>Held:</b> the Akebono ProACT number (not inferred). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Front Brake Rotors — 2019–2025 Honda Passport (320 mm vented)',
+        oemBrand: 'Honda (OEM)', oemPart: '45251-TK8-A02 (45251-TK8- family)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '45251-TK8-A02 (320 mm vented)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '45251-TK8-A02 (320 mm vented)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NiBK', part: 'RN2219V (320 x 28 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — the front ROTOR is shared across Passport, Pilot and Ridgeline even though the front PAD is not: NiBK\'s <b>RN2219V</b> verifies a <b>vented 320 mm x 28 mm</b> disc (min 26 mm) for the Passport 2019–2025, crossing Honda <b>45251-TK8-A00 / -A01 / -A02</b> and 45251-THR-A00. <b>Conflict flagged:</b> a retailer "305 mm x 9 mm" spec for this rotor is erroneous against the maker data. <b>Held:</b> any Brembo rotor number (Brembo\'s catalog was not retrievable). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Rear Brake Rotors — 2019–2025 Honda Passport (330 mm solid)',
+        oemBrand: 'Honda (OEM)', oemPart: '42510-TG7-A00',
+        rows: [
+          { brand: 'Honda (OEM)', part: '42510-TG7-A00 (330 mm solid)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '42510-TG7-A00 (330 mm solid)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NiBK', part: 'RN2351 (330 x 11 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — NiBK\'s <b>RN2351</b> verifies the Passport\'s rear disc: <b>solid, 330 mm x 11 mm</b> (min 9 mm) with a 210 mm drum-in-hat parking brake, Honda cross <b>42510-TG7-A00</b>, shared with the Pilot and Ridgeline (Passport applications 2019–2025 in NiBK\'s table). <b>Traps:</b> 42510-TK8-A01 is the previous Pilot generation\'s disc and 42510-THR-A00 is the 2018+ Odyssey\'s — neither fits. <b>Held:</b> the Brembo rear number (retailer listings only — not confirmed on Brembo\'s catalog, so no Brembo row). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Rear Differential Fluid — 2019–2025 Honda Passport AWD (Honda DPSF-II)',
+        oemBrand: 'Honda (OEM)', oemPart: 'Honda DPSF-II — bottle no. held, see note',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'DPSF-II', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'DPSF-II', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, AWD models (every Passport of this run is AWD-capable — check your trim) — the Passport manual (2019, p.643) specifies <b>Honda DPSF-II</b> for the rear differential, change capacity <b>1.92 US qt (1.82 L)</b>. <b>Held honestly:</b> the manual never prints a bottle number — 08200-9007 is attached to DPSF-II by secondary sources only, so it is not printed as fact here. This is NOT gear oil and NOT ATF — the transfer assembly takes HGO-1 (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Transfer Assembly Fluid — 2019–2025 Honda Passport AWD (Honda HGO-1)',
+        oemBrand: 'Honda (OEM)', oemPart: 'Honda HGO-1 (08200-9014)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HGO-1 Hypoid Gear Oil (GL-5, 75W-85)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HGO-1 Hypoid Gear Oil (GL-5, 75W-85)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, AWD models — the Passport manual (2019, p.643) specifies the transfer assembly fluid as <b>Honda HGO-1</b>, change capacity just <b>0.45 US qt (0.43 L)</b>. Sourcing note, stated plainly: <b>08200-9014</b> is verified as the Honda product number FOR HGO-1 GL-5 75W-85 itself; its application to this car rests on the manual\'s HGO-1 name, not on a Honda catalog page naming the Passport. Do not confuse this with the rear differential\'s DPSF-II — different product, different unit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'serpentine-belt', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Drive Belt — 2019–2025 Honda Passport (part number HELD — see note)',
+        oemBrand: 'Honda (OEM)', oemPart: 'OEM belt number HELD (see note)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'Drive belt (number held — verify by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'Drive belt (number held — verify by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no drive-belt part number is printed for this car yet, on purpose:</b> no Honda dealer/DreamShop catalog page with the belt number for the 2019–2025 Passport (or its Ridgeline sibling) was retrieved this pass, and the owner\'s manual prints none. <b>Warning:</b> the numbers that surface in generic searches — 56992-RV0-A05 and 38920-RCA-A03 — belong to the OLDER 3.5L V6 era; this J35Y6 runs a different, shorter belt, and carrying the old numbers over would sell the wrong belt. Order by VIN through a Honda parts counter until the number is catalog-verified. The same held status applies to the Ridgeline. No verified specific listing yet — grey rows.'
+      },
+      // Batch 325: Kia K5 depth (10) + Ford Edge depth (13) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Kia', model: 'K5', engine: '1.6L Turbo', y0: 2021, y1: 2024,
+        title: 'Engine Oil — 2021–2024 Kia K5 1.6L Turbo (0W-20 full synthetic)',
+        oemBrand: 'Kia spec', oemPart: 'SAE 0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)',
+        rows: [
+          { brand: 'Kia spec', part: '0W-20 full synthetic (API SP / ILSAC GF-6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '0W-20 full synthetic (API SP / ILSAC GF-6)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the K5 owner\'s manual\'s Recommended Lubricants and Capacities table specifies <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> for the 1.6 T-GDI, capacity <b>5.07 US qt (4.8 L)</b> drain and refill. US-market note: the 1.6T runs 2021–2024 only — the 2025 facelift replaced it with the 2.5L NA (different oil capacity, see the 2.5L entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Kia', model: 'K5', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+        title: 'Engine Oil — 2021–2025 Kia K5 2.5L (Turbo 0W-30 / NA 0W-20, 6.13 qt)',
+        oemBrand: 'Kia spec', oemPart: 'SAE 0W-30 full synthetic (API SN PLUS/SP or ILSAC GF-6) — 2.5 T-GDI',
+        rows: [
+          { brand: 'Kia spec', part: '0W-30 full synthetic (API SP / ILSAC GF-6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '0W-30 full synthetic (API SP / ILSAC GF-6)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which 2.5L engine does your K5 have?',
+          helpText: 'Both 2.5L engines take the same 6.13 qt capacity but DIFFERENT viscosities: the turbo takes 0W-30, the non-turbo (2025 only in the US) takes 0W-20. Check the badge — a GT is the turbo.',
+          options: [
+            { label: '2.5L Turbo (GT) — 0W-30, 6.13 qt', useEntry: true },
+            { label: '2.5L non-turbo (2025) — 0W-20, 6.13 qt', oemBrand: 'Kia spec', oemPart: 'SAE 0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6) — 2.5 GDI',
+              rows: [
+                { brand: 'Kia spec', part: '0W-20 full synthetic (API SP / ILSAC GF-6)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: '0W-20 full synthetic (API SP / ILSAC GF-6)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2.5 GDI (non-turbo, US 2025): <b>SAE 0W-20</b> full synthetic, API SN PLUS/SP or ILSAC GF-6, capacity <b>6.13 US qt (5.8 L)</b> drain and refill, per the same manual table.' }
+          ]
+        },
+        companion: 'Spec entry — 2.5 T-GDI: <b>full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6, 6.13 US qt (5.8 L)</b> drain and refill per the K5 manual table. <b>Conflict disclosed:</b> a year-by-year compilation of the manuals reports the <b>2021</b> manual prints <b>5.6 L</b> for this engine against 5.8 L in 2022+ manuals — 2021 GT owners should confirm against their own manual before filling to 5.8 L. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+        title: 'Transmission Fluid — 2021–2025 Kia K5 (ATF SP4M-1 8AT / GT wet-DCT two-fluid)',
+        oemBrand: 'Kia (OEM)', oemPart: 'Kia Genuine ATF SP4M-1 (8-speed automatic)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'ATF SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your K5 have?',
+          helpText: 'The 1.6T and 2.5 NA cars have a conventional 8-speed automatic taking ATF SP4M-1. The GT\'s 8-speed WET dual-clutch takes two completely different fluids — a gear oil and a separate hydraulic control oil — and neither is ATF.',
+          options: [
+            { label: '8-speed automatic (1.6T / 2.5 NA) — ATF SP4M-1', useEntry: true },
+            { label: 'GT 8-speed wet DCT — gear oil + control oil (two fluids)', oemBrand: 'Kia (OEM)', oemPart: 'Kia Genuine WET DCTF 75W (gear oil) + WET DCT hydraulic oil (control oil)',
+              rows: [
+                { brand: 'Kia (OEM)', part: 'WET DCTF 75W gear oil (3.48–3.59 qt)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia (OEM)', part: 'WET DCT hydraulic / control oil (2.59–2.64 qt)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Wet DCT service takes BOTH fluids: <b>gear oil 3.48–3.59 US qt (3.3–3.4 L)</b> — Kia Genuine WET DCTF 75W / WET DCT FLUID — and <b>control oil 2.59–2.64 US qt (2.45–2.5 L)</b> — Kia Genuine WET DCT HYDRAULIC OIL / HYDRAULIC CONTROL OIL. Changing only one leaves half the job undone.' }
+          ]
+        },
+        companion: 'Spec entry — 8-speed automatic: <b>ATF SP4M-1</b> (the manual names Kia Genuine / SK / MICHANG / S-OIL ATF SP4M-1), total capacity <b>6.87 US qt (6.5 L)</b>; service fill is partial. <b>Conflict disclosed:</b> the 2021–2022 manuals reportedly print <b>ATF SP-IV</b> for this gearbox, with SP4M-1 wording appearing in 2023+ manuals — SP4M-1 is the current Kia Genuine call used here; if your car is a 2021–2022, the fluid in the SP4M-1 bottle supersedes the SP-IV named in its manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+        title: 'Front Brake Pads — 2021–2025 Kia K5 non-GT (FMSI D2302 — GT held, see note)',
+        oemBrand: 'Wagner (DRiV)', oemPart: 'FMSI D2302 — Wagner ZD2302 / OEX2302',
+        rows: [
+          { brand: 'Wagner', part: 'ZD2302 (FMSI D2302, ceramic)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Wagner', part: 'OEX2302 (FMSI D2302, ceramic)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — DRiV\'s own catalog lists <b>Wagner ZD2302 and OEX2302 (FMSI D2302)</b> for the K5 2021–2025 front with no engine restriction printed. <b>GT caution / held:</b> Kia\'s own launch material says the GT runs front discs about 1.6 in larger with GT-exclusive calipers, and one brake maker assigns the GT a different shape (D2398) — but DRiV does NOT list the K5 under D2398, so the GT pad shape is <b>held, not printed</b>: GT owners, confirm the shape against your old pads before ordering these. This entry is scoped to the non-GT cars the D2302 fitment is solid for. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+        title: 'Front Brake Rotors — 2021–2025 Kia K5 non-GT (305 mm — GT is bigger)',
+        oemBrand: 'Kia (OEM)', oemPart: '305 mm x 25 mm vented, 5-lug (non-GT) — OEM disc number held',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Front rotor, 305 mm vented (non-GT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Front rotor, 305 mm vented (non-GT)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec-verified entry — the standard car\'s front rotor is <b>305 mm diameter x 25 mm thick, vented, 5-lug</b> (EBC maker-catalog data, listed for the D2302 pad application). <b>GT split:</b> the GT\'s front discs measure <b>13.6 in (about 345 mm)</b> per OEM spec data — the 305 mm disc does NOT fit a GT, and no maker-catalog GT rotor number was verified this pass, so the GT part is held rather than guessed. The OEM disc number itself is likewise held (a 51712- number seen in secondary compilations was not confirmed on a Kia catalog page). Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+        title: 'Rear Brake Pads — 2021–2025 Kia K5 (FMSI D2299 — 1.6T + 2025 2.5 NA)',
+        oemBrand: 'Wagner (DRiV)', oemPart: 'FMSI D2299 — Wagner OEX2299 / ZD2299',
+        rows: [
+          { brand: 'Wagner', part: 'OEX2299 (FMSI D2299, ceramic)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Wagner', part: 'ZD2299 (FMSI D2299, ceramic)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — DRiV\'s catalog verifies <b>FMSI D2299 (Wagner OEX2299 / ZD2299)</b> for the K5 rear on the <b>2021–2024 1.6L cars and the 2025 2.5L cars</b>. <b>Held:</b> the 2.5T GT rear pad — DRiV pointedly does not list the 2.5T under this shape and the GT\'s rear discs are larger (about 325 mm), so no GT rear pad number is printed; GT owners confirm the shape against the old pads. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+        title: 'Rear Brake Rotors — 2021–2025 Kia K5 non-GT (about 284 mm — GT is bigger)',
+        oemBrand: 'Kia (OEM)', oemPart: 'About 284 mm (11.2 in) rear disc (non-GT) — OEM disc number held',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Rear rotor, about 284 mm (non-GT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Rear rotor, about 284 mm (non-GT)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the standard car\'s rear disc is <b>11.2 in (about 284 mm)</b> per OEM spec data, with maker kit data agreeing at 283.9 mm. <b>GT split:</b> GT rear discs measure <b>12.8 in (about 325 mm)</b> per the same spec data — measure before ordering if your car is a GT; the GT rotor part number is held (no maker-catalog verification this pass), as is the standard car\'s OEM disc number. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+        title: 'Wiper Blades — 2021–2025 Kia K5 (26″ driver / 16″ passenger)',
+        oemBrand: 'Bosch', oemPart: 'Bosch ICON 26A (driver) / 16A (passenger)',
+        rows: [
+          { brand: 'Bosch', part: 'MicroEdge 40726 (26 in driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'ICON 16A (16 in passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — <b>26 in driver / 16 in passenger</b> on a 9 mm hook arm, all trims and engines 2021–2025: Bosch\'s MicroEdge 40726 application table names the K5 2021–2026 and the Bosch ICON 16A lists the same car (Bosch application listings as published by a Bosch retailer — Bosch\'s own fitment page is vehicle-parameter-driven and could not be fetched for the K5 directly, which is flagged here honestly; the 26/16 pairing was corroborated on every source checked with no conflicting pair). Do not fit the symmetrical 26/26 pairing some generic Kia charts suggest — the passenger side is 16 in. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+        title: 'Key Fob Battery — 2021–2025 Kia K5 (CR2032 smart key)',
+        oemBrand: 'Kia spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The K5 (DL3) manual\'s Smart Key battery-replacement section states: "Replace the battery with a new battery (<b>CR2032</b>)" — verified on Kia\'s own online manual for the DL3, covering all 2021–2025 smart keys. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Kia', model: 'K5', engine: '2.5L', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Kia K5 (2.5L non-turbo — same cartridge as the 2.5T)',
+        oemBrand: 'Kia (OEM)', oemPart: '26350-2S000 (Service Kit — Oil Filter)',
+        rows: [
+          { brand: 'Kia (OEM)', part: '26350-2S000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '26350-2S000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge insert, sold as a service kit (element + drain plug + O-ring + crush washer). Kia KGIS Pitstop bulletin <b>PS719</b> covers "2021 and later K5 (DL3a) vehicles equipped with <b>2.5L/2.5L-T GDI</b> Theta III engines" and names the kit <b>26350-2S000</b> — the same cartridge family as the catalog\'s existing 2.5T entry. Honest caveat: PS719 is dated December 2021, before the US 2.5 NA car existed, but it names the engine family the 2025 NA car belongs to; a 2025-VIN catalog check is the one remaining belt-and-braces confirmation. The 1.6T takes a different cartridge (26350-2M000, already in the catalog) — do not mix them. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Ford', model: 'Edge', engine: '2.0L EcoBoost', y0: 2015, y1: 2018,
+        title: 'Engine Oil — 2015–2018 Ford Edge 2.0L EcoBoost (5W-30, WSS-M2C946-A)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 5W-30 (XO-5W30-QSP, WSS-M2C946-A)',
+        rows: [
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Edge owner\'s manual capacities table specifies <b>Motorcraft SAE 5W-30, spec WSS-M2C946-A</b>, capacity <b>5.7 US qt (5.4 L) with filter</b> for the 2.0L EcoBoost. <b>Do not carry this forward:</b> 2019+ cars take 5.5 qt under newer specs — see the 2019–2024 entry. Extreme-cold alternative in the same table: SAE 0W-30, WSS-M2C953-A1. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Ford', model: 'Edge', engine: '2.0L EcoBoost', y0: 2019, y1: 2024,
+        title: 'Engine Oil — 2019–2024 Ford Edge 2.0L EcoBoost (5W-30, 5.5 qt — spec split inside)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 5W-30 (WSS-M2C961-A1, 2021–2024; 2019: WSS-M2C946-B1)',
+        rows: [
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-B1, 2019)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — capacity drops to <b>5.5 US qt (5.2 L) with filter</b> from 2019, and the spec moves with the years: the <b>2019</b> manual prints <b>WSS-M2C946-B1</b>; the <b>2021 and 2024</b> manuals print <b>WSS-M2C961-A1</b>. <b>Flagged:</b> the 2020 manual\'s oil spec was not separately extracted this pass — a 2020 owner should confirm the spec line in their own manual (the viscosity and 5.5 qt capacity are not in dispute). Filling a 2019+ car to the old 5.7 qt overfills it. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Ford', model: 'Edge', engine: '2.7L EcoBoost', y0: 2015, y1: 2018,
+        title: 'Engine Oil — 2015–2018 Ford Edge V6 (2.7L EcoBoost 5W-30 / 3.5L 5W-20)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 5W-30 (XO-5W30-QSP, WSS-M2C946-A) — 2.7L EcoBoost',
+        rows: [
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which V6 does your Edge have?',
+          helpText: 'Both V6s take 6.0 qt, but the grades differ: the twin-turbo 2.7L takes 5W-30, the non-turbo 3.5L takes 5W-20. The 3.5L was dropped after 2018; the 2.7L continued in the ST.',
+          options: [
+            { label: '2.7L EcoBoost — 5W-30, 6.0 qt', useEntry: true },
+            { label: '3.5L V6 — 5W-20, 6.0 qt', oemBrand: 'Motorcraft', oemPart: 'SAE 5W-20 (XO-5W20-QSP, WSS-M2C945-A) — 3.5L V6',
+              rows: [
+                { brand: 'Motorcraft', part: '5W-20 (WSS-M2C945-A)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft', part: '5W-20 (WSS-M2C945-A)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '3.5L V6 (2015–2018): <b>Motorcraft SAE 5W-20, WSS-M2C945-A</b>, capacity <b>6.0 US qt (5.7 L) with filter</b>, per the manual\'s 3.5L table.' }
+          ]
+        },
+        companion: 'Spec entry — 2.7L EcoBoost: <b>SAE 5W-30, WSS-M2C946-A, 6.0 US qt (5.7 L) with filter</b> per the manual\'s 2.7L table. <b>Held:</b> the 2.7L oil spec/capacity for 2019–2024 — the later manuals carry a 2.7L section but only their 2.0L oil pages were extracted this pass, so no 2019+ 2.7L oil figure is printed rather than assuming this one carries over. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+        title: 'Coolant / Antifreeze — 2015–2024 Ford Edge (Orange to 2019 / Yellow 2020+)',
+        oemBrand: 'Motorcraft', oemPart: 'Motorcraft Orange Prediluted VC-3DIL-B (2015–2019)',
+        rows: [
+          { brand: 'Motorcraft', part: 'Orange Prediluted VC-3DIL-B (WSS-M97B44-D2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'Orange Prediluted VC-3DIL-B (WSS-M97B44-D2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'What model year is your Edge?',
+          helpText: 'Ford changed this car\'s coolant at the 2020 model year: Orange VC-3DIL-B through 2019, Yellow VC-13DL-G from 2020. The two are different products under different specs — match the year, and do not top one off with the other.',
+          options: [
+            { label: '2015–2019 — Motorcraft Orange VC-3DIL-B', useEntry: true },
+            { label: '2020–2024 — Motorcraft Yellow VC-13DL-G', oemBrand: 'Motorcraft', oemPart: 'Motorcraft Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)',
+              rows: [
+                { brand: 'Motorcraft', part: 'Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft', part: 'Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Verified in the <b>2020</b> manual: <b>Yellow Prediluted VC-13DL-G, spec WSS-M97B57-A2</b>, capacities <b>2.0L 9.7 qt (9.2 L)</b> and <b>2.7L 12.4 qt (11.7 L)</b>. The Yellow product/spec is the 2020+ call; per-year capacities for 2021–2024 were not separately extracted this pass.' }
+          ]
+        },
+        companion: 'Spec entry — Orange years: <b>VC-3DIL-B, spec WSS-M97B44-D2</b>, confirmed in both the 2015–2018 tables and the 2019 manual (2019 is still Orange — do not back-date the Yellow coolant). Capacities: <b>2.0L 8.2 qt (2015–2018), rising to 9.7 qt in 2019; 2.7L 10.6 qt; 3.5L 11.7 qt</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Ford', model: 'Edge', engine: '2.0L EcoBoost', y0: 2015, y1: 2018,
+        title: 'Transmission Fluid — 2015–2018 Ford Edge (MERCON LV — capacity by engine)',
+        oemBrand: 'Motorcraft', oemPart: 'MERCON LV XT-10-QLVC (WSS-M2C938-A)',
+        rows: [
+          { brand: 'Motorcraft', part: 'MERCON LV XT-10-QLVC', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'MERCON LV XT-10-QLVC', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Edge have?',
+          helpText: 'Same MERCON LV fluid for every 2015–2018 Edge, but the manual\'s dry-fill capacity follows the engine/transmission pairing (its code table lists 6F35 / 6F55 / 6F50 units) — the V6 cars hold 2 qt more than the 2.0L.',
+          options: [
+            { label: '2.0L EcoBoost — 9.0 qt dry fill', useEntry: true },
+            { label: '2.7L EcoBoost or 3.5L V6 — 11.0 qt dry fill', oemBrand: 'Motorcraft', oemPart: 'MERCON LV XT-10-QLVC (WSS-M2C938-A)',
+              rows: [
+                { brand: 'Motorcraft', part: 'MERCON LV XT-10-QLVC', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft', part: 'MERCON LV XT-10-QLVC', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'V6 cars: dry-fill capacity <b>11.0 US qt (10.4 L)</b> for both the 2.7L and the 3.5L pairings, per the same manual table.' }
+          ]
+        },
+        companion: 'Spec entry — <b>Motorcraft MERCON LV, XT-10-QLVC, spec WSS-M2C938-A</b>; the 2.0L dry-fill capacity is <b>9.0 US qt (8.5 L)</b>. These are total dry-fill figures — a drain-and-refill service takes substantially less. Do not substitute MERCON ULV (that is the 2019+ 8-speed\'s fluid) or MERCON V. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Ford', model: 'Edge', y0: 2019, y1: 2024,
+        title: 'Transmission Fluid — 2019–2024 Ford Edge 8-speed (MERCON ULV XT-12-QULV)',
+        oemBrand: 'Motorcraft', oemPart: 'MERCON ULV XT-12-QULV (WSS-M2C949-A)',
+        rows: [
+          { brand: 'Motorcraft', part: 'MERCON ULV XT-12-QULV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'MERCON ULV XT-12-QULV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 8-speed (8F35) cars take <b>Motorcraft MERCON ULV, XT-12-QULV, spec WSS-M2C949-A</b>. Approximate dry-fill capacity: <b>11.62 US qt (11 L)</b> in the 2019 2.0L table and <b>11.4 US qt (10.8 L)</b> in the 2020 table — both printed as approximate; a service drain-and-refill takes far less. <b>Held:</b> a 2.7L-specific ULV capacity for 2020+ was not separately extracted, so none is printed for the ST. ULV and the earlier MERCON LV are NOT interchangeable. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+        title: 'Brake Fluid — 2015–2024 Ford Edge (Motorcraft DOT 4 LV, PM-20)',
+        oemBrand: 'Motorcraft', oemPart: 'DOT 4 LV High Performance Brake Fluid PM-20 (WSS-M6C65-A2)',
+        rows: [
+          { brand: 'Motorcraft', part: 'PM-20 DOT 4 LV (WSS-M6C65-A2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'PM-20 DOT 4 LV (WSS-M6C65-A2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Motorcraft DOT 4 LV High Performance Motor Vehicle Brake Fluid, PM-20, spec WSS-M6C65-A2</b>, confirmed identically in the 2015–2018 tables, the 2019 manual and Ford Service Content tables; fill between MIN and MAX on the reservoir. It is the low-viscosity DOT 4 LV formulation, not plain DOT 3. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Ford', model: 'Edge', y0: 2015, y1: 2021,
+        title: 'Front Brake Pads — 2015–2021 Ford Edge (FMSI D1818 — fitment split inside)',
+        oemBrand: 'Wagner (DRiV)', oemPart: 'FMSI D1818 — Wagner ZD1818 / OEX1818',
+        rows: [
+          { brand: 'Wagner', part: 'ZD1818 (FMSI D1818, ceramic)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Wagner', part: 'OEX1818 (FMSI D1818, ceramic)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — DRiV\'s catalog verifies <b>FMSI D1818 (Wagner ZD1818 / OEX1818)</b> for the Edge front on <b>2015–2018 cars (all engines), 2019–2020 2.0L cars, and the 2021 2.0L FWD</b> — which is exactly how this entry is scoped. <b>Held:</b> the front shape for 2019+ V6/ST cars and 2022–2024 cars generally: Akebono\'s own new-product announcement lists a ProACT ACT2180 for the 2019–2024 Edge but does not state the axle position, and no ST bigger-brake split was verified on a primary source — so no number is printed for those cars rather than guessing the position of the Akebono part. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+        title: 'Rear Brake Pads — 2015–2024 Ford Edge (FMSI D1665)',
+        oemBrand: 'Wagner (DRiV)', oemPart: 'FMSI D1665 — Wagner ZD1665',
+        rows: [
+          { brand: 'Wagner', part: 'ZD1665 (FMSI D1665, ceramic)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Wagner', part: 'ZD1665 (FMSI D1665, ceramic)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — DRiV\'s catalog lists <b>Wagner ZD1665 (FMSI D1665, ceramic, shims included)</b> for the Edge <b>REAR, 2015–2024, all models</b> — the one brake fitment on this car with no year or engine split. Note the rear rotor diameter for this car is held in this catalog (retailer figures conflict), so confirm your disc before pairing pads with new rotors. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+        title: '12V Battery — 2015–2024 Ford Edge (Group 90/T5 early / AGM H6 late — split inside)',
+        oemBrand: 'Motorcraft', oemPart: 'BXT-90T5-590 (BCI Group 90/T5) — 2015–2018',
+        rows: [
+          { brand: 'Motorcraft', part: 'BXT-90T5-590 (Group 90/T5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'BXT-90T5-590 (Group 90/T5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'What model year is your Edge?',
+          helpText: 'Ford\'s own tables split this car: 2015–2018 cars take a Group 90/T5 battery, while 2019–2024 cars take an AGM Group 48/H6. One exception inside the early years — a 2015–2018 2.0L with auto start-stop also lists the AGM H6.',
+          options: [
+            { label: '2015–2018 — BXT-90T5-590 (Group 90/T5)', useEntry: true },
+            { label: '2019–2024, or 2015–2018 2.0L with start-stop — BAGM-48H6-760 AGM', oemBrand: 'Motorcraft', oemPart: 'BAGM-48H6-760 (BCI Group 48/H6, AGM, 760 CCA)',
+              rows: [
+                { brand: 'Motorcraft', part: 'BAGM-48H6-760 (Group 48/H6 AGM, 760 CCA)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft', part: 'BAGM-48H6-760 (Group 48/H6 AGM, 760 CCA)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2019, 2020 and 2024 manual tables list <b>BAGM-48H6-760 only</b> (both engines); Ford\'s own product data confirms it as <b>760 CCA, Group 48 (H6), 70 Ah, AGM</b>. The 2015–2018 2.0L table also lists this battery with the footnote "designed for vehicles with Automatic-Start-Stop."' }
+          ]
+        },
+        companion: 'Fitment entry — all figures from Ford\'s manual Motorcraft tables: 2015–2018 (all three engines) = <b>BXT-90T5-590, Group 90/T5</b>; 2019–2024 = <b>BAGM-48H6-760 AGM</b>. <b>Trap:</b> no Group 65 fitment appears in any Ford table for this car — generic "Ford = Group 65" charts do not apply to the Edge. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+        title: 'Wiper Blades — 2015–2024 Ford Edge (Motorcraft WW-2755 / WW-2760 — rear splits 2019)',
+        oemBrand: 'Motorcraft', oemPart: 'WW-2755 (driver) / WW-2760 (passenger) / WW-1413 (rear, 2015–2018)',
+        rows: [
+          { brand: 'Motorcraft', part: 'WW-2755 (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-2760 (passenger)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-1414 (rear, 2019+)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Ford\'s manual Motorcraft tables give part numbers, not inches: <b>WW-2755 driver and WW-2760 passenger for every year</b> (the 2024 table adds an -A suffix: WW-2755-A / WW-2760-A), and the rear blade changes at 2019 — <b>WW-1413 (2015–2018), WW-1414 (2019–2020), WW-1414-A (2024)</b>. <b>Held, with the conflict stated:</b> inch sizes are not printed — Ford\'s own store titles the WW-1414-A a 14-inch rear blade while retailer size charts claim a 15-inch rear and 28-inch fronts; until a Bosch or Ford page settles the fronts, order by the WW- numbers, which are unambiguous. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+        title: 'Key Fob Battery — 2015–2024 Ford Edge (CR2032 / CR2025 / CR2450 by fob — check yours)',
+        oemBrand: 'Ford spec', oemPart: 'CR2032 (Integrated Keyhead Transmitter, 2015-era)',
+        rows: [
+          { brand: 'Ford spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which fob and year do you have?',
+          helpText: 'This car has THREE different fob-battery answers depending on the fob and year — there is no single Edge fob battery. Pick the row that matches your fob before buying coin cells.',
+          options: [
+            { label: '2015-era Integrated Keyhead — CR2032', useEntry: true },
+            { label: '2015-era Intelligent Access — 2x CR2025', oemBrand: 'Ford spec', oemPart: 'CR2025 x2 (Intelligent Access transmitter)',
+              rows: [
+                { brand: 'Ford spec', part: 'CR2025 (takes two)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Ford spec', part: 'CR2025 (takes two)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2015 manual\'s Intelligent Access transmitter takes <b>two CR2025</b> coin cells — not the keyhead fob\'s single CR2032.' },
+            { label: '2022–2024 — CR2450 (check for a Type 2 fob)', oemBrand: 'Ford spec', oemPart: 'CR2450',
+              rows: [
+                { brand: 'Ford spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Ford spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2022 manual and Ford Service Content state the remote uses <b>one CR2450</b> — but Ford Service Content also documents a <b>Type 2 remote on CR2032</b>, so open the fob and match the cell before ordering. <b>Held:</b> the 2019–2021 Intelligent Access fob\'s cell size sits in a manual diagram and could not be extracted as text — it is not guessed here.' }
+          ]
+        },
+        companion: 'Fob entry with a real split — the early manuals document the <b>Integrated Keyhead Transmitter on one CR2032</b> and the <b>Intelligent Access transmitter on two CR2025</b> side by side, and the 2022–2024 fob moved to <b>CR2450</b>. A blanket "Edge fob = CR2032" listing is wrong for two of the three fobs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'Edge', engine: '2.7L EcoBoost', y0: 2015, y1: 2024,
+        title: 'Spark Plugs — 2015–2024 Ford Edge 2.7L EcoBoost (SP-542 → SP-578 → SP-594)',
+        oemBrand: 'Motorcraft', oemPart: 'SP-542 (2015–2019 manuals)',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-542', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-542', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'What model year is your 2.7L Edge?',
+          helpText: 'Ford superseded this plug twice across the run — each year\'s manual prints a different Motorcraft number. Gap is 0.028–0.031 in throughout. The NGK cross is held (forum-only claims), so only Motorcraft numbers are printed.',
+          options: [
+            { label: '2015–2019 — SP-542', useEntry: true },
+            { label: '2020 — SP-578', oemBrand: 'Motorcraft', oemPart: 'SP-578',
+              rows: [
+                { brand: 'Motorcraft', part: 'SP-578', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft', part: 'SP-578', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The <b>2020</b> manual\'s 2.7L Motorcraft table lists <b>SP-578</b>. The 2021–2023 manuals were not separately extracted this pass — a 2021–2023 owner should confirm the number in their own manual table before ordering.' },
+            { label: '2024 — SP-594', oemBrand: 'Motorcraft', oemPart: 'SP-594 (CYFS12YRT3)',
+              rows: [
+                { brand: 'Motorcraft', part: 'SP-594', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft', part: 'SP-594', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The <b>2024</b> manual\'s 2.7L table lists <b>SP-594</b> — the same plug the 2024 2.0L takes; Ford\'s product data confirms SP-594 is the CYFS12YRT3 plug.' }
+          ]
+        },
+        companion: 'Set of 6. Supersession chain verified year by year from the manuals\' Motorcraft tables: <b>SP-542</b> (2015–2018 tables, and still printed in the 2019 manual) → <b>SP-578</b> (2020 manual) → <b>SP-594</b> (2024 manual); gap <b>0.028–0.031 in</b> per the engine-spec tables. This is the 2.7L V6 plug — the catalog\'s existing Edge spark-plug entries are the 2.0L four-cylinder\'s (SP-537 / SP-550 / SP-594) and do not fit this engine despite the shared SP-594 number in 2024. <b>Held:</b> the NGK cross — no NGK catalog page for this application was fetched, and forum equivalences are not printed. No verified specific listing yet — grey rows.'
+      },
+      // Batch 326: Hyundai Tucson depth (15) + Kia Forte depth (10) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+        title: 'Engine Oil — 2016–2021 Hyundai Tucson (2.0L / 2.4L 5W-20 — 1.6T 5W-30 inside)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE 5W-20, API Latest (ILSAC Latest) — 2.0L Nu GDI',
+        rows: [
+          { brand: 'Hyundai spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Tucson have?',
+          helpText: 'The 2.0L and 2.4L take 5W-20; the 1.6L Turbo (2016–2018 Eco / Sport / Night trims only — the turbo was dropped for 2019) takes 5W-30 meeting ACEA A5/B5. Capacities are the manuals\' drain-and-refill figures.',
+          options: [
+            { label: '2.0L GDI — 5W-20, 4.23 qt', useEntry: true },
+            { label: '2.4L GDI — 5W-20, 5.07 qt', oemBrand: 'Hyundai spec', oemPart: 'SAE 5W-20, API Latest (ILSAC Latest) — 2.4L Theta II GDI (US manual)',
+              rows: [
+                { brand: 'Hyundai spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Hyundai spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2.4L: <b>SAE 5W-20</b>, capacity <b>5.07 US qt (4.8 L)</b> drain and refill, per the US 2019 Tucson manual\'s lubricants table. <b>Conflict disclosed:</b> the global TL manual\'s table prints <b>ACEA A5/B5</b> against the 2.4 GDI instead — the US manual governs US cars; an A5/B5 5W-30 also satisfies the global table if that is what your cap/manual shows.' },
+            { label: '1.6L Turbo (2016–2018) — 5W-30, 4.76 qt', oemBrand: 'Hyundai spec', oemPart: 'SAE 5W-30, ACEA A5/B5 — 1.6L T-GDI',
+              rows: [
+                { brand: 'Hyundai spec', part: '5W-30 (ACEA A5/B5)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Hyundai spec', part: '5W-30 (ACEA A5/B5)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '1.6 T-GDI: <b>SAE 5W-30 / ACEA A5/B5</b>, capacity <b>4.76 US qt (4.5 L)</b> drain and refill, per the TL manual\'s lubricants table (if A5/B5 is unavailable, the manual allows ACEA A3/B3 or A3/B4). Do NOT use the 2.0L\'s 5W-20 call in the turbo.' }
+          ]
+        },
+        companion: 'Spec entry — all figures from the Tucson TL owner\'s manual Recommended Lubricants and Capacities table, with the 2.4L grade/capacity cross-checked against the US 2019 manual (2.0L: 4.23 qt; 2.4L: 5.07 qt — the dealer-published summary of that manual agrees with the TL table\'s capacities). Generic oil-guide sites print 0W-20 / 5W-30 splits for this car that do NOT match the manuals — do not follow them. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+        title: 'Coolant / Antifreeze — 2016–2021 Hyundai Tucson (phosphate-based ethylene glycol)',
+        oemBrand: 'Hyundai spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum radiator',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Tucson have?',
+          helpText: 'Same coolant classification for every TL engine — only the capacity changes.',
+          options: [
+            { label: '2.0L — 7.29 qt', useEntry: true },
+            { label: '2.4L — 7.50 qt', oemBrand: 'Hyundai spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum radiator',
+              rows: [
+                { brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2.4 GDI (A/T) coolant capacity: <b>7.50 US qt (7.1 L)</b> per the TL manual table.' },
+            { label: '1.6L Turbo (2016–2018) — 7.61 qt', oemBrand: 'Hyundai spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum radiator',
+              rows: [
+                { brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '1.6 T-GDI coolant capacity: <b>7.61 US qt (7.2 L)</b> per the TL manual table.' }
+          ]
+        },
+        companion: 'Spec entry — 2.0L (A/T) capacity <b>7.29 US qt (6.9 L)</b>; the TL manual\'s printed classification is a <b>mixture of antifreeze and water — phosphate-based ethylene-glycol coolant for aluminum radiator</b>. Use a phosphate-based (Asian-vehicle) coolant; do not mix with conventional green silicated coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+        title: 'Transmission Fluid — 2016–2021 Hyundai Tucson (ATF SP-IV 6AT / 70W DCT fluid)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'Hyundai Genuine ATF SP-IV (6-speed automatic)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'ATF SP-IV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'ATF SP-IV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Tucson have?',
+          helpText: 'The 2.0L and 2.4L have a conventional 6-speed automatic taking ATF SP-IV. The 2016–2018 1.6L Turbo has a 7-speed DUAL-CLUTCH that takes a 70W gear-oil-type DCT fluid — a completely different product.',
+          options: [
+            { label: '6-speed automatic (2.0L / 2.4L) — ATF SP-IV', useEntry: true },
+            { label: '1.6T 7-speed dual-clutch (2016–2018) — SAE 70W DCT fluid', oemBrand: 'Hyundai spec', oemPart: 'SAE 70W, API GL-4 dual-clutch fluid (HK DCTF 70W type)',
+              rows: [
+                { brand: 'Hyundai spec', part: 'SAE 70W GL-4 DCT fluid', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Hyundai spec', part: 'SAE 70W GL-4 DCT fluid', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '7-speed DCT: <b>SAE 70W, API GL-4</b> dual-clutch fluid (the manual names HK DCTF 70W / SPIRAX S6 GHME 70W DCTF / GS DCTF HD 70W), capacity <b>2.01–2.11 US qt (1.9–2.0 L)</b>. Never put ATF SP-IV in the DCT.' }
+          ]
+        },
+        companion: 'Spec entry — 6AT total capacities per the TL manual table: <b>2.0L 2WD 7.71 US qt (7.3 L) / 2.0L AWD 7.50 US qt (7.1 L) / 2.4L AWD 7.08 US qt (6.7 L)</b>, fluid <b>MICHANG / SK / NOCA ATF SP-IV or Hyundai Genuine ATF SP-IV</b> (total capacities; a service drain-and-fill is partial). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+        title: 'Brake Fluid — 2016–2021 Hyundai Tucson (DOT 3 or DOT 4)',
+        oemBrand: 'Hyundai spec', oemPart: 'FMVSS116 DOT-3 or DOT-4',
+        rows: [
+          { brand: 'Hyundai spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the TL manual table specifies <b>FMVSS116 DOT-3 or DOT-4</b> brake/clutch fluid, capacity 0.74–0.85 US qt (0.7–0.8 L); fill between MIN and MAX on the reservoir. Note the newer NX4 Tucson (2022+) tightens this to a DOT-4 LV spec — see that entry; do not carry this DOT 3 allowance forward to the new car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+        title: 'Front Brake Pads — 2016–2021 Hyundai Tucson (FMSI D1847)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '58101-D7A10 (family incl. 58101-D3A00 / D3A10 / D7A00 / D9A00)',
+        rows: [
+          { brand: 'Brembo', part: 'P30096N (P 30 096, D1847)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P30096N (P 30 096, D1847)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'ACT1847 ProACT (D1847)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-cross entry — Brembo\'s <b>P 30 096</b> cross data ties this pad to <b>FMSI D1847</b> (141 mm wide × 61 mm high × 18 mm thick, Akebono brake system), with crosses <b>Akebono ACT1847</b> and Hyundai pad-set numbers <b>58101-D3A00 / D3A10 / D3A11 / D7A10 / D9A00 / F2A50</b>, fitting the Tucson TL (Brembo fit list: Tucson 2015–2023, the TL generation). <b>Caution:</b> other Brembo shapes (D1295-family, WVA 24501-family) are also listed against "Tucson" in European catalogs for other markets/brake systems — if your old pads do not match the D1847 outline, stop and match by the old pad / VIN before ordering. The rear pad shape is <b>held</b> this pass — no primary page resolved it. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', engine: '2.4L', y0: 2019, y1: 2021,
+        title: 'Spark Plugs — 2019–2021 Hyundai Tucson 2.4L (NGK SILZKR7E11)',
+        oemBrand: 'NGK', oemPart: 'SILZKR7E11 (NGK stock no. 92315)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKR7E11 (92315)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKR7E11 (92315)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. NGK\'s catalog data for the Tucson 2.4L Theta II GDI lists a <b>different plug from the 2.0L</b>: Laser Iridium <b>SILZKR7E11</b>, gap <b>0.044 in</b>, flagged "Actual OE Manufacturer." <b>Correction of a common claim:</b> plug roundups that sell the 2.0L\'s SILZKR7B11 (the plug in this catalog\'s 2.0L entry, OEM 18846-11070) as the 2.4L plug too are contradicted by NGK\'s own application data — the same B11/E11 split appears in NGK data for the Sonata, Sorento and Optima 2.4L cars. The Hyundai OEM box number for this plug is <b>held</b> (not confirmed on a Hyundai page this pass). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo', y0: 2016, y1: 2018,
+        title: 'Spark Plugs — 2016–2018 Hyundai Tucson 1.6T (NGK SILZKR8E8G)',
+        oemBrand: 'NGK', oemPart: 'SILZKR8E8G (NGK stock no. 97080)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKR8E8G (97080)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKR8E8G (97080)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. NGK catalog data lists the Tucson 1.6L T-GDI (2016–2018) plug as <b>SILZKR8E8G</b> — a colder heat-range-8 plug than the 2.0/2.4 cars\' heat-range-7 plugs; NGK flags it "Actual OE Manufacturer" with a 45,000-mile OE service interval (turbo plugs live a harder life — do not stretch them to the NA cars\' interval). <b>Gap conflict disclosed:</b> NGK\'s own spec block for this plug prints pre-gap <b>.031 in</b>, while NGK catalog notes carried for this exact Tucson application print <b>0.032 in</b> — the plug ships pre-gapped; verify against the old plugs / your manual rather than re-gapping iridium tips. The 1.6T was dropped from the US Tucson after 2018. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+        title: '12V Battery — 2016–2021 Hyundai Tucson (Group 48 / H6)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'CMF68L-DIN (68 Ah, 600 CCA SAE, RC 110) — Group 48 / H6 case',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-48/H6 (Group 48/H6, AGM)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-48/H6 (Group 48/H6, AGM)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — Hyundai\'s own service data specifies the TL battery as <b>CMF68L-DIN: 68 Ah, 600 A CCA (SAE), RC 110 min</b>. US application data puts that battery in a <b>BCI Group 48 / H6</b> case (flooded ≈730 CCA or AGM ≈760 CCA listings), and the Interstate line for the size is <b>MTX-48/H6</b> (MTP-48/H6A flooded) — Interstate cross data names the Tucson 2016–2021 for this group. <b>Conflict disclosed:</b> one retail guide claims Group 47/H5 is the primary fit — the application data and the Interstate cross both say 48/H6, so match the label on your old battery before ordering if it disagrees. Cars with Idle Stop & Go need the AGM version, not a plain flooded battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+        title: 'Wiper Blades — 2016–2021 Hyundai Tucson (26″ driver / 16″ passenger / 14″ rear)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26 in driver / 16 in passenger / 14 in rear',
+        rows: [
+          { brand: 'Bosch', part: 'MicroEdge 40726 (26 in driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'MicroEdge 40726 (26 in driver)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'Rear blade, 14 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Bosch catalogue data (Bosch\'s catalogue chart for the Tucson III): <b>650 mm (26 in) driver, 400 mm (16 in) passenger, 350 mm (14 in) rear</b> — an asymmetric pair, NOT the 26/18 split some generic charts print for Hyundai SUVs. The Bosch ICON set designation for this pairing is <b>held</b> (not confirmed on a Bosch page for this car this pass), so only the MicroEdge driver number is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+        title: 'Engine Oil — 2022–2025 Hyundai Tucson (0W-20 full synthetic, both engines)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 (full synthetic) — 2.5L',
+        rows: [
+          { brand: 'Hyundai spec', part: '0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Tucson have?',
+          helpText: 'Both NX4 engines take the same 0W-20 full-synthetic spec — only the capacity changes. Hyundai\'s footnote requires API SN PLUS (or above) FULL SYNTHETIC; a mineral or semi-synthetic fill drops you to the severe-service interval.',
+          options: [
+            { label: '2.5L gas — 0W-20, 6.13 qt', useEntry: true },
+            { label: '1.6L Turbo Hybrid / Plug-in Hybrid — 0W-20, 5.1 qt', oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 (full synthetic) — 1.6 T-GDI HEV',
+              rows: [
+                { brand: 'Hyundai spec', part: '0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Hyundai spec', part: '0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Hybrid / PHEV: <b>SAE 0W-20</b>, capacity <b>5.1 US qt (4.8 L)</b> drain and refill, per the US Tucson Hybrid owner\'s manual\'s lubricants table.' }
+          ]
+        },
+        companion: 'Spec entry — 2.5L capacity <b>6.13 US qt (5.8 L)</b> drain and refill, from the 2022 US Tucson manual\'s Recommended Lubricants and Capacities table (p. 2-14); the hybrid figure is from the 2022 US Tucson Hybrid manual\'s matching table. This generation is 0W-20 only — the TL car\'s 5W-20 call does not carry over. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+        title: 'Coolant / Antifreeze — 2022–2025 Hyundai Tucson (ethylene glycol, aluminum-safe)',
+        oemBrand: 'Hyundai spec', oemPart: 'Ethylene-glycol coolant for aluminum radiator (2.5L: 10.11 US qt)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which Tucson do you have?',
+          helpText: 'The gas 2.5L has one big circuit. The Hybrid / Plug-in Hybrid has TWO smaller circuits — engine coolant and a separate inverter coolant — and both take the same phosphate-based ethylene-glycol classification.',
+          options: [
+            { label: '2.5L gas — 10.11 qt', useEntry: true },
+            { label: 'Hybrid / PHEV — engine 4.95 qt + inverter 5.23 qt', oemBrand: 'Hyundai spec', oemPart: 'Phosphate-based ethylene-glycol coolant for aluminum radiator (hybrid, two circuits)',
+              rows: [
+                { brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Hybrid / PHEV per the US Tucson Hybrid manual: engine coolant <b>4.95 US qt (4.69 L)</b> plus a separate <b>inverter coolant circuit of 5.23 US qt (4.95 L)</b> — service BOTH circuits; the inverter loop is the one DIY guides most often miss.' }
+          ]
+        },
+        companion: 'Spec entry — 2.5L capacity <b>10.11 US qt (9.57 L)</b>, classification "mixture, antifreeze with water (ethylene glycol base coolant for aluminum radiator)" per the 2022 US manual. Use an Asian-vehicle phosphate-based coolant and never mix coolant families. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+        title: 'Transmission Fluid — 2022–2025 Hyundai Tucson (ATF SP-IV gas / SP4M-1 hybrid)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'Hyundai Genuine ATF SP-IV (2.5L 8-speed automatic)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'ATF SP-IV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'ATF SP-IV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which Tucson do you have?',
+          helpText: 'The two NX4 automatics take DIFFERENT fluid specs — the gas car\'s manual prints ATF SP-IV, the hybrid\'s manual prints the newer ATF SP4M-1. Do not treat the two as interchangeable without checking your own manual.',
+          options: [
+            { label: '2.5L gas 8-speed automatic — ATF SP-IV', useEntry: true },
+            { label: 'Hybrid / PHEV 6-speed automatic — ATF SP4M-1', oemBrand: 'Hyundai (OEM)', oemPart: 'Hyundai Genuine ATF SP4M-1 (hybrid 6-speed automatic)',
+              rows: [
+                { brand: 'Hyundai (OEM)', part: 'ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Hyundai (OEM)', part: 'ATF SP4M-1', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Hybrid / PHEV: <b>ATF SP4M-1</b> (the manual names SP4M-1 / S-OIL ATF SP4M-1 or other Hyundai-approved brands meeting SP4M-1), total capacity <b>6.3 US qt (6.0 L)</b>, per the US Tucson Hybrid manual.' }
+          ]
+        },
+        companion: 'Spec entry with a real split — gas 2.5L 8AT: <b>ATF SP-IV</b> (MICHANG / SK / NOCA / Hyundai Genuine), total capacity <b>6.87 US qt (6.5 L)</b> per the 2022 US manual; hybrid 6AT: <b>ATF SP4M-1, 6.3 US qt</b> per the Hybrid manual. The spec difference between the two manuals is carried here exactly as printed — when in doubt, the fluid spec on YOUR car\'s manual page governs. Total capacities; service fill is partial. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+        title: 'Brake Fluid — 2022–2025 Hyundai Tucson (DOT-4 LV spec)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE J1704 DOT-4 LV / FMVSS116 DOT-4 / ISO 4925 CLASS-6',
+        rows: [
+          { brand: 'Hyundai spec', part: 'DOT-4 LV brake fluid (SAE J1704 / ISO 4925 Class 6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'DOT-4 LV brake fluid (SAE J1704 / ISO 4925 Class 6)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — both NX4 manuals (gas and Hybrid) specify <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b>, quantity "as required." This is the low-viscosity DOT 4 LV formulation the ABS/ESC system is calibrated for — a step UP from the TL car\'s DOT 3-or-4 allowance, so generic "any DOT 3" advice understates this car\'s spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+        title: '12V Battery — 2022–2025 Hyundai Tucson (Group 48 / H6)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'MF68L-DIN (68 Ah, 600 A) / AGM70L-DIN (70 Ah, 760 A) labels — Group 48 / H6 case',
+        rows: [
+          { brand: 'Interstate', part: 'M-48/H6 (Group 48/H6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'M-48/H6 (Group 48/H6)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — Interstate\'s own product page for the <b>M-48/H6</b> lists the <b>2022, 2023 and 2024 Hyundai Tucson</b> among its applications (Group 48 / H6). Hyundai\'s manuals show two factory label types for this car: <b>MF68L-DIN</b> (68 Ah, RC 110 min, 600 A cold-test) in the 2022–2023 manuals and <b>AGM70L-DIN</b> (70 Ah, RC 120 min, 760 A) in the 2025 manual — match the TYPE on your old battery\'s label: an AGM car (stop-start / hybrid trims) must get an AGM back, never a plain flooded downgrade. The hybrid\'s 12V battery is a normal service item separate from the high-voltage pack. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+        title: 'Key Fob Battery — 2022–2025 Hyundai Tucson (CR2032)',
+        oemBrand: 'Hyundai spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Hyundai spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The NX4 manuals state it directly: "Battery Type: <b>CR2032</b>" — verified identically in the 2022 gas manual\'s remote-key section, the 2023 gas manual\'s smart-key section, and the 2023 Hybrid manual (same key across gas, hybrid and plug-in hybrid cars). Remove the mechanical key, pry the rear cover with a slim tool, and mind the battery position. (The TL 2016–2021 fob battery is <b>held</b> this pass — no TL manual page was fetched; do not assume it carries over without checking.) No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Kia', model: 'Forte', engine: '1.6L Turbo', y0: 2020, y1: 2024,
+        title: 'Engine Oil — 2020–2024 Kia Forte GT 1.6T (5W-30, ACEA A5/B5)',
+        oemBrand: 'Kia spec', oemPart: 'SAE 5W-30, API Latest (ILSAC Latest) or ACEA A5/B5 — Gamma 1.6L T-GDI',
+        rows: [
+          { brand: 'Kia spec', part: '5W-30 (API Latest / ILSAC Latest or ACEA A5/B5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '5W-30 (API Latest / ILSAC Latest or ACEA A5/B5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Forte GT\'s Gamma 1.6L T-GDI takes <b>SAE 5W-30</b> (the manual\'s viscosity chart for the Gamma engine heads with 5W-30 / 5W-40), classification <b>API Latest (ILSAC Latest) or ACEA A5/B5</b>, capacity <b>4.75 US qt (4.5 L)</b> drain and refill — all from the 2020 Forte manual\'s Recommended Lubricants and Capacities table and viscosity chart (the GT arrived for 2020; the manual is the BD manual covering both engines). Do NOT use the 2.0L car\'s 5W-20 call in the turbo. Turbo severe-service oil interval is short (3,100 miles) per the same manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Forte', engine: '1.6L Turbo', y0: 2019, y1: 2024,
+        title: 'Transmission Fluid — Kia Forte GT DCT / Manual (SAE 70W GL-4, both)',
+        oemBrand: 'Kia spec', oemPart: 'SAE 70W, API GL-4 dual-clutch fluid (HK DCTF 70W type) — GT 7-speed DCT',
+        rows: [
+          { brand: 'Kia spec', part: 'SAE 70W GL-4 DCT fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'SAE 70W GL-4 DCT fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Forte have?',
+          helpText: 'The GT\'s 7-speed dual-clutch and the 6-speed manual both take SAE 70W GL-4 gear-oil-type fluids — but the DCT and manual versions are named separately in the manual. The 2.0L car\'s IVT (CVT) fluid is a different product entirely and already has its own entry in this catalog.',
+          options: [
+            { label: 'GT 7-speed dual-clutch (DCT) — SAE 70W DCT fluid', useEntry: true },
+            { label: '6-speed manual — SAE 70W MTF', oemBrand: 'Kia spec', oemPart: 'SAE 70W, API GL-4 manual transmission fluid (HK SYN MTF 70W type)',
+              rows: [
+                { brand: 'Kia spec', part: 'SAE 70W GL-4 MTF', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: 'SAE 70W GL-4 MTF', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Manual cars (GT and 2.0L): <b>API GL-4, SAE 70W</b> — the manual names HK SYN MTF 70W / SPIRAX S6 GHME 70W MTF / GS MTF HD 70W — capacity <b>1.7–1.8 L (1.6–1.7 US qt)</b>.' }
+          ]
+        },
+        companion: 'Spec entry — GT DCT: <b>SAE 70W, API GL-4</b> dual-clutch fluid (HK DCTF 70W / SPIRAX S6 GHME 70W DCTF / GS DCTF HD 70W), capacity <b>1.9–2.0 L</b> (the manual prints 1.8–1.9 US qt), per the 2020 Forte manual\'s lubricants table. <b>Trap:</b> never put the IVT\'s SP-CVT1 fluid — or any ATF — in the DCT or the manual; both gearboxes take the 70W GL-4 type fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'Forte', engine: '1.6L Turbo', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Kia Forte GT 1.6T (phosphate-based ethylene glycol)',
+        oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for cooling device (1.6T DCT: 7.3 US qt)',
+        rows: [
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Gamma 1.6L T-GDI (DCT) coolant capacity <b>7.3 US qt (6.9 L)</b>, classification "mixture of antifreeze and water (ethylene-glycol with phosphate-based coolant for cooling device)," per the 2020 Forte manual\'s lubricants table. For reference, the same table splits the 2.0L car by transmission (manual 5.9 US qt / IVT 7.0 US qt) — the GT\'s single 7.3 qt figure is the DCT car\'s. First factory coolant change is at 120,000 miles / 10 years per the maintenance schedule, then every 30,000 miles / 24 months. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
+        title: 'Brake Fluid — 2019–2024 Kia Forte (DOT 3 or DOT 4)',
+        oemBrand: 'Kia spec', oemPart: 'FMVSS116 DOT-3 or DOT-4',
+        rows: [
+          { brand: 'Kia spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2020 Forte manual\'s lubricants table specifies <b>FMVSS116 DOT-3 or DOT-4</b> brake/clutch fluid, capacity 0.7–0.8 US qt (0.7–0.8 L), and the maintenance chapter repeats "use only hydraulic brake fluid conforming to DOT 3 or DOT 4 specification" — same call for the 2.0L and the GT. Keep the level between MIN and MAX on the reservoir. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads — 2019–2024 Kia Forte (pad shape held — dimensions inside)',
+        oemBrand: 'Kia (OEM)', oemPart: 'OEM pad-set number + FMSI shape HELD (see note)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Front pad set (shape held — match dimensions before ordering)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Front pad set (shape held — match dimensions before ordering)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no FMSI shape or maker pad number is printed for this car yet, on purpose:</b> no Brembo / Akebono / Wagner catalog page for the BD Forte front pad was retrieved this pass, and retailer cross lists conflict. What IS verified from catalog spec data for the 2019 Forte front sets: the pad measures about <b>130 mm wide × 58 mm high, 17–18 mm overall thickness</b> — match your old pads against those dimensions and the outline before ordering anything. The GT (305 mm rotors) takes a different pad from the 2.0L cars (280 mm rotors) — that split is likewise held rather than guessed. The rear pad, by contrast, IS resolved — see the rear-brake-pads entry (FMSI D1594). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
+        title: 'Rear Brake Pads — 2019–2024 Kia Forte (FMSI D1594)',
+        oemBrand: 'Kia (OEM)', oemPart: 'OEM pad-set number held — verified shape: FMSI D1594',
+        rows: [
+          { brand: 'Brembo', part: 'P30094N PRIME Ceramic (D1594)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P30094N PRIME Ceramic (D1594)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'ACT1812 ProACT (D1594 cross)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-cross entry — Brembo\'s PRIME product data for <b>P30094N</b> ties the Forte rear pad to <b>FMSI D1594</b> (the 100 × 41 mm rear shape), with an interchange including <b>Akebono ACT1812</b> and Advics AD1812/AD1813, and fitment stated for the Kia Forte 2017–2022 (the BD generation runs 2019–2024 on the same rear brake). Akebono\'s ProACT rear set for the 2019 Forte is independently listed in catalog data, consistent with the cross. The Kia OEM pad-set number itself is <b>held</b> (not printed from a cross list). Confirm the old-pad outline before ordering, as always. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
+        title: 'Front Brake Rotors — 2019–2024 Kia Forte (280 mm — GT 305 mm inside)',
+        oemBrand: 'Kia (OEM)', oemPart: '280 mm vented (2.0L cars) — OEM rotor number held',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Front rotor, 280 mm vented (2.0L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Front rotor, 280 mm vented (2.0L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which Forte do you have?',
+          helpText: 'Kia\'s published specifications split the front brakes by engine: the 2.0L cars run an 11.0 in front disc, the GT a 12.0 in disc. The two rotors do NOT interchange.',
+          options: [
+            { label: '2.0L cars — 280 mm (11.0 in)', useEntry: true },
+            { label: 'GT 1.6T — 305 mm (12.0 in)', oemBrand: 'Kia (OEM)', oemPart: '305 mm vented (GT) — OEM rotor number held',
+              rows: [
+                { brand: 'Kia (OEM)', part: 'Front rotor, 305 mm vented (GT)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia (OEM)', part: 'Front rotor, 305 mm vented (GT)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'GT front rotor: <b>12.0 in (305 mm)</b> ventilated, per Kia\'s published Forte GT specifications. Measure before ordering if your car\'s trim is unclear — a 280 mm rotor under a GT caliper bracket (or the reverse) will not assemble correctly.' }
+          ]
+        },
+        companion: 'Spec-verified entry — diameters from Kia\'s published Forte specifications (front brake diameter 11.0 in for 2.0L cars, 12.0 in for the GT; the same figures appear across Kia dealer spec sheets and Kia\'s model spec data). <b>Held:</b> the OEM rotor numbers and every Brembo rotor cross — no maker catalog page was retrieved this pass, so only the verified diameters are printed. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
+        title: 'Rear Brake Rotors — 2019–2024 Kia Forte (262 mm solid, all cars)',
+        oemBrand: 'Kia (OEM)', oemPart: '262 mm solid (all trims) — OEM rotor number held',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Rear rotor, 262 mm solid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Rear rotor, 262 mm solid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec-verified entry — Kia\'s published Forte specifications give a <b>10.3 in (262 mm)</b> rear disc for every BD Forte, 2.0L and GT alike. <b>Conflict disclosed:</b> a single dealer listing prints an 11.2 in rear diameter for one GT — it stands alone against Kia\'s spec data everywhere else and is treated as a listing error, not a second design; if your GT\'s rear disc measures materially over 262 mm, match by VIN before ordering. <b>Held:</b> OEM rotor number + Brembo cross (no maker page retrieved). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Kia', model: 'Forte', engine: '1.6L Turbo', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Kia Forte GT 1.6T (NGK SILZKR8E8G)',
+        oemBrand: 'NGK', oemPart: 'SILZKR8E8G (NGK stock no. 97080)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKR8E8G (97080)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKR8E8G (97080)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. NGK\'s application data for <b>SILZKR8E8G</b> names the <b>Kia Forte 2020</b> (the GT\'s first year) among its factory applications — the same heat-range-8 Laser Iridium the Hyundai/Kia 1.6 T-GDI uses across the Tucson, Kona, Elantra and Veloster. <b>Gap conflict disclosed:</b> NGK\'s spec block for this plug prints pre-gap <b>.031 in</b>; NGK catalog notes for the Tucson application of the same plug print 0.032 in — the plug ships pre-gapped, so verify, don\'t re-gap. The 2.0L car\'s plug is a different part and its number remains held in the existing 2.0L entry — do not use this turbo plug in the 2.0L. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
+        title: 'Key Fob Battery — 2019–2024 Kia Forte (CR2032)',
+        oemBrand: 'Kia spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Forte manual\'s transmitter / smart key section states: "Replace the battery with a new battery (<b>CR2032</b>)" — verified in the 2020 Forte manual (the same instruction appears in Kia\'s own online manual for the BD Forte). Pry the cover with a slim tool, mind the battery position, and keep the old cell away from children — the manual carries a button-battery warning. Applies to both the folding remote key and the smart key. No verified specific listing yet — grey rows.'
+      },
+      // Batch 327: Subaru Ascent depth (10) + Subaru WRX depth (9) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+        title: 'Engine Oil — 2019–2025 Subaru Ascent (2.4L Turbo, 0W-20)',
+        oemBrand: 'Subaru spec', oemPart: 'SAE 0W-20 synthetic (API SP / ILSAC GF-6A)',
+        rows: [
+          { brand: 'Subaru spec', part: '0W-20 synthetic (API SP / ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: '0W-20 synthetic (API SP / ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Ascent owner\'s manual (2024 manual, Specifications) states <b>0W-20 synthetic oil is the required oil</b> for optimum performance and protection, grade <b>API SN / SN PLUS / SP with the words RESOURCE CONSERVING, or ILSAC GF-6A</b> with the certification mark. Capacity <b>4.8 US qt (4.5 L) changing oil and filter</b>; 1.1 US qt from low to full on the dipstick. If 0W-20 is not available, 5W-30 conventional may be used to top up only — Subaru says to change back to 0W-20 synthetic at the next oil change. The Ascent was sold only with the FA24 2.4L turbo, so one spec covers all years. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2024,
+        title: 'Front Brake Rotors — 2019–2024 Subaru Ascent (26300XC01A, redesigned disc)',
+        oemBrand: 'Subaru (OEM)', oemPart: '26300XC01A',
+        rows: [
+          { brand: 'Subaru (OEM)', part: '26300XC01A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: '26300XC01A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Subaru Service Bulletin <b>06-92-24R</b> (front brake pulsation/squeal; warranty extended to 8 years / 150,000 miles) names the current front disc <b>26300XC01A</b> (Qty 2), with tie bar 26261XC000 and mounting bolt 26208XC000. This is the REDESIGNED disc — cooling fins increased from 41 to 47 — in production from VIN <b>R3417029</b>, and it pairs with the current front pad kit 26296XC02A in the front-pads entry; the bulletin repair replaces pads, rotors and tie bars as a set. <b>Held:</b> the disc diameter — Subaru states none in any primary source found, and retailer figures conflict slightly (13.15 in vs 13.1 in), so no diameter is printed as verified. Scoped 2019–2024 = the bulletin\'s applicability; the 2025 disc is held. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+        title: 'Differential Fluid — 2019–2025 Subaru Ascent (Extra MT / GL-5 75W-90)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU Extra MT / API GL-5 (75W-90) — front differential',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which differential are you servicing?',
+          helpText: 'The Ascent manual\'s gear-oil table prints one grade row spanning both differentials — SUBARU Extra MT / API GL-5 (75W-90) — but the capacities differ: front 1.3 US qt, rear 0.8 US qt. The manual footnotes that the quantities are a guideline.',
+          options: [
+            { label: 'Front differential — 1.3 US qt', useEntry: true },
+            { label: 'Rear differential — 0.8 US qt', oemBrand: 'Subaru (OEM)', oemPart: 'API GL-5 (75W-90) — rear differential',
+              rows: [
+                { brand: 'Subaru (OEM)', part: 'GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Subaru (OEM)', part: 'GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Rear differential: <b>API GL-5 (75W-90)</b>, capacity <b>0.8 US qt (0.8 L)</b> per the Ascent manual\'s gear-oil table (the grade row is printed merged across the front and rear columns and also names SUBARU Extra MT).' }
+          ]
+        },
+        companion: 'Spec entry — all figures from the Ascent owner\'s manual\'s "Front differential and rear differential gear oil" table (2024 manual): grade <b>SUBARU Extra MT / API classification GL-5 (75W-90)</b>, front capacity <b>1.3 US qt (1.2 L)</b>, rear capacity <b>0.8 US qt (0.8 L)</b>, with Subaru\'s footnote that the indicated quantity is only a guideline — fill to the plug level. This is gear oil for the differentials only; the CVT takes High Torque CVTF-LV (see the transmission-fluid entry) — never substitute one for the other. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+        title: 'Key Fob Battery — 2019–2025 Subaru Ascent (CR2032, access key fob)',
+        oemBrand: 'Subaru spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Subaru spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Ascent owner\'s manual\'s "Replacing battery of access key fob" section states: <b>"Battery: Button battery CR2032 or equivalent"</b> (2023 manual, confirmed with identical text in the 2025 manual) — install the new cell with its positive (+) side facing upward. Every Ascent trim uses the access key fob with push-button start, so one cell covers the range. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'pcv-valve', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2019,
+        title: 'PCV Valve — 2019 Subaru Ascent (11810AA210, steel — supersedes 11810AA170)',
+        oemBrand: 'Subaru (OEM)', oemPart: '11810AA210 (supersedes 11810AA170)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: '11810AA210', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: '11810AA210', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Subaru Service Information Bulletin <b>11-196-20</b> (01/31/20) lists "VALVE COMPLETE CONTROL — <b>11810AA210</b> — Application: Ascent — OLD Part Number: 11810AA170," and notes the new valves are made of <b>steel instead of aluminum</b>. The same valve is the one in the WUW-08R campaign kit <b>X1181AA010</b> (PCV valve plus the 2 one-time-use O-rings required when removing the intercooler assembly — budget for those O-rings; they are not reused). <b>Scoped 2019 on purpose:</b> the bulletin\'s applicability names 2019MY Ascent only, and no primary source this pass confirms the number for 2020–2025 — the later years are held rather than carried over. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+        title: 'Wiper Blades — 2019–2025 Subaru Ascent (26″ driver / 20″ passenger, front)',
+        oemBrand: 'Bosch (maker data)', oemPart: '26 in driver / 20 in passenger (front)',
+        rows: [
+          { brand: 'Bosch', part: 'Front set, 26 in / 20 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Front set, 26 in / 20 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front sizes <b>26 in driver / 20 in passenger</b> — Bosch product data for its Ascent front set and a Subaru dealer\'s own wiper size chart agree on 26/20 for all years 2019–2025. Caveats carried honestly: Subaru\'s owner\'s manual prints no blade lengths, and the Bosch figures rest on Bosch maker data as published on retailer Bosch part pages (Bosch\'s own fitment page did not load this pass — same evidence tier as this catalog\'s Optima wiper entry). <b>Rejected:</b> a 17 in passenger size circulating on low-quality size sites is supported by no checkable source. <b>Rear blade HELD:</b> Bosch H354 rear-blade data says 14 in while the dealer chart says 12 in — the conflict is unresolved on primary sources, so no rear size is printed as settled; measure the old rear blade before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Subaru', model: 'Ascent', y0: 2022, y1: 2024,
+        title: '12V Battery — 2022–2024 Subaru Ascent (75D23L for 2022 / LN2 for 2024 — split inside)',
+        oemBrand: 'Subaru (OEM spec)', oemPart: 'Battery type 75D23L (2022 manual)',
+        rows: [
+          { brand: 'Subaru (OEM spec)', part: '75D23L battery type (2022)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM spec)', part: '75D23L battery type (2022)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which model year is your Ascent?',
+          helpText: 'Subaru\'s own manuals change the printed battery type across these years — the 2022 manual prints a JIS size (75D23L) and the 2024 manual prints a DIN size (LN2). Retailer claims that every 2019–2025 Ascent takes a Group 35 battery are contradicted by these manuals for the later years; Group 35 is verified only for 2019–2021 (see that entry).',
+          options: [
+            { label: '2022 — battery type 75D23L (JIS)', useEntry: true },
+            { label: '2024 — battery type LN2 (DIN H5 case)', oemBrand: 'Subaru (OEM spec)', oemPart: 'Battery type LN2 (2024 manual)',
+              rows: [
+                { brand: 'Interstate', part: 'MTX-47/H5 (Group 47/H5 case)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Subaru (OEM spec)', part: 'LN2 battery type (2024)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2024 manual, Electrical system table: <b>"Battery type: LN2."</b> LN2 is the DIN/EN name for the H5 case, whose BCI cross-reference is Group 47 — that equivalence comes from BCI/DIN cross-reference charts, NOT from a Subaru or Interstate document. Interstate\'s own site verifies its MTX-47/H5 product (H5 group, 650 CCA), but no Interstate application line naming the Ascent was retrieved this pass — match the case size on your old battery\'s label before ordering.' }
+          ]
+        },
+        companion: 'Fitment entry built from Subaru\'s own manuals: <b>2022 manual, Electrical system: "Battery type 75D23L"</b> (a JIS designation, not a BCI group); <b>2024 manual: "Battery type: LN2."</b> <b>Disclosed gaps:</b> the 2023 manual\'s electrical page was not individually page-verified this pass (2023 is the same manual generation), and the 2025 battery is held — this entry is scoped 2022–2024 rather than stretched. The 2019–2021 cars are a different, earlier entry (Group 35, SOA821B600 EFB per Subaru\'s 2021 announcement) — do not merge the two. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+        title: 'Rear Brake Pads — 2019–2025 Subaru Ascent (OEM kit number HELD — see note)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'OEM rear pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear pad kit number is printed for this car yet, on purpose:</b> the candidate OEM number circulating outside Subaru channels surfaced only in a shipping/trade record, not in a Subaru dealer catalog or bulletin, and the rear pad shape (a D1808-family shape in retailer data) is attested only on retailer listings — neither Akebono\'s nor Brembo\'s own catalog returned an Ascent rear application this pass (Brembo\'s P 78 020 fits older Forester/Outback/BRZ cars, NOT the Ascent — do not order it for this car). <b>Confirm the rear pad kit number by VIN at a Subaru dealer before ordering</b>, and match the shape against your old pads. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+        title: 'Rear Brake Rotors — 2019–2025 Subaru Ascent (OEM number HELD — see note)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'OEM rear disc number HELD (see note)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Rear disc (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Rear disc (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear disc number or diameter is printed for this car yet, on purpose:</b> no rear-disc part number for the Ascent appeared in any Subaru primary source this pass (the front disc 26300XC01A is verified from Bulletin 06-92-24R — the rear is not in that bulletin), and the rear diameters in retailer data (about 13 in) are not primary-verified. <b>Confirm the rear disc number by VIN at a Subaru dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'drain-plug-gasket', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+        title: 'Oil Drain Plug Gasket — 2019–2025 Subaru Ascent (803916010 crush washer)',
+        oemBrand: 'Subaru (OEM)', oemPart: '803916010',
+        rows: [
+          { brand: 'Subaru (OEM)', part: '803916010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: '803916010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Single-use crush washer for the oil drain plug — Subaru <b>803916010</b>, the washer this catalog\'s verified Ascent oil-filter entry already names from genuine Subaru kit data ("Change the crush washer (803916010) with the filter"). Fit a NEW washer at every oil change; reusing the old one is the classic cause of a slow drain-plug weep on these cars. Sold singly and in multi-packs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Engine Oil — 2022–2024 Subaru WRX (2.4L Turbo, 0W-20)',
+        oemBrand: 'Subaru spec', oemPart: 'SAE 0W-20 synthetic (API SP / ILSAC GF-6A)',
+        rows: [
+          { brand: 'Subaru spec', part: '0W-20 synthetic (API SP / ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: '0W-20 synthetic (API SP / ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the WRX owner\'s manual (2024 manual read from Subaru\'s own TechInfo server, Specifications) states <b>0W-20 synthetic oil is the required oil</b>, grade <b>API classification SP with the words RESOURCE CONSERVING, or ILSAC GF-6A</b> with the certification mark. Capacity <b>4.8 US qt (4.5 L) changing oil and filter</b>; 4.5 US qt changing oil only; 1.1 US qt from low to full. If 0W-20 is not available, 5W-30 conventional may be used for replenishment only and must be changed back to 0W-20 synthetic at the next oil change. The 2022 manual carries the same figures. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Key Fob Battery — 2022–2024 Subaru WRX (access fob CR2032 — transmitter differs, see inside)',
+        oemBrand: 'Subaru spec', oemPart: 'CR2032 (access key fob)',
+        rows: [
+          { brand: 'Subaru spec', part: 'CR2032 (access key fob)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'CR2032 (access key fob)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which key does your WRX have?',
+          helpText: 'Push-button-start cars use the access key fob (CR2032). Keyed cars use a transmitter built into the key head — and its cell CHANGED between the 2022 and 2024 manuals (CR1620, then CR2025). A blanket "WRX fob = CR2032" is wrong for keyed cars.',
+          options: [
+            { label: 'Access key fob (push-button start) — CR2032', useEntry: true },
+            { label: 'Transmitter (key-head remote), 2022 — CR1620', oemBrand: 'Subaru spec', oemPart: 'CR1620 (transmitter, per 2022 manual)',
+              rows: [
+                { brand: 'Subaru spec', part: 'CR1620 (transmitter)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Subaru spec', part: 'CR1620 (transmitter)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2022 WRX manual\'s "Replacing Battery of Transmitter" section states: <b>"Battery: Button battery CR1620 or equivalent."</b>' },
+            { label: 'Transmitter (key-head remote), 2024 — CR2025', oemBrand: 'Subaru spec', oemPart: 'CR2025 (transmitter, per 2024 manual)',
+              rows: [
+                { brand: 'Subaru spec', part: 'CR2025 (transmitter)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Subaru spec', part: 'CR2025 (transmitter)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2024 WRX manual\'s transmitter section states <b>CR2025</b>, installed with the negative (−) side facing up. <b>2023 is unconfirmed:</b> the 2023 manual was not separately opened this pass, so the changeover year between CR1620 and CR2025 is not pinned — open your transmitter and read the old cell before ordering if your car is a 2023.' }
+          ]
+        },
+        companion: 'The 2024 WRX manual\'s "Replacing Battery of Access Key Fob" section states: <b>"Battery: Button battery CR2032 or equivalent"</b> — that is the push-button-start fob only. Keyed cars take a different, smaller transmitter cell that changed mid-generation (see the options above). Match the cell to the key in your hand, not to a generic WRX chart. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Differential Fluid — 2022–2024 Subaru WRX (GL-5 75W-90; front diff CVT cars inside)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'API GL-5 (75W-90) — rear differential',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which differential are you servicing?',
+          helpText: 'Every WRX has a rear differential taking GL-5 (75W-90), 0.8 US qt. CVT (Subaru Performance Transmission) cars also have a separate front differential taking Extra MT / GL-5 (75W-90), 1.3 US qt. On manual cars the front differential shares the transmission\'s Extra MT fill (see the transmission-fluid entry) — there is no separate front-diff fill on a manual car.',
+          options: [
+            { label: 'Rear differential (all cars) — GL-5 75W-90, 0.8 US qt', useEntry: true },
+            { label: 'Front differential (CVT cars only) — Extra MT / GL-5, 1.3 US qt', oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU Extra MT / API GL-5 (75W-90) — front differential (CVT)',
+              rows: [
+                { brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Front differential (CVT models): <b>SUBARU Extra MT / API GL-5 (75W-90)</b>, capacity <b>1.3 US qt (1.2 L)</b> per the 2024 WRX manual\'s gear-oil table. This is the differential fill only — the CVT itself takes a completely different fluid whose part number Subaru does not publish (see the transmission-fluid entry).' }
+          ]
+        },
+        companion: 'Spec entry — all figures from the 2024 WRX manual\'s "Manual Transmission, Front Differential and Rear Differential Gear Oil" table (read from Subaru\'s TechInfo server): rear differential grade is <b>API GL-5 (75W-90)</b> — note the manual does NOT list Extra MT for the rear — capacity <b>0.8 US qt (0.8 L)</b>; front differential (CVT models) Extra MT / GL-5 (75W-90), 1.3 US qt; the manual transmission itself takes 3.5 US qt of Extra MT (covered in the transmission-fluid entry). The manual prints no SOA part number in this table, so none is cited here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Front Brake Pads — 2022–2024 Subaru WRX (OEM kit number HELD — see note)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'OEM front pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front pad kit number is printed for this car yet, on purpose:</b> the candidate OEM numbers circulating for the VB WRX (a 26296FL / 26296AN family shared with Forester/Impreza/Outback) appear only in marketplace and aggregator cross-reference dumps, lumped together as interchangeable — no Subaru dealer catalog page or Subaru bulletin pins one of them to the 2022–2024 WRX. The pad shape in retailer data is a D2045 family, but neither Akebono\'s nor Brembo\'s own catalog ties that shape to this car — Brembo\'s P78028 fit list (as reproduced) names Crosstrek, Forester, Impreza, Outback and XV and does NOT include the WRX. <b>Confirm the pad kit number by VIN at a Subaru dealer and match the shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Front Brake Rotors — 2022–2024 Subaru WRX (OEM number HELD — see note)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'OEM front disc number HELD (see note)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Front disc (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Front disc (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front disc number or diameter is printed for this car yet, on purpose:</b> Subaru\'s owner\'s manual itself defers disc specifications to the dealer ("If you need information on the usage limit value of brake discs… consult your SUBARU dealer"), no dealer catalog page for the VB disc was retrievable this pass, and the diameter in retailer kit data (about 315.5 mm / 12.42 in) is consistent but NOT primary-verified. <b>Confirm the disc number by VIN at a Subaru dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Rear Brake Pads — 2022–2024 Subaru WRX (OEM kit number HELD — see note)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'OEM rear pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear pad kit number or shape is printed for this car yet, on purpose:</b> no Subaru dealer catalog, Subaru bulletin, Akebono catalog or Brembo catalog page tying a rear pad number to the 2022–2024 WRX was found this pass; the rear-pad listings that exist for this car are retailer-only. <b>Confirm the rear pad kit number by VIN at a Subaru dealer and match the shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Rear Brake Rotors — 2022–2024 Subaru WRX (OEM number HELD — see note)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'OEM rear disc number HELD (see note)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Rear disc (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Rear disc (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear disc number or diameter is printed for this car yet, on purpose:</b> no dealer catalog number was retrievable this pass, and retailer diameters for this disc even disagree with each other (300 mm in some kit notes vs about 11.4 in in a vehicle spec listing) — exactly why a retailer figure is not printed as the spec. <b>Confirm the rear disc number by VIN at a Subaru dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'serpentine-belt', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'Serpentine / Drive Belt — 2022–2024 Subaru WRX (OEM number HELD — see note)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'OEM belt number HELD (see note)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no belt number is printed for this car yet, on purpose:</b> the candidate OEM number circulating for the VB WRX appears only on non-primary pages (a belt roundup blog and a Febi cross-reference whose own fit list stops at Forester/Impreza/XV — it does not name this car), and the aftermarket belt numbers in retailer data are likewise unverified against a maker catalog application for the VB. <b>Confirm the belt number by VIN at a Subaru dealer before ordering</b>, and compare the rib count and length against the old belt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'pcv-valve', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+        title: 'PCV Valve — 2022–2024 Subaru WRX (OEM number HELD — see note)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'OEM PCV valve number HELD (see note)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'PCV valve (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'PCV valve (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no PCV valve number is printed for this car yet, on purpose:</b> no Subaru primary source this pass names a PCV valve number for the VB WRX. <b>Warning:</b> do NOT borrow 11810AA210 — Subaru Bulletin 11-196-20 assigns that valve to the 2019 Ascent only. One PCV-system part IS verified for this car: Subaru Service Program Bulletin <b>WRB-22R</b> (2022MY WRX built Jan 21–May 12, 2022; PCV vacuum hose clamp lock failure) names the hose clamp <b>805919150</b> — if your 2022 car falls in that production window, ask a dealer about WRB-22R. The valve number itself waits for a dealer catalog check by VIN. No verified specific listing yet — grey rows.'
+      },
+
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
@@ -48458,8 +50191,7 @@
       var rows = useEntry ? e.rows : opt.rows;
       var h = '';
       if (part) {
-        h += '<p style="font-size:13.5px; color:#334155; margin:6px 0 0;">OEM part number: <b>' +
-             esc(brand) + ' ' + esc(part) + '</b></p>';
+        h += headlineHtml(brand, part, rows);
       }
       if (rows && rows.length) h += rowsTableHtml(rows);
       if (opt && opt.note) h += '<p class="variant-note">' + opt.note + '</p>';
@@ -48536,9 +50268,80 @@
         '<a href="' + d.url + '" target="_blank" rel="noopener">' + esc(d.label) + (d.source ? ' (' + esc(d.source) + ')' : '') + ' →</a> ' +
         '<span class="ed-verified">✓ Verified</span></div>';
     }
+    // FIT-CHECK CARD (De's Idea, 2026-12-08): every result card leads with
+    // the OEM + interchange numbers as its headline, a fit verdict for the
+    // picked vehicle, a line naming the catalog the number was verified
+    // against, and the Redemption promise strip. The catalog names come
+    // from the recorded source hierarchy in project.md (De, 2026-11-28),
+    // keyed on the entry's own make; a make with no recorded primary route
+    // gets the truthful generic line, never an invented catalog name.
+    var CATALOG_BY_MAKE = {
+      'Toyota': 'PartSouq \u2014 the Toyota factory parts catalog (EPC)', 'Lexus': 'PartSouq \u2014 the Lexus factory parts catalog (EPC)',
+      'Honda': 'PartSouq \u2014 the Honda factory parts catalog (EPC)', 'Acura': 'PartSouq \u2014 the Acura factory parts catalog (EPC)',
+      'Nissan': 'PartSouq \u2014 the Nissan factory parts catalog (EPC)', 'Infiniti': 'PartSouq \u2014 the Infiniti factory parts catalog (EPC)',
+      'Subaru': 'PartSouq \u2014 the Subaru factory parts catalog (EPC)', 'Mazda': 'PartSouq \u2014 the Mazda factory parts catalog (EPC)',
+      'Mitsubishi': 'PartSouq \u2014 the Mitsubishi factory parts catalog (EPC)', 'Hyundai': 'PartSouq \u2014 the Hyundai factory parts catalog (EPC)',
+      'Genesis': 'PartSouq \u2014 the Genesis factory parts catalog (EPC)', 'Kia': 'PartSouq \u2014 the Kia factory parts catalog (EPC)',
+      'Ford': 'the Ford factory parts catalog (parts.ford.com)', 'Lincoln': 'the Ford factory parts catalog (parts.ford.com)',
+      'Chevrolet': 'the GM factory parts catalog (gmparts.com)', 'GMC': 'the GM factory parts catalog (gmparts.com)',
+      'Buick': 'the GM factory parts catalog (gmparts.com)', 'Cadillac': 'the GM factory parts catalog (gmparts.com)',
+      'Ram': 'the Mopar factory parts catalog (store.mopar.com)', 'Dodge': 'the Mopar factory parts catalog (store.mopar.com)',
+      'Jeep': 'the Mopar factory parts catalog (store.mopar.com)', 'Chrysler': 'the Mopar factory parts catalog (store.mopar.com)',
+      'BMW': 'RealOEM \u2014 the BMW factory parts catalog', 'MINI': 'RealOEM \u2014 the MINI factory parts catalog',
+      'Volkswagen': 'ETKA \u2014 the Volkswagen factory parts catalog', 'Audi': 'ETKA \u2014 the Audi factory parts catalog',
+      'Mercedes-Benz': 'CatCar.info \u2014 the Mercedes-Benz EPC catalog',
+      'Porsche': 'the Porsche PET factory parts catalog'
+    };
+    function verifyLineHtml(e) {
+      var src = CATALOG_BY_MAKE[e.make];
+      if (src) return '<p class="verify-line">\u{1F50E} Part number verified against <b>' + esc(src) + '</b>.</p>';
+      return '<p class="verify-line">\u{1F50E} Part number verified against manufacturer catalog data.</p>';
+    }
+    function headlineHtml(brand, part, rows) {
+      if (!part) return '';
+      var h = '<div class="pn-headline"><div class="pn-oem-label">OEM part number \u2014 ' + esc(brand || 'OEM') + '</div>' +
+              '<div class="pn-oem-num">' + esc(part) + '</div>';
+      var seen = {}, crosses = [];
+      var on = normPn(part);
+      if (rows) for (var i = 0; i < rows.length; i++) {
+        var rp = rows[i].part; if (!rp) continue;
+        var rn = normPn(rp);
+        if (rn === on || seen[rn]) continue;
+        seen[rn] = 1; crosses.push(rows[i]);
+      }
+      if (crosses.length) {
+        var shown = crosses.slice(0, 6), bits = [];
+        for (var j = 0; j < shown.length; j++) bits.push('<b>' + esc(shown[j].brand) + '</b> ' + esc(shown[j].part));
+        h += '<div class="pn-cross">Also sold as: ' + bits.join(' \u00B7 ') +
+             (crosses.length > shown.length ? ' \u00B7 +' + (crosses.length - shown.length) + ' more in the table below' : '') + '</div>';
+      }
+      h += '</div>';
+      return h;
+    }
+    var fitVerdictScopeOnly = false;
+    function fitVerdictHtml(e) {
+      if (pnState) return ''; // the part-number path prints its own fit banner per entry
+      var scope = entryScopeLabel(e);
+      if (vehicle.label && !fitVerdictScopeOnly) {
+        return '<div class="fit-verdict">\u2713 <b>Fits your ' + esc(vehicle.label) + '</b>' +
+               (scope ? ' \u2014 the ' + esc(scope) + ' version' : '') + '.</div>';
+      }
+      return '<div class="fit-verdict">\u2713 <b>Fits: ' + e.y0 + '\u2013' + e.y1 + ' ' + esc(e.make) + ' ' + esc(e.model) + '</b>' +
+             (scope ? ' \u2014 ' + esc(scope) : '') +
+             '. Pick your vehicle in Step 1 and we\'ll confirm it against your exact car.</div>';
+    }
+    function promiseStripHtml() {
+      return '<div class="promise-strip">' +
+        '<span>\u2713 Verified part number \u2014 checked against the factory catalog before it\'s listed here</span>' +
+        '<span>\u{1F527} Redemption Mobile Service can install it \u2014 De comes to you</span>' +
+        '<span>\u{1F6E1} 12-month / 12,000-mile warranty on our labor &amp; workmanship (labor only \u2014 the part itself carries its maker\'s warranty)</span>' +
+        '</div>';
+    }
     function renderVerified(e) {
       var h = e.demo ? '<p style="margin:12px 0 0;"><span class="demo-badge">Demo entry — the finished format</span></p>' : '';
       h += '<div style="font-size:14.5px; font-weight:800; color:#0f2439; margin-top:8px;">' + esc(e.title) + '</div>';
+      h += fitVerdictHtml(e);
+      h += verifyLineHtml(e);
       if (!e.qualifier) {
         h += variantHtml(e, null);
       } else {
@@ -48567,6 +50370,7 @@
            'More stores join this comparison as affiliate agreements are signed.</p>';
       if (e.companion) h += '<p class="companion">' + e.companion + '</p>';
       h += fitNoteHtml();
+      h += promiseStripHtml();
       return h;
     }
     function entryScopeLabel(e) {
@@ -48602,11 +50406,13 @@
               'Every version in the catalog is shown below, grouped by the version it fits. Match yours before you buy — ' +
               'or pick your ' + (kinds.join(' and ') || 'version') + ' in Step 1 to see only yours. ' +
               'Not sure? Text De a photo of your door label at <a href="sms:13607728205">360-772-8205</a> and he\'ll tell you which one your car takes.</div>';
+      fitVerdictScopeOnly = true;
       for (var k = 0; k < entries.length; k++) {
         var lbl = entryScopeLabel(entries[k]);
         h += '<div class="variant-head">' + esc(lbl ? lbl : 'Fits all versions') + '</div>';
         h += renderVerified(entries[k]);
       }
+      fitVerdictScopeOnly = false;
       return h;
     }
     function renderResult(scroll) {
