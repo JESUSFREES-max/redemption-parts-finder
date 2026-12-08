@@ -424,17 +424,18 @@
       'Mercedes-Benz': ['A-Class', 'C-Class', 'E-Class', 'S-Class', 'GLC', 'GLA', 'GLB', 'GLE', 'GLS', 'CLA', 'CLA 35 AMG', 'A 35 AMG', 'GLB 35 AMG', 'GLA 35 AMG', 'GLC 43 AMG', 'GLC 63 AMG', 'GLE 63 AMG', 'GLS 63 AMG', 'C 43 AMG', 'GLE 53 AMG'],
       'Lexus': ['ES', 'RX', 'RX 350', 'RX 350h', 'RX 450h', 'RX 500h', 'IS', 'IS 500', 'GS', 'LS', 'LX 600', 'TX 350', 'TX 500h', 'GX 460', 'GX 550', 'NX 350', 'NX 250', 'NX 350h', 'CT 200h'],
       'Acura': ['Integra', 'Integra Type S', 'TLX', 'RDX', 'MDX', 'ILX', 'ZDX'],
-      'Infiniti': ['Q50', 'Q60', 'QX50', 'QX55'],
+      'Infiniti': ['Q50', 'Q60', 'QX50', 'QX55', 'QX60', 'QX80'],
       'Audi': ['A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'Q3', 'Q5', 'Q7', 'Q8', 'S3', 'S4', 'S5', 'SQ5', 'SQ7', 'SQ8', 'RS Q8', 'RS 6 Avant'],
       'Chrysler': ['Pacifica'],
       'Volvo': ['XC60', 'XC90', 'XC40', 'S60', 'V60', 'S90', 'V90'],
       'Mitsubishi': ['Outlander', 'Outlander PHEV', 'Eclipse Cross'],
       'Genesis': ['G70', 'G80', 'G90', 'GV60', 'GV70', 'GV80'],
-      'Porsche': ['Macan'],
-      'Tesla': ['Model 3', 'Model Y'],
-      'Land Rover': ['Discovery Sport', 'Range Rover Evoque'],
-      'Alfa Romeo': ['Giulia', 'Stelvio'],
-      'MINI': ['Cooper Hardtop', 'Countryman']
+      'Porsche': ['Macan', 'Cayenne'],
+      'Tesla': ['Model 3', 'Model Y', 'Model S', 'Model X'],
+      'Land Rover': ['Discovery Sport', 'Range Rover Evoque', 'Defender', 'Range Rover Sport', 'Range Rover', 'Discovery'],
+      'Alfa Romeo': ['Giulia', 'Stelvio', 'Tonale'],
+      'MINI': ['Cooper Hardtop', 'Countryman'],
+      'Jaguar': ['F-Pace', 'E-Pace']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -34205,7 +34206,1561 @@
           { brand: 'MINI spec', part: '19 in + 18 in (pair)', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Size entry — sources agree the F56 front pair is a <b>19 in + 18 in</b> combination and the rear blade is ~10 in, but they CONFLICT on which side gets the 19 (one guide: 18 driver / 19 passenger; compilations reverse it) — so match the blade coming off the car, one of each size. <b>Held:</b> the genuine MINI wiper-set number, and all Countryman wiper data (the F60 uses its own fitment, unverified this pass — do not use these sizes for it). No verified specific listing yet — grey rows.'
-      }
+      },
+      // Batch 256: Porsche Cayenne 2019-24 (12) + Alfa Romeo Tonale 2024-25 (10) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Porsche Cayenne (9Y0 — all engines, one cartridge)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9A719840500',
+        rows: [
+          { brand: 'MAHLE', part: 'OX 1184D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1184D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9A719840500', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One cartridge for EVERY 9Y0 engine — 3.0 V6, 2.9 V6, 4.0 V8 and both hybrids: Porsche kit <b>9A719840500</b> (VAG element 06M115561E / 06M115561H), from MAHLE\'s OX 1184D application list naming the Cayenne (9YA) in all those versions; MANN HU 7049 z, Bosch F026407274 and FRAM CH12129ECO cross it. <b>Trap:</b> the Macan filter 95B115562C / HU 711/51 x is copied onto this car by some specs sites — it is a different car\'s filter. Fit the new housing O-ring that comes in the kit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Engine Air Filter — 2019–2024 Porsche Cayenne (9Y0 — single element, all engines)',
+        oemBrand: 'Porsche (OEM)', oemPart: 'PAB133843A',
+        rows: [
+          { brand: 'MAHLE', part: 'LX 3295/8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 3295/8', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: 'PAB133843A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element <b>PAB133843A</b> — Porsche PET (9Y0 air-filter page) lists it for the Cayenne Model 9Y0 (18-); MAHLE LX 3295/8 is the maker cross. It REPLACES the older 95813384300 — do not order the 958 number as current. <b>Quantity:</b> ONE element for every engine, V8 included — unlike the previous-generation V8 Cayenne, the 9Y0 does not use two. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Cabin Air Filter — 2019–2024 Porsche Cayenne (9Y0, activated carbon)',
+        oemBrand: 'Porsche (OEM)', oemPart: 'PAB81943900',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 31 003 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 31 003 (carbon)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: 'PAB81943900', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Carbon/antiallergic insert <b>PAB81943900</b>, qty 1, passenger footwell — Porsche PET (9Y0 air-conditioner page) for the Cayenne E3/9Y0. MANN CU 31 003 (pollen) / CUK 31 003 (carbon) and MAHLE LA 1294 cross it in maker-data compilations (re-confirm the MANN cross in MANN\'s own catalog before any non-grey use). The carbon element is the factory-fit type. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Spark Plugs — 2019–2024 Porsche Cayenne (9Y0 — V6 engines: 3.0 + 2.9)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9A790560150',
+        rows: [
+          { brand: 'NGK', part: '93560 (SILKGR9A7ES)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '93560 (SILKGR9A7ES)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9A790560150', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6, V6 cars only (3.0 base/E-Hybrid, 2.9 S/GTS). Porsche <b>9A790560150</b> (VAG 06M905606F) — NGK\'s 93560 / SILKGR9A7ES application data names the Cayenne (9YA) 3.0, 2.9 S and 3.0 E-Hybrid against both numbers. A 14 mm bi-hex thin-wall socket is required. <b>Held:</b> the 4.0 V8 plug\'s Porsche number — the circulating \'fits all engines incl. V8\' claim is unprimary and conflicts with NGK V8 application data, so no V8 plug is printed here; V8 cars confirm by VIN. Gap figures are not printed (single-source). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Engine Oil — 2019–2024 Porsche Cayenne (9Y0 — spec split by ENGINE: C20 / C30 / C40)',
+        oemBrand: 'Porsche spec', oemPart: 'C20 0W-20 (3.0 V6) / C30 (2.9 V6) / C40 (4.0 V8)',
+        rows: [
+          { brand: 'Porsche spec', part: 'Engine oil (match your engine spec below)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'Engine oil (match your engine spec below)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From the Cayenne owner\'s manual approvals table — the spec follows the ENGINE, not the trim badge: <b>Porsche C20</b> (VW 508 00/509 00), SAE 0W-20 = 3.0L V6 and 3.0 E-Hybrid; <b>Porsche C30</b> (VW 504 00/507 00), 0W-30/5W-30 = 2.9L V6 (S, and GTS while it was a 2.9); <b>Porsche C40</b> (VW 511 00), 0W-40/5W-40 = 4.0L V8 (Turbo, 2021-on GTS, Turbo GT, Turbo E-Hybrid — and the 2024-on S, which is a V8). The manual\'s own rule: <b>the oil-spec sticker in the engine compartment outranks the manual</b> — read it first. Do not put A40 (a non-particle-filter-market spec) in a US car on the strength of a bottle label. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Brake Fluid — 2019–2024 Porsche Cayenne (9Y0 / E3 — Porsche DOT 4 only)',
+        oemBrand: 'Porsche (OEM)', oemPart: '00004321082',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '00004321082 (DOT 4 LV, 1 L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '00004321082 (DOT 4 LV, 1 L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Porsche <b>00004321082</b> — Porsche\'s own ATI bulletin for the Cayenne E3 (= 9Y0) states this generation \'should only use the new Porsche AfterSales brake fluid\' (a low-viscosity DOT 4 that improves PSM performance in cold temperatures) and that all E3 cars are factory-filled with it. The OLDER Porsche fluid 00004330552 is explicitly not the E3 fill — do not substitute it, and do not use DOT 5 silicone. Change every <b>2 years</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Automatic Transmission Fluid — 2019–2024 Porsche Cayenne (9Y0, 8-speed Tiptronic S / ZF 8HP)',
+        oemBrand: 'Porsche (OEM)', oemPart: '00004321054 (ZF LifeguardFluid 8)',
+        rows: [
+          { brand: 'ZF', part: 'LifeguardFluid 8 (S671.090.312, 1 L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: 'LifeguardFluid 8 (S671.090.312, 1 L)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '00004321054', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 9Y0\'s 8-speed Tiptronic S is a <b>ZF 8HP</b> torque-converter box (8HP65A V6/hybrid, 8HP95A V8) — NOT a PDK and NOT the previous generation\'s Aisin unit. Its fluid is <b>ZF LifeguardFluid 8</b>; ZF\'s own OE-reference list for it names Porsche <b>00004321054</b> (VW/Audi G 060 162 A2). <b>Rejected claim:</b> \'Aisin TR-80SD fluid / Porsche 000043305AC\' belongs to the 958-generation car — never put it in a 9Y0. No generic multi-vehicle ATF that does not name LifeguardFluid 8 / G 060 162 A2. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2023,
+        title: '12V Battery — 2019–2023 Porsche Cayenne (9Y0 — LITHIUM LiFePO4, not AGM)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9Y0915105 (suffix varies — by VIN)',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '9Y0915105 (lithium LiFePO4 — match suffix by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9Y0915105 (lithium LiFePO4 — match suffix by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Chemistry warning — pre-facelift 9Y0 cars are factory-fitted with a <b>12 V LITHIUM (LiFePO4)</b> battery (under a cover in the floor ahead of the passenger seat). The owner\'s manual states the car \'is equipped with a 12-volt lithium battery (LiFePO4)\' and that fitting any other lithium or a lead-acid battery causes significant malfunctions up to total electrical failure. OEM family <b>9Y0915105</b> + a suffix that varies by car — order by VIN. <b>Traps:</b> AGM H7/H8 listings for 2019–2023 Cayennes are carry-overs from the previous generation — wrong chemistry for these cars. <b>Held:</b> the 2024 facelift battery (reported H8 AGM) rests on secondary evidence only and is not printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads — 2019–2024 Porsche Cayenne (9Y0 — two steel-brake designs by PR code)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9Y0698151P (standard brake) — pick your brake below',
+        rows: [
+          { brand: 'Brembo', part: 'P 65 046', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 65 046', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9Y0698151P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brake does your Cayenne have? (disc size / PR code)',
+          helpText: 'Cayenne front pads split by brake OPTION (PR code), not by model name: most V6, E-Hybrid and S cars wear the standard brake (Brembo P 65 046 shape); cars with the larger 19-inch brake (many S/GTS/Turbo builds) wear a different, larger pad (P 65 049 shape). The PR sticker / build sheet settles it — when in doubt, measure the pad coming off the car. PCCB (ceramic) and PSCB cars take different parts that are NOT listed here.',
+          options: [
+            { label: 'Standard brake (most V6 / E-Hybrid / S)', useEntry: true },
+            { label: 'Larger 19-in brake (S / GTS / Turbo builds)', oemBrand: 'Porsche (OEM)', oemPart: '9Y0698151AA (family AA/AT/BE/BF/BH)',
+              rows: [
+                { brand: 'Brembo', part: 'P 65 049', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 65 049', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Porsche (OEM)', part: '9Y0698151AA', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The larger brake: OEM family <b>9Y0698151AA / AT / BE / BF / BH</b>, Brembo <b>P 65 049</b> (210 x 95 mm) in Brembo catalog data — marked \'not for carbon-ceramic brake discs.\'' }
+          ]
+        },
+        companion: 'The standard brake: OEM family <b>9Y0698151P / S / AP</b>, Brembo <b>P 65 046</b> in maker cross data. A base no-suffix family (9Y0698151 / A / AN / T) also exists in Febi cross data — three families under one model name is exactly why the PR code, not the badge, decides. The wear sensor is a separate part. PCCB and PSCB cars are excluded — held. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Rear Brake Pads — 2019–2024 Porsche Cayenne (9Y0 — main family, second family disclosed)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9Y0698451 (family H/K/P/AC)',
+        rows: [
+          { brand: 'Brembo', part: 'P 65 050', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 65 050', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9Y0698451', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Main rear family: OEM <b>9Y0698451 / H / K / P / AC</b> → Brembo <b>P 65 050</b> (US ceramic P65050N), WVA 22468, 130 x 80 mm, prepared for a wear indicator — Brembo\'s own catalog pages it for the Cayenne (9YA). <b>Second family disclosed:</b> cars with the larger rear brake use <b>9Y0698451E / R / AB</b> (Febi cross data) — a different pad; verify by PR code/VIN before ordering. The wear sensor is a separate part. PCCB/PSCB cars excluded. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Front Brake Rotors — 2019–2024 Porsche Cayenne (9Y0 — 350 mm base / 360 mm E-Hybrid, directional L/R)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9Y0615301 (left) / 9Y0615302 (right) — 350 x 34 mm',
+        rows: [
+          { brand: 'Zimmermann', part: '460.4504.52 (left, 350 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Zimmermann', part: '460.4504.52 (left, 350 mm)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9Y0615301 / 9Y0615302 (pair)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Base 3.0 cars: <b>350 x 34 mm</b> front discs, DIRECTIONAL — left <b>9Y0615301</b>, right <b>9Y0615302</b> (Zimmermann 460.4504.52 L / 460.4505.52 R in maker data); a left disc on the right side vents backwards. <b>Bigger systems exist and are not this entry:</b> E-Hybrid and up wear 360 x 36 mm (left 9Y0615301A; Zimmermann 460.4553.54 L / 460.4554.55 R); 390 mm (2021-on base), 410 mm PSCB and 440 mm PCCB discs are HELD — suffixes not primary-verified. Measure your disc before ordering. Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Porsche', model: 'Cayenne', y0: 2019, y1: 2024,
+        title: 'Wiper Blades — 2019–2024 Porsche Cayenne (9Y0 — 26 in + 21 in front pair, 13 in rear)',
+        oemBrand: 'Bosch', oemPart: 'Aerotwin 3397007638 (650 mm + 530 mm set)',
+        rows: [
+          { brand: 'Bosch', part: 'Aerotwin 3397007638 (650 + 530 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Aerotwin 3397007638 (650 + 530 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Size entry — Bosch\'s own fitment for the Cayenne (9YA) and Coupé (9YB) is the Aerotwin set <b>3397007638</b>: <b>650 mm (26 in) driver + 530 mm (21 in) passenger</b>, push-button arm; the rear blade is the 13 in / 330 mm class (Bosch A332H). <b>Conflict disclosed:</b> some US retailer listings show a 26 + 22 in pair for this car — Bosch\'s set governs, but measure the passenger blade coming off the car before ordering. <b>Held:</b> the genuine Porsche wiper-set number. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Alfa Romeo', model: 'Tonale', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Alfa Romeo Tonale (1.3L PHEV — pick your engine below)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68439517AA (1.3L PHEV)',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'W 79', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'W 79', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OC 727', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68439517AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Tonale have?',
+          helpText: 'The two Tonale engines take DIFFERENT oil filters (FCA TSB 01-001-24 parts table, which names the Tonale by name): the 1.3L plug-in hybrid takes 68439517AA; the 2.0L gasoline car takes 04892339BE. Tell them apart by the badge / charge door — the PHEV has a charging port and a 1.3L engine.',
+          options: [
+            { label: '1.3L Plug-in Hybrid', useEntry: true },
+            { label: '2.0L Turbo (gasoline)', oemBrand: 'Mopar (OEM)', oemPart: '04892339BE',
+              rows: [
+                { brand: 'Mopar (OEM)', part: '04892339BE', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mopar (OEM)', part: '04892339BE', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2.0L car: Mopar <b>04892339BE</b> — the leading zero is part of the number (some dealer pages drop it). <b>Held:</b> maker crosses for this filter — none confirmed in a maker catalog this pass, and Giulia/Stelvio crosses are NOT carried over.' }
+          ]
+        },
+        companion: 'The 1.3L PHEV filter: Mopar <b>68439517AA</b> — FEBI\'s catalog for its 108865 names the Tonale and cross-references this number; MANN W 79 and MAHLE OC 727 cross it in maker data. Both numbers come from FCA TSB 01-001-24\'s spare-parts table naming the Tonale (and its Hornet platform twin). Do NOT use a Giulia/Stelvio filter on the strength of the Alfa badge. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Alfa Romeo', model: 'Tonale', y0: 2024, y1: 2025,
+        title: 'Engine Air Filter — 2024–2025 Alfa Romeo Tonale (1.3L PHEV — pick your engine below)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68377763AA (1.3L PHEV)',
+        rows: [
+          { brand: 'MAHLE', part: 'LX 5547', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 5547', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68377763AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Tonale have?',
+          helpText: 'The 1.3L plug-in hybrid and the 2.0L gasoline car take different air elements. The PHEV has a charging port; the 2.0L does not.',
+          options: [
+            { label: '1.3L Plug-in Hybrid', useEntry: true },
+            { label: '2.0L Turbo (gasoline)', oemBrand: 'Mopar (OEM)', oemPart: '68469692AA',
+              rows: [
+                { brand: 'WIX', part: 'WA11508', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'WIX', part: 'WA11508', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Mopar (OEM)', part: '68469692AA', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2.0L car: Mopar <b>68469692AA</b>, crossed by WIX <b>WA11508</b> in WIX\'s own catalog against that OE number.' }
+          ]
+        },
+        companion: 'The 1.3L PHEV element: Mopar <b>68377763AA</b> — MAHLE\'s LX 5547 fitment names the 2024 Tonale 1.3L for it; the Mopar numbers rest on the Hornet/Tonale shared-powertrain dealer schedule plus the maker fitments. Replace every 30,000 miles / 3 years per the maintenance plan. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Alfa Romeo', model: 'Tonale', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Alfa Romeo Tonale (both engines)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68338536AA',
+        rows: [
+          { brand: 'FEBI BILSTEIN', part: '100363', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FEBI BILSTEIN', part: '100363', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68338536AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin filter <b>68338536AA</b> — FEBI BILSTEIN\'s own catalog for its 100363 lists the Alfa Romeo Tonale in the fit list and this number in its OE cross list; the Hornet (the Tonale\'s platform twin) dealer schedule names the same number for both engines. Replace every 12,000 miles. <b>Conflict disclosed:</b> a second Mopar number, 68267921AA (the Renegade/Compass filter family), is claimed for this car by secondary sources and sits in the same maker cross family — it is NOT proven to be the factory Tonale number, so match the old element\'s number and size before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Alfa Romeo', model: 'Tonale', y0: 2024, y1: 2025,
+        title: 'Spark Plugs — 2024–2025 Alfa Romeo Tonale (1.3L PHEV — pick your engine below)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68644215AA (1.3L PHEV)',
+        rows: [
+          { brand: 'NGK', part: 'ILKFR7A8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'ILKFR7A8', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68644215AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Tonale have?',
+          helpText: 'The 1.3L plug-in hybrid and the 2.0L gasoline car take different plugs on different change intervals (40,000 mi vs 60,000 mi). The PHEV has a charging port; the 2.0L does not.',
+          options: [
+            { label: '1.3L Plug-in Hybrid', useEntry: true },
+            { label: '2.0L Turbo (gasoline)', oemBrand: 'Mopar (OEM)', oemPart: '68292346AA',
+              rows: [
+                { brand: 'Mopar (OEM)', part: '68292346AA', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mopar (OEM)', part: '68292346AA', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2.0L car: Mopar <b>68292346AA</b>, set of 4, every 60,000 miles (Hornet/Tonale shared-powertrain dealer schedule). <b>Held:</b> this engine\'s NGK plug type — it was NOT confirmed in a primary source, so no NGK number is printed for the 2.0L; do not assume the 1.3L\'s plug fits it.' }
+          ]
+        },
+        companion: 'Set of 4. The 1.3L PHEV plug: Alfa\'s Tonale Owner\'s Handbook engine tables print \'Spark plugs NGK ILKFR7A8\' for the 1.3L Plug-in Hybrid; the Mopar number <b>68644215AA</b> (replaces 68440226AA, every 40,000 miles) rests on the shared-powertrain Hornet dealer schedule — dealer-grade, flagged as such. Gap/torque figures from blogs are not printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Alfa Romeo', model: 'Tonale', y0: 2024, y1: 2025,
+        title: 'Coolant / Antifreeze — 2024–2025 Alfa Romeo Tonale (Mopar OAT, MS.90032)',
+        oemBrand: 'Mopar spec', oemPart: 'MS.90032 OAT (10 Year / 150,000 Mile formula)',
+        rows: [
+          { brand: 'Mopar spec', part: 'OAT coolant meeting MS.90032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar spec', part: 'OAT coolant meeting MS.90032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Tonale owner\'s manual specifies <b>Mopar Antifreeze/Coolant, 10 Year/150,000 Mile Formula OAT, meeting MS.90032</b> for the engine circuit AND the battery/power-electronics circuits. Capacities (manual): 1.3L engine 5.9 qt, battery/power electronics 7.4 qt (dealer service); 2.0L engine 7 qt, low-temperature circuit 2.3 qt. Never mix OAT with HOAT or conventional green coolant. <b>Held:</b> the bottled Mopar concentrate/premix SKU — not confirmed on a Mopar catalog page this pass. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Alfa Romeo', model: 'Tonale', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Alfa Romeo Tonale (DOT 4)',
+        oemBrand: 'Mopar spec', oemPart: 'DOT 4 (Tutela Top Evo)',
+        rows: [
+          { brand: 'Mopar spec', part: 'DOT 4 brake fluid (Tutela Top Evo)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar spec', part: 'DOT 4 brake fluid (Tutela Top Evo)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Tonale owner\'s manual\'s chassis-fluids table specifies <b>Mopar DOT 4 (Tutela Top Evo)</b> for the brake master cylinder, both engines. Change every <b>2 years</b> per the maintenance plan. DOT 5 silicone is never a substitute. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Alfa Romeo', model: 'Tonale', y0: 2024, y1: 2025,
+        title: 'Automatic Transmission Fluid — 2024–2025 Alfa Romeo Tonale (1.3L PHEV 6-speed — pick your transmission below)',
+        oemBrand: 'Mopar spec', oemPart: 'AW-1 ATF (1.3L PHEV 6-speed)',
+        rows: [
+          { brand: 'Mopar spec', part: 'AW-1 Automatic Transmission Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar spec', part: 'AW-1 Automatic Transmission Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Tonale have?',
+          helpText: 'The two Tonales use different automatics with different fluids (owner manual chassis-fluids table): the 1.3L plug-in hybrid has a 6-speed hybrid automatic taking AW-1; the 2.0L gasoline car has a 9-speed automatic taking Mopar ZF 8 & 9 Speed ATF. The fluids are NOT interchangeable.',
+          options: [
+            { label: '1.3L PHEV — 6-speed hybrid automatic', useEntry: true },
+            { label: '2.0L — 9-speed automatic', oemBrand: 'Mopar spec', oemPart: 'ZF 8 & 9 Speed ATF',
+              rows: [
+                { brand: 'Mopar spec', part: 'ZF 8 & 9 Speed ATF', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mopar spec', part: 'ZF 8 & 9 Speed ATF', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2.0L car: \'Use only Mopar ZF 8 & 9 Speed ATF Automatic Transmission Fluid, or equivalent\' (owner manual). Its PTU and rear differential take Mopar Synthetic Axle Lubricant SAE 75W-90 (API GL-5) — a separate fluid, not ATF.' }
+          ]
+        },
+        companion: 'The 1.3L PHEV: \'Use only Mopar <b>AW-1</b> Automatic Transmission Fluid, or equivalent\' (owner manual) — the hybrid 6-speed is an AW-1 box; a generic multi-vehicle ATF that does not name AW-1 is not verified for it. The PHEV has no mechanical rear differential (the rear axle is the e-motor), so there is no rear-diff fluid service on that car. <b>Held:</b> the bottled Mopar SKUs for both fluids. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Alfa Romeo', model: 'Tonale', y0: 2024, y1: 2025,
+        title: 'Engine Oil — 2024–2025 Alfa Romeo Tonale (MS-13340 — 0W-30 for 1.3L, 5W-30 for 2.0L)',
+        oemBrand: 'Mopar spec', oemPart: 'MS-13340 — 0W-30 (1.3L PHEV) / 5W-30 (2.0L)',
+        rows: [
+          { brand: 'Mopar spec', part: 'Engine oil meeting MS-13340 (match your grade below)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar spec', part: 'Engine oil meeting MS-13340 (match your grade below)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH grades, from the Tonale owner\'s manual fluids table — both engines spec <b>MS-13340</b> full synthetic, but the GRADE splits: <b>1.3L PHEV = SAE 0W-30</b> (Mopar quart 68523988AA per FCA TSB 01-001-24); <b>2.0L = SAE 5W-30</b>, API SP / GF-6A (Mopar quart 68523981AA). Capacity 5 qt with filter, both engines. <b>Correction worth knowing:</b> the 2.0L does NOT take 0W-30 in US spec, whatever a generic oil finder says — the manual\'s table governs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Alfa Romeo', model: 'Tonale', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Alfa Romeo Tonale (Group 47 / H5 AGM — read the label)',
+        oemBrand: 'Alfa Romeo spec', oemPart: 'Group 47 (H5) AGM, 650 CCA (Mopar number held)',
+        rows: [
+          { brand: 'Alfa Romeo spec', part: 'Group 47 (H5) AGM battery', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Alfa Romeo spec', part: 'Group 47 (H5) AGM battery', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Interstate Batteries\' fitment for the Tonale is a single one: <b>Group 47 (H5), AGM, 650 CCA</b>. <b>Conflict disclosed:</b> one Hornet dealer page claims a Group 51R AGM for the platform twin, but that page contradicts the owner manual and FCA\'s TSB on several other specs and is not trusted over the battery maker\'s fitment — read the group size and CCA off the old battery\'s label before ordering either way. An AGM is required (start-stop / hybrid support); do not downgrade to a conventional battery. <b>Held:</b> the genuine Mopar battery number. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Alfa Romeo', model: 'Tonale', y0: 2024, y1: 2025,
+        title: 'Wiper Blades — 2024–2025 Alfa Romeo Tonale (26 in + 20 in front pair, 14 in rear)',
+        oemBrand: 'Bosch', oemPart: 'Aerotwin A 621 S (650 mm + 500 mm set)',
+        rows: [
+          { brand: 'Bosch', part: 'Aerotwin A 621 S (650 + 500 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Aerotwin A 621 S (650 + 500 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Size entry — Bosch\'s fitment for the Tonale is the Aerotwin set <b>A 621 S</b>: <b>650 mm (26 in) driver + 500 mm (20 in) passenger</b>, Top Lock fitting; the rear blade is Bosch <b>H352, 14 in (350 mm)</b>. <b>Held:</b> the Mopar front wiper number (a circulating 68606998AA rests on a non-primary compilation only). No verified specific listing yet — grey rows.'
+      },
+      // Batch 257: Tesla Model S 2021-24 (11) + Model X 2021-24 (11) — built 2026-12-07.
+{
+        partId: 'cabin-air-filter', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Cabin Air Filter — 2021–2024 Tesla Model S (refresh/Palladium)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1688910-00-C',
+        rows: [
+          { brand: 'Febi', part: '197874', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Febi', part: '197874', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1688910-00-C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'ONE single in-cabin filter — Tesla <b>1688910-00-C</b> — in the passenger-footwell HVAC module (Febi\'s own catalog crosses its 197874 activated-carbon filter, 230 × 208 × 30 mm, to this number for Model S 2021+ AND Model X 2021+; Tesla Shop sells the same filter for both 2021+ cars, one required, replace every 2 years). Tool-free swap on the refresh cars; airflow arrows point to the rear. <b>Traps:</b> the Model 3/Y in-cabin PAIR (1107681-00-A) does not fit, and the pre-2021 Model S filter (1072736-00-A/B family) is a different part. The frunk HEPA filter is a separate service (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Cabin Air Filter — 2021–2024 Tesla Model X (refresh/Palladium)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1688910-00-C',
+        rows: [
+          { brand: 'Febi', part: '197874', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Febi', part: '197874', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1688910-00-C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'ONE single in-cabin filter — Tesla <b>1688910-00-C</b> — in the passenger-footwell HVAC module (Febi\'s own catalog crosses its 197874 activated-carbon filter, 230 × 208 × 30 mm, to this number for Model X 2021+ AND Model S 2021+; Tesla Shop sells the same filter for both 2021+ cars, one required, replace every 2 years). Tool-free swap on the refresh cars; airflow arrows point to the rear. <b>Traps:</b> the Model 3/Y in-cabin PAIR (1107681-00-A) does not fit, and the pre-refresh Model X filter is a different part. The frunk HEPA + carbon filters are a separate service (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'HEPA Filter Assembly — 2021–2024 Tesla Model S (Bioweapon Defense Mode)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1750575-00-C (HEPA filter assembly; -00-B earlier revision)',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1750575-00-C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1750575-00-C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The big frunk-mounted HEPA filter assembly <b>1750575-00-C</b> (Tesla EPC line; the Palladium Service Manual carries the \'Filter - HEPA\' remove-and-replace procedure) — replace every 3 years per Tesla\'s DIY guide (every year in China). <b>Held:</b> the bare filter-element number seen in secondary sources was NOT verified from a Tesla source, so only the assembly number is published. <b>Traps:</b> this is a DIFFERENT service from the in-cabin filter (1688910-00-C) — neither replaces the other; and the housing assembly (1609625-00-B) is not the filter — do not order a housing for a filter service. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'HEPA Filter Assembly — 2021–2024 Tesla Model X (Bioweapon Defense Mode)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1750575-00-C (HEPA filter assembly; -00-B earlier revision)',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1750575-00-C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1750575-00-C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The big frunk-mounted HEPA filter assembly <b>1750575-00-C</b> (Tesla EPC line; the Palladium Service Manual carries the \'Filter - HEPA\' remove-and-replace procedure) — replace every 3 years per Tesla\'s DIY guide (every year in China). On Model X, Tesla\'s documentation has the activated-carbon filters replaced TOGETHER with the HEPA filter — <b>held:</b> the carbon filters\' own part number was not verified from a Tesla source this pass, and the bare HEPA element number seen in secondary sources is likewise unpublished; only the assembly number is printed. <b>Trap:</b> this is a DIFFERENT service from the in-cabin filter (1688910-00-C) — neither replaces the other. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Wiper Blades — 2021–2024 Tesla Model S (26″ / 20″ — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: '26 in driver / 20 in passenger (blade number held)',
+        rows: [
+          { brand: 'Tesla spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: '20 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Tesla\'s Model S Owner\'s Manual: driver blade <b>26 in / 650 mm</b>, passenger <b>20 in / 500 mm</b>, connector must match the original; replace at least yearly (Bosch\'s 2025 catalog independently lists 26/20 for 2021–2024 Model S). <b>Traps:</b> the 28″/18″ pairing sold for Model S is the 2012–2020 car — wrong for the refresh; and the Model X passenger blade is 21 in, not 20 — there is no shared S/X wiper set. <b>Held:</b> the Tesla blade part number (no Tesla catalog page tied a SKU to a side/revision this pass). No rear wiper. Grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Wiper Blades — 2021–2024 Tesla Model X (26″ / 21″ — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: '26 in driver / 21 in passenger (blade number held)',
+        rows: [
+          { brand: 'Tesla spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: '21 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Tesla\'s Model X Owner\'s Manual (2021+): driver blade <b>26 in / 650 mm</b>, passenger <b>21 in / 530 mm</b>; replace at least yearly. The washer system is INTEGRATED into the Model X blades (jets/hose on the blade itself) — a plain beam blade without the washer fitting is not a like-for-like swap. <b>Traps:</b> the Model S passenger blade is 20 in, not 21 — no shared S/X set; 28″/18″ listings are legacy-car fitment. <b>Held:</b> the Tesla blade part number (no Tesla catalog page tied a SKU to a side/revision this pass). No rear wiper. Grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Low-Voltage Battery (lithium) — 2021–2024 Tesla Model S (spec — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: 'Lithium-ion LV battery (part number held)',
+        rows: [
+          { brand: 'Tesla spec', part: 'Lithium LV battery', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Lithium LV battery', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — EVERY 2021–2024 Model S uses a proprietary LITHIUM-ION low-voltage battery: Tesla\'s Palladium Service Manual (\'Battery - LV (Remove and Replace)\', \'LV Battery - Recover\') names it the Li-ion LV battery throughout, with a \'Learn New Battery\' routine required after replacement. There is NO lead-acid variant in the refresh range and NO owner DIY procedure — Tesla says attempt LV battery recovery (Toolbox) before replacing. <b>Traps:</b> a 12V lead-acid battery will not work in this car, and the Model 3/Y lead-acid number 1129182-00-B must never be used for it. <b>Held:</b> the lithium unit\'s Tesla part number — no Tesla source retrieved this pass publishes it. Grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Low-Voltage Battery (lithium) — 2021–2024 Tesla Model X (spec — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: 'Lithium-ion LV battery (part number held)',
+        rows: [
+          { brand: 'Tesla spec', part: 'Lithium LV battery', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Lithium LV battery', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — EVERY 2021–2024 Model X uses a proprietary LITHIUM-ION low-voltage battery: Tesla\'s Palladium Service Manual (\'Battery - LV (Remove and Replace)\', \'LV Battery - Recover\') names it the Li-ion LV battery throughout, with a \'Learn New Battery\' routine required after replacement. There is NO lead-acid variant in the refresh range and NO owner DIY procedure — Tesla says attempt LV battery recovery (Toolbox) before replacing. <b>Traps:</b> a 12V lead-acid battery will not work in this car, and the Model 3/Y lead-acid number 1129182-00-B must never be used for it. <b>Held:</b> the lithium unit\'s Tesla part number — no Tesla source retrieved this pass publishes it. Grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Brake Fluid — 2021–2024 Tesla Model S (DOT 4)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1012041-10-C',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1012041-10-C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1012041-10-C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Tesla <b>1012041-10-C</b> — DOT 4, BASF Hydraulan 404, the APPROVED fluid in the Palladium Service Manual\'s Fluids table (the table Tesla publishes for these 2021+ cars — not a Model 3/Y assumption). <b>The cap lies by omission:</b> the filler cap is marked \'DOT 3\' — Tesla\'s manual says that is only the MINIMUM requirement. Never DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Brake Fluid — 2021–2024 Tesla Model X (DOT 4)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1012041-10-C',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1012041-10-C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1012041-10-C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Tesla <b>1012041-10-C</b> — DOT 4, BASF Hydraulan 404, the APPROVED fluid in the Model X Palladium Service Manual\'s Fluids table, retrieved from Tesla\'s own manual for this car. <b>The cap lies by omission:</b> the filler cap is marked \'DOT 3\' — Tesla\'s manual says that is only the MINIMUM requirement. Never DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Coolant — 2021–2024 Tesla Model S (G-48)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1029320-00-A',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1029320-00-A (G-48, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1029320-00-A (G-48, 1 gal)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Valvoline Zerex', part: 'G48 (861583 concentrate)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Battery/drive coolant <b>1029320-00-A</b> — <b>G-48</b> ethylene-glycol HOAT, blue, 50/50 premix (\'do not add water\'; concentration must stay 50–60%): the Palladium Service Manual fluids table lists this number, and the Model S Owner\'s Manual confirms the G-48 HOAT chemistry by name. Valvoline\'s Zerex G48 states it meets Tesla\'s spec (its concentrate 861583 must be mixed 50/50 — the premix jug is a different SKU). <b>Warning:</b> Tesla\'s manual says do NOT remove the filler cap or top up — low coolant means contact Tesla; this is a spec entry, not a top-up invitation. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Coolant — 2021–2024 Tesla Model X (G-48)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1029320-00-A',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1029320-00-A (G-48, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1029320-00-A (G-48, 1 gal)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Valvoline Zerex', part: 'G48 (861583 concentrate)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Battery/drive coolant <b>1029320-00-A</b> — <b>G-48</b> ethylene-glycol HOAT, blue, 50/50 premix (\'do not add water\'; concentration must stay 50–60%), from the Model X Palladium Service Manual\'s Fluids table, retrieved from Tesla\'s own manual for this car. Valvoline\'s Zerex G48 states it meets Tesla\'s spec (its concentrate 861583 must be mixed 50/50 — the premix jug is a different SKU). <b>Warning:</b> Tesla\'s manual says do NOT remove the filler cap or top up — low coolant means contact Tesla; this is a spec entry, not a top-up invitation. (The orange HTF-LS note in Tesla\'s fluids table concerns Texas-built Model Y — not this car.) No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Front Brake Pads — 2021–2024 Tesla Model S (spec — pad-kit number held)',
+        oemBrand: 'Tesla spec', oemPart: 'Front pads, 10.5 mm new / 2.3 mm limit (pad-kit number held)',
+        rows: [
+          { brand: 'Tesla spec', part: 'Front brake pad set (380 mm rotor cars)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Front brake pad set (380 mm rotor cars)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Tesla\'s Palladium Service Manual Brakes table: front caliper is a four-piston FIXED (Brembo) unit; front pad thickness <b>new 10.5 mm, service limit 2.3 mm</b> (excluding back plate). Long Range and Plaid use the SAME brakes — there is no separate Plaid pad. Rear pads, same table: new 8.5 mm, limit 2.7 mm (rear pad spec published here as a note; standalone rear-pad entry deferred). <b>Held:</b> the Tesla pad-kit part number — no Tesla EPC page or Brembo OE catalog page retrieved this pass publishes it, and big-brake-kit pads sold as upgrades are NOT OE replacements. <b>Trap:</b> pre-2021 Model S pads fit a 355 mm rotor car — different brakes. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Front Brake Pads — 2021–2024 Tesla Model X (spec — pad-kit number held)',
+        oemBrand: 'Tesla spec', oemPart: 'Front pads, 10.5 mm new / 2.3 mm limit (pad-kit number held)',
+        rows: [
+          { brand: 'Tesla spec', part: 'Front brake pad set (395 mm rotor cars)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Front brake pad set (395 mm rotor cars)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Palladium brake package: front caliper four-piston FIXED (Brembo); front pad thickness <b>new 10.5 mm, service limit 2.3 mm</b> (excluding back plate) per Tesla\'s Palladium Service Manual Brakes table. Long Range and Plaid use the SAME brakes. Rear pads, same table: new 8.5 mm, limit 2.7 mm (published here as a note; standalone rear-pad entry deferred). <b>Both-designs warning:</b> the Model X front rotor is 395 mm where the Model S is 380 mm — do NOT order Model S front brake parts for this car on a shared-platform assumption. <b>Held:</b> the Tesla pad-kit part number — no Tesla EPC page or Brembo OE catalog page retrieved this pass publishes it. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Front Brake Rotors — 2021–2024 Tesla Model S (380 mm — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: '380 × 32 mm (service limit 30 mm) — rotor number held',
+        rows: [
+          { brand: 'Tesla spec', part: 'Front rotor 380 × 32 mm', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Front rotor 380 × 32 mm', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — front rotor <b>380 × 32 mm</b>, service limit <b>30 mm</b>, runout max 0.050 mm, from Tesla\'s Palladium Service Manual Brakes specifications (same brakes on Long Range and Plaid). <b>Traps:</b> the pre-2021 Model S front rotor is 355 mm — a different car; and the Model X front rotor is 395 mm — do not cross the two refresh cars either. <b>Held:</b> the Tesla rotor part number (no EPC page retrieved this pass). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Front Brake Rotors — 2021–2024 Tesla Model X (395 mm — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: '395 × 32 mm (service limit 30 mm) — rotor number held',
+        rows: [
+          { brand: 'Tesla spec', part: 'Front rotor 395 × 32 mm', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Front rotor 395 × 32 mm', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — front rotor <b>395 × 32 mm</b>, service limit <b>30 mm</b>: the Model X runs a LARGER front rotor than the Model S (380 mm) on the same Palladium brake package (thickness and limits match Tesla\'s Palladium Brakes table; the 395 mm diameter is corroborated by two independent compilations of Tesla\'s Palladium brake data). <b>Trap:</b> Model S front rotors do NOT fit this car despite the shared platform — measure before ordering anything sold as \'S/X\'. <b>Held:</b> the Tesla rotor part number (no EPC page retrieved this pass). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Rear Brake Rotors — 2021–2024 Tesla Model S (365 mm — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: '365 × 28 mm (service limit 26 mm) — rotor number held',
+        rows: [
+          { brand: 'Tesla spec', part: 'Rear rotor 365 × 28 mm', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Rear rotor 365 × 28 mm', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — rear rotor <b>365 × 28 mm</b>, service limit <b>26 mm</b>, single-piston floating caliper with the parking brake integrated, from Tesla\'s Palladium Service Manual Brakes specifications. The rear brake is the one brake part the refresh Model S and Model X genuinely share (same 365 mm rotor). <b>Held:</b> the Tesla rotor part number (no EPC page retrieved this pass). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Rear Brake Rotors — 2021–2024 Tesla Model X (365 mm — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: '365 × 28 mm (service limit 26 mm) — rotor number held',
+        rows: [
+          { brand: 'Tesla spec', part: 'Rear rotor 365 × 28 mm', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Rear rotor 365 × 28 mm', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — rear rotor <b>365 × 28 mm</b>, service limit <b>26 mm</b>, single-piston floating caliper with the parking brake integrated, per Tesla\'s Palladium Service Manual Brakes specifications. The rear brake is the one brake part the refresh Model X and Model S genuinely share (same 365 mm rotor) — the FRONT brakes differ (395 mm here vs 380 mm on the S). <b>Held:</b> the Tesla rotor part number (no EPC page retrieved this pass). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Key Fob Battery — 2021–2024 Tesla Model S (CR2330)',
+        oemBrand: 'Tesla spec', oemPart: 'CR2330 3V',
+        rows: [
+          { brand: 'Tesla spec', part: 'CR2330 3V', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'CR2330 3V', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The refresh Model S key fob takes ONE <b>CR2330 3V</b> cell, \'+\' side up — Tesla\'s Model S Owner\'s Manual (2021+) verifies it for this car by name. Battery life ~1 year. <b>Traps:</b> the pre-2021 Model S fob takes CR2032, the Model X fob takes CR2354, and the Model 3/Y fob takes CR2032 — three different cells across the Tesla range, none interchangeable. (Most cars are driven on phone key / key card; the fob is an accessory on refresh cars.) No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Key Fob Battery — 2021–2024 Tesla Model X (CR2354)',
+        oemBrand: 'Tesla spec', oemPart: 'CR2354 3V',
+        rows: [
+          { brand: 'Tesla spec', part: 'CR2354 3V', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'CR2354 3V', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Model X key fob takes ONE <b>CR2354 3V</b> cell, \'+\' side up — Tesla\'s Model X Owner\'s Manual (2021+) and Tesla\'s Model X DIY guide verify it for this car by name; Tesla recommends Panasonic. Battery life ~1 year. Slide the cell in at an angle against the positive-contact spring — do not press it straight down onto the contact. <b>Traps:</b> the refresh Model S fob takes CR2330 and the Model 3/Y fob CR2032 — three different cells across the range. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Tires — 2021–2024 Tesla Model S (staggered 19″ / 21″)',
+        oemBrand: 'Tesla spec', oemPart: '19″: 255/45R19 F / 285/40R19 R · 21″: 265/35ZR21 F / 295/30ZR21 R',
+        rows: [
+          { brand: 'Tesla spec', part: '255/45R19 (front, 19 in wheels)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: '285/40R19 (rear, 19 in wheels)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Tesla spec', part: '265/35ZR21 (front, 21 in wheels)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: '295/30ZR21 (rear, 21 in wheels)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes from Tesla\'s Model S Owner\'s Manual (Wheels and Tires): <b>19″ — 255/45R19 front / 285/40R19 rear</b> (42 psi) on 19 × 9.5J / 19 × 10.5J wheels; <b>21″ — 265/35ZR21 front / 295/30ZR21 rear</b> (40 psi). <b>Third factory fitment:</b> the 2023+ Track Package / Zero G 20″ setup runs 285/35R20 front / 305/30R20 rear — check which package the car has before ordering. STAGGERED fitment: fronts and rears differ and cannot be rotated front-to-back; never order four identical tires. Lug nut torque <b>129 lb-ft / 175 Nm</b>, 21 mm socket (Owner\'s Manual). Always confirm against the driver-door Tire Information label. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Tesla', model: 'Model X', motor: 'Electric', y0: 2021, y1: 2024,
+        title: 'Tires — 2021–2024 Tesla Model X (staggered 20″ / 22″)',
+        oemBrand: 'Tesla spec', oemPart: '20″: 265/45R20 F / 275/45R20 R · 22″: 265/35R22 F / 285/35R22 R',
+        rows: [
+          { brand: 'Tesla spec', part: '265/45R20 (front, 20 in wheels)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: '275/45R20 (rear, 20 in wheels)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Tesla spec', part: '265/35R22 (front, 22 in wheels)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: '285/35R22 (rear, 22 in wheels)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes from Tesla\'s Model X Owner\'s Manual (Wheels and Tires): <b>20″ — 265/45R20 front (108/V) / 275/45R20 rear (110/V)</b>; <b>22″ — 265/35R22 front (102/W) / 285/35R22 rear (106/W)</b>, on 20/22 × 9.0J front and × 10.0J rear wheels. STAGGERED fitment: fronts and rears differ and cannot be rotated front-to-back; never order four identical tires. Lug nut torque <b>129 lb-ft / 175 Nm</b>, 21 mm socket (Owner\'s Manual). Pressures are on the driver-door Tire and Loading Information label — follow the label, not the tire sidewall. No verified specific listing yet — grey rows.'
+      },
+      // Batch 258: Land Rover Defender L663 2020-24 (10) + Range Rover Sport L494 2018-22 (10) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Land Rover', model: 'Defender', engine: '2.0L Ingenium (P300)', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Land Rover Defender (P300, 2.0L Ingenium, cartridge)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR073669',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element for the P300 2.0 Ingenium — <b>LR073669</b> (Jaguar form JDE37128), verified for the Defender 90/110 New Gen (L663) 2.0L by name in Atlantic British\'s oil-change kit fitment (\'2.0L Ingenium I4 Engines Only\'), with MANN HU 6024 z / MAHLE OX 1138D maker crosses. <b>Trap:</b> the P400 3.0 I6 takes a different element (next entry) — do not order this one for a six-cylinder car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Land Rover', model: 'Defender', engine: '3.0L Ingenium I6 (P400)', y0: 2020, y1: 2024,
+        title: 'Oil Filter — 2020–2024 Land Rover Defender (P400, 3.0L Ingenium I6, cartridge)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR133455',
+        rows: [
+          { brand: 'MAHLE', part: 'OX 1338D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1338D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR133455', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element for the P400 3.0 Ingenium I6 — <b>LR133455</b>, from JLR\'s own recall service instruction N939, which lists this exact element for Ingenium I6 cars and names the Defender (2020–2025) in the affected population. (The filter CAP, LR133514, is a separate service part — not the filter.) MAHLE OX 1338D is a cross-listing cross. <b>Trap:</b> the P300 2.0 car takes LR073669, not this element. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Land Rover', model: 'Defender', y0: 2020, y1: 2024,
+        title: 'Engine Air Filter — 2020–2024 Land Rover Defender (L663, all petrol engines)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR129322',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 35017', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 35017', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR129322', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One element for the whole L663 petrol range — <b>LR129322</b> (346 x 163 x 58 mm). Purflux\'s own maker sheet for its A2745 lists the Defender (L663) P300, P400 MHEV and P525 together for this element and prints ROVER LR129322 in its OE cross block, with MANN C 35017 / Hengst E2184L crosses. No engine split on this car — P300 and P400 take the same filter. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Land Rover', model: 'Defender', y0: 2020, y1: 2024,
+        title: 'Cabin Air Filter — 2020–2024 Land Rover Defender (L663)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR133345',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 21016 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 21016 (carbon)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR133345', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin filter <b>LR133345</b> (206 x 202 x 35 mm) — Purflux\'s own maker sheet for its CF12888 names \'LAND ROVER DEFENDER (L663)\' and prints ROVER LR133345 with the MANN CUK 21016 cross. Fits 90, 110 and 130. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Land Rover', model: 'Defender', engine: '2.0L Ingenium (P300)', y0: 2020, y1: 2024,
+        title: 'Spark Plugs — 2020–2024 Land Rover Defender (P300 2.0 / P400 3.0 I6 — same NGK plug, pick your engine)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR091617 (P300) — pick your engine below',
+        rows: [
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR091617', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Defender have? (plug quantity differs)',
+          helpText: 'Both Defender petrol engines take the SAME NGK plug — the difference is how many you need: the P300 2.0 four-cylinder takes 4, the P400 3.0 six-cylinder takes 6. The engine is on the door-jamb / under-bonnet data and your registration paperwork.',
+          options: [
+            { label: 'P300 — 2.0L four-cylinder (set of 4)', useEntry: true },
+            { label: 'P400 — 3.0L six-cylinder (set of 6)', oemBrand: 'NGK (OE plug)', oemPart: 'SILZKAR8G7Y (93710)',
+              rows: [
+                { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Set of 6. NGK\'s application list names the Defender (L663) P400 I6 MHEV (PT306) for the <b>SILZKAR8G7Y</b> — the same 12 mm plug as the P300. A specialist JLR listing gives the Land Rover pack reference as LR178881 for these Defender plugs; that number rests on that one specialist source, so the maker-verified NGK part is the ordering number here.' }
+          ]
+        },
+        companion: 'Set of 4 for the P300. Plug <b>LR091617</b> — NGK\'s application list names the Defender (L663) P300 Si4 (PT204) for the 12 mm <b>SILZKAR8G7Y</b> (factory gap 0.7 mm per NGK spec data), and LR091617 is the Ingenium platform\'s OE plug number. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Land Rover', model: 'Defender', y0: 2020, y1: 2024,
+        title: 'Coolant / Antifreeze — 2020–2024 Land Rover Defender (STJLR.651.5003)',
+        oemBrand: 'Land Rover spec', oemPart: 'STJLR.651.5003 (50/50 OAT)',
+        rows: [
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — JLR specification <b>STJLR.651.5003</b>, a 50/50 mix of water and long-life OAT antifreeze year-round, from JLR\'s own TOPIx handbook fluids page. Colour is typically orange/pink — do NOT buy by colour. <b>Never</b> top up with conventional antifreeze. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Land Rover', model: 'Defender', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Land Rover Defender (DOT 4, ISO 4925 Class 6)',
+        oemBrand: 'Land Rover spec', oemPart: 'DOT 4 ISO 4925 Class 6',
+        rows: [
+          { brand: 'Land Rover spec', part: 'DOT 4 Class 6 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'DOT 4 Class 6 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT 4 meeting ISO 4925 Class 6</b> (low-viscosity), Land Rover brake fluid recommended, per the current JLR handbook fluid table. <b>Honest scope:</b> that table is a JLR-wide handbook spec, not an L663-specific page — flagged here as such. Replace on a time schedule regardless of mileage. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Land Rover', model: 'Defender', y0: 2020, y1: 2024,
+        title: 'Transmission Fluid — 2020–2024 Land Rover Defender (ZF 8HP, LifeguardFluid 8)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR023288 (ZF LifeguardFluid 8)',
+        rows: [
+          { brand: 'ZF', part: 'LifeguardFluid 8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: 'LifeguardFluid 8', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR023288', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Defender\'s ZF 8-speed (8HP) takes <b>ZF LifeguardFluid 8</b> ONLY: ZF\'s own approved-oils list for the 8HP names \'Land Rover Oil No. LR023288\' among the only approved oils, and L663 lubricant guides state the same pairing for this car by name. Level is set at a specified fluid temperature with the engine running — workshop procedure, not a dipstick fill. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Land Rover', model: 'Defender', engine: '2.0L Ingenium (P300)', y0: 2020, y1: 2024,
+        title: 'Engine Oil — 2020–2024 Land Rover Defender (P300 / P400 petrol, 0W-20)',
+        oemBrand: 'Land Rover spec', oemPart: 'SAE 0W-20 — STJLR.51.5122 (superseded by STJLR.03.5006)',
+        rows: [
+          { brand: 'Land Rover spec', part: '0W-20 STJLR.03.5006', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: '0W-20 STJLR.03.5006', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — both Defender petrol engines take <b>SAE 0W-20 meeting STJLR.51.5122</b>; JLR\'s service note supersedes that approval with <b>STJLR.03.5006</b> — any oil carrying the current STJLR.03.5006 approval is the correct fill (the Defender L663 2.0 oil-change kit oil is exactly this spec). <b>Capacity:</b> 7.4 qt with filter is quoted for the P300 2.0 by the kit maker; the P400 capacity was not handbook-verified this pass, so no P400 capacity is printed — fill to the level check. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Land Rover', model: 'Defender', y0: 2020, y1: 2024,
+        title: 'Front Brake Pads — 2020–2024 Land Rover Defender (brake-package split — both designs)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR134644 (standard brakes) — pick your brake package below',
+        rows: [
+          { brand: 'Brembo', part: 'P 44 028', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 44 028', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR134644', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your Defender have? (brake package)',
+          helpText: 'Front pads split by BRAKE PACKAGE, not trim: standard brakes take one pad, the Brembo package (380 mm front discs, Brembo-branded calipers) takes a completely different one. Measure the front disc diameter — about 380 mm plus a Brembo caliper settles it. When in doubt, the brake package is on the build data a Land Rover parts counter can read from your VIN.',
+          options: [
+            { label: 'Standard brakes', useEntry: true },
+            { label: 'Brembo brakes (380 mm discs)', oemBrand: 'Land Rover (OEM)', oemPart: 'LR160069',
+              rows: [
+                { brand: 'Brembo', part: 'P 44 023', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 44 023', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR160069', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The Brembo-package car: <b>LR160069</b> — the current number in the chain LR016684 &gt; LR020362 &gt; LR083935 &gt; LR093886 &gt; LR114004 &gt; LR160069, tied to the Defender L663 with 380 mm Brembo brakes by a Hella/JLR listing that also names Brembo <b>P 44 023</b> as the alternative; Brembo\'s own fitment for P 44 023 lists LR160069 among its OE references.' }
+          ]
+        },
+        companion: 'The standard-brake car: <b>LR134644</b> (family incl. LR128251 / LR134638) — Delphi\'s maker cross data names the Defender (L663) P300 and P400 I6 rows for this pad family and crosses it to Brembo <b>P 44 028</b> (WVA 22485/22486). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Land Rover', model: 'Range Rover Sport', engine: '3.0L V6 SC / 5.0L V8 SC', y0: 2018, y1: 2022,
+        title: 'Oil Filter — 2018–2022 Land Rover Range Rover Sport (3.0 V6 / 5.0 V8 Supercharged, cartridge)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR011279',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 8008 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 8008 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 774D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR011279', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element for the supercharged V6/V8 (L494) — <b>LR011279</b> (family LR019477): MANN-FILTER\'s cross data ties its HU 8008 z to LR011279 with the Range Rover Sport among its fit vehicles, MAHLE cross OX 774D. <b>Traps:</b> LR013148 is the 3.0 DIESEL cartridge for this car — not a US petrol fitment; the 2019–2022 Ingenium I6 cars take LR133455 (next entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Land Rover', model: 'Range Rover Sport', engine: '3.0L Ingenium I6', y0: 2019, y1: 2022,
+        title: 'Oil Filter — 2019–2022 Land Rover Range Rover Sport (3.0L Ingenium I6, cartridge)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR133455',
+        rows: [
+          { brand: 'MAHLE', part: 'OX 1338D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1338D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR133455', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element for the Ingenium I6 cars (P360/P400, 2019–2022) — <b>LR133455</b>, from JLR\'s own recall service instruction N939, which names the Range Rover Sport (L494) 2019–2022 in the Ingenium I6 population for this exact element. MAHLE OX 1338D is a cross-listing cross. <b>Trap:</b> V6/V8 supercharged cars take LR011279, not this element. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Land Rover', model: 'Range Rover Sport', y0: 2018, y1: 2022,
+        title: 'Engine Air Filter — 2018–2022 Land Rover Range Rover Sport (L494)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR011593',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 35 126', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 35 126', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4397', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR011593', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element <b>LR011593</b> (engine form AH42-9610-AA; a later form LR161843 appears in the same cross lists) — maker cross listings for the Range Rover Sport (L494) carry this OE number with MANN C 35 126 / MAHLE LX 4397 / Purflux A1801 crosses together. Check how many elements your car\'s intake layout uses before ordering a quantity. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Land Rover', model: 'Range Rover Sport', y0: 2018, y1: 2022,
+        title: 'Cabin Air Filter — 2018–2022 Land Rover Range Rover Sport (L494)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR036369',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 1919 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 1919 (carbon)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR036369', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin filter <b>LR036369</b> — WIX\'s catalogue data for the Range Rover Sport states \'Original Equipment Part Number LR 036369\', and cross listings name the Range Rover Sport II (L494) 3.0 SCV6 / 5.0 SCV8 rows for it, with MANN CUK 1919 as the carbon cross. <b>Note:</b> this is the number often wrongly sold for the Discovery Sport — on THIS car it is correct. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Land Rover', model: 'Range Rover Sport', engine: '3.0L V6 SC / 5.0L V8 SC', y0: 2018, y1: 2022,
+        title: 'Spark Plugs — 2018–2022 Land Rover Range Rover Sport (engine split — both designs)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR032080 (V6/V8 supercharged) — pick your engine below',
+        rows: [
+          { brand: 'NGK', part: 'ILKAR7C10 (94940)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'ILKAR7C10 (94940)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR032080', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Range Rover Sport have? (plugs split by engine)',
+          helpText: 'The supercharged V6/V8 cars and the 2019–2022 Ingenium I6 cars take completely different plugs. The engine is on the door-jamb / under-bonnet data and your registration paperwork — check it before ordering.',
+          options: [
+            { label: '3.0 V6 / 5.0 V8 Supercharged', useEntry: true },
+            { label: '3.0 Ingenium I6 (2019–2022)', oemBrand: 'NGK (OE plug)', oemPart: 'SILZKAR8G7Y (93710)',
+              rows: [
+                { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Set of 6. NGK\'s application list names the Range Rover Sport (L494) 3.0 P400 MHEV for the 12 mm <b>SILZKAR8G7Y</b>. The Land Rover OE number for this I6 plug was not primary-verified this pass, so the maker-verified NGK part is the ordering number here — held OE number, documented in the batch research.' }
+          ]
+        },
+        companion: 'Set of 6 (V6) or 8 (V8). Plug <b>LR032080</b> — the AJ133-family plug: cross listings name the Range Rover Sport (L494) 5.0 V8 for LR032080 with the NGK <b>ILKAR7C10</b> reference, and the 3.0 V6 Supercharged is the same AJ133 plug family (engine-family verification, flagged as such). <b>Trap:</b> this number is constantly attached to the small Discovery Sport online — it belongs to these big-engine cars, not that one. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Land Rover', model: 'Range Rover Sport', y0: 2018, y1: 2022,
+        title: 'Coolant / Antifreeze — 2018–2022 Land Rover Range Rover Sport (STJLR.651.5003)',
+        oemBrand: 'Land Rover spec', oemPart: 'STJLR.651.5003 (50/50 OAT)',
+        rows: [
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — JLR specification <b>STJLR.651.5003</b>, a 50/50 mix of water and long-life OAT antifreeze year-round, from JLR\'s own TOPIx handbook fluids page. Colour is typically orange/pink — do NOT buy by colour. <b>Never</b> top up with conventional antifreeze. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Land Rover', model: 'Range Rover Sport', y0: 2018, y1: 2022,
+        title: 'Brake Fluid — 2018–2022 Land Rover Range Rover Sport (DOT 4, ISO 4925 Class 6)',
+        oemBrand: 'Land Rover spec', oemPart: 'DOT 4 ISO 4925 Class 6',
+        rows: [
+          { brand: 'Land Rover spec', part: 'DOT 4 Class 6 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'DOT 4 Class 6 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT 4 meeting ISO 4925 Class 6</b> (low-viscosity), Land Rover brake fluid recommended, per the current JLR handbook fluid table. <b>Honest scope:</b> that table is a JLR-wide handbook spec, not an L494-specific page — flagged here as such. Replace on a time schedule regardless of mileage. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Land Rover', model: 'Range Rover Sport', y0: 2018, y1: 2022,
+        title: 'Transmission Fluid — 2018–2022 Land Rover Range Rover Sport (ZF 8HP, LifeguardFluid 8)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR023288 (ZF LifeguardFluid 8)',
+        rows: [
+          { brand: 'ZF', part: 'LifeguardFluid 8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: 'LifeguardFluid 8', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR023288', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the ZF 8-speed (8HP70 family) takes <b>ZF LifeguardFluid 8</b> ONLY: ZF\'s own approved-oils list for the 8HP names \'Land Rover Oil No. LR023288\' among the only approved oils. Level is set at a specified fluid temperature with the engine running — workshop procedure, not a dipstick fill. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Land Rover', model: 'Range Rover Sport', y0: 2018, y1: 2022,
+        title: 'Engine Oil — 2018–2022 Land Rover Range Rover Sport (all petrol, 0W-20)',
+        oemBrand: 'Land Rover spec', oemPart: 'SAE 0W-20 — STJLR.51.5122 (superseded by STJLR.03.5006)',
+        rows: [
+          { brand: 'Land Rover spec', part: '0W-20 STJLR.03.5006', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: '0W-20 STJLR.03.5006', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — every US petrol L494 (3.0 V6 SC, 5.0 V8 SC and the 3.0 Ingenium I6) takes <b>SAE 0W-20 meeting STJLR.51.5122</b>; JLR\'s service note supersedes that approval with <b>STJLR.03.5006</b> — any oil carrying the current STJLR.03.5006 approval is the correct fill. <b>Capacity held:</b> no handbook capacities page was captured this pass, so no capacity is printed — fill to the level check. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Land Rover', model: 'Range Rover Sport', y0: 2018, y1: 2022,
+        title: 'Front Brake Pads — 2018–2022 Land Rover Range Rover Sport (brake-package split — both designs)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR134644 (standard brakes) — pick your brake package below',
+        rows: [
+          { brand: 'Brembo', part: 'P 44 028', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 44 028', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR134644', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your Range Rover Sport have? (brake package)',
+          helpText: 'Front pads split by BRAKE PACKAGE, not trim: standard brakes take one pad, the Brembo package (380 mm front discs, Brembo-branded calipers — standard on the V8 performance cars) takes a completely different one. Measure the front disc diameter — about 380 mm plus a Brembo caliper settles it. When in doubt, the brake package is on the build data a Land Rover parts counter can read from your VIN.',
+          options: [
+            { label: 'Standard brakes', useEntry: true },
+            { label: 'Brembo brakes (380 mm discs)', oemBrand: 'Land Rover (OEM)', oemPart: 'LR160069',
+              rows: [
+                { brand: 'Brembo', part: 'P 44 023', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 44 023', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR160069', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The Brembo-package car: <b>LR160069</b> — Brembo\'s own fitment for P 44 023 lists the Range Rover Sport and LR160069 among its OE references, and specialist Brembo-kit data names the Range Rover Sport L494 high-performance system front pad as LR160069.' }
+          ]
+        },
+        companion: 'The standard-brake car: <b>LR134644</b> family — Brembo\'s fitment for <b>P 44 028</b> (ATE/Teves system, WVA 22485/22486) includes Range Rover Sport (L494) rows, and Delphi maker cross data carries the LR134644 family for this pad. No verified specific listing yet — grey rows.'
+      },
+      // Batch 259: Infiniti QX60 2022-25 (11) + QX80 2018-24 (9) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Infiniti QX60 (3.5L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '15208-65F0E', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '15208-65F0E', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter. The QX60 3.5L VQ35DD takes Nissan <b>15208-65F0E</b> — WIX application data names its 51358 for the 2022–2023 QX60 by name, and this catalog verified the same filter for the identical engine in the 2022–2025 Pathfinder. <b>Do NOT substitute 15208-65F1A/65F1B</b> — Nissan bulletin NPSB/24-808 says those are NOT interchangeable with 65F0E (different bypass relief), and the 65F1E filter belongs to the 2.0L VC-Turbo cars. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 Infiniti QX60 (3.5L V6)',
+        oemBrand: 'Nissan (OEM)', oemPart: '16546-6TA0A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '16546-6TA0A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '16546-6TA0A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter in the air box. Nissan <b>16546-6TA0A</b> — the WIX WA11687 / FRAM CA12931 cross family this catalog verified for the 2022–2025 Pathfinder, and filter-maker application data names the 2022–2025 QX60 3.5L for this number. <b>Traps:</b> 16546-6CA0A is a Nissan Cube filter (one letter off) and 16546-3TA0A fits the older Murano-based car — neither fits this QX60. The 2025 VC-Turbo car takes a different filter (held — see research notes). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Infiniti QX60',
+        oemBrand: 'Infiniti (OEM)', oemPart: '27277-5NA1A',
+        rows: [
+          { brand: 'Infiniti (OEM)', part: '27277-5NA1A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Infiniti (OEM)', part: '27277-5NA1A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glovebox — Infiniti <b>27277-5NA1A</b>, in the 27277-6CA0A/-6CA1A family (FRAM cross CF12552). A filter-manufacturer application flyer names the QX60 (22-25) on this cabin-filter application, and the EPAuto CP552 (CF12552) OEM block lists 27277-6CA1A / 27277-5NA1A / 27277-6CA0A for a filter titled for the QX60. Same family this catalog verified for the QX50/QX55. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 Infiniti QX60 (3.5L V6)',
+        oemBrand: 'DENSO (factory spec)', oemPart: 'FXE22HR-11',
+        rows: [
+          { brand: 'DENSO', part: 'FXE22HR-11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'FXE22HR-11', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6, iridium, gap <b>0.043 in (1.1 mm)</b>. The 2022 INFINITI QX60 Owner\'s Manual Specifications name <b>FXE22HR-11</b> for the VQ35DD — a DENSO-type plug (the same type Nissan\'s manuals specify for this engine in the Pathfinder). No Nissan boxed number was verified for the QX60, so the DENSO type is headlined. <b>Note:</b> the 2025 QX60 switched engines and takes a different plug — see the 2025 VC-Turbo entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2024,
+        title: 'Engine Oil — 2022–2024 Infiniti QX60 (3.5L V6)',
+        oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20 SP, 5-1/8 qt with filter',
+        rows: [
+          { brand: 'Nissan spec', part: 'SAE 0W-20 SP, 5-1/8 qt with filter', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'SAE 0W-20 SP, 5-1/8 qt with filter', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The QX60 Owner\'s Manual fluids table (P. 10-2): Genuine <b>NISSAN Motor Oil 0W-20 SP</b> or equivalent; if unavailable, a synthetic <b>0W-20 GF-6 SP</b> may be used. Drain and refill <b>5-1/8 qt (4.8 L)</b> with a filter change, 4-3/4 qt without. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Infiniti QX60',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P (Long Life Blue)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Nissan <b>Long Life Antifreeze/Coolant (blue), pre-diluted, 999MP-L25500P</b> — the QX60 manual names the blue Genuine NISSAN coolant for this car; system capacity <b>11.9 L with the tow package, 11.6 L without</b> (with reservoir). The bottle number comes from Nissan campaign bulletins. Do not mix with green coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Infiniti QX60',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-A4100P (DOT 3)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-A4100P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-A4100P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Nissan <b>Super Heavy Duty Brake Fluid, 999MP-A4100P</b> — the QX60 manual fluids table specifies Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent <b>DOT 3</b>; Nissan bulletins give this bottle number. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2024,
+        title: 'Transmission Fluid — 2022–2024 Infiniti QX60 (9-Speed Automatic)',
+        oemBrand: 'Nissan (OEM spec)', oemPart: 'Nissan Matic R ATF',
+        rows: [
+          { brand: 'Nissan (OEM spec)', part: 'Nissan Matic R ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM spec)', part: 'Nissan Matic R ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 9-speed automatic (GE9F01A) takes <b>Genuine NISSAN Matic R ATF ONLY</b> — the QX60 Owner\'s Manual fluids table (P. 10-2) says so in those words, and the DIY section repeats the caution. <b>Do NOT use CVT fluid or manual-transmission fluid</b> in this gearbox, and do not mix fluids. The Nissan bottle number was not verified this pass, so the fluid is headlined by spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2025,
+        title: 'Front Brake Pads — 2022–2025 Infiniti QX60',
+        oemBrand: 'Bendix (verified fitment)', oemPart: 'SBC2413 (FMSI D2413)',
+        rows: [
+          { brand: 'Bendix', part: 'SBC2413', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bendix', part: 'SBC2413', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pads, FMSI <b>D2413</b> — Bendix Premium <b>SBC2413</b> fitment data names the <b>2022–2025 Infiniti QX60</b> by name (the pad is shared with the 2021–2025 Pathfinder). Scoped through 2025 because Bendix names those years and the brake hardware did not change with the 2025 engine swap. Disclosure: the Infiniti boxed pad number was NOT verified this pass, so this entry headlines the verified Bendix fitment instead of guessing an OE number. <b>Trap:</b> pads for the 2014–2020 QX60 (D1649 shape) do NOT fit this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Infiniti', model: 'QX60', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Infiniti QX60 (2.0L VC-Turbo)',
+        oemBrand: 'NGK (factory spec)', oemPart: 'DILKAR7N9HG',
+        rows: [
+          { brand: 'NGK', part: 'DILKAR7N9HG', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILKAR7N9HG', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — the 2025 INFINITI QX60 Owner\'s Manual Specifications name <b>NGK DILKAR7N9HG</b> for the KR20DDET VC-Turbo, gap <b>0.035 in (0.9 mm)</b> — verified in the 2025 QX60 manual itself. <b>Engine change:</b> for 2025 the QX60 dropped the 3.5L V6 for this 2.0L VC-Turbo four; the V6 plug (FXE22HR-11, 0.043 in gap) does NOT fit this car. No Nissan boxed number was verified, so the NGK type is headlined. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Infiniti', model: 'QX60', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Infiniti QX60 (2.0L VC-Turbo)',
+        oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20 SP, 5.0 qt with filter',
+        rows: [
+          { brand: 'Nissan spec', part: 'SAE 0W-20 SP, 5.0 qt with filter', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'SAE 0W-20 SP, 5.0 qt with filter', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2025 QX60 Owner\'s Manual (P. 582) specifies Genuine NISSAN Motor Oil <b>0W-20 SP</b> or an equivalent synthetic 0W-20 meeting GF-6A / API SP for the KR20DDET VC-Turbo. Drain and refill <b>5.0 qt (4.7 L)</b> with a filter change, 4-5/8 qt without — note this differs from the V6 car\'s 5-1/8 qt. Read the January 2025 supplement at the front of the manual for the revised 2.0L maintenance schedule. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Infiniti', model: 'QX80', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Infiniti QX80 (5.6L V8)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-9E01A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '15208-9E01A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '15208-9E01A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Nissan <b>15208-9E01A</b> (supersedes 15208-9E000). FRAM\'s own catalog lists its 7317 filter family for the <b>QX80 2014–24</b> by name, and this catalog verified 15208-9E01A as the OE filter behind that family on the same VK56VD engine in the Armada/Titan. <b>Warnings:</b> 15208-65F0E and the 65F1 family are Nissan\'s smaller car filters with a different bypass spec (Nissan bulletin NPSB/24-808) — they do NOT fit this V8. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Infiniti', model: 'QX80', y0: 2018, y1: 2024,
+        title: 'Engine Air Filter — 2018–2024 Infiniti QX80 (5.6L V8)',
+        oemBrand: 'Nissan (OEM)', oemPart: '16546-1LA0A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '16546-1LA0A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '16546-1LA0A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Nissan <b>16546-1LA0A</b>: K&N\'s own application data names the QX80 (2010–2024) for its 33-2456 with OEM equivalent 16546-1LA0A, and WIX <b>WA10298</b> carries the same OE number (MAHLE LX 5249 also names the QX80). <b>Big warning:</b> the Titan\'s 16546-EZ31A does NOT fit — same engine, different airbox. 16546-7S000 is the old 2005–2015 truck filter. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Infiniti', model: 'QX80', y0: 2018, y1: 2024,
+        title: 'Cabin Air Filter — 2018–2024 Infiniti QX80',
+        oemBrand: 'WIX', oemPart: '24479',
+        rows: [
+          { brand: 'WIX', part: '24479', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'WIX', part: '24479', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Single panel behind the glove box (the glove box must be removed — WIX\'s own install notes). WIX application data names the <b>INFINITI QX80 (2014–2024)</b> for <b>24479</b>; FRAM <b>CF10743</b> is the same filter family, and maker cross data ties this family to Infiniti OE <b>27277-EG025</b>. Same verified pair this catalog publishes for the Armada. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Infiniti', model: 'QX80', y0: 2018, y1: 2024,
+        title: 'Spark Plugs — 2018–2024 Infiniti QX80 (5.6L V8)',
+        oemBrand: 'Nissan (OEM)', oemPart: '22401-1LA1C',
+        rows: [
+          { brand: 'NGK', part: 'DILKAR7B11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '22401-1LA1C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 8, iridium, gap <b>0.043 in (1.1 mm)</b>. The INFINITI QX80 Owner\'s Manual Specifications (2019 manual, P. 10-8) name the NGK <b>DILKAR7B11</b> for the VK56VD — the plug Nissan sells as <b>22401-1LA1C</b>, cross-verified in this catalog on the same engine in the Titan and Armada. <b>Warning:</b> NGK ILKAR7B11 is a different plug and does NOT fit; 4- and 6-packs need two packs for this V8. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Infiniti', model: 'QX80', y0: 2018, y1: 2024,
+        title: 'Engine Oil — 2018–2024 Infiniti QX80 (5.6L V8)',
+        oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20, 6-7/8 qt with filter',
+        rows: [
+          { brand: 'Nissan spec', part: 'SAE 0W-20, 6-7/8 qt with filter', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'SAE 0W-20, 6-7/8 qt with filter', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The QX80 Owner\'s Manual fluids table (P. 10-2): Genuine <b>NISSAN Motor Oil 0W-20</b> (or equivalent) is recommended; if unavailable, a synthetic 0W-20 GF-5 SN oil may be used. Drain and refill <b>6-7/8 qt (6.5 L)</b> with a filter change, 6-1/2 qt without. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Infiniti', model: 'QX80', y0: 2018, y1: 2024,
+        title: 'Coolant / Antifreeze — 2018–2024 Infiniti QX80',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P (Long Life Blue)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Nissan <b>Long Life Antifreeze/Coolant (blue), pre-diluted, 999MP-L25500P</b> — the QX80 manual names the blue Genuine NISSAN coolant for this truck; system capacity <b>16.3 L (17-1/4 qt) with reservoir</b>. The bottle number comes from Nissan campaign bulletins. Do not mix with green coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Infiniti', model: 'QX80', y0: 2018, y1: 2024,
+        title: 'Brake Fluid — 2018–2024 Infiniti QX80',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-A4100P (DOT 3)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-A4100P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-A4100P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Nissan <b>Super Heavy Duty Brake Fluid, 999MP-A4100P</b> — the QX80 manual fluids table specifies Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent <b>DOT 3</b>; Nissan bulletins give this bottle number. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Infiniti', model: 'QX80', y0: 2018, y1: 2024,
+        title: 'Transmission Fluid — 2018–2024 Infiniti QX80 (7-Speed Automatic)',
+        oemBrand: 'Nissan (OEM spec)', oemPart: 'Nissan Matic S ATF',
+        rows: [
+          { brand: 'Nissan (OEM spec)', part: 'Nissan Matic S ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM spec)', part: 'Nissan Matic S ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 7-speed automatic takes <b>Genuine NISSAN Matic S ATF</b> — the only fluid the QX80 Owner\'s Manual specifies for this transmission. Do not substitute Matic J, Matic R, or CVT fluid. The Nissan bottle number was not verified this pass, so the fluid is headlined by spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Infiniti', model: 'QX80', y0: 2018, y1: 2024,
+        title: 'Front Brake Pads — 2018–2024 Infiniti QX80',
+        oemBrand: 'Bendix (verified fitment)', oemPart: 'CFC1509 (FMSI D1509)',
+        rows: [
+          { brand: 'Bendix', part: 'CFC1509', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bendix', part: 'CFC1509', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pads, FMSI <b>D1509</b> — Bendix Priority1 <b>CFC1509</b> fitment names the <b>2014–2024 QX80</b> (shared with the QX56 and the Armada/Titan family), and Bendix\'s own catalog documents the D1509 shape for Infiniti/Nissan. Disclosure: the Infiniti boxed pad number was NOT verified this pass, so this entry headlines the verified Bendix fitment instead of guessing an OE number. This is a heavy truck — use proper lifting equipment. No verified specific listing yet — grey rows.'
+      },
+      // Batch 260: Jaguar F-Pace 2021-24 (10) + E-Pace 2018-24 (10) — NEW MAKE Jaguar — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Oil Filter — 2021–2024 Jaguar F-Pace (P250 2.0 I4 vs P400 3.0 I6 — different filters)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'JDE37128 (P250 2.0 I4) — pick your engine below',
+        rows: [
+          { brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'JDE37128', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'P250 (2.0 I4) or P400 (3.0 I6)? (the two engines take DIFFERENT oil filters)',
+          helpText: 'Check the badge / engine: P250 = 2.0L 4-cylinder Ingenium petrol; P400 = 3.0L 6-cylinder Ingenium petrol MHEV. The cartridges are not interchangeable.',
+          options: [
+            { label: 'P250 (2.0 I4)', useEntry: true },
+            { label: 'P400 (3.0 I6)', oemBrand: 'Jaguar (OEM)', oemPart: 'T2R47312',
+              rows: [
+                { brand: 'Jaguar (OEM)', part: 'T2R47312', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Jaguar (OEM)', part: 'T2R47312', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The P400 I6: element <b>T2R47312</b>, filter cap <b>T2R47314</b> — from JLR\'s own H506/H520 parts information for the F-PACE Ingenium I6 3.0L petrol. Do NOT use the 2.0 cartridge JDE37128 on this engine.' }
+          ]
+        },
+        companion: 'The P250 cartridge <b>JDE37128</b> — JLR Service Action H490v3 lists it verbatim for the F-PACE from 2021 with the 2.0L I4 Ingenium petrol, and Jaguar\'s Trade Parts Catalogue lists it for the F-PACE. Maker crosses MAHLE OX 1138D / MANN HU 6024 z rest on cross-reference data (cross-list grade). <b>Trap:</b> the catalogue also shows C2Z32125 under a check-fitment flag for the 2.0 — H490 settles JDE37128 for the 2021–24 P250. The Land Rover form of this cartridge (LR073669) is not a Jaguar fitment proof on its own. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Engine Air Filter — 2021–2024 Jaguar F-Pace (P250 2.0)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T4A6124',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 26 042', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 26 042', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4335', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A6124', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element <b>T4A6124</b> — Jaguar\'s Trade Parts Catalogue, F-PACE air filter: \'2.0TP, 2.0TD — T4A6124\' (on V6/V8 cars this element is the LH of a pair; the 2.0 uses it single). Maker crosses MANN C 26 042 / MAHLE LX 4335 are cross-list grade. <b>Correction:</b> T2H8107 — sometimes tied to Ingenium cars generally — is the E-PACE element in Jaguar\'s own catalogue and is NOT an F-Pace number. <b>Held:</b> the P400 I6 air filter (the catalogue predates that car; nothing verified, nothing assumed). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Cabin Air Filter — 2021–2024 Jaguar F-Pace',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'C2S52338',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 1919 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 1919 (carbon)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LAO 490', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'C2S52338', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pollen/cabin filter <b>C2S52338</b> — Jaguar\'s Trade Parts Catalogue, F-PACE cabin air filter: \'2016– All — C2S52338\' (no separate facelift number was found for 2021–24, and none is claimed). Crosses MANN CU 1919 / CUK 1919 / FP 1919 and MAHLE LAO 490 are cross-list grade; MANN\'s CUK 1919 data itself lists the F-PACE. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 Jaguar F-Pace (P250 2.0 I4 — check fitment)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'JDE38685',
+        rows: [
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'JDE38685', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Plug <b>JDE38685</b> — the Ingenium 2.0 petrol plug across the Jaguar range in Jaguar\'s Trade Parts Catalogue (outright for the E-PACE 2.0TP; in the F-PACE section it appears with C2D59621 under \'Check fitment with Retailer\' — so confirm by VIN before ordering; C2D59621 is NOT confirmed and is not listed as an option). NGK cross <b>SILZKAR8G7Y</b> (Laser Iridium, 0.7 mm gap, M12x1.25) rests on TecDoc fitment data for the F-Pace 2.0 — NGK\'s own page was not fetched this pass. <b>Held:</b> the P400 I6 OE plug number (the same NGK is cross-listed for it, but no Jaguar OE number was confirmed). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Engine Oil — 2021–2024 Jaguar F-Pace (P250 + P400 — 0W-20, STJLR.03.5006)',
+        oemBrand: 'Jaguar spec', oemPart: 'STJLR.03.5006 (superseded STJLR.51.5122), SAE 0W-20',
+        rows: [
+          { brand: 'Castrol', part: 'EDGE Professional EC 0W-20 (STJLR.03.5006)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Castrol', part: 'EDGE Professional EC 0W-20 (STJLR.03.5006)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>SAE 0W-20 meeting STJLR.03.5006</b> for both petrol Ingenium engines. Castrol\'s own data sheets: the older EDGE Professional E 0W-20 carried <b>STJLR.51.5122</b> only; its successor EDGE Professional EC 0W-20 is approved for vehicles requiring STJLR.03.5006 / STJLR.51.5122 — so an older bottle/spec sheet quoting 51.5122 is the superseded spec, not a different oil. Use an oil that carries the STJLR.03.5006 approval on its data sheet; a generic 0W-20 without the Jaguar approval is not the same thing. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Coolant — 2021–2024 Jaguar F-Pace (STJLR.651.5003, OAT, 50/50)',
+        oemBrand: 'Jaguar spec', oemPart: 'STJLR.651.5003 (OAT extended-life, 50/50) — OE bottle number held',
+        rows: [
+          { brand: 'Jaguar spec', part: 'Coolant meeting STJLR.651.5003 (50/50 premix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar spec', part: 'Coolant meeting STJLR.651.5003 (50/50 premix)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>OAT extended-life coolant meeting STJLR.651.5003, used 50/50</b>: FUCHS\' maker brochure for Jaguar Land Rover lists its antifreeze against this exact spec. <b>Held:</b> the Jaguar OE coolant bottle number (none confirmed on a Jaguar/F-Pace-naming source this pass — not borrowed from a Land Rover document). Do not mix with conventional green IAT coolant; top up like-for-like. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Automatic Transmission Fluid (ZF 8HP 8-speed) — 2021–2024 Jaguar F-Pace',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'JDE26444',
+        rows: [
+          { brand: 'ZF', part: 'LifeguardFluid 8 (S671 090 312)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: 'LifeguardFluid 8 (S671 090 312)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'JDE26444', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For the ZF 8-speed (8HP family): <b>Jaguar oil JDE26444</b> (= 02JDE26444) — ZF\'s own approved-oils list for LifeguardFluid 8 names \'Jaguar Oil No. 02JDE26444\' among the only approved manufacturer oils for these gearboxes. ZF is the gearbox maker; its <b>LifeguardFluid 8</b> is the same approved fluid. Do NOT use LifeguardFluid 9 (that is the transverse 9HP fluid — see the E-Pace entry) or a generic multi-vehicle ATF. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: '12V Battery — 2021–2024 Jaguar F-Pace (two OE numbers — check fitment)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T4A14084 / T4A14085 (size spec held)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T4A14084', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A14084', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A14085', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH OE numbers presented: Jaguar\'s Trade Parts Catalogue lists the F-PACE battery as <b>T4A14084 / T4A14085</b> with \'Check fitment with Retailer\' — the catalogue does not say what distinguishes them, so match the fitted battery\'s label and tray size before ordering. <b>Held:</b> the group size / Ah / AGM confirmation — no Varta finder result naming the F-Pace was retrieved, and retailer size claims (H7/94R AGM) were not admissible on their own, so no size is printed here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Front Brake Pads — 2021–2024 Jaguar F-Pace (P250 — by front disc size)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T4N13434 (325 mm discs) — pick your disc size below',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T4N13434', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4N13434', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: '325 mm or 350 mm front discs? (pad designs differ by disc size)',
+          helpText: 'Measure the front disc diameter (or check the build spec): 325 mm cars take T4N13434; 350 mm cars take the T2H16147 family. The P400 I6 is NOT covered here — its larger front brakes are held (see companion).',
+          options: [
+            { label: '325 mm discs', useEntry: true },
+            { label: '350 mm discs (Standard)', oemBrand: 'Jaguar (OEM)', oemPart: 'T2H16147',
+              rows: [
+                { brand: 'Brembo', part: 'P 36 031', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 36 031', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Jaguar (OEM)', part: 'T2H16147', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 350 mm Standard pad: <b>T2H16147</b>, Brembo cross <b>P 36 031</b>. A 350 mm Performance pad also exists: <b>T4N14764</b> — Standard and Performance are different pads; confirm which your car takes by VIN.' }
+          ]
+        },
+        companion: 'Front pads by disc size from Jaguar\'s Trade Parts Catalogue (F-PACE brakes): 325 mm = <b>T4N13434</b>; 350 mm Standard = <b>T2H16147</b>; 350 mm Performance = <b>T4N14764</b>. Matching front discs (pack of 2, same catalogue): 325 mm <b>T4A34339</b>, 350 mm <b>T4A2343</b> — note Brembo cross data writes the 350 mm disc\'s OE as T4A2342, so verify disc numbers by VIN/measurement. <b>Held:</b> ALL P400 I6 brake numbers — its front discs are larger than the catalogue\'s 325/350 mm options and no Jaguar-naming source for that setup was verified. SVR cars are not covered. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Rear Brake Pads — 2021–2024 Jaguar F-Pace (non-SVR)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'J9C14009',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 029', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 029', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C14009', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pads <b>J9C14009</b> — Jaguar\'s Trade Parts Catalogue, F-PACE brakes (all, non-SVR); Brembo cross <b>P 86 029</b> carries J9C14009 in its Jaguar OE list with F-Pace fitment. Matching rear discs (pack of 2, same catalogue): <b>T4A2061</b>. SVR cars take different rear brakes — not covered here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Jaguar E-Pace (2.0 Ingenium petrol)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'JDE37128',
+        rows: [
+          { brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'JDE37128', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge element <b>JDE37128</b> — Jaguar\'s Trade Parts Catalogue, E-PACE service: \'2017– All — JDE37128\', confirmed again by JLR Service Action H490v3 for the E-PACE (X540) from 2021 with the 2.0L I4 Ingenium petrol. Crosses MAHLE OX 1138D / MANN HU 6024 z rest on TecDoc cross data — note MANN\'s own catalogue lists HU 6024 z under Land Rover only, so the Jaguar fitment stands on Jaguar\'s catalogue number, not on a copied Land Rover listing. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Engine Air Filter — 2018–2024 Jaguar E-Pace (2.0)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T2H8107',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'C 28 022', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'C 28 022', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 4392', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T2H8107', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element <b>T2H8107</b> — Jaguar\'s Trade Parts Catalogue, E-PACE air filter: \'2017– All — T2H8107\'; filter maker GUD\'s own bulletin cross-references \'JAGUAR: T2H8107\' and lists the E-PACE 2.0 (P250) 2018–2021 for it. Crosses MANN C 28 022 / MAHLE LX 4392 are cross data (MANN\'s own catalogue names the Land Rover application only — the Jaguar number stands on Jaguar\'s catalogue + the GUD maker bulletin). This is the E-Pace element ONLY — the F-Pace 2.0 takes T4A6124, a different part. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Cabin Air Filter — 2018–2024 Jaguar E-Pace',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'C2Z32298',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 2733 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 2733 (carbon)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'LAK 387', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'C2Z32298', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin/pollen filter <b>C2Z32298</b> — Jaguar\'s Trade Parts Catalogue, E-PACE cabin air filter: \'2017– All — C2Z32298\'. Crosses MANN CU 2733 / CUK 2733 and MAHLE LAK 387 come from Hengst E2949LC cross data naming the E-PACE and this OE number. The Land Rover form numbers (LR056138 / LR019589) were NOT used as the Jaguar OE — order by C2Z32298. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Spark Plugs — 2018–2024 Jaguar E-Pace (2.0 petrol P200/P250)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'JDE38685',
+        rows: [
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'JDE38685', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Plug <b>JDE38685</b> — Jaguar\'s Trade Parts Catalogue, E-PACE spark plug: \'2017– 2.0TP — JDE38685\'. NGK cross <b>SILZKAR8G7Y</b> (stock 93710, Laser Iridium, 0.7 mm gap, M12x1.25) rests on TecDoc fitment data for the E-Pace (X540) 2.0 P200 — NGK\'s own product page was not retrievable this pass, so treat the cross as cross-data grade until re-confirmed. Set of 4. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Engine Oil — 2018–2024 Jaguar E-Pace (2.0 petrol — 0W-20, STJLR.03.5006; early cars STJLR.51.5122)',
+        oemBrand: 'Jaguar spec', oemPart: 'STJLR.03.5006 (from 2018 changeover) / STJLR.51.5122 (early build), SAE 0W-20',
+        rows: [
+          { brand: 'Castrol', part: 'EDGE Professional E C5 0W-20 (STJLR.03.5006)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Castrol', part: 'EDGE Professional E C5 0W-20 (STJLR.03.5006)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH specs presented — a changeover, not a choice: JLR\'s own notification JLRP00119 states <b>STJLR.03.5006</b> (Castrol EDGE Professional E C5 0W-20) replaced the previously recommended <b>STJLR.51.5122</b> for the AJ200P 2.0 petrol engine from April 2018 (Europe/UK) / July 2018 (other markets) — so an early-2018 handbook quoting 51.5122 is the old spec, and cars serviced today take an oil approved to STJLR.03.5006. <b>Held:</b> the fill capacity — sources conflict (6.0–7.0 L), so no capacity is printed; fill to the dipstick/level procedure. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Automatic Transmission Fluid (ZF 9HP 9-speed) — 2018–2024 Jaguar E-Pace',
+        oemBrand: 'Jaguar (OEM)', oemPart: '02JDE26444',
+        rows: [
+          { brand: 'ZF', part: 'LifeguardFluid 9', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: 'LifeguardFluid 9', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: '02JDE26444', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For the transverse ZF 9-speed (9HP48/9HP50 family — Jaguar.com confirms the E-Pace is a 9-speed automatic): <b>Jaguar oil 02JDE26444</b>, cross-referenced in ZF\'s own LifeguardFluid 9 data — the gearbox maker states only LifeguardFluid 9 may be used in these transmissions. Evidence note: the Jaguar number stands on ZF\'s cross-reference; no E-Pace handbook page naming it was retrieved this pass. <b>Same Jaguar oil number, different fluid:</b> the F-Pace\'s 8HP takes LifeguardFluid 8 — never interchange the two. The older generic-cross number TYK500050 is NOT this car\'s fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: '12V Battery — 2018–2024 Jaguar E-Pace (two OE numbers / two AGM sizes by equipment)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'J9C5445 / T4A14084 (check fitment)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'J9C5445', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C5445', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A14084', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH designs (equipment split): Jaguar\'s Trade Parts Catalogue lists the E-PACE battery as <b>J9C5445 / T4A14084</b> with \'Check fitment with Retailer\'. The two sizes behind the split, from Varta-catalogue data: <b>AGM 80 Ah / 800 A, 315 x 175 x 190 mm (H7)</b> or <b>AGM 95 Ah / 850 A, 353 mm long (H8)</b> depending on equipment — Varta\'s own page verifies the 80 Ah unit\'s specs (its 580901080), but the Varta finder\'s E-Pace fitment itself was not retrieved, so measure the fitted battery / read its label and match size-for-size. Start-stop car: AGM only, never downgrade to a conventional battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Front Brake Pads — 2018–2024 Jaguar E-Pace (by front disc size — petrol cars are 349 mm)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'J9C21385 / J9C7133 / JDE39759 (350 mm) — pick your disc size below',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'J9C21385', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C21385', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: '325 mm or 350 mm front discs? (pad designs differ by disc size)',
+          helpText: 'Jaguar\'s own spec gives the petrol P160/P200/P250 a 349 mm front disc — the 350 mm pad family is the normal petrol fit. The 325 mm set is the other production split. Measure the disc if in doubt.',
+          options: [
+            { label: '350 mm discs (petrol P200/P250)', useEntry: true },
+            { label: '325 mm discs', oemBrand: 'Jaguar (OEM)', oemPart: 'J9C17007',
+              rows: [
+                { brand: 'Brembo', part: 'P 44 026', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Brembo', part: 'P 44 026', price: '—', where: 'eBay', nolisting: true },
+                { brand: 'Jaguar (OEM)', part: 'J9C17007', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 325 mm pad: <b>J9C17007</b>, Brembo cross <b>P 44 026</b> (its OE list includes J9C17007 with E-Pace fitment).' }
+          ]
+        },
+        companion: 'Front pads by disc size from Jaguar\'s Trade Parts Catalogue (E-PACE brakes): 350 mm = <b>J9C21385 / J9C7133 / JDE39759</b> — the catalogue groups all three under 350 mm with \'Check fitment with Retailer\', so they are NOT collapsed to one number: confirm by VIN. 325 mm = <b>J9C17007</b>. Matching front discs (pack of 2, same catalogue): 350 mm <b>J9C1167</b>, 325 mm <b>J9C2136</b>. A Brembo cross for the 350 mm pads was not confirmed this pass — held. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Rear Brake Pads — 2018–2024 Jaguar E-Pace (Standard vs Performance)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T2H41074 (Standard) — pick your car below',
+        rows: [
+          { brand: 'Brembo', part: 'P 86 029', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 86 029', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T2H41074', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Standard or Performance rear brakes?',
+          helpText: 'Jaguar\'s catalogue splits the E-Pace rear pad into Standard and Performance designs. If you cannot tell from the build spec, confirm by VIN before ordering.',
+          options: [
+            { label: 'Standard', useEntry: true },
+            { label: 'Performance', oemBrand: 'Jaguar (OEM)', oemPart: 'T2R36215',
+              rows: [
+                { brand: 'Jaguar (OEM)', part: 'T2R36215', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Jaguar (OEM)', part: 'T2R36215', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The Performance rear pad: <b>T2R36215</b> (Jaguar Trade Parts Catalogue, E-PACE rear pads). No maker cross was verified for it this pass.' }
+          ]
+        },
+        companion: 'Rear pads from Jaguar\'s Trade Parts Catalogue (E-PACE): Standard <b>T2H41074</b> — Brembo cross <b>P 86 029</b>, whose OE list includes T2H41074 with E-PACE fitment (cross rests on TecDoc-based Brembo data; Brembo\'s own catalogue page was not fetched). Performance <b>T2R36215</b>. Matching rear discs (pack of 2, same catalogue): <b>J9C1168</b> — Jaguar\'s spec gives petrol cars a 300 mm solid rear disc (the P300e PHEV\'s 325 mm vented rear is a different setup; J9C1168\'s PHEV application is not separately confirmed). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Wiper Blades — 2018–2024 Jaguar E-Pace (OE numbers; front 26 in + 20 in)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'J9C7277 (front LH) / J9C7276 (front RH) / J9C1015 (rear)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'J9C7277 + J9C7276 (front pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C7277 + J9C7276 (front pair)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C1015 (rear)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'OE blade numbers from Jaguar\'s Trade Parts Catalogue (E-PACE wipers, 2017– All): front LH <b>J9C7277</b>, front RH <b>J9C7276</b>, rear <b>J9C1015</b>. Front sizes <b>650 mm + 500 mm (26 in + 20 in)</b> per the Bosch Aerotwin A322S set listed for the E-Pace from 01.2018 — that size data came from a Bosch retailer listing, not boschaftermarket.com itself, so match the blades coming off the car. <b>Held:</b> the rear blade length (only non-primary sources, ~13 in, were found). No verified specific listing yet — grey rows.'
+      },
+      // Batch 261: Land Rover Range Rover L460 2022-25 (8) + Discovery L462 2017-21 (12) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Land Rover', model: 'Range Rover', engine: '3.0L Ingenium I6', y0: 2022, y1: 2025,
+        title: 'Oil Filter — 2022–2025 Land Rover Range Rover (3.0L Ingenium I6, P400, cartridge)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR133455',
+        rows: [
+          { brand: 'Land Rover (OEM)', part: 'LR133455', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR133455', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE element for the 3.0 Ingenium straight-six (P400) — <b>LR133455</b>, from JLR\'s own Safety Recall N908 parts list (NHTSA 24V-450), which names the Range Rover Ingenium I6 and this exact element (the recall lists 2024–2025 cars for a filter-CAP defect — cap LR133514 — and the element is the I6 engine\'s filter from its 2022 launch; evidence scope noted honestly). <b>Trap:</b> the P530\'s BMW-derived 4.4 V8 takes a different filter — held, not guessed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Land Rover', model: 'Range Rover', y0: 2022, y1: 2025,
+        title: 'Engine Air Filter — 2022–2025 Land Rover Range Rover (L460 — TWO fitted)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR152100 (x2)',
+        rows: [
+          { brand: 'BMC', part: 'FB01176', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'BMC', part: 'FB01176', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR152100', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element <b>LR152100</b> — BMC\'s own fitment data names the Range Rover V (L460) including the P400 and P530 and crosses its FB01176 to this OEM number. <b>Two elements are fitted</b> (one per airbox) — order two. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Land Rover', model: 'Range Rover', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 Land Rover Range Rover (L460)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR153596',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'CUK 28 045 (carbon)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'CUK 28 045 (carbon)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR153596', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Carbon cabin filter <b>LR153596</b> — MANN+HUMMEL\'s own new-product list assigns its <b>CUK 28 045</b> to OE LR153596 with the application \'Range Rover V (L460)\' by name. <b>Trap:</b> the L405 (2013–2021) Range Rover takes a different cabin filter — do not carry numbers across generations. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Land Rover', model: 'Range Rover', engine: '3.0L Ingenium I6', y0: 2022, y1: 2025,
+        title: 'Engine Oil — 2022–2025 Land Rover Range Rover (P400 3.0L I6, 0W-20)',
+        oemBrand: 'Land Rover spec', oemPart: 'SAE 0W-20 — STJLR.03.5006',
+        rows: [
+          { brand: 'Land Rover spec', part: '0W-20 STJLR.03.5006', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: '0W-20 STJLR.03.5006', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 3.0L gasoline (P400) takes <b>SAE 0W-20 meeting STJLR.03.5006</b>, from the L460 Owner\'s Handbook lubricants table. Any oil carrying the STJLR.03.5006 approval is the correct fill — do not buy a generic 0W-20 without it. <b>Capacity:</b> handbook-derived secondary figures conflict with engine-family references, so no capacity is printed — fill to the level check. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Land Rover', model: 'Range Rover', engine: '4.4L V8', y0: 2022, y1: 2025,
+        title: 'Engine Oil — 2022–2025 Land Rover Range Rover (P530 4.4L V8, 0W-30)',
+        oemBrand: 'Land Rover spec', oemPart: 'SAE 0W-30 — STJLR.03.5007',
+        rows: [
+          { brand: 'Land Rover spec', part: '0W-30 STJLR.03.5007', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: '0W-30 STJLR.03.5007', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 4.4L gasoline V8 (P530, BMW-derived) takes <b>SAE 0W-30 meeting STJLR.03.5007</b>, from the L460 Owner\'s Handbook lubricants table — a DIFFERENT oil from the P400 six. <b>Trap:</b> do not fill this engine on BMW LL-01/L405 5.0 V8 habits — the handbook\'s JLR approval is the spec. No capacity printed (unverified). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Land Rover', model: 'Range Rover', y0: 2022, y1: 2025,
+        title: 'Coolant / Antifreeze — 2022–2025 Land Rover Range Rover (STJLR.651.5003)',
+        oemBrand: 'Land Rover spec', oemPart: 'STJLR.651.5003 (50/50 OAT)',
+        rows: [
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — JLR specification <b>STJLR.651.5003</b>, a 50/50 mix of water and long-life OAT antifreeze year-round, from the L460 Owner\'s Handbook (\'all vehicles\'). Colour is typically orange/pink — do NOT buy by colour. <b>Never</b> top up with conventional antifreeze. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Land Rover', model: 'Range Rover', y0: 2022, y1: 2025,
+        title: 'Brake Fluid — 2022–2025 Land Rover Range Rover (DOT 4, ISO 4925 Class 6)',
+        oemBrand: 'Land Rover spec', oemPart: 'DOT 4 ISO 4925 Class 6',
+        rows: [
+          { brand: 'Land Rover spec', part: 'DOT 4 Class 6 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'DOT 4 Class 6 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT 4 meeting ISO 4925 Class 6</b> (low-viscosity), Land Rover brake fluid recommended, per the JLR handbook fluid table. <b>Honest scope:</b> that table is a JLR-wide handbook spec, not an L460-specific page — flagged here as such. Replace on a time schedule regardless of mileage. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Land Rover', model: 'Range Rover', y0: 2022, y1: 2025,
+        title: 'Transmission Fluid — 2022–2025 Land Rover Range Rover (ZF 8HP, LifeguardFluid 8)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR023288 (ZF LifeguardFluid 8)',
+        rows: [
+          { brand: 'ZF', part: 'LifeguardFluid 8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: 'LifeguardFluid 8', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR023288', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the L460\'s ZF 8-speed takes <b>ZF LifeguardFluid 8</b> ONLY, per ZF\'s own approval list, which names Land Rover oil no. <b>LR023288</b> for the 8HP family. <b>Honest flag:</b> the LR023288 assignment is ZF-list evidence for the 8HP family, not an L460 handbook line — confirm by VIN at a Land Rover parts counter before a full service. Never substitute a generic ATF. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Land Rover', model: 'Discovery', engine: '2.0L Ingenium', y0: 2017, y1: 2021,
+        title: 'Oil Filter — 2017–2021 Land Rover Discovery (2.0L Ingenium, cartridge)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR073669',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE <b>LR073669</b> — Land Rover\'s Trade Parts Catalogue lists it against the Discovery 5\'s \'2.0TP, 2.0TD\' engines by name (petrol AND diesel Ingenium), with MANN HU 6024 z / MAHLE OX 1138D maker crosses. Same cartridge as the Discovery Sport Ingenium — here verified for THIS car in Land Rover\'s own catalogue, not carried across on assumption. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Land Rover', model: 'Discovery', engine: '3.0L V6 Supercharged', y0: 2017, y1: 2020,
+        title: 'Oil Filter — 2017–2020 Land Rover Discovery (3.0L V6 Supercharged, cartridge)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR011279',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 8008 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 8008 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR011279', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE <b>LR011279</b> for the supercharged 3.0 V6 petrol (AJ126) — Land Rover\'s Trade Parts Catalogue lists \'3.0SC LR011279\' for the Discovery 5; MANN cross data ties its HU 8008 z to the LR011279 family. <b>Trap:</b> the diesel V6 takes LR013148 and the 2.0 Ingenium takes LR073669 — three engines, three different filters. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Land Rover', model: 'Discovery', engine: '3.0L TDV6 Diesel', y0: 2017, y1: 2020,
+        title: 'Oil Filter — 2017–2020 Land Rover Discovery (3.0L TDV6 Diesel, cartridge)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR013148',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 826 x', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 826 x', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'MAHLE', part: 'OX 776D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR013148', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CARTRIDGE <b>LR013148</b> for the 3.0 TDV6 diesel — Land Rover\'s Trade Parts Catalogue lists \'3.0TD LR013148\' for the Discovery 5, maker cross data names the Discovery V (L462) 3.0 Td6 for this filter, with MANN HU 826 x / MAHLE OX 776D crosses. Diesel only — the petrol V6 takes LR011279. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Land Rover', model: 'Discovery', y0: 2017, y1: 2021,
+        title: 'Engine Air Filter — 2017–2021 Land Rover Discovery (all engines)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR011593',
+        rows: [
+          { brand: 'Land Rover (OEM)', part: 'LR011593', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR011593', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Element <b>LR011593</b> for ALL Discovery 5 engines — Land Rover\'s Trade Parts Catalogue lists \'2017- All LR011593\' for this car, noting the <b>3.0 Twin Turbo diesel has 2 fitted</b> (order two for that engine; one for the others). No maker cross was verified to standard this pass — OEM rows only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Land Rover', model: 'Discovery', y0: 2017, y1: 2021,
+        title: 'Cabin Air Filter — 2017–2021 Land Rover Discovery (VIN split — both designs)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR036369 (up to VIN L2424319) — pick by VIN below',
+        rows: [
+          { brand: 'Land Rover (OEM)', part: 'LR036369', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR036369', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'What does your Discovery VIN end with? (cabin filter split)',
+          helpText: 'The cabin filter splits by VIN, NOT by model year: cars up to VIN L2424319 take LR036369, cars from L2424320 take LR133345. The VIN is on the driver door jamb sticker and the windshield plate.',
+          options: [
+            { label: 'Up to L2424319', useEntry: true },
+            { label: 'L2424320 on', oemBrand: 'Land Rover (OEM)', oemPart: 'LR133345',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR133345', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR133345', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The later car: <b>LR133345</b>, per Land Rover\'s Trade Parts Catalogue (\'L2424320 on\').' }
+          ]
+        },
+        companion: 'Both numbers are from Land Rover\'s Trade Parts Catalogue for the Discovery 5. <b>Correction worth knowing:</b> LR036369 IS this car\'s early cabin filter — it is the Discovery SPORT it does not fit (the Batch 253 warning was about the Sport). No maker cross verified to standard this pass — OEM rows only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Land Rover', model: 'Discovery', engine: '2.0L Ingenium', y0: 2017, y1: 2021,
+        title: 'Spark Plugs — 2017–2021 Land Rover Discovery (2.0L Ingenium, 12 mm)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR091617',
+        rows: [
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR091617', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. <b>LR091617</b> — Land Rover\'s Trade Parts Catalogue lists \'2.0TP LR091617\' for the Discovery 5; the plug is the 12 mm NGK <b>SILZKAR8G7Y</b> (factory gap 0.7 mm per NGK spec data). The V6 below takes a completely different plug. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Land Rover', model: 'Discovery', engine: '3.0L V6 Supercharged', y0: 2017, y1: 2020,
+        title: 'Spark Plugs — 2017–2020 Land Rover Discovery (3.0L V6 Supercharged)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR050998',
+        rows: [
+          { brand: 'Land Rover (OEM)', part: 'LR050998', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR050998', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6. <b>LR050998</b> — Land Rover\'s Trade Parts Catalogue lists \'3.0SC LR050998\' for the Discovery 5. <b>Honest note:</b> cross lists tie the related number LR032080 to NGK ILKAR7C10, but whether LR050998 is that same plug or a supersession was not maker-verified this pass, so no NGK row is published — OEM rows only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Land Rover', model: 'Discovery', y0: 2017, y1: 2024,
+        title: 'Coolant / Antifreeze — 2017–2024 Land Rover Discovery (STJLR.651.5003)',
+        oemBrand: 'Land Rover spec', oemPart: 'STJLR.651.5003 (50/50 OAT)',
+        rows: [
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover spec', part: 'STJLR.651.5003 coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — JLR specification <b>STJLR.651.5003</b>, a 50/50 mix of water and long-life OAT antifreeze year-round, from JLR\'s own handbook fluids spec. Colour is typically orange/pink — do NOT buy by colour. <b>Never</b> top up with conventional antifreeze. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Land Rover', model: 'Discovery', y0: 2017, y1: 2024,
+        title: 'Transmission Fluid — 2017–2024 Land Rover Discovery (ZF 8HP, LifeguardFluid 8)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR023288 (ZF LifeguardFluid 8)',
+        rows: [
+          { brand: 'ZF', part: 'LifeguardFluid 8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ZF', part: 'LifeguardFluid 8', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR023288', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Discovery\'s ZF 8-speed (8HP70 in L462 fitment data) takes <b>ZF LifeguardFluid 8</b> ONLY, per ZF\'s own approval list, which names Land Rover oil no. <b>LR023288</b> for the 8HP family. ZF recommends a fluid change on a mileage schedule despite \'lifetime fill\' language. Never substitute a generic ATF. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Land Rover', model: 'Discovery', y0: 2017, y1: 2021,
+        title: '12V Battery — 2017–2021 Land Rover Discovery (OEM LR094642 — match the old label)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR094642',
+        rows: [
+          { brand: 'Land Rover (OEM)', part: 'LR094642', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR094642', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Battery <b>LR094642</b> for all Discovery 5 engines — Land Rover\'s Trade Parts Catalogue lists \'2017- All LR094642\'. <b>Honest scope:</b> the catalogue prints no Ah/CCA rating, so none is published here — match the rating and case size on your old battery\'s label, and keep the same technology (these cars are AGM/start-stop equipped in most trims). Register the new battery to the car after fitting. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Land Rover', model: 'Discovery', y0: 2017, y1: 2021,
+        title: 'Front Brake Pads — 2017–2021 Land Rover Discovery (brake-size / VIN split)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR134700 (VIN HA999999 on) — pick your brake size below',
+        rows: [
+          { brand: 'Land Rover (OEM)', part: 'LR134700', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR134700', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your Discovery have? (brake size / VIN)',
+          helpText: 'Front pads split by BRAKE PACKAGE and VIN, not trim. Later cars (VIN HA999999 on) take LR134700 as the standard pad. Earlier cars split by brake size: 18 in, 19 in or 20 in. The brake size is on the build data a Land Rover parts counter can read from your VIN — measure or ask before ordering.',
+          options: [
+            { label: 'VIN HA999999 on (standard)', useEntry: true },
+            { label: '19 in brakes', oemBrand: 'Land Rover (OEM)', oemPart: 'LR110084',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR110084', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR110084', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 19-inch brake car: <b>LR110084</b> per Land Rover\'s Trade Parts Catalogue.' },
+            { label: '20 in brakes, standard pads (up to JA000001)', oemBrand: 'Land Rover (OEM)', oemPart: 'LR110087',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR110087', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR110087', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 20-inch brake car with standard pads, up to VIN JA000001: <b>LR110087</b>. The 20-inch PERFORMANCE pad is LR101981 and the 18-inch performance pad is LR134644 — both in the same catalogue.' },
+            { label: '18 in brakes, performance pads', oemBrand: 'Land Rover (OEM)', oemPart: 'LR134644',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR134644', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR134644', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 18-inch brake car with performance pads (VIN L2414869 on): <b>LR134644</b>. The 18-inch STANDARD pad up to JA000001 is LR110409.' }
+          ]
+        },
+        companion: 'All numbers from Land Rover\'s Trade Parts Catalogue brakes page for the Discovery 5 — this car has SIX genuine front-pad variants, which is exactly why the qualifier exists. No maker cross was printed against a single variant this pass — OEM rows only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Land Rover', model: 'Discovery', y0: 2017, y1: 2021,
+        title: 'Rear Brake Pads — 2017–2021 Land Rover Discovery (brake-size / VIN split)',
+        oemBrand: 'Land Rover (OEM)', oemPart: 'LR108260 (up to VIN HA999999) — pick below',
+        rows: [
+          { brand: 'Brembo', part: 'P 44 021', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 44 021', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Land Rover (OEM)', part: 'LR108260', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which rear pads does your Discovery take? (VIN + brake size)',
+          helpText: 'Rear pads split by VIN first (up to HA999999 vs JA000001 on), then by brake size on the later cars. Check the VIN on the door jamb sticker; brake size is on the build data for your VIN.',
+          options: [
+            { label: 'Up to HA999999', useEntry: true },
+            { label: 'JA000001 on, 18 in brakes', oemBrand: 'Land Rover (OEM)', oemPart: 'LR084118',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR084118', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR084118', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later car, 18-inch brakes: <b>LR084118</b> per Land Rover\'s Trade Parts Catalogue.' },
+            { label: 'JA000001 on, 19 in brakes', oemBrand: 'Land Rover (OEM)', oemPart: 'LR106326',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR106326', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR106326', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later car, 19-inch brakes: <b>LR106326</b> per Land Rover\'s Trade Parts Catalogue.' },
+            { label: 'JA000001 on, 20 in brakes', oemBrand: 'Land Rover (OEM)', oemPart: 'LR123717',
+              rows: [
+                { brand: 'Land Rover (OEM)', part: 'LR123717', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Land Rover (OEM)', part: 'LR123717', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later car, 20-inch brakes: <b>LR123717</b> per Land Rover\'s Trade Parts Catalogue.' }
+          ]
+        },
+        companion: 'Early cars (VIN up to HA999999): <b>LR108260</b> from Land Rover\'s Trade Parts Catalogue. Brembo\'s application data fits its <b>P 44 021</b> rear set to the Discovery V (L462) — shown on the base variant; confirm your variant above before ordering. No verified specific listing yet — grey rows.'
+      },
+
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
