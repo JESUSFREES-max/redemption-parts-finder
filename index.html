@@ -49221,6 +49221,1856 @@
         companion: 'Held-spec entry — <b>no PCV valve number is printed for this car yet, on purpose:</b> no Subaru primary source this pass names a PCV valve number for the VB WRX. <b>Warning:</b> do NOT borrow 11810AA210 — Subaru Bulletin 11-196-20 assigns that valve to the 2019 Ascent only. One PCV-system part IS verified for this car: Subaru Service Program Bulletin <b>WRB-22R</b> (2022MY WRX built Jan 21–May 12, 2022; PCV vacuum hose clamp lock failure) names the hose clamp <b>805919150</b> — if your 2022 car falls in that production window, ask a dealer about WRB-22R. The valve number itself waits for a dealer catalog check by VIN. No verified specific listing yet — grey rows.'
       },
 
+      // Batch 328: Nissan Versa depth (11) + Volkswagen Taos depth (11) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Engine Oil — 2020–2025 Nissan Versa (1.6L, 0W-20)',
+        oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20 (API SP / ILSAC GF-6A, 2024 manual)',
+        rows: [
+          { brand: 'Nissan spec', part: '0W-20 (API SP / ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '0W-20 (API SP / ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Versa owner\'s manual\'s fluids table states <b>Genuine "NISSAN Motor Oil 0W-20"</b> is recommended, capacity <b>4.1 L (4-3/8 qt) changing oil and filter</b>, 3.8 L (4 qt) without the filter. <b>Grade changed mid-generation:</b> the 2020 manual calls for <b>0W-20 SN</b> (synthetic 0W-20 GF-5 SN as the fallback), while the 2024 manual calls for <b>0W-20 SP</b> (synthetic 0W-20 GF-6A SP fallback) — an SP/GF-6A oil satisfies both manuals, so buy to the newer standard. The Versa was sold only with the HR16DE 1.6L in these years, so one spec covers the range. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Transmission Fluid — 2020–2025 Nissan Versa (CVT NS-3; manual inside)',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-NS300P (CVT Fluid NS-3)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-NS300P (NS-3)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-NS300P (NS-3)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Versa have?',
+          helpText: 'Most Versas in these years are CVT cars and take NS-3 only. The base S trim was also sold with a 5-speed manual — and Nissan CHANGED the manual-transmission oil spec between the 2020 and 2024 manuals (HQ Multi 75W-85, then Gear Oil NFX 75W), so pick your year below.',
+          options: [
+            { label: 'CVT (automatic) — Genuine NISSAN CVT Fluid NS-3', useEntry: true },
+            { label: '5-speed manual, 2020 — MTF HQ Multi 75W-85', oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN MTF HQ Multi 75W-85 (2020 manual)',
+              rows: [
+                { brand: 'Nissan (OEM)', part: 'MTF HQ Multi 75W-85', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Nissan (OEM)', part: 'MTF HQ Multi 75W-85', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2020 Versa manual\'s fluids table: <b>Genuine NISSAN Manual Transmission Fluid (MTF) HQ Multi 75W-85</b>; API GL-4 SAE 75W-85 may be used only as a temporary replacement until HQ Multi is available. The manual prints no refill capacity for the manual gearbox.' },
+            { label: '5-speed manual, 2024 — Gear Oil NFX 75W', oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN Gear Oil NFX 75W (2024 manual)',
+              rows: [
+                { brand: 'Nissan (OEM)', part: 'Gear Oil NFX 75W', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Nissan (OEM)', part: 'Gear Oil NFX 75W', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2024 Versa manual\'s fluids table: <b>Genuine NISSAN Gear Oil NFX 75W</b>, with Nissan\'s warning that using any other manual transmission fluid "will cause deterioration in drivability and manual transmission durability, and may damage the manual transmission." <b>2021–2023 and 2025 are unpinned:</b> those manuals were not individually read this pass, so the changeover year between HQ Multi 75W-85 and NFX 75W is not stated — check your own manual\'s fluids table if your car is a manual in those years.' }
+          ]
+        },
+        companion: 'CVT entry — both the 2020 and 2024 Versa manuals state the same rule word for word: <b>"Genuine NISSAN CVT Fluid NS-3 — NISSAN recommends using Genuine NISSAN CVT Fluid NS-3 (or equivalent) ONLY in NISSAN CVTs. Do not mix with other fluids"</b>, and damage from non-equivalent fluid is not covered under warranty. The genuine bottle is <b>999MP-NS300P</b>. <b>No CVT refill capacity is printed in either manual</b> — the level is set by procedure, not by a poured quantity, so no capacity is stated here. Never NS-2, never universal CVT fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Coolant / Antifreeze — 2020–2025 Nissan Versa (Nissan Long Life, blue, pre-diluted)',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P (Long Life Antifreeze/Coolant, blue, 50/50)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P (blue, 50/50 premix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P (blue, 50/50 premix)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Versa manuals (2020 and 2024, same text) call for <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)</b> or equivalent; the genuine bottle is <b>999MP-L25500P</b>, a 50/50 premix — pour it in straight, do not add water. System capacity with reservoir: <b>5.8 L (1-1/2 gal) with the manual transmission; 6.95 L (1-7/8 gal) with the CVT</b> per the 2024 manual (the 2020 manual prints the CVT figure as 7 L — the same capacity rounded, disclosed here rather than merged silently). <b>Trap:</b> Nissan\'s GREEN long-life coolant is a different fluid — this car takes the BLUE. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Brake Fluid — 2020–2025 Nissan Versa (Nissan Super Heavy Duty, DOT 3)',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-A4100P (Super Heavy Duty Brake Fluid, DOT 3)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-A4100P (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-A4100P (DOT 3)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'What model year is your Versa?',
+          helpText: 'Nissan widened this spec mid-generation: the 2020 manual allows DOT 3 only, while the 2024 manual allows DOT 3 or DOT 4. DOT 3 satisfies every year in this range, which is why it is the main row.',
+          options: [
+            { label: '2020–2025 — DOT 3 (satisfies every manual)', useEntry: true },
+            { label: '2024 — DOT 4 also allowed by the manual', oemBrand: 'Nissan spec', oemPart: 'DOT 3 or DOT 4 (2024 manual)',
+              rows: [
+                { brand: 'Nissan spec', part: 'DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Nissan spec', part: 'DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2024 Versa manual\'s fluids table reads "Genuine NISSAN Super Heavy Duty Brake Fluid … or equivalent <b>DOT 3 or DOT 4</b>." <b>Gap disclosed:</b> the 2021–2023 and 2025 manuals were not individually read this pass, so DOT 4 is offered on this option for 2024 only — for any other year, DOT 3 is the figure both read manuals support (the 2020 manual allows DOT 3 only).' }
+          ]
+        },
+        companion: 'Spec entry — the Versa manuals call for <b>Genuine NISSAN Super Heavy Duty Brake Fluid</b> (bottle <b>999MP-A4100P</b>) or equivalent <b>DOT 3</b>; on manual-transmission cars this same fluid fills the shared brake-and-clutch reservoir. Fill to the MAX line on the reservoir. <b>Never DOT 5</b> (silicone) in this system. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Front Brake Pads — 2020–2025 Nissan Versa (OEM kit number HELD — see note)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'OEM front pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front pad kit number is printed for this car yet, on purpose:</b> no Nissan dealer catalog page, Nissan bulletin, Akebono catalog or Brembo catalog page tying a pad number to the 2020–2025 (N18) Versa was found this pass; the pad numbers that surface for "Versa" in maker data belong to the OLDER generation (for example Brembo\'s P56059N / D1094 family) and must not be carried onto this car. <b>Confirm the pad kit number by VIN at a Nissan dealer and match the shape against your old pads before ordering.</b> This generation is front disc / rear drum — there is no rear pad set for this car (see the rear-brake-shoes entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Front Brake Rotors — 2020–2025 Nissan Versa (OEM number HELD — see note)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'OEM front disc number HELD (see note)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Front disc (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Front disc (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front disc number or diameter is printed for this car yet, on purpose:</b> no Nissan primary source this pass names the N18 Versa\'s front disc, and the diameters in retailer data are not primary-verified. <b>Confirm the disc number by VIN at a Nissan dealer and measure your disc (diameter and thickness) before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-shoes', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Rear Brake Shoes — 2020–2025 Nissan Versa (rear DRUM brakes; OEM number HELD)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'OEM rear shoe set number HELD (see note)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Rear shoe set (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Rear shoe set (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — this generation of Versa has <b>rear DRUM brakes</b>: the rear service part is a shoe set, not pads, and any listing selling "rear brake pads" for a 2020–2025 Versa is wrong for the car. <b>No shoe set number is printed yet, on purpose:</b> no Nissan dealer catalog or brake-maker catalog page tying a shoe number to the N18 Versa was found this pass. <b>Confirm the shoe set number by VIN at a Nissan dealer and match the shoes and hardware against the old set before ordering</b>; budget for a hardware kit and wheel cylinders inspection while the drums are off. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: '12V Battery — 2020–2025 Nissan Versa (Group 51R application — see note)',
+        oemBrand: 'Interstate', oemPart: 'MTX-51R (Group 51R, 435 CCA)',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-51R (Group 51R)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-51R (Group 51R)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry with an honest gap: Nissan\'s Versa manuals print <b>no battery type or group size</b> for this car, so there is no Nissan number to headline. Interstate Batteries\' own MTX product table verifies the <b>MTX-51R</b> product itself — <b>Group 51R, 435 CCA</b>, AGM. <b>Disclosed:</b> the Versa-to-51R application tie itself rests on retailer fitment data, not on a Nissan or Interstate application line retrieved this pass — the "R" is reversed terminals, so <b>match the case size and terminal layout against your old battery\'s label before ordering</b>; a plain Group 51 (non-R) will not reach the cables correctly if your car takes the R. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Key Fob Battery — 2020–2025 Nissan Versa (CR2032, Intelligent Key)',
+        oemBrand: 'Nissan spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Versa owner\'s manual\'s "Battery replacement" section states: <b>"Recommended battery: CR2032 or equivalent"</b> — confirmed in both the 2020 and the 2024 manuals for the NISSAN Intelligent Key. Install the new cell with the <b>+ side facing the bottom of the lower part</b> of the key (2024 manual). Applies to Intelligent Key (push-button start) cars; a plain keyed Versa has no fob cell to change. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Wiper Blades — 2020–2025 Nissan Versa (26″ driver / 18″ passenger, Bosch data)',
+        oemBrand: 'Bosch (maker data)', oemPart: '26 in driver / 18 in passenger (front)',
+        rows: [
+          { brand: 'Bosch', part: 'Front set, 26 in / 18 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Front set, 26 in / 18 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front sizes <b>26 in driver / 18 in passenger</b> from Bosch product data for this car (Bosch front-left 26 in and front-right 18 in listings for the 2020–2025 Versa; Bosch\'s own fitment page did not load this pass, the same evidence tier as this catalog\'s Ascent wiper entry). <b>Conflict disclosed:</b> non-Bosch wiper-set data for this car claims a 17 in passenger blade — that figure is supported by no maker source and is not adopted, but measure your old passenger blade if it measures nearer 17 in before ordering. Nissan\'s manual prints no blade lengths. Sedan only — there is no rear wiper on this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'serpentine-belt', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+        title: 'Serpentine / Drive Belt — 2020–2025 Nissan Versa (OEM number HELD — see note)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'OEM belt number HELD (see note)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no belt number is printed for this car yet, on purpose:</b> the Versa manual shows the drive belt\'s location and inspection only and names no part number, and no Nissan catalog or belt-maker catalog application for the N18 Versa was retrieved this pass. <b>Confirm the belt number by VIN at a Nissan dealer before ordering</b>, and compare rib count and length against the old belt. One belt drives the accessories on the HR16DE — there is no separate A/C belt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Engine Oil — 2022–2024 Volkswagen Taos (1.5L Turbo, VW 508 00, 0W-20)',
+        oemBrand: 'Volkswagen spec', oemPart: 'VW 508 00, SAE 0W-20',
+        rows: [
+          { brand: 'Volkswagen spec', part: '0W-20 (VW 508 00)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: '0W-20 (VW 508 00)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Volkswagen Group of America\'s own chart for the Taos 1.5L (DNKA) lists the oil as <b>VW 508 00, 0W-20, 4.5 qt with filter</b> (the same chart behind this catalog\'s Taos oil-filter entry). The Taos owner\'s manual itself does not print the standard in its body — it sends you to the label on the lock carrier — and allows, <b>in an emergency only, up to 0.5 L of ACEA C3 / API SP 0W-30</b>; that emergency top-up is not the fill spec. <b>Conflict disclosed:</b> a secondary capacity site claims 4.6 qt for this car — not adopted; VW\'s own chart figure (4.5 qt) governs. An oil that merely says 0W-20 without the VW 508 00 approval is not the spec for this engine. Scoped 2022–2024, the DNKA years in this catalog; the 2025 facelift car is not covered here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Transmission Fluid — 2022–2024 Volkswagen Taos (FWD 8-speed / AWD DSG — pick inside)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'G 055 540 A2 (FWD 8-speed automatic)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'G 055 540 A2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'G 055 540 A2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Is your Taos front-wheel drive or 4MOTION all-wheel drive?',
+          helpText: 'The two Taos gearboxes are completely different units with different fluids: FWD cars have a conventional 8-speed Aisin automatic (09S/AQ300); 4MOTION cars have a 7-speed DSG dual-clutch (0GC/DQ381). VW\'s US schedules service both at 80,000 miles, but the fluids are NOT interchangeable.',
+          options: [
+            { label: 'Front-wheel drive — 8-speed automatic, G 055 540 A2', useEntry: true },
+            { label: '4MOTION AWD — 7-speed DSG (fluid number HELD)', oemBrand: 'Volkswagen (OEM)', oemPart: 'DSG fluid number HELD (see note)',
+              rows: [
+                { brand: 'Volkswagen (OEM)', part: 'DSG fluid (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Volkswagen (OEM)', part: 'DSG fluid (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Held on purpose: the DQ381 DSG fluid number in circulation (a G 055 529 family number) surfaced this pass only in specialist and retailer sources, not in a Volkswagen primary document naming the Taos, so it is not printed as verified. What IS verified: VW\'s US maintenance schedules list the <b>7-speed DSG fluid change at 80,000 miles</b> for the 2023 and 2024 Taos. <b>Confirm the DSG fluid and filter numbers by VIN at a VW dealer before servicing.</b> The AWD coupling is a separate fill again — see the differential-fluid (AWD coupling) entry.' }
+          ]
+        },
+        companion: 'FWD entry — VW <b>G 055 540 A2</b> is this catalog\'s verified fluid for the <b>09S / AQ300 8-speed Aisin automatic</b>, the gearbox the FWD Taos uses (verified for that gearbox family in this catalog\'s Jetta entry). <b>Disclosure:</b> that verification is at gearbox level — no VW chart naming the Taos itself was read for this fluid this pass — so confirm by VIN if your car\'s build data says otherwise. VW\'s US schedule for the 2022 Taos lists the automatic transmission fluid change at <b>80,000 miles</b>. <b>Trap:</b> a Taos is never a "one fluid fits both" car — if yours is 4MOTION, use the DSG option above, not this row. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'AWD Coupling Fluid — 2022–2024 Volkswagen Taos 4MOTION (Haldex, G 060 175 A2)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'G 060 175 A2 (high-performance AWD coupling fluid)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'G 060 175 A2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'G 060 175 A2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '4MOTION cars only — the electronically controlled AWD (Haldex-type) coupling in the rear driveline takes <b>Genuine VW high-performance AWD fluid G 060 175 A2</b> (the Gen-5 coupling specification, per VW service information for the MQB 4MOTION cars including the Taos, and Haldex-fluid maker data listing the same VW number). VW\'s US maintenance schedules put the <b>AWD clutch fluid change at every 3 years</b> for the Taos (2022–2024 lists). <b>Two traps:</b> (1) the coupling is NOT the rear differential — the rear final drive has its own separate gear-oil fill whose spec is held (no primary source this pass), and changing one does not service the other; (2) never substitute gear oil or ATF for the coupling fluid. Front-wheel-drive Taos has no AWD coupling — this entry does not apply. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Front Brake Pads — 2022–2024 Volkswagen Taos (OEM kit number HELD — see note)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'OEM front pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Front pad kit (number held — confirm by VIN/PR codes)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Front pad kit (number held — confirm by VIN/PR codes)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front pad kit number is printed for this car yet, on purpose:</b> no VW dealer catalog page, VW bulletin, Brembo catalog or Akebono catalog page tying a pad number to the Taos was found this pass, and VW brake fitment runs by PR code off the car\'s build sticker, so a number borrowed from a Jetta or Tiguan listing is not evidence for this car. <b>Confirm the pad kit number by VIN and PR code at a VW dealer and match the shape against your old pads before ordering.</b> The Taos is four-wheel disc with an electric parking brake. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Front Brake Rotors — 2022–2024 Volkswagen Taos (OEM number HELD — see note)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'OEM front disc number HELD (see note)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Front disc (number held — confirm by VIN/PR codes)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Front disc (number held — confirm by VIN/PR codes)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front disc number or diameter is printed for this car yet, on purpose:</b> no VW primary source this pass names the Taos front disc. Retailer and spec-site data puts the front disc at about 12.3 in, but that figure is not primary-verified and VW fits more than one brake system by PR code, so it is disclosed here as retailer-only rather than printed as the spec. <b>Confirm the disc number by VIN and PR code at a VW dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Rear Brake Pads — 2022–2024 Volkswagen Taos (OEM kit number HELD — see note)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'OEM rear pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Rear pad kit (number held — confirm by VIN/PR codes)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Rear pad kit (number held — confirm by VIN/PR codes)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear pad kit number is printed for this car yet, on purpose:</b> no VW dealer catalog, VW bulletin, Brembo catalog or Akebono catalog page tying a rear pad number to the Taos was found this pass. The Taos rear brakes are discs with an <b>electric parking brake</b> — the caliper pistons must be retracted with a scan tool or the maker\'s service mode, never forced back with a clamp. <b>Confirm the pad kit number by VIN and PR code at a VW dealer and match the shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Rear Brake Rotors — 2022–2024 Volkswagen Taos (OEM number HELD — see note)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'OEM rear disc number HELD (see note)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Rear disc (number held — confirm by VIN/PR codes)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Rear disc (number held — confirm by VIN/PR codes)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear disc number or diameter is printed for this car yet, on purpose:</b> no VW primary source this pass names the Taos rear disc. Retailer data is at least self-consistent (a 272 mm / about 10.7 in rear disc in retailer spec tables) but remains retailer-only and is not printed as verified. <b>Confirm the disc number by VIN and PR code at a VW dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: '12V Battery — 2022–2024 Volkswagen Taos (OEM number HELD — VIN required)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'OEM battery number HELD (VIN required — see note)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '12V battery (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '12V battery (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no battery number or group size is printed for this car yet, on purpose:</b> the Taos owner\'s manual prints no battery type, group or capacity — it says only that a replacement must match the label on the old battery — and VW fits different batteries by VIN/PR code across these years (the same "VIN required" pattern as this catalog\'s Jetta battery entry). Retailer group-size claims for the Taos conflict and are not printed. <b>Read the part number and size off your old battery\'s label, or have a VW dealer look it up by VIN, before ordering</b> — and note that many of these cars need the new battery adapted/registered with a scan tool after fitting. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Key Fob Battery — 2022–2024 Volkswagen Taos (CR2032 — see source note)',
+        oemBrand: 'Volkswagen spec', oemPart: 'CR2032 (dealer-listed for the Taos KESSY fob)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Source note carried honestly: the Taos owner\'s manual\'s "Replacing the button cell battery" section gives the full procedure for both Taos key styles but <b>prints no cell size</b> — it says only to fit a new battery of "the same voltage, size, and specification." The <b>CR2032</b> size rests on a Volkswagen dealer\'s own key-fob guide, which lists CR2032 for the current KESSY fob on the Taos by name. <b>Read the code on the old cell before buying</b> — if yours reads CR2025, that thinner cell is what your key takes, and the two are not interchangeable. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Wiper Blades — 2022–2024 Volkswagen Taos (26″ driver / 18″ passenger, front; rear held)',
+        oemBrand: 'Bosch (maker data)', oemPart: '26 in driver / 18 in passenger (front)',
+        rows: [
+          { brand: 'Bosch', part: 'Front set, 26 in / 18 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Front set, 26 in / 18 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front sizes <b>26 in driver / 18 in passenger</b> from Bosch product data for the Taos (Bosch front-left 26 in and 18 in blade data as published on retailer Bosch listings; Bosch\'s own fitment page did not load this pass — the same evidence tier as this catalog\'s Ascent wiper entry). <b>Rear blade HELD:</b> retailer Bosch-data listings give an 11.0 in rear size while other wiper-set data claims 12 in — the conflict is unresolved on primary sources, so no rear size is printed as settled; measure the old rear blade before ordering. VW\'s manual prints no blade lengths. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 Volkswagen Taos (OEM number HELD — see note)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'OEM air filter number HELD (see note)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Air filter element (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Air filter element (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no air filter number is printed for this car yet, on purpose:</b> Volkswagen\'s own chart for the Taos lists two conflicting element numbers and no ETKA/VIN-level read has resolved which one this car takes (held since Batch 177; still unresolved this pass, so the gap is shown in the Finder instead of left silent). VW\'s maintenance schedule puts the engine air filter at <b>60,000 miles or 6 years</b>. <b>Confirm the element number by VIN at a VW dealer, or match the old element\'s printed number and dimensions, before ordering.</b> Do not borrow the Tiguan or Jetta element number — the airboxes differ. No verified specific listing yet — grey rows.'
+      },
+      // Batch 329: Toyota Corolla Cross depth (10) + Acura Integra depth (10) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+        title: 'Engine Oil — 2022–2025 Toyota Corolla Cross (2.0L Gas, 0W-16)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 0W-16, ILSAC GF-6B',
+        rows: [
+          { brand: 'Toyota spec', part: '0W-16, ILSAC GF-6B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '0W-16, ILSAC GF-6B', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Corolla Cross owner\'s manual (Specifications) requires <b>ILSAC GF-6B, SAE 0W-16</b> for the gas M20A-FKS. Capacity <b>4.9 US qt (4.6 L) with filter, 4.5 US qt (4.3 L) without</b>. If 0W-16 is not available, 0W-20 may be used for one fill only — Toyota says it must be replaced with 0W-16 at the next oil change. <b>Do not copy the Hybrid or Corolla sedan oil spec onto this car without checking:</b> this gas car\'s book figure is 0W-16 / GF-6B. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+        title: 'Coolant / Antifreeze — 2022–2025 Toyota Corolla Cross (Toyota SLLC, pink)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2 (Toyota Super Long Life Coolant)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The owner\'s manual says to use only <b>Toyota Super Long Life Coolant</b> or a similar high-quality ethylene-glycol, non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology; US SLLC is <b>premixed 50/50</b> — do not add water. <b>00272-SLLC2</b> is Toyota\'s US gallon SKU for SLLC. <b>Held:</b> the gas engine\'s total coolant capacity was not retrieved from a primary page this pass, so no capacity is printed — fill to the reservoir MAX line and confirm by VIN. Pink SLLC only — never mix in green or universal coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+        title: 'Brake Fluid — 2022–2025 Toyota Corolla Cross (DOT 3 or DOT 4)',
+        oemBrand: 'Toyota spec', oemPart: 'FMVSS No.116 DOT 3 or DOT 4',
+        rows: [
+          { brand: 'Toyota spec', part: 'DOT 3 / DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'DOT 3 / DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the manual\'s Specifications (Brakes) print the fluid type as <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade is factory-approved on this car, from a sealed container. The same page gives pad wear limits of <b>1.5 mm front / 2.0 mm rear</b>. Brake fluid absorbs moisture from the air; a falling reservoir level with worn pads is normal, a sudden drop is a leak — inspect before topping up. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+        title: 'Transmission Fluid — 2022–2025 Toyota Corolla Cross (CVT Fluid FE)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine CVT Fluid FE (08886-02505, 4L can)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'CVT Fluid FE 08886-02505', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'CVT Fluid FE 08886-02505', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The manual (Specifications, Continuously Variable Transmission) names the fluid type as <b>Toyota Genuine CVT Fluid FE</b> only, total capacity <b>8.7 US qt (8.2 L)</b> as a reference quantity — a service drain-and-fill takes far less, and level is set by procedure, not by pouring in the total. Toyota warns that any other CVT fluid may cause noise, vibration or transmission damage. <b>Disclosure on the can number:</b> <b>08886-02505</b> is Toyota\'s CVT FE 4-liter can number as listed in Toyota TSB T-SB-0016-19 — that bulletin covers the older K313 Corolla/iM, so the number is carried here as Toyota\'s CVT FE product number, not as a Corolla Cross-specific bulletin part. Never substitute ATF WS or a universal CVT fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+        title: 'Differential / Transfer Fluid — 2022–2025 Toyota Corolla Cross AWD (LT 75W-85 GL-5)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 — rear differential',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which unit are you servicing? (AWD cars only)',
+          helpText: 'Both the transfer and the rear differential take the same oil — Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 — but the capacities differ: transfer 0.47 US qt, rear differential 0.52 US qt. Front-wheel-drive cars have neither unit.',
+          options: [
+            { label: 'Rear differential — 0.52 US qt', useEntry: true },
+            { label: 'Transfer (AWD) — 0.47 US qt', oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 — transfer',
+              rows: [
+                { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Transfer (AWD models): <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5</b>, capacity <b>0.47 US qt (0.45 L)</b> per the manual\'s Specifications.' }
+          ]
+        },
+        companion: 'Spec entry, AWD cars only — all figures from the manual\'s Specifications: rear differential <b>0.52 US qt (0.50 L)</b>, transfer <b>0.47 US qt (0.45 L)</b>, both <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 or equivalent</b>. Toyota warns the wrong oil may cause abnormal noise, vibration or damage. This is gear oil for the AWD units only — the CVT itself takes CVT Fluid FE (see the transmission-fluid entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+        title: 'Tire — 2022–2025 Toyota Corolla Cross (215/65R17 or 225/55R18)',
+        oemBrand: 'Toyota spec', oemPart: '215/65R17 99H (17 in wheels)',
+        rows: [
+          { brand: 'Toyota spec', part: '215/65R17 99H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '215/65R17 99H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which wheel size does your Corolla Cross have?',
+          helpText: 'The manual lists two factory sizes. Front cold pressure is 33 psi for both; the REAR cold pressure differs between manual types/versions (29, 30 and 33 psi all appear), so use the driver\'s door-jamb label for the rear pressure on your car — it outranks this page. Wheel nut torque is 76 ft-lbf for both sizes.',
+          options: [
+            { label: '17-inch wheels — 215/65R17 99H', useEntry: true },
+            { label: '18-inch wheels — 225/55R18 98V', oemBrand: 'Toyota spec', oemPart: '225/55R18 98V (18 in wheels)',
+              rows: [
+                { brand: 'Toyota spec', part: '225/55R18 98V', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota spec', part: '225/55R18 98V', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '18-inch cars: <b>225/55R18 98V</b> on 18 x 7J wheels, front 33 psi cold, wheel nut torque <b>76 ft-lbf (103 N·m)</b>. Compact spare for both sizes: T155/80D17 101M at 60 psi.' }
+          ]
+        },
+        companion: 'Factory sizes from the manual\'s Tires and wheels table: <b>215/65R17 99H on 17 x 6-1/2J</b> and <b>225/55R18 98V on 18 x 7J</b>, wheel nut torque <b>76 ft-lbf (103 N·m)</b>, compact spare T155/80D17 at 60 psi. <b>Rear-pressure conflict disclosed:</b> Toyota\'s own manual types print different rear pressures for the same sizes — the door-jamb label on your car is the authority. Match size, load index and speed rating to the label, not to a trim name. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+        title: 'Key Fob Battery — 2022–2025 Toyota Corolla Cross (CR2450 smart key — CR2032 is WRONG)',
+        oemBrand: 'Toyota spec', oemPart: 'CR2450 (vehicles with smart key system)',
+        rows: [
+          { brand: 'Toyota spec', part: 'CR2450 (smart key)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'CR2450 (smart key)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Does your Corolla Cross have a smart key system?',
+          helpText: 'Toyota\'s manual names a DIFFERENT cell for each key type — and neither one is the CR2032 that most key websites claim for this car. Check which key you have before ordering.',
+          options: [
+            { label: 'Smart key system — CR2450', useEntry: true },
+            { label: 'No smart key (wireless remote key) — CR2016', oemBrand: 'Toyota spec', oemPart: 'CR2016 (vehicles without smart key system)',
+              rows: [
+                { brand: 'Toyota spec', part: 'CR2016 (non-smart key)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota spec', part: 'CR2016 (non-smart key)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Non-smart-key cars: the manual\'s Items to prepare list names a <b>lithium battery CR2016</b> for vehicles without a smart key system.' }
+          ]
+        },
+        companion: 'From the owner\'s manual\'s Wireless remote control/electronic key battery section (Items to prepare): <b>CR2450 for vehicles with a smart key system, CR2016 for vehicles without</b> — replace only with the same or equivalent type recommended by the manufacturer, positive terminal facing up on the smart key. <b>Trap, verified against the manual:</b> key-replacement websites widely claim this fob takes a CR2032 — Toyota\'s own book says otherwise, and a CR2032 is thinner than a CR2450 and will sit loose in the smart-key fob. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+        title: '12V Battery — 2022–2025 Toyota Corolla Cross (group HELD — see note)',
+        oemBrand: 'Toyota (OEM spec)', oemPart: 'Battery group HELD (see note)',
+        rows: [
+          { brand: 'Toyota (OEM spec)', part: '12V battery (group held — confirm by VIN / label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM spec)', part: '12V battery (group held — confirm by VIN / label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no battery group is printed for this car yet, on purpose:</b> the owner\'s manual\'s Electrical system section gives test figures only (open voltage 12.3 V or higher, specific gravity 1.25 or more, charging rate 5 A max) and names no group size, and Toyota\'s TrueStart battery chart for the MXGA / M20A-FKS cars could not be read cleanly this pass — its text shows EFB and start-stop variants side by side, so a single group cannot be settled from it. <b>Read the group and CCA off your old battery\'s label and confirm by VIN at a Toyota dealer before ordering</b> — do not borrow a Corolla sedan or RAV4 group on assumption. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+        title: 'Wiper Blades — 2022–2025 Toyota Corolla Cross (sizes HELD — conflict, see note)',
+        oemBrand: 'Toyota spec', oemPart: 'Front blade lengths HELD (see note)',
+        rows: [
+          { brand: 'Toyota spec', part: 'Front wiper set (lengths held — measure old blades)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Front wiper set (lengths held — measure old blades)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front blade length is printed as settled for this car yet, on purpose:</b> Toyota\'s owner\'s manual prints no blade lengths, Bosch blade data as reproduced on retailer Bosch pages gives <b>24 in driver / 16 in passenger</b> for the 2022 car, while a wiper-size site claims <b>26 in driver / 16 in passenger</b> (and 10 in rear) with no checkable source. The driver-side conflict is unresolved on primary sources. <b>Measure your old blades before ordering</b> and match the lengths you measured — a 2-inch error on the driver side is exactly what this hold exists to prevent. No rear size is printed either. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+        title: 'Front Brake Pads — 2022–2025 Toyota Corolla Cross (OEM kit number HELD — see note)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'OEM front pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front pad kit number is printed for this car yet, on purpose:</b> no Toyota dealer catalog page or Toyota bulletin naming a Corolla Cross front pad kit was retrieved this pass. <b>Warning:</b> the candidate number 04465-0R031 circulating in cross-reference lists belongs, on Brembo\'s own fit data, to older RAV4 / Matrix / Mirai applications — it is NOT verified for the Corolla Cross and must not be ordered for this car on that evidence. One spec IS verified from the manual: the front pad wear limit is <b>1.5 mm</b>. <b>Confirm the pad kit number by VIN at a Toyota dealer and match the shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'Engine Oil — 2023–2025 Acura Integra (1.5L Turbo, 0W-20)',
+        oemBrand: 'Acura spec', oemPart: 'Acura Genuine Motor Oil 0W-20 (API SN or higher)',
+        rows: [
+          { brand: 'Acura spec', part: '0W-20 (API SN or higher)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: '0W-20 (API SN or higher)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Integra\'s own Specifications (Honda TechInfo) recommend <b>Acura Genuine Motor Oil 0W-20, or API service SN or higher grade 0W-20</b>, capacity <b>3.7 US qt (3.5 L) with filter, 3.4 US qt (3.2 L) without</b> for the 1.5L engine. <b>Type S trap:</b> the 2.0L Type S takes 5.7 US qt with filter — a different entry on a different model; do not pour the 1.5L quantity into a Type S or vice versa. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Acura Integra (Type 2, blue)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: 'OL999-9011A (Acura Long-Life Antifreeze/Coolant Type 2)',
+        rows: [
+          { brand: 'Honda/Acura (OEM)', part: 'OL999-9011A Type 2 coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda/Acura (OEM)', part: 'OL999-9011A Type 2 coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Integra\'s Specifications (Honda TechInfo) name <b>Acura Long-Life Antifreeze/Coolant Type 2</b>, premixed <b>50/50</b>, capacity <b>1.51 US gal (5.72 L) for CVT cars / 1.48 US gal (5.59 L) for manual cars</b>, including 0.17 US gal in the reserve tank. The genuine Type 2 gallon is sold under <b>OL999-9011 (Honda) / OL999-9011A (Acura)</b> — the suffix difference is disclosed, not two different coolants. It is the blue long-life formula; do not top up with green, pink Toyota SLLC, or universal coolant. Genuine coolant is already premixed — do not add straight antifreeze or water. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'Brake Fluid — 2023–2025 Acura Integra (Acura Heavy Duty DOT 3)',
+        oemBrand: 'Acura (OEM spec)', oemPart: 'Acura Heavy Duty Brake Fluid DOT 3',
+        rows: [
+          { brand: 'Acura (OEM spec)', part: 'Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM spec)', part: 'Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Integra\'s Specifications name <b>Acura Heavy Duty Brake Fluid DOT 3</b> as the specified brake/clutch fluid; on manual cars the same reservoir serves the clutch. The manual allows DOT 3 or DOT 4 from a sealed container only as a temporary replacement and says to flush and refill with Acura Heavy Duty DOT 3 as soon as possible, because non-Acura fluid can corrode the system. <b>DOT 5 is never compatible</b> with this braking system. If a Maintenance Minder display for brake fluid does not appear within 36 months, the manual says to change the fluid every 3 years. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'Transmission Fluid — 2023–2025 Acura Integra (HCF-2 CVT / Acura MTF manual)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: 'Acura HCF-2 (CVT models)',
+        rows: [
+          { brand: 'Honda/Acura (OEM)', part: 'HCF-2 (08200-HCF2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda/Acura (OEM)', part: 'HCF-2 (08200-HCF2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Integra have?',
+          helpText: 'The two gearboxes take completely different fluids that must never be mixed: CVT cars take Acura HCF-2 (change 3.9 US qt); manual cars take Acura MTF (change 2.0 US qt). Both figures are from the Integra\'s own Specifications on Honda TechInfo.',
+          options: [
+            { label: 'CVT — Acura HCF-2, 3.9 US qt', useEntry: true },
+            { label: '6-speed manual — Acura MTF, 2.0 US qt', oemBrand: 'Honda/Acura (OEM)', oemPart: 'Acura MTF (manual models — SKU held, see companion)',
+              rows: [
+                { brand: 'Honda/Acura (OEM)', part: 'Acura MTF', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Honda/Acura (OEM)', part: 'Acura MTF', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Manual models: <b>Acura MTF</b>, change capacity <b>2.0 US qt (1.9 L)</b> per the Specifications. No MTF bottle SKU is printed — the manual names the fluid type only, and circulated SKUs were not primary-verified this pass.' }
+          ]
+        },
+        companion: 'Spec entry — both fluids and capacities are from the Integra\'s Specifications (Honda TechInfo): <b>CVT: Acura HCF-2, change 3.9 US qt (3.7 L)</b> — the Honda Genuine HCF-2 quart is product <b>08200-HCF2</b>; <b>manual: Acura MTF, change 2.0 US qt (1.9 L)</b>. HCF-2 is a CVT-only fluid — never use Honda ATF, a universal CVT fluid, or gear oil in its place, and never put HCF-2 in the manual gearbox. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'A/C Refrigerant — 2023–2025 Acura Integra (R-1234yf)',
+        oemBrand: 'Acura spec', oemPart: 'HFO-1234yf (R-1234yf), 15.3–17.1 oz (435–485 g)',
+        rows: [
+          { brand: 'Acura spec', part: 'R-1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'R-1234yf refrigerant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Integra\'s Specifications (Honda TechInfo) list refrigerant type <b>HFO-1234yf (R-1234yf)</b>, charge quantity <b>15.3–17.1 oz (435–485 g)</b>, lubricant <b>RB100EV-01 (POE), 110–123 cm3</b>. R-1234yf is NOT interchangeable with R-134a — fittings, oil and service equipment differ, and A/C service on this car is for trained, certified technicians (SAE J2845). Never vent or top up by guesswork; charge is by weight. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'Tire — 2023–2025 Acura Integra 1.5T (215/50R17 or 235/40R18)',
+        oemBrand: 'Acura spec', oemPart: '215/50R17 91H (17 in wheels)',
+        rows: [
+          { brand: 'Acura spec', part: '215/50R17 91H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: '215/50R17 91H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which wheel size does your Integra have?',
+          helpText: 'The Specifications list two factory sizes for the 1.5L cars with DIFFERENT front pressures: 33 psi front on the 17-inch size, 35 psi front on the 18-inch size (rear is 33 psi for both). The Type S 19-inch size is a different model entry — not this one.',
+          options: [
+            { label: '17-inch wheels — 215/50R17 91H, 33/33 psi', useEntry: true },
+            { label: '18-inch wheels — 235/40R18 91W, 35 front / 33 rear psi', oemBrand: 'Acura spec', oemPart: '235/40R18 91W (18 in wheels)',
+              rows: [
+                { brand: 'Acura spec', part: '235/40R18 91W', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Acura spec', part: '235/40R18 91W', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '18-inch cars: <b>235/40R18 91W</b> on 18 x 8J wheels, <b>35 psi front / 33 psi rear</b> cold. Compact spare (where fitted): T125/80R17 99M at 60 psi.' }
+          ]
+        },
+        companion: 'Factory sizes from the Integra\'s Specifications (Honda TechInfo): <b>215/50R17 91H on 17 x 7J, 33 psi front and rear</b>, and <b>235/40R18 91W on 18 x 8J, 35 psi front / 33 psi rear</b>; compact spare T125/80R17 99M at 60 psi. Replace with radials of the same size, load range and speed rating, and use only TPMS-specified wheels approved for the car. <b>Do not carry the Type S 265/30ZR19 size or pressures over to a 1.5L car.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'Key Fob Battery — 2023–2025 Acura Integra (CR2032)',
+        oemBrand: 'Acura spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Acura spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Honda TechInfo\'s Integra Replacing the Remote Battery page states <b>battery type CR2032</b> for BOTH remote types — models without and models with the two-way keyless remote. Two-way-remote note from the same page: that transmitter also contains an integral <b>non-replaceable rechargeable battery</b>, and Honda says to replace the CR2032 every three to four years to protect it. If the indicator does not come on when a button is pressed, replace the cell. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: '12V Battery — 2023–2025 Acura Integra (group HELD — conflict, see note)',
+        oemBrand: 'Honda/Acura (OEM spec)', oemPart: 'Battery group HELD (see note)',
+        rows: [
+          { brand: 'Honda/Acura (OEM spec)', part: '12V battery (group held — confirm by VIN / label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda/Acura (OEM spec)', part: '12V battery (group held — confirm by VIN / label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no battery group is printed for this car yet, on purpose:</b> Honda\'s own Specifications page for the Integra prints no battery group or CCA, and the non-primary claims CONFLICT — one compiled spec sheet claims <b>Group 51R at 500 CCA</b> (the size older Hondas and the classic Integra used), while retailer battery guides for the 2023+ car claim <b>Group 47 (H5)</b>. Those two batteries are physically incompatible, so neither claim is printed as verified. <b>Read the group and CCA off your old battery\'s label and confirm by VIN at an Acura dealer before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'Wiper Blades — 2023–2025 Acura Integra (pair HELD — see note)',
+        oemBrand: 'Acura spec', oemPart: 'Front blade pair HELD (see note)',
+        rows: [
+          { brand: 'Acura spec', part: 'Front wiper set (lengths held — measure old blades)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'Front wiper set (lengths held — measure old blades)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no blade pair is printed as settled for this car yet, on purpose:</b> Honda\'s manual checks blade condition but prints no lengths. The one maker datum retrieved is Bosch\'s Clear Advantage <b>24CA (24 in)</b>, whose fitment lists the <b>Integra 2023–2025</b> — that supports a 24 in driver blade as Bosch maker data only, and no primary or maker source for the passenger length was retrieved this pass. <b>Measure both old blades before ordering</b> and order the pair you measured. The manual\'s care rule: replace blades that leave streaks or become noisy, and check condition at least every six months. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+        title: 'Front Brake Pads — 2023–2025 Acura Integra 1.5T (OEM set number HELD — see note)',
+        oemBrand: 'Honda/Acura (OEM)', oemPart: 'OEM front pad set number HELD (see note)',
+        rows: [
+          { brand: 'Honda/Acura (OEM)', part: 'Front pad set (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda/Acura (OEM)', part: 'Front pad set (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no Honda pad-set number is printed for this car yet, on purpose:</b> no Honda/Acura dealer catalog page naming the 1.5T Integra front pad set was retrieved this pass, and the candidate 45022-TVA-family numbers on retailer pages carry conflicting suffixes. What maker data DOES support: Brembo\'s own data for its <b>P28104N</b> PRIME ceramic set (FMSI <b>D2115</b> shape, Teves system, acoustic wear indicator) lists the <b>Integra 2023–2025</b> — that is a shape cross, not a Honda number, and it is disclosed as such. <b>Confirm the pad set number by VIN at an Acura dealer and match the shape against your old pads before ordering. Type S Brembo brakes are a different system entirely.</b> No verified specific listing yet — grey rows.'
+      },
+      // Batch 330: Toyota GR86 depth (11) + Subaru BRZ depth (11) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: 'Engine Oil — 2022–2024 Toyota GR86 (2.4L FA24, 0W-20)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 0W-20 (ILSAC GF-6A)',
+        rows: [
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the GR86 owner\'s manual (2024 manual, Specifications) calls for <b>ILSAC GF-6A multigrade oil, SAE 0W-20</b>. Capacity <b>5.3 qt (5.0 L) with filter</b>, 5.1 qt without. If 0W-20 is not available, SAE 5W-20 may be used ONCE and must be replaced with 0W-20 at the next oil change. <b>Brand-manual difference:</b> Toyota\'s wording (GF-6A, 5W-20 fallback) is not Subaru\'s BRZ wording (API SN/SN PLUS or GF-5, 5W-30 top-up) — same engine, different book; this entry follows Toyota\'s. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Toyota GR86 (Toyota Super Long Life Coolant BLUE)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'TOYOTA Genuine 50/50 Pre-mixed Super Long Life Coolant BLUE',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Super Long Life Coolant BLUE (50/50 pre-mixed)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Super Long Life Coolant BLUE (50/50 pre-mixed)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The GR86 manual\'s Cooling system table names <b>"TOYOTA Genuine 50/50 Pre-mixed Super Long Life Coolant BLUE"</b> (or a similar high-quality ethylene-glycol HOAT coolant — non-silicate, non-amine, non-nitrite, non-borate); never plain water alone. Capacity <b>8.1 qt (7.7 L) automatic, 7.8 qt (7.4 L) manual</b>. US mix is 50/50 (Canada 55/45). This is the BLUE coolant — do not substitute Toyota\'s pink SLLC from other Toyotas. The BRZ twin takes the same capacities under Subaru\'s own coolant name (see the BRZ entry) — the names are not interchangeable on the bottle. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Toyota GR86 (DOT 3 only, per Toyota manual)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE J1703 or FMVSS No.116 DOT 3',
+        rows: [
+          { brand: 'Toyota spec', part: 'DOT 3 brake fluid (SAE J1703 / FMVSS No.116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'DOT 3 brake fluid (SAE J1703 / FMVSS No.116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the GR86 manual lists the brake AND clutch fluid type as <b>SAE J1703 or FMVSS No.116 DOT 3</b> — DOT 3 only in Toyota\'s book. <b>Carried conflict:</b> Subaru\'s BRZ manual for the same hardware allows DOT 3 or DOT 4; Toyota does not print DOT 4 for this car, so none is offered here. Brake and clutch share one reservoir on manual cars. Use only freshly opened fluid — brake fluid absorbs moisture from the air. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: 'Transmission Fluid — 2022–2024 Toyota GR86 (AT: Toyota ATF WS / MT: MT Gear Oil LV 75W)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS (automatic)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your GR86 have?',
+          helpText: 'The two gearboxes take completely different fluids. Automatic: Toyota Genuine ATF WS, 7.9 qt. Manual: MT GEAR OIL LV 75W or API GL-4 SAE 75W gear oil, 2.3 qt. Never put ATF in the manual box or gear oil in the automatic.',
+          options: [
+            { label: 'Automatic — Toyota ATF WS, 7.9 qt', useEntry: true },
+            { label: 'Manual — MT Gear Oil LV 75W / GL-4 75W, 2.3 qt', oemBrand: 'Toyota (OEM)', oemPart: 'MT GEAR OIL LV 75W (or API GL-4 SAE 75W)',
+              rows: [
+                { brand: 'Toyota (OEM)', part: 'MT Gear Oil LV 75W', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: 'MT Gear Oil LV 75W', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Manual transmission: <b>"MT GEAR OIL LV 75W"</b> or another gear oil meeting <b>API GL-4, SAE 75W</b>, capacity <b>2.3 qt (2.2 L)</b> per the GR86 manual. Toyota warns that oil other than MT Gear Oil LV 75W may adversely affect shift performance and function. GL-4 only — do not use a GL-5 differential oil in this gearbox.' }
+          ]
+        },
+        companion: 'Spec entry — all figures from the GR86 owner\'s manual: automatic fluid type <b>Toyota Genuine ATF WS</b>, capacity <b>7.9 qt (7.5 L)</b>, with Toyota\'s warning that any other ATF may cause shift-quality deterioration, lock-up vibration and ultimately transmission damage; manual cars take LV 75W GL-4 (see the option above). Capacities are the manual\'s total/reference figures. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: 'Differential Fluid — 2022–2024 Toyota GR86 (Differential Gear Oil LX / GL-5 75W-85 LSD)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine Differential Gear Oil LX',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LX', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LX', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the GR86 manual states the car is factory-filled with <b>Toyota Genuine Differential Gear Oil LX</b>; use that or an equivalent LSD gear oil meeting <b>API GL-5, SAE 75W-85</b>. Capacity (reference) <b>1.22 qt (1.15 L)</b>. Every GR86 has a limited-slip differential — the oil must be an LSD-suitable GL-5; Toyota warns other oils may cause noise, vibration and poor fuel economy. This is rear-differential oil only, not transmission fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: 'Key Fob Battery — 2022–2024 Toyota GR86 (CR2032, electronic key)',
+        oemBrand: 'Toyota spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Toyota spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The GR86 manual\'s "Electronic key battery" section lists the item to prepare as a <b>lithium battery CR2032</b> — replace only with the same or an equivalent type recommended by the manufacturer, and install the new cell with its <b>+ terminal facing up</b>. Standard battery life is 1 to 2 years. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'drain-plug-gasket', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: 'Oil Drain Plug Gasket — 2022–2024 Toyota GR86 (803916010 crush washer)',
+        oemBrand: 'Subaru (OEM)', oemPart: '803916010',
+        rows: [
+          { brand: 'Subaru (OEM)', part: '803916010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: '803916010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Single-use crush washer for the oil drain plug — <b>803916010</b>, the washer this catalog\'s verified GR86 oil-filter entry already names for this car ("Change the drain-plug crush washer (Subaru 803916010) with the filter"). This Subaru-built engine keeps its Subaru washer number at Toyota counters — do not substitute a generic Toyota 90430-series washer. Fit a NEW washer at every oil change. Sold singly and in multi-packs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: 'Wiper Blades — 2022–2024 Toyota GR86 (22″ driver / 20″ passenger, front)',
+        oemBrand: 'Bosch (maker data)', oemPart: '22 in driver / 20 in passenger (front)',
+        rows: [
+          { brand: 'Bosch', part: 'Front set, 22 in / 20 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Front set, 22 in / 20 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front sizes <b>22 in driver / 20 in passenger</b> from maker fit data for this platform (Bosch ICON application data). Caveat carried honestly: Toyota\'s owner\'s manual prints no blade lengths, so these sizes rest on maker catalog data, not the manual — the same evidence tier as this catalog\'s other wiper entries. There is no rear wiper on this coupe. Measure the old blades if in doubt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: 'Front Brake Pads — 2022–2024 Toyota GR86 (SU003-10626, standard brakes — Brembo split inside)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'SU003-10626',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'SU003-10626', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'SU003-10626', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front brakes does your GR86 have?',
+          helpText: 'Most cars have the standard sliding-caliper brakes (pad kit SU003-10626). The 2024 Performance Package — standard on the TRUENO Edition and offered as a retrofit for 2022-2023 cars — fits red Brembo 4-piston fixed calipers on larger 12.8 in rotors, and those pads are a completely different kit.',
+          options: [
+            { label: 'Standard brakes — SU003-10626', useEntry: true },
+            { label: 'Brembo Performance Package — pad kit HELD', oemBrand: 'Toyota (OEM)', oemPart: 'Brembo front pad kit number HELD (see note)',
+              rows: [
+                { brand: 'Toyota (OEM)', part: 'Brembo front pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: 'Brembo front pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Held on purpose: a Brembo front pad number for this package circulates in retailer reporting only — no Toyota primary source (manual, FMPC chart or pressroom release) found this pass prints it. Toyota\'s pressroom release verifies the HARDWARE (Brembo 4-piston calipers, 12.8 x 1.3 in rotors) but no pad number. Confirm the kit number by VIN at a Toyota dealer before ordering — Brembo pads for this package are priced far above the standard kit, so a wrong order is expensive.' }
+          ]
+        },
+        companion: 'Toyota\'s own Parts & Service BRAKEPADS chart (FMPC 2024) lists the ZN8 GR86 standard front pad kit as <b>SU003-10626</b> (Akebono-mark caliper, production from Oct 2021). Pad wear limit front and rear is 0.06 in (1.5 mm) per the owner\'s manual. <b>Rotor number held:</b> no front disc number for the standard brakes appeared in a Toyota primary source this pass — confirm by VIN and measure before ordering rotors. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: 'Rear Brake Pads — 2022–2024 Toyota GR86 (SU003-10628, standard brakes — Brembo split inside)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'SU003-10628',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'SU003-10628', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'SU003-10628', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which rear brakes does your GR86 have?',
+          helpText: 'Standard cars take SU003-10628. Performance Package / TRUENO cars have red Brembo 2-piston fixed rear calipers on 12.4 in rotors — a different pad kit whose number is held (see the second option).',
+          options: [
+            { label: 'Standard brakes — SU003-10628', useEntry: true },
+            { label: 'Brembo Performance Package — pad kit HELD', oemBrand: 'Toyota (OEM)', oemPart: 'Brembo rear pad kit number HELD (see note)',
+              rows: [
+                { brand: 'Toyota (OEM)', part: 'Brembo rear pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: 'Brembo rear pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Held on purpose: as with the front, the Brembo rear pad number exists only in retailer reporting so far; Toyota\'s pressroom release verifies the hardware (2-piston calipers, 12.4 x 0.79 in rotors) but prints no pad number. Confirm by VIN at a Toyota dealer before ordering.' }
+          ]
+        },
+        companion: 'Toyota\'s Parts & Service BRAKEPADS chart (FMPC 2024) lists the ZN8 GR86 standard rear pad kit as <b>SU003-10628</b> (Nisshinbo-mark caliper, production from Oct 2021). <b>Do not confuse</b> with the gen-1 car\'s rear kit SU003-04096 family — that is the 2012-2020 car. <b>Rotor number held:</b> no standard rear disc number in a Toyota primary source this pass. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
+        title: '12V Battery — 2022–2024 Toyota GR86 (size HELD — Toyota manual prints no battery type)',
+        oemBrand: 'Toyota (OEM spec)', oemPart: 'Battery size HELD (see note)',
+        rows: [
+          { brand: 'Toyota (OEM spec)', part: 'Battery (size held — match your old battery label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM spec)', part: 'Battery (size held — match your old battery label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no battery size is printed for this car yet, on purpose:</b> unlike Subaru\'s BRZ manual, which names a battery type outright, Toyota\'s GR86 manual\'s Electrical system section gives ONLY battery condition data — specific gravity 1.250–1.290 fully charged at 68°F, charging rates 15 A max quick / 5 A max slow — and no size or type designation. Retailer group-size claims for this car were not verified against any Toyota primary source this pass. <b>Match the case size and terminal layout on your old battery\'s label, or confirm by VIN at a Toyota dealer, before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: 'Engine Oil — 2022–2024 Subaru BRZ (2.4L FA24, 0W-20 synthetic)',
+        oemBrand: 'Subaru spec', oemPart: 'SAE 0W-20 synthetic (API SN / SN PLUS or ILSAC GF-5)',
+        rows: [
+          { brand: 'Subaru spec', part: '0W-20 synthetic (API SN / SN PLUS / ILSAC GF-5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: '0W-20 synthetic (API SN / SN PLUS / ILSAC GF-5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the BRZ owner\'s manual (2022 manual, Specifications) states <b>"0W-20 synthetic oil is the required oil"</b>, grade <b>API SN or SN PLUS with the words RESOURCE CONSERVING, or ILSAC GF-5</b> with the certification mark. Capacity <b>5.3 US qt (5.0 L) changing oil and filter</b>, 5.1 US qt oil only, 1.1 US qt from low to full. If 0W-20 is unavailable, 5W-30 conventional may be used to top up only — change back to 0W-20 synthetic at the next oil change. <b>Brand-manual difference:</b> Subaru\'s grade wording and fallback differ from Toyota\'s GR86 book (GF-6A / 5W-20) — this entry follows Subaru\'s. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Subaru BRZ (SUBARU SUPER COOLANT)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU SUPER COOLANT',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SUBARU SUPER COOLANT', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SUBARU SUPER COOLANT', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The BRZ manual\'s Engine Coolant table names the coolant type as <b>SUBARU SUPER COOLANT</b> (the blue long-life coolant), capacity <b>8.1 US qt (7.7 L) for AT models, 7.8 US qt (7.4 L) for MT models</b> — the manual notes the quantity is a guideline. The GR86 twin takes identical capacities under Toyota\'s own coolant name; buy the bottle your brand\'s manual names. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Subaru BRZ (DOT 3 or DOT 4, per Subaru manual)',
+        oemBrand: 'Subaru spec', oemPart: 'FMVSS No.116 DOT 3 or DOT 4',
+        rows: [
+          { brand: 'Subaru spec', part: 'DOT 3 or DOT 4 brake fluid (FMVSS No.116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'DOT 3 or DOT 4 brake fluid (FMVSS No.116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the BRZ manual\'s Fluids table lists brake fluid AND clutch fluid (MT models) as <b>FMVSS No.116, DOT 3 or DOT 4 brake fluid</b>. <b>Carried conflict:</b> Toyota\'s GR86 manual for the same hardware prints DOT 3 only — Subaru\'s book is the wider one, and this entry follows Subaru\'s for the BRZ. Use only freshly opened fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: 'Transmission Fluid — 2022–2024 Subaru BRZ (AT: ATF WS SOA427V1300 / MT: Gear Oil LV 75W)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'ATF WS (SOA427V1300)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'ATF WS (SOA427V1300)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'ATF WS (SOA427V1300)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your BRZ have?',
+          helpText: 'Automatic cars take ATF WS (Subaru item SOA427V1300), 7.9 US qt. Manual cars take Manual Transmission Gear Oil LV 75W or API GL-4 SAE 75W, 2.3 US qt. The fluids are not interchangeable.',
+          options: [
+            { label: 'Automatic — ATF WS, 7.9 US qt', useEntry: true },
+            { label: 'Manual — Gear Oil LV 75W / GL-4 75W, 2.3 US qt', oemBrand: 'Subaru (OEM)', oemPart: 'Manual Transmission Gear Oil LV 75W (or API GL-4 SAE 75W)',
+              rows: [
+                { brand: 'Subaru (OEM)', part: 'Manual Transmission Gear Oil LV 75W', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Subaru (OEM)', part: 'Manual Transmission Gear Oil LV 75W', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Manual transmission: the car is factory-filled with <b>Manual Transmission Gear Oil LV 75W</b>; <b>API GL-4 SAE 75W</b> may be used (Subaru notes it increases fuel consumption and that other oils may adversely affect performance and function). Capacity <b>2.3 US qt (2.2 L)</b>. GL-4 only — never a GL-5 differential oil in this gearbox.' }
+          ]
+        },
+        companion: 'Spec entry — the BRZ manual\'s Fluids table gives the automatic\'s fluid type as <b>ATF WS</b>, capacity <b>7.9 US qt (7.5 L)</b>, and Subaru\'s Recommended Materials bulletin names the bottled product: <b>"Subaru Automatic Transmission Fluid for BRZ — SOA427V1300 (Auto Trans Fluid WS)"</b>. Manual cars are covered in the option above. Capacities are guideline totals from the manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: 'Differential Fluid — 2022–2024 Subaru BRZ (Differential Gear Oil LX / GL-5 75W-85)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'Differential Gear Oil LX',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Differential Gear Oil LX', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Differential Gear Oil LX', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the BRZ manual\'s gear-oil table: the differential is factory-filled with <b>Differential Gear Oil LX</b>; alternatives are gear oils meeting <b>API GL-5 SAE 75W-85 or GL-5 SAE 75W-90</b>. Capacity <b>1.22 US qt (1.15 L)</b>, a guideline — check the level after filling. Subaru warns a non-LX oil may cause noise, vibration and increased fuel consumption, and never to mix brands. Every BRZ has a Torsen limited-slip differential — use an LSD-suitable GL-5. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: 'Key Fob Battery — 2022–2024 Subaru BRZ (CR2032, access key fob)',
+        oemBrand: 'Subaru spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Subaru spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The BRZ manual\'s "Replacing Battery of Access Key Fob" section states: <b>"Battery: Button battery CR2032 or equivalent"</b> — insert the new cell with its positive (+) side facing upward. Every US BRZ uses the access key fob with push-button start, so one cell covers the range. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'drain-plug-gasket', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: 'Oil Drain Plug Gasket — 2022–2024 Subaru BRZ (803916010 crush washer)',
+        oemBrand: 'Subaru (OEM)', oemPart: '803916010',
+        rows: [
+          { brand: 'Subaru (OEM)', part: '803916010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: '803916010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Single-use crush washer for the oil drain plug — Subaru <b>803916010</b>, the washer this catalog\'s verified BRZ oil-filter entry already names ("Change the crush washer 803916010 with the filter"). Fit a NEW washer at every oil change; reusing the old one is the classic cause of a slow drain-plug weep on these cars. Sold singly and in multi-packs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: '12V Battery — 2022–2024 Subaru BRZ (battery type 75D23L, US/Canada spec)',
+        oemBrand: 'Subaru (OEM spec)', oemPart: 'Battery type 75D23L',
+        rows: [
+          { brand: 'Subaru (OEM spec)', part: '75D23L battery type', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM spec)', part: '75D23L battery type', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The BRZ manual\'s Electrical System table states: <b>"Battery type — U.S. spec and Canada spec models: 75D23L"</b> (the 55D23L printed beside it is for other markets — do not buy a 55D23L for a US car). 75D23L is a JIS designation, not a BCI group number — match the case and terminal layout against your old battery\'s label rather than trusting a retailer group cross. Alternator is 12 V-150 A. <b>Contrast:</b> Toyota\'s GR86 manual prints no battery type at all — that entry is held (see the GR86 battery entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: 'Wiper Blades — 2022–2024 Subaru BRZ (22″ driver / 20″ passenger, front)',
+        oemBrand: 'Bosch (maker data)', oemPart: '22 in driver / 20 in passenger (front)',
+        rows: [
+          { brand: 'Bosch', part: 'Front set, 22 in / 20 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Front set, 22 in / 20 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front sizes <b>22 in driver / 20 in passenger</b> from maker fit data for this platform (Bosch ICON application data). Caveat carried honestly: Subaru\'s owner\'s manual prints no blade lengths, so these sizes rest on maker catalog data, not the manual — the same evidence tier as this catalog\'s other wiper entries. There is no rear wiper on this coupe. Measure the old blades if in doubt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: 'Front Brake Pads — 2022–2024 Subaru BRZ (OEM kit number HELD — see note)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'OEM front pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front pad kit number is printed for this car yet, on purpose:</b> no Subaru dealer catalog page, Subaru bulletin, Akebono catalog or Brembo catalog page tying a pad kit number to the 2022–2024 (ZD8) BRZ was found this pass. <b>Warning:</b> the front-pad numbers in maker cross lists for "BRZ" (the 26296FJ020 / 26296SC family) are the GEN-1 ZN6 car\'s — do not carry them to this car unverified. A further split exists: the 2024 BRZ tS fits Brembo front brakes, different again from the standard calipers. <b>Confirm the pad kit number by VIN at a Subaru dealer and match the shape against your old pads before ordering.</b> The front disc number is likewise held. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+        title: 'Rear Brake Pads — 2022–2024 Subaru BRZ (OEM kit number HELD — see note)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'OEM rear pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear pad kit number is printed for this car yet, on purpose:</b> no Subaru primary source this pass names a rear pad kit for the 2022–2024 BRZ. <b>Warning:</b> the widely cross-listed 26696AG051 family (Toyota SU003-04096) is the GEN-1 car\'s rear pad in Brembo\'s and other makers\' lists — it is not verified for the ZD8, however often retailer pages lump the two generations together. <b>Confirm the rear pad kit number by VIN at a Subaru dealer and match the shape against your old pads before ordering.</b> The rear disc number is likewise held. No verified specific listing yet — grey rows.'
+      },
+      // Batch 331: Buick Envista depth (11) + Chevrolet Trailblazer depth (12) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: 'Engine Oil — 2024–2026 Buick Envista (1.2L Turbo, 0W-20 dexos1)',
+        oemBrand: 'Buick spec', oemPart: 'SAE 0W-20 full synthetic (dexos1)',
+        rows: [
+          { brand: 'Buick spec', part: '0W-20 full synthetic (dexos1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Buick spec', part: '0W-20 full synthetic (dexos1)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Envista owner\'s manual ("Selecting the Right Engine Oil") states: use <b>full synthetic engine oils that meet the dexos1 specification</b>, viscosity grade <b>SAE 0W-20</b>. Capacity <b>4.2 US qt (4.0 L) with filter</b> (manual Capacities table, confirmed in all three years\' manuals). <b>Trap:</b> the platform siblings\' 1.2L — Trailblazer and Encore GX — takes 5W-30; the Envista\'s own manual says 0W-20 for this car. Do not borrow the sibling grade. The 1.2L is a wet-belt (belt-in-oil) engine, so the correct dexos1 oil on the Oil Life System\'s schedule is what protects the belt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: 'Coolant / Antifreeze — 2024–2026 Buick Envista (DEX-COOL, GMW3420)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'DEX-COOL 50/50 premix — ACDelco 10-5027 (GM 12378390)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '10-5027 DEX-COOL 50/50 premix (GM 12378390)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '10-5027 DEX-COOL 50/50 premix (GM 12378390)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Envista manual\'s Recommended Fluids table states: <b>"50/50 mixture of clean, drinkable water and use only DEX-COOL Coolant"</b> — DEX-COOL meeting GM standard <b>GMW3420</b>, orange OAT; never mix in green or universal coolant. Cooling-system capacity <b>6.7 US qt (6.3 L)</b> (manual Capacities table). ACDelco <b>10-5027</b> (GM 12378390) is the ready-to-pour 50/50 premix; the concentrate is ACDelco 10-101 (GM 12346290) and must be diluted 50/50 with clean drinkable water — do not confuse the two bottles. Drain and fill at 150,000 miles / 6 years per the maintenance schedule. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: 'Brake Fluid — 2024–2026 Buick Envista (DOT 4 — NOT DOT 3)',
+        oemBrand: 'GM (OEM)', oemPart: 'DOT 4 Hydraulic Brake Fluid — GM 19299570 / ACDelco 10-4086',
+        rows: [
+          { brand: 'GM (OEM)', part: '19299570 DOT 4 (ACDelco 10-4086)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: '19299570 DOT 4 (ACDelco 10-4086)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Envista manual\'s fluids table states <b>"Hydraulic Brake System — DOT 4 Hydraulic Brake Fluid."</b> <b>Conflict disclosed:</b> generic "Buick brake fluid" guides claim DOT 3 (GM 19353126) for virtually every current Buick — that guidance is WRONG for this car; the Envista\'s own manual outranks it. Use only GM-approved <b>DOT 4</b> from a clean, sealed container (GM 19299570 / ACDelco 10-4086 is GM\'s DOT 4 fluid), never DOT 3 and never DOT 5 silicone. Replace every 5 years per the maintenance schedule. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: 'Transmission Fluid — 2024–2026 Buick Envista (6-Speed Automatic, DEXRON VI)',
+        oemBrand: 'GM spec', oemPart: 'DEXRON VI Automatic Transmission Fluid',
+        rows: [
+          { brand: 'GM spec', part: 'DEXRON VI ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'DEXRON VI ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Envista manual\'s Recommended Fluids table carries a single line: <b>"Automatic Transmission — DEXRON VI Automatic Transmission Fluid."</b> The Envista\'s gearbox is a conventional <b>6-speed automatic</b> — it is NOT the CVT fitted to FWD Trailblazers, and it does not take CVT fluid. Use only a fluid licensed/labeled DEXRON VI; earlier DEXRON grades and "universal" ATFs are not the spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: 'Wiper Blades — 2024–2026 Buick Envista (GM 42709497 / 42709499 / 42709516)',
+        oemBrand: 'GM (OEM)', oemPart: 'Driver 42709497 / Passenger 42709499 / Rear 42709516',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Front pair 42709497 + 42709499, rear 42709516', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Front pair 42709497 + 42709499, rear 42709516', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From the Envista manual\'s own Maintenance Replacement Parts table: driver side <b>42709497 — 65.0 cm (25.6 in)</b>, passenger side <b>42709499 — 40.0 cm (15.7 in)</b>, rear <b>42709516 — 30.0 cm (11.8 in)</b>. The two front blades are very different lengths — a matched "pair" of equal-length blades is wrong for this car. Any aftermarket set must match 26 in / 16 in front and 12 in rear (rounding the manual\'s centimetre figures). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: 'Key Fob Battery — 2024–2026 Buick Envista (CR2032, remote key)',
+        oemBrand: 'Buick spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Buick spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Buick spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Envista manual\'s Remote Key Operation — Battery Replacement section states: <b>"Replace with a CR2032 or equivalent battery,"</b> inserted with the <b>positive side toward the back cover</b>. Press the button on the bottom of the remote key to remove the key before opening the case, and make sure the silicone mat sits flat with no gaps when it goes back together. Replace the cell as soon as the DIC shows REPLACE BATTERY IN REMOTE KEY. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: '12V Battery — 2024–2026 Buick Envista (Group 48 / H6 AGM, 760 CCA)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '48AGM — Group 48 (H6) AGM, 760 CCA / 70 Ah',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '48AGM (Group 48/H6 AGM)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-48/H6 (Group H6 AGM, 760 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'GM\'s build spec for this car is a <b>70 Ah, 12V, 760 cold-cranking-amp</b> battery (GM order data published with the car\'s equipment lists), and battery-maker catalog data puts the Envista in <b>Group 48 (H6)</b> with <b>AGM</b> construction — the car has stop/start, so a flooded battery is not a substitute. ACDelco\'s application product is the <b>48AGM</b>; Interstate\'s own product data verifies its <b>MTX-48/H6</b> (H6 case, 760 CCA, 70 Ah, AGM). <b>Disclosed:</b> GM\'s owner\'s manual prints no group size for this car — match the group and CCA on your old battery\'s label before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: 'Front Brake Pads — 2024–2026 Buick Envista (OEM kit number HELD — see note)',
+        oemBrand: 'GM (OEM)', oemPart: 'OEM front pad kit number HELD (see note)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front pad kit number is printed for this car yet, on purpose:</b> no Envista front-pad number appeared in any GM manual, GM bulletin or ACDelco catalog page retrieved this pass; the pad kits listed for this car so far are retailer/kit-maker data only. <b>Confirm the pad kit number by VIN (or the RPO brake code on the Service Parts label) at a GM dealer and match the shape against your old pads before ordering.</b> Do not borrow Encore GX or Trailblazer pad numbers — sibling fitment is not assumed anywhere in this catalog. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: 'Front Brake Rotors — 2024–2026 Buick Envista (OEM number HELD — see note)',
+        oemBrand: 'GM (OEM)', oemPart: 'OEM front disc number HELD (see note)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Front disc (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Front disc (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front disc number is printed for this car yet, on purpose:</b> no Envista front-disc number appeared in any GM primary source this pass. <b>Unverified claim disclosed, not adopted:</b> a secondary GM-parts guide states this car\'s front rotor is 300 mm under brake RPO J60, shared with the 2024+ Chevrolet Trax — plausible, but it rests on no retrievable GM catalog page and names no part number, so neither the size nor a Trax number is printed here as the spec. <b>Confirm the disc number by VIN / RPO label at a GM dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: 'Rear Brake Pads — 2024–2026 Buick Envista (OEM kit number HELD — see note)',
+        oemBrand: 'GM (OEM)', oemPart: 'OEM rear pad kit number HELD (see note)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear pad kit number is printed for this car yet, on purpose:</b> no Envista rear-pad number appeared in any GM manual, GM bulletin or maker brake catalog retrieved this pass; existing rear-pad listings for this car are retailer-only. <b>Confirm the rear pad kit number by VIN at a GM dealer and match the shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
+        title: 'Rear Brake Rotors — 2024–2026 Buick Envista (OEM number HELD — see note)',
+        oemBrand: 'GM (OEM)', oemPart: 'OEM rear disc number HELD (see note)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Rear disc (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Rear disc (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear disc number or diameter is printed for this car yet, on purpose:</b> the secondary guide that names a front size for this car explicitly declines to state a rear size ("verify by RPO"), and no GM primary source this pass names one either. <b>Confirm the rear disc number by VIN / RPO label at a GM dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Engine Oil — 2023–2024 Chevrolet Trailblazer (1.2L 5W-30 / 1.3L 0W-20, dexos1)',
+        oemBrand: 'Chevrolet spec', oemPart: 'SAE 5W-30 full synthetic (dexos1) — 1.2L Turbo',
+        rows: [
+          { brand: 'Chevrolet spec', part: '5W-30 full synthetic (dexos1) — 1.2L', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: '5W-30 full synthetic (dexos1) — 1.2L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine is in your Trailblazer?',
+          helpText: 'The two three-cylinder engines take DIFFERENT oil grades — the 1.2L (LIH) takes 5W-30 and the 1.3L (L3T) takes 0W-20, both full synthetic meeting dexos1. Check the 8th character of the VIN: 2 = 1.2L, L = 1.3L. Note the Buick Envista\'s 1.2L takes 0W-20 — the sibling grade does not carry over to this car.',
+          options: [
+            { label: '1.2L Turbo (LIH) — 5W-30, 4.2 US qt with filter', useEntry: true },
+            { label: '1.3L Turbo (L3T) — 0W-20, 4.8 US qt with filter', oemBrand: 'Chevrolet spec', oemPart: 'SAE 0W-20 full synthetic (dexos1) — 1.3L Turbo',
+              rows: [
+                { brand: 'Chevrolet spec', part: '0W-20 full synthetic (dexos1) — 1.3L', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Chevrolet spec', part: '0W-20 full synthetic (dexos1) — 1.3L', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '1.3L L3T: <b>SAE 0W-20</b> full synthetic meeting <b>dexos1</b>, capacity <b>4.8 US qt (4.5 L) with filter</b>, FWD and AWD alike (manuals\' Capacities tables). One secondary guide lists 4.7 qt — the manuals print 4.8; fill to the dipstick mark either way.' }
+          ]
+        },
+        companion: 'Spec entry — grades from the Trailblazer manuals\' engine-oil guidance (Batch 83 manual research): <b>1.2L LIH = SAE 5W-30</b>, <b>1.3L L3T = SAE 0W-20</b>, both <b>full synthetic meeting dexos1</b> (ACDelco dexos1 full synthetic recommended). Capacities with filter from the manuals\' Capacities tables: 1.2L <b>4.2 US qt (4.0 L)</b>, 1.3L <b>4.8 US qt (4.5 L)</b>. The 1.2L is a wet-belt (belt-in-oil) engine — correct dexos1 oil on the Oil Life System\'s schedule protects the belt. <b>Scope note:</b> the 2025 1.2L is a different engine code (LBP) with a different grade and is NOT covered by this entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Coolant / Antifreeze — 2023–2024 Chevrolet Trailblazer (DEX-COOL, GMW3420)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'DEX-COOL 50/50 premix — ACDelco 10-5027 (GM 12378390)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '10-5027 DEX-COOL 50/50 premix (GM 12378390)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: '10-5027 DEX-COOL 50/50 premix (GM 12378390)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine is in your Trailblazer?',
+          helpText: 'Both engines take the same DEX-COOL coolant — only the system capacity differs: 6.7 US qt for the 1.2L, 7.8 US qt for the 1.3L (manuals\' Capacities tables). VIN digit 8: 2 = 1.2L, L = 1.3L.',
+          options: [
+            { label: '1.2L Turbo — system capacity 6.7 US qt (6.3 L)', useEntry: true },
+            { label: '1.3L Turbo — system capacity 7.8 US qt (7.4 L)', oemBrand: 'ACDelco (OEM)', oemPart: 'DEX-COOL 50/50 premix — ACDelco 10-5027 (GM 12378390)',
+              rows: [
+                { brand: 'ACDelco (OEM)', part: '10-5027 DEX-COOL 50/50 premix (GM 12378390)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'ACDelco (OEM)', part: '10-5027 DEX-COOL 50/50 premix (GM 12378390)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '1.3L cars: cooling-system capacity <b>7.8 US qt (7.4 L)</b> per the manuals\' Capacities tables. Same fluid — DEX-COOL 50/50 only.' }
+          ]
+        },
+        companion: 'The Trailblazer manuals\' Recommended Fluids table states: <b>"50/50 mixture of clean, drinkable water and use only DEX-COOL Coolant"</b> — DEX-COOL meeting GM standard <b>GMW3420</b>, orange OAT; never mix in green or universal coolant. ACDelco <b>10-5027</b> (GM 12378390) is the ready-to-pour 50/50 premix; the concentrate is ACDelco 10-101 (GM 12346290), diluted 50/50 with clean drinkable water — do not confuse the two bottles. Drain and fill every 150,000 miles / 6 years per the maintenance schedule. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Brake Fluid — 2023–2024 Chevrolet Trailblazer (DOT 4)',
+        oemBrand: 'GM (OEM)', oemPart: 'DOT 4 Hydraulic Brake Fluid — GM 19299570 / ACDelco 10-4086',
+        rows: [
+          { brand: 'GM (OEM)', part: '19299570 DOT 4 (ACDelco 10-4086)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: '19299570 DOT 4 (ACDelco 10-4086)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2023 and 2024 Trailblazer manuals\' fluids tables both state <b>"Hydraulic Brake System — DOT 4 Hydraulic Brake Fluid."</b> Use only GM-approved <b>DOT 4</b> from a clean, sealed container (GM 19299570 / ACDelco 10-4086 is GM\'s DOT 4 fluid). <b>Traps:</b> many GM vehicles of the era specify DOT 3 — this crossover does not; never downgrade to DOT 3, and never DOT 5 silicone. Replace every 5 years per the maintenance schedule. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Transmission Fluid — 2023–2024 Chevrolet Trailblazer (CVT fluid HELD / 9-Speed DEXRON VI)',
+        oemBrand: 'GM spec', oemPart: 'High Performance CVT Fluid (see dealer) — CVT models',
+        rows: [
+          { brand: 'GM spec', part: 'High Performance CVT Fluid (product name held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'High Performance CVT Fluid (product name held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Trailblazer have?',
+          helpText: 'FWD cars (either engine) have the CVT. AWD cars — 1.3L only — have the 9-speed automatic. The two take completely different fluids that must never be interchanged. The 2023 manual\'s fluids table is quoted word-for-word in both options.',
+          options: [
+            { label: 'CVT (all FWD cars) — High Performance CVT Fluid, see dealer', useEntry: true },
+            { label: '9-Speed automatic (AWD cars) — DEXRON VI', oemBrand: 'GM spec', oemPart: 'DEXRON VI Automatic Transmission Fluid — 9-speed models',
+              rows: [
+                { brand: 'GM spec', part: 'DEXRON VI ATF — 9-speed', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'GM spec', part: 'DEXRON VI ATF — 9-speed', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '9-speed (AWD) cars: the manual\'s fluids table states <b>"Automatic Transmission — 9 Speed: DEXRON VI Automatic Transmission Fluid."</b> Use only a fluid licensed/labeled DEXRON VI in the 9-speed — and never put DEXRON VI in the CVT.' }
+          ]
+        },
+        companion: 'Spec entry built from the manuals\' own words (2023 manual fluids table, identical in the 2024 manual): CVT — <b>"High Performance CVT Fluid. See your dealer"</b>; 9-speed — <b>"DEXRON VI Automatic Transmission Fluid."</b> <b>Held:</b> GM publishes no retail product name or part number for the CVT fluid in the owner\'s manual, so none is printed — a generic "CVT fluid" is not the spec, and DEXRON VI must never go in the CVT. Severe-service fluid change at 45,000 miles per the 2023 schedule (normal service has no fixed interval in the manual). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Transfer Case Fluid — 2023–2024 Chevrolet Trailblazer AWD (fluid HELD — capacity verified)',
+        oemBrand: 'GM spec', oemPart: 'Transfer Case Fluid (product HELD — see note); capacity 0.24 US qt',
+        rows: [
+          { brand: 'GM spec', part: 'Transfer case fluid (product held — confirm at dealer)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Transfer case fluid (product held — confirm at dealer)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry (AWD cars only) — <b>the fluid\'s product name is not printed, on purpose:</b> the 2023 Trailblazer manual\'s fluids table says only <b>"Transfer Case (All-Wheel Drive) — Transfer Case Fluid. See your dealer,"</b> and likewise "Rear Axle (All-Wheel Drive) — See your dealer" (the rear-axle fluid is held the same way; no separate entry is built for it). What IS verified from the same manual (Capacities table): the transfer case holds just <b>0.24 US qt (0.23 L)</b>. <b>Warning:</b> do NOT borrow Auto-Trak II — that is the 2002–2009 Trailblazer SUV\'s transfer-case fluid, a completely different vehicle and case. Get the current fluid spec from a GM dealer by VIN before servicing. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Wiper Blades — 2023–2024 Chevrolet Trailblazer (GM 42709511 / 42709513 / 42709518)',
+        oemBrand: 'GM (OEM)', oemPart: 'Driver 42709511 / Passenger 42709513 / Rear 42709518',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Front pair 42709511 + 42709513, rear 42709518', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Front pair 42709511 + 42709513, rear 42709518', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From the Trailblazer manuals\' Maintenance Replacement Parts tables (2023 read direct, 2024 agrees): driver side <b>42709511 — 60.0 cm (24 in)</b>, passenger side <b>42709513 — 45.0 cm (18 in)</b>, rear <b>42709518 — 30.0 cm (12 in)</b>. <b>Trap:</b> these are NOT the Envista/Encore GX wiper numbers (42709497/42709499/42709516, different lengths) — the platform siblings do not share wipers, and each set here was read from this car\'s own manual. Any aftermarket set must match 24 in / 18 in front and 12 in rear. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Key Fob Battery — 2023–2024 Chevrolet Trailblazer (CR2032, RKE transmitter)',
+        oemBrand: 'Chevrolet spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Chevrolet spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Trailblazer manual\'s Battery Replacement section (genuine 2024 GM manual) states: <b>"Replace with a CR2032 or equivalent battery,"</b> inserted with the <b>positive side facing the back cover</b> and pushed down until held in place. Press the button on the side of the transmitter to remove the mechanical key before separating the halves, and do not touch the transmitter\'s circuitry while it is open. Replace the cell as soon as the DIC shows REPLACE BATTERY IN REMOTE KEY. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: '12V Battery — 2023–2024 Chevrolet Trailblazer (Group 48 / H6 AGM, 760 CCA)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '48AGM — Group 48 (H6) AGM, 760 CCA minimum',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: '48AGM (Group 48/H6 AGM)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-48/H6 (Group H6 AGM, 760 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'ACDelco\'s application data for this car specifies <b>BCI Group 48 (H6)</b>, <b>AGM construction required</b> (the car\'s start-stop system, RPO KL9, requires an AGM/VRLA battery) with a minimum of <b>760 CCA</b> — ACDelco\'s application product is the <b>48AGM</b>. Interstate\'s own product data verifies its <b>MTX-48/H6</b> in the same case (760 CCA, 70 Ah, AGM, 120-minute reserve). <b>Traps:</b> a flooded Group 48 is not a substitute in a start-stop car, and Group 78 belongs to the old 2002–2009 Trailblazer SUV, not this crossover. Match the group and CCA on your old battery\'s label before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Front Brake Pads — 2023–2024 Chevrolet Trailblazer (OEM kit number HELD — see note)',
+        oemBrand: 'GM (OEM)', oemPart: 'OEM front pad kit number HELD (see note)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front pad kit number is printed for this car yet, on purpose:</b> no Trailblazer-crossover front-pad number appeared in any GM manual, GM bulletin, Akebono catalog or Brembo catalog page retrieved this pass; the pad listings that exist for this car are retailer-only. <b>Confirm the pad kit number by VIN at a GM dealer and match the shape against your old pads before ordering.</b> Any number sourced from the 2002–2009 Trailblazer SUV belongs to a different vehicle. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Front Brake Rotors — 2023–2024 Chevrolet Trailblazer (OEM number HELD — see note)',
+        oemBrand: 'GM (OEM)', oemPart: 'OEM front disc number HELD (see note)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Front disc (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Front disc (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front disc number or diameter is printed for this car yet, on purpose:</b> no dealer catalog number was retrievable this pass, and the secondary sources even disagree on the diameter — <b>11.8 in in one guide vs 12.6 in in another</b> — which is exactly why neither figure is printed as the spec. <b>Confirm the disc number by VIN at a GM dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Rear Brake Pads — 2023–2024 Chevrolet Trailblazer (OEM kit number HELD — see note)',
+        oemBrand: 'GM (OEM)', oemPart: 'OEM rear pad kit number HELD (see note)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear pad kit number is printed for this car yet, on purpose:</b> no GM manual, GM bulletin or maker brake catalog page tying a rear pad number to the 2023–2024 Trailblazer crossover was found this pass; the rear-pad listings that exist for this car are retailer-only. <b>Confirm the rear pad kit number by VIN at a GM dealer and match the shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
+        title: 'Rear Brake Rotors — 2023–2024 Chevrolet Trailblazer (OEM number HELD — see note)',
+        oemBrand: 'GM (OEM)', oemPart: 'OEM rear disc number HELD (see note)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Rear disc (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Rear disc (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear disc number or diameter is printed for this car yet, on purpose:</b> no GM primary source this pass names a rear disc for the Trailblazer crossover, and retailer diameters are not primary-verified. <b>Confirm the rear disc number by VIN at a GM dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      // Batch 332: Ford Bronco depth (11) + Toyota Tundra depth (11) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Bronco', engine: '2.3L EcoBoost', y0: 2021, y1: 2024,
+        title: 'Engine Oil — 2021–2024 Ford Bronco (2.3L EcoBoost, 5W-30)',
+        oemBrand: 'Motorcraft spec', oemPart: 'SAE 5W-30, Ford spec WSS-M2C961-A1',
+        rows: [
+          { brand: 'Motorcraft spec', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft spec', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Bronco owner\'s manual (2021, Capacities and Specifications) states capacity <b>6.2 qt (5.9 L) including the oil filter</b> and oil meeting <b>Ford specification WSS-M2C961-A1</b> — Motorcraft SAE 5W-30 Synthetic Blend (XO-5W30-Q1SP); any 5W-30 meeting API SP with the API Certification Mark is acceptable per the manual. For extremely cold climates (−22°F / −30°C and below) Ford specifies SAE 0W-30 meeting WSS-M2C963-A1 instead. The 2.7L takes a different quantity — see its own entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Ford', model: 'Bronco', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+        title: 'Engine Oil — 2021–2024 Ford Bronco (2.7L EcoBoost, 5W-30)',
+        oemBrand: 'Motorcraft spec', oemPart: 'SAE 5W-30, Ford spec WSS-M2C961-A1',
+        rows: [
+          { brand: 'Motorcraft spec', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft spec', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Bronco owner\'s manual (2021, Capacities and Specifications) states capacity <b>7.0 qt (6.6 L) including the oil filter</b> and oil meeting <b>Ford specification WSS-M2C961-A1</b> — Motorcraft SAE 5W-30 Synthetic Blend (XO-5W30-Q1SP); any 5W-30 meeting API SP with the API Certification Mark is acceptable per the manual. For extremely cold climates (−22°F / −30°C and below) Ford specifies SAE 0W-30 meeting WSS-M2C963-A1 instead. Do not use the 2.3L\'s 6.2 qt figure on this engine. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
+        title: 'Coolant / Antifreeze — 2021–2024 Ford Bronco (Motorcraft Yellow, VC-13DL-G)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'Yellow Prediluted Antifreeze/Coolant VC-13DL-G (spec WSS-M97B57-A2)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G Yellow Prediluted', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'VC-13DL-G Yellow Prediluted', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine and transmission does your Bronco have?',
+          helpText: 'The Bronco manual prints a different cooling-system capacity for each combination — 2.3L automatic 10.5 qt, 2.3L manual 9.6 qt, 2.7L 12.4 qt — but every one of them takes the same Motorcraft Yellow prediluted coolant meeting WSS-M97B57-A2. Capacities are total system figures from the 2021 manual; a drain-and-fill takes less.',
+          options: [
+            { label: '2.7L EcoBoost — 12.4 qt total', useEntry: true },
+            { label: '2.3L EcoBoost, automatic — 10.5 qt total', useEntry: true },
+            { label: '2.3L EcoBoost, 7-speed manual — 9.6 qt total', useEntry: true }
+          ]
+        },
+        companion: 'The Bronco owner\'s manual\'s cooling-system pages specify <b>Motorcraft Yellow Prediluted Antifreeze/Coolant, VC-13DL-G (U.S.), meeting Ford specification WSS-M97B57-A2</b> for both engines — the 2.7L page was read directly (12.4 qt, all variants). This is Ford\'s YELLOW coolant, not the older orange or green — do not mix colors/specs. The 3.0L Raptor is not covered by this entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
+        title: 'Brake Fluid — 2021–2024 Ford Bronco (Motorcraft DOT 4 LV)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'DOT 4 LV High Performance Brake Fluid (spec WSS-M6C65-A2)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'DOT 4 LV (WSS-M6C65-A2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'DOT 4 LV (WSS-M6C65-A2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Bronco owner\'s manual\'s brake-fluid specification names <b>Motorcraft DOT 4 LV High Performance Motor Vehicle Brake Fluid, Ford specification WSS-M6C65-A2</b>, quantity "fill as required." Note this truck takes <b>DOT 4 LV (low-viscosity)</b>, not plain DOT 3 — the LV fluid matters for the ABS/stability-control valves in cold weather. The clutch on manual-transmission Broncos shares this same reservoir and fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
+        title: 'Transmission Fluid — 2021–2024 Ford Bronco (MERCON ULV auto / Dual Clutch fluid manual)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'MERCON ULV (automatic, spec WSS-M2C949-A)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'MERCON ULV ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'MERCON ULV ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Bronco have?',
+          helpText: 'The two Bronco transmissions take completely different fluids that must never be swapped: the 10-speed automatic takes MERCON ULV (13.1 qt approximate dry fill), and the 7-speed manual takes Motorcraft Dual Clutch Transmission Fluid (2.4 qt approximate dry fill). Both capacities are dry-fill figures from the manual — a service drain-and-fill takes less.',
+          options: [
+            { label: '10-speed automatic — MERCON ULV, 13.1 qt dry fill', useEntry: true },
+            { label: '7-speed manual — Dual Clutch Transmission Fluid, 2.4 qt dry fill', oemBrand: 'Motorcraft (OEM)', oemPart: 'Dual Clutch Transmission Fluid XT-11-QDC (spec WSS-M2C200-D2)',
+              rows: [
+                { brand: 'Motorcraft (OEM)', part: 'XT-11-QDC Dual Clutch Transmission Fluid', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft (OEM)', part: 'XT-11-QDC Dual Clutch Transmission Fluid', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Manual-transmission page read directly from the 2021 Bronco manual: <b>2.4 qt (2.3 L) approximate dry fill, Motorcraft Dual Clutch Transmission Fluid XT-11-QDC, specification WSS-M2C200-D2</b>. Yes — Ford really does specify its dual-clutch fluid in this manual gearbox; ordinary 75W gear oil is not the spec.' }
+          ]
+        },
+        companion: 'Spec entry — automatic: <b>Motorcraft MERCON ULV, specification WSS-M2C949-A, 13.1 qt approximate dry fill</b> per the Bronco manual\'s transmission tables. MERCON ULV is NOT interchangeable with MERCON V or MERCON LV despite the similar names. The manual gearbox\'s fluid is in the options above. The automatic\'s filter is a separate entry (it changed between the 2021 and 2022 manuals). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-filter', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
+        title: 'Transmission Fluid Filter — 2021–2024 Ford Bronco (FT-218 for 2021 / FT-215 for 2022+ — split inside)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'FT-218 (2021 manual)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'FT-218', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'FT-218', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which model year is your Bronco?',
+          helpText: 'Ford\'s own manuals disagree across the year line: the 2021 Bronco manual\'s Motorcraft Parts tables list FT-218 for BOTH engines, and the 2022 manual\'s tables list FT-215 for both. This is carried as a year split, not merged — and if your truck is a 2023–2024, confirm by VIN at a Ford dealer, because no later manual table was re-read this pass.',
+          options: [
+            { label: '2021 — FT-218 (2021 manual)', useEntry: true },
+            { label: '2022–2024 — FT-215 (2022 manual)', oemBrand: 'Motorcraft (OEM)', oemPart: 'FT-215 (2022 manual)',
+              rows: [
+                { brand: 'Motorcraft (OEM)', part: 'FT-215', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft (OEM)', part: 'FT-215', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2022 Bronco manual\'s Motorcraft Parts tables list <b>FT-215</b> as the transmission fluid filter for both the 2.3L and the 2.7L. Scoped through 2024 on the strength of the existing catalog\'s 2021–2024 Bronco scope — a VIN check is the tiebreaker.' }
+          ]
+        },
+        companion: 'Filter for the 10-speed automatic (the 7-speed manual has no service filter listed in the manual tables). <b>Conflict carried honestly:</b> FT-218 vs FT-215 is a split between Ford\'s own 2021 and 2022 manuals — retailer listings that show only one of the two for all years are glossing over it. Match the year option above, and confirm by VIN before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
+        title: '12V Battery — 2021–2024 Ford Bronco (Motorcraft BAGM-94RH7-800, Group 94R/H7 AGM)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'BAGM-94RH7-800 (Group 94R/H7 AGM, 800 CCA)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'BAGM-94RH7-800', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'BAGM-94RH7-800', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Bronco owner\'s manual\'s Motorcraft Parts tables (2021 and 2022, both engines) list the battery as <b>BAGM-94RH7-800</b> — Ford\'s own parts site names the same battery "Motorcraft 800 CCA Group Size 94R Vehicle Battery," i.e. a <b>Group 94R / H7 AGM, 800 CCA</b>. <b>Disclosed:</b> Ford-parts-channel data also shows a smaller Group 48/H6 Motorcraft battery (BAGM-48H6-760) against some Bronco equipment levels, and the manuals do not explain the split — <b>read the group size on your old battery\'s label before ordering</b> and match it. This is the full-size Bronco, not the Bronco Sport. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
+        title: 'Wiper Blades — 2021–2024 Ford Bronco (Motorcraft WW-1703 front / WW-801 rear)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'WW-1703 (front) / WW-801 (rear)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'WW-1703 front blade', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'WW-801 rear blade', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Bronco owner\'s manual\'s Motorcraft Parts tables (2021 and 2022, both engines) list <b>WW-1703 — windshield wiper blade, front</b> and <b>WW-801 — windshield wiper blade, rear</b>. Ford\'s table gives part numbers, not inch lengths, so no length is printed here as verified — if you are buying by length from another brand, measure your old blades. The front takes two of the WW-1703 (sold each). These are the full-size Bronco numbers; the Bronco Sport takes different blades. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
+        title: 'Key Fob Battery — 2021–2024 Ford Bronco (CR2450)',
+        oemBrand: 'Ford spec', oemPart: 'CR2450',
+        rows: [
+          { brand: 'Ford spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Bronco owner\'s manual\'s "Changing the Remote Control Battery" section states the remote control uses <b>one coin-type 3-volt lithium battery CR2450 or equivalent</b>, installed with the + side facing up. <b>Trap:</b> the Bronco SPORT\'s fob takes a CR2032 — the two Broncos\' fobs are different, and a CR2032 will not substitute for the CR2450 this truck\'s fob is built around. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
+        title: 'Differential / Axle Fluid — 2021–2024 Ford Bronco (Motorcraft 75W-85, XY-75W85-QL)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant XY-75W85-QL (spec WSS-M2C942-A)',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'XY-75W85-QL 75W-85 gear lubricant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'XY-75W85-QL 75W-85 gear lubricant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Bronco owner\'s manual\'s axle-fluid pages specify <b>Motorcraft SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant, XY-75W85-QL, Ford specification WSS-M2C942-A</b>, and Ford\'s NHTSA-filed TSB 25-2613 for the 2021–2024 Bronco lists the same XY-75W85-QL in its parts table. <b>Capacities HELD:</b> the manual\'s front/rear capacity figures could not be cleanly attributed to each axle in the sources read this pass, so no quart figure is printed as verified — fill to the bottom of the fill hole and confirm the quantity for your axle (locking vs open, front disconnect vs not) before the job. The transfer case takes a different fluid, held separately — do not assume it uses this gear oil. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
+        title: 'Front Brake Pads — 2021–2024 Ford Bronco (OEM kit number HELD — see note)',
+        oemBrand: 'Ford (OEM)', oemPart: 'OEM front pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front pad kit number is printed for this truck yet, on purpose:</b> no Ford dealer catalog page, Ford bulletin, Akebono catalog or Brembo catalog page tying a front pad number to the 2021–2024 full-size Bronco was retrieved this pass; the pad shapes in retailer data are not primary-verified, and Bronco Sport brake parts are a different family that must not be borrowed. The same hold covers the front/rear rotors and rear pads. <b>Confirm the pad kit number by VIN at a Ford dealer and match the shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
+        title: 'Oil Filter (Spin-On) — 2022–2024 Toyota Tundra (3.4L Twin-Turbo V6, 90915-YZZN3)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN3',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Toyota\'s own oil-filter chart lists the 2022-on Tundra 3.4L V35A-FTS (gas and i-FORCE MAX hybrid) with the <b>one-piece spin-on filter 90915-YZZN3</b>; the filter installed at the factory carries the production number 90915-10010, the same filter in factory dress. <b>Big change from the old truck:</b> the 2014–2021 5.7L takes a cartridge element (04152-YZZA4) inside a housing — the two generations\' filters do NOT interchange. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
+        title: 'Engine Air Filter — 2022–2024 Toyota Tundra (3.4L Twin-Turbo V6, 17801-F4010)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F4010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-F4010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-F4010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'WIX\'s own catalog data lists its WA11653 for the 2022–2026 Tundra 3.4L against original-equipment number <b>17801-F4010</b> — the new truck\'s air element, gas and hybrid. <b>Trap:</b> the 2014–2021 Tundra\'s 17801-0P100 is a different airbox and does NOT fit this truck, however many cross-sellers lump the two generations together. One element per truck. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
+        title: 'Engine Oil — 2022–2024 Toyota Tundra (3.4L Twin-Turbo V6, 0W-20)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 0W-20 (ILSAC GF-6A)',
+        rows: [
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Tundra owner\'s manual (2022, Specifications) states oil grade <b>ILSAC GF-6A, recommended viscosity SAE 0W-20</b>, capacity <b>7.7 qt (7.3 L) with filter / 7.4 qt without</b> — a reference quantity; finish to the dipstick. If 0W-20 is not available, 5W-20 may be used but must be replaced with 0W-20 at the next oil change, per the manual. Same spec for the i-FORCE MAX hybrid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Toyota Tundra (Toyota Super Long Life Coolant)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Super Long Life Coolant 00272-SLLC2',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 Super Long Life Coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 Super Long Life Coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Tundra owner\'s manual (2022, Specifications) specifies <b>"Toyota Super Long Life Coolant"</b> (or an equivalent high-quality ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic-acid coolant — never plain water) for BOTH cooling circuits on this truck: <b>engine 13.1 qt (12.4 L)</b> and the turbo <b>intercooler circuit 4.6 qt (4.4 L)</b>, each with its own reservoir — check both. The premixed gallon is Toyota 00272-SLLC2, the number this catalog already verifies for Toyota SLLC. Capacities are total system figures; a drain-and-fill takes less. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
+        title: 'Transmission Fluid — 2022–2024 Toyota Tundra (Toyota Genuine ATF WS)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Tundra owner\'s manual (2022, Specifications) lists the automatic transmission at <b>11.7 qt (11.1 L) reference capacity, fluid type Toyota Genuine ATF WS</b>, with Toyota\'s note that the capacity is a reference quantity and replacement should go through a dealer — this sealed 10-speed has no dipstick, and the level is set by a temperature-and-overflow procedure, not topped off by eye. ATF WS only; Dexron-type fluids are not a substitute. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
+        title: 'Transfer Case Fluid — 2022–2024 Toyota Tundra 4WD (ATF WS — not gear oil)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'ATF WS (transfer case)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'ATF WS (transfer case)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Tundra owner\'s manual (2022, Specifications, Transfer) lists <b>oil capacity 2.17 qt (2.05 L), oil type Toyota Genuine ATF WS</b> for 4WD models. <b>This is a change from the old truck:</b> the 2014–2021 Tundra\'s transfer case takes Toyota Transfer Gear Oil LF 75W gear oil — do NOT put gear oil in the 2022+ case, and do not put ATF WS in the old one. 2WD trucks have no transfer case. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
+        title: 'Differential Fluid — 2022–2024 Toyota Tundra (LT 75W-85 GL-5)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine Differential Gear Oil LT 75W-85 GL-5',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which differential are you servicing?',
+          helpText: 'Both differentials take the same Toyota LT 75W-85 GL-5 gear oil, but the capacities are far apart: front (4WD) 1.4 qt, rear 5.7 qt — or 5.6 qt on trucks with the factory rear differential lock. Capacities are the 2022 manual\'s reference figures; fill to the plug level.',
+          options: [
+            { label: 'Rear differential, no factory locker — 5.7 qt', useEntry: true },
+            { label: 'Rear differential, with factory locker — 5.6 qt', useEntry: true },
+            { label: 'Front differential (4WD) — 1.4 qt', useEntry: true }
+          ]
+        },
+        companion: 'Spec entry — all figures from the Tundra owner\'s manual (2022, Specifications, Differential): oil type <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 or equivalent</b>; front (4WD models) <b>1.4 qt (1.29 L)</b>; rear <b>5.7 qt (5.42 L)</b> without the rear differential lock system, <b>5.6 qt (5.34 L)</b> with it. The transfer case on this truck takes ATF WS, not this gear oil — see the transfer-case entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Toyota Tundra (DOT 3 — DOT 4 line disclosed)',
+        oemBrand: 'Toyota spec', oemPart: 'FMVSS No.116 DOT 3 or SAE J1703',
+        rows: [
+          { brand: 'Toyota spec', part: 'DOT 3 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'DOT 3 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Tundra owner\'s manual\'s do-it-yourself maintenance section lists the brake fluid type as <b>FMVSS No.116 DOT 3 or SAE J1703</b>, and the level belongs between the MAX and MIN lines on the reservoir (on Type B systems the manual gives a pedal-pump reservoir procedure — follow it). <b>Conflict disclosed:</b> the same manual\'s specifications page also prints an "FMVSS No.116 DOT 4 or SAE J1704" line alongside the DOT 3 line, without saying which trucks take which — DOT 3 is headlined here on the maintenance section\'s wording; if your reservoir cap is stamped DOT 4, follow the cap. Never DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Toyota', model: 'Tundra', y0: 2020, y1: 2024,
+        title: 'Key Fob Battery — 2020–2024 Toyota Tundra (CR2032 / CR2016 / CR2450 — split inside)',
+        oemBrand: 'Toyota spec', oemPart: 'CR2450 (2022–2024)',
+        rows: [
+          { brand: 'Toyota spec', part: 'CR2450 (2022–2024)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'CR2450 (2022–2024)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which years and key type is your Tundra?',
+          helpText: 'Toyota changed this truck\'s key cell across these years, and the 2020–2021 trucks split by key type — the cell is stamped on the old battery, so read it before ordering if you can open the key first.',
+          options: [
+            { label: '2022–2024 — CR2450', useEntry: true },
+            { label: '2020–2021 with smart key (push-button start) — CR2032', oemBrand: 'Toyota spec', oemPart: 'CR2032 (smart key, 2020–2021)',
+              rows: [
+                { brand: 'Toyota spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2021 Tundra manual\'s key-battery section lists <b>CR2032 for vehicles with a smart key system</b>.' },
+            { label: '2020–2021 without smart key — CR2016', oemBrand: 'Toyota spec', oemPart: 'CR2016 (no smart key, 2020–2021)',
+              rows: [
+                { brand: 'Toyota spec', part: 'CR2016', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota spec', part: 'CR2016', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 2021 Tundra manual\'s key-battery section lists <b>CR2016 for vehicles without a smart key system</b>.' }
+          ]
+        },
+        companion: 'Cells read from Toyota\'s own manuals by year: the 2022-generation truck\'s electronic key takes <b>CR2450</b>; the 2020–2021 trucks split CR2032 (smart key) / CR2016 (keyed) per the 2021 manual itself. <b>Not covered:</b> 2014–2019 trucks split further (2016–2017 CR2032, 2018–2019 CR2016 in their manuals) and are held out of this entry rather than stretched — read the cell stamped on your old battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Toyota', model: 'Tundra', y0: 2018, y1: 2021,
+        title: 'Engine Oil — 2018–2021 Toyota Tundra (5.7L V8, 0W-20, 8.5 qt)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 0W-20 (ILSAC GF-5)',
+        rows: [
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Tundra owner\'s manual (2020, Specifications, 3UR-FE 5.7L) states oil grade <b>ILSAC GF-5, recommended viscosity SAE 0W-20</b>, capacity <b>8.5 qt (8.0 L) with filter / 7.9 qt (7.5 L) without</b> — a reference quantity; finish to the dipstick. If 0W-20 is not available, 5W-20 may be used but must be replaced with 0W-20 at the next change. <b>Scoped 2018–2021 on purpose:</b> Toyota\'s manuals for the earlier 5.7L years (through about 2017) list 7.9 qt with filter instead — do not pour 8.5 qt into a 2014–2017 truck on this entry\'s say-so; check that year\'s manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Tundra', y0: 2014, y1: 2021,
+        title: 'Coolant / Antifreeze — 2014–2021 Toyota Tundra (5.7L V8, Toyota Super Long Life Coolant)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Super Long Life Coolant 00272-SLLC2',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 Super Long Life Coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 Super Long Life Coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Does your Tundra have the factory towing package?',
+          helpText: 'The 2020 Tundra manual prints two cooling-system capacities for the 5.7L: 11.4 qt without the towing package and 12.4 qt with it (the tow-package trucks carry extra cooling). Both take the same Toyota Super Long Life Coolant. Capacities are total system figures; a drain-and-fill takes less.',
+          options: [
+            { label: 'Without towing package — 11.4 qt', useEntry: true },
+            { label: 'With towing package — 12.4 qt', useEntry: true }
+          ]
+        },
+        companion: 'The Tundra owner\'s manual (2020, Specifications) specifies <b>"Toyota Super Long Life Coolant"</b> or an equivalent high-quality ethylene-glycol, non-silicate/non-amine/non-nitrite/non-borate long-life hybrid organic-acid coolant — never plain water alone. The premixed gallon is Toyota 00272-SLLC2, the number this catalog already verifies for Toyota SLLC. <b>Not carried:</b> a 12.6 qt towing figure in the 2019 manual is printed against the 4.6L engine line, not this 5.7L — it is not used here. No verified specific listing yet — grey rows.'
+      },
+      // Batch 333: Lexus RX 350 depth (14) + Mazda CX-90 depth (14) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Engine Oil — 2016–2025 Lexus RX 350 (0W-20 — capacity splits by generation, see inside)',
+        oemBrand: 'Lexus spec', oemPart: 'SAE 0W-20 (ILSAC GF-6A)',
+        rows: [
+          { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which generation is your RX 350?',
+          helpText: 'Both generations take SAE 0W-20 ILSAC GF-6A oil — only the capacity differs. 2016–2022 cars have the 3.5L V6; 2023 and newer cars have the 2.4L turbo four.',
+          options: [
+            { label: '2016–2022 (3.5L V6) — 5.7 qt with filter', useEntry: true },
+            { label: '2023–2025 (2.4L Turbo) — 5.6 qt with filter', oemBrand: 'Lexus spec', oemPart: 'SAE 0W-20 (ILSAC GF-6A) — 2.4L Turbo',
+              rows: [
+                { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025 RX 350 (T24A-FTS turbo): <b>SAE 0W-20, ILSAC GF-6A</b>, capacity <b>5.6 qt (5.3 L) with filter</b>, 5.3 qt without, per the 2024 RX owner\'s manual. A dealer page\'s "about 5.0 qt" figure for this car is the without-filter litre figure misread as quarts — the manual figure controls.' }
+          ]
+        },
+        companion: 'Spec entry — the RX owner\'s manuals (2022 manual for the V6 cars, 2024 manual for the turbo cars) specify <b>SAE 0W-20, ILSAC GF-6A</b> for both generations. V6 capacity: <b>5.7 qt (5.4 L) with filter</b> — 5.8 qt with the towing package; if 0W-20 is unavailable the V6 manual allows 5W-20 as a stopgap only, replaced with 0W-20 at the next change. Turbo capacity is in the generation option above. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Coolant / Antifreeze — 2016–2025 Lexus RX 350 (Toyota SLLC 00272-SLLC2)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which generation is your RX 350?',
+          helpText: 'Both generations use Toyota Super Long Life Coolant (pink SLLC). Capacities differ, and the 2023+ turbo car has a SEPARATE intercooler cooling circuit that also takes SLLC.',
+          options: [
+            { label: '2016–2022 (3.5L V6) — 9.5 qt', useEntry: true },
+            { label: '2023–2025 (2.4L Turbo) — engine 9.7 qt + intercooler 3.0 qt', oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2 (engine + intercooler circuits)',
+              rows: [
+                { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025 RX 350: engine circuit <b>9.7 qt (9.2 L)</b> plus a separate <b>intercooler circuit 3.0 qt (2.8 L)</b> — both Toyota Super Long Life Coolant, per the 2024 RX manual\'s cooling-system table. Service both circuits; they do not share a reservoir.' }
+          ]
+        },
+        companion: 'The RX owner\'s manuals specify <b>Toyota Super Long Life Coolant</b> (pink, pre-mixed) or an equivalent high-quality ethylene-glycol coolant (non-silicate, non-amine, non-nitrite, non-borate, long-life hybrid organic acid) — never plain water alone. V6 cars: <b>9.5 qt (9.0 L)</b>, or 10.5 qt with the towing package. Genuine bottle number <b>00272-SLLC2</b> is the SLLC gallon this catalog verifies across the Lexus RX family. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Brake Fluid — 2016–2025 Lexus RX 350 (DOT 3 or DOT 4)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03 (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03 (DOT 3)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the RX owner\'s manuals for BOTH generations print the brake fluid type as <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade is factory-approved on this car; do not use DOT 5 (silicone) or DOT 5.1 blends not meeting those standards. The genuine Toyota bottle is <b>00475-1BF03</b> (DOT 3), the number this catalog verifies for the RX family. The 2024 RX 350 manual page was corroborated against the cleanly printed identical pairing in the 2024 RX 350h manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Transmission Fluid — 2016–2025 Lexus RX 350 (Toyota ATF WS)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which generation is your RX 350?',
+          helpText: 'Both generations take Toyota Genuine ATF WS only — the manuals warn that any other fluid can cause abnormal noise, vibration and damage. Only the reference capacity differs.',
+          options: [
+            { label: '2016–2022 (3.5L V6, 8-speed) — 7.2 qt reference', useEntry: true },
+            { label: '2023–2025 (2.4L Turbo, 8-speed) — 7.5 qt reference', oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS — 2.4L Turbo',
+              rows: [
+                { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025 RX 350: <b>Toyota Genuine ATF WS</b>, reference capacity <b>7.5 qt (7.1 L)</b> per the 2024 RX manual\'s automatic-transmission table.' }
+          ]
+        },
+        companion: 'Spec entry — both RX manuals specify <b>Toyota Genuine ATF WS</b> for the 8-speed automatic. V6 reference capacity <b>7.2 qt (6.8 L)</b> (2022 manual). These are total reference quantities, not a drain-and-fill amount — a pan drain returns far less. There is no dipstick; level is set by the factory overflow procedure at the specified fluid temperature. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Transfer + Rear Differential Fluid — 2016–2025 Lexus RX 350 AWD (LT 75W-85 GL-5)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Differential Gear Oil LT 75W-85 GL-5',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which generation is your AWD RX 350?',
+          helpText: 'AWD cars only — front-wheel-drive RX 350s have no transfer case or rear differential. The transfer capacity DROPPED between generations; do not carry the older figure forward.',
+          options: [
+            { label: '2016–2022 — transfer 0.8 qt / rear diff 0.5 qt', useEntry: true },
+            { label: '2023–2025 — transfer 0.48 qt / rear diff 0.5 qt', oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Differential Gear Oil LT 75W-85 GL-5 — 2023+',
+              rows: [
+                { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025 AWD: transfer <b>0.48 qt (0.45 L)</b>, rear differential <b>0.5 qt (0.5 L)</b>, both <b>LT 75W-85 GL-5</b> per the 2024 RX manual (the LX oil listed for the earlier cars is not listed here).' }
+          ]
+        },
+        companion: 'Spec entry — the RX manuals specify <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5</b> (the 2016–2022 manual also allows LX 75W-85 GL-5) for both the transfer case and the rear differential: 2016–2022 transfer <b>0.8 qt (0.8 L)</b>, rear diff <b>0.5 qt (0.5 L)</b>. This is gear oil for the AWD driveline only — the automatic transmission takes ATF WS (see the transmission-fluid entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: '12V Battery — 2016–2025 Lexus RX 350 (80D26L for 2016–2022 / LN3 for 2023–2025)',
+        oemBrand: 'Lexus (OEM)', oemPart: '28800-38080 (2016–2022)',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '28800-38080', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '28800-38080', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which generation is your RX 350?',
+          helpText: 'The factory battery SIZE changed with the 2023 redesign — a JIS size on the V6 cars, a DIN/European size on the turbo cars. Match the size on your old battery\'s label.',
+          options: [
+            { label: '2016–2022 — JIS 80D26L (OEM 28800-38080)', useEntry: true },
+            { label: '2023–2025 — DIN LN3 / H6 case (OEM 28800-24111)', oemBrand: 'Lexus (OEM)', oemPart: '28800-24111 (supersedes 28800-24110)',
+              rows: [
+                { brand: 'Lexus (OEM)', part: '28800-24111', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus (OEM)', part: '28800-24111', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025: Lexus EPC (catalogue 521160) lists battery <b>28800-24111</b> (superseding 28800-24110) for the T24A-FTS cars with fitting note <b>LN3</b> — the DIN/EN name for the H6 case size. No CCA or Ah figure is printed here: no primary source states one for this car.' }
+          ]
+        },
+        companion: 'Fitment entry from the Lexus EPC factory catalogues: the 2016–2022 battery is <b>28800-38080</b> (successor 28800-38081) with fitting note <b>80D26L</b> — a JIS size. <b>Disclosed:</b> US retailers near-universally fit a BCI Group 24F in these cars (the dimensional US equivalent class of the D26L case), but no primary source names 24F for this car, so it is not printed as verified — Group 35 listings for this car should be treated as wrong. Match the size printed on your fitted battery before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Key Fob Battery — 2016–2025 Lexus RX 350 (CR2032)',
+        oemBrand: 'Lexus spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Lexus spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Both RX owner\'s manuals (2022 manual for the V6 cars, 2024 manual §6-3 for the turbo cars) state the electronic key takes a <b>lithium CR2032</b> battery. <b>Conflicts disclosed:</b> a generic Lexus support FAQ says most 2010-and-newer Lexus keys use CR1632/CR1616, and a key retailer claims the 2023+ flat key takes a CR2450 — both are contradicted by the RX manuals, and the model-specific manual controls. If the cell in your fob reads differently, trust the cell in your hand and tell De. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Front Brake Pads — 2016–2025 Lexus RX 350 (04465-78010 / F SPORT split inside)',
+        oemBrand: 'Lexus (OEM)', oemPart: '04465-78010',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '04465-78010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '04465-78010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which RX 350 do you have?',
+          helpText: 'The 2023 redesign changed the front pad, and the 2023+ F SPORT takes a different pad again (ADVICS VC115-FG mark vs the standard VC084H). The 2016–2022 entry number below already covers the mid-run change inside that generation.',
+          options: [
+            { label: '2016–2022 (3.5L V6) — 04465-78010', useEntry: true },
+            { label: '2023–2025 standard — 04465-48250', oemBrand: 'Lexus (OEM)', oemPart: '04465-48250',
+              rows: [
+                { brand: 'Lexus (OEM)', part: '04465-48250', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus (OEM)', part: '04465-48250', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025 standard cars: <b>04465-48250</b> per Lexus EPC catalogue 521160 (fitting note ADVICS VC084H).' },
+            { label: '2023–2025 F SPORT — 04465-48270', oemBrand: 'Lexus (OEM)', oemPart: '04465-48270',
+              rows: [
+                { brand: 'Lexus (OEM)', part: '04465-48270', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus (OEM)', part: '04465-48270', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025 F SPORT (TALA15): <b>04465-48270</b> per EPC (fitting note ADVICS VC115-FG, "F SPORT") — a different pad from the standard car; do not substitute.' }
+          ]
+        },
+        companion: 'Lexus EPC (catalogue 521450) assigns the 2016–2022 cars <b>04465-48210</b> up to Aug 2019 production and the current <b>04465-78010</b> from Aug 2019 — the headline number is the current service pad; a car built before the change originally took 04465-48210. <b>Production-origin note:</b> the 04465-0E010 number in aftermarket cross lists is NOT the number EPC assigns to the Japan-production car — it is the likely North-America-production number; the split is disclosed rather than merged. Aftermarket maker numbers for this pad are held (no maker\'s own RX 350 catalogue lookup retrieved this pass). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Rear Brake Pads — 2016–2025 Lexus RX 350 (04466-48160 / 04466-48170)',
+        oemBrand: 'Lexus (OEM)', oemPart: '04466-48160 (2016–2022)',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '04466-48160', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '04466-48160', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which generation is your RX 350?',
+          helpText: 'One rear pad number per generation in the Lexus EPC — the 2023 redesign changed it. There is no F SPORT split at the rear.',
+          options: [
+            { label: '2016–2022 (3.5L V6) — 04466-48160', useEntry: true },
+            { label: '2023–2025 (2.4L Turbo) — 04466-48170', oemBrand: 'Lexus (OEM)', oemPart: '04466-48170',
+              rows: [
+                { brand: 'Lexus (OEM)', part: '04466-48170', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus (OEM)', part: '04466-48170', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025: <b>04466-48170</b> per Lexus EPC catalogue 521160 — a single number for the whole TALA range, no F SPORT split.' }
+          ]
+        },
+        companion: 'Lexus EPC (catalogue 521450) carries <b>04466-48160</b> as the current rear pad kit across the whole 2016–2022 run. <b>Disclosed:</b> the 04466-0E010 / 04466-48130 / 04466-48140 numbers in aftermarket cross lists do not match the EPC assignment for this car (likely other-production or prior-generation numbers) — they are not printed as this car\'s number. Match the shape against your old pads before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Front Brake Rotors — 2016–2025 Lexus RX 350 (43512-48130 / F SPORT split inside)',
+        oemBrand: 'Lexus (OEM)', oemPart: '43512-48130 (2016–2022)',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '43512-48130', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '43512-48130', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which RX 350 do you have?',
+          helpText: 'The 2023 redesign changed the front disc, and the 2023+ F SPORT disc is a DIRECTIONAL pair — right and left are different part numbers and must go on the correct sides.',
+          options: [
+            { label: '2016–2022 (3.5L V6) — 43512-48130 (both sides)', useEntry: true },
+            { label: '2023–2025 standard — 43512-48180 (both sides)', oemBrand: 'Lexus (OEM)', oemPart: '43512-48180',
+              rows: [
+                { brand: 'Lexus (OEM)', part: '43512-48180', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus (OEM)', part: '43512-48180', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025 standard cars: <b>43512-48180</b>, same disc both sides, per Lexus EPC catalogue 521160.' },
+            { label: '2023–2025 F SPORT — RH 43512-48190 / LH 43516-48010', oemBrand: 'Lexus (OEM)', oemPart: '43512-48190 (RH) / 43516-48010 (LH)',
+              rows: [
+                { brand: 'Lexus (OEM)', part: '43512-48190 (RH)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus (OEM)', part: '43516-48010 (LH)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025 F SPORT (TALA15): directional pair — <b>RH 43512-48190, LH 43516-48010</b> per EPC. Order one of each and fit them to the correct sides.' }
+          ]
+        },
+        companion: 'Lexus EPC (catalogue 521450) assigns the 2016–2022 front disc as <b>43512-48130</b>, both sides. <b>Production-origin note:</b> Brembo-carrying retailers cross their front disc to BOTH 43512-48130 and 43512-0E050 — the 0E number is the likely North-America-production disc; the split is disclosed, not merged, and the Brembo number itself is held (retailer pages only, not confirmed in Brembo\'s own catalogue this pass). No diameter is printed — no primary source states one. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Rear Brake Rotors — 2016–2025 Lexus RX 350 (42431-48090 / 42431-48100)',
+        oemBrand: 'Lexus (OEM)', oemPart: '42431-48090 (2016–2022)',
+        rows: [
+          { brand: 'Brembo', part: '09.E031.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '42431-48090', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '42431-48090', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which generation is your RX 350?',
+          helpText: 'The 2023 redesign changed the rear disc. The Brembo row above belongs to the 2016–2022 car only.',
+          options: [
+            { label: '2016–2022 (3.5L V6) — 42431-48090', useEntry: true },
+            { label: '2023–2025 (2.4L Turbo) — 42431-48100', oemBrand: 'Lexus (OEM)', oemPart: '42431-48100',
+              rows: [
+                { brand: 'Lexus (OEM)', part: '42431-48100', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus (OEM)', part: '42431-48100', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025: <b>42431-48100</b> per Lexus EPC catalogue 521160 — a single number for the whole TALA range. No aftermarket maker number is verified for this disc yet.' }
+          ]
+        },
+        companion: 'Lexus EPC (catalogue 521450) assigns the 2016–2022 rear disc as <b>42431-48090</b>. Maker row first on this one: <b>Brembo\'s own catalogue</b> lists its disc <b>09.E031.11</b> for the RX 350 (GGL25) with OE references including 42431-48090, spec 338 mm diameter, 18 mm thick, ventilated, minimum 16.5 mm — the one aftermarket rotor number in this batch backed by the maker\'s own document. (The 42431-0E060 OE reference in the same Brembo list is the likely North-America-production number — disclosed, not merged.) Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'serpentine-belt', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Serpentine / Drive Belt — 2016–2025 Lexus RX 350 (90916-02728 / 90916-02668)',
+        oemBrand: 'Lexus (OEM)', oemPart: '90916-02728 (2016–2022)',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '90916-02728', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '90916-02728', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which generation is your RX 350?',
+          helpText: 'Each generation takes a different single drive belt in the Lexus EPC. Rib counts and lengths are NOT printed — no primary source states them for either car.',
+          options: [
+            { label: '2016–2022 (3.5L V6) — 90916-02728', useEntry: true },
+            { label: '2023–2025 (2.4L Turbo) — 90916-02668', oemBrand: 'Lexus (OEM)', oemPart: '90916-02668',
+              rows: [
+                { brand: 'Lexus (OEM)', part: '90916-02668', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus (OEM)', part: '90916-02668', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025: <b>90916-02668</b> (fan and alternator belt) per EPC catalogue 521160. <b>Trap:</b> the second belt in that catalogue, 90916-02781, is a water-pump belt for the RX 500h only — the RX 350 does not use it.' }
+          ]
+        },
+        companion: 'Lexus EPC (catalogue 521450, belt for fan and alternator) assigns the V6 cars <b>90916-02728</b>. <b>Traps:</b> 90916-02729 in the same catalogue is the RX 450h hybrid\'s belt, not this car\'s; and the Gates K070610 / 7PK1550 belts sold for older RX 350s cross to the previous 90916-A2019 belt — do NOT apply them to the 2GR-FKS car. Compare the old belt\'s rib count and length before ordering any aftermarket belt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'pcv-valve', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'PCV Valve — 2016–2025 Lexus RX 350 (12204-31150 / 12204-25030)',
+        oemBrand: 'Lexus (OEM)', oemPart: '12204-31150 (2016–2022)',
+        rows: [
+          { brand: 'Lexus (OEM)', part: '12204-31150', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: '12204-31150', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which generation is your RX 350?',
+          helpText: 'The ventilation (PCV) valve number changed with the engine — V6 and turbo four take different valves.',
+          options: [
+            { label: '2016–2022 (3.5L V6) — 12204-31150', useEntry: true },
+            { label: '2023–2025 (2.4L Turbo) — 12204-25030', oemBrand: 'Lexus (OEM)', oemPart: '12204-25030',
+              rows: [
+                { brand: 'Lexus (OEM)', part: '12204-25030', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus (OEM)', part: '12204-25030', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025: <b>12204-25030</b> per Lexus EPC catalogue 521160 (valve sub-assembly, ventilation, for the T24A-FTS).' }
+          ]
+        },
+        companion: 'Lexus EPC assigns the V6 cars\' ventilation valve as <b>12204-31150</b>. <b>Warning:</b> the 12204-31030 and 12204-36030 valves sold online for "RX 350" are for the older 2GR-FE and 2AR-FE applications per the same EPC data — not the 2GR-FKS in this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+        title: 'Wiper Blades — 2016–2025 Lexus RX 350 (OEM blade numbers — inch sizes HELD, see note)',
+        oemBrand: 'Lexus (OEM)', oemPart: '85222-48181 LH / 85212-48171 RH / 85242-48070 rear (2016–2022)',
+        rows: [
+          { brand: 'Lexus (OEM)', part: 'Front pair + rear (numbers in note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: 'Front pair + rear (numbers in note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which generation is your RX 350?',
+          helpText: 'The genuine blade numbers differ by generation. Inch sizes are held on this entry — see the note before buying an aftermarket blade by length.',
+          options: [
+            { label: '2016–2022 — LH 85222-48181 / RH 85212-48171 / rear 85242-48070', useEntry: true },
+            { label: '2023–2025 — LH 85222-48260 / RH 85212-48240 / rear 85242-48080', oemBrand: 'Lexus (OEM)', oemPart: '85222-48260 LH / 85212-48240 RH / 85242-48080 rear',
+              rows: [
+                { brand: 'Lexus (OEM)', part: 'Front pair + rear (numbers in note)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus (OEM)', part: 'Front pair + rear (numbers in note)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2023–2025 genuine blades per EPC catalogue 521160: driver (LH) <b>85222-48260</b>, passenger (RH) <b>85212-48240</b>, rear <b>85242-48080</b>.' }
+          ]
+        },
+        companion: 'Genuine blade numbers from the Lexus EPC: 2016–2022 driver (LH) <b>85222-48181</b>, passenger (RH) <b>85212-48171</b>, rear <b>85242-48070</b> (cars built Sep 2015–Apr 2016 originally took 85222-48180 / 85212-48170). <b>Inch sizes HELD on purpose:</b> no Lexus, Bosch or DENSO primary source stating blade lengths for this car was retrieved, and retailer sizes conflict — the passenger blade is listed at 20, 21 and 22 in for the V6 cars and 18, 20 and 22 in for the turbo cars. The driver blade is 26 in in every source seen, but that alone is not printed as a verified set — measure your old blades or order by the genuine numbers above. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Mazda', model: 'CX-90', motor: 'Gas', engine: '3.3L Turbo', y0: 2024, y1: 2025,
+        title: 'Engine Oil — 2024–2025 Mazda CX-90 (3.3L Turbo, 0W-20)',
+        oemBrand: 'Mazda spec', oemPart: 'SAE 0W-20 (API / ILSAC certified)',
+        rows: [
+          { brand: 'Mazda spec', part: '0W-20 (API / ILSAC certified)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: '0W-20 (API / ILSAC certified)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the CX-90 owner\'s manual (MazdaUSA online edition) specifies <b>SAE 0W-20</b> oil certified for gasoline engines (API / ILSAC) for US and Canada cars, Standard and High Power versions alike. Capacity <b>6.0 L (6.3 US qt) with filter</b>, 5.7 L without. (The manual\'s 5W-30 line applies outside the US/Canada only.) There is <b>no dipstick</b> on this engine — the oil level is read on the center display. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Mazda', model: 'CX-90', motor: 'Plug-In Hybrid', engine: '2.5L PHEV', y0: 2024, y1: 2025,
+        title: 'Engine Oil — 2024–2025 Mazda CX-90 (2.5L PHEV, 0W-20)',
+        oemBrand: 'Mazda spec', oemPart: 'SAE 0W-20 (API / ILSAC certified)',
+        rows: [
+          { brand: 'Mazda spec', part: '0W-20 (API / ILSAC certified)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: '0W-20 (API / ILSAC certified)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the CX-90 PHEV owner\'s manual (MazdaUSA online edition) specifies <b>SAE 0W-20</b> oil certified for gasoline engines (API / ILSAC) for US and Canada cars. Capacity <b>4.5 L (4.8 US qt) with filter</b>, 4.3 L without — much less than the 3.3L Turbo\'s 6.0 L; do not use the six-cylinder figure. There is <b>no dipstick</b> — the oil level is read on the center display. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mazda', model: 'CX-90', motor: 'Gas', engine: '3.3L Turbo', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Mazda CX-90 (3.3L Turbo — WIX 51348 verified; OEM number held)',
+        oemBrand: 'WIX (maker data)', oemPart: '51348 / 51348XP',
+        rows: [
+          { brand: 'WIX', part: '51348 / 51348XP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'WIX', part: '51348 / 51348XP', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker row carries this entry: <b>WIX\'s own Part Applications list</b> assigns its <b>51348 / 51348XP</b> to the CX-90 3.3L Turbo (2024–2026) — the only CX-90 line for that filter. This resolves the old three-way conflict on this car: the conflicting families belonged to different engines (the PH6607/PH7317 family is the PHEV-side cross family — see the PHEV oil-filter entry). <b>OEM number HELD:</b> PY8W-14-302 / 1WPY-14-302 is claimed for this engine only in a forum post, and Mazda\'s own bulletin RF-16-03 calls PY8W the unique, non-interchangeable filter for the Skyactiv-G 2.5T — a different family from the verified WIX assignment — so no Mazda-box number is printed as verified until a Mazda catalog source confirms one. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mazda', model: 'CX-90', motor: 'Plug-In Hybrid', engine: '2.5L PHEV', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Mazda CX-90 (2.5L PHEV — WIX 57002 verified)',
+        oemBrand: 'WIX (maker data)', oemPart: '57002',
+        rows: [
+          { brand: 'WIX', part: '57002', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'WIX', part: '57002', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker row carries this entry: <b>WIX\'s own Part Applications list</b> assigns its <b>57002</b> to the CX-90 2.5L (2024–2027) — the PHEV\'s engine (the 3.3L is separately listed under WIX 51348, so this line can only be the PHEV). The 57002 is the Skyactiv non-turbo filter family whose OEM numbers are PE01-14-302 / 1WPE-14-302 in cross-reference data — those Mazda numbers are consistent with the verified WIX assignment but are <b>noted as probable, not printed as primary-verified</b>, because no Mazda source naming them for the CX-90 PHEV was retrieved. <b>Trap:</b> the 3.3L Turbo takes the WIX 51348 — a different filter. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Transmission Fluid — 2024–2025 Mazda CX-90 (Mazda ATF-A7 ONLY — capacity splits by year)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'Mazda Original Oil ATF-A7',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'ATF-A7', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'ATF-A7', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which model year and engine is your CX-90?',
+          helpText: 'The fluid is ATF-A7 on every CX-90 — but Mazda\'s own manuals CHANGED the printed capacity between the 2024 and 2025 books. These are Mazda\'s approximate total reference quantities, not a drain-and-fill amount.',
+          options: [
+            { label: '2024 (either engine) — 7.3 L (7.7 US qt)', useEntry: true },
+            { label: '2025 3.3L Turbo — 8.5 L (9.0 US qt)', oemBrand: 'Mazda (OEM)', oemPart: 'Mazda Original Oil ATF-A7 — 2025 3.3L',
+              rows: [
+                { brand: 'Mazda (OEM)', part: 'ATF-A7', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda (OEM)', part: 'ATF-A7', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2025 manual (MazdaUSA online edition): ATF-A7, approximate capacity <b>8.5 L (9.0 US qt)</b> for the 3.3L car.' },
+            { label: '2025 2.5L PHEV — 8.1 L (8.6 US qt)', oemBrand: 'Mazda (OEM)', oemPart: 'Mazda Original Oil ATF-A7 — 2025 PHEV',
+              rows: [
+                { brand: 'Mazda (OEM)', part: 'ATF-A7', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda (OEM)', part: 'ATF-A7', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2025 PHEV manual: ATF-A7, approximate capacity <b>8.1 L (8.6 US qt)</b>.' }
+          ]
+        },
+        companion: 'Spec entry — the CX-90 manuals\' Lubricant Quality tables specify <b>Mazda Original Oil ATF-A7</b> for the 8-speed automatic, and Mazda Service Alert <b>SA-017/23</b> is blunt: "Always make sure to only use ATF-A7, which is marked on the Filler Plug." <b>Never substitute ATF-FZ or a universal ATF.</b> The manuals mark the fluid as not requiring periodic replacement. <b>Conflict disclosed:</b> the 2024 books print 7.3 L for both engines while the 2025 books print 8.5 / 8.1 L — the year split is carried in the options above rather than merged; no Mazda source explains the change. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Transfer Case Fluid — 2024–2025 Mazda CX-90 (ATF-A7 per Service Alert SA-017/23)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'Mazda Original Oil ATF-A7 (transfer case)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'ATF-A7', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'ATF-A7', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry with a <b>conflict disclosed</b>: the CX-90 manuals\' Lubricant Quality table groups the transfer case under the SG1 gear oil, but Mazda Service Alert <b>SA-017/23</b> — the CX-90-specific instruction — states: "Always make sure to use <b>ATF-A7 (Not to use SG1)</b>, which is marked on the case near the Filler Bolt." The service alert is carried as the spec here; the marking by your filler bolt is the physical check. Capacity <b>0.51 L (0.54 US qt)</b>, both engines, both years, per the manuals\' capacities tables. The differentials are different — they take SG1 (see the differential-fluid entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Differential Fluid — 2024–2025 Mazda CX-90 (Mazda Long Life Hypoid Gear Oil SG1)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'Mazda Long Life Hypoid Gear Oil SG1',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Hypoid Gear Oil SG1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Hypoid Gear Oil SG1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which differential are you servicing?',
+          helpText: 'Both differentials take SG1 — only the capacities differ. The TRANSFER CASE is not on this entry: per Service Alert SA-017/23 it takes ATF-A7, not SG1.',
+          options: [
+            { label: 'Rear differential — 0.90 L (1.0 US qt)', useEntry: true },
+            { label: 'Front differential — 0.35 L (0.37 US qt)', oemBrand: 'Mazda (OEM)', oemPart: 'Mazda Long Life Hypoid Gear Oil SG1 — front differential',
+              rows: [
+                { brand: 'Mazda (OEM)', part: 'Hypoid Gear Oil SG1', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda (OEM)', part: 'Hypoid Gear Oil SG1', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Front differential: <b>SG1</b>, capacity <b>0.35 L (0.37 US qt)</b> per the CX-90 manuals\' capacities tables (identical in the 2024 and 2025 books for both engines).' }
+          ]
+        },
+        companion: 'Spec entry — the CX-90 manuals\' Lubricant Quality tables classify the front and rear differentials under <b>Mazda Long Life Hypoid Gear Oil SG1</b> (footnote: replacement is necessary only if the unit has been submerged in water). Rear capacity <b>0.90 L (1.0 US qt)</b>; front 0.35 L — both figures identical across the 2024 and 2025 manuals for both engines. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Rear Brake Pads — 2024–2025 Mazda CX-90 (K1YT-26-43ZA, redesigned set)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'K1YT-26-43ZA',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'K1YT-26-43ZA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'K1YT-26-43ZA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Mazda\'s CSP14 rear-brake-pad warranty-extension documents (hosted on NHTSA; repair per TSB 04-003/26) name the rear caliper pad set as <b>K1YT-26-43ZA</b> for the 2024–2026 CX-90 including the Plug-In Hybrid — one set for both engines. This is the <b>redesigned (squeal-fix) set</b>; the as-built original set\'s number was not in a primary source found this pass, so it is not printed. If your car still has the original pads and they squeal, ask a Mazda dealer about CSP14 coverage before paying for pads. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Key Fob Battery — 2024–2025 Mazda CX-90 (CR2032)',
+        oemBrand: 'Mazda spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The CX-90 owner\'s manual\'s key section states: "Replace only with the same type battery (<b>CR2032</b> or equivalent)," and Mazda Service Alert <b>SA-016/23</b> adds the spec: CR2032, 3V, 225 mAh — noting it differs from the previous Mazda generation\'s CR2025 transmitter cell, so do not carry a CR2025 over from an older Mazda key. Same transmitter on both engines. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Wiper Blades — 2024–2025 Mazda CX-90 (sizes HELD — conflict, see note)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'Blade sizes HELD (see note)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Wiper blades (sizes held — measure first)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Wiper blades (sizes held — measure first)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no blade set is printed as settled for this car yet, on purpose:</b> the driver blade is <b>26 in in every source seen</b>, but the passenger blade conflicts — 17 in in Bosch application data as reproduced by retailers vs 20 in in a Mazda dealer\'s published Bosch guide — and the rear conflicts the same way, 12 in (Bosch H307 application data) vs 14 in (the dealer guide). Bosch\'s own site returned no CX-90 fitment this pass and the Mazda manual prints no lengths. <b>Measure your passenger and rear blades before ordering</b>, or confirm the genuine blade numbers by VIN at a Mazda dealer. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Front Brake Pads — 2024–2025 Mazda CX-90 (OEM kit number HELD — see note)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'OEM front pad kit number HELD (see note)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front pad kit number is printed for this car yet, on purpose:</b> no Mazda catalog page, Mazda bulletin, or maker catalog (Akebono / Brembo / Bosch) naming a CX-90 front pad was found this pass; the one candidate family in retailer data (a 2493-shape family sold under PowerStop and Bendix labels) is retailer-only and is not printed as verified. The rear pad set IS verified (K1YT-26-43ZA — see the rear-brake-pads entry); the front waits for a Mazda dealer catalog check. <b>Confirm the front pad kit number by VIN at a Mazda dealer and match the shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Front Brake Rotors — 2024–2025 Mazda CX-90 (OEM number HELD — see note)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'OEM front disc number HELD (see note)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Front disc (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Front disc (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front disc number or diameter is printed for this car yet, on purpose:</b> no primary source names a CX-90 front disc, and even the diameter in non-primary spec tables splits by trim and power output (about 12.9 in vs 13.7 in), so a single size cannot be stated for the model. <b>Confirm the disc number by VIN at a Mazda dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Rear Brake Rotors — 2024–2025 Mazda CX-90 (OEM number HELD — see note)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'OEM rear disc number HELD (see note)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Rear disc (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Rear disc (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no rear disc number is printed for this car yet, on purpose:</b> no Mazda primary source names a CX-90 rear disc this pass (aggregator data consistently shows about a 13.8 in diameter, but that is not a primary source and no part number accompanies it). The rear PAD set is verified (K1YT-26-43ZA) — the disc is not. <b>Confirm the rear disc number by VIN at a Mazda dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'serpentine-belt', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
+        title: 'Serpentine / Drive Belts — 2024–2025 Mazda CX-90 (OEM numbers HELD — see note)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'OEM belt numbers HELD (see note)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry covering BOTH engines — <b>no belt number, length or rib count is printed for this car yet, on purpose:</b> the CX-90 manuals list the drive belts as an inspection item on the maintenance schedule but publish no part number or replacement interval for either the 3.3L Turbo or the 2.5L PHEV, and no belt maker\'s own catalog (Gates / Dayco / Bando / Bosch) naming the CX-90 was found this pass. <b>Confirm the belt number by VIN at a Mazda dealer before ordering</b>, and compare rib count and length against the old belt. No verified specific listing yet — grey rows.'
+      },
+
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
