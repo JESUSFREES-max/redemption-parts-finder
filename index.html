@@ -430,12 +430,13 @@
       'Volvo': ['XC60', 'XC90', 'XC40', 'S60', 'V60', 'S90', 'V90'],
       'Mitsubishi': ['Outlander', 'Outlander PHEV', 'Eclipse Cross'],
       'Genesis': ['G70', 'G80', 'G90', 'GV60', 'GV70', 'GV80'],
-      'Porsche': ['Macan', 'Cayenne'],
-      'Tesla': ['Model 3', 'Model Y', 'Model S', 'Model X'],
+      'Porsche': ['Macan', 'Cayenne', 'Panamera'],
+      'Tesla': ['Model 3', 'Model Y', 'Model S', 'Model X', 'Cybertruck'],
       'Land Rover': ['Discovery Sport', 'Range Rover Evoque', 'Defender', 'Range Rover Sport', 'Range Rover', 'Discovery'],
       'Alfa Romeo': ['Giulia', 'Stelvio', 'Tonale'],
       'MINI': ['Cooper Hardtop', 'Countryman'],
-      'Jaguar': ['F-Pace', 'E-Pace']
+      'Jaguar': ['F-Pace', 'E-Pace'],
+      'Rivian': ['R1T', 'R1S']
     };
 
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
@@ -37039,6 +37040,1208 @@
           { brand: 'Bosch', part: 'BC1100 QuietCast', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Rear shape <b>FMSI D1100</b> — Bosch QuietCast <b>BC1100</b> is the maker rear set for the 2005–2019 Frontier (Detroit Axle P-1100 / EBC UD1100 are the same shape). <b>Held:</b> Nissan\'s D4060-series rear number was not verified in a Nissan catalog this pass, so none is printed. The rear disc is 43206-EA010 (Brembo 09.B553.11) — the same disc the 2022–2024 truck uses. No verified specific listing yet — grey rows.'
+      },
+
+      // Batch 268: Nissan Titan/Armada depth (20) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Nissan', model: 'Titan', engine: '5.6L V8', y0: 2017, y1: 2024,
+        title: 'Engine Oil — 2017–2024 Nissan Titan (5.6L V8, 0W-20, 6-7/8 qt)',
+        oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20 SN / SP (GF-6)',
+        rows: [
+          { brand: 'Nissan spec', part: '0W-20 engine oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '0W-20 engine oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Titan Owner\'s Manual (Technical Information, capacities table) specifies <b>Genuine NISSAN Motor Oil 0W-20</b> or equivalent for the 5.6L VK56VD. <b>Capacity: 6.5 L / 6-7/8 qt with filter</b> (6.2 L / 6-1/2 qt without), identical in the 2020 and 2023 manuals. <b>Grade note:</b> the 2020 manual prints API SN, the 2023 manual prints SP — the viscosity never changed, so any 0W-20 meeting SN/SP is the manual fill. Do NOT use the old first-gen Titan\'s 5W-30 habit on this engine. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2024,
+        title: 'Coolant / Antifreeze — 2017–2024 Nissan Titan (Nissan Blue Long Life, 999MP-L25500P)',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P (Blue Long Life, pre-diluted)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Owner\'s Manual specifies <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)</b> or equivalent; the genuine product is <b>999MP-L25500P</b>, a 50/50 pre-mix (that number is Nissan\'s Blue Long Life coolant in Nissan\'s own TSB parts tables, NTB15-020 / NTB23-064B) — do not add water. <b>Capacity:</b> 13.4 L / 3-1/2 gal with reservoir for the regular Titan (Titan XD is 13.2 L), per the manual. Never mix with green conventional coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2019,
+        title: 'Transmission Fluid — 2017–2019 Nissan Titan (7-speed auto, Matic S ATF)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Matic S ATF',
+        rows: [
+          { brand: 'Nissan spec', part: 'Matic S ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'Matic S ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2017–2019 truck\'s 7-speed automatic (RE7R01B) takes <b>Genuine NISSAN Matic S ATF ONLY</b>, per the 2017 Owner\'s Manual, which warns non-equivalent fluid may damage the transmission. <b>Trap:</b> the 2020+ Titan\'s 9-speed takes Matic P — the two fluids are NOT interchangeable, so check the year before ordering. Nissan prints no ATF capacity in the owner\'s manual, so none is stated here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Nissan', model: 'Titan', y0: 2020, y1: 2024,
+        title: 'Transmission Fluid — 2020–2024 Nissan Titan (9-speed auto, Matic P ATF)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Matic P ATF',
+        rows: [
+          { brand: 'Nissan spec', part: 'Matic P ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'Matic P ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2020+ truck\'s 9-speed automatic (GE9R01A) takes <b>Genuine NISSAN Matic P ATF or equivalent ONLY</b>, per the 2020 and 2023 Owner\'s Manuals. <b>Trap:</b> the 2017–2019 Titan\'s 7-speed takes Matic S — Matic S is NOT the 9-speed fill, whatever a generic listing says. Nissan prints no ATF capacity in the owner\'s manual, so none is stated here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Nissan', model: 'Titan', y0: 2020, y1: 2024,
+        title: 'Differential Fluid — 2020–2024 Nissan Titan (Synthetic GL-5 75W-85)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Differential Oil Synthetic GL-5 75W-85',
+        rows: [
+          { brand: 'Nissan spec', part: 'GL-5 75W-85 synthetic gear oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'GL-5 75W-85 synthetic gear oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — per the 2020 and 2023 Owner\'s Manuals, both axles take <b>Genuine NISSAN Differential Oil Synthetic GL-5 75W-85</b>. <b>Capacities (regular Titan):</b> front 1.25 L / 2-5/8 pt, rear 2.3 L / 4-7/8 pt (Titan XD is larger — 1.51 L front / 2.6 L rear — and takes the same spec). <b>Year split, honestly:</b> the 2017 manual specified Hypoid Super-CT Synthetic GL-5 <b>75W-90</b> for the 2017–2019 trucks — if your truck is 2017–2019, its manual\'s 75W-90 spec is the one to follow. 2WD trucks have the rear axle only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2024,
+        title: 'Transfer Case Fluid — 2017–2024 Nissan Titan 4WD (ATF D3M, 1.5 L)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN ATF D3M',
+        rows: [
+          { brand: 'Nissan spec', part: 'ATF D3M', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'ATF D3M', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — 4WD trucks only: the transfer case takes <b>Genuine NISSAN ATF D3M</b> or equivalent, <b>1.5 L / 1-5/8 qt</b> for the regular Titan (Titan XD 1.8 L / 1-7/8 qt), per the 2017, 2020 and 2023 Owner\'s Manuals. It is an ATF fill, NOT gear oil — do not use the differential oil here, and ignore any listing claiming this case takes Matic S; three manuals say D3M. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2024,
+        title: 'Brake Fluid — 2017–2024 Nissan Titan (DOT 3)',
+        oemBrand: 'Nissan spec', oemPart: 'DOT 3 (Nissan Super Heavy Duty Brake Fluid)',
+        rows: [
+          { brand: 'Nissan spec', part: 'DOT 3 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'DOT 3 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3</b>, per the Titan Owner\'s Manual fluids table (2023 manual read directly). Top up only from a sealed container; brake fluid absorbs water and Nissan schedules replacement on time, not just condition. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter — 2017–2024 Nissan Titan (WIX 24479)',
+        oemBrand: 'WIX', oemPart: '24479',
+        rows: [
+          { brand: 'WIX', part: '24479', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'WIX', part: '24479', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF10743', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Single panel behind the glove box. WIX application data names the <b>Titan 2017–2020</b> (and Titan XD 2016–2019) for <b>WIX 24479</b> (charcoal version 24479XP), and WIX interchange data crosses 24479 directly to <b>FRAM CF10743</b>, whose application listings run the Titan to 2024 — the same verified pair this catalog publishes for the Armada. <b>Held, honestly:</b> Nissan\'s own catalog number is NOT published here — two OEM families (27277-EG025 vs 27277-1CA0A / 27277-4HH0A) appear in cross listings for these trucks and the conflict is unresolved. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Nissan', model: 'Titan', engine: '5.6L V8', y0: 2017, y1: 2024,
+        title: 'Front Brake Pads — 2017–2024 Nissan Titan (5.6L V8, FMSI D1509)',
+        oemBrand: 'Bendix', oemPart: 'CFC1509 (FMSI D1509)',
+        rows: [
+          { brand: 'Bendix', part: 'CFC1509 Priority1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bendix', part: 'CFC1509 Priority1', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'BP1509 QuietCast', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front shape <b>FMSI D1509</b> — Bendix Priority1 <b>CFC1509</b> application data names the Titan across the run (2017, 2019, 2021, 2022, 2024 listed), and Bosch QuietCast <b>BP1509</b> / Bosch Blue BE1509H are the same D1509 shape — the pad family this catalog already verifies on the Armada and QX80. <b>Held:</b> Nissan\'s own pad-kit number for this truck was not verified in a Nissan catalog this pass, so none is printed — order by the D1509 shape and compare the old pads before fitting. This is a heavy truck — use proper lifting equipment. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Nissan', model: 'Titan', engine: '5.6L V8', y0: 2017, y1: 2024,
+        title: 'Rear Brake Pads — 2017–2024 Nissan Titan (5.6L V8, FMSI D2032)',
+        oemBrand: 'Power Stop', oemPart: '16-2032 (FMSI D2032)',
+        rows: [
+          { brand: 'Power Stop', part: '16-2032 Z16', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Power Stop', part: '16-2032 Z16', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Raybestos', part: 'EHT2032H Element3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear shape <b>FMSI D2032</b> — Power Stop catalogs its Z16 <b>16-2032</b> (truck version Z36-2032) for the 2017–2024 Titan, and Raybestos Element3 <b>EHT2032H</b> covers the shape for 2017–2019. <b>Do not confuse</b> this with the Armada\'s rear D1510 shape — same engine family, different rear brakes. <b>Held:</b> Nissan\'s own rear pad number was not verified in a Nissan catalog this pass, so none is printed. Compare shape against the old pads before fitting. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2024,
+        title: 'Wiper Blades — 2017–2024 Nissan Titan (24 in driver / 21 in passenger)',
+        oemBrand: 'Bosch', oemPart: '24 in (driver) / 21 in (passenger)',
+        rows: [
+          { brand: 'Bosch', part: '24 in beam blade (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '21 in beam blade (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pair of two different sizes: <b>24 in driver side, 21 in passenger side</b>, J-hook fitting — Bosch blade application data for the Titan / Titan XD lists a 24 in front-left and a 21 in front-right, corroborated by multiple fitment listings for the 2017–2024 truck. One secondary article claims a 20 in passenger blade for the XD — the Bosch application data says 21 in, and 21 in is what is published here. No rear wiper (pickup). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2024,
+        title: '12V Battery — 2017–2024 Nissan Titan (Group 48 / H6 — match the old label)',
+        oemBrand: 'Interstate fitment', oemPart: 'Group 48 / H6 (AGM/EFB)',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-48/H6-EFB (Group 48/H6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTX-48/H6-EFB (Group 48/H6)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Battery group <b>48 / H6</b> — Interstate Batteries\' own fitment data lists its <b>MTX-48/H6-EFB</b> for every Titan year 2017–2024, and independent fitment services citing Interstate data agree on H6. <b>Conflict disclosed:</b> many blogs and retailers claim 24F, 27F or H7 for these trucks — those trace to first-gen (2004–2015) Titan data carried forward; the manufacturer fitment for THIS generation is H6/48. Nissan\'s own battery part number is held (candidates rest on secondary cross-references only). MATCH the group size and terminal layout on your old battery\'s label before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Nissan', model: 'Armada', engine: '5.6L V8', y0: 2017, y1: 2024,
+        title: 'Engine Oil — 2017–2024 Nissan Armada (5.6L V8, 0W-20, 6-7/8 qt)',
+        oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20 SN / SP (GF-6)',
+        rows: [
+          { brand: 'Nissan spec', part: '0W-20 engine oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '0W-20 engine oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Armada Owner\'s Manual (§10-2) specifies <b>Genuine NISSAN Motor Oil 0W-20</b> or equivalent for the 5.6L VK56VD. <b>Capacity: 6.5 L / 6-7/8 qt with filter</b> (6.2 L / 6-1/2 qt without) — identical in the 2020 and 2023 manuals. <b>Grade note:</b> the 2020 manual prints API SN, the 2023 manual prints SP; the viscosity never changed. Same engine and same fill as the Titan — and NOT the old 2005–2015 Armada\'s 5W-30 spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
+        title: 'Coolant / Antifreeze — 2017–2024 Nissan Armada (Nissan Blue Long Life, 999MP-L25500P)',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P (Blue Long Life, pre-diluted)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Owner\'s Manual specifies <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)</b> or equivalent; the genuine product is <b>999MP-L25500P</b>, a 50/50 pre-mix — do not add water. <b>Capacity split, by manual year:</b> 16.3 L / 17-1/4 qt with reservoir in the 2017–2020 manuals, 15.1 L / 16 qt in the 2021–2023 manuals — use your year\'s figure. Factory-fill life 105,000 miles / 7 years per the manual. Never mix with green conventional coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
+        title: 'Transmission Fluid — 2017–2024 Nissan Armada (7-speed auto, Matic S ATF)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Matic S ATF',
+        rows: [
+          { brand: 'Nissan spec', part: 'Matic S ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'Matic S ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Armada kept the 7-speed automatic for the whole 2017–2024 run, and every year\'s Owner\'s Manual says the same thing: <b>Genuine NISSAN Matic S ATF ONLY</b> — do not mix with other fluids. <b>Trap:</b> Matic P is the 2020+ TITAN 9-speed fluid, not this SUV\'s fill, even though the two share an engine. Nissan prints no ATF capacity in the owner\'s manual, so none is stated here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
+        title: 'Differential Fluid — 2017–2024 Nissan Armada (front 80W-90 / rear — see year note)',
+        oemBrand: 'Nissan spec', oemPart: 'Front: Hypoid Super GL-5 80W-90 — Rear: see companion (year split)',
+        rows: [
+          { brand: 'Nissan spec', part: 'GL-5 80W-90 conventional (front)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'Rear diff oil — match your year (see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the two axles take DIFFERENT oils, per the Armada Owner\'s Manual (§10-2): <b>front</b> = Genuine NISSAN Differential Oil Hypoid Super <b>GL-5 80W-90, conventional (non-synthetic)</b> — consistent in the 2020 and 2023 manuals. <b>Rear — year split, do not flatten:</b> the 2020 manual specifies Hypoid Fluid S1 <b>GL-5 75W-80</b>; the 2023 manual specifies Hypoid Super-S <b>GL-5 synthetic 75W-90</b>. Check your own year\'s manual before ordering the rear fill. Nissan prints no diff capacities in the owner\'s manual, so none are stated here. 2WD models have the rear axle only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
+        title: 'Transfer Case Fluid — 2017–2024 Nissan Armada 4WD (Nissan Transfer Fluid for ATX90A)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Transfer Fluid for ATX90A transfer',
+        rows: [
+          { brand: 'Nissan spec', part: 'Transfer Fluid for ATX90A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'Transfer Fluid for ATX90A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — 4WD models only: the transfer case takes <b>Genuine NISSAN Transfer Fluid for ATX90A transfer</b>, per the 2019, 2020, 2022 and 2023 Owner\'s Manuals — the same wording every year. <b>Traps:</b> this is NOT the Titan\'s ATF D3M fill, and NOT the pre-2017 Armada\'s Matic D — the Y62 case has its own specified fluid. Nissan prints no transfer capacity in the owner\'s manual, so none is stated here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
+        title: 'Brake Fluid — 2017–2024 Nissan Armada (DOT 3)',
+        oemBrand: 'Nissan spec', oemPart: 'DOT 3 (Nissan Super Heavy Duty Brake Fluid)',
+        rows: [
+          { brand: 'Nissan spec', part: 'DOT 3 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'DOT 3 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3</b>, per the Armada Owner\'s Manual (§10-2 fluids table and the §8-9 reservoir instructions). Top up only from a sealed container; brake fluid absorbs water and Nissan schedules replacement on time, not just condition. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Nissan', model: 'Armada', engine: '5.6L V8', y0: 2017, y1: 2022,
+        title: 'Front Brake Pads — 2017–2022 Nissan Armada (5.6L V8, FMSI D1509)',
+        oemBrand: 'Bendix', oemPart: 'CFC1509 (FMSI D1509)',
+        rows: [
+          { brand: 'Bendix', part: 'CFC1509 Priority1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bendix', part: 'CFC1509 Priority1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front shape <b>FMSI D1509</b> — Bendix Priority1 <b>CFC1509</b> application data names the <b>Nissan Armada 2017–2022</b> directly (alongside the Titan and the INFINITI QX56/QX80 2014–2024), independently confirming the D1509 family this catalog already verifies on the QX80. <b>Honest scope:</b> the Bendix application years read this pass top out at 2022, so this entry is scoped 2017–2022, NOT stretched to 2024. <b>Held:</b> Nissan\'s own pad number was not verified in a Nissan catalog (the D1060-1LA1A candidate rests on a weak cross whose own fitment says 2003–2015) — order by the D1509 shape and compare the old pads. This is a heavy SUV — use proper lifting equipment. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Nissan', model: 'Armada', engine: '5.6L V8', y0: 2017, y1: 2024,
+        title: 'Rear Brake Pads — 2017–2024 Nissan Armada (5.6L V8, FMSI D1510)',
+        oemBrand: 'Brembo', oemPart: 'P56082N (FMSI D1510)',
+        rows: [
+          { brand: 'Brembo', part: 'P56082N', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P56082N', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'BC1510 QuietCast', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear shape <b>FMSI D1510</b> (8719-D1510) — Brembo\'s fitment data for <b>P56082N</b> names the <b>Nissan Armada 2017–2024</b>, and Bendix Premium SBC1510 / Priority1 CFC1510 and Bosch QuietCast <b>BC1510</b> are the same D1510 shape. <b>Do not confuse</b> this with the Titan\'s rear D2032 shape — same engine family, different rear brakes. <b>Held:</b> Nissan\'s own rear pad number was not verified in a Nissan catalog this pass, so none is printed. Compare shape against the old pads before fitting. No verified specific listing yet — grey rows.'
+      },
+      // Batch 269: Hyundai Sonata/Elantra depth + Elantra oil-filter resolution (20) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Hyundai', model: 'Sonata', engine: '2.5L', y0: 2020, y1: 2023,
+        title: 'Engine Oil — 2020–2023 Hyundai Sonata (2.5L GDI, 0W-20 SP, 5.49 qt)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20 SP (GF-6)',
+        rows: [
+          { brand: 'Hyundai spec', part: '0W-20 SP engine oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '0W-20 SP engine oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2021 Sonata Owner\'s Manual (p.2-11) specifies <b>SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> for the Smartstream G2.5 GDI. <b>Capacity: 5.49 US qt (5.2 L)</b> drain and refill, per the same table. <b>Trap:</b> the 2024 facelift car takes MORE oil (6.13 qt — separate entry below); do not carry this fill forward. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Hyundai', model: 'Sonata', engine: '1.6L Turbo', y0: 2020, y1: 2023,
+        title: 'Engine Oil — 2020–2023 Hyundai Sonata (1.6L Turbo, 0W-20 SP, 5.07 qt)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20 SP (GF-6)',
+        rows: [
+          { brand: 'Hyundai spec', part: '0W-20 SP engine oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '0W-20 SP engine oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2021 Owner\'s Manual (p.2-11) specifies <b>SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> for the Smartstream G1.6 T-GDI. <b>Capacity: 5.07 US qt (4.8 L)</b> drain and refill — about half a quart LESS than the 2.5L car, so do not swap the two fills. This engine takes the 26350-2M000 cartridge (already in this catalog), not the 2.5L\'s filter. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Hyundai', model: 'Sonata', y0: 2024, y1: 2025,
+        title: 'Engine Oil — 2024–2025 Hyundai Sonata (2.5L 0W-20 / 2.5L Turbo 0W-30, 6.13 qt)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20 / 0W-30 SP (GF-6), full synthetic',
+        rows: [
+          { brand: 'Hyundai spec', part: '0W-20 SP engine oil (2.5L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '0W-30 SP engine oil (2.5L Turbo)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the facelift car changed BOTH the oil and the fill, per the 2024 Sonata Owner\'s Manual: the <b>2.5L GDI takes SAE 0W-20</b> and the <b>2.5L Turbo (N Line) takes SAE 0W-30</b>, both API SN PLUS/SP or ILSAC GF-6, full synthetic, and <b>both hold 6.13 US qt (5.8 L)</b> drain and refill. <b>Traps:</b> the 2020–2023 cars take less oil (see the entries above), and the 1.6L Turbo was dropped at the facelift — there is no 2024 1.6T Sonata. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2023,
+        title: 'Transmission Fluid — 2020–2023 Hyundai Sonata (8-speed auto, ATF SP-IV)',
+        oemBrand: 'Hyundai spec', oemPart: 'Genuine Hyundai ATF SP-IV',
+        rows: [
+          { brand: 'Hyundai spec', part: 'ATF SP-IV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'ATF SP-IV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2021 Owner\'s Manual specifies <b>Hyundai Genuine ATF SP-IV</b> (SK / MICHANG / NOCA / S-Oil ATF SP-IV or another brand meeting the specification and approved by Hyundai), <b>6.89 US qt (6.5 L)</b>, for the 8-speed automatic behind both gas engines. <b>Trap:</b> the 2024+ car switched to ATF SP4M-1 — a different fluid (entry below); do not top one with the other. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Sonata', y0: 2024, y1: 2025,
+        title: 'Transmission Fluid — 2024–2025 Hyundai Sonata (ATF SP4M-1 auto / wet-DCT two-fluid, 2.5T)',
+        oemBrand: 'Hyundai spec', oemPart: 'Hyundai Genuine ATF SP4M-1 (auto) — GS WDCTF HD G + HD H (2.5T wet DCT)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'ATF SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — per the 2024 Owner\'s Manual lubricants table: the <b>2.5L\'s automatic takes ATF SP4M-1</b> (SK / MICHANG / S-Oil / Hyundai Genuine), <b>6.8 US qt (6.5 L)</b>. The <b>2.5L Turbo\'s wet dual-clutch is a TWO-fluid system</b>: gear oil <b>GS WDCTF HD G, 3.49–3.59 US qt</b>, plus a separate hydraulic control oil <b>GS WDCTF HD H, 2.59–2.64 US qt</b> — the two DCT fluids are not interchangeable and neither is ATF. <b>Trap:</b> the 2020–2023 car took SP-IV (entry above), not SP4M-1. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2025,
+        title: 'Coolant / Antifreeze — 2020–2025 Hyundai Sonata (Hyundai Pink, 00232-19098)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '00232-19098 (Pink)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '00232-19098', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '00232-19098', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Genuine <b>Hyundai Pink antifreeze/coolant 00232-19098</b> — Hyundai\'s own TSBs name this bottle for the DN8 Sonata again and again (TSB 24-EM-001H for the 2020–2022 2.5/2.5T, TSB 26-EM-003H for 2021–2023, TSB 25-EM-007H for the Hybrid), with the instruction that any green coolant be fully evacuated and replaced with pink. Chemistry per the owner\'s manuals: <b>phosphate-based ethylene glycol</b> for aluminum radiators, mixed with distilled water. <b>Capacity (2024 manual):</b> 2.5L 9.2 US qt (8.7 L), 2.5T 9.3 US qt (8.8 L); no 2020–2023 capacity is printed here because the early manual data conflicts. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2025,
+        title: 'Brake Fluid — 2020–2025 Hyundai Sonata (DOT-4 LV)',
+        oemBrand: 'Hyundai spec', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6 / FMVSS 116 DOT-4)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'DOT-4 LV brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'DOT-4 LV brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT-4 LV</b>: the 2021 Owner\'s Manual footnote reads verbatim \'Standard: SAE J1704 DOT-4 LV, ISO4925 CLASS-6 and FMVSS 116 DOT-4\', with a system volume of 0.74–0.85 US qt, and the 2024 manual specifies DOT-4. Use genuine-spec fluid from a sealed container to maintain ABS/ESC performance; Hyundai schedules replacement every 48,000 miles / 48 months. Plain DOT-3 is NOT this car\'s spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2025,
+        title: 'Wiper Blades — 2020–2025 Hyundai Sonata (26 in driver / 18 in passenger)',
+        oemBrand: 'Bosch', oemPart: '26 in (driver) / 18 in (passenger)',
+        rows: [
+          { brand: 'Bosch', part: '26 in beam blade (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '18 in beam blade (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pair of two different sizes: <b>26 in driver side, 18 in passenger side</b> — Bosch application data for the DN8 Sonata lists a 26 in front-left (ICON 26OE) and an 18 in front-right (18OE) blade, and Bosch listings for the 2020–2024 car agree. Hook fitting. No rear wiper (sedan). <b>Trap:</b> the Elantra below takes a shorter 24 in driver blade — do not swap the pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2022,
+        title: 'Front Brake Pads — 2020–2022 Hyundai Sonata (FMSI D2302, Bendix SBC2302)',
+        oemBrand: 'Bendix', oemPart: 'SBC2302 (FMSI D2302)',
+        rows: [
+          { brand: 'Bendix', part: 'SBC2302 Premium Ceramic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bendix', part: 'SBC2302 Premium Ceramic', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad shape <b>FMSI D2302</b> — Bendix Premium Ceramic <b>SBC2302</b> names the 2020–2022 Sonata by name (the same shape serves the 2021+ Elantra and the Kia K5 in this catalog). Scoped to Bendix\'s published years, not stretched. <b>Held:</b> Hyundai\'s own pad number splits by trim (58101-L0A00 / -L1A01 / -L1A70 candidates), so no Hyundai number is printed — order by the D2302 shape, compare against the old pads, and confirm by VIN. The N Line\'s larger brakes are a different fitment — check trim before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Hyundai', model: 'Sonata', y0: 2021, y1: 2025,
+        title: 'Rear Brake Pads — 2021–2025 Hyundai Sonata (FMSI D2299)',
+        oemBrand: 'FMSI', oemPart: 'D2299',
+        rows: [
+          { brand: 'Wagner', part: 'ZD2299', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Wagner', part: 'ZD2299', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad shape <b>FMSI D2299</b> — DRiV / Federal-Mogul catalog data lists the rear disc pad set (FMSI 9535-D2299) for the Sonata 2021–2026 with the 2.5L and for 2021–2023 with the 1.6L; Wagner\'s ZD2299 is the maker set for this shape. Scoped 2021–2025 here. <b>Service note:</b> the rear calipers carry the electronic parking brake — put the EPB in service mode before pushing the pistons back, or the motors can be damaged. <b>Held:</b> Hyundai\'s 58302- rear number for the DN8 was not verified in a Hyundai catalog this pass, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'thermostat', make: 'Hyundai', model: 'Sonata', engine: '2.5L', y0: 2020, y1: 2023,
+        title: 'Thermostat / ITM — 2020–2023 Hyundai Sonata (2.5L & 2.5L Turbo — thermostat built into the ITM)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '25600-2S650QQH (DN8) / 25600-2S600QQH (DN8A) — ITM control assembly',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '25600-2S650QQH', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '25600-2S650QQH', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Integrated assembly — there is no separate thermostat to buy on this engine:</b> temperature control lives inside the Integrated Thermal Management (ITM) module. Hyundai TSB 26-EM-003H names the control assembly <b>25600-2S650QQH</b> for 2021–2023 DN8 cars and <b>25600-2S600QQH</b> for 2020–2022 DN8A cars, with water-inlet O-ring <b>25462-2S000</b> and Pink coolant 00232-19098 for the refill; the earlier TSB 24-EM-001H campaign fitted the revised ITM <b>25600-2S001QQH</b> to 2020–2022 cars. Match the assembly number to your car\'s build (DN8 vs DN8A) by VIN before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2025,
+        title: 'Key Fob Battery — 2020–2025 Hyundai Sonata (CR2032)',
+        oemBrand: 'Hyundai spec', oemPart: 'CR2032 (3V coin cell)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One <b>CR2032</b> coin cell — Hyundai\'s owner\'s-manual key battery-replacement text states \'Battery type: CR2032\' (the 2021 Sonata manual\'s smart-key section reads the same). Pry the cover with a slim tool, note the old cell\'s orientation, and match it. If a dead fob will not start the car, hold the fob against the start button. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Hyundai', model: 'Sonata', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Hyundai Sonata (AGM70L-DIN, 70 Ah, 760 CCA)',
+        oemBrand: 'Hyundai spec', oemPart: 'AGM70L-DIN (70 Ah, 760 CCA)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'AGM70L-DIN battery', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'AGM70L-DIN battery', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Battery spec from the 2024 Sonata Owner\'s Manual: <b>AGM70L-DIN</b> — 12V, <b>70 Ah (20HR)</b>, 120-minute reserve capacity, <b>760A CCA (SAE/EN)</b>, AGM construction. Replace with the same AGM type and rating; the charging system is calibrated for it. <b>Honest scope:</b> this entry is scoped 2024–2025 on the manual — the 2020–2023 car\'s battery is held because aftermarket sources conflict (H5 flooded vs H6 AGM), so match the label on a pre-facelift car\'s old battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: 'Oil Filter (Cartridge) — 2021–2025 Hyundai Elantra (2.0L gas, 26350-2J000)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26350-2J000',
+        rows: [
+          { brand: 'Premium Guard', part: 'PG99602EX', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Premium Guard', part: 'PG99602EX', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '26350-2J000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>RESOLVED — this is a CARTRIDGE, not a spin-on.</b> Service kit (element + gasket + cap drain plug + washer) — Hyundai <b>26350-2J000</b>: Premium Guard\'s own fitment for its <b>PG99602EX</b> names the <b>2021–2025 Elantra</b> by name and gives 263502J000 as the OEM number, and ECOGARD\'s maker article puts the 2J000 cartridge on Hyundai\'s 2020+ 2.0L engines (its cross is S11913). It is the same cartridge this catalog publishes for the 2022+ Kona 2.0L, this engine\'s powertrain twin. <b>Major trap:</b> the old spin-on 26300-35505 does NOT fit the CN7 gas car despite cross lists carrying it over from the 2017–2020 Elantra — there is no spin-on can on this engine. Drain the housing cap plug before removing the cap. Oil: 0W-20, 4.54 qt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: 'Engine Oil — 2021–2025 Hyundai Elantra (2.0L gas, 0W-20 SP, 4.54 qt)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20 SP (GF-6)',
+        rows: [
+          { brand: 'Hyundai spec', part: '0W-20 SP engine oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '0W-20 SP engine oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2021 Elantra Owner\'s Manual (p.2-11) specifies <b>SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> for the Smartstream G2.0 Atkinson. <b>Capacity: 4.54 US qt (4.3 L)</b> drain and refill, with the 26350-2J000 cartridge (entry above). The Hybrid takes less oil (4.02 qt) and the N Line turbo takes more (5.07 qt) — three different fills for one nameplate, so check the engine, not just the badge. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: 'Brake Fluid — 2021–2025 Hyundai Elantra (2.0L gas — DOT-4 LV)',
+        oemBrand: 'Hyundai spec', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6 / FMVSS 116 DOT-4)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'DOT-4 LV brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'DOT-4 LV brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>DOT-4 LV</b>: the 2021 Elantra Owner\'s Manual fluids table lists brake/clutch fluid at 0.74–0.85 US qt (0.7–0.8 L) with the footnote \'Standard: SAE J1704 DOT-4 LV, ISO4925 CLASS-6 and FMVSS 116 DOT-4\', and schedules replacement every <b>48,000 miles / 48 months</b>. Top up only from a sealed container — the LV (low-viscosity) grade is what the ABS/ESC system is calibrated for; plain DOT-3 is not the spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: 'Rear Brake Pads — 2021–2025 Hyundai Elantra (2.0L gas, Bendix CFC2373)',
+        oemBrand: 'Bendix', oemPart: 'CFC2373',
+        rows: [
+          { brand: 'Bendix', part: 'CFC2373 Ceramic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bendix', part: 'CFC2373 Ceramic', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear ceramic pad set <b>Bendix CFC2373</b> — Bendix fitment lists the Elantra 2021–2025 by name for this rear set. <b>Held:</b> Hyundai\'s own 58302- rear pad number for the CN7 could not be verified in a Hyundai catalog this pass (the same hold recorded in Batch 243), so no Hyundai number is printed — compare the shape and wear-sensor position against the old pads before fitting. Cars with an electronic parking brake need the EPB in service mode before the pistons go back. The front axle takes 58101-AAA00 (already in this catalog) — a different set. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Hyundai', model: 'Elantra', y0: 2021, y1: 2025,
+        title: 'Key Fob Battery — 2021–2025 Hyundai Elantra (CR2032)',
+        oemBrand: 'Hyundai spec', oemPart: 'CR2032 (3V coin cell)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One <b>CR2032</b> coin cell — Hyundai\'s CN7 owner\'s-manual remote-key section states \'Battery type: CR2032\', and fob application data names the 2021-on Elantra smart key in the same CR2032 family. Slide the cover off, note the old cell\'s orientation, and match it — the code printed on the old cell is the final word. A dead fob can still start the car held against the start button. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Hyundai', model: 'Elantra', engine: '1.6L Turbo', y0: 2021, y1: 2023,
+        title: 'Engine Oil — 2021–2023 Hyundai Elantra N Line (1.6L Turbo, 0W-20 SP, 5.07 qt)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20 SP (GF-6)',
+        rows: [
+          { brand: 'Hyundai spec', part: '0W-20 SP engine oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '0W-20 SP engine oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>N Line only.</b> Hyundai\'s manual data for the Smartstream G1.6 T-GDI specifies <b>SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b>, <b>capacity 5.07 US qt (4.8 L)</b> drain and refill — over half a quart more than the 2.0L car above, and CN7 maintenance data for the 1.6 turbo agrees on 5.07 qt. Scoped 2021–2023: the US N Line ended with the 2023 car, and the full Elantra N (2.0T, 0W-30, 5.49 qt) is a different car that is NOT covered here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Elantra', engine: '1.6L Turbo', y0: 2021, y1: 2023,
+        title: 'Transmission Fluid (DCT) — 2021–2023 Hyundai Elantra N Line (1.6L Turbo — HK D DCTF TGO-10, GL-4 70W)',
+        oemBrand: 'Hyundai spec', oemPart: 'HK D DCTF TGO-10 / TGO-10 PLUS (API GL-4, SAE 70W)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'DCTF TGO-10 (GL-4 70W)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'DCTF TGO-10 (GL-4 70W)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>N Line 7-speed DRY dual-clutch only.</b> Hyundai\'s manual specification for the Smartstream 1.6 T-GDi DCT powertrain is a <b>gear oil: API GL-4, SAE 70W — HK D DCTF TGO-10 / TGO-10 PLUS (SK), SPIRAX S6 GHDE 70W DCTF (Shell)</b>, in the 1.6–1.7 L fill class; the CN7 Hybrid\'s own manual prints the same TGO-10 DCTF family for its DCT. It is NOT ATF and NOT the 2.0L car\'s SP-CVT1 IVT fluid (already in this catalog) — putting either in this gearbox is a costly mistake. The 6-speed manual N Line takes 70W MTF of the same GL-4 family. No verified specific listing yet — grey rows.'
+      },
+      // Batch 270: Jaguar F-Pace/E-Pace deferred + depth (20) — built 2026-12-08.
+{
+        partId: 'front-brake-rotors', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Front Brake Rotors — 2021–2024 Jaguar F-Pace (P250 — by front disc size, pack of 2)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T4A34339 (325 mm discs, pack of 2) — pick your disc size below',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T4A34339 (pack of 2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A34339 (pack of 2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: '325 mm or 350 mm front discs? (the discs — and the pads — differ by size)',
+          helpText: 'Measure the front disc diameter (or check the build spec): 325 mm cars take T4A34339; 350 mm cars take T4A2343. Match the pads to the same size (see the front brake pads entry). The P400 I6 is NOT covered here — its larger front brakes are held (see companion).',
+          options: [
+            { label: '325 mm discs', useEntry: true },
+            { label: '350 mm discs', oemBrand: 'Jaguar (OEM)', oemPart: 'T4A2343 (pack of 2)',
+              rows: [
+                { brand: 'Jaguar (OEM)', part: 'T4A2343 (pack of 2)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Jaguar (OEM)', part: 'T4A2343 (pack of 2)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 350 mm front disc: <b>T4A2343</b>, sold as a pack of 2 (Jaguar Trade Parts Catalogue). Note some aftermarket cross data writes this disc\'s OE number as T4A2342 — if a cross-reference shows T4A2342, confirm by VIN/disc measurement before ordering.' }
+          ]
+        },
+        companion: 'Front discs from Jaguar\'s Trade Parts Catalogue (F-PACE BRAKE DISC, 2016– All): 325 mm = <b>T4A34339</b>, 350 mm = <b>T4A2343</b>, both sold as a pack of 2. Wear sensors (same catalogue): front <b>T4A13370</b> — replace with the pads. <b>Held:</b> the Brembo disc cross — Brembo\'s own catalogue could not be read this pass and retailer cross numbers (which also conflate T4A2342/T4A2343) are not published here; and ALL P400 I6 brake numbers, as in the pads entry. SVR discs are different parts — not covered. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Rear Brake Rotors — 2021–2024 Jaguar F-Pace (non-SVR, pack of 2)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T4A2061 (pack of 2)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T4A2061 (pack of 2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A2061 (pack of 2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear discs <b>T4A2061</b>, pack of 2 — Jaguar\'s Trade Parts Catalogue, F-PACE BRAKE DISC (2016– All, non-SVR). Matching rear pads: <b>J9C14009</b> (see the rear brake pads entry). Rear wear sensor (same catalogue): <b>T4A3216</b>. SVR cars take a different, single-sold rear disc — not covered here. <b>Held:</b> the Brembo cross — no Brembo candidate for this disc was found even in retailer cross data, and none is guessed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Wiper Blades — 2021–2024 Jaguar F-Pace (front 26 in + 19 in, rear 12 in — Bosch A 309 S)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T4A13718 (front LH) / T4A13717 (front RH) / T4A6078 (rear)',
+        rows: [
+          { brand: 'Bosch', part: 'Aerotwin A 309 S (3 397 007 309) — front set 650/475 mm', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Aerotwin A 309 S (3 397 007 309) — front set 650/475 mm', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'A300H rear blade (300 mm)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A13718 + T4A13717 (front pair)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'OE blade numbers from Jaguar\'s Trade Parts Catalogue (F-PACE wipers, 2016– All): front LH <b>T4A13718</b>, front RH <b>T4A13717</b>, rear <b>T4A6078</b>. Sizes VERIFIED from Bosch\'s own 2025 Wiper Blade Catalog (Jaguar table, F-Pace 2024-17): front set <b>A 309 S</b> — driver <b>26 in (650 mm)</b>, passenger <b>19 in (475 mm)</b>; rear <b>A300H, 12 in (300 mm)</b>. <b>Conflict resolved:</b> US listings claiming 24 in / 22 in ICON blades for this car are NOT supported by Bosch\'s own data — Bosch lists 26OE / 19OE. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'abs-wheel-speed-sensor', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'ABS Wheel Speed Sensors — 2021–2024 Jaguar F-Pace (front by VIN, rear T4A2784)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T4A41082 (front, VIN HA899746 on) / T4A2784 (rear)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T4A41082 (front)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A41082 (front)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A4018 (front, early VIN)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A2784 (rear)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sensors from Jaguar\'s Trade Parts Catalogue (F-PACE ABS SENSOR, 2016– All). FRONT has a VIN split — BOTH designs presented: up to VIN HA899745 = <b>T4A4018</b>; VIN HA899746 on = <b>T4A41082</b>. The split is early production, so a 2021–24 car should take T4A41082 — but check the VIN plate before ordering, do not assume. REAR: <b>T4A2784</b>, no split listed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'sway-bar-link', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Front Sway Bar Link (Drop Link) — 2021–2024 Jaguar F-Pace',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T4A8238',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T4A8238', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A8238', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front drop link <b>T4A8238</b> — Jaguar\'s Trade Parts Catalogue, F-PACE DROP LINK (front, 2016– All, all engines). One number covers the front axle; order two if replacing the pair. The E-Pace uses this same number on its own catalogue line — that does not make other F-Pace/E-Pace parts interchangeable. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wheel-hub-assembly', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Rear Wheel Bearing — 2021–2024 Jaguar F-Pace (T2H40589)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T2H40589 (rear)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T2H40589', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T2H40589', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear wheel bearing <b>T2H40589</b> — Jaguar\'s Trade Parts Catalogue, F-PACE WHEEL BEARING (rear, 2016– All). The FRONT bearing on the 2.0/3.0 cars splits by drive, from the same catalogue: AWD = <b>T4A38492</b>, RWD = <b>T4A34199</b> — confirm which drive your car is before ordering a front. (The E-Pace uses T2H40589 front AND rear on its own catalogue line.) No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'water-pump', make: 'Jaguar', model: 'F-Pace', engine: '2.0L I4', y0: 2021, y1: 2024,
+        title: 'Water Pump — 2021–2024 Jaguar F-Pace (P250 2.0 petrol — two catalogue numbers, check fitment)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'JDE40573 (second catalogue number JDE38893 — check fitment)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'JDE40573', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'JDE40573', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'JDE38893', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH catalogue numbers presented: Jaguar\'s Trade Parts Catalogue (F-PACE WATER PUMP, 2.0TP) lists <b>JDE40573</b> outright and <b>JDE38893</b> under \'Check fitment with Retailer\' — the catalogue does not say what distinguishes them, so confirm by VIN before ordering; they are NOT collapsed to one number here. The 2.0 diesel pump (JDE40572) and the V6/V8 pumps are different parts — not covered. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'serpentine-belt', make: 'Jaguar', model: 'F-Pace', engine: '2.0L I4', y0: 2021, y1: 2024,
+        title: 'Drive Belt (Serpentine) — 2021–2024 Jaguar F-Pace (P250 2.0 petrol — check fitment)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T2R21156 (second catalogue number C2D19766 — check fitment)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T2R21156', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T2R21156', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'C2D19766', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH catalogue numbers presented: Jaguar\'s Trade Parts Catalogue (F-PACE DRIVE BELT, 2.0TP) lists <b>T2R21156</b> outright and <b>C2D19766</b> under \'Check fitment with Retailer\'. Lay the new belt against the old one and confirm rib count and length before fitting. The same T2R21156 is the 2.0 diesel\'s belt and the E-Pace\'s all-engine belt on their own catalogue lines. No Gates/Contitech cross was maker-verified this pass, so no aftermarket row is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'control-arm', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
+        title: 'Front Lower Control Arms — 2021–2024 Jaguar F-Pace (LH T4A1080 / RH T4A1078)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T4A1080 (LH) / T4A1078 (RH)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T4A1080 (lower LH)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A1080 (lower LH)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A1078 (lower RH)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front LOWER arms from Jaguar\'s Trade Parts Catalogue (F-PACE FRONT ARM, 2016– All engines): LH <b>T4A1080</b>, RH <b>T4A1078</b> — side-specific, not interchangeable. The front UPPER arms are T4A1069 (LH) / T4A1067 (RH), and the separate front control arm splits by suspension (Sport T4A30686 / Standard-Comfort T4A29804) — all from the same catalogue section; confirm which arm you are replacing before ordering. Alignment required after fitting. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oxygen-sensor', make: 'Jaguar', model: 'F-Pace', engine: '2.0L I4', y0: 2021, y1: 2024,
+        title: 'Front Oxygen (O2) Sensor — 2021–2024 Jaguar F-Pace (P250 2.0 petrol — check fitment)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T2H39405 (second catalogue number T2H3281 — check fitment)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T2H39405', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T2H39405', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T2H3281', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'BOTH catalogue numbers presented: Jaguar\'s Trade Parts Catalogue (F-PACE O2 SENSOR, Front, 2.0TP) lists <b>T2H39405</b> outright and <b>T2H3281</b> under \'Check fitment with Retailer\' — confirm by VIN. The 2.0 petrol\'s MIDDLE sensor is <b>T2H48054</b> (same catalogue) — front and middle are different parts; match the position you are replacing. Diesel and V6/V8 sensors are different numbers — not covered. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Front Brake Rotors — 2018–2024 Jaguar E-Pace (by front disc size, pack of 2)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'J9C1167 (350 mm discs, pack of 2) — pick your disc size below',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'J9C1167 (pack of 2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C1167 (pack of 2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: '325 mm or 350 mm front discs? (the discs — and the pads — differ by size)',
+          helpText: 'Jaguar\'s own spec gives the petrol P160/P200/P250 a 349 mm front disc — the 350 mm family is the normal petrol fit. The 325 mm set is the other production split. Measure the disc if in doubt, and match the pads to the same size (see the front brake pads entry).',
+          options: [
+            { label: '350 mm discs (petrol standard)', useEntry: true },
+            { label: '325 mm discs', oemBrand: 'Jaguar (OEM)', oemPart: 'J9C2136 (pack of 2)',
+              rows: [
+                { brand: 'Jaguar (OEM)', part: 'J9C2136 (pack of 2)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Jaguar (OEM)', part: 'J9C2136 (pack of 2)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The 325 mm front disc: <b>J9C2136</b>, sold as a pack of 2 (Jaguar Trade Parts Catalogue, E-PACE BRAKE DISC).' }
+          ]
+        },
+        companion: 'Front discs from Jaguar\'s Trade Parts Catalogue (E-PACE BRAKE DISC, 2017– All): 350 mm = <b>J9C1167</b>, 325 mm = <b>J9C2136</b>, both sold as a pack of 2. Wear sensors (same catalogue): front <b>J9C2212</b> (17 in brakes) / <b>J9C2211</b> (18 in brakes) — replace with the pads. <b>Held:</b> the Brembo disc crosses — retailer cross data exists but Brembo\'s own catalogue could not be read this pass, so no Brembo number is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Rear Brake Rotors — 2018–2024 Jaguar E-Pace (pack of 2)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'J9C1168 (pack of 2)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'J9C1168 (pack of 2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C1168 (pack of 2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear discs <b>J9C1168</b>, pack of 2 — Jaguar\'s Trade Parts Catalogue, E-PACE BRAKE DISC (2017– All). Jaguar\'s spec gives petrol cars a 300 mm solid rear disc; the P300e PHEV\'s 325 mm vented rear is a different setup and this number\'s PHEV application is not separately confirmed. Matching rear pads: <b>T2H41074</b> Standard / <b>T2R36215</b> Performance (see the rear brake pads entry). Rear wear sensor (same catalogue): <b>J9C2076</b>. <b>Held:</b> the Brembo cross (retailer data only this pass). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'fuel-filter', make: 'Jaguar', model: 'E-Pace', engine: '2.0L I4 Diesel', y0: 2018, y1: 2024,
+        title: 'Fuel Filter — 2018–2024 Jaguar E-Pace (2.0 diesel ONLY — petrol cars take a different setup)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'J9C5197',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'J9C5197', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C5197', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Diesel fuel filter <b>J9C5197</b> — Jaguar\'s Trade Parts Catalogue, E-PACE FUEL FILTER: \'2017– 2.0TD — J9C5197\'. <b>Scope, honestly:</b> this is for the 2.0 Ingenium DIESEL (D150/D180/D240 markets) — the US-market E-Pace was petrol-only, and no petrol fuel-filter number is published here because none was verified. Do not order this for a P200/P250 petrol car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'abs-wheel-speed-sensor', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'ABS Wheel Speed Sensors — 2018–2024 Jaguar E-Pace (front J9C1326 / rear T4A1978)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'J9C1326 (front) / T4A1978 (rear)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'J9C1326 (front)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C1326 (front)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A1978 (rear)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sensors from Jaguar\'s Trade Parts Catalogue (E-PACE ABS SENSOR, 2017– All): FRONT <b>J9C1326</b>, REAR <b>T4A1978</b> — front and rear are different parts; match the corner you are replacing and compare the connector before fitting. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'sway-bar-link', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Front Sway Bar Link (Drop Link) — 2018–2024 Jaguar E-Pace',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T4A8238',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T4A8238', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T4A8238', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front drop link <b>T4A8238</b> — Jaguar\'s Trade Parts Catalogue, E-PACE DROP LINK (front, 2017– All, all engines). One number covers the front axle; order two if replacing the pair. The F-Pace carries this same number on its own catalogue line — each car\'s fitment stands on its own section. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wheel-hub-assembly', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Wheel Bearing — 2018–2024 Jaguar E-Pace (front AND rear — same number T2H40589)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T2H40589 (front and rear)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T2H40589', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T2H40589', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Wheel bearing <b>T2H40589</b> — Jaguar\'s Trade Parts Catalogue, E-PACE WHEEL BEARING lists this SAME number for the front and the rear (2017– All). Unusual but that is what Jaguar\'s own catalogue prints; still confirm the corner and compare the old unit before fitting. (On the F-Pace this number is the REAR bearing only — see that entry.) No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'water-pump', make: 'Jaguar', model: 'E-Pace', engine: '2.0L I4', y0: 2018, y1: 2024,
+        title: 'Water Pump — 2018–2024 Jaguar E-Pace (2.0 petrol JDE40573)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'JDE40573',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'JDE40573', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'JDE40573', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Water pump <b>JDE40573</b> for the 2.0 petrol — Jaguar\'s Trade Parts Catalogue, E-PACE WATER PUMP (2.0TP). The 2.0 DIESEL pump is <b>JDE40572</b> (same catalogue) — petrol and diesel pumps are different parts. The F-Pace 2.0 petrol carries this same JDE40573 number on its own catalogue line. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'serpentine-belt', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Drive Belt (Serpentine) — 2018–2024 Jaguar E-Pace (all engines)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T2R21156',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T2R21156', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T2R21156', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Single accessory drive belt <b>T2R21156</b> — Jaguar\'s Trade Parts Catalogue, E-PACE DRIVE BELT: \'2017– All — T2R21156\' (petrol and diesel alike). Lay the new belt against the old one and confirm rib count and length before fitting. No Gates/Contitech cross was maker-verified this pass, so no aftermarket row is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'control-arm', make: 'Jaguar', model: 'E-Pace', y0: 2018, y1: 2024,
+        title: 'Front Lower Control Arms — 2018–2024 Jaguar E-Pace (LH J9C19215 / RH J9C19214)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'J9C19215 (LH) / J9C19214 (RH)',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'J9C19215 (lower LH)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C19215 (lower LH)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'J9C19214 (lower RH)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front LOWER arms from Jaguar\'s Trade Parts Catalogue (E-PACE FRONT ARM, 2017– All engines): LH <b>J9C19215</b>, RH <b>J9C19214</b> — side-specific, not interchangeable. The REAR arm family from the same section: control J9C18609 (LH) / J9C18608 (RH), lower J9C6220 (LH) / J9C6219 (RH), upper J9C1717 (LH) / J9C1348 (RH) — confirm which arm you are replacing before ordering. Alignment required after fitting. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'alternator', make: 'Jaguar', model: 'E-Pace', engine: '2.0L I4', y0: 2018, y1: 2024,
+        title: 'Alternator — 2018–2024 Jaguar E-Pace (2.0 petrol — heated windscreen split)',
+        oemBrand: 'Jaguar (OEM)', oemPart: 'T2H34202 (with heated windscreen) — pick your car below',
+        rows: [
+          { brand: 'Jaguar (OEM)', part: 'T2H34202', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jaguar (OEM)', part: 'T2H34202', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Does your E-Pace have a heated windscreen? (the alternator differs)',
+          helpText: 'Check for the heated-windscreen button / fine heating elements in the glass. Jaguar\'s catalogue splits the 2.0 petrol alternator on exactly this option.',
+          options: [
+            { label: 'With heated windscreen', useEntry: true },
+            { label: 'Without heated windscreen', oemBrand: 'Jaguar (OEM)', oemPart: 'T2H18582',
+              rows: [
+                { brand: 'Jaguar (OEM)', part: 'T2H18582', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Jaguar (OEM)', part: 'T2H18582', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'The non-heated-windscreen 2.0 petrol alternator: <b>T2H18582</b> (Jaguar Trade Parts Catalogue, E-PACE ALTERNATOR). The diesel line also references T2H18582 among its check-fitment numbers — this entry is scoped to the 2.0 petrol.' }
+          ]
+        },
+        companion: 'Alternators from Jaguar\'s Trade Parts Catalogue (E-PACE ALTERNATOR, 2.0TP): WITH heated windscreen <b>T2H34202</b>; WITHOUT <b>T2H18582</b> — BOTH designs presented; match your car\'s equipment, and compare the pulley and connector on the old unit before fitting. Diesel alternators carry additional check-fitment numbers (T2H26974) and are not covered here. No verified specific listing yet — grey rows.'
+      },
+      // Batch 271: Porsche Panamera 971 (18) — built 2026-12-08.
+{
+        partId: 'oil-filter', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2024,
+        title: 'Oil Filter — 2017–2024 Porsche Panamera (971 — all engines, one cartridge, kit 9A719840500)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9A719840500 (kit; element 06M115561E/H)',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'HU 7049 z', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9A719840500', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'ONE cartridge for every 971 engine — 3.0 V6, 2.9 V6, 4.0 V8 and both E-Hybrids: Porsche kit <b>9A719840500</b> (sold as kit 9A7-198-405-00; the VAG element inside is 06M115561E/H). The genuine-Porsche catalog lists that same kit in both the 3.0L V6 and the 4.0L V8 oil-change kits for this car, MANN\'s <b>HU 7049 z</b> is catalogued for the Panamera, and MAHLE\'s cross is OX 1184D. Fit the new housing O-ring that comes in the kit. <b>Trap:</b> the 970-generation Panamera and the Macan take different cartridges — do not order by the old car\'s number. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2023,
+        title: 'Engine Air Filter — 2017–2023 Porsche Panamera (971 — all engines, OEM 971129620)',
+        oemBrand: 'Porsche (OEM)', oemPart: '971129620 (revisions A / B)',
+        rows: [
+          { brand: 'MAHLE', part: 'LX 6118', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MAHLE', part: 'LX 6118', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '971129620', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'One long panel element <b>971129620</b> for every 971 engine, V8 included — BMC\'s own fitment reference for its FB986/20 element cross-references PORSCHE 971129620 and lists every 971 V6, V8 and E-Hybrid variant; MAHLE\'s <b>LX 6118 / LX 6232</b> are the maker crosses for the same 740 mm-class element. The suffixes A and B are revisions of the same part. <b>Trap:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit this airbox. Porsche\'s schedule replaces it at 80,000 miles / 4 years. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2024,
+        title: 'Cabin Air Filter — 2017–2024 Porsche Panamera (971, OEM 971819429)',
+        oemBrand: 'Porsche (OEM)', oemPart: '971819429 (later forms 971819429B / 976819429 / 9A7819429)',
+        rows: [
+          { brand: 'MANN-FILTER', part: 'FP 32 007 (FreciousPlus)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'MANN-FILTER', part: 'FP 32 007 (FreciousPlus)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '971819429', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin element <b>971819429</b> — MANN-FILTER\'s <b>FP 32 007</b> FreciousPlus cross data lists exactly this OE family (971819429 / 971819429B / 976819429 / 9A7819429) for the Panamera, a 317 x 225 x 32 mm biofunctional carbon element, and WIX application data for this car names OE 971-819-429. The carbon/biofunctional element is the factory-fit type. <b>Trap:</b> the 970 car\'s cabin filter (97057362300, MANN CUK 22 005) is a different size — it does not fit the 971. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Porsche', model: 'Panamera', engine: '3.0L / 2.9L V6', y0: 2017, y1: 2023,
+        title: 'Spark Plugs — 2017–2023 Porsche Panamera (971 — V6 engines, OEM 9A790560150)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9A790560150',
+        rows: [
+          { brand: 'NGK', part: '93560 (SILKGR9A7ES)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '93560 (SILKGR9A7ES)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9A790560150', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 6, V6 cars only (3.0 base/4 2017–2020, 2.9 4S / E-Hybrid, and the 2021-on 2.9 base/4). Porsche <b>9A790560150</b> — NGK\'s <b>93560 / SILKGR9A7ES</b> application data names the Panamera (971) in all those V6 versions against this plug. A 14 mm bi-hex thin-wall socket is required. Porsche\'s schedule: plugs every <b>30,000 miles / 4 years</b>. The 4.0 V8 takes a different plug (next entry) — do not mix the two. Gap figures are not printed (single-source). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Porsche', model: 'Panamera', engine: '4.0L V8', y0: 2017, y1: 2023,
+        title: 'Spark Plugs — 2017–2023 Porsche Panamera (971 — 4.0L V8, NGK 96220)',
+        oemBrand: 'NGK (OEM)', oemPart: '96220 (SILZKGR8D7E)',
+        rows: [
+          { brand: 'NGK', part: '96220 (SILZKGR8D7E)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: '96220 (SILZKGR8D7E)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 8, V8 cars only (Turbo 2017–2020, GTS 2019–2023, Turbo S / Turbo S E-Hybrid). NGK\'s <b>96220 / SILZKGR8D7E</b> Laser Iridium (M12 x 1.25, 26.5 mm reach, 14 mm bi-hex) is the NGK application plug for the Panamera 4.0L V8 in those versions — and for the 2019 car the NGK range narrows to exactly two plugs, 93560 for the V6 and this one for the V8. <b>Held, honestly:</b> Porsche\'s own part number for this plug could not be verified in a Porsche source this pass (the circulating candidate appears on aggregator pages that assign it to every engine), so no Porsche number is printed — order the NGK by its stock number. The V6 plug above does NOT fit this engine. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2020,
+        title: 'Engine Oil — 2017–2020 Porsche Panamera (971 — spec split by ENGINE: C20 / C30 / C40)',
+        oemBrand: 'Porsche spec', oemPart: 'C20 0W-20 (3.0 V6) / C30 0W-30 (2.9 V6) / C40 0W-40 (4.0 V8)',
+        rows: [
+          { brand: 'Porsche spec', part: 'Engine oil (match your engine spec below)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'Engine oil (match your engine spec below)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — from Porsche\'s own approved-oils bulletin allocation for the 971, the spec follows the ENGINE, not the trim badge: <b>3.0L V6</b> (base / 4) = <b>Porsche C20</b> (VW 508 00/509 00), SAE 0W-20; <b>2.9L V6</b> (4S / 4 E-Hybrid) = <b>Porsche C30</b> (VW 504 00/507 00), SAE 0W-30 or 5W-30; <b>4.0L V8</b> (Turbo / GTS / Turbo S E-Hybrid) = <b>Porsche C40</b> (VW 511 00), SAE 0W-40 or 5W-40. The oil-spec sticker in the engine compartment outranks this table — read it first. Do not put A40 in these cars on the strength of an older Porsche habit; A40 is the 970 generation\'s spec. Fill to the electronic level readout, never to a printed capacity alone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Porsche', model: 'Panamera', y0: 2021, y1: 2024,
+        title: 'Engine Oil — 2021–2024 Porsche Panamera (971 facelift — 0W- oils only, split by engine)',
+        oemBrand: 'Porsche spec', oemPart: 'C20 0W-20 (2.9 V6) / C30 0W-30 (2.9 E-Hybrid) / C40 0W-40 (4.0 V8)',
+        rows: [
+          { brand: 'Porsche spec', part: 'Engine oil (match your engine spec below)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'Engine oil (match your engine spec below)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the facelift cars keep the same engine-by-engine split, but Porsche\'s rule from MY2021 is <b>only 0W- oils may be used</b>: <b>2.9L V6</b> base / 4 = <b>C20, SAE 0W-20</b>; <b>2.9L V6</b> 4S and 4 / 4S E-Hybrid = <b>C30, SAE 0W-30</b>; <b>4.0L V8</b> GTS / Turbo S = <b>C40, SAE 0W-40</b>. The 5W-30 / 5W-40 grades allowed on the pre-facelift cars (previous entry) are NOT approved here. The engine-compartment spec sticker outranks this table. <b>Scope note:</b> 2024 US cars are the new 972 generation — this entry covers the 971 facelift run; a 2024 car confirms its spec on its own sticker before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2024,
+        title: 'Coolant / Antifreeze — 2017–2024 Porsche Panamera (971, G13 spec, bottle number held)',
+        oemBrand: 'Porsche spec', oemPart: 'G13 (VW TL 774 J), pink — genuine bottle number held',
+        rows: [
+          { brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 971\'s cooling system takes <b>G13 (VW TL 774 J)</b> pink/violet coolant, concentrate mixed 50/50 with distilled water (G12++ is the earlier approved fill and is miscible; the later G12evo / TL 774 L fill replaces G13 only on a full system service). <b>Never</b> mix with conventional green coolant — silicate gel risk. <b>Held:</b> the genuine Porsche bottle number was not confirmed against a Porsche/PET source this pass, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2024,
+        title: 'Brake Fluid — 2017–2024 Porsche Panamera (971, Porsche DOT 4)',
+        oemBrand: 'Porsche (OEM)', oemPart: '00004321082',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '00004321082 (DOT 4 LV, 1 L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '00004321082 (DOT 4 LV, 1 L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Porsche <b>00004321082</b> — the 971 Maintenance booklet (Porsche Cars North America) instructs to change the brake fluid using <b>only original Porsche brake fluid</b>, and 00004321082 is Porsche\'s current original DOT 4 LV bottle (the same bottle verified in this catalog for the Macan from PET data and for the Cayenne 9Y0 from Porsche\'s own ATI bulletin). Change every <b>2 years</b> regardless of mileage. Do not use DOT 5 silicone, and do not substitute the older Porsche fluid 00004330552. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2023,
+        title: 'PDK Transmission Service — 2017–2023 Porsche Panamera (971, 8-speed PDK — filter 9A731718900, fluid number held)',
+        oemBrand: 'Porsche (OEM)', oemPart: '9A731718900 (PDK filter — fluid bottle number held, read the warning)',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '9A731718900 (PDK filter)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '9A731718900 (PDK filter)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>READ BEFORE ORDERING ANY FLUID:</b> every 971 Panamera uses the 8-speed PDK (ZF 8DT family) — a completely different gearbox from the 970 car\'s 7-speed PDK. The verified service part published here is the genuine PDK filter <b>9A731718900</b>, listed for the Panamera 2017–2023 in the genuine-Porsche catalog. <b>Held, honestly:</b> the genuine fluid bottle numbers for this gearbox\'s separate clutch and gear circuits were not verified in a Porsche source this pass, so NO fluid number is printed — and the 970 car\'s PDK fluid (Pentosin FFL-3 chemistry, Porsche 00004330513) must NOT be carried over to this car. Order the fluid by VIN at a Porsche counter with the filter. Level setting and adaptation require a PIWIS-class scan tool. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2024,
+        title: '12V Battery — 2017–2024 Porsche Panamera (971 — AGM only, 95 Ah L5/H8 — match the old label)',
+        oemBrand: 'Porsche spec', oemPart: 'AGM — 95 Ah / 850 A (EN), L5/H8 353 mm case (105 Ah option) — genuine number held',
+        rows: [
+          { brand: 'Porsche spec', part: 'AGM battery 95 Ah (match the old label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche spec', part: 'AGM battery 95 Ah (match the old label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Porsche\'s own Technical Information on the AGM starter battery covers the Panamera 971 by name: the <b>AGM battery is standard fit, must not be replaced by a conventional battery</b>, and on replacement the new battery\'s serial number, part number, manufacturer and size MUST be registered in the gateway control unit with the PIWIS tester — registration is required, not optional. Fitment data gives one battery for every 971 engine: <b>95 Ah, 850 A (EN) AGM in the 353 mm L5/H8 case</b>, with a 105 Ah AGM as the alternative where the tray takes the longer case. The battery lives under the luggage-compartment floor (E-Hybrid cars: behind the right-side luggage-compartment trim). <b>Held:</b> no genuine Porsche battery number was verified this pass. Match the Ah rating and case size on your old battery\'s label before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Porsche', model: 'Panamera', engine: 'main brake family', y0: 2017, y1: 2023,
+        title: 'Front Brake Pads — 2017–2023 Porsche Panamera (971 — main steel-brake family, OE 971698151AA)',
+        oemBrand: 'Porsche (OEM)', oemPart: '971698151AA',
+        rows: [
+          { brand: 'HELLA PAGID', part: 'T2704 (8DB 355 040-201)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'HELLA PAGID', part: 'T2704 (8DB 355 040-201)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '971698151AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Main front family: OEM <b>971698151AA</b> — HELLA PAGID\'s own Panamera sheet lists its <b>T2704</b> set for the Panamera (971) and Sport Turismo (971) across the 2.9, 3.0, 4.0 GTS, Turbo and Turbo S E-Hybrid cars against OE references 971698151AA and 95B698151A/G. <b>Second design exists:</b> cars on the 18/19/20-inch caliper family in the next entry take the 971698151T-family set — the two do NOT interchange, so identify your caliper / PR code before ordering. PCCB (yellow calipers) and PSCB (white calipers) cars take different parts that are NOT listed here. The wear sensor is a separate part. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Porsche', model: 'Panamera', engine: '18/19/20-in caliper family', y0: 2017, y1: 2023,
+        title: 'Front Brake Pads — 2017–2023 Porsche Panamera (971 — 18/19/20-inch caliper family, OE 971698151T)',
+        oemBrand: 'Porsche (OEM)', oemPart: '971698151T (family)',
+        rows: [
+          { brand: 'Porsche (OEM)', part: '971698151T', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '971698151T', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Second front design, published alongside the main family per the both-designs rule: pad set <b>971698151T</b>, described in PET-compiled data as the set for the <b>18-inch silver-caliper, 19-inch silver/red/green/black-caliper and 20-inch red-caliper</b> front brakes on the Panamera 971. If your car\'s calipers match that description, this family — not the 971698151AA set in the previous entry — is the one to order; the PR sticker / build sheet settles it, and when in doubt compare the shape of the pad coming off the car. PCCB and PSCB cars are excluded. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Porsche', model: 'Panamera', engine: 'main rear brake', y0: 2017, y1: 2023,
+        title: 'Rear Brake Pads — 2017–2023 Porsche Panamera (971 — main steel rear brake, Brembo P 65 020)',
+        oemBrand: 'Brembo', oemPart: 'P 65 020 (WVA 24554)',
+        rows: [
+          { brand: 'Brembo', part: 'P 65 020', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 65 020', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Main rear set <b>Brembo P 65 020</b> (WVA 24554, FMSI D1416, 187 mm wide, prepared for a wear indicator, NOT for carbon-ceramic discs) — Brembo\'s product data lists it for the Panamera (971) 3.0 4, 2.9 4S and 2.9 4 E-Hybrid and the Sport Turismo versions. <b>Held:</b> Porsche\'s own rear pad number for this family was not verified in a Porsche catalog this pass, so none is printed — order by the Brembo shape and compare against the old pads. Cars with the larger rear brake take the P 65 038 family (next entry). The wear sensor is a separate part. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Porsche', model: 'Panamera', engine: 'larger rear brake', y0: 2017, y1: 2023,
+        title: 'Rear Brake Pads — 2017–2023 Porsche Panamera (971 — larger rear brake, OE 971698451B family)',
+        oemBrand: 'Porsche (OEM)', oemPart: '971698451B (family B / J / P)',
+        rows: [
+          { brand: 'Brembo', part: 'P 65 038', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 65 038', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '971698451B', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Second rear design: OEM family <b>971698451B / J / P</b> → Brembo <b>P 65 038</b> (WVA 25512, FMSI D1740, 188 x 87 mm, prepared for a wear indicator, not for carbon-ceramic discs), whose cross data names those Porsche numbers for the Panamera 2016–2023. This is a physically larger pad than the P 65 020 main set in the previous entry — the two do NOT interchange; verify by PR code/VIN or by measuring the old pad before ordering. PCCB/PSCB cars excluded. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2023,
+        title: 'Front Brake Rotors — 2017–2023 Porsche Panamera (971 — 360 mm steel, side-specific)',
+        oemBrand: 'Porsche (OEM)', oemPart: '971615301F / L (left) / 971615302 (right) — 360 x 36 mm',
+        rows: [
+          { brand: 'Zimmermann', part: '460.4506.20 (left) / 460.4507.20 (right)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Zimmermann', part: '460.4506.20 (left) / 460.4507.20 (right)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '971615301F / 971615302', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Vented front discs <b>360 x 36 mm</b>, directional and side-specific: left <b>971615301F</b> (later suffix L), right 971615302 — Zimmermann\'s maker data for its <b>460.4506.20</b> left disc (paired right 460.4507.20) cross-references OE 971615301F/L and fits the Panamera 2016–2023. Sold each — order the correct side, and replace in pairs. <b>Held:</b> the larger GTS/Turbo discs (390/410 mm class) — only marketplace evidence was captured for their numbers, so they are not published here; if your discs measure larger than 360 mm, confirm by VIN before ordering. PCCB/PSCB discs are different parts, not listed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2023,
+        title: 'Rear Brake Rotors — 2017–2023 Porsche Panamera (971 — 330 mm steel, side-specific)',
+        oemBrand: 'Porsche (OEM)', oemPart: '971615601F (left) / 971615602F (right) — 330 x 28 mm',
+        rows: [
+          { brand: 'Brembo', part: '09.C878.21 / 09.C878.31 (paired sides)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.C878.21 / 09.C878.31 (paired sides)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '971615601F / 971615602F', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Vented rear discs <b>330 x 28 mm</b>: Brembo\'s <b>09.C878.21</b> and its paired-side disc 09.C878.31 are Brembo\'s product-data fitment for the Panamera (971) 3.0, 2.9 4S, 2.9 4 E-Hybrid, 4.0 GTS and 4.0 Turbo, and Zimmermann\'s 330 mm rear discs (460.4508.20 left / 460.4509.20 right) cross the same application to Porsche OE <b>971615601F</b> (left) / <b>971615602F</b> (right). Sold each — order the correct side, replace in pairs. PCCB rear discs are different parts, not listed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2023,
+        title: 'Wiper Blades — 2017–2023 Porsche Panamera (971; 24 in / 20 in front, OEM set 971998001A)',
+        oemBrand: 'Porsche (OEM)', oemPart: '971998001A (front set)',
+        rows: [
+          { brand: 'Bosch', part: '3 397 007 862 (front set)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '3 397 007 862 (front set)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Porsche (OEM)', part: '971998001A (front set)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front set <b>971998001A</b> — driver 600 mm (24 in), passenger 500 mm (20 in): Bosch\'s set <b>3 397 007 862</b> is tied to Porsche 971-998-001-A in Bosch-channel data with fitment Panamera 2017–2023 across all variants, and 971 size tables agree on 600/500 mm. Sport Turismo cars have a rear blade in the 330 mm (13 in) class — its Porsche number is held this pass, so match the size. No verified specific listing yet — grey rows.'
+      },
+      // Batch 272: Tesla Cybertruck (17) — built 2026-12-08.
+{
+        partId: 'cabin-air-filter', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'HEPA Filter (cabin filter) — 2024–2025 Tesla Cybertruck (OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: 'HEPA filter (part number held)',
+        rows: [
+          { brand: 'Tesla spec', part: 'HEPA filter', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'HEPA filter', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the HEPA filter IS this truck\'s cabin filter: Tesla\'s Owner\'s Manual states Cybertruck has a HEPA filter to keep pollen, industrial fallout, road dust and other particles out of the cabin, and there is NO separate in-cabin filter. The single element sits under the powered-frunk access panel (Tesla\'s DIY guide: slide the old filter out, slide the new one in with the airflow arrows pointing UP, then reset the maintenance interval). Replace every <b>2 years</b> — every year for off-road / dirt-road driving. Tesla Shop sells it by the name \'Cybertruck HEPA Filter\'. <b>Held:</b> the filter\'s Tesla part number — no Tesla manual, DIY page or Shop page retrieved this pass prints one. <b>Traps:</b> the Model 3/Y in-cabin filter PAIR (1107681-00-A) does not fit this truck, and the Model S/X HEPA assembly (1750575-00-C) is a different part. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Wiper Blade — 2024–2025 Tesla Cybertruck (single blade — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: 'Single windshield wiper blade (part number held)',
+        rows: [
+          { brand: 'Tesla spec', part: 'Single wiper blade', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Single wiper blade', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Cybertruck has ONE windshield wiper blade, not a pair: a single heated blade with the washer jets built along its length and a washer-hose connection (Tesla\'s Service Manual procedure: press the square locking tab, slide up, disconnect the wiper blade hose, pull up to remove). Tesla\'s Owner\'s Manual: replace at least <b>once a year</b>, buy the replacement on the Tesla Shop, and \'only install a replacement blade that is identical to the original blade\'. <b>Held:</b> the Tesla part number AND the blade length — Tesla publishes neither in its manuals or Shop listing, so the ~4 ft figures in press coverage are NOT printed here as a spec. No standard auto-parts-store blade fits this arm. No rear wiper. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Key Fob Battery — 2024–2025 Tesla Cybertruck (no fob, no battery — key card is passive RFID)',
+        oemBrand: 'Tesla spec', oemPart: 'No battery — key card is passive RFID (no key fob exists)',
+        rows: [
+          { brand: 'Tesla spec', part: 'Key card (no battery)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Key card (no battery)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'There is nothing to replace here: Tesla\'s Cybertruck Owner\'s Manual lists exactly TWO key types — <b>phone key</b> and <b>key card</b> — and Cybertruck has NO key fob. The key card works on short-range RFID, is tapped against the driver\'s door-pillar reader, and is passive — it has <b>no battery</b>. Two cards are provided; the truck supports 19 keys total. <b>Traps:</b> do not buy a CR2032 (Model 3/Y fob), CR2354 (Model X fob) or CR2330 (2021+ Model S fob) for this truck — none of those fobs exists for it. A lost card is replaced through the Tesla Shop / service appointment and paired via Controls > Locks. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Low-Voltage Battery — 2024–2025 Tesla Cybertruck (48V lithium, 4 Ah — NOT 12V; OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: 'Lithium-ion 48V, 4 Ah (part number held)',
+        rows: [
+          { brand: 'Tesla spec', part: '48V lithium LV battery (4 Ah)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: '48V lithium LV battery (4 Ah)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Cybertruck has NO 12V system: its low-voltage battery is a proprietary <b>48V lithium-ion unit rated 4 amp hour</b>, per the Owner\'s Manual\'s Battery - Low Voltage specifications, and the Service Manual calls the whole system a 48V \'mid voltage\' (MV) architecture throughout. Service requires a 48V maintainer and a \'Learn New Battery\' routine plus a battery health test after replacement — there is no owner DIY procedure. <b>Traps:</b> a 12V lead-acid battery will not work in this truck, a 12V charger/maintainer must never be connected to it, and no other Tesla\'s LV battery belongs here (not the Model 3/Y lead-acid 1129182-00-B, not the 16V Model 3/Y lithium unit). <b>Held:</b> the battery\'s Tesla part number — no Tesla source retrieved this pass publishes it. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Tesla Cybertruck (DOT 4, 1012041-10-C)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1012041-10-C',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1012041-10-C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1012041-10-C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Tesla <b>1012041-10-C</b> — DOT 4, BASF Hydraulan 404, \'the approved brake fluid\' in the Cybertruck Service Manual\'s Fluids table (the same Tesla DOT 4 the other Teslas use — verified here from the Cybertruck manual itself, not assumed). System capacity <b>1190 mL</b> fill from dry. Health check every 4 years, replace if necessary; Tesla\'s Owner\'s Manual says do NOT top up brake fluid — level checks are Tesla / professional-shop work. Never DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Coolant — 2024–2025 Tesla Cybertruck (HTF-LS orange, 1734463-00-A — early trucks G-48 blue, check color)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1734463-00-A (HTF-LS, orange, 50/50 premix)',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1734463-00-A (HTF-LS)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1734463-00-A (HTF-LS)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1029320-00-A (G-48, early-production trucks only)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Battery/drive coolant <b>1734463-00-A</b> — <b>HTF-LS</b>, an ethylene-glycol OAT that is <b>ORANGE</b>, 50/50 premix (\'do not add water\'; keep concentration 50–60%), per the Cybertruck Service Manual\'s Fluids table. <b>BOTH-DESIGNS — check the color in YOUR truck:</b> early-production Cybertrucks were built with <b>G-48, which is BLUE</b>; Tesla\'s instruction is do NOT mix the two — top off blue with G-48 (Tesla\'s G-48 jug is 1029320-00-A per Tesla\'s Model 3/Y/S/X manuals) and orange with HTF-LS. <b>Trap:</b> every other Tesla in this catalog runs G-48 as standard — Cybertruck is the exception. Capacity: Dual Motor 22.5 L, Tri-Motor 23.5 L. Tesla says battery coolant needs no replacement for the life of the vehicle under most circumstances, and opening the battery coolant reservoir is warranty-excluded — this is a spec entry, not a top-up invitation. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'reduction-gear-fluid', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Drive Unit Gearbox Fluid — 2024–2025 Tesla Cybertruck (KAF1 V1.2, 1646886-02-B / -04-B)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1646886-02-B or 1646886-04-B (KAF1 V1.2)',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1646886-02-B (KAF1 V1.2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1646886-02-B (KAF1 V1.2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Each drive unit is a single-speed fixed-gear unit (15.02:1) and takes <b>KAF1 (V1.2)</b> gearbox fluid — Tesla <b>1646886-02-B or 1646886-04-B</b> — for ALL drive units, per the Cybertruck Service Manual\'s Fluids table. Fill to overflow per the Service Manual procedure (no printed litre capacity). KAF1 is amber and is fully backwards compatible with the earlier SK 212-B (reddish), ATF-9 and EDF2 (dark purple) fills — but never mix those three older fluids with each other, and if you cannot tell what is in the unit, refill with KAF1 only. There is no conventional transmission and no ATF in this truck. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'washer-fluid', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Windshield Washer Fluid — 2024–2025 Tesla Cybertruck (ethanol-based, 1973926-00-A)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1973926-00-A (ethanol washer solvent, 1 gal)',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '1973926-00-A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '1973926-00-A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Tesla <b>1973926-00-A</b> — Tesla windshield washer solvent, ethanol-based, 1 gallon (the Service Manual also lists the 55-gallon drum, 1973925-00-A). The Owner\'s Manual: the washer reservoir (behind the powered frunk liner, total capacity <b>4.2 liters</b>) is the ONLY reservoir an owner may fill; \'use only ethanol-based windshield washer fluid meant for automotive vehicles\'; do NOT add fluids containing water repellent or bug wash, and use an antifreeze-rated fluid below freezing. The wiper sprays through jets along the blade itself — keep the fluid clean so the blade jets do not clog. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'A/C Refrigerant & Compressor Oil — 2024–2025 Tesla Cybertruck (R1234yf, 2006643-00-A)',
+        oemBrand: 'Tesla (OEM)', oemPart: '2006643-00-A (R1234yf); oil 1994534-00-A (POE RB100EV)',
+        rows: [
+          { brand: 'Tesla (OEM)', part: '2006643-00-A (R1234yf)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: '2006643-00-A (R1234yf)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Cybertruck A/C system is filled with <b>R1234yf</b> refrigerant, Tesla <b>2006643-00-A</b> (North America), full charge <b>1020 g</b>, per the Cybertruck Service Manual\'s Fluids and Fluid Capacities tables. Compressor oil: only <b>POE RB100EV</b> (Tesla <b>1994534-00-A</b>) or equivalent, 250 g — Tesla warns not to mix different A/C oil types, and other Teslas use different oils. Never charge with R-134a. Professional recovery/recharge equipment only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Front Brake Pads — 2024–2025 Tesla Cybertruck (spec — pad-kit number held)',
+        oemBrand: 'Tesla spec', oemPart: 'Front pads, 10 mm new / 3 mm limit (pad-kit number held)',
+        rows: [
+          { brand: 'Tesla spec', part: 'Front brake pad set', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Front brake pad set', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Tesla\'s Cybertruck Brakes specifications (Owner\'s Manual and Service Manual agree): front caliper is a four-piston FIXED unit; front pad thickness <b>new 10 mm, service limit 3 mm</b> (excluding the back plate). Clean and lubricate the calipers every year or 12,500 miles in salted-road areas. <b>Held:</b> the Tesla pad-kit part number — no Tesla EPC or manual page retrieved this pass publishes it, and no aftermarket pad shape was maker-verified for Cybertruck, so no maker row is printed. Regenerative braking does most of the slowing — inspect for corrosion and uneven wear, not just thickness. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Rear Brake Pads — 2024–2025 Tesla Cybertruck (spec — pad-kit number held)',
+        oemBrand: 'Tesla spec', oemPart: 'Rear pads, 11 mm new / 2 mm limit (pad-kit number held)',
+        rows: [
+          { brand: 'Tesla spec', part: 'Rear brake pad set', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Rear brake pad set', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — rear caliper is a single-piston FLOATING unit with the electrically actuated parking brake built into the rear calipers; rear pad thickness <b>new 11 mm, service limit 2 mm</b> (excluding the back plate), per Tesla\'s Cybertruck Brakes specifications. Note the rear pads start THICKER than the fronts (11 mm vs 10 mm) — do not judge them by the front spec. <b>Held:</b> the Tesla pad-kit part number — no Tesla EPC or manual page retrieved this pass publishes it, and no aftermarket pad shape was maker-verified for Cybertruck. Service Mode / Toolbox procedures apply for the electric parking brake before pad work. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Front Brake Rotors — 2024–2025 Tesla Cybertruck (351 mm — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: '351 × 32 mm (service limit 30 mm) — rotor number held',
+        rows: [
+          { brand: 'Tesla spec', part: 'Front rotor 351 × 32 mm', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Front rotor 351 × 32 mm', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — front rotor <b>351 mm (13.8 in)</b> diameter, ventilated, new thickness <b>32 mm</b>, service limit <b>30 mm</b>; lateral runout max 0.050 mm, disc thickness variation max 0.010 mm — all from Tesla\'s Cybertruck Brakes specifications. <b>Traps:</b> the REAR rotor on this truck is larger (356 mm) than the front — do not assume the big disc goes in front; and no other Tesla\'s rotors fit (Model 3 320/355 mm, Model S/X refresh 380/395 mm are different parts). <b>Held:</b> the Tesla rotor part number (no Tesla page retrieved this pass). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Rear Brake Rotors — 2024–2025 Tesla Cybertruck (356 mm — OEM number held)',
+        oemBrand: 'Tesla spec', oemPart: '356 × 23 mm (service limit 21 mm) — rotor number held',
+        rows: [
+          { brand: 'Tesla spec', part: 'Rear rotor 356 × 23 mm', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Rear rotor 356 × 23 mm', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — rear rotor <b>356 mm (14 in)</b> diameter, ventilated, new thickness <b>23 mm</b>, service limit <b>21 mm</b>, from Tesla\'s Cybertruck Brakes specifications. This is one of the rare trucks whose REAR rotor is larger in diameter than its front (351 mm) — but it is much thinner (23 mm vs 32 mm), so diameter alone never identifies a Cybertruck rotor; check diameter AND thickness AND axle before ordering. <b>Held:</b> the Tesla rotor part number (no Tesla page retrieved this pass). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Tires — 2024–2025 Tesla Cybertruck (285/65R20 / LT285/65R20 / 285/70R18)',
+        oemBrand: 'Tesla spec', oemPart: '285/65R20 (20 in AS) / LT285/65R20 (20 in AT) / 285/70R18 (18 in AS)',
+        rows: [
+          { brand: 'Pirelli', part: 'Scorpion ATR 285/65R20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Goodyear', part: 'Wrangler Territory RT LT285/65R20', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Goodyear', part: 'Wrangler Territory HT 285/70R18', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes from Tesla\'s Cybertruck Owner\'s Manual (Wheel and Tire Specifications): <b>20 in All Season — 285/65R20</b> (Pirelli Scorpion ATR, Hard Metric); <b>20 in All Terrain — LT285/65R20</b> (Goodyear Wrangler Territory RT, Light Truck); <b>18 in All Season — 285/70R18</b> (Goodyear Wrangler Territory HT). SQUARE fitment — the same size at all four corners, so tires rotate front-to-back every <b>6,250 miles</b>. Pressures: 20 in All Season <b>50 psi</b>; 20 in All Terrain 50 psi normal load, <b>65 psi at GVWR</b> (towing uses the manual\'s towing pressures, not the door label). Replacement tires must match or exceed the originals\' load rating. Always confirm against the Tire and Loading Information label on the driver\'s door pillar. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Lug Nuts / Wheel Nut Torque — 2024–2025 Tesla Cybertruck (151 lbf·ft / 205 Nm)',
+        oemBrand: 'Tesla spec', oemPart: 'Wheel nut torque 151 lbf·ft (205 Nm), 21 mm socket — nut part number held',
+        rows: [
+          { brand: 'Tesla spec', part: 'Wheel nuts (torque 151 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Wheel nuts (torque 151 lbf·ft)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — lug nut torque <b>151 lb-ft (205 Nm)</b>, lug nut socket size <b>21 mm</b>, from Tesla\'s Cybertruck Owner\'s Manual wheel specifications and confirmed in the Service Manual\'s Wheels data. That is substantially more torque than Tesla\'s cars (Model 3/Y/S/X: 129 lb-ft) — do not carry a car figure onto this truck. <b>Held:</b> the lug nut\'s Tesla part number — no Tesla page retrieved this pass prints it. Re-check torque after the first miles on any refitted wheel, per standard practice. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wheel-rim', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Wheels / Rims — 2024–2025 Tesla Cybertruck (20 x 9.0J / 18 x 9.0J, ET58.5)',
+        oemBrand: 'Tesla spec', oemPart: '20 x 9.0J ET58.5 / 18 x 9.0J ET58.5 (front and rear)',
+        rows: [
+          { brand: 'Tesla spec', part: '20 x 9.0J wheel (ET58.5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: '18 x 9.0J wheel (ET58.5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory wheel specifications from Tesla\'s Cybertruck Owner\'s Manual: <b>20 x 9.0J, offset ET58.5</b>, front and rear, on all variants — plus an <b>18 x 9.0J, ET58.5</b> fitment in Tesla\'s current published table. Lug nut torque 151 lb-ft (205 Nm), 21 mm socket (see the lug entry). <b>Held:</b> bolt pattern and center bore — aftermarket sources quote them, but no Tesla page retrieved this pass publishes them, so they are NOT printed here; measure the hub or match the old wheel before ordering an aftermarket rim. Tesla\'s factory aero covers fit only the factory wheels. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'power-steering-fluid', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+        title: 'Power Steering Fluid — 2024–2025 Tesla Cybertruck (none — steer-by-wire)',
+        oemBrand: 'Tesla spec', oemPart: 'None — 4-wheel steer-by-wire (no power steering fluid)',
+        rows: [
+          { brand: 'Tesla spec', part: 'No fluid — steer-by-wire', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'No fluid — steer-by-wire', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'There is no power steering fluid to buy for this truck: Tesla\'s Cybertruck Owner\'s Manual specifies the steering as <b>4-wheel directional steer-by-wire</b> (0.94 turns lock-to-lock) — no hydraulic pump, no reservoir, no fluid, and nothing to top up. Do not put ATF or power steering fluid anywhere on this vehicle looking for a steering fill. Steering faults on Cybertruck are electronic (48V system) service, not fluid service. No verified specific listing yet — grey rows.'
+      },
+      // Batch 273: Rivian R1T/R1S — new make (18) — built 2026-12-08.
+{
+        partId: 'cabin-air-filter', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 Rivian R1T (under-hood intake filter — Rivian number held)',
+        oemBrand: 'Rivian spec', oemPart: 'Cabin air filter (Rivian part number not published)',
+        rows: [
+          { brand: 'Rivian spec', part: 'Cabin air filter', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: 'Cabin air filter', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — this filter is NOT behind the glovebox: the R1T Owner\'s Guide (Cabin Air Filter Replacement) puts it <b>under the hood, in the air intake duct</b> — open the hood, lift off the air intake cover, pull the tab to release the filter holder, and fit the new filter with the <b>airflow arrows pointing towards the cabin</b>, climate controls off. The same procedure is printed in the MY2022–2024 guide (v2024.43, p.374) and the MY2025 guide. <b>Held, honestly:</b> Rivian publishes no part number for this filter in its owner\'s literature, so none is printed here — match the size and shape of the old filter before ordering any aftermarket element. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Wiper Blades — 2022–2025 Rivian R1T (24 in driver / 18 in passenger, J-hook hybrid)',
+        oemBrand: 'Rivian spec', oemPart: '24 in (driver) / 18 in (passenger), J-hook hybrid',
+        rows: [
+          { brand: 'Rivian spec', part: '24 in J-hook hybrid blade (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: '18 in J-hook hybrid blade (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Pair of two different sizes: <b>24 in (600 mm) driver side, 18 in (450 mm) passenger side</b>, and the Owner\'s Guide specifies <b>J-hook hybrid blades</b> — the size table and blade type are printed in both the MY2022–2024 guide (p.371) and the MY2025 guide. Put the truck in <b>Wiper Service mode</b> first (Settings > Vehicle > Service) to move the blades out of park, and set both new blades on the windshield before exiting service mode or the arms can strike the hood. The R1T has <b>no rear wiper</b> (pickup) — the R1S below is the one with a rear blade. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Key Fob Battery — 2022–2025 Rivian R1T (Murata CR2450)',
+        oemBrand: 'Murata (Rivian recommended)', oemPart: 'CR2450 coin cell',
+        rows: [
+          { brand: 'Murata', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Murata', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The fob takes one <b>CR2450 coin cell</b> — the Owner\'s Guide (Key Fob Battery Replacement, MY2022–2024 guide p.372; the section carries into the MY2025 guide) says Rivian <b>highly recommends Murata CR2450</b> cells and warns batteries from other makers "may experience drastically limited life"; an equivalent must be IEC60086-4 compliant. A low fob shows "Low battery" / "Change battery" under Settings > Drivers and Keys > Key fob. Pry the cover off with a coin in the slot under the carabiner hook, and make sure the cover O-ring is seated when it snaps back on. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
+        title: '12V Battery — 2022–2025 Rivian R1T (genuine Rivian only — group size held)',
+        oemBrand: 'Rivian spec', oemPart: '12V battery (genuine Rivian — group/CCA not published)',
+        rows: [
+          { brand: 'Rivian spec', part: '12V battery (genuine Rivian)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: '12V battery (genuine Rivian)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — this is the small 12V battery that wakes the truck up, NOT the high-voltage drive battery. The Owner\'s Guide is blunt: <b>use genuine Rivian parts</b> and "damage caused by replacement with an incompatible 12 V battery isn\'t covered by the New Vehicle Limited Warranty." <b>Early model-year trucks carry a SECONDARY 12V battery</b> as well (passenger side, under the air intake duct) — if the lights act up or the truck won\'t shift into Drive after jump-starting the primary, the secondary needs a jump too. A jump source must hold a steady <b>13–16 V at 30 A</b>. <b>Held, honestly:</b> Rivian publishes no group size, CCA rating, or battery part number in its owner\'s literature, so none is printed here — this is a Rivian-service part until Rivian publishes a spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'washer-fluid', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Windshield Washer Fluid — 2022–2025 Rivian R1T (season/temperature rated)',
+        oemBrand: 'Rivian spec', oemPart: 'Washer fluid rated for season/temperature',
+        rows: [
+          { brand: 'Rivian spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Owner\'s Guide (Windshield Washer Fluid, MY2022–2024 guide p.370; same section in the MY2025 guide) specifies fluid <b>rated for the season and temperature range where the vehicle is located</b>, and warns cold-weather fluid used in warm weather releases excess VOCs. If the fluid is a concentrate, <b>dilute it in a separate container — never inside the reservoir</b> — and concentrated fluid is highly flammable, so keep it off hot components. The reservoir is under the hood; fill until the foam float rises. No Rivian bottle number is published — none is printed here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'A/C Refrigerant — 2022–2025 Rivian R1T (R-1234yf)',
+        oemBrand: 'Rivian spec', oemPart: 'R-1234yf (charge amount on frunk label)',
+        rows: [
+          { brand: 'Rivian spec', part: 'R-1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: 'R-1234yf refrigerant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Owner\'s Guide Refrigerant System section (MY2022–2024 guide p.378; MY2025 guide likewise) states the vehicle is equipped with <b>R-1234yf</b> refrigerant, and the <b>required type and charge amount are on the Refrigerant label under the hood of the front trunk</b> — read that label before any service, because the guides do not print the charge weight. R-1234yf is mildly flammable and under high pressure: Rivian says the climate system should only be serviced by a trained and certified technician (SAE J2845), and refrigerant must be reclaimed, never vented. Never substitute R-134a. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Tires — 2022–2024 Rivian R1T (275/65R20 / 275/55R21 / 275/50R22)',
+        oemBrand: 'Rivian spec', oemPart: '275/65R20 / 275/55R21 / 275/50R22 (incl. HL275/50R22)',
+        rows: [
+          { brand: 'Rivian spec', part: '275/65R20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: '275/55R21 / 275/50R22', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes from the MY2022–2024 Owner\'s Guide tire table (p.80): <b>20 in → 275/65R20; 21 in → 275/55R21; 22 in → 275/50R22 or HL275/50R22</b>; the compact spare (if equipped) is <b>T195/70-20</b>. Cold inflation pressures are on the <b>Tire and Loading Information label on the driver\'s door pillar</b> — the guide prints no single road pressure, so none is printed here; check the label before ordering or inflating. Rotate every <b>7,500 mi (12,000 km)</b> in Rivian\'s four-tire pattern (rears straight to the front, fronts cross to the rear). <b>Honest scope:</b> scoped 2022–2024 — the MY2025 guide\'s tire table differs, and 2025 sizes are held for a separate Gen 2 pass rather than stretched. Snow devices: textile-only on the 275/65R20 (no chains/cables), low-profile (16 mm or smaller) cables on the other sizes. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Lug Nuts / Wheel Nut Torque — 2022–2025 Rivian R1T (M14 x 1.5, 190 Nm / 140 lb-ft)',
+        oemBrand: 'Rivian spec', oemPart: 'M14 x 1.5 — torque 190 Nm (140 lb-ft)',
+        rows: [
+          { brand: 'Rivian spec', part: 'M14 x 1.5 lug nuts', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: 'M14 x 1.5 lug nuts', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Torque entry — the Owner\'s Guide (Remove and Replace a Wheel) specifies: <b>torque the lug nuts in an alternating star pattern to 190 Nm</b> (≈140 lb-ft), and states <b>the lug nuts are M14 x 1.5</b>. The same 190 Nm figure is printed in the MY2022–2024 and MY2025 guides. That is far above a typical car\'s 80–100 lb-ft — do not torque this truck from habit. Enable <b>Tire Change mode</b> (Settings > Vehicle > Service) before lifting, and use only the factory jack points behind each front tire / in front of each rear tire. <b>Held:</b> Rivian publishes no lug-nut part number in the guides, so none is printed — match thread and seat against the nuts on the truck. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wheel-rim', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Wheels — 2022–2024 Rivian R1T (20 in / 21 in / 22 in)',
+        oemBrand: 'Rivian spec', oemPart: '20 in / 21 in / 22 in (per tire table)',
+        rows: [
+          { brand: 'Rivian spec', part: '20 in / 21 in / 22 in wheel', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: '20 in / 21 in / 22 in wheel', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the MY2022–2024 Owner\'s Guide tire table pairs the truck\'s tires with <b>20 in, 21 in, and 22 in wheels</b> (275/65R20, 275/55R21, 275/50R22 respectively), and after a wheel swap the guide directs you to update <b>Settings > Vehicle > Service > Wheels and tires</b> so range estimates match the fitted set. <b>Held, honestly:</b> Rivian\'s guides do not publish the bolt pattern, centre bore, or offset, so none of those figures is printed here — verify them against the wheel coming off the truck before ordering any replacement. Scoped 2022–2024 with the Gen 1 tire table; the MY2025 table differs and is held for the Gen 2 pass. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Rivian', model: 'R1S', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 Rivian R1S (under-hood intake filter — Rivian number held)',
+        oemBrand: 'Rivian spec', oemPart: 'Cabin air filter (Rivian part number not published)',
+        rows: [
+          { brand: 'Rivian spec', part: 'Cabin air filter', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: 'Cabin air filter', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — this filter is NOT behind the glovebox: the R1S Owner\'s Guide (Cabin Air Filter Replacement — MY2022–2024 guide v2024.51, p.374; MY2025 guide pp.377–378) puts it <b>under the hood, in the air intake duct</b> — open the hood, lift off the air intake cover, pull the tab to release the filter holder, and fit the new filter with the <b>airflow arrows pointing towards the cabin</b>, climate controls off. The procedure is identical to the R1T\'s. <b>Held, honestly:</b> Rivian publishes no part number for this filter in its owner\'s literature, so none is printed here — match the size and shape of the old filter before ordering any aftermarket element. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Rivian', model: 'R1S', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Wiper Blades — 2022–2025 Rivian R1S (24 in driver / 18 in passenger / 10 in rear, J-hook hybrid)',
+        oemBrand: 'Rivian spec', oemPart: '24 in (driver) / 18 in (passenger) / 10 in (rear), J-hook hybrid',
+        rows: [
+          { brand: 'Rivian spec', part: '24 in J-hook hybrid blade (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: '18 in J-hook hybrid blade (passenger) / 10 in rear blade', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Three blades, three sizes: <b>front driver 24 in (600 mm), front passenger 18 in (450 mm), rear 10 in (250 mm)</b> — the size table is printed in the R1S Owner\'s Guide (2023.10 printing, Wiper Blades), the fronts are <b>J-hook hybrid</b> blades, and the MY2025 guide (pp.375–376) prints the same front sizes plus the rear-blade replacement procedure (pull the rear arm about 15 degrees off the glass and pop the blade off its centre section). Use <b>Wiper Service mode</b> (Settings > Vehicle > Service) for the fronts, and set both front blades on the windshield before exiting service mode or the arms can strike the hood. <b>Difference from the R1T:</b> the truck has no rear wiper — the 10 in rear blade is R1S-only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Rivian', model: 'R1S', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Key Fob Battery — 2022–2025 Rivian R1S (Murata CR2450)',
+        oemBrand: 'Murata (Rivian recommended)', oemPart: 'CR2450 coin cell',
+        rows: [
+          { brand: 'Murata', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Murata', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The fob takes one <b>CR2450 coin cell</b> — the R1S Owner\'s Guide (2023.10 printing: "Insert a new CR2450 (or equivalent IEC60086-4 compliant) coin cell battery"; Key Fob Battery Replacement section in the MY2022–2024 v2024.51 guide p.372 and the MY2025 v2024.47 guide p.388) and Rivian <b>highly recommends the Murata CR2450</b>, warning other brands "may experience drastically limited life." A low fob shows "Low battery" / "Change battery" under Settings > Drivers and Keys > Key fob. Pry the cover off with a coin in the slot under the carabiner hook, and make sure the cover O-ring is seated when it snaps back on. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Rivian', model: 'R1S', motor: 'Electric', y0: 2022, y1: 2025,
+        title: '12V Battery — 2022–2025 Rivian R1S (genuine Rivian only — group size held)',
+        oemBrand: 'Rivian spec', oemPart: '12V battery (genuine Rivian — group/CCA not published)',
+        rows: [
+          { brand: 'Rivian spec', part: '12V battery (genuine Rivian)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: '12V battery (genuine Rivian)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — this is the small 12V battery that wakes the SUV up, NOT the high-voltage drive battery. The Owner\'s Guide is blunt: <b>use genuine Rivian parts</b> and "damage caused by replacement with an incompatible 12 V battery isn\'t covered by the New Vehicle Limited Warranty." <b>Early model-year vehicles carry a SECONDARY 12V battery</b> as well (passenger side, under the air intake duct) — if the lights act up or the vehicle won\'t shift into Drive after jump-starting the primary, the secondary needs a jump too. A jump source must hold a steady <b>13–16 V at 30 A</b>. <b>Held, honestly:</b> Rivian publishes no group size, CCA rating, or battery part number in its owner\'s literature, so none is printed here — this is a Rivian-service part until Rivian publishes a spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'washer-fluid', make: 'Rivian', model: 'R1S', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Windshield Washer Fluid — 2022–2025 Rivian R1S (season/temperature rated)',
+        oemBrand: 'Rivian spec', oemPart: 'Washer fluid rated for season/temperature',
+        rows: [
+          { brand: 'Rivian spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Owner\'s Guide (Windshield Washer Fluid — MY2022–2024 guide p.369; MY2025 guide p.374) specifies fluid <b>rated for the season and temperature range where the vehicle is located</b>, and warns cold-weather fluid used in warm weather releases excess VOCs. If the fluid is a concentrate, <b>dilute it in a separate container — never inside the reservoir</b> — and concentrated fluid is highly flammable, so keep it off hot components. The reservoir is under the hood; fill until the foam float rises. The same reservoir feeds the rear washer on this SUV. No Rivian bottle number is published — none is printed here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Rivian', model: 'R1S', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'A/C Refrigerant — 2022–2025 Rivian R1S (R-1234yf)',
+        oemBrand: 'Rivian spec', oemPart: 'R-1234yf (charge amount on frunk label)',
+        rows: [
+          { brand: 'Rivian spec', part: 'R-1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: 'R-1234yf refrigerant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Owner\'s Guide Refrigerant System section (MY2022–2024 guide p.376; MY2025 guide p.381) states the vehicle is equipped with <b>R-1234yf</b> refrigerant, and the <b>required type and charge amount are on the Refrigerant label under the hood of the front trunk</b> — read that label before any service, because the guides do not print the charge weight. R-1234yf is mildly flammable and under high pressure: Rivian says the climate system should only be serviced by a trained and certified technician (SAE J2845), and refrigerant must be reclaimed, never vented. Never substitute R-134a. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Rivian', model: 'R1S', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Tires — 2022–2024 Rivian R1S (275/65R20 / 275/55R21 / 275/50R22)',
+        oemBrand: 'Rivian spec', oemPart: '275/65R20 / 275/55R21 / 275/50R22 (incl. HL275/50R22)',
+        rows: [
+          { brand: 'Rivian spec', part: '275/65R20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: '275/55R21 / 275/50R22', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Factory sizes from the R1S Owner\'s Guide tire table (2023.10 printing, Tires and Wheels): <b>20 in → 275/65R20; 21 in → 275/55R21; 22 in → 275/50R22 or HL275/50R22</b>; the compact spare (if equipped) is <b>T195/70-20</b>. Cold inflation pressures are on the <b>Tire and Loading Information label on the driver\'s door pillar</b> — the guide prints no single road pressure, so none is printed here; check the label before ordering or inflating. Rotate every <b>7,500 mi (12,000 km)</b> in Rivian\'s four-tire pattern (rears straight to the front, fronts cross to the rear). <b>Honest scope:</b> scoped 2022–2024 — the MY2025 R1S guide\'s tire table differs (it adds 275/60R20 and 305/45R22 and drops the 21-in line), and 2025 sizes are held for a separate Gen 2 pass rather than stretched. Snow devices: textile-only on the 275/65R20 (no chains/cables), low-profile (16 mm or smaller) cables on the other sizes. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Rivian', model: 'R1S', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Lug Nuts / Wheel Nut Torque — 2022–2025 Rivian R1S (M14 x 1.5, 190 Nm / 140 lb-ft)',
+        oemBrand: 'Rivian spec', oemPart: 'M14 x 1.5 — torque 190 Nm (140 lb-ft)',
+        rows: [
+          { brand: 'Rivian spec', part: 'M14 x 1.5 lug nuts', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: 'M14 x 1.5 lug nuts', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Torque entry — the Owner\'s Guide (Change a Tire) specifies: <b>torque the lug nuts in an alternating star pattern to 190 Nm</b> (≈140 lb-ft) — printed in the 2023.10 guide and the MY2025 guide alike — and the R1T guide states the shared R1 hardware size, <b>M14 x 1.5</b>. That is far above a typical SUV\'s 80–100 lb-ft — do not torque this vehicle from habit. Enable <b>Tire Change mode</b> (Settings > Vehicle > Service) before lifting, and use only the factory jack points behind each front tire / in front of each rear tire. <b>Held:</b> Rivian publishes no lug-nut part number in the guides, so none is printed — match thread and seat against the nuts on the vehicle. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wheel-rim', make: 'Rivian', model: 'R1S', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Wheels — 2022–2024 Rivian R1S (20 in / 21 in / 22 in)',
+        oemBrand: 'Rivian spec', oemPart: '20 in / 21 in / 22 in (per tire table)',
+        rows: [
+          { brand: 'Rivian spec', part: '20 in / 21 in / 22 in wheel', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Rivian spec', part: '20 in / 21 in / 22 in wheel', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the R1S Owner\'s Guide tire table pairs the SUV\'s tires with <b>20 in, 21 in, and 22 in wheels</b> (275/65R20, 275/55R21, 275/50R22 respectively), and after a wheel swap the guide directs you to update <b>Settings > Vehicle > Service > Wheels and tires</b> so range estimates match the fitted set. <b>Held, honestly:</b> Rivian\'s guides do not publish the bolt pattern, centre bore, or offset, so none of those figures is printed here — verify them against the wheel coming off the vehicle before ordering any replacement. Scoped 2022–2024 with the Gen 1 tire table; the MY2025 table differs and is held for the Gen 2 pass. No verified specific listing yet — grey rows.'
       },
 
     ];
