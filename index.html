@@ -45849,6 +45849,1645 @@
         companion: 'Spec entry — the 2023 Crosstrek manual\'s Specifications gear-oil table lists <b>API GL-5 (75W-90)</b> for the rear differential, capacity <b>0.8 US qt (0.8 L)</b>, all models. <b>Premise correction worth knowing:</b> on CVT cars the FRONT differential is also a separate <b>75W-90 GL-5</b> compartment (1.4 US qt, factory fill SUBARU Extra MT) inside the transaxle housing — it is NOT lubricated by the CVT fluid and has its own drain/fill. Manual cars share the 3.5 US qt transaxle fill up front and use this same rear-diff spec. No verified specific listing yet — grey rows.'
       },
 
+      // Batch 316: Mazda3 2019-2024 depth (12) + Mazda6 2014-2021 depth (10) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: 'Engine Oil — 2019–2024 Mazda Mazda3 (2.0L / 2.5L 0W-20 / 2.5T 5W-30)',
+        oemBrand: 'Mazda spec', oemPart: 'SAE 0W-20 (2.0L / 2.5L non-turbo)',
+        rows: [
+          { brand: 'Mazda spec', part: '0W-20 full synthetic (API / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: '0W-20 full synthetic (API / ILSAC)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Mazda3 have?',
+          helpText: 'Non-turbo cars take SAE 0W-20; the 2.5 Turbo (2021+) takes SAE 5W-30 — different grade AND different capacity. Turbo cars say TURBO on the badge and engine cover.',
+          options: [
+            { label: '2.0L / 2.5L non-turbo — 0W-20', useEntry: true },
+            { label: '2.5L Turbo (2021+) — 5W-30', oemBrand: 'Mazda spec', oemPart: 'SAE 5W-30 (2.5T)',
+              rows: [
+                { brand: 'Mazda spec', part: '5W-30 (API / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda spec', part: '5W-30 (API / ILSAC)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Turbo cars: <b>SAE 5W-30</b>, capacity <b>5.1 US qt (4.8 L) with filter</b> per Mazda USA\'s Mazda3 manuals. Do not use the non-turbo 0W-20 grade or its smaller capacity for the turbo.' }
+          ]
+        },
+        companion: 'Spec entry — non-turbo capacities with filter: <b>2.0L 4.4 US qt (4.2 L); 2.5L 4.8 US qt (4.5 L)</b>, per Mazda USA\'s Mazda3 owner\'s manual spec tables (identical in the 2023 and 2024 manuals). <b>Trap:</b> third-party summaries listing the 2.5L non-turbo at 5.1 qt are using the TURBO figure. US/Canada spec only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: 'Oil Filter — 2019–2024 Mazda Mazda3 (1WPE-14-302 non-turbo / 1WPY-14-302 turbo)',
+        oemBrand: 'Mazda (OEM)', oemPart: '1WPE-14-302 (non-turbo)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '1WPE-14-302', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '1WPE-14-302', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Is your Mazda3 the 2.5 Turbo?',
+          helpText: 'This generation splits the oil filter by engine — the turbo filter is NOT the non-turbo filter, and neither is the 2014–2018 PE01 filter. Turbo cars are 2021+ and say TURBO on the badge.',
+          options: [
+            { label: 'No — non-turbo (1WPE-14-302)', useEntry: true },
+            { label: 'Yes — 2.5 Turbo (1WPY-14-302)', oemBrand: 'Mazda (OEM)', oemPart: '1WPY-14-302 (2.5 Turbo)',
+              rows: [
+                { brand: 'Mazda (OEM)', part: '1WPY-14-302', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda (OEM)', part: '1WPY-14-302', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Turbo cars take <b>1WPY-14-302</b> (supersedes PY8W-14-302) — the filter named in Mazda\'s own 2.5T program document (SSPD5 parts table). Do not fit the non-turbo 1WPE filter to the turbo.' }
+          ]
+        },
+        companion: 'Spin-on filter. Non-turbo: <b>1WPE-14-302</b> (supersedes PE01-14-302A/B — the older number in this catalog\'s 2014–2018 entry); WIX maker OE-cross data confirms 1WPE-14-302 for the non-turbo and the PY8W / 1WPY number for the 2.5 Turbo. <b>Correction worth knowing:</b> some guides swap these two numbers — Mazda\'s own document puts 1WPY on the turbo. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — 2019–2024 Mazda Mazda3 (FL-22)',
+        oemBrand: 'Mazda (OEM)', oemPart: '0000-77-508E-20 (FL-22 pre-mix)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20 FL-22 (green, pre-mixed)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20 FL-22 (green, pre-mixed)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Mazda3 manuals specify <b>FL-22 type</b> coolant; coolant other than FL-22 may cause serious engine and cooling-system damage. First replacement at 120,000 mi / 10 years, then every 60,000 mi / 5 years. Mazda\'s FL-22 pre-mix product is <b>0000-77-508E-20</b> (1-gal, green, do not add water) per Mazda TSB 01-002/16 — that bulletin predates this generation, so the number is verified as Mazda\'s FL-22 product, not from a Mazda3-specific catalog page. Capacities (2024 manual): 2.5L AT about 6.9 L / MT 6.6 L; the 2.5T engine circuit is about 7.9 L plus a separate 1.6 L charge-air-cooler circuit — fill to the reservoir marks, do not mix coolant types. <b>Not verified:</b> the concentrate number 0000-77-501E-02 seen on forums. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: 'Transmission Fluid — 2019–2024 Mazda Mazda3 (ATF FZ / ATF A7 split / manual G7)',
+        oemBrand: 'Mazda (OEM)', oemPart: '0000-FZ-113E-01 (ATF FZ, blue)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-FZ-113E-01 ATF FZ (1 qt)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-FZ-113E-01 ATF FZ (1 qt)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Is your Mazda3 a 2023–2024 2.5L WITH cylinder deactivation, or a manual?',
+          helpText: 'From 2023, 2.5L cars WITH cylinder deactivation take a DIFFERENT fluid (ATF A7, red) that does NOT interchange with ATF FZ (blue). Check the 8th digit of your VIN: M = with cylinder deactivation, L = without. The dipstick is also marked A7 or FZ. All 2019–2022 cars and all Turbos take ATF FZ. Manual cars take gear oil, not ATF.',
+          options: [
+            { label: 'Automatic, no cylinder deactivation / Turbo / 2019–2022 — ATF FZ', useEntry: true },
+            { label: '2023–2024 WITH cylinder deactivation (VIN 8th digit M) — ATF A7', oemBrand: 'Mazda (OEM)', oemPart: '0000-A7-115-QT (ATF A7, red)',
+              rows: [
+                { brand: 'Mazda (OEM)', part: '0000-A7-115-QT ATF A7 (1 qt)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda (OEM)', part: '0000-A7-115-QT ATF A7 (1 qt)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Cylinder-deactivation cars take Mazda Genuine <b>ATF A7, 0000-A7-115-QT</b> (red) per Mazda Service Alert (superseding SA-063/22, via NHTSA). Mazda states there is <b>NO interchangeability between ATF-A7 and ATF-FZ</b>.' },
+            { label: 'Manual transmission — Long Life Gear Oil G7', oemBrand: 'Mazda (OEM)', oemPart: 'Mazda Long Life Gear Oil G7',
+              rows: [
+                { brand: 'Mazda (OEM)', part: 'Long Life Gear Oil G7', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda (OEM)', part: 'Long Life Gear Oil G7', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Manual cars: <b>Mazda Long Life Gear Oil G7</b>, capacity <b>1.74 US qt (1.65 L)</b> per the Mazda3 manuals — not ATF.' }
+          ]
+        },
+        companion: 'Spec entry — automatic total capacity 7.6 L (2.0L/2.5L) / 8.0 L (2.5T); the manual notes periodic replacement is unnecessary (service fill is a partial drain-and-fill). <b>ATF FZ 0000-FZ-113E-01</b> is Mazda\'s blue Skyactiv-Drive fluid. A blanket "all Mazda3s take ATF FZ" listing is WRONG for 2023–2024 cylinder-deactivation cars — see the question above. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: 'Brake Fluid — 2019–2024 Mazda Mazda3 (DOT 3)',
+        oemBrand: 'Mazda spec', oemPart: 'SAE J1703 / FMVSS 116 DOT-3',
+        rows: [
+          { brand: 'Mazda spec', part: 'DOT 3 brake fluid (SAE J1703 / FMVSS 116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'DOT 3 brake fluid (SAE J1703 / FMVSS 116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Mazda3 manuals (2020 and 2021, identical wording) specify <b>SAE J1703 or FMVSS 116 DOT-3</b> brake/clutch fluid. No US Mazda3 manual page supports DOT 4 as this car\'s spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads — 2019–2024 Mazda Mazda3 (FMSI D2218)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'OEM pad-set number held — verified shape: FMSI D2218',
+        rows: [
+          { brand: 'PowerStop', part: 'Z23-2218', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'PowerStop', part: 'Z23-2218', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Brembo', part: 'P49065N (PRIME Ceramic)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'BC2218 (QuietCast)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The US Mazda3 front pad shape is <b>FMSI D2218</b> (about 138 × 56 mm) — maker catalog data names D2218 for the 2019+ Mazda3, PowerStop (the manufacturer) lists <b>Z23-2218</b> for the 2019+ Mazda3 including the 2.5 Turbo, Brembo\'s PRIME Ceramic cross is <b>P49065N</b> (listed 2019–2023) and Bosch\'s is <b>BC2218</b>. <b>Held:</b> the genuine Mazda pad-set number and an Akebono ACT number could not be verified from a primary Mazda/Akebono catalog this pass (an aggregator ACT2216 listing is unconfirmed and is NOT shown) — confirm the OEM number by VIN at a Mazda parts counter. <b>Trap:</b> Brembo P 49 050 / D1728 is the 2014–2018 car — do not use it here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: 'Front Brake Rotors — 2019–2024 Mazda Mazda3 (295 mm)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'BDWK-33-251',
+        rows: [
+          { brand: 'Brembo', part: '09.E836.11 (295 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.E836.11 (295 mm)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'BDWK-33-251', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The <b>295 × 25 mm</b> vented front disc (minimum thickness <b>23 mm</b>), OE <b>BDWK-33-251</b> — Brembo catalog data ties its <b>09.E836.11</b> to that OE number and fits it to the <b>2019–2024 Mazda3</b> (and 2020–2023 CX-30); maker dimension data confirms 295 mm / 25 mm against BDWK-33-251. <b>Measure before ordering:</b> friction-maker data for the D2218 pad mentions both 280 mm and 295 mm rotor applications in the wider range — measure your disc across the face if your car is a base 2.0L. <b>Trap:</b> B45G-33-251A is the older Mazda3/CX-3 295 mm disc with a different hat height — same diameter, does NOT substitute. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: '12V Battery — 2019–2024 Mazda Mazda3 (Group 35)',
+        oemBrand: 'Mazda spec', oemPart: 'BCI Group 35 — Mazda rates the battery 12V-60Ah/20HR or 12V-65Ah/20HR',
+        rows: [
+          { brand: 'Interstate', part: 'M-35 (Group 35)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'M-35 (Group 35)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — <b>BCI Group 35</b>: Interstate Batteries\' own fitment data names the Mazda3 / Mazda3 Sport for its Group 35 line, explicitly verified for <b>2020 and 2021</b>; the group is carried across this entry\'s scope with that verification limit stated honestly — check the old battery\'s top label on 2019 and 2022–2024 cars. Mazda\'s manual gives a rating, not a group size — 12V-60Ah/20HR or 12V-65Ah/20HR, replaced with equal-or-higher performance. <b>Conflict disclosed:</b> generic web roundups claim Group 47/H5 for this car — that claim is NOT supported by Interstate or Mazda data retrieved this pass and is not used here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: 'Wiper Blades — 2019–2024 Mazda Mazda3 (26″ driver / 17″ passenger / 14″ rear hatch)',
+        oemBrand: 'Mazda (OEM)', oemPart: '26 in driver / 17 in passenger / 14 in rear (hatchback only)',
+        rows: [
+          { brand: 'Bosch', part: '26 in driver / 17 in passenger (front pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '26 in driver / 17 in passenger (front pair)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: '14 in rear (hatchback)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Bosch product data naming the 2019+ Mazda3: <b>26 in driver, 17 in passenger</b>, and a <b>14 in rear blade — hatchback only</b> (the sedan has no rear wiper). <b>Conflict disclosed:</b> one Mazda-dealer blog\'s fitment table lists 26/16 front and a 12 in rear — that contradicts the Bosch product listings and the 26+17+14 sets in maker data, so the Bosch-supported sizes are printed here and the blog figures are not. Specific Bosch ICON part numbers for this car were not confirmed on Bosch\'s own fitment page this pass, so sizes only are shown. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: 'Key Fob Battery — 2019–2024 Mazda Mazda3 (CR2032)',
+        oemBrand: 'Mazda spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Mazda3 owner\'s manual\'s Key Battery Replacement section specifies <b>CR2032 or equivalent</b> for this generation\'s flat side-button key. <b>Trap:</b> CR2025 is the pre-2019 rounded Mazda key\'s battery — do not carry it over to this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mazda', model: 'Mazda3', engine: '2.5L Turbo', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 Mazda Mazda3 (2.5L Turbo only)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'PY8V-18-110',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'PY8V-18-110', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'PY8V-18-110', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. The Mazda3 owner\'s manuals\' specification tables list the SKYACTIV-G 2.5T plug separately as Mazda Genuine <b>PY8V-18-110</b>. Turbo plugs are replaced every <b>40,000 miles</b> per Mazda\'s scheduled maintenance (the non-turbo interval is 75,000 miles; the non-turbo plug for this generation is PE5R-18-110 or PE5S-18-110 per the same manual tables). <b>Turbo only:</b> do not interchange the turbo and non-turbo plugs despite the shared 2.5L displacement. No NGK cross was verified in NGK\'s own catalog this pass (a DILKAR7M8 cross in secondary guides is unverified and not shown). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+        title: 'AWD Transfer Case + Rear Differential Oil — 2019–2024 Mazda Mazda3 AWD (SG1)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'Mazda Long Life Hypoid Gear Oil SG1',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Long Life Hypoid Gear Oil SG1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Long Life Hypoid Gear Oil SG1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — AWD cars only. The Mazda3 manuals specify <b>Mazda Long Life Hypoid Gear Oil SG1</b> for BOTH the transfer case and the rear differential, capacity <b>0.37 US qt (0.35 L) each</b> per the 2024 manual\'s capacities table. No scheduled replacement interval is listed in the owner\'s manual schedules reviewed (inspect/level only). Do NOT substitute a generic GL-5 weight — Mazda specifies SG1 by name with no SAE grade in the owner\'s manual. Front-wheel-drive cars have neither component. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2021,
+        title: 'Engine Oil — 2014–2021 Mazda Mazda6 (2.5L 0W-20 / 2.5T 5W-30)',
+        oemBrand: 'Mazda spec', oemPart: 'SAE 0W-20 (2.5L non-turbo)',
+        rows: [
+          { brand: 'Mazda spec', part: '0W-20 full synthetic (API / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: '0W-20 full synthetic (API / ILSAC)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Mazda6 have?',
+          helpText: 'Non-turbo cars take SAE 0W-20; the 2.5 Turbo (2018–2021, Grand Touring Reserve / Signature and later turbo trims) takes SAE 5W-30 — different grade AND capacity.',
+          options: [
+            { label: '2.5L non-turbo — 0W-20', useEntry: true },
+            { label: '2.5L Turbo (2018–2021) — 5W-30', oemBrand: 'Mazda spec', oemPart: 'SAE 5W-30 (2.5T)',
+              rows: [
+                { brand: 'Mazda spec', part: '5W-30 (API / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda spec', part: '5W-30 (API / ILSAC)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Turbo cars: <b>SAE 5W-30</b>, capacity <b>5.1 US qt (4.8 L) with filter</b> per Mazda USA\'s Mazda6 manuals.' }
+          ]
+        },
+        companion: 'Spec entry — non-turbo capacity with filter: <b>4.8 US qt (4.5 L)</b>, verified in the 2019 and 2020 Mazda6 manual spec tables; the grade split (0W-20 non-turbo / 5W-30 turbo) is identical across the 2018, 2020 and 2021 Mazda sources checked. <b>Trap:</b> the same manuals print Mexico/other-market rows listing 5W-30 for the non-turbo — this entry is the US/Canada spec only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2021,
+        title: 'Coolant / Antifreeze — 2014–2021 Mazda Mazda6 (FL-22)',
+        oemBrand: 'Mazda (OEM)', oemPart: '0000-77-508E-20 (FL-22 pre-mix)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20 FL-22 (green, pre-mixed)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20 FL-22 (green, pre-mixed)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Mazda6 manuals specify <b>FL-22 type</b> coolant. First replacement at 120,000 mi / 10 years, then every 60,000 mi / 5 years. Mazda\'s FL-22 pre-mix product is <b>0000-77-508E-20</b> (1-gal, green) per Mazda TSB 01-002/16 — that bulletin\'s coverage predates the later years here, so the number is verified as Mazda\'s FL-22 product, not from a year-specific catalog page. Capacities: 2.5L automatic about 7.0–7.1 L (the manual dual-lists both figures — the split is not labeled in the retrieved text, so neither is assigned to a variant here); 2.5T about 8.3 L (8.8 US qt). Fill to the reservoir marks, do not mix coolant types. <b>Not verified:</b> the concentrate number 0000-77-501E-02 seen on forums. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2021,
+        title: 'Transmission Fluid — 2014–2021 Mazda Mazda6 (ATF FZ only)',
+        oemBrand: 'Mazda (OEM)', oemPart: '0000-FZ-113E-01 (ATF FZ, blue)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-FZ-113E-01 ATF FZ (1 qt)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-FZ-113E-01 ATF FZ (1 qt)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — every US Mazda6 automatic in this scope takes Mazda Genuine <b>ATF FZ, 0000-FZ-113E-01</b> (blue), total capacity about 8.2–8.5 US qt (the manual dual-lists 7.8 L and 8.0 L; service fill is a partial drain-and-fill). <b>Verified negative worth knowing:</b> the Mazda6 NEVER used ATF A7 — not even the 2018+ cylinder-deactivation cars (Mazda\'s own bulletin lists the Mazda6 cylinder-deactivation torque converter as "For FZ ATF", and the A7 Service Alert\'s application list covers 2023+ Mazda3/CX-30 and 2024 CX-5, not the Mazda6). Cylinder deactivation was standard on the 2.5L non-turbo automatic from 2018 — it does not change this car\'s fluid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2021,
+        title: 'Brake Fluid — 2014–2021 Mazda Mazda6 (DOT 3)',
+        oemBrand: 'Mazda spec', oemPart: 'SAE J1703 / FMVSS 116 DOT-3',
+        rows: [
+          { brand: 'Mazda spec', part: 'DOT 3 brake fluid (SAE J1703 / FMVSS 116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'DOT 3 brake fluid (SAE J1703 / FMVSS 116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Mazda6 manuals (2019 and 2020, identical) specify <b>SAE J1703 or FMVSS 116 DOT-3</b> brake/clutch fluid. DOT 4 is not the factory spec for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2021,
+        title: 'Front Brake Pads — 2014–2021 Mazda Mazda6, 297 mm cars (FMSI D1711)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'OEM pad-set number held — verified shape (297 mm cars): FMSI D1711',
+        rows: [
+          { brand: 'PowerStop', part: 'Z23-1711', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'PowerStop', part: 'Z23-1711', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'For the <b>297 mm front-rotor cars (all non-turbo, and most 2018 turbos)</b>: the front pad shape is <b>FMSI D1711</b> (about 140 × 60 mm) and PowerStop\'s maker number is <b>Z23-1711</b>. <b>Held:</b> the pad for the <b>320 mm turbo cars (2019–2021 turbo, late-2018 turbo)</b> — retailer listings lump Z23-1711 across all years including turbo, but maker-kit data ties D1711 explicitly to the 297 mm application, so no pad number is printed for the 320 mm cars until a maker catalog confirms it; the genuine Mazda pad number and Akebono/Brembo pad numbers are likewise held (a GHY9-33-28Z reference in a friction-maker bulletin is a lead, not a Mazda-verified number). If your Mazda6 is a 2019+ turbo, measure the front rotor first (see the rotor entry) and confirm pads by VIN. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2021,
+        title: 'Front Brake Rotors — 2014–2021 Mazda Mazda6 (297 mm / 320 mm turbo split)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'KD45-33-251 (297 mm, non-turbo)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'KD45-33-251 (297 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'KD45-33-251 (297 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front rotors does your Mazda6 have?',
+          helpText: 'All non-turbo cars take the 297 mm rotor. Turbo cars split by year: 2019–2021 turbos take the 320 mm rotor, but MOST 2018 turbos take the 297 mm — only late-production 2018 turbos got 320 mm. Measure the disc across the face if you have a 2018 turbo.',
+          options: [
+            { label: 'Non-turbo / most 2018 turbo — 297 mm', useEntry: true },
+            { label: '2019–2021 Turbo (and late 2018 Turbo) — 320 mm', oemBrand: 'Mazda (OEM)', oemPart: 'G61N-33-251 (320 mm, turbo)',
+              rows: [
+                { brand: 'Mazda (OEM)', part: 'G61N-33-251 (320 mm)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda (OEM)', part: 'G61N-33-251 (320 mm)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Turbo cars: <b>320 mm</b> front rotor, OE <b>G61N-33-251</b> (supersedes GHP9-33251 / TK78-33251-B) per Mazda TSB 04-002/20.' }
+          ]
+        },
+        companion: 'Rotor numbers and the size split are from <b>Mazda TSB 04-002/20</b> (via NHTSA): non-turbo <b>297 mm, KD45-33-251</b> (supersedes GBFT-33251-A / GHR1-33251-A); turbo <b>320 mm, G61N-33-251</b>. Mazda USA\'s own spec material corroborates the 11.7 in → 12.6 in split on turbo trims. <b>Held:</b> a Brembo rotor cross (09.C654.11 for the 297 mm disc appears only in marketplace cross-listings, not on Brembo\'s own catalog this pass) — no Brembo row is shown rather than printing an unverified cross. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2021,
+        title: '12V Battery — 2014–2021 Mazda Mazda6 (Group 35)',
+        oemBrand: 'Mazda spec', oemPart: 'BCI Group 35 — Mazda rates the battery 12V-60Ah/20HR or 12V-65Ah/20HR',
+        rows: [
+          { brand: 'Interstate', part: 'MTP-35 (Group 35, 640 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTP-35 (Group 35, 640 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — <b>BCI Group 35</b>: Interstate Batteries\' own fitment data names the Mazda6 <b>2014–2021</b> for its Group 35 line (MTP-35 shown). Mazda\'s manual gives a rating, not a group size — 12V-60Ah/20HR or 12V-65Ah/20HR, replaced with equal-or-higher performance. No Group 47/H5 fitment was found in the maker data — the verified size is 35. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2021,
+        title: 'Wiper Blades — 2014–2021 Mazda Mazda6 (24″ driver / 18″ passenger)',
+        oemBrand: 'Mazda (OEM)', oemPart: '24 in driver / 18 in passenger',
+        rows: [
+          { brand: 'Bosch', part: 'ICON 24A / 18A (front pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'ICON 24A / 18A (front pair)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pair: <b>24 in driver, 18 in passenger</b> — the sizes are consistent across the fitment sources checked, and Bosch\'s ICON equivalents are 24A / 18A. <b>Disclosure:</b> Bosch\'s own vehicle-lookup page did not return a clean Mazda6-specific result this pass, so the Bosch fitment rests on secondary fitment data plus the Bosch set\'s existence, not a Bosch fitment page — the lengths themselves are the verified part. <b>Note:</b> the arm attachment changes on the 2018+ facelift (push-button top-lock vs the earlier hook) — same lengths, check the adapter in the box. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2021,
+        title: 'Key Fob Battery — 2014–2021 Mazda Mazda6 (CR2025 Type A / CR2032 Type B)',
+        oemBrand: 'Mazda spec', oemPart: 'CR2025 (Type A key)',
+        rows: [
+          { brand: 'Mazda spec', part: 'CR2025', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'CR2025', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which key does your Mazda6 have?',
+          helpText: 'Mazda changed the key design during this car\'s life and the two keys take DIFFERENT batteries. Earlier keys (Type A) take CR2025. The newer design (Type B, listed in the 2020–2021 manuals) takes CR2032. Open the fob and match the battery printed in yours before ordering.',
+          options: [
+            { label: 'Type A key (earlier design) — CR2025', useEntry: true },
+            { label: 'Type B key (newer design, 2020–2021 manuals) — CR2032', oemBrand: 'Mazda spec', oemPart: 'CR2032 (Type B key)',
+              rows: [
+                { brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Type B keys take <b>CR2032 or equivalent</b> per the 2020 Mazda6 manual\'s Key Battery Replacement section, which lists Type A = CR2025 and Type B = CR2032 side by side.' }
+          ]
+        },
+        companion: 'Spec entry — the 2014–2019-era Mazda6 manuals specify <b>CR2025</b> only; the 2020 manual lists both key types. Do NOT publish or buy a single battery size for the whole 2014–2021 scope — match the key in hand. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Mazda', model: 'Mazda6', engine: '2.5L Turbo', y0: 2018, y1: 2021,
+        title: 'Spark Plugs — 2018–2021 Mazda Mazda6 (2.5L Turbo only)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'PY8V-18-110',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'PY8V-18-110', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'PY8V-18-110', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. The Mazda6 owner\'s manuals\' specification tables list the SKYACTIV-G 2.5T plug as Mazda Genuine <b>PY8V-18-110</b>, and Mazda\'s scheduled maintenance replaces turbo plugs every <b>40,000 miles</b> (the non-turbo interval is 75,000 miles — the non-turbo plug is in this catalog\'s existing 2014–2018 entry family). <b>Turbo only:</b> do not interchange turbo and non-turbo plugs. No NGK cross was verified in NGK\'s own catalog this pass, so only the genuine rows are shown. No verified specific listing yet — grey rows.'
+      },
+      // Batch 317: Mazda CX-9 2016-2023 depth (10) + Kia Soul 2020-2025 depth (10) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+        title: 'Engine Oil — 2016–2023 Mazda CX-9 (2.5L Turbo, 5W-30)',
+        oemBrand: 'Mazda spec', oemPart: 'SAE 5W-30 (2.5T)',
+        rows: [
+          { brand: 'Mazda spec', part: '5W-30 (API / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: '5W-30 (API / ILSAC)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — every US CX-9 in this scope is the SKYACTIV-G 2.5T and takes <b>SAE 5W-30</b> certified for gasoline engines by the API / meeting ILSAC, capacity <b>5.1 US qt (4.8 L) with filter</b> / 4.9 US qt without, per Mazda USA\'s CX-9 owner\'s manuals (cross-checked in the 2018, 2019, 2020 and 2023 manuals — no conflict). <b>Trap:</b> do not use the 0W-20 grade of the non-turbo Mazda cars for this turbo. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+        title: 'Coolant / Antifreeze — 2016–2023 Mazda CX-9 (FL-22)',
+        oemBrand: 'Mazda (OEM)', oemPart: '0000-77-508E-20 (FL-22 pre-mix)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20 FL-22 (green, pre-mixed)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-77-508E-20 FL-22 (green, pre-mixed)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the CX-9 manuals specify <b>FL-22 type</b> coolant, capacity <b>10.5 US qt (9.9 L)</b> USA/Canada, first replacement at 120,000 mi / 10 years, then every 60,000 mi / 5 years. Mazda\'s FL-22 pre-mix product is <b>0000-77-508E-20</b> (1-gal, green) per Mazda TSB 01-002/16 — verified as Mazda\'s FL-22 product, not from a CX-9-specific catalog page. <b>Note:</b> no separate charge-air-cooler coolant circuit or second capacity is stated in any CX-9 manual spec table checked — the manuals list a single coolant system, so no separate intercooler-coolant entry is built. Do not mix coolant types. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+        title: 'Transmission Fluid — 2016–2023 Mazda CX-9 (ATF FZ)',
+        oemBrand: 'Mazda (OEM)', oemPart: '0000-FZ-113E-01 (ATF FZ, blue)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: '0000-FZ-113E-01 ATF FZ (1 qt)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: '0000-FZ-113E-01 ATF FZ (1 qt)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the CX-9\'s SKYACTIV-Drive automatic takes Mazda Genuine <b>ATF FZ, 0000-FZ-113E-01</b> (blue) — Mazda Service Alert SA-079/24 (superseding SA-068/22) lists the 2016–2023 CX-9 for ATF-FZ only and warns that non-FZ fluid is not covered for reliability/warranty. Total capacity <b>8.5 US qt (8.0 L)</b> per the manual — that is the total/approximate capacity, NOT a drain-and-fill quantity; service fill is a partial drain-and-fill, and the manual notes periodic replacement is unnecessary. The CX-9 never used ATF A7. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+        title: 'Brake Fluid — 2016–2023 Mazda CX-9 (DOT 3)',
+        oemBrand: 'Mazda spec', oemPart: 'SAE J1703 / FMVSS 116 DOT-3',
+        rows: [
+          { brand: 'Mazda spec', part: 'DOT 3 brake fluid (SAE J1703 / FMVSS 116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'DOT 3 brake fluid (SAE J1703 / FMVSS 116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the CX-9 manuals (2018, 2019 and 2023 tables, no conflict) specify <b>SAE J1703 or FMVSS 116 DOT-3</b> brake fluid. No DOT-4 specification was found in the CX-9 manuals. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+        title: 'Front Brake Pads — 2016–2023 Mazda CX-9 (pad numbers held — see note)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'OEM pad-set number + FMSI shape held — confirm by VIN (see note)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Front pad set (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Front pad set (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held entry — the front pad FMSI shape, the genuine Mazda pad-set number and the maker pad numbers (PowerStop pad-only, Akebono ACT, Brembo P-number) could NOT be verified from a primary maker/Mazda catalog this pass, so no pad number is printed rather than guessed: confirm by VIN at a Mazda parts counter or a maker catalog lookup before ordering. <b>Traps rejected:</b> Brembo P 49 050 (FMSI D1728) that surfaces in searches is for Mazda3/CX-3/CX-30, NOT the CX-9; distributor listings show an Akebono ProACT set exists for this car but its ACT number was not confirmed on Akebono\'s own site and is not shown. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+        title: 'Front Brake Rotors — 2016–2023 Mazda CX-9 (320 mm)',
+        oemBrand: 'Mazda (OEM)', oemPart: '320 mm vented — OEM rotor number held (see note)',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Front rotor, 320 mm vented (OEM number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Front rotor, 320 mm vented (OEM number held)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec-verified entry — Mazda\'s own CX-9 spec decks give the front disc as <b>320 mm (12.6 in) ventilated</b> (the rear is a 325 mm / 12.8 in solid disc — larger than the front, and not a typo). <b>Held:</b> the OEM rotor number and a Brembo cross appear only in aggregator/eBay cross data this pass (a 09.E034.11 / TK7833251A-B pairing), not in a Mazda or Brembo primary source — neither is printed as verified; confirm the rotor number by VIN. <b>Trap:</b> Brembo 09.C177.11 (also 320 mm) fits the 2007–2015 CX-9, NOT this generation — do not carry it over. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+        title: '12V Battery — 2016–2023 Mazda CX-9 (Group 35)',
+        oemBrand: 'Mazda spec', oemPart: 'BCI Group 35 — Mazda rates the battery 12V-60Ah/20HR or 12V-65Ah/20HR',
+        rows: [
+          { brand: 'Interstate', part: 'MTP-35 (Group 35, 640 CCA)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTP-35 (Group 35, 640 CCA)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — <b>BCI Group 35</b>: Interstate Batteries\' own fitment data names the CX-9 for its Group 35 line (MTP-35 / MT-35) for <b>every year 2016–2023</b>. Mazda\'s manual gives a rating, not a group size — 12V-60Ah/20HR or 12V-65Ah/20HR, replaced with equal-or-higher performance. <b>Note:</b> Mazda Canada spec decks list the battery as "75D23L" — that is the JIS designation for the same battery class, not a different BCI group. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+        title: 'Rear Wiper Blade — 2016–2023 Mazda CX-9 (Bosch H352, 14″ — front sizes held)',
+        oemBrand: 'Bosch', oemPart: 'H352 (14 in rear)',
+        rows: [
+          { brand: 'Bosch', part: 'H352 (14 in rear)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'H352 (14 in rear)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear blade only: <b>Bosch H352, 14 in (350 mm)</b> — Bosch\'s rear application guide lists the H352 for the CX-9. <b>Held:</b> the FRONT sizes — non-primary guides conflict (24 in driver / 18 in passenger in one guide; 26 in driver / 17–18 in passenger in another), and Bosch\'s own US fitment page could not be verified this pass; an 18 in passenger blade is consistent with a Bosch 18OE fitment listing, but no front size is printed as verified until Bosch\'s official fitment is checked. Measure the old blades before ordering fronts. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+        title: 'Key Fob Battery — 2016–2023 Mazda CX-9 (CR2025 early / CR2032 late — both designs)',
+        oemBrand: 'Mazda spec', oemPart: 'CR2025 (2016–2019 keys)',
+        rows: [
+          { brand: 'Mazda spec', part: 'CR2025', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'CR2025', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which key does your CX-9 have?',
+          helpText: 'Mazda changed the CX-9 key design mid-run and the batteries differ. 2016–2019 keys take CR2025. 2021–2023 keys take CR2032. 2020 is the transition year — it has BOTH key types (Type A = CR2025, Type B = CR2032), so 2020 owners must match the battery printed inside their fob.',
+          options: [
+            { label: '2016–2019 key / 2020 Type A — CR2025', useEntry: true },
+            { label: '2021–2023 key / 2020 Type B — CR2032', oemBrand: 'Mazda spec', oemPart: 'CR2032 (2021–2023 keys)',
+              rows: [
+                { brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Later keys take <b>CR2032 or equivalent</b> per the 2022 CX-9 manual\'s Key Battery Replacement section. The 2018 manual specifies CR2025 for the earlier key — a single "CR2032 for all years" listing would be wrong for 2016–2019 cars.' }
+          ]
+        },
+        companion: 'Spec entry — both batteries are from Mazda USA\'s CX-9 owner\'s manuals: the 2018 manual specifies <b>CR2025 or equivalent</b>, the 2022 manual specifies <b>CR2032 or equivalent</b>, and the 2020 manual carries both Type A and Type B replacement procedures. Presenting BOTH designs per the both-designs rule — match the key in hand. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+        title: 'AWD Transfer Case + Rear Differential Oil — 2016–2023 Mazda CX-9 AWD (SG1)',
+        oemBrand: 'Mazda (OEM)', oemPart: 'Mazda Long Life Hypoid Gear Oil SG1',
+        rows: [
+          { brand: 'Mazda (OEM)', part: 'Long Life Hypoid Gear Oil SG1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda (OEM)', part: 'Long Life Hypoid Gear Oil SG1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — AWD cars only. The CX-9 manuals specify <b>Mazda Long Life Hypoid Gear Oil SG1</b> for both components, capacities: <b>transfer case 0.48 US qt (0.45 L); rear differential 0.37 US qt (0.35 L)</b> (2018 and 2019 manual spec tables, identical). The manual footnotes say no periodic replacement is required, but replacement IS necessary if a component has been submerged in water. Do NOT substitute a generic GL-5 weight — Mazda specifies SG1 by name with no SAE grade in the owner\'s manual. Front-wheel-drive cars have neither component. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Engine Oil — 2020–2025 Kia Soul (2.0L 0W-20 / 1.6T 5W-30)',
+        oemBrand: 'Kia spec', oemPart: 'SAE 0W-20 full synthetic (2.0L Nu MPI)',
+        rows: [
+          { brand: 'Kia spec', part: '0W-20 full synthetic (API SN PLUS / SP, ILSAC GF-6)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '0W-20 full synthetic (API SN PLUS / SP, ILSAC GF-6)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Soul have?',
+          helpText: 'The 2.0L and the 1.6L Turbo (2020–2022 Turbo trims only) take DIFFERENT oil grades at the same capacity. Turbo cars say Turbo on the trim badge.',
+          options: [
+            { label: '2.0L non-turbo — 0W-20', useEntry: true },
+            { label: '1.6L Turbo (2020–2022) — 5W-30', oemBrand: 'Kia spec', oemPart: 'SAE 5W-30 full synthetic, ACEA A5/B5 (1.6L T-GDi)',
+              rows: [
+                { brand: 'Kia spec', part: '5W-30 full synthetic (ACEA A5/B5)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: '5W-30 full synthetic (ACEA A5/B5)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Turbo cars: <b>full synthetic SAE 5W-30, ACEA A5/B5</b>, capacity <b>4.23 US qt (4.0 L)</b> per the Soul owner\'s manual spec table — not the 2.0L\'s 0W-20.' }
+          ]
+        },
+        companion: 'Spec entry — 2.0L cars: <b>full synthetic SAE 0W-20</b> (API SN PLUS/SP or ILSAC GF-6), capacity <b>4.23 US qt (4.0 L)</b> drain-and-refill, identical in the 2022, 2023 and 2024 Soul manual spec tables. Normal interval 8,000 mi / 12 months, severe 5,000 mi / 6 months (2024/2025 manuals). Secondary pages listing 4.2 or 4.5 qt are rounding/errors — the manual figure is 4.23 US qt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Coolant / Antifreeze — 2020–2025 Kia Soul (phosphate-based ethylene glycol)',
+        oemBrand: 'Kia spec', oemPart: 'Phosphate-based ethylene-glycol coolant for aluminum radiator (color / Kia part no. held — see note)',
+        rows: [
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (35–60% antifreeze, deionized/soft water)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (35–60% antifreeze, deionized/soft water)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Kia\'s Soul manuals specify a <b>phosphate-based ethylene-glycol coolant for aluminum radiators</b>, mixed with deionized/soft water at 35–60% antifreeze. Capacities: 2.0L IVT/MT <b>5.8 US qt (5.5 L)</b>; 1.6T DCT <b>6.2 US qt (5.9 L)</b>. First change at 120,000 mi / 120 months, then every 24,000 mi / 24 months (2024 manual). <b>Held:</b> the coolant COLOR and a Kia part number for the Soul — UM020-CH263 is documented as a pink coolant in NHTSA-filed Kia TSBs, but only for EV6/Telluride/Niro EV, with no Soul-specific primary source tying it (or any color) to this car, so neither is printed; match the color already in your reservoir and confirm by VIN. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Transmission Fluid — 2020–2025 Kia Soul (IVT SP-CVT1 / 1.6T DCT 70W)',
+        oemBrand: 'Kia (OEM)', oemPart: 'Kia Genuine ATF SP-CVT1 (IVT, 2.0L)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'SP-CVT1 IVT fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'SP-CVT1 IVT fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Soul have?',
+          helpText: 'Almost all 2020–2025 Souls are the 2.0L with the IVT (Kia\'s CVT). Only the 2020–2022 Turbo has the 7-speed dual-clutch (DCT), which takes a gear-oil-type DCT fluid — completely different from the IVT fluid.',
+          options: [
+            { label: '2.0L IVT (CVT) — SP-CVT1', useEntry: true },
+            { label: '1.6L Turbo 7-speed DCT (2020–2022) — GL-4 SAE 70W DCT fluid', oemBrand: 'Kia spec', oemPart: 'API GL-4, SAE 70W DCT fluid',
+              rows: [
+                { brand: 'Kia spec', part: 'HK DCTF 70W / SPIRAX S6 GHME 70W / GS DCTF HD 70W (GL-4, SAE 70W)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: 'HK DCTF 70W / SPIRAX S6 GHME 70W / GS DCTF HD 70W (GL-4, SAE 70W)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'DCT cars: <b>API GL-4, SAE 70W</b> — the manual names HK DCTF 70W (SK), SPIRAX S6 GHME 70W DCTF (Shell) and GS DCTF HD 70W (GS Caltex); capacity <b>1.9–2.0 L (2.01–2.11 US qt)</b>. Never put IVT fluid in the DCT or vice versa.' }
+          ]
+        },
+        companion: 'Spec entry — IVT cars: <b>Kia Genuine SP-CVT1</b> (the 2024 manual also names MICHANG SP-CVT1), total capacity <b>7.1 US qt (6.7 L)</b> per the 2022 and 2024 manual tables; Kia\'s footnote warns to use only the specified genuine CVT fluid — even fluid marked "compatible" can cause shift deterioration or failure. <b>Conflict disclosed:</b> one secondary summary of the 2021 manual says 6.5 L — the manual tables\' 6.7 L is used here. Service fill is partial. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Brake Fluid — 2020–2025 Kia Soul (DOT 3 or DOT 4)',
+        oemBrand: 'Kia spec', oemPart: 'SAE J1703 / FMVSS 116 DOT-3 or DOT-4',
+        rows: [
+          { brand: 'Kia spec', part: 'DOT 3 / DOT 4 brake fluid (SAE J1703 / FMVSS 116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'DOT 3 / DOT 4 brake fluid (SAE J1703 / FMVSS 116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Soul manuals\' spec tables (2022 and 2024) print <b>SAE J1703, FMVSS 116 DOT-3 or DOT-4</b>; replace every 48,000 mi / 48 months per the 2024 manual. <b>Conflict inside Kia\'s own material, disclosed:</b> a Kia online-manual brake-fluid page says "DOT 4 only" — that page is from a different model code, not the Soul (SK3); the Soul-specific spec table (DOT-3 or DOT-4) governs here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Front Brake Pads — 2020–2025 Kia Soul (pad numbers held — two applications, see note)',
+        oemBrand: 'Kia (OEM)', oemPart: 'OEM pad-set number + FMSI shape held — confirm by VIN (see note)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Front pad set (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Front pad set (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held entry — maker catalog data confirms the Soul has <b>TWO distinct front-pad applications (Turbo vs naturally aspirated are separate listings)</b>, matching the two rotor sizes in the rotor entry — but the FMSI shape, OEM pad number and maker numbers could NOT be settled this pass: the cross data conflicts (one cross chain ties a Kia 58101K0A00/K0A50 pad family to Brembo P30126 / FMSI D2285, while a Brembo PRIME listing for the 2020 1.6L carries a different WVA family, 26224–26226), and none of it was confirmed on Brembo\'s, Akebono\'s or PowerStop\'s own catalog. A guessed D1856 shape was checked and NOT confirmed — it is not used. No pad number is printed rather than guessed: confirm by VIN / maker catalog before ordering, and measure the front rotor (280 mm vs 305 mm) to identify which application your car takes. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Front Brake Rotors — 2020–2025 Kia Soul (280 mm / 305 mm turbo split)',
+        oemBrand: 'Kia (OEM)', oemPart: '280 mm vented (2.0L) — OEM rotor number held (see note)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Front rotor, 280 mm vented (OEM number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Front rotor, 280 mm vented (OEM number held)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which front rotors does your Soul have?',
+          helpText: 'The 2.0L cars take a 280 mm (11 in) front rotor; the 2020–2022 Turbo takes a 305 mm (12 in) front rotor. Measure the disc across the face to be sure — the pads differ with the rotor.',
+          options: [
+            { label: '2.0L — 280 mm', useEntry: true },
+            { label: '1.6L Turbo (2020–2022) — 305 mm', oemBrand: 'Kia (OEM)', oemPart: '305 mm vented (1.6T) — OEM rotor number held (see note)',
+              rows: [
+                { brand: 'Kia (OEM)', part: 'Front rotor, 305 mm vented (OEM number held)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia (OEM)', part: 'Front rotor, 305 mm vented (OEM number held)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Turbo cars: <b>305 mm (12 in)</b> front rotors per maker application data for the turbo application — measure to confirm before ordering.' }
+          ]
+        },
+        companion: 'Size entry — front <b>280 mm (11.0 in) vented</b> on 2.0L cars (rear 262 mm solid) and <b>305 mm (12 in)</b> on the Turbo, from maker/vehicle application data; the split is real and the two applications take different pads. <b>Disclosure:</b> no Brembo catalog page was reached this pass, so the sizes rest on catalog/application data rather than a Brembo or Kia primary page, and the OEM rotor number + Brembo rotor cross are <b>held</b> — measure your disc and confirm the number by VIN before ordering. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: '12V Battery — 2020–2025 Kia Soul (BCI group held — see note)',
+        oemBrand: 'Kia spec', oemPart: 'BCI group held — check the old battery label (see note)',
+        rows: [
+          { brand: 'Kia spec', part: '12V battery (BCI group held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '12V battery (BCI group held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held entry — the BCI group for this Soul could NOT be verified from a primary source this pass: retailer claims conflict (121R vs Group 47/H5 vs Group 48/H6 are all claimed for this car by different sellers), and Interstate\'s own fitment lookup was not retrieved, so no group is printed rather than guessed. <b>Do not</b> use the "AGM60L-DIN, 60Ah, CCA 640A" label found in Kia online-manual material — that page is from a different Kia model code, not the SK3 Soul. Match the group size and terminal layout printed on your old battery\'s top label, or confirm with Interstate\'s fitment tool by year/trim before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Wiper Blades — 2020–2025 Kia Soul (24″ driver / 20″ passenger / 11″ rear)',
+        oemBrand: 'Kia (OEM)', oemPart: '24 in driver / 20 in passenger / 11 in rear',
+        rows: [
+          { brand: 'Bosch', part: '24 in driver / 20 in passenger (front pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '24 in driver / 20 in passenger (front pair)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: '11 in rear', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Bosch fitment listings naming the Soul (verified on the 2022 car): <b>24 in driver, 20 in passenger, 11 in rear</b>. <b>Trap:</b> blog charts claiming 26 in / 16 in for this generation are not supported by the Bosch listings and are not used. Specific Bosch ICON part numbers could not be tied to the Soul on Bosch\'s own site this pass, so sizes only are shown. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
+        title: 'Key Fob Battery — 2020–2025 Kia Soul (CR2032)',
+        oemBrand: 'Kia spec', oemPart: 'CR2032 (3V lithium)',
+        rows: [
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Kia\'s official owner\'s-manual smart-key battery replacement section specifies a <b>CR2032, 3V lithium</b> battery for this car\'s smart key. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Kia', model: 'Soul', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Spark Plugs — 2020–2025 Kia Soul (2.0L Nu MPI only)',
+        oemBrand: 'NGK', oemPart: 'ILZKR8C8G (NGK 90909)',
+        rows: [
+          { brand: 'NGK', part: 'ILZKR8C8G (90909) Laser Iridium', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'ILZKR8C8G (90909) Laser Iridium', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. The 2.0L Nu MPI plug is NGK Laser Iridium <b>ILZKR8C8G</b> (NGK stock no. <b>90909</b> per NGK\'s own catalog), pre-gapped <b>0.032 in (0.8 mm)</b>, replaced every <b>96,000 miles</b> per the 2024 Soul manual\'s maintenance schedule. <b>Held:</b> the Kia OEM plug number was not verified on a Kia primary source this pass and is not printed. <b>Trap:</b> NGK SILZKR7B11 (gap 0.044 in) is the 2012–2019 2.0L GDI plug — it does NOT fit this MPI engine. The 1.6L Turbo plug is a different part, already in this catalog as its own entry. No verified specific listing yet — grey rows.'
+      },
+      // Batch 318: Honda Fit 2015-2020 depth (10) + Nissan Murano 2015-2024 depth (10) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Engine Oil — 2015–2020 Honda Fit (0W-20; 2020 also 0W-16)',
+        oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (API premium-grade detergent oil)',
+        rows: [
+          { brand: 'Honda spec', part: '0W-20 (API premium-grade)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: '0W-20 (API premium-grade)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Is your Fit a 2020 model?',
+          helpText: 'Honda changed the oil spec for the final year: 2015–2019 Fits take 0W-20 only, while the 2020 manual lists 0W-16 OR 0W-20. Capacity is the same either way.',
+          options: [
+            { label: '2015–2019 — 0W-20', useEntry: true },
+            { label: '2020 — 0W-16 or 0W-20', oemBrand: 'Honda spec', oemPart: 'SAE 0W-16 or 0W-20 (2020)',
+              rows: [
+                { brand: 'Honda spec', part: '0W-16 (API premium-grade)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Honda spec', part: '0W-20 (API premium-grade)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2020 cars: the manual lists <b>SAE 0W-16 or 0W-20</b>, capacity <b>3.5 US qt (3.3 L) with filter</b> / 3.3 US qt without — same capacities as the earlier years.' }
+          ]
+        },
+        companion: 'Spec entry — <b>SAE 0W-20</b>, capacity <b>3.5 US qt (3.3 L) with filter</b> / 3.3 US qt (3.1 L) without, per the Fit owner\'s manuals\' specification tables (2015 and 2017 manuals agree). <b>Correction worth knowing:</b> the ~3.7–4.4 qt figures on generic oil-change pages are wrong for this generation (3.7 qt belongs to the previous GE Fit) — the manual figure is 3.5 qt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Coolant / Antifreeze — 2015–2020 Honda Fit (Honda Type 2, blue)',
+        oemBrand: 'Honda (OEM)', oemPart: 'OL999-9011 (Long Life Type 2, blue)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'OL999-9011 Type 2 blue (1 gal, pre-mixed)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'OL999-9011 Type 2 blue (1 gal, pre-mixed)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Fit manuals specify <b>Honda Long-Life Antifreeze/Coolant Type 2</b> (blue). Change capacity <b>0.999 US gal (3.78 L)</b> including the reserve tank, CVT and manual cars alike. The product number <b>OL999-9011</b> is Honda\'s Type 2 gallon as named in Honda service bulletins (via NHTSA) — verified as Honda\'s Type 2 product, not from a Fit-specific catalog page. Do not mix with green coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Transmission Fluid — 2015–2020 Honda Fit (CVT HCF-2 / 6MT MTF)',
+        oemBrand: 'Honda (OEM)', oemPart: '08200-HCF2 (HCF-2 CVT fluid)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '08200-HCF2 HCF-2 (1 qt)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '08200-HCF2 HCF-2 (1 qt)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Fit have?',
+          helpText: 'Most Fits are CVT automatics and take Honda HCF-2 — a Fit-specific CVT fluid that must not be mixed with other CVT fluids. The 6-speed manual cars take Honda MTF gear oil instead.',
+          options: [
+            { label: 'CVT automatic — HCF-2', useEntry: true },
+            { label: '6-speed manual — Honda MTF', oemBrand: 'Honda (OEM)', oemPart: '08798-9031 (Honda MTF)',
+              rows: [
+                { brand: 'Honda (OEM)', part: '08798-9031 MTF (1 qt)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Honda (OEM)', part: '08798-9031 MTF (1 qt)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Manual cars: <b>Honda Manual Transmission Fluid</b>, change capacity <b>1.5 US qt (1.4 L)</b>. The 2020 manual allows 0W-20 / 5W-20 motor oil only as a temporary substitute.' }
+          ]
+        },
+        companion: 'Spec entry — CVT change capacity <b>3.6 US qt (3.4 L)</b> of <b>Honda HCF-2</b> per the Fit manuals; do not mix HCF-2 with any other CVT fluid. The bottle numbers (08200-HCF2, 08798-9031) are consistent across Honda dealer listings but were not retrieved from a Honda primary catalog page this pass. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Brake Fluid — 2015–2020 Honda Fit (DOT 3)',
+        oemBrand: 'Honda spec', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+        rows: [
+          { brand: 'Honda spec', part: 'DOT 3 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'DOT 3 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Fit manuals specify <b>Honda Heavy Duty Brake Fluid DOT 3</b>; DOT 3 or DOT 4 from a sealed container is a temporary replacement only, and <b>DOT 5 is NOT compatible</b>. On manual-transmission cars the clutch shares the brake reservoir. The 2020 manual calls for replacement every 3 years regardless of the Maintenance Minder. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Front Brake Pads — 2015–2020 Honda Fit (FMSI D1394)',
+        oemBrand: 'Honda (OEM)', oemPart: 'OEM pad-set number held — verified shape: FMSI D1394',
+        rows: [
+          { brand: 'Brembo', part: 'P 28 050 (D1394)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P 28 050 (D1394)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'ACT1394 ProACT (D1394)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The US Fit front pad shape is <b>FMSI D1394</b> (about 136 × 56 mm) — Brembo\'s catalog data for its <b>P 28 050</b> carries the D1394 trade number and crosses Akebono <b>ACT1394</b>; Bosch\'s 0 986 494 562 covers the same shape. <b>Held:</b> the single current US Honda pad-set number — the maker crosses list a 45022- family (45022-T5R-A01/A50, 45022-TK6-A00 and others, mixing US Fit and other-market Jazz numbers) and no Honda primary catalog page confirmed one number this pass, so no OEM number is printed — confirm by VIN at a Honda parts counter. PowerStop Z23-1394 / 17-1394 follow the FMSI naming but were not verified on PowerStop\'s own site and are not shown. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Front Brake Rotors — 2015–2020 Honda Fit (262 mm)',
+        oemBrand: 'Honda (OEM)', oemPart: '262 mm x 21 mm vented — OEM rotor number held (see note)',
+        rows: [
+          { brand: 'Brembo', part: '09.5509.11 (262 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.5509.11 (262 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec-verified entry — the front rotor is <b>262 × 21 mm</b> vented (minimum thickness <b>19 mm</b>), 4-lug; Brembo\'s cross for the size is <b>09.5509.11</b>. <b>Held:</b> the Brembo cross list ties this disc to Honda 45251-T9A-T00, a global Jazz/City number — the US Fit rotor number was not confirmed on a Honda primary catalog page this pass, so it is not printed as US-verified; confirm by VIN. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: '12V Battery — 2015–2020 Honda Fit (Group 151R)',
+        oemBrand: 'Honda spec', oemPart: 'BCI Group 151R (reverse terminal)',
+        rows: [
+          { brand: 'Interstate', part: 'MTP-151R (Group 151R)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTP-151R (Group 151R)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — the Fit takes the unusually small <b>BCI Group 151R</b> (reverse terminal, roughly 340 CCA as fitted); Interstate\'s data lists its <b>MTP-151R</b> (370 CCA) for this size. <b>Trap:</b> a Group 51R is a common owner upgrade, but it is NOT the factory size and can need tray/hold-down attention — order 151R unless you are deliberately doing that swap. The exact Interstate SKU rests on Interstate tariff/listing data this pass, not its online fitment tool. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Wiper Blades — 2015–2020 Honda Fit (28″ driver / 14″ passenger / 14″ rear)',
+        oemBrand: 'Honda (OEM)', oemPart: '28 in driver / 14 in passenger / 14 in rear',
+        rows: [
+          { brand: 'Bosch', part: '28 in driver blade', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '28 in driver blade', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: '14 in passenger blade', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from maker/retailer catalog consensus for this generation: <b>28 in driver, 14 in passenger, 14 in rear</b> (a Bosch 28 in front-left blade is listed for the 2020 Fit in catalog data). <b>Conflict disclosed:</b> some guides list a 26 in driver and a 12 in rear — those figures conflict with the majority catalog data and are not used here; a Bosch primary fitment page for this car was not retrieved this pass, so measure the old blades if yours differ. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Key Fob Battery — 2015–2020 Honda Fit (CR2032)',
+        oemBrand: 'Honda spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Honda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Fit owner\'s manuals\' Replacing the Button Battery section specifies <b>CR2032</b> for the Smart Entry remote — the same spec in the 2015, 2016, 2017 and 2018 manuals. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-shoes', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+        title: 'Rear Brake Shoes & Drums — 2015–2020 Honda Fit (200 mm drum)',
+        oemBrand: 'Honda (OEM)', oemPart: '200 mm rear drum — OEM drum number held (see note)',
+        rows: [
+          { brand: 'NiBK', part: 'FN28002 rear shoes', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NiBK', part: 'FN28002 rear shoes', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'NiBK', part: 'DN1389 rear drum (200 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'US Fits of this generation are front-disc / <b>rear-drum</b> cars — there are no rear pads or rotors to order. Rear drum inner diameter is <b>200 mm (7.9 in)</b> per US spec data and maker catalog NiBK, whose Fit GK listing gives rear shoe <b>FN28002</b> and drum <b>DN1389</b>. <b>Held:</b> NiBK crosses the drum to Honda 42610-T5R-A01 / 42610-T9A-T01, but no Honda primary page confirmed the US drum number this pass — confirm by VIN. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Engine Oil — 2015–2024 Nissan Murano (3.5L V6, 0W-20)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine Nissan Motor Oil SAE 0W-20 SN',
+        rows: [
+          { brand: 'Nissan spec', part: '0W-20 (API SN or equivalent)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '0W-20 (API SN or equivalent)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>SAE 0W-20</b>, capacity <b>5-1/8 US qt (4.8 L) with filter</b> / 4-3/4 US qt without, per the Murano owner\'s manuals\' capacities tables (2016 and 2019 manuals agree). The 2016 manual also allows SAE 5W-30 conventional as an alternative; whether that line survives in the latest manuals was not confirmed in the text retrieved, so 0W-20 is the printed spec. <b>Ignore</b> the 6.4 qt figure on aggregator pages — it contradicts the manual. The 2025+ Murano is a different (2.0L turbo) car — not covered here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Coolant / Antifreeze — 2015–2024 Nissan Murano (Long Life Blue)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Long Life Antifreeze/Coolant (blue, pre-diluted) — product number held',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Long Life Blue coolant (pre-diluted)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Long Life Blue coolant (pre-diluted)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Murano manuals specify <b>pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue)</b> or equivalent; system capacity <b>8.7 L (2-1/4 US gal) with reservoir</b>, factory-fill life 105,000 mi / 7 years per the 2023 manual. <b>Held:</b> the gallon product number — neither 999MP-LB020P nor 999MP-L25500P could be verified on a Nissan primary/dealer page this pass, so no number is printed. Do not mix with green coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Transmission Fluid — 2015–2024 Nissan Murano (CVT NS-3)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan CVT Fluid NS-3',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'CVT Fluid NS-3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'CVT Fluid NS-3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Genuine Nissan CVT Fluid NS-3 only</b> (or equivalent); the manuals warn not to mix fluids and that damage from non-equivalent fluid is not warranty-covered. <b>Nissan publishes no CVT capacity in the owner\'s manual</b> (the table shows dashes) — drain-and-refill volume depends on fluid temperature and drain time and is dealer-service work; any exact quart figure on a generic page is not a Nissan spec. Severe use: inspect fluid deterioration every 60,000 mi. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Brake Fluid — 2015–2024 Nissan Murano (DOT 3)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine Nissan Super Heavy Duty Brake Fluid / DOT 3',
+        rows: [
+          { brand: 'Nissan spec', part: 'DOT 3 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'DOT 3 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Murano manuals\' capacities tables (2016–2019 manuals agree) specify <b>Genuine Nissan Super Heavy Duty Brake Fluid or equivalent DOT 3</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Front Brake Pads — 2015–2024 Nissan Murano (FMSI D1649)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'D1060-3JA0A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'D1060-3JA0A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'D1060-3JA0A', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Brembo', part: 'P 56 107 (D1649)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'ACT1649 ProACT (D1649)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The front pad shape is <b>FMSI D1649</b> — corroborated by PowerStop\'s 17-1649, ADVICS AD1649 and Akebono <b>ACT1649</b> in cross data; Brembo\'s cross is <b>P 56 107</b> and the Nissan pad set is <b>D1060-3JA0A</b> (later suffixes -3JA0B in the same family). <b>Correction:</b> D1736, sometimes listed for this car, is not the Z52 Murano shape in the cross data retrieved. The maker crosses rest on Brembo cross-reference data and retailer catalogs this pass — the makers\' own e-catalog pages were not retrieved, so treat the crosses as cross-verified, not maker-page-verified. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Front Brake Rotors — 2015–2024 Nissan Murano (320 mm)',
+        oemBrand: 'Nissan (OEM)', oemPart: '40206-3JA0A',
+        rows: [
+          { brand: 'Brembo', part: '09.E235.11 (320 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.E235.11 (320 mm)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '40206-3JA0A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The front rotor is <b>320 × 28 mm</b> vented (minimum thickness <b>26 mm</b>), OE <b>40206-3JA0A</b> (family -3JA0B/-3JA0C) — Brembo\'s <b>09.E235.11</b> crosses that OE number and is listed for the 2016–2024 Murano (shared with Pathfinder / Infiniti QX60). <b>Trap:</b> Brembo 09.B266.1X also measures 320 × 28 but is the 2003–2014 Murano disc with a different minimum thickness (26.5 mm) — do not substitute it. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Nissan', model: 'Murano', y0: 2018, y1: 2024,
+        title: '12V Battery — 2018–2024 Nissan Murano (Group 47 / H5)',
+        oemBrand: 'Nissan spec', oemPart: 'BCI Group 47 (H5)',
+        rows: [
+          { brand: 'Interstate', part: 'MT-47/H5 (Group 47)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MT-47/H5 (Group 47)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — <b>BCI Group 47 (H5)</b>: Interstate Batteries\' own fitment data names the Murano for its MT-47/H5 and M-47/H5 for <b>2018, 2019, 2020, 2022, 2023 and 2024</b>, and Interstate flags 2018+ Muranos as likely needing AGM. <b>Held:</b> 2015–2017 and 2021 fitment could not be confirmed from Interstate this pass, and third-party Group 35 lists skew to older Muranos — the early-year group and any split year are not printed as settled; check the old battery\'s top label on a 2015–2017 or 2021 car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Wiper Blades — 2015–2024 Nissan Murano (26″ driver / 18″ passenger / 12″ rear)',
+        oemBrand: 'Nissan (OEM)', oemPart: '26 in driver / 18 in passenger / 12 in rear',
+        rows: [
+          { brand: 'Bosch', part: 'ICON 26A / 18A (front pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'ICON 26A / 18A (front pair)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: '12 in rear blade', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Bosch application data for the Murano: <b>26 in driver, 18 in passenger, 12 in rear</b>. <b>Conflict disclosed:</b> some secondary size guides claim a 17 in passenger blade — the Bosch-data listings support 18 in. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Key Fob Battery — 2015–2024 Nissan Murano (CR2032)',
+        oemBrand: 'Nissan spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Murano owner\'s manuals\' Intelligent Key battery-replacement section specifies <b>CR2032 or equivalent</b>, + side facing the bottom of the lower case — the same wording in the 2015, 2018, 2021 and 2022 manuals. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+        title: 'Rear Differential Fluid — 2015–2024 Nissan Murano AWD (GL-5 80W-90)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Differential Oil Hypoid Super GL-5 80W-90',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Differential Oil Hypoid Super GL-5 80W-90', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Differential Oil Hypoid Super GL-5 80W-90', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, AWD cars — the Murano manuals specify <b>Genuine Nissan Differential Oil Hypoid Super GL-5 80W-90</b> or equivalent <b>conventional (non-synthetic)</b> oil for the rear differential; Nissan publishes no capacity (fill to the plug). Severe use (towing / rough roads): change every 20,000 mi / 24 months. <b>Held:</b> the transfer-case oil spec for this generation — the manual tables retrieved truncate at the transfer row, so no transfer spec is printed here; do not assume the previous generation\'s spec carries over. Bonus from the same tables: power steering takes Genuine Nissan E-PSF. No verified specific listing yet — grey rows.'
+      },
+      // Batch 319: Nissan Maxima 2016-2023 depth (10) + Toyota Avalon depth (12) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Engine Oil — 2016–2023 Nissan Maxima (3.5L V6, 0W-20)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine Nissan Motor Oil SAE 0W-20',
+        rows: [
+          { brand: 'Nissan spec', part: '0W-20 (API certified)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '0W-20 (API certified)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>SAE 0W-20</b> (API SN in the 2016–2020 manuals, SP in the 2023 manual), capacity <b>5-1/8 US qt (4.8 L) with filter</b> / 4-3/4 US qt (4.5 L) without, per the Maxima owner\'s manuals\' capacities tables — every year checked agrees. The 2016 manual also lists SAE 5W-30 conventional as an alternative. <b>Ignore</b> the 5.4 qt and 6.4 qt figures on aggregator pages — both contradict the manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Coolant / Antifreeze — 2016–2023 Nissan Maxima (Long Life Blue)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Long Life Antifreeze/Coolant (blue, pre-diluted) — product number held',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Long Life Blue coolant (pre-diluted)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Long Life Blue coolant (pre-diluted)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Maxima manuals specify <b>pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue)</b> or equivalent; capacity <b>9.2 L (2-3/8 US gal) with reservoir</b>, factory-fill life 105,000 mi / 7 years. <b>Held:</b> the gallon product number (999MP-LB20P) could not be verified on a Nissan primary page this pass, so no number is printed. Do not mix with green coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Transmission Fluid — 2016–2023 Nissan Maxima (CVT NS-3)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan CVT Fluid NS-3',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'CVT Fluid NS-3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'CVT Fluid NS-3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Genuine Nissan CVT Fluid NS-3 only</b>; the manuals prohibit mixing and prohibit ATF/MTF in this CVT outright. <b>Held — capacity:</b> Nissan\'s manual lists no CVT capacity in any year checked, and the secondary figures in circulation (4.8 qt vs 9.2 qt) contradict each other, so no capacity is printed. Severe service (2023 manual): replace every 60,000 mi under rough/muddy/car-top-carrier use, or per CONSULT deterioration data. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Brake Fluid — 2016–2023 Nissan Maxima (DOT 3)',
+        oemBrand: 'Nissan spec', oemPart: 'Genuine Nissan Super Heavy Duty Brake Fluid / DOT 3',
+        rows: [
+          { brand: 'Nissan spec', part: 'DOT 3 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'DOT 3 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Maxima manuals specify <b>Genuine Nissan Super Heavy Duty Brake Fluid or equivalent DOT 3</b>. Reservoir capacity differs slightly by year in the manual tables (0.43 L in the 2016 manual, 0.49 L in 2018/2019) — a real year-to-year difference, not an error. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Front Brake Pads — 2016–2023 Nissan Maxima (FMSI D1374)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'OEM pad-set number held — verified shape: FMSI D1374',
+        rows: [
+          { brand: 'PowerStop', part: 'Z17-1374 (D1374)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'PowerStop', part: 'Z17-1374 (D1374)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Brembo', part: 'P 56 058 (cross — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The front pad shape consensus across independent kit catalogs for 2016–2023 is <b>FMSI D1374</b> (PowerStop Z17-1374 family; front+rear coated kit CRK8059 covers this car), and no trim split (SR vs others) was found in any catalog searched. <b>Held:</b> the Nissan pad-set number — D1060-9N00A recurs in cross-references (with Brembo P 56 058) but was not verified on a Nissan Parts listing for this car, and cross sources also pair a D1338 shape against the same OE family, a conflict the makers\' own catalogs have not yet settled here — confirm the pad number and shape by VIN before ordering genuine pads. Rear pads, for reference from the same kit data: FMSI D905. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Front Brake Rotors — 2016–2023 Nissan Maxima (320 mm)',
+        oemBrand: 'Nissan (OEM)', oemPart: '320 mm x 28 mm vented — OEM rotor number cross-only (see note)',
+        rows: [
+          { brand: 'Brembo', part: '09.B266.11 (320 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.B266.11 (320 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The front rotor is <b>320 × 28 mm</b> vented, 5×114.3, 68 mm bore — NiBK maker data and Brembo\'s <b>09.B266.11</b> (listed for this car) agree on the size. <b>Conflict disclosed:</b> discard/minimum thickness is <b>26 mm per NiBK vs 26.5 mm per Brembo</b> — measure and use the figure stamped on your rotor. The Nissan rotor numbers in the cross lists (40206-9N00A family) come from cross-reference data only, not a Nissan primary listing, so no single OEM number is printed as verified. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: '12V Battery — 2016–2023 Nissan Maxima (Group 35, then Group 47/H5 from 2019)',
+        oemBrand: 'Nissan spec', oemPart: 'BCI Group 35 (2016–2018)',
+        rows: [
+          { brand: 'Interstate', part: 'Group 35 battery (2016–2018)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'Group 35 battery (2016–2018)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'What year is your Maxima?',
+          helpText: 'Nissan changed this car\'s battery group mid-generation: 2016–2018 cars take Group 35, 2019–2023 cars take the larger Group 47 / H5 case. Roundup pages claiming every 2016–2023 Maxima takes Group 35 are wrong for the later cars.',
+          options: [
+            { label: '2016–2018 — Group 35', useEntry: true },
+            { label: '2019–2023 — Group 47 / H5', oemBrand: 'Nissan spec', oemPart: 'BCI Group 47 (H5) (2019–2023)',
+              rows: [
+                { brand: 'Interstate', part: 'Group 47 / H5 battery (2019–2023)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Interstate', part: 'Group 47 / H5 battery (2019–2023)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2019–2023 cars take <b>BCI Group 47 / H5</b> (OE rating 550 CCA in catalog data).' }
+          ]
+        },
+        companion: 'Fitment entry — the year split (<b>Group 35 for 2016–2018, Group 47/H5 for 2019–2023</b>, OE 550 CCA both) is verified in AutoZone and PartsGeek fitment/catalog data. <b>Held:</b> a specific Interstate SKU per year — Interstate\'s own fitment line for this generation was not retrieved this pass, so the rows name the group, not an Interstate part number. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Front Wiper Blades — 2016–2023 Nissan Maxima (28″ driver / 16″ passenger)',
+        oemBrand: 'Nissan (OEM)', oemPart: '28 in driver / 16 in passenger (no rear wiper)',
+        rows: [
+          { brand: 'Bosch', part: 'ICON 28A / 16A (front pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'ICON 28A / 16A (front pair)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Bosch\'s own vehicle page for the 3.5L Maxima: <b>28 in driver (ICON 28A), 16 in passenger (ICON 16A)</b> — the sedan has no rear wiper. <b>Trap:</b> the often-guessed 17 in passenger size is wrong per Bosch — it is 16 in. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Key Fob Battery — 2016–2023 Nissan Maxima (CR2032)',
+        oemBrand: 'Nissan spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Maxima owner\'s manuals specify <b>CR2032 or equivalent</b> for the Intelligent Key, + side facing the bottom of the lower case (2023 manual wording, same in earlier manuals). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'power-steering-fluid', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+        title: 'Power Steering Fluid — 2016–2023 Nissan Maxima (Nissan E-PSF)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan E-PSF — product number held',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'E-PSF power steering fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'E-PSF power steering fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — this car\'s steering is <b>electro-hydraulic, not fully electric</b>: there is a power steering reservoir in the engine bay, and the manuals specify <b>Genuine Nissan E-PSF or equivalent</b>, warning that any other fluid will prevent the system from operating properly. Nissan lists no capacity (top up to the marks). <b>Held:</b> the E-PSF product number (999MP-EPSF00P) appeared only on a secondary site and is not printed as verified. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: 'Engine Oil — 2013–2018 Toyota Avalon (3.5L V6, 0W-20)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 0W-20 (ILSAC GF-5)',
+        rows: [
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>SAE 0W-20</b> ILSAC GF-5, capacity <b>6.4 US qt (6.1 L) with filter</b> / 6.0 US qt without, per the Avalon owner\'s manuals\' specification tables (2GR-FE V6). Gas V6 cars — the hybrid takes a different plug/oil spec set and is not covered by this entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: 'Coolant / Antifreeze — 2013–2018 Toyota Avalon (Super Long Life, pink)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2 (Super Long Life Coolant, pink, pre-mixed)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 SLLC pink (1 gal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2 SLLC pink (1 gal)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the manuals specify <b>Toyota Super Long Life Coolant</b> (pink, pre-mixed 50/50 US) or an equivalent non-silicate / non-amine / non-nitrite / non-borate long-life hybrid OAT coolant. V6 system capacity about <b>9.7 US qt (9.2 L)</b>. The product number <b>00272-SLLC2</b> (superseding 00272-SLLAC) is consistent across multiple sources but was confirmed via secondary sources this pass, not opened on Toyota\'s own parts portal. Do not mix with green or blue coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: 'Transmission Fluid — 2013–2018 Toyota Avalon (ATF WS)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Is your Avalon a hybrid?',
+          helpText: 'Both gearboxes take Toyota ATF WS, but the capacities differ: the V6 6-speed automatic holds about 6.9 qt, the hybrid transaxle about 3.9 qt (reference capacities — a service fill is partial).',
+          options: [
+            { label: 'Gas V6 6-speed automatic — ATF WS', useEntry: true },
+            { label: 'Hybrid transaxle — ATF WS', oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS (hybrid transaxle)',
+              rows: [
+                { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Hybrid cars: the transaxle also takes <b>ATF WS</b>, reference capacity <b>3.9 US qt (3.7 L)</b> per the hybrid manual.' }
+          ]
+        },
+        companion: 'Spec entry — <b>Toyota Genuine ATF WS</b> for both the V6 6-speed automatic (reference capacity <b>6.9 US qt / 6.5 L</b>) and the hybrid transaxle (3.9 US qt), per the 2016 manuals. WS only — do not substitute a generic multi-vehicle ATF on the strength of a label claim. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: 'Brake Fluid — 2013–2018 Toyota Avalon (DOT 3)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE J1703 / FMVSS No. 116 DOT 3',
+        rows: [
+          { brand: 'Toyota spec', part: 'DOT 3 brake fluid (SAE J1703)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'DOT 3 brake fluid (SAE J1703)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2013–2018 manuals specify <b>SAE J1703 or FMVSS No. 116 DOT 3 only</b>. Note the change on the next generation: the 2019–2022 manual allows DOT 4 as well — do not copy that allowance back to this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: 'Front Brake Pads — 2013–2018 Toyota Avalon (FMSI D1293)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-07010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-07010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-07010', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'PowerStop', part: '17-1293 (D1293)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Toyota\'s own pad-application chart gives the front pad set as <b>04465-07010</b> for the 2013–2018 Avalon, shape <b>FMSI D1293</b> (PowerStop 17-1293, Wagner QC1293 in maker naming). <b>Correction:</b> D1210/D1211 are NOT this car\'s front shape, and D1212 is the REAR shape here — listings that sell D1211 fronts for this Avalon are wrong. Brembo P83 117 and Akebono ACT1222-family crosses appear in interchange data but were not confirmed on the makers\' own catalog pages this pass and are not shown. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: 'Front Brake Rotors — 2013–2018 Toyota Avalon (296 mm)',
+        oemBrand: 'Toyota (OEM)', oemPart: '296 mm x 28 mm vented — single OEM number held (see note)',
+        rows: [
+          { brand: 'Brembo', part: '09.A417.11 (296 mm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: '09.A417.11 (296 mm)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The front rotor is <b>296 × 28 mm</b> vented (discard/minimum <b>25 mm</b>), 5×114.3 — maker dimension data and dealer spec figures (11.7 in × 1.10 in) agree; Brembo\'s cross is <b>09.A417.11</b>. <b>Held:</b> the Toyota rotor number — cross lists show a 43512- family (43512-06090 / -06120 / -06140), so pin the exact number by VIN rather than ordering from the family. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Toyota', model: 'Avalon', y0: 2019, y1: 2022,
+        title: 'Engine Oil — 2019–2022 Toyota Avalon (V6 0W-20 / Hybrid 0W-16)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 0W-20 (ILSAC GF-5, V6)',
+        rows: [
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Is your Avalon a hybrid?',
+          helpText: 'The two engines take different oil grades AND different amounts. The V6 takes 0W-20 and 5.7 qt; the hybrid takes 0W-16 and 4.8 qt. Dealer pages that list 0W-20 for the hybrid contradict the hybrid manual — the manual wins.',
+          options: [
+            { label: 'V6 (2GR-FKS) — 0W-20, 5.7 qt', useEntry: true },
+            { label: 'Hybrid (2.5L) — 0W-16, 4.8 qt', oemBrand: 'Toyota spec', oemPart: 'SAE 0W-16 (API SN/RC, hybrid)',
+              rows: [
+                { brand: 'Toyota spec', part: '0W-16 (API SN/RC)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota spec', part: '0W-16 (API SN/RC)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Hybrid cars: <b>SAE 0W-16</b>, capacity <b>4.8 US qt (4.5 L) with filter</b> / 4.4 US qt without, per the Avalon Hybrid manual. 0W-20 is a one-fill stopgap only, and must be replaced with 0W-16 at the next change.' }
+          ]
+        },
+        companion: 'Spec entry — V6 (2GR-FKS): <b>SAE 0W-20</b>, capacity <b>5.7 US qt (5.4 L) with filter</b> — note it takes about 0.7 qt LESS than the 2013–2018 V6; do not carry the old 6.4 qt figure forward. Hybrid spec is in the question above. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Avalon', y0: 2019, y1: 2022,
+        title: 'Brake Fluid — 2019–2022 Toyota Avalon (DOT 3 or DOT 4)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE J1703 DOT 3 or SAE J1704 DOT 4',
+        rows: [
+          { brand: 'Toyota spec', part: 'DOT 3 / DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'DOT 3 / DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2019–2022 manual lists <b>DOT 3 (SAE J1703) OR DOT 4 (SAE J1704)</b> — a real change from the 2013–2018 car, whose manual is DOT 3 only. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Avalon', y0: 2019, y1: 2022,
+        title: 'Front Brake Pads — 2019–2022 Toyota Avalon (FMSI D2076)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-06150',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-06150', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-06150', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'ACT2076 ProACT (D2076)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Brembo', part: 'P 83 172 (D2076)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2019–2022 front pad shape is <b>FMSI D2076</b>, Toyota pad set <b>04465-06150</b> (variants 04465-06160 / 04465-0E060 cross-listed) — Akebono\'s ProACT cross is <b>ACT2076</b> and Brembo\'s is <b>P 83 172</b>, consistent across maker interchange data; Toyota\'s own pad chart for this generation was not retrieved this pass, so confirm by VIN. Do not use the 2013–2018 D1293 pads — different shape, different car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Avalon', y0: 2019, y1: 2022,
+        title: 'Front Wiper Blades — 2019–2022 Toyota Avalon (26″ driver / 20″ passenger)',
+        oemBrand: 'Toyota (OEM)', oemPart: '26 in driver / 20 in passenger',
+        rows: [
+          { brand: 'Bosch', part: '26 in driver blade', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: '26 in driver blade', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: '20 in passenger blade', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pair: <b>26 in driver, 20 in passenger</b> — Bosch catalog listings for the 2020 Avalon agree on both positions. Note the passenger blade GREW vs the 2013–2018 car (18 in) — do not carry the old size forward. Sizes rest on Bosch-data retailer listings this pass; Bosch\'s own vehicle page was not retrieved. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+        title: '12V Battery — 2013–2018 Toyota Avalon V6 (Group 24F)',
+        oemBrand: 'Toyota spec', oemPart: 'BCI Group 24F',
+        rows: [
+          { brand: 'Interstate', part: 'MTX-24F (Group 24F, AGM)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTP-24F (Group 24F)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — gas V6 cars take <b>BCI Group 24F</b> (engine bay, driver\'s side); Interstate\'s line for this group includes the MTX-24F (710 CCA AGM) and MTP-24F. <b>Held:</b> the 2013–2018 HYBRID\'s 12V battery location/type was not verified this pass — do not assume the hybrid uses this underhood 24F. The 2019–2022 cars moved to LN-case batteries (the hybrid manual specifies LN2) and no gas battery entry is built for that scope yet. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2022,
+        title: 'Key Fob Battery — 2013–2022 Toyota Avalon (CR2032)',
+        oemBrand: 'Toyota spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Toyota spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Both generations\' manuals specify a <b>CR2032 lithium battery, + side up</b> — stated verbatim in the 2016 manual, the 2019 manual and the 2020 Hybrid manual (\'Use a CR2032 lithium battery… replace only with the same or equivalent type\'). One entry covers 2013–2022 because the spec never changed. No verified specific listing yet — grey rows.'
+      },
+      // Batch 320: Acura TLX depth (10) + Lexus ES 2019-2025 depth (10) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+        title: 'Engine Oil — 2015–2020 Acura TLX (0W-20, both engines)',
+        oemBrand: 'Acura spec', oemPart: 'SAE 0W-20 (API Premium-grade detergent oil)',
+        rows: [
+          { brand: 'Acura spec', part: '0W-20 (API Premium-grade)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: '0W-20 (API Premium-grade)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your TLX have?',
+          helpText: 'Both engines take the same 0W-20 oil — only the capacity differs, and only by 0.1 qt. The 4-cylinder is the 2.4L; the 6-cylinder is the 3.5L V6.',
+          options: [
+            { label: '2.4L 4-cylinder — 4.4 US qt with filter', useEntry: true },
+            { label: '3.5L V6 — 4.5 US qt with filter', oemBrand: 'Acura spec', oemPart: 'SAE 0W-20 (API Premium-grade detergent oil)',
+              rows: [
+                { brand: 'Acura spec', part: '0W-20 (API Premium-grade)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Acura spec', part: '0W-20 (API Premium-grade)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'V6 cars: <b>SAE 0W-20</b>, capacity <b>4.5 US qt (4.3 L) with filter</b> / 4.2 US qt without, per the TLX owner\'s manual Specifications.' }
+          ]
+        },
+        companion: 'Spec entry — the TLX owner\'s manual (2018 manual, Specifications) recommends <b>Genuine Acura Motor Oil 0W-20</b> or API Premium-grade 0W-20 detergent oil. Capacities with filter: <b>2.4L — 4.4 US qt (4.2 L); 3.5L V6 — 4.5 US qt (4.3 L)</b>. <b>Held:</b> the 2021–2025 TLX (2.0T / Type S 3.0T) oil grade and capacity could not be verified from the manual this pass — aggregator figures conflict (4.6 vs 5.1 qt for the 2.0T), so no 2021+ oil figure is printed anywhere in this catalog yet. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+        title: 'Coolant / Antifreeze — 2015–2020 Acura TLX (Acura Type 2, blue)',
+        oemBrand: 'Acura (OEM)', oemPart: 'Acura Long Life Antifreeze/Coolant Type 2 (50/50)',
+        rows: [
+          { brand: 'Acura (OEM)', part: 'Long Life Coolant Type 2 (blue, 50/50 pre-mix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: 'Long Life Coolant Type 2 (blue, 50/50 pre-mix)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the TLX manual specifies <b>Acura Long Life Antifreeze/Coolant Type 2</b>, 50/50 with distilled water. Total capacities (change, including the 0.21 US gal / 0.8 L remaining in the reserve tank): <b>2.4L — 1.66 US gal (6.3 L); 3.5L V6 — 2.22 US gal (8.4 L)</b>. The 2021–2025 manual confirms the same Type 2 coolant, but its capacity is <b>held</b> (spec page not retrieved this pass). Do not substitute generic green coolant for the blue Type 2 fill. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+        title: 'Transmission Fluid — 2015–2020 Acura TLX (ATF-TYPE 2 DCT / ATF-TYPE 3 9AT)',
+        oemBrand: 'Acura (OEM)', oemPart: 'Acura ATF-TYPE 2 (2.4L 8-speed DCT)',
+        rows: [
+          { brand: 'Acura (OEM)', part: 'ATF-TYPE 2 (8DCT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura (OEM)', part: 'ATF-TYPE 2 (8DCT)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which TLX do you have?',
+          helpText: 'The two gearboxes take DIFFERENT Acura fluids that do not interchange. The 2.4L 4-cylinder has an 8-speed dual-clutch (8DCT); the 3.5L V6 has a 9-speed automatic (9AT). Neither car takes ATF DW-1, whatever a generic Honda fluid chart says.',
+          options: [
+            { label: '2.4L 4-cylinder, 8-speed DCT — ATF-TYPE 2', useEntry: true },
+            { label: '3.5L V6, 9-speed automatic — ATF-TYPE 3', oemBrand: 'Acura (OEM)', oemPart: 'Acura ATF-TYPE 3 (3.5L 9AT)',
+              rows: [
+                { brand: 'Acura (OEM)', part: 'ATF-TYPE 3 (9AT)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Acura (OEM)', part: 'ATF-TYPE 3 (9AT)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'V6 9AT cars take <b>Acura ATF-TYPE 3</b> per the owner\'s manual Specifications, change capacity <b>3.5 US qt (3.3 L)</b>. <b>Conflict disclosed:</b> secondary parts sources call this fluid "ATF Type 3.1" (P/N 08200-9017A) — the manual itself prints TYPE 3, so confirm the bottle designation at an Acura parts counter before a fluid service.' }
+          ]
+        },
+        companion: 'Spec entry — 2.4L 8DCT change capacity <b>4.1 US qt (3.9 L)</b> of <b>ATF-TYPE 2</b> (the 2015 Owner\'s Guide prints the same fluid as "ATF TYPE 2.0" — same family, different printing). <b>Biggest trap on this car:</b> ATF DW-1 is NOT specified for either TLX gearbox in the manual. The 2021–2025 10-speed automatic\'s fluid is <b>held</b> — it sits on the same unretrieved 2022 manual spec page as the oil capacity. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+        title: 'Brake Fluid — 2015–2020 Acura TLX (DOT 3)',
+        oemBrand: 'Acura spec', oemPart: 'Acura Heavy Duty Brake Fluid DOT 3',
+        rows: [
+          { brand: 'Acura spec', part: 'DOT 3 brake fluid (Acura Heavy Duty)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'DOT 3 brake fluid (Acura Heavy Duty)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the TLX manual\'s Specifications list the specified brake fluid as <b>Acura Heavy Duty Brake Fluid DOT 3</b>. It is DOT 3, not DOT 4 — listings presenting DOT 4 as this car\'s factory spec are not verified here. The 2021–2025 brake-fluid spec is <b>held</b> with the rest of that manual\'s fluid table. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+        title: 'Front Brake Pads — 2015–2020 Acura TLX (Brembo P28087N)',
+        oemBrand: 'Acura (OEM)', oemPart: 'OEM pad-set number + FMSI shape held — verified maker cross: Brembo P28087N',
+        rows: [
+          { brand: 'Brembo', part: 'P28087N (Premium NAO Ceramic)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P28087N (Premium NAO Ceramic)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-cross entry — <b>Brembo P28087N</b> (Premium NAO Ceramic) is listed for the <b>2015–2020 TLX</b> front (fitment verified on a Brembo-product listing with full year-by-year fitment; Brembo\'s own site search returned no TLX result this pass, so the cross is source-limited and flagged as such). <b>Held:</b> the FMSI shape — D1584 is only implied by Bosch BC1584 / Goodyear GYD1584 naming, and one EBC listing carried a conflicting "D1102" note, so NO FMSI number is printed; the Akebono ProACT number for this car was likewise not confirmed (only a Worldpac SKU surfaced). The front rotor is reported at 320 mm by non-primary sources but was not verified on an Acura/Brembo catalog page — measure your disc before ordering rotors. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Acura', model: 'TLX', y0: 2021, y1: 2025,
+        title: 'Front Brake Pads — 2021–2025 Acura TLX (Akebono ACT2538A / PowerStop 16-2102)',
+        oemBrand: 'Acura (OEM)', oemPart: 'OEM pad-set number held — verified maker crosses below',
+        rows: [
+          { brand: 'Akebono', part: 'ACT2538A ProACT', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Akebono', part: 'ACT2538A ProACT', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'PowerStop', part: '16-2102 (Z16 Evolution Ceramic)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-cross entry — Akebono\'s new-applications announcement lists <b>ProACT ACT2538A</b> for the <b>2021–2025 TLX</b> (with premium stainless hardware), and PowerStop\'s own search lists its <b>16-2102</b> for 2021–2025 TLX Base / SH-AWD <b>and Type S</b>. <b>Type S difference — verified from Acura\'s press kit:</b> the Type S runs <b>Brembo four-piston front calipers on 14.3 in (about 363 mm) × 1.2 in front rotors</b> — 1.3 in larger than the standard car\'s 13.0 in rotors (standard-car rotor thickness held). Same pad listing across the range per PowerStop, but the Type S rotor is NOT interchangeable with the standard car\'s — verify rotor diameter before ordering discs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+        title: '12V Battery — 2015–2020 Acura TLX (Group 48/H6 or Group 35 — check the label)',
+        oemBrand: 'Acura spec', oemPart: 'BCI Group 48 (H6) or Group 35 — Interstate lists BOTH for this car',
+        rows: [
+          { brand: 'Interstate', part: 'MTP-48/H6 (Group 48)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'MTP-48/H6 (Group 48)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Interstate', part: 'MT-35 (Group 35)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry with an honest conflict — Interstate Batteries\' own product pages list the <b>2015–2020 TLX under BOTH Group 48/H6</b> (MTP-48/H6, MTX-48/H6, MTZ-48/H6) <b>and Group 35</b> (MT-35), and Interstate does not resolve the split on those pages (likely engine/trim-dependent). <b>Read the group size printed on your old battery\'s top label before ordering</b> — the two groups are different physical sizes and do not substitute for each other. The 2021–2025 TLX battery group is <b>held</b> (no TLX fitment seen on Interstate\'s pages this pass). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+        title: 'Wiper Blades — 2015–2020 Acura TLX (26″ driver / 17″ passenger)',
+        oemBrand: 'Acura (OEM)', oemPart: '26 in driver / 17 in passenger',
+        rows: [
+          { brand: 'Bosch', part: 'Clear Advantage 26CA (26 in driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'MicroEdge 40717A (17 in passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Bosch product data naming the TLX: <b>26 in driver</b> (Bosch Clear Advantage 26CA) and <b>17 in passenger</b> (Bosch MicroEdge 40717A, listed for TLX 2015–2022). Source note: these sizes rest on Bosch-product retailer catalog data — Bosch\'s own finder pages did not cleanly tie a size pair to a TLX record this pass. <b>Trap:</b> the 2021+ TLX takes a 20 in passenger blade (26/20), NOT this car\'s 17 in — do not carry the pair across generations. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Acura', model: 'TLX', y0: 2021, y1: 2025,
+        title: 'Wiper Blades — 2021–2025 Acura TLX (26″ driver / 20″ passenger)',
+        oemBrand: 'Acura (OEM)', oemPart: '26 in driver / 20 in passenger',
+        rows: [
+          { brand: 'Bosch', part: 'Clear Advantage 26 in driver', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Clear Advantage 20 in passenger', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Bosch Clear Advantage listings for the 2022 TLX: <b>26 in front-left, 20 in front-right</b>. <b>Generation change:</b> the passenger blade grew from 17 in (2015–2020 car) to 20 in — a 26/17 pair is the OLD car\'s set and will leave the passenger side short on this one. Source note: Bosch-product retailer catalog data, as with the first-generation entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Acura', model: 'TLX', y0: 2015, y1: 2025,
+        title: 'Key Fob Battery — 2015–2025 Acura TLX (CR2032)',
+        oemBrand: 'Acura spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Acura spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Acura spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Both generations\' manuals specify <b>CR2032</b>: the 2015 manual states "Battery type: CR2032" for remotes with and without remote engine start (remote-start remotes also carry a non-replaceable rechargeable cell; the CR2032 is replaced every 3–4 years), and the 2022 manual states CR2032 for both of its remote variants. One battery spec covers the whole 2015–2025 run — no split to guess at. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Lexus', model: 'ES', y0: 2019, y1: 2025,
+        title: 'Engine Oil — 2019–2025 Lexus ES (ES 350 0W-20 / ES 250 + ES 300h 0W-16)',
+        oemBrand: 'Lexus spec', oemPart: 'SAE 0W-20, ILSAC GF-6A (ES 350 3.5L V6)',
+        rows: [
+          { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which ES do you have?',
+          helpText: 'The V6 car and the two 2.5L cars take DIFFERENT oil grades. ES 350 (V6) takes 0W-20; ES 250 and the ES 300h hybrid (both 2.5L) take 0W-16. The badge on the trunk tells you which car you have.',
+          options: [
+            { label: 'ES 350 (3.5L V6) — 0W-20, 5.7 qt', useEntry: true },
+            { label: 'ES 250 (2.5L) — 0W-16, 4.8 qt', oemBrand: 'Lexus spec', oemPart: 'SAE 0W-16, ILSAC GF-6B (ES 250 2.5L)',
+              rows: [
+                { brand: 'Lexus spec', part: '0W-16 (ILSAC GF-6B)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus spec', part: '0W-16 (ILSAC GF-6B)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'ES 250: <b>SAE 0W-16 (ILSAC GF-6B)</b>, capacity <b>4.8 US qt (4.5 L) with filter</b> / 4.4 qt without, per the ES owner\'s manual. 0W-20 may be substituted once if 0W-16 is unavailable, but the manual requires 0W-16 again at the next change.' },
+            { label: 'ES 300h (2.5L hybrid) — 0W-16, 4.8 qt', oemBrand: 'Lexus spec', oemPart: 'SAE 0W-16, ILSAC GF-6B (ES 300h 2.5L hybrid)',
+              rows: [
+                { brand: 'Lexus spec', part: '0W-16 (ILSAC GF-6B)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Lexus spec', part: '0W-16 (ILSAC GF-6B)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'ES 300h: <b>SAE 0W-16 (ILSAC GF-6B)</b>, capacity <b>4.8 US qt (4.5 L) with filter</b> / 4.4 qt without, per the ES 300h manual — the hybrid shares the ES 250\'s oil spec and capacity, NOT the V6\'s.' }
+          ]
+        },
+        companion: 'Spec entry — ES 350 (2GR-FKS V6): <b>SAE 0W-20, ILSAC GF-6A, 5.7 US qt (5.4 L) with filter</b> / 5.6 qt without; 5W-20 is allowed only if 0W-20 is unavailable and must be replaced with 0W-20 at the next change. All figures from the ES owner\'s manuals\' specification tables (2022 manuals fetched in full; the same tables appear in the 2023–2025 manuals). <b>Trap:</b> a blanket "all ES take 0W-20" listing is wrong for every 2.5L car — those are 0W-16 engines. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'ES', y0: 2019, y1: 2025,
+        title: 'Coolant / Antifreeze — 2019–2025 Lexus ES (Toyota Super Long Life Coolant)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Super Long Life Coolant (or equivalent HOAT)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Super Long Life Coolant (50/50 pre-mix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Super Long Life Coolant (50/50 pre-mix)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which ES do you have?',
+          helpText: 'All three cars use the same coolant type, but the capacities differ — and the hybrid has TWO separate coolant circuits (engine + power control unit) that are filled separately.',
+          options: [
+            { label: 'ES 350 (V6) — 9.1 qt', useEntry: true },
+            { label: 'ES 250 (2.5L) — 7.3 qt', oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Super Long Life Coolant (or equivalent HOAT)',
+              rows: [
+                { brand: 'Toyota (OEM)', part: 'Super Long Life Coolant (50/50 pre-mix)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: 'Super Long Life Coolant (50/50 pre-mix)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'ES 250 engine coolant capacity: <b>7.3 US qt (6.9 L)</b> per the manual\'s Specifications.' },
+            { label: 'ES 300h (hybrid) — engine 6.4 qt + inverter 1.9 qt', oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Super Long Life Coolant (or equivalent HOAT)',
+              rows: [
+                { brand: 'Toyota (OEM)', part: 'Super Long Life Coolant (50/50 pre-mix)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: 'Super Long Life Coolant (50/50 pre-mix)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'ES 300h has TWO circuits: engine coolant <b>6.4 US qt (6.1 L)</b> and power control unit (inverter) coolant <b>1.9 US qt (1.8 L)</b>, filled separately — a single-circuit capacity figure understates a full hybrid coolant service.' }
+          ]
+        },
+        companion: 'Spec entry — the manuals specify <b>"Toyota Super Long Life Coolant"</b> or an equivalent ethylene-glycol coolant (non-silicate, non-amine, non-nitrite, non-borate, long-life hybrid organic acid technology). ES 350 total capacity <b>9.1 US qt (8.6 L)</b>. <b>Held:</b> the coolant COLOR — SLLC is commonly pink, but no fetched manual page states a color, so no color is printed as verified; check the reservoir before topping up and never mix coolant types. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Lexus', model: 'ES', y0: 2019, y1: 2025,
+        title: 'Transmission Fluid — 2019–2025 Lexus ES (Toyota ATF WS, all models)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS (gas 8-speed automatic)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which ES do you have?',
+          helpText: 'Every version of this ES — V6, 2.5L gas and hybrid — specifies the same Toyota ATF WS fluid. Only the capacity changes: the hybrid\'s transaxle holds about half what the gas 8-speed holds.',
+          options: [
+            { label: 'ES 350 / ES 250 (gas 8-speed) — ATF WS, about 8.0 qt', useEntry: true },
+            { label: 'ES 300h (hybrid transaxle) — ATF WS, 4.1 qt', oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS (ES 300h hybrid transaxle)',
+              rows: [
+                { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'ES 300h hybrid transaxle: <b>Toyota Genuine ATF WS, 4.1 US qt (3.9 L)</b> per the ES 300h manual — the hybrid transaxle is NOT filled with a generic "CVT fluid," it takes the same ATF WS as the gas cars.' }
+          ]
+        },
+        companion: 'Spec entry — gas cars: <b>Toyota Genuine ATF WS</b>, total capacity <b>8.0 US qt (7.6 L)</b> ES 350 / <b>7.9 US qt (7.5 L)</b> ES 250 (service fill is a partial drain-and-fill). <b>Note:</b> the gearbox code name ("UA80") is not printed in the manual\'s spec table and is not claimed here — the fluid and capacities are the verified facts. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Lexus', model: 'ES', y0: 2019, y1: 2025,
+        title: 'Brake Fluid — 2019–2025 Lexus ES (DOT 3 or DOT 4)',
+        oemBrand: 'Lexus spec', oemPart: 'FMVSS No.116 DOT 3 or DOT 4 (SAE J1703 / J1704)',
+        rows: [
+          { brand: 'Lexus spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS No.116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS No.116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — both the gas and hybrid ES manuals\' Specifications list <b>FMVSS No.116 DOT 3 or SAE J1703, AND FMVSS No.116 DOT 4 or SAE J1704</b> — DOT 4 is factory-approved on this car, so "DOT 3 only" dealer-page wording understates the manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Lexus', model: 'ES', y0: 2019, y1: 2025,
+        title: 'Front Brake Pads — 2019–2025 Lexus ES (FMSI D2076, all models)',
+        oemBrand: 'Lexus (OEM)', oemPart: '04465-76010 / 04465-16130',
+        rows: [
+          { brand: 'Akebono', part: 'ACT2076 ProACT (D2076)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Akebono', part: 'ACT2076 ProACT (D2076)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Brembo', part: 'P 83 172 (P83172, D2076)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'PowerStop', part: 'Z23-2076 (Z23 Evolution Sport)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The front pad shape is <b>FMSI D2076</b> (142.7 mm wide × 55.9 mm high × 16.5 mm thick), OE <b>04465-76010 / 04465-16130</b> — TEXTAR\'s manufacturer cross table ties <b>Akebono ACT2076</b> and <b>Brembo P 83 172</b> to that shape and those OE numbers (the Akebono cross is verified via TEXTAR\'s table, not an Akebono-domain page — flagged, not hidden). <b>Same pad on all three cars:</b> PowerStop\'s Z23-2076 and its K8348 front+rear kit list ES 250, ES 300h and ES 350 together — no V6-vs-hybrid pad split. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Lexus', model: 'ES', y0: 2019, y1: 2025,
+        title: 'Front Brake Rotors — 2019–2025 Lexus ES (305 mm, all models)',
+        oemBrand: 'Lexus (OEM)', oemPart: '305 mm x 28 mm vented — OEM rotor number + Brembo cross held (see note)',
+        rows: [
+          { brand: 'Lexus (OEM)', part: 'Front rotor, 305 x 28 mm (OEM number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus (OEM)', part: 'Front rotor, 305 x 28 mm (OEM number held)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec-verified entry — the front rotor is <b>305 mm diameter × 28 mm thick</b> vented (25 mm discard thickness, 62 mm center bore), the same disc on ES 350, ES 250 and ES 300h, and EBC\'s application data ties it to the D2076 pad above. <b>Held:</b> the OEM rotor number and any Brembo rotor cross — no primary page for either was retrieved this pass. <b>Traps:</b> Brembo 09.A417.11 is the <b>296 mm previous-generation (2007–2018)</b> ES rotor — it does NOT fit this car; and the 328 mm disc in generic content is the Camry TRD rotor, not an ES part. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Lexus', model: 'ES', y0: 2019, y1: 2025,
+        title: '12V Battery — 2019–2025 Lexus ES 350 / ES 250 (Group 48 / H6)',
+        oemBrand: 'Lexus spec', oemPart: 'BCI Group 48 (H6)',
+        rows: [
+          { brand: 'Interstate', part: 'M-48/H6 (Group 48)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: 'M-48/H6 (Group 48)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Interstate', part: 'MT-48/H6 (Group 48)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — <b>BCI Group 48 (H6)</b>: Interstate Batteries\' own fitment for its M-48/H6 names the <b>2019–2024 ES 350 and 2021–2024 ES 250</b> (the MT-48/H6 and MTX-48/H6 are the same group). <b>Trap — generation change:</b> most generic web content says Group 24F or Group 35 for "ES 350" — those are the <b>2013–2018</b> car\'s groups; do not carry them forward to this generation. The ES 300h hybrid\'s auxiliary battery is a separate entry — it is NOT this under-hood battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Lexus', model: 'ES', engine: 'ES 300h Hybrid', y0: 2019, y1: 2025,
+        title: '12V Auxiliary Battery — 2019–2025 Lexus ES 300h (group held — see note)',
+        oemBrand: 'Lexus spec', oemPart: 'Auxiliary battery group HELD — Interstate fitment not verified (see note)',
+        rows: [
+          { brand: 'Lexus spec', part: 'AGM auxiliary battery (group held — confirm by label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'AGM auxiliary battery (group held — confirm by label)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-fitment entry — the ES 300h\'s 12V auxiliary battery lives <b>in the trunk</b> (right side, under a cover), not under the hood like the gas cars\', and secondary (non-Interstate) sources consistently describe a smaller <b>AGM battery in the LN2 / Group 47 (H5)</b> class. That group could NOT be verified on an Interstate or BCI primary page this pass, so it is stated as a lead, not a fitment: <b>read the group printed on the old battery before ordering</b>, and do not fit the gas cars\' Group 48/H6 — it is the wrong battery in the wrong place for the hybrid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Lexus', model: 'ES', y0: 2019, y1: 2025,
+        title: 'Wiper Blades — 2019–2025 Lexus ES (26″ driver / 18″ passenger)',
+        oemBrand: 'Lexus (OEM)', oemPart: '26 in driver / 18 in passenger',
+        rows: [
+          { brand: 'Bosch', part: 'ICON 26OE (26 in driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'ICON 18OE (18 in passenger)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Bosch', part: 'AeroTwin set 3397007523 (26/18 pair)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Bosch\'s catalog fitment for this ES: <b>26 in driver / 18 in passenger</b> — ICON <b>26OE / 18OE</b>, also FOCUS FS26OE/FS18OE, ENVISION EN26OE/EN18OE and the AeroTwin set <b>3397007523</b>. Caveat: the fetched Bosch page encodes the vehicle fitment in its query rather than printing the model name, so the pairing rests on Bosch\'s part-number/size encoding from that fitment page. <b>Rejected:</b> a generic source claiming a 20 in passenger blade is contradicted by Bosch — 18 in is this car\'s passenger size. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Lexus', model: 'ES', y0: 2019, y1: 2025,
+        title: 'Key Fob Battery — 2019–2025 Lexus ES (CR2032)',
+        oemBrand: 'Lexus spec', oemPart: 'CR2032 (lithium, + terminal up)',
+        rows: [
+          { brand: 'Lexus spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The ES manuals\' DIY maintenance section specifies a <b>lithium CR2032</b> for the electronic key, + terminal facing up — the same text appears in both the gas and ES 300h manuals, so one spec covers the range. The thin CARD key\'s battery is dealer-service only per the manual — do not pry a card key open expecting a CR2032 swap. No verified specific listing yet — grey rows.'
+      },
+      // Batch 321: Ford Focus 2012-2018 depth (10) + Kia Optima depth (11) — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+        title: 'Engine Oil — 2012–2018 Ford Focus 2.0L GDI (5W-20, WSS-M2C945-A)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 5W-20 (XO-5W20-QSP / XO-5W20-QFS, WSS-M2C945-A)',
+        rows: [
+          { brand: 'Motorcraft', part: '5W-20 (WSS-M2C945-A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: '5W-20 (WSS-M2C945-A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Focus owner\'s manuals (2012, 2014 and 2017 tables agree) specify <b>Motorcraft SAE 5W-20, spec WSS-M2C945-A</b>, capacity <b>4.5 US qt (4.3 L) with filter</b> / about 3.9 L without. <b>Trap:</b> the 4.6 qt figure in generic charts belongs to the 1.0L EcoBoost, not this engine — the 2.0L GDI takes 4.5 qt. The ST is a different oil entirely — see the ST entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Ford', model: 'Focus', engine: '2.0L EcoBoost (ST)', y0: 2013, y1: 2018,
+        title: 'Engine Oil — 2013–2018 Ford Focus ST 2.0L EcoBoost (5W-30)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 5W-30 (WSS-M2C946-A)',
+        rows: [
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C946-A)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the US Focus ST supplement table specifies <b>SAE 5W-30, WSS-M2C946-A</b>, capacity <b>5.7 US qt (5.4 L) with filter</b> (the 2017 ST supplement confirms 5.4 L with filter / 5.1 L without). <b>Conflict disclosed:</b> the 2017 ST supplement\'s own Materials table also lists anomalous European-style oil specs (5W-20 / WSS-M2C948-B and 5W-30 / WSS-M2C913-C) — the 2014 US ST table\'s 5W-30 / WSS-M2C946-A is the US call used here. Do NOT fill an ST with the base car\'s 5W-20 / 4.5 qt spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+        title: 'Coolant / Antifreeze — 2012–2018 Ford Focus (Motorcraft Orange — year split inside)',
+        oemBrand: 'Motorcraft', oemPart: 'Motorcraft Orange Prediluted VC-3DIL-B (2014+; 2012: VC-3-B)',
+        rows: [
+          { brand: 'Motorcraft', part: 'Orange Prediluted VC-3DIL-B (WSS-M97B44-D2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'Orange Prediluted VC-3DIL-B (WSS-M97B44-D2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry with a real year split — every manual checked specifies <b>Motorcraft ORANGE</b> coolant (no Specialty Green evidence was found for this car in any year — green-coolant listings for a Mk3 Focus are not verified here), but the details move: <b>2012:</b> Specialty Orange <b>VC-3-B</b>, spec WSS-M97B44-D, capacity 5.3 qt (5.0 L). <b>2014:</b> Orange Prediluted <b>VC-3DIL-B</b>, spec -D, capacity 6.8 qt (6.4 L). <b>2015+:</b> VC-3DIL-B with spec revised to <b>WSS-M97B44-D2</b>; the 2017 manual prints capacity as 2.2 gal (8.5 L). The rising printed capacities across manuals for the same system are carried here as printed — match the product and spec to YOUR year, fill to the reservoir marks, and never mix orange OAT coolant with green. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+        title: 'Transmission Fluid — 2012–2018 Ford Focus (PowerShift DPS6 XT-11-QDC / manual)',
+        oemBrand: 'Motorcraft', oemPart: 'Motorcraft Dual Clutch Transmission Fluid XT-11-QDC (PowerShift DPS6)',
+        rows: [
+          { brand: 'Motorcraft', part: 'XT-11-QDC Dual Clutch Transmission Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XT-11-QDC Dual Clutch Transmission Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Focus have?',
+          helpText: 'The "automatic" in this Focus is a 6-speed DUAL-CLUTCH (PowerShift DPS6) — it takes dual-clutch fluid, not regular automatic transmission fluid. Manual cars take a dual-clutch manual fluid too. The two capacities are both small (under 2 qt) because these are splash-lubricated gearboxes, not torque-converter automatics.',
+          options: [
+            { label: 'PowerShift automatic (DPS6) — XT-11-QDC', useEntry: true },
+            { label: 'Manual transmission — Motorcraft Full Synthetic Dual Clutch Manual Fluid', oemBrand: 'Motorcraft', oemPart: 'Motorcraft Full Synthetic Dual Clutch Manual Transmission Fluid (BOT350-M3 / WSS-M2C200-D2)',
+              rows: [
+                { brand: 'Motorcraft', part: 'Full Synthetic Dual Clutch Manual Transmission Fluid (WSS-M2C200-D2)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Motorcraft', part: 'Full Synthetic Dual Clutch Manual Transmission Fluid (WSS-M2C200-D2)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'Manual cars: <b>Motorcraft Full Synthetic Dual Clutch Manual Transmission Fluid</b> (BOT350-M3, WSS-M2C200-D2), capacity about <b>1.9–2.0 US qt</b> depending on year per the manual tables (2014: 1.9 qt; 2015: 2.0 qt; 2017: 1.67 L). The 2014 table prints no XT- number for this fluid — do not invent one.' }
+          ]
+        },
+        companion: 'Spec entry — PowerShift DPS6: <b>Motorcraft Dual Clutch Transmission Fluid XT-11-QDC</b>, capacity <b>1.9 US qt (1.8 L)</b> (2014 table; 2017 prints 1.7 L). Later manuals list the DCT fluid under spec WSS-M2C200-D2. <b>Trap:</b> the 2015 manual also lists MERCON LV (XT-10-QLVC) — that is the 1.0L EcoBoost car\'s conventional automatic, NOT the 2.0L PowerShift. Putting MERCON LV in a DPS6 is the classic Mk3 Focus fluid mistake. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+        title: 'Brake Fluid — 2012–2018 Ford Focus (Motorcraft DOT 4 LV, PM-20)',
+        oemBrand: 'Motorcraft', oemPart: 'DOT 4 LV High Performance Brake Fluid PM-20 (WSS-M6C65-A2)',
+        rows: [
+          { brand: 'Motorcraft', part: 'PM-20 DOT 4 LV (WSS-M6C65-A2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'PM-20 DOT 4 LV (WSS-M6C65-A2)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>Motorcraft DOT 4 LV High Performance Motor Vehicle Brake Fluid, PM-20, spec WSS-M6C65-A2</b>, confirmed identically in the 2014, 2015 and 2017 manual tables and the ST supplement; fill between MIN and MAX on the reservoir. Note it is the low-viscosity DOT 4 LV formulation, not plain DOT 3 — generic "any DOT 3" advice understates this car\'s spec. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2013, y1: 2018,
+        title: 'Front Brake Pads — 2013–2018 Ford Focus (FMSI D1645 cross family)',
+        oemBrand: 'Ford (OEM)', oemPart: 'CV6Z-2001- / BV6Z-2001- family (per Brembo cross data)',
+        rows: [
+          { brand: 'Brembo', part: 'P24157N (P 24 157, D1645)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Brembo', part: 'P24157N (P 24 157, D1645)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Akebono', part: 'ACT1645 ProACT (D1645)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'PowerStop', part: '16-1645 (D1645)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-cross entry — Brembo\'s <b>P24157N</b> cross data ties the pad to <b>FMSI D1645</b> (pad height 65.5 mm, thickness 17.9 mm), with crosses <b>Akebono ACT1645</b>, <b>PowerStop 16-1645 / 17-1645</b>, Bosch BC1645 and Ford CV6Z-2001- / BV6Z-2001- numbers, for Focus 2013–2018 (the cross was verified on a retailer page carrying Brembo catalog data — Brembo\'s own vehicle page rendered no part numbers in text). <b>Held / caution:</b> that cross page does NOT split base vs ST, and conflicting PowerStop numbers (17-1771 for 2015–2018, 16-1977 for 2016–2018) surfaced for later base cars with no FMSI shown — <b>confirm the shape against your old pads before ordering</b>, especially on 2015+ cars. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2014, y1: 2018,
+        title: 'Front Brake Rotors — 2014–2018 Ford Focus 2.0L (278 mm)',
+        oemBrand: 'Ford (OEM)', oemPart: '278 mm vented — OEM/Brembo rotor cross held (see note)',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'Front rotor, 278 mm vented (cross held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'Front rotor, 278 mm vented (cross held)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec-verified entry — the base car\'s front rotor is <b>278.0 mm (10.94 in)</b> vented, 5-lug (PowerStop\'s Autospecialty application data for its Focus 2014–2018 front kit; nominal thickness 0.98 in). <b>ST warning:</b> Ford\'s 2017 ST Supplement states the ST runs <b>increased-diameter 13 in (335 mm) front rotors</b> with unique calipers — the base 278 mm disc does NOT fit an ST, and the 320 mm ST figure in generic content was not verified from a primary source this pass (the ST diameter is verified here only as the 2017 supplement states it). <b>Held:</b> a Brembo rotor cross for the base car — the Brembo 09.9464.11 278 mm disc found in search is a Focus <b>Mk2</b> part and must not be carried over to this generation. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+        title: '12V Battery — 2012–2018 Ford Focus (Group 96R)',
+        oemBrand: 'Motorcraft', oemPart: 'BXT-96R-590 (BCI Group 96R)',
+        rows: [
+          { brand: 'Motorcraft', part: 'BXT-96R-590 (Group 96R)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'BXT-96R-590 (Group 96R)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Fitment entry — <b>BCI Group 96R</b>, verified from Ford\'s own Motorcraft Parts tables: the 2012 guide lists <b>BXT-96R-500 / BXT-96R-590</b> and the 2017 ST table lists <b>BXT-96R-590</b> (590 CCA). Source note: an Interstate MTP-96R product line (590 CCA) exists in Interstate catalog data, but no Interstate page tying it to the Focus by vehicle lookup was fetched this pass — the group itself is Ford-verified, the Interstate attribution is held. Note the "R" — the 96R\'s reversed terminal layout matters; a plain Group 96 is not the same battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+        title: 'Wiper Blades — 2012–2018 Ford Focus (28″ both sides)',
+        oemBrand: 'Motorcraft', oemPart: 'WW-2802 (driver) / WW-2803 (passenger) / WW-1295 (rear)',
+        rows: [
+          { brand: 'Bosch', part: 'FS28OE (28 in, front)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'ICON 28AOE (28 in, front)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-1295 (rear blade)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Unusual but verified: this Focus takes a <b>28 in blade on BOTH sides</b> — Bosch FS28OE and ICON 28AOE listings both name the 2012–2018 Focus (base, ST and RS). Ford\'s own Motorcraft tables give part numbers, not inches: <b>WW-2802 driver, WW-2803 passenger, WW-1295 rear</b> (2012 guide and 2017 ST supplement agree). <b>Held:</b> the rear blade\'s inch size — 12 in appears only on non-primary sources this pass, so only the Ford part number is printed. Do not fit a shorter passenger blade from a generic Focus chart — both fronts are 28 in. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Ford', model: 'Focus', engine: '2.0L', y0: 2012, y1: 2018,
+        title: 'Key Fob Battery — 2012–2018 Ford Focus (CR2032 — check fob type)',
+        oemBrand: 'Ford spec', oemPart: 'CR2032 (US fob types checked)',
+        rows: [
+          { brand: 'Ford spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The US Focus manuals state: "The remote control uses one coin-type three-volt lithium battery <b>CR2032</b> or equivalent" (2017 manual, confirmed for 2014 as well). <b>Conflict flagged:</b> Ford\'s online owner-manual pages also document a <b>Type 1 fob taking CR2450</b> alongside the Type 2 CR2032 — if your fob does not match the CR2032 size when opened, check which type you have before forcing a battery in. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Kia', model: 'Optima', engine: '1.6L Turbo', y0: 2018, y1: 2020,
+        title: 'Spark Plugs — 2018–2020 Kia Optima 1.6T (NGK SILZKR8E8G)',
+        oemBrand: 'NGK', oemPart: 'SILZKR8E8G (NGK stock no. 94595, UK catalog)',
+        rows: [
+          { brand: 'NGK', part: 'SILZKR8E8G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'SILZKR8E8G', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. NGK/Niterra\'s own Spark Plug Catalogue lists the Optima 1.6T (G4FJ) plug as <b>SILZKR8E8G</b> (catalog row dated from 01/2018 — this entry is scoped 2018–2020 on that evidence; the 2016–2017 1.6T plug is held). The catalog marks the gap <b>"X" — gap already preset</b> — and prints no numeric gap; retailer pre-gap figures conflict (0.031 vs 0.032 in), so <b>no numeric gap is printed as verified</b>. Stock-number note: the UK catalog\'s 94595 and US retailer listings\' 97080 are market stock numbers for the same SILZKR8E8G designation. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Kia', model: 'Optima', engine: '2.0L Turbo', y0: 2016, y1: 2018,
+        title: 'Spark Plugs — 2016–2018 Kia Optima 2.0T (Kia 18857-09085)',
+        oemBrand: 'Kia (OEM)', oemPart: '18857-09085 (supersedes 18849-09085)',
+        rows: [
+          { brand: 'Kia (OEM)', part: '18857-09085', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '18857-09085', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4. Per Kia KGIS Pitstop bulletin <b>PS608</b> (Rev 1, 05/26/2020, via NHTSA), the 2016–2018 Optima (JFa) 2.0T Theta-II plug was updated to <b>Kia P/N 18857-09085</b>, superseding 18849-09085, with a lengthened thread shoulder — order the -09085 number, not old stock of the superseded plug. <b>Held:</b> the NGK cross for this plug (retailer pages suggest SILZKR8H9G — NOT confirmed on an NGK or Kia page this pass) and the plug gap; and the 2019–2020 2.0T plug entirely (PS608 covers 2016–2018 only). The 2.4L plug number is likewise held — see the research note; no Optima 2.4L plug is printed anywhere in this catalog yet rather than guessing SILZKR7E11 from retailer snippets. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Kia', model: 'Optima', y0: 2019, y1: 2019,
+        title: 'Engine Oil — 2019 Kia Optima (2.4L 5W-20 / turbos 5W-30)',
+        oemBrand: 'Kia spec', oemPart: 'SAE 5W-20, API Latest / ILSAC Latest (2.4L GDI)',
+        rows: [
+          { brand: 'Kia spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Optima have?',
+          helpText: 'The 2019 manual splits the grades by engine: the 2.4L takes 5W-20; BOTH turbo engines (1.6T and 2.0T) take 5W-30. Capacities are the manual\'s drain-and-refill figures.',
+          options: [
+            { label: '2.4L GDI — 5W-20, 5.07 qt', useEntry: true },
+            { label: '1.6L Turbo — 5W-30, 4.75 qt', oemBrand: 'Kia spec', oemPart: 'SAE 5W-30, API Latest (ILSAC Latest) or ACEA A5/B5 (1.6 T-GDI)',
+              rows: [
+                { brand: 'Kia spec', part: '5W-30 (API Latest / ILSAC Latest or ACEA A5/B5)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: '5W-30 (API Latest / ILSAC Latest or ACEA A5/B5)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '1.6 T-GDI: <b>SAE 5W-30</b>, capacity <b>4.75 US qt (4.5 L)</b> drain and refill, per the 2019 manual\'s Recommended Lubricants and Capacities table.' },
+            { label: '2.0L Turbo — 5W-30, 5.07 qt', oemBrand: 'Kia spec', oemPart: 'SAE 5W-30, API Latest (ILSAC Latest) or ACEA A5/B5 (2.0 T-GDI)',
+              rows: [
+                { brand: 'Kia spec', part: '5W-30 (API Latest / ILSAC Latest or ACEA A5/B5)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: '5W-30 (API Latest / ILSAC Latest or ACEA A5/B5)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2.0 T-GDI: <b>SAE 5W-30</b>, capacity <b>5.07 US qt (4.8 L)</b> drain and refill, per the same 2019 manual table.' }
+          ]
+        },
+        companion: 'Spec entry — all figures from the <b>2019</b> Optima owner\'s manual\'s Recommended Lubricants and Capacities table (the only gas-manual year fetched in full this pass; the 2016–2018 and 2020 tables are <b>held</b> rather than assumed identical, so this entry is honestly scoped to 2019). The manual labels the volumes "drain and refill." Hybrid note (2019 Hybrid manual, separately verified): the 2.0 hybrid takes <b>4.33 US qt (4.1 L)</b>, API SM or above / ILSAC GF-4 or above. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'Optima', y0: 2019, y1: 2019,
+        title: 'Coolant / Antifreeze — 2019 Kia Optima (phosphate-based ethylene glycol)',
+        oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum parts',
+        rows: [
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which engine does your Optima have?',
+          helpText: 'Same coolant classification for all three gas engines — only the capacity changes. The hybrid has a separate inverter coolant circuit on top of the engine circuit (see the note in the last option).',
+          options: [
+            { label: '2.4L GDI — 7.60 qt', useEntry: true },
+            { label: '1.6L Turbo — 7.50 qt', oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum parts',
+              rows: [
+                { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '1.6 T-GDI coolant capacity: <b>7.50 US qt (7.1 L)</b> per the 2019 manual table.' },
+            { label: '2.0L Turbo — 7.92 qt', oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum parts',
+              rows: [
+                { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '2.0 T-GDI coolant capacity: <b>7.92 US qt (7.5 L)</b> per the 2019 manual table.' }
+          ]
+        },
+        companion: 'Spec entry — 2.4L capacity <b>7.60 US qt (7.2 L)</b>; the manual\'s printed classification is a <b>mixture of antifreeze and water, ethylene-glycol with phosphate-based coolant for aluminum parts</b>. <b>Held:</b> "Kia Long Life" branding — no fetched page uses those words, so they are not printed. Hybrid (2019 Hybrid manual): engine coolant <b>7.12 US qt (6.74 L)</b> plus a separate inverter coolant circuit of <b>3.30 US qt (3.13 L)</b>. Scoped to 2019 like the other Optima fluid entries — other years\' tables held. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Optima', y0: 2019, y1: 2019,
+        title: 'Transmission Fluid — 2019 Kia Optima (ATF SP-IV 6AT / 70W DCT fluid)',
+        oemBrand: 'Kia (OEM)', oemPart: 'Kia Genuine ATF SP-IV (6-speed automatic)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'ATF SP-IV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'ATF SP-IV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which transmission does your Optima have?',
+          helpText: 'The 2.4L and 2.0T have a conventional 6-speed automatic taking ATF SP-IV. The 1.6T has a 7-speed DUAL-CLUTCH that takes a 70W gear-oil-type DCT fluid — a completely different product. There is NO 8-speed automatic in this generation of Optima.',
+          options: [
+            { label: '6-speed automatic (2.4L / 2.0T) — ATF SP-IV', useEntry: true },
+            { label: '1.6T 7-speed dual-clutch — SAE 70W DCT fluid', oemBrand: 'Kia spec', oemPart: 'SAE 70W, API GL-4 dual-clutch fluid (HK SYN DCTF 70W type)',
+              rows: [
+                { brand: 'Kia spec', part: 'SAE 70W GL-4 DCT fluid', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Kia spec', part: 'SAE 70W GL-4 DCT fluid', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: '7-speed DCT: <b>SAE 70W, API GL-4</b> dual-clutch fluid (the manual names HK SYN DCTF 70W / SPIRAX S6 GHME 70W DCTF / GS DCTF HD 70W), capacity <b>2.01–2.11 US qt (1.9–2.0 L)</b>. Never put ATF SP-IV in the DCT.' }
+          ]
+        },
+        companion: 'Spec entry — 6AT capacities: <b>2.0 T-GDI — ATF SP-IV, 8.24 US qt (7.8 L); 2.4 GDI — ATF SP-IV, 7.50 US qt (7.1 L)</b> (total capacities; service fill is partial). Hybrid (2019 Hybrid manual): ATF SP-IV, 6.34 US qt (6.0 L). <b>Premise checked and rejected:</b> no 8-speed and no "ATF SP-IV RR" appears in any fetched 2016–2020 Optima manual — listings selling an 8-speed fluid service for this generation are describing a different car. Scoped to the verified 2019 tables. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'Optima', y0: 2019, y1: 2019,
+        title: 'Brake Fluid — 2019 Kia Optima (DOT 3 or DOT 4)',
+        oemBrand: 'Kia spec', oemPart: 'FMVSS116 DOT-3 or DOT-4',
+        rows: [
+          { brand: 'Kia spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2019 manual table specifies <b>FMVSS116 DOT-3 or DOT-4</b> brake fluid, capacity 0.47 US qt (0.45 L); the 2019 Hybrid manual likewise specifies DOT 3 or DOT 4 (0.52 ± 0.02 US qt). Scoped to the verified 2019 tables like the other Optima fluid entries. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Kia', model: 'Optima', y0: 2016, y1: 2020,
+        title: 'Front Brake Pads — 2016–2020 Kia Optima (FMSI D1855 — verified applications inside)',
+        oemBrand: 'Kia (OEM)', oemPart: 'OEM pad-set number held — verified shape: FMSI D1855',
+        rows: [
+          { brand: 'Wagner', part: 'QC1855 (FMSI D1855, ceramic)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Wagner', part: 'QC1855 (FMSI D1855, ceramic)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Maker-catalog entry — the DrivParts (Federal-Mogul) catalog record for <b>QC1855</b> verifies <b>FMSI 8614-D1855</b> (ceramic, shims included) for the Optima <b>2.0L 2016–2020 and 1.6L 2019–2020</b> front. <b>Held:</b> the front shape for the 2.4L and the 2016–2018 1.6T (smaller-rotor cars) — a D1826 shape appears only in non-primary retailer cross lists, so no shape is printed for those cars; and every Akebono / Brembo / PowerStop pad number for this car (none was verified on a maker catalog page — do not infer an "ACT1855" from the FMSI number). Confirm your rotor size and old-pad shape before ordering if your car is a 2.4L. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Kia', model: 'Optima', y0: 2016, y1: 2020,
+        title: 'Front Brake Rotors — 2016–2020 Kia Optima (diameter held — trim split unresolved)',
+        oemBrand: 'Kia (OEM)', oemPart: 'OEM rotor number + diameter HELD (see note)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'Front rotor (diameter held — measure before ordering)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'Front rotor (diameter held — measure before ordering)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no front-rotor diameter is printed for this car yet, on purpose:</b> the non-primary evidence splits by trim (305 mm for LX/EX/1.6T/hybrid cars vs 320 mm for the SX 2.0T), and no Brembo or Kia primary catalog page resolving the split was retrieved this pass. A single merged diameter would be wrong for one of the two groups. <b>Measure your disc across the face before ordering</b> and confirm the OEM number by VIN. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'Optima', y0: 2016, y1: 2020,
+        title: '12V Battery — 2016–2020 Kia Optima (AGM H7/94R or H6/48 — split inside)',
+        oemBrand: 'Kia (OEM)', oemPart: '37110-H7A00C (2016–2018 1.6T / 2.4L) — Group 94R/H7 AGM',
+        rows: [
+          { brand: 'Interstate', part: '65-94R/H7-AGM (850 CCA, AGM)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Interstate', part: '65-94R/H7-AGM (850 CCA, AGM)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Interstate', part: '65-48/H6-AGM (760 CCA, AGM)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Which Optima and year do you have?',
+          helpText: 'Interstate\'s application guide splits this car by engine AND year — and both fitments are AGM. The 2016–2018 1.6T and 2.4L take the big H7/94R; the 2016–2018 2.0T and ALL 2019–2020 cars take the H6/48.',
+          options: [
+            { label: '2016–2018, 1.6T or 2.4L — H7/94R AGM', useEntry: true },
+            { label: '2016–2018 2.0T, or any 2019–2020 — H6/48 AGM', oemBrand: 'Kia (OEM)', oemPart: '37110-H6A00C — Group 48/H6 AGM',
+              rows: [
+                { brand: 'Interstate', part: '65-48/H6-AGM (760 CCA, AGM)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Interstate', part: '65-48/H6-AGM (760 CCA, AGM)', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'These cars take Kia P/N <b>37110-H6A00C</b> — Interstate <b>65-48/H6-AGM</b>, AGM, 760 CCA, RC 120, per Interstate\'s application guide.' }
+          ]
+        },
+        companion: 'Fitment entry — all figures from Interstate\'s (IBSA) Battery Application Guide, Optima section: 2016–2018 1.6T/2.4L = Kia 37110-H7A00C, <b>65-94R/H7-AGM, 850 CCA, RC 140</b>; 2016–2018 2.0T and all 2019–2020 = Kia 37110-H6A00C, <b>65-48/H6-AGM, 760 CCA, RC 120</b>. Hybrid/PHEV cars take a different, flooded battery (Kia 37110-H6R00U, Interstate 65-H6R, 600 CCA) per the same guide. <b>Trap:</b> Group 124R is the <b>2004–2013</b> Optima\'s battery in the same guide — it is NOT this generation\'s fitment, whatever a generic Kia chart says. Both JF fitments are AGM — do not substitute a plain flooded battery. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Kia', model: 'Optima', y0: 2016, y1: 2020,
+        title: 'Wiper Blades — 2016–2020 Kia Optima (26″ driver / 18″ passenger)',
+        oemBrand: 'Kia (OEM)', oemPart: '26 in driver / 18 in passenger',
+        rows: [
+          { brand: 'Bosch', part: 'MicroEdge 40726 (26 in driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Bosch', part: 'Evolution EVO18 (18 in passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from Bosch product data: <b>26 in driver</b> — Bosch MicroEdge 40726, whose fitment table names the Optima 2016–2020; <b>18 in passenger</b> — Bosch Evolution EVO18, fitment table naming the Optima. Caveats: Bosch\'s own fitment page for the car did not load this pass (the sizes rest on Bosch maker data as published on the retailer\'s Bosch part pages), and the Bosch ICON set designation for this 26/18 pairing is <b>held</b> — not printed until a Bosch page confirms it for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Kia', model: 'Optima', y0: 2016, y1: 2020,
+        title: 'Key Fob Battery — 2016–2020 Kia Optima (CR2032 smart key)',
+        oemBrand: 'Kia spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Optima manual\'s Smart Key section states: "Replace the battery with a new battery (<b>CR2032</b>)" — verified on the 2017 Optima Hybrid manual\'s smart-key pages, with the same JF smart-key section and CR2032 instruction appearing in the 2016 Hybrid manual. Flagged honestly: a gas-model manual page was not separately fetched this pass, but the smart key itself is the same JF unit across gas and hybrid cars. No verified specific listing yet — grey rows.'
+      },
+
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
