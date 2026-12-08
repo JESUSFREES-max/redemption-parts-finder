@@ -445,7 +445,7 @@
         { id: 'oil-cooler-gasket', name: 'Oil Cooler Gasket' }, { id: 'crankshaft-seal', name: 'Crankshaft Front Seal' },
         { id: 'rear-main-seal', name: 'Rear Main Seal' }, { id: 'cam-adjuster-seal', name: 'Cam Adjuster Magnet Seal' },
         { id: 'vacuum-pump-gasket', name: 'Vacuum Pump Gasket' }, { id: 'dipstick-o-ring', name: 'Dipstick Tube O-Ring' },
-        { id: 'oil-drain-plug', name: 'Oil Drain Plug & Washer' }, { id: 'oil-pan-sealant', name: 'Oil Pan Sealant' },
+        { id: 'oil-drain-plug', name: 'Oil Drain Plug & Washer' }, { id: 'drain-plug-gasket', name: 'Oil Drain Plug Gasket' }, { id: 'oil-pan-sealant', name: 'Oil Pan Sealant' },
         { id: 'turbo-oil-feed-o-ring', name: 'Turbo Oil Feed O-Ring' }, { id: 'turbo-feed-washer', name: 'Turbo Banjo Washer (12 mm)' },
         { id: 'turbo-coolant-washer', name: 'Turbo Coolant Banjo Washer (14 mm)' }, { id: 'turbo-oil-return-gasket', name: 'Turbo Oil Return Gasket' },
         { id: 'turbo-outlet-o-ring', name: 'Turbo Outlet Pipe O-Ring' }, { id: 'breather-flange-gasket', name: 'Breather Tube Flange Gasket' } ] },
@@ -500,7 +500,7 @@
         { id: 'transmission-filter', name: 'Transmission Filter' }, { id: 'torque-converter', name: 'Torque Converter' },
         { id: 'complete-transmission', name: 'Complete Transmission' },
         { id: 'u-joint', name: 'Universal Joint (U-Joint)' },
-        { id: 'differential-fluid', name: 'Differential Fluid' }, { id: 'rear-differential-fluid', name: 'Rear Differential Fluid' }, { id: 'transmission-mount', name: 'Transmission Mount' }, { id: 'shift-cable', name: 'Shift Cable' },
+        { id: 'differential-fluid', name: 'Differential Fluid' }, { id: 'rear-differential-fluid', name: 'Rear Differential Fluid' }, { id: 'transfer-case-fluid', name: 'Transfer Case Fluid' }, { id: 'e-lsd-fluid', name: 'e-LSD Fluid' }, { id: 'transmission-mount', name: 'Transmission Mount' }, { id: 'shift-cable', name: 'Shift Cable' },
         { id: 'transmission-axle-seal', name: 'Transmission Axle Seal (Front Diff)' }, { id: 'transmission-output-seal', name: 'Transmission Output Shaft Seal' },
         { id: 'transmission-pump-seal', name: 'Transmission Front Pump Seal' } ] },
       { name: 'Filters & Fluids', parts: [
@@ -6518,8 +6518,8 @@
         companion: 'Set of 4, Laser Iridium. Subaru\'s manuals specify NGK <b>SILKFR8A6</b> (stock 96698) for the 2.4L turbo across 2020–2025 — that type is the specification. Subaru\'s own box number for this plug is not printed yet: it waits for a dealer catalog session rather than a guess, so confirm it by VIN at a Subaru dealer if you want the Subaru-boxed plug. <b>Warnings:</b> NGK ILKAR8H6 (96024) is a colder WRX/performance plug marketed for FA24 turbos — it is NOT this car\'s factory specification; and the old 2.5L plug SILZKAR7B11 / 22401AA781 is mislisted for XT cars — do not use it. <b>2.4L Turbo ONLY:</b> the 2.5L takes DILKAR7Q8 / 22401AA940.'
       },
       {
-        partId: 'oil-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2024,
-        title: 'Oil Filter — 2019–2024 Toyota RAV4 (2.5L)',
+        partId: 'oil-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+        title: 'Oil Filter — 2019–2025 Toyota RAV4 (2.5L)',
         oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
         rows: [
           { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
@@ -6548,8 +6548,8 @@
         companion: 'Panel filter in the engine airbox — GAS car only. Toyota <b>17801-F0050</b> is the service number; the production number <b>17801-25020</b> is the same element in factory dress. <b>Warning:</b> <b>17801-F0020 is the Hybrid\'s filter, not the gas car\'s</b> — WIX\'s own data splits them exactly this way, so do not order the F0020 for a gasoline RAV4. The 2013–2018 filter 17801-0V020 is also a different element.'
       },
       {
-        partId: 'spark-plugs', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2024,
-        title: 'Spark Plugs — 2019–2024 Toyota RAV4 (2.5L)',
+        partId: 'spark-plugs', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+        title: 'Spark Plugs — 2019–2025 Toyota RAV4 (2.5L)',
         oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
         rows: [
           { brand: 'DENSO', part: 'FC16HR-Q8', price: 'See today\'s price', where: 'eBay',
@@ -25892,8 +25892,8 @@
         companion: 'Set of 4, Laser Iridium, gap 0.7–0.8 mm. Kia <b>18875-08085</b> = <b>NGK SILZKR8J8GS (stock 95077)</b> — the same plug this catalog verified for the Smartstream 1.6 T-GDi in the Sonata/K5, and NGK application data names the <b>Sorento IV (MQ4) 1.6 T-GDi Hybrid (G4FT)</b> for this plug by name. This closes the Sorento plugs gap held since Batch 92 for the Hybrid (gas MQ4 plugs stay held). <b>Warning:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit this engine.'
       },
       {
-        partId: 'oil-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2024,
-        title: 'Oil Filter — 2020–2024 Toyota Corolla Hybrid (1.8L Hybrid)',
+        partId: 'oil-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2025,
+        title: 'Oil Filter — 2020–2025 Toyota Corolla Hybrid (1.8L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
         rows: [
           { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
@@ -25906,8 +25906,8 @@
         companion: 'Spin-on filter — Toyota\'s parts catalog lists <b>90915-YZZN1</b> for the Corolla Hybrid (frame ZWE211, 2ZR-FXE), the same service number as the gas Corolla in this catalog; it replaces the factory OE number 90915-10009, and either fits. Unlike the Gen4 Prius on the same engine family, the Corolla Hybrid catalog shows NO cartridge variant — but look at what is on your car before ordering if a prior owner reports a housing. Oil is <b>SAE 0W-16</b>, 4.4 qt with filter, per the Corolla Hybrid owner\'s manual.'
       },
       {
-        partId: 'engine-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2024,
-        title: 'Engine Air Filter — 2020–2024 Toyota Corolla Hybrid (1.8L Hybrid)',
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2025,
+        title: 'Engine Air Filter — 2020–2025 Toyota Corolla Hybrid (1.8L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '17801-21060',
         rows: [
           { brand: 'Toyota (OEM)', part: '17801-21060', price: '—', where: 'Amazon', nolisting: true },
@@ -25917,8 +25917,8 @@
         companion: 'Panel filter — Toyota <b>17801-21060</b>, verified FOR THE COROLLA HYBRID BY NAME: Toyota\'s parts-catalog table for the Corolla (ZWE211, 2ZR-FXE) lists 17801-21060 for the hybrid, JS Filters\' maker catalog assigns its A21031 (cross 17801-21060) to the Corolla 2ZR-FXE, and WIX application data ties OE 17801-21060 to the Corolla Hybrid 1.8L. It is the SAME element as the 2016–2022 Prius in this catalog (maker cross <b>FRAM CA11426</b>) — the hybrid has its own air cleaner case, so <b>the gas Corolla\'s 17801-F0020 / 17801-77050 does NOT fit it</b>. No verified listing yet — grey rows.'
       },
       {
-        partId: 'cabin-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2024,
-        title: 'Cabin Air Filter — 2020–2024 Toyota Corolla Hybrid (1.8L Hybrid)',
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2025,
+        title: 'Cabin Air Filter — 2020–2025 Toyota Corolla Hybrid (1.8L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '87139-0R030',
         rows: [
           { brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'Amazon', nolisting: true },
@@ -25928,8 +25928,8 @@
         companion: 'Behind the glove box — Toyota\'s parts catalog lists the standard element <b>87139-0R030</b> for the Corolla Hybrid, with build-origin deodorizing options in the same housing: <b>87139-58010</b> (Japan-built cars — the number the gas Corolla entry in this catalog headlines) and <b>87139-0E040</b> (North America-built cars). Same housing, any of the three fits; <b>FRAM CF12157</b> crosses the family (per this catalog\'s Corolla Cross cabin data). Order the number printed on your fitted filter if it differs. No verified listing yet for the 0R030 headline — grey rows.'
       },
       {
-        partId: 'spark-plugs', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2024,
-        title: 'Spark Plugs — 2020–2024 Toyota Corolla Hybrid (1.8L Hybrid)',
+        partId: 'spark-plugs', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2025,
+        title: 'Spark Plugs — 2020–2025 Toyota Corolla Hybrid (1.8L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '90919-01298',
         rows: [
           { brand: 'DENSO', part: 'FC16HR-CY9', price: '—', where: 'Amazon', nolisting: true },
@@ -25939,8 +25939,8 @@
         companion: 'Set of 4, iridium — the Corolla Hybrid owner\'s manual (OM12K81U) specifies <b>DENSO FC16HR-CY9</b> by name for the 2ZR-FXE, gap <b>0.035 in. (0.9 mm)</b>, do not adjust; Toyota\'s parts catalog pairs it with <b>90919-01298</b> for this car — the same Toyota number as the Gen4 Prius in this catalog, whose later cars take this same CY9 type. Replace at 120,000 miles. <b>Traps:</b> the gas 1.8L\'s FC16HR-Q8 / 90919-01289 and the 2.0L\'s FC20HR-Q8 / 90919-01297 are different plugs. No verified listing yet — grey rows.'
       },
       {
-        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2024,
-        title: 'Coolant / Antifreeze — 2020–2024 Toyota Corolla Hybrid (1.8L Hybrid)',
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2025,
+        title: 'Coolant / Antifreeze — 2020–2025 Toyota Corolla Hybrid (1.8L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
         rows: [
           { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
@@ -25951,8 +25951,8 @@
         companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b>, per the Corolla Hybrid owner\'s manual — it feeds BOTH the engine loop and the separate hybrid inverter/power-control loop, and both take the same pink SLLC. The Zerex row is a <b>concentrate</b> — mix 50/50 with distilled water before filling; the Toyota bottle is premixed and ready to pour. No system capacities are printed here — none were verified for this car in this batch, so check the manual\'s Specifications chapter for your year. Do not mix with green coolant.'
       },
       {
-        partId: 'engine-air-filter', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
-        title: 'Engine Air Filter — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        partId: 'engine-air-filter', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+        title: 'Engine Air Filter — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020',
         rows: [
           { brand: 'FRAM', part: 'CA12289', price: 'See today\'s price', where: 'Amazon',
@@ -26488,8 +26488,8 @@
       },
 // Batch 196 (Toyota RAV4 Hybrid 2019-24 DEPTH x9 + RAV4 Prime 2021-24 x2 = 11 entries; research batch196-research-rav4-hybrid.md — RAV4 Hybrid/Prime owner manuals, Toyota FMPC brake chart 2024 + Wiper Blades chart 2025, PartSouq EPC AXAH54 cooler-unit diagram, Toyota TCMC Bulletin 2024-001, AISIN Aug 2022 product announcement for WPT-207. Cabin 87139-0R030/58010 EPC-verified for 2018-12 to 2020-09 production; the 2021-24 extension rests on Toyota dealer-reference summaries and is DISCLOSED in-entry. LIVE ROW REUSE ONLY: coolant pair, brake-fluid Amazon B00AKYP15A, FRAM CF12157 Amazon B07B155581, H5 battery rows — copied exactly for the same numbers/groups; pad crosses ACT2076/ACT1879 are maker-catalog numbers carried as GREY rows (no listing invented). HELD: RAV4 inverter pump (all numbers secondary), Prime rear pads 04466-F4020 (FMPC text-layer garble — needs a VIN check), water pump 2023-24 extension, wiper assembly numbers, H5 TrueStart service number, Prime water pump) built 2026-12-07.
       {
-        partId: 'cabin-air-filter', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
-        title: 'Cabin Air Filter — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+        title: 'Cabin Air Filter — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '87139-0R030',
         rows: [
           { brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
@@ -26514,8 +26514,8 @@
         companion: 'Behind the glove box. Toyota\'s EPC (RAV4 cooler-unit diagram, AXAH54 named) lists <b>87139-0R030</b> (pollen) and <b>87139-58010</b> (deodorant) for this housing — the diagram read covers December 2018–September 2020 production; Toyota dealer references carry the same pair through 2024, disclosed here rather than hidden. FRAM <b>CF12157</b> is the aftermarket fit for this housing. <b>Trap:</b> 87139-0E040 sits in the same aftermarket interchange lists but is a Camry-family filter — it is NOT on the RAV4 EPC diagram.'
       },
       {
-        partId: 'coolant-antifreeze', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
-        title: 'Coolant / Antifreeze — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+        title: 'Coolant / Antifreeze — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
         rows: [
           { brand: 'Zerex (Valvoline)', part: '910234 (Concentrate, 1 gal)', price: 'See today\'s price', where: 'eBay',
@@ -26523,11 +26523,11 @@
           { brand: 'Toyota (OEM)', part: '00272-SLLC2 (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'eBay',
             url: 'https://www.ebay.com/itm/257181680796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
         ],
-        companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b>, in TWO loops that both take it. Capacities SPLIT by year in the RAV4 Hybrid owner\'s manuals — <b>2019–2021: engine 7.1 qt, inverter (power control unit) 2.1 qt; 2022–2024: engine 6.4 qt, inverter 1.7 qt</b> — do not use one figure for the whole run. The loops are filled and bled separately. The Zerex is a concentrate — mix 50/50 with distilled water; the Toyota bottle is premix. <b>Trap:</b> 00272-1LLAC-01 is the old RED Long Life concentrate — not SLLC.'
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink), bottle <b>00272-SLLC2</b>, in TWO loops that both take it. Capacities SPLIT by year in the RAV4 Hybrid owner\'s manuals — <b>2019–2021: engine 7.1 qt, inverter (power control unit) 2.1 qt; 2022–2025: engine 6.4 qt, inverter 1.7 qt</b> — do not use one figure for the whole run. The loops are filled and bled separately. The Zerex is a concentrate — mix 50/50 with distilled water; the Toyota bottle is premix. <b>Trap:</b> 00272-1LLAC-01 is the old RED Long Life concentrate — not SLLC.'
       },
       {
-        partId: 'transmission-fluid', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
-        title: 'Transmission Fluid (ATF WS) — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid eCVT)',
+        partId: 'transmission-fluid', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+        title: 'Transmission Fluid (ATF WS) — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid eCVT)',
         oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
         rows: [
           { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
@@ -26537,8 +26537,8 @@
         companion: 'The hybrid transaxle takes <b>Toyota Genuine ATF WS only</b> — quart bottle <b>00289-ATFWS</b> (Toyota\'s own bulletin parts lists carry this number for ATF WS; there is no Toyota gallon SKU — multi-packs are bundles of quarts). Reference capacity <b>4.1 qt (3.9 L)</b> per the RAV4 Hybrid owner\'s manual, which warns any other fluid can cause noise, vibration or damage. <b>AISIN ATF-0WS</b> is AISIN\'s own WS-spec fluid. This power-split eCVT is NOT a belt-CVT — never use CVT fluid, and note the newer Toyotas\' e-Transaxle Fluid TE does NOT apply to this generation. No verified specific listing yet — grey rows.'
       },
       {
-        partId: 'differential-fluid', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
-        title: 'Rear Electric Motor Fluid (ATF WS, AWD) — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        partId: 'differential-fluid', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+        title: 'Rear Electric Motor Fluid (ATF WS, AWD) — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
         rows: [
           { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
@@ -26547,8 +26547,8 @@
         companion: 'The rear differential is a sealed <b>rear electric motor</b> unit with its OWN fill: <b>1.8 qt (1.7 L)</b> of the same <b>Toyota Genuine ATF WS</b>, per the RAV4 Hybrid owner\'s manual. A front-transaxle-only service is incomplete on these AWD cars. It is not hypoid gear oil. No verified specific listing yet — grey rows.'
       },
       {
-        partId: 'brake-fluid', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
-        title: 'Brake Fluid — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        partId: 'brake-fluid', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+        title: 'Brake Fluid — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
         rows: [
           { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
@@ -26558,8 +26558,8 @@
         companion: 'Spec verified in the RAV4 Hybrid owner\'s manual: <b>FMVSS No.116 DOT 3 or SAE J1703 / DOT 4 or SAE J1704</b> — DOT 3 OR DOT 4; summaries that say DOT 3 only drop the manual\'s DOT 4 allowance. Toyota\'s own bottle is DOT 3, <b>00475-1BF03</b>. Use only newly opened fluid, and never DOT 5 silicone.'
       },
       {
-        partId: 'car-battery-12v', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
-        title: '12V Auxiliary Battery — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        partId: 'car-battery-12v', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+        title: '12V Auxiliary Battery — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid)',
         oemBrand: 'BCI Group', oemPart: 'H4 (140R / LN1)',
         rows: [
           { brand: 'Toyota TrueStart', part: '00544-H4470-TS (H4)', price: '—', where: 'Amazon', nolisting: true },
@@ -26584,8 +26584,8 @@
         companion: 'This is the 12-volt <b>auxiliary</b> battery — a vented calcium battery (no primary Toyota source calls it AGM) in the <b>right-hand side of the luggage compartment</b>; reattach the exhaust hose and plug after the swap, or hydrogen can leak into the cabin. Toyota TCMC Bulletin 2024-001 verifies the TrueStart <b>00544-H4470-TS</b> (H4, 470 CCA) for the 2019+ RAV4 HV by name. The factory 28800- number is held. <b>Trap:</b> the gas RAV4\'s under-hood H6 battery does NOT serve as the hybrid aux spec.'
       },
       {
-        partId: 'front-brake-pads', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
-        title: 'Front Brake Pads — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        partId: 'front-brake-pads', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+        title: 'Front Brake Pads — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '04465-33480',
         rows: [
           { brand: 'Akebono', part: 'ACT2076 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
@@ -26607,8 +26607,8 @@
         companion: 'Japan-built pad kit <b>04465-33480</b> — Toyota\'s FMPC brake chart, with rotor 43512-33150 and shim kit 04945-33300 (fit kit changes to 04945-42100 from June 2022 production; the pad does not). Toyota\'s TCMC premium service kit for this pad is 04465-AZ227. Maker cross: Akebono ProACT <b>ACT2076</b> (FMSI D2076). <b>RAV4 Prime cars take completely different front brakes</b> — see the Prime entry. No verified specific listing yet — grey rows.'
       },
       {
-        partId: 'rear-brake-pads', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
-        title: 'Rear Brake Pads — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+        title: 'Rear Brake Pads — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '04466-42080',
         rows: [
           { brand: 'Akebono', part: 'ACT1879 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
@@ -26630,8 +26630,8 @@
         companion: 'Japan-built rear pad kit <b>04466-42080</b> — Toyota\'s FMPC brake chart, with rear rotor 42431-78010; shim kit 04948-33060 and fit kit 04946-02120 are shared across origins. The rear calipers carry the electric parking brake — put the EPB in service mode before retracting the pistons; never force them back. No verified specific listing yet — grey rows.'
       },
       {
-        partId: 'wiper-blades', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2024,
-        title: 'Wiper Blades — 2019–2024 Toyota RAV4 Hybrid (2.5L Hybrid)',
+        partId: 'wiper-blades', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+        title: 'Wiper Blades — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid)',
         oemBrand: 'Toyota (OEM)', oemPart: '26 in (driver) / 16 in (passenger) / 12 in (rear)',
         rows: [
           { brand: 'Toyota (OEM)', part: 'Driver blade — 26 in', price: '—', where: 'Amazon', nolisting: true },
@@ -30837,6 +30837,889 @@
           { brand: 'Subaru (OEM)', part: '22401AA940', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Set of 4, Laser Iridium — the 2025 Legacy owner manual (Electrical System) specifies NGK <b>DILKAR7Q8</b> for the 2.5L, the same plug type as 2020–2024, and DENSO\'s own OE cross-reference ties that type to Subaru number <b>22401AA940</b> — so the 2020–2024 plug carries into 2025. (The existing entry covers 2020–2024; this entry closes the 2025 gap.) <b>2.5L ONLY:</b> the 2025 2.4L Turbo still specifies NGK SILKFR8A6 per the same manual page, but its Subaru box number remains unverified and held. No verified specific listing yet — grey rows.'
+      },
+
+      // Batch 238: Camry Hybrid XV70+XV50 (10) — RAV4 Hybrid oil/plugs dropped, covered by extended shared entries — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+        title: 'Oil Filter — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on canister filter <b>90915-YZZN1</b> (supersedes 90915-YZZF2 / 90915-10009) — Toyota TSB <b>T-SB-0104-21 Rev. 2</b> lists this filter plus drain-plug gasket <b>90430-12031</b> for Camry HV 2018–2024 with the A25A-FXS hybrid engine. Oil is <b>SAE 0W-16</b> — capacity 4.8 qt with filter (2024 manual: 4.5 qt). The Amazon row is the verified genuine 3-pack with drain washers for this exact number. <b>Trap:</b> the 2012–2017 Camry Hybrid takes a cartridge element (04152-YZZA6), NOT this spin-on — do not cross the generations.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+        title: 'Cabin Air Filter — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Deodorizing cabin element <b>87139-0E040</b> per the Toyota catalog for the XV70 Camry, all versions including the Hybrid; maker cross FRAM <b>CF12157</b>. <b>Trap:</b> 87139-07010 is the XV40/XV50 cabin element — it does NOT fit this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+        title: 'Spark Plugs — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+        rows: [
+          { brand: 'DENSO', part: 'FC16HR-Q8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01289', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4, iridium, 120,000-mile interval. The 2018 Camry Hybrid owner\'s manual (OM06123U, Specifications) specifies <b>DENSO FC16HR-Q8, gap 0.031 in (0.8 mm)</b> — do not adjust the gap. FC16HR-Q8 (DENSO stock 3524) is Toyota <b>90919-01289</b> per Toyota\'s catalog, and Toyota service data for the A25A-FXS confirms it. <b>Rejected:</b> listings claiming 90919-01290 / FK20HR-Q11 for this car conflict with the manual, the service data and the catalog — the manual wins; do not order 01290. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+        title: 'Coolant / Antifreeze — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink, 50/50 premix), gallon bottle <b>00272-SLLC2</b> — the Camry Hybrid manuals specify Toyota SLLC for BOTH the engine circuit and the separate inverter / power-control-unit circuit, and both take the same pink coolant. The loops are filled and bled separately. Do not mix with green coolant or the old red Long Life coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+        title: 'Front Brake Pads — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-33480',
+        rows: [
+          { brand: 'Akebono', part: 'ACT2076 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-33480', price: '—', where: 'eBay', nolisting: true }
+        ],
+        qualifier: {
+          question: 'Where was your Camry built?',
+          helpText: 'The ONLY front-pad split on this car is build origin — hybrid and gas take the SAME pads. Check the first character of the VIN: J = Japan-built; 2 or 4 = North America-built. Never order one origin\'s Toyota number for the other origin\'s car.',
+          options: [
+            { label: 'Japan-built (VIN starts with J)', useEntry: true },
+            { label: 'North America-built (VIN starts with 2 or 4)', oemBrand: 'Toyota (OEM)', oemPart: '04465-0E060',
+              rows: [
+                { brand: 'Akebono', part: 'ACT2076 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
+                { brand: 'Toyota (OEM)', part: '04465-0E060', price: '—', where: 'eBay', nolisting: true }
+              ],
+              note: 'North America-built cars take <b>04465-0E060</b>. The pad SHAPE (Akebono ProACT ACT2076) is shared across both origins — the Toyota compound and hardware are what split by origin, so order your origin\'s Toyota number.' }
+          ]
+        },
+        companion: 'Japan-built pad kit <b>04465-33480</b>; North America-built cars take <b>04465-0E060</b> — present BOTH, per Toyota\'s brake-pad application chart pattern for the A25A platform (the chart splits these two numbers only by Japan vs North America production, gas and hybrid same pad; corroborated for the platform sibling RAV4 in this catalog). Maker cross: Akebono ProACT <b>ACT2076</b> / Brembo P83172 cross both numbers for 2018+ Camry including the Hybrid. <b>Check your VIN\'s first character before ordering</b> — neither number is settled for your car until you do. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Oil Filter (Cartridge) — 2012–2017 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA6',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0044AZ426?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '04152-YZZA6', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Replaceable CARTRIDGE element <b>04152-YZZA6</b> (04152-37010 family; supersedes 04152-YZZA3) — the XV50 2.5L gas and Hybrid share the 2AR cartridge housing, and the Hybrid\'s 2AR-FXE takes this element. The Amazon row is the verified genuine Toyota element listing for this exact number. <b>Trap:</b> this is a cartridge, NOT the 2018+ XV70 Hybrid\'s spin-on 90915-YZZN1 — do not cross the generations. Evidence note: corroborated by multiple catalogs/listings in the research pass; a direct Toyota catalog-page confirm is flagged for the next verify rotation.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Engine Air Filter — 2012–2017 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-0V020',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-0V020', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-0V020', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'FRAM', part: 'CA10677', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Hybrid element <b>17801-0V020</b> — fitment named for Camry Hybrid 2012–2017 (also Avalon Hybrid 2013–2018, RAV4 gas 2013–2018, Lexus ES300h); crosses FRAM <b>CA10677</b> / EPAuto GP677, co-crossed Toyota numbers 17801-38010 / 17801-38011. <b>Traps:</b> NOT 17801-F0020 (that is the 2018–2024 XV70 Hybrid element) and NOT the gas XV50\'s 17801-28030 family. No verified specific listing yet — grey rows (an unbranded combo-kit listing seen in research was not pinned).'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Cabin Air Filter — 2012–2017 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-07010',
+        rows: [
+          { brand: 'EPAuto', part: 'CP285 (CF10285)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B01AXAB7YE?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '87139-07010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-07010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin element <b>87139-07010</b> (service number family 87139-YZZ20; FRAM CF10285 cross) for the XV50 Camry including the Hybrid — confirmed by maker catalog fitment naming the 2017 Camry Hybrid against OE 87139-07010, plus ECOGARD/EPAuto crosses. The EPAuto CP285 Amazon row is verified: its OEM cross list includes 87139-07010 and its fitment names Camry 2012–2017. <b>Trap:</b> 87139-0E040 is the 2018+ XV70 element — it does NOT fit this car.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Spark Plugs — 2012–2017 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-01259',
+        rows: [
+          { brand: 'DENSO', part: 'FK16HR-A8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-01259', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4, iridium, 120,000-mile interval. The 2015 and 2016 Camry Hybrid owner\'s manuals (OM33A87U / OM33C35U) specify <b>DENSO FK16HR-A8, gap 0.031 in (0.8 mm)</b>, and Toyota service data for the 2AR-FXE (02.2012–04.2015 and 04.2015+) confirms FK16HR-A8. FK16HR-A8 is Toyota <b>90919-01259</b>. <b>Trap:</b> the GAS XV50 2.5L takes DENSO SK16HR11 = 90919-01233 — a different plug; do NOT copy the gas entry onto the Hybrid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2012, y1: 2017,
+        title: 'Coolant / Antifreeze — 2012–2017 Toyota Camry Hybrid (2.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Toyota <b>Super Long Life Coolant</b> (pink, 50/50 premix), gallon bottle <b>00272-SLLC2</b> — the XV50 Hybrid manuals specify Toyota SLLC for BOTH the engine circuit and the separate inverter circuit, and both take the same pink coolant. The loops are filled and bled separately. Do not mix with green coolant or the old red Long Life coolant. No verified specific listing yet — grey rows.'
+      },
+      // Batch 239: Prius family depth (12) — built 2026-12-07.
+{
+        partId: 'ignition-coils', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Ignition Coils — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-02265',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90919-02265', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90919-02265', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'DENSO', part: '673-1306', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: '673-1306', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sold each — the car takes <b>four</b>. Toyota <b>90919-02265</b> is the current number; it supersedes 90919-02240. <b>DENSO 673-1306</b> is the aftermarket number — DENSO is the OE supplier for this vehicle, and its coil appears in Prius c catalog interchange lists for 90919-02240 / 90919-02265. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'drain-plug-gasket', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+        title: 'Oil Drain Plug Gasket — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90430-12031',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90430-12031', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90430-12031', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The standard Toyota 12 mm oil drain plug gasket, <b>90430-12031</b> — the same gasket used across most Toyotas, including the Prius c. Replace it at every oil change; reusing a crushed gasket is how drain plugs start to weep. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Transmission Fluid (ATF WS) — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS (6-pack)', price: '—', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07BZ2HZ6W?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Gen4 eCVT transaxle takes <b>Toyota Genuine ATF WS only</b> (00289-ATFWS, JWS 3324) — Toyota TSB T-SB-0006-11 lists the Prius as ATF-WS equipped. The Amazon row is the verified <b>6-quart pack</b> for this exact number. <b>Traps:</b> ATF Type T-IV (00279-000T4) and CVT FE fluid are NOT substitutes for WS. No verified specific eBay listing yet — grey row.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Brake Fluid — 2016–2022 Toyota Prius (1.8L Hybrid, DOT 3)',
+        oemBrand: 'Toyota spec', oemPart: 'DOT 3 (SAE J1703 / FMVSS No.116 DOT 3)',
+        rows: [
+          { brand: 'Toyota spec', part: 'DOT 3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'DOT 3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec per the Gen4 Prius repair manual: <b>SAE J1703 or FMVSS No.116 DOT 3</b> brake fluid. <b>Honest note:</b> no Toyota bottle part number is printed here — the bottle number was not verified against a primary Toyota source for this car in this pass, so the entry is published on the spec only. Use only newly opened fluid and <b>never DOT 5 silicone</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'water-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Engine Water Pump (Electric) — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '161A0-39035',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '161A0-39035', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '161A0-39035', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Electric engine water pump, Toyota <b>161A0-39035</b> — Toyota EPC-derived fitment lists it for the 2016–2022 Prius (ZVW50 / ZVW55, including AWD-e) and the 2017–2022 Prius Prime. <b>Trap:</b> the Gen3 pump does NOT fit this car — the Gen3 AISIN WPT-190 / Toyota 161A0-29015 is a different pump, whatever listings claim. This is the ENGINE loop pump only; the inverter has its own pump (see Inverter Water Pump). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'inverter-water-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+        title: 'Inverter Water Pump — 2016–2022 Toyota Prius (1.8L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'G9040-47040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'G9040-47040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'G9040-47040', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Inverter (hybrid system) water pump assembly, Toyota <b>G9040-47040</b> — Toyota EPC-derived fitment lists it for the 2016–2022 Prius (including AWD-e) and the 2017–2022 Prius Prime. <b>Traps:</b> the Gen3 inverter pump G9040-47090 and the Gen2-era G9020-47031 are different parts — do not carry them over. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'drain-plug-gasket', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Oil Drain Plug Gasket — 2023–2026 Toyota Prius (2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90430-12031',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90430-12031', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90430-12031', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Oil pan drain plug gasket, Toyota <b>90430-12031</b> — Toyota TSB T-SB-0104-21\'s parts table lists "90430-12031, Gasket (For Oil Pan Drain Plug), Qty 1" for the 2023–2024 Prius and Prius Prime with the 2.0L M20A-FXS. Replace it at every oil change. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Brake Fluid — 2023–2026 Toyota Prius (2.0L Hybrid, DOT 3)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Toyota Genuine DOT 3 Brake Fluid, <b>00475-1BF03</b> (12 oz) — Toyota technical documents filed with NHTSA repeatedly list this number as the Genuine DOT 3 bottle, and the Gen5 Prius spec is <b>SAE J1703 / FMVSS No.116 DOT 3</b> (confirm on the reservoir cap). The Amazon row reuses the verified listing already carried in this catalog for this exact bottle. Use only newly opened fluid and <b>never DOT 5 silicone</b>. No verified specific eBay listing yet — grey row.'
+      },
+      {
+        partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+        title: 'Hybrid Battery Cooling Filter — 2023–2026 Toyota Prius (2.0L Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'G92DH-47070',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'G92DH-47070', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'G92DH-47070', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Hybrid (HV) battery cooling air intake filter, Toyota <b>G92DH-47070</b> — listed for the 2016–2026 Prius / C-HR hybrid HV battery cooling intake. <b>Verify by VIN before ordering:</b> Gen5 (MXWH60/65) applicability comes from that broad 2016–2026 listing, not a Gen5-specific Toyota page, so confirm this number against your VIN. A clogged filter starves the hybrid battery of cooling air. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2023, y1: 2026,
+        title: 'Engine Air Filter — 2023–2026 Toyota Prius Prime (2.0L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F2060',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-F2060', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-F2060', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Same engine air filter as the Gen5 Prius: Toyota <b>17801-F2060</b> — the original number 17801-24040 superseded to 17801-F2060, consistent across independent parts-page compilations for the 2023–2025 Prius / Prius Prime 2.0L M20A-FXS and confirmed for the sibling M20A-FXS Corolla Cross Hybrid. <b>Traps:</b> the gas-model 17801-F0020 and the Gen4 Prius 17801-21060 are different filters — do not carry them over. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2023, y1: 2026,
+        title: 'Brake Fluid — 2023–2026 Toyota Prius Prime (2.0L Plug-In Hybrid, DOT 3)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Same brake fluid as the Gen5 Prius: Toyota Genuine DOT 3 Brake Fluid, <b>00475-1BF03</b> (12 oz), spec <b>SAE J1703 / FMVSS No.116 DOT 3</b>. The Amazon row reuses the verified listing already carried in this catalog for this exact bottle. Use only newly opened fluid and <b>never DOT 5 silicone</b>. No verified specific eBay listing yet — grey row.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2023, y1: 2026,
+        title: 'Wiper Blades — 2023–2026 Toyota Prius Prime (2.0L Plug-In Hybrid)',
+        oemBrand: 'Toyota (OEM)', oemPart: '85222-12A90 (driver)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '85222-12A90 (driver, 28 in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '85222-12A90 (driver, 28 in)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Same wiper numbers as the Gen5 Prius. Driver (front left) blade: Toyota <b>85222-12A90</b>, <b>28 in / 700 mm</b>, 9x3 hook — named for the 2023 Prius in multiple Trico OE-cross listings and in 2024/2025 Prius parts compilations, and the Prime shares the Gen5 body. <b>Held:</b> the passenger blade size is not printed here — published sizes for this car conflict and were not settled on a primary Toyota source in this pass. No verified specific listing yet — grey rows.'
+      },
+      // Batch 240: Genesis GV70 depth (13) — built 2026-12-07.
+{
+        partId: 'engine-oil', make: 'Genesis', model: 'GV70', engine: '2.5L Turbo', y0: 2022, y1: 2025,
+        title: 'Engine Oil — 2022–2025 Genesis GV70 (2.5L Turbo)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'SAE 0W-30 full synthetic, API SN PLUS/SP or ILSAC GF-6',
+        rows: [
+          { brand: 'Genesis (OEM spec)', part: '0W-30 full synthetic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM spec)', part: '0W-30 full synthetic', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the GV70 owner manual\'s lubricants table (read directly): the 2.5 T-GDI takes <b>SAE 0W-30 full synthetic, API SN PLUS/SP or ILSAC GF-6</b>, capacity <b>6.5 US qt (6.2 L)</b> with filter. Replace every <b>8,000 mi / 12 months</b> under normal use (Genesis Quick Reference Guide). <b>Note:</b> full synthetic is required — running a lower-grade oil forces the severe schedule (5,000 mi / 6 months). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Genesis', model: 'GV70', engine: '3.5L Twin-Turbo V6', y0: 2022, y1: 2025,
+        title: 'Engine Oil — 2022–2025 Genesis GV70 (3.5L Twin-Turbo V6)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'SAE 0W-30 full synthetic, API SN PLUS/SP or ILSAC GF-6',
+        rows: [
+          { brand: 'Genesis (OEM spec)', part: '0W-30 full synthetic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM spec)', part: '0W-30 full synthetic', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the GV70 owner manual\'s lubricants table (read directly): the 3.5 T-GDI takes <b>SAE 0W-30 full synthetic, API SN PLUS/SP or ILSAC GF-6</b>, capacity <b>7.4 US qt (7.0 L)</b> with filter. <b>Trap:</b> the manual\'s 5W-30 ACEA A5/B5 line is for Middle East cars only — US cars use 0W-30. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Genesis', model: 'GV70', engine: '2.5L Turbo', y0: 2022, y1: 2025,
+        title: 'Oil Filter — 2022–2025 Genesis GV70 (2.5L Turbo)',
+        oemBrand: 'Hyundai/Genesis (OEM)', oemPart: '26350-2T000',
+        rows: [
+          { brand: 'Hyundai/Genesis (OEM)', part: '26350-2T000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Genesis (OEM)', part: '26350-2T000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cartridge service kit — Genesis <b>26350-2T000</b>, named for the GV70 2.5T in GV70-specific fitment coverage (Go-Parts GV70 2.5L G4KR coverage and 2021–2025 G80/GV80/GV70 Smartstream FR coverage), and already catalogued in this Finder for the longitudinal GV80 2.5T from Smartstream FR service coverage. Engine oil: <b>0W-30 full synthetic, 6.5 qt</b> per the GV70 owner manual. <b>Trap:</b> the transverse 26350-2S000 does NOT fit this longitudinal car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+        title: 'Automatic Transmission Fluid — 2022–2025 Genesis GV70 (ATF SP-IV-RR)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'GS ATF SP-IV-RR (Genesis/Hyundai genuine ATF SP-IV-RR)',
+        rows: [
+          { brand: 'Genesis (OEM spec)', part: 'ATF SP-IV-RR', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM spec)', part: 'ATF SP-IV-RR', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the GV70 owner manual\'s lubricants table (read directly), both engines: the 8-speed automatic takes <b>GS ATF SP-IV-RR / Genesis-Hyundai genuine ATF SP-IV-RR</b>, total capacity <b>9.7 US qt (9.2 L)</b>. Under normal usage Genesis requires no check or service; under severe usage replace every <b>60,000 mi</b> (manual severe schedule). Do not substitute a generic multi-vehicle ATF that does not name the SP-IV-RR specification. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+        title: 'Front Differential Oil (AWD) — 2022–2025 Genesis GV70 (GL-5 75W/85)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'Hypoid gear oil API GL-5, SAE 75W/85',
+        rows: [
+          { brand: 'Genesis (OEM spec)', part: 'Hypoid gear oil API GL-5 SAE 75W/85', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM spec)', part: 'Hypoid gear oil API GL-5 SAE 75W/85', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, AWD cars only — the GV70 owner manual\'s lubricants table (read directly) specifies <b>hypoid gear oil API GL-5, SAE 75W/85</b> (SK HK Syn Gear Oil 75W85 FM Plus or equivalent) for the front differential, capacity <b>0.71 ± 0.026 US qt (0.67 L)</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+        title: 'Rear Differential Oil — 2022–2025 Genesis GV70 (GL-5 75W/85)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'Hypoid gear oil API GL-5, SAE 75W/85',
+        rows: [
+          { brand: 'Genesis (OEM spec)', part: 'Hypoid gear oil API GL-5 SAE 75W/85', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM spec)', part: 'Hypoid gear oil API GL-5 SAE 75W/85', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the GV70 owner manual\'s lubricants table (read directly) specifies <b>hypoid gear oil API GL-5, SAE 75W/85</b> (SK HK Syn Gear Oil 75W85 FM Plus or equivalent) for the rear differential, capacity <b>1.27 ± 0.05 US qt (1.2 L)</b>. Under severe usage replace at <b>72,000–80,000 mi</b>. <b>Note:</b> 3.5T cars with the electronic limited-slip differential take a different fluid in the e-LSD unit — see the separate e-LSD entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+        title: 'Transfer Case Oil (AWD) — 2022–2025 Genesis GV70 (SHELL TF0870B)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'SHELL TF0870B',
+        rows: [
+          { brand: 'Genesis (OEM spec)', part: 'SHELL TF0870B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM spec)', part: 'SHELL TF0870B', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, AWD cars only — the GV70 owner manual\'s lubricants table (read directly) specifies <b>SHELL TF0870B</b> for the transfer case, in two fills: <b>Gear/Clutch 0.44 ± 0.022 US qt (0.42 L)</b> plus <b>Actuator 0.28 ± 0.011 US qt (0.27 L)</b>. Genesis requires no check or service under normal use — this spec is listed so the correct fluid is on hand if the case is opened. <b>Trap:</b> TF0870B is NOT interchangeable with the e-LSD\'s TF0870C. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'e-lsd-fluid', make: 'Genesis', model: 'GV70', engine: '3.5L Twin-Turbo V6', y0: 2022, y1: 2025,
+        title: 'e-LSD Oil — 2022–2025 Genesis GV70 3.5T with Electronic Limited-Slip Differential (SHELL TF0870C)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'SHELL TF0870C',
+        rows: [
+          { brand: 'Genesis (OEM spec)', part: 'SHELL TF0870C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM spec)', part: 'SHELL TF0870C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the GV70 owner manual\'s lubricants table (read directly): the electronic limited-slip differential takes <b>SHELL TF0870C</b>, capacity <b>0.43 ± 0.016 US qt (0.41 L)</b>. <b>Disclosure:</b> the e-LSD is fitted only on equipped 3.5T trims (e.g. Sport Prestige) — confirm the car has it before ordering. <b>Trap:</b> TF0870C is NOT interchangeable with the transfer case\'s TF0870B, and it is not the rear differential\'s GL-5 75W/85 gear oil. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+        title: 'A/C Refrigerant & Compressor Oil — 2022–2025 Genesis GV70 (R-1234yf)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'R-1234yf, 625 ± 25 g (22.05 ± 0.88 oz); PAG compressor oil, 100 ± 10 g',
+        rows: [
+          { brand: 'Genesis (OEM spec)', part: 'R-1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM spec)', part: 'R-1234yf refrigerant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry from the GV70 owner manual\'s A/C System table (read directly): refrigerant <b>R-1234yf, 625 ± 25 g (22.05 ± 0.88 oz)</b>; compressor lubricant <b>PAG, 100 ± 10 g (3.52 ± 0.35 oz)</b>. <b>Disclosure:</b> the 2026 manual adds a market-dependent "Type B" R-134a / 675 g variant — US 2022–2025 cars are R-1234yf per their manuals, but always confirm against the under-hood refrigerant label before charging. Never mix R-1234yf and R-134a systems. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+        title: 'Cabin Air Filter — 2022–2025 Genesis GV70 (FRAM CF10735)',
+        oemBrand: 'FRAM (manufacturer)', oemPart: 'CF10735 (FRAM) — OEM number held',
+        rows: [
+          { brand: 'FRAM', part: 'CF10735', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FRAM', part: 'CF10735', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Cabin element — FRAM <b>CF10735</b> is listed for the GV70 2022–2025 by two independent maker fitment sources (EPAuto CP735 fitment list; AirTechnik CF10735 compatibility list); crosses include WIX 24300 and EPAuto CP735, and maker cross lists name OEM numbers 97133-3M000 / 97133-J5000 / 97133-D2000 / 08790-3M000A among its replaces list. Replace every <b>12 months / ~16,000 mi</b> (manual schedule). <b>Disclosure:</b> the GV70-specific Genesis OEM element number was NOT primary-verified this pass (dealer catalogs conflict in secondary data), so the FRAM number headlines and the OEM number is held — match the old element before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+        title: 'Rear Brake Pads — 2022–2025 Genesis GV70',
+        oemBrand: 'Hyundai/Genesis (OEM)', oemPart: '58302-ARA00',
+        rows: [
+          { brand: 'Hyundai/Genesis (OEM)', part: '58302-ARA00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai/Genesis (OEM)', part: '58302-ARA00', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad set <b>58302-ARA00</b> — Brembo\'s own catalog data for its GV70 rear pad <b>P 30 152</b> lists the Genesis OE references <b>58302-ARA00 and 58302-ARA50</b>; aftermarket catalog data shows the rear axle shared across the 2.5T and 3.5T. <b>Disclosure:</b> if the box shows 58302-ARA50, that is the second OE number in the same Brembo cross — verify against the old pads / VIN before fitting. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'headlight-bulb', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+        title: 'Headlight / Exterior Bulbs — 2022–2025 Genesis GV70 (LED — No Replaceable Bulb)',
+        oemBrand: 'Genesis (OEM spec)', oemPart: 'LED — no replaceable bulb (integrated lamp unit)',
+        rows: [
+          { brand: 'Genesis (OEM spec)', part: 'LED integrated lamp unit', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis (OEM spec)', part: 'LED integrated lamp unit', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Honest spec entry from the GV70 owner manual\'s Bulb Wattage table (read directly): <b>every</b> exterior and interior lamp on this car — low/high headlamp, turn signal, DRL, stop, tail, reverse, license plate and high-mount stop — is <b>LED</b>. The manual\'s Light Bulbs section states LED lamps cannot be replaced as a single unit because they are an integrated unit; the lamp is replaced with the unit / dealer inspection. <b>Do not buy a halogen bulb number for this car — none exists.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+        title: 'Front Wiper Blades — 2022–2025 Genesis GV70 (26 in / 18 in)',
+        oemBrand: 'Genesis spec', oemPart: '26 in driver / 18 in passenger, hook arm (blade numbers held)',
+        rows: [
+          { brand: 'Genesis spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Genesis spec', part: '18 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front sizes verified by three agreeing sources: A-Premium\'s GV70 2022–2023 set is <b>26 in + 18 in, hook arm</b>, ANCO\'s catalog lists the 26 in blade for the GV70 2022–2023, and an independent wiper-size guide gives the same 26/18. Any quality 26 in + 18 in hook-fit pair matches the factory sizes. <b>Held:</b> the Genesis OEM blade numbers were not verified this pass (forum numbers found were for the G70 sedan and were not transferred), so no blade number is published here. No verified specific listing yet — grey rows.'
+      },
+      // Batch 241: Nissan Sentra 2020-25 + VW Jetta depth (17) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Oil Filter — 2020–2025 Nissan Sentra (2.0L)',
+        oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '15208-65F0E', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '15208-65F0E', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Nissan <b>15208-65F0E</b> for the B18 2.0L MR20DD; maker cross WIX 51358. Drain-plug washer 11026-JA00A. Oil: 0W-20, 4.1 L with filter. <b>Trap:</b> 15208-9E01A is cross-listed as an alternate — 65F0E is published as the B18 number here, so note the alternate and check by VIN. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Engine Air Filter — 2020–2025 Nissan Sentra (2.0L)',
+        oemBrand: 'Nissan (OEM)', oemPart: '16546-6LA0A',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '16546-6LA0A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '16546-6LA0A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Nissan <b>16546-6LA0A</b>; the WIX WA11216 listing states this OE number for the 2020–2027 Sentra 2.0L. Size 210×174×37 mm. Interval 30k mi / 36 mo (Nissan USA). <b>Trap:</b> 16546-4BA1A is Qashqai / X-Trail, NOT the B18 Sentra. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Spark Plugs — 2020–2025 Nissan Sentra (2.0L)',
+        oemBrand: 'DENSO (OE type)', oemPart: 'DXE22H11C (Nissan OE number held — not yet verified)',
+        rows: [
+          { brand: 'DENSO', part: 'DXE22H11C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'DXE22H11C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — factory standard type <b>DENSO DXE22H11C</b>, gap 1.1 mm (0.043 in), 105k mi interval, per the B18 Service Manual SDS. <b>Honest note:</b> Nissan\'s 22401- boxed number was not verified in this pass and is held, so the verified DENSO type carries this entry. <b>Traps:</b> NGK 93802 / DILKAR7Q11 is an unverified aftermarket cross, not OE; DILKAR6A11 / 22401-JA01B is B17-era and does not carry forward. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Coolant / Antifreeze — 2020–2025 Nissan Sentra (Nissan Long Life BLUE)',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Genuine Nissan Long Life Antifreeze/Coolant <b>BLUE</b>, pre-diluted 50/50 — <b>999MP-L25500P</b>, named for the 2024 Sentra B18 in NTB24-024C. Factory-fill life 105k mi / 7 yr. <b>Trap:</b> never mix with Nissan green coolant. <b>Held:</b> system capacity — secondary sources conflict, so no capacity is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+        title: 'Transmission Fluid (CVT) — 2020–2025 Nissan Sentra (NS-3 only)',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-NS300P / 999MP-CV0NS3 (NS-3)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-NS300P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-CV0NS3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Genuine Nissan CVT Fluid <b>NS-3 only</b> — the owner\'s manual cautions: no ATF, no manual-transmission fluid, do not mix. Numbers: <b>999MP-NS300P</b> (Nissan TSB parts table) and <b>999MP-CV0NS3</b> (NTB24-024C for the B18). <b>Held:</b> drain-and-fill quantity — not verified in this pass, so none is printed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.5T', y0: 2022, y1: 2024,
+        title: 'Oil Filter — 2022–2024 Volkswagen Jetta (1.5T)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '04E 115 561 AC',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '04E 115 561 AC', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '04E 115 561 AC', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — VW <b>04E 115 561 AC</b> (current), with <b>04E 115 561 H</b> noted: both are listed in VWGoA\'s 2022 Taos Service Xpress for the same DNKA engine the 2022+ Jetta carries, and the MANN W 712/95 family cross covers AC/B/D/H/T; a PartsGeek MANN listing for the 2023 Jetta 1.5L shows OE 04E 115 561 AC. This is a supersession pair, not two different filters. <b>Caveat:</b> this rests on the Taos DNKA document plus maker data, not a Jetta-specific VWGoA document — check by VIN. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.5T', y0: 2022, y1: 2024,
+        title: 'Cabin Air Filter — 2022–2024 Volkswagen Jetta (1.5T)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0 819 669',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '5Q0 819 669', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '5Q0 819 669', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — VW <b>5Q0 819 669</b>, the charcoal / electronic-regulation element: the only cabin filter in the VWGoA Taos document, listed for the A7 Jetta, and the MANN CUK 26 009 cross is listed for the 2024 Jetta. <b>Note:</b> carryover of the 1.4T car\'s 5Q0 819 644 A to 2022–24 is unverified, so it is not presented as this car\'s standard filter. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Volkswagen', model: 'Jetta', engine: '1.4T', y0: 2019, y1: 2021,
+        title: 'Spark Plugs — 2019–2021 Volkswagen Jetta (1.4T — BOTH designs)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '04E 905 601 B / 04E 905 602 D (both designs — see companion)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '04E 905 601 B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '04E 905 601 B', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '04E 905 602 D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '04E 905 602 D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>BOTH designs — check before you buy.</b> Design 1: VW <b>04E 905 601 B</b> = NGK PZKER7B8EGS (93231). Design 2: VW <b>04E 905 602 D</b> = NGK IKER7A8EGS (94224, named the actual OE manufacturer for the 2019–21 Jetta 1.4L, gap 0.030 in). No US primary source settles which design the US DGXA/DJXA engine takes, so both are presented — verify by VIN or by matching the plug in hand. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Volkswagen', model: 'Jetta', engine: '1.5T', y0: 2022, y1: 2024,
+        title: 'Spark Plugs — 2022–2024 Volkswagen Jetta (1.5T)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '05E 905 602',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '05E 905 602', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '05E 905 602', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — VW <b>05E 905 602</b> = NGK ILKER7A8EGS (95929); Bosch 0 241 145 525 cross. NGK\'s 2024 catalog lists 95929 for the 1.5 TSI. <b>Caveat:</b> no fetched primary source explicitly ties this number to the US DNKA engine code — verify by VIN before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+        title: 'Front Brake Pads — 2019–2024 Volkswagen Jetta (1.4T & 1.5T)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0 698 151 D/S/M family',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '5Q0 698 151 D/S/M family', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '5Q0 698 151 D/S/M family', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad set — VW <b>5Q0 698 151 D/S/M</b> family, via Brembo <b>P85147</b> (fitment explicitly 2019–2024 Jetta; crosses ATE 13046027852, Bosch 0986494660, Textar 2568303, TRW GDB2143, FMSI D1760), with kit continuity across the 1.4L and 1.5L cars. <b>Traps:</b> the second MQB family 5Q0 698 151 C/E/H belongs to larger-brake cars — do not merge the two; 5C0 698 151 A is Mk6 only. Confirm the PR code / rotor size before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+        title: 'Rear Brake Pads — 2019–2024 Volkswagen Jetta',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0 698 451 family',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '5Q0 698 451 family', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '5Q0 698 451 family', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad set — VW <b>5Q0 698 451</b> family (also 5QM 698 451 A), via TRW GDB2179 / Bosch 0 986 494 659 / Ferodo FDB4434 crosses with Jetta 2017– fitment. <b>Service note:</b> the rear brakes use an electronic parking brake — a scan tool is needed to retract it before the pads come out. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+        title: 'Front Brake Rotors — 2019–2024 Volkswagen Jetta (base car, 288 mm)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5C0 615 301 D',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '5C0 615 301 D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '5C0 615 301 D', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front rotor, base car — <b>288×25 mm, VW 5C0 615 301 D</b> (also A suffix), with explicit Mk VII 2019–2020 R-Line/S/SE/SEL 288 mm fitment. <b>SPLIT WARNING:</b> 312 mm rotors (5QM 615 301 A family) and 340 mm GLI rotors also exist — the 288 mm rotor is never universal for this car; check the PR-code sticker or measure the rotor before ordering. 2021–24 primary confirmation is thin; kit continuity supports the carryover. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+        title: 'Rear Brake Rotors — 2019–2024 Volkswagen Jetta (272 mm solid)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0 615 601 D family',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '5Q0 615 601 D family', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '5Q0 615 601 D family', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear rotor — <b>272 mm solid</b>; OEM cross family 5Q0 615 601 D, 5QM 615 601 C/E, 1K0 615 601 AA, 561 615 601 (Zimmermann 600.3241.52 / SKF VKBD 90041 S2 crosses); Brembo 08.B413.75 is the 272 mm size. <b>Trap:</b> the Mk6 rear sizes (253 / 230 mm) are NOT the Mk7 base car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — 2019–2024 Volkswagen Jetta (G12evo)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'G 12E 050 A2',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'G 12E 050 A2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'G 12E 050 A2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Coolant — <b>G12evo, VW TL 774 L</b>; VW <b>G 12E 050 A2</b> is the 1 L concentrate (maker data confirms TL 774-L / G 12E 050 A2). <b>Note:</b> the US gallon 50/50 premix number G12E0501GRTU is secondary-sourced only and is labeled as such — it is not headlined here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2024,
+        title: 'Automatic Transmission Fluid — 2019–2024 Volkswagen Jetta (8-speed Aisin 09S, non-DSG)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'G 055 540 A2',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'G 055 540 A2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'G 055 540 A2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'ATF — VW <b>G 055 540 A2</b> for the 8-speed Aisin <b>09S / AQ300</b> automatic (listed for the 2019–20 Jetta 1.4T 8-speed auto, 7.7 qt). <b>Not DSG:</b> the base Jetta is NOT a DSG car — VW\'s 2022 US maintenance schedule scopes DSG service to the Golf R / GTI / Jetta GLI only; the base car is the "automatic (only non-DSG)". <b>Disclosed tension:</b> the factory manual calls this a "permanent fill" while VW\'s 2022 US schedule lists an 80k mi fluid change for non-DSG automatics. Do NOT use the "AW TF-81SC" label — it conflicts. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2021,
+        title: '12V Battery — 2019–2021 Volkswagen Jetta (VIN Required)',
+        oemBrand: 'Volkswagen spec', oemPart: 'VIN Required (multiple VW numbers — see companion)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'VIN Required', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'VIN Required', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>VIN Required.</b> VWGoA lists every battery for this car as "*VIN Required": 2019 — <b>000 915 105 EB, 1S0 915 105 A, 6R0 915 105 B, 000 915 105 FC</b>; 2021 — <b>5K0 915 105 D</b> (000 915 105 FC = Varta EFB+ 70 Ah / 700 A, DIN L3). <b>SPLIT:</b> group size is NOT settled — H5/47 (650 CCA) and H6/48 AGM (760 CCA) are both listed for the same years, so no single group is presented here; match by VIN or by the label on the battery in the car. Replacement requires coding / registration (MQB energy management). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Volkswagen', model: 'Jetta', y0: 2019, y1: 2021,
+        title: 'Wiper Blades — 2019–2021 Volkswagen Jetta',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '17B 955 425 / 17B 955 425 A (driver) / 17B 955 426 / 17B 955 426 A (passenger)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: '17B 955 425 / 17B 955 425 A (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: '17B 955 426 / 17B 955 426 A (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'OEM blades per VWGoA Service Xpress — driver <b>17B 955 425</b> (2019) superseding to <b>17B 955 425 A</b> (2021); passenger <b>17B 955 426</b> → <b>17B 955 426 A</b>. <b>Held:</b> inch sizes — secondary sources conflict (26/18, 24/20, 24/19 and 24/18 all appear), so no inch size is printed; match the blades on the car. No verified specific listing yet — grey rows.'
+      },
+      // Batch 242: Honda Odyssey + HR-V depth (17) — built 2026-12-07.
+{
+        partId: 'cabin-air-filter', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2025,
+        title: 'Cabin Air Filter — 2018–2025 Honda Odyssey (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: '80291-T5R-A01',
+        rows: [
+          { brand: 'Honda (OEM)', part: '80291-T5R-A01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '80291-T5R-A01', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box. Honda element <b>80291-T5R-A01</b> — confirmed for the 2018–2025 Odyssey by multiple filter-maker catalogs (Service Pro / Premium Guard <b>PC6080</b> cross lists this Honda number with explicit 2018–2026 Odyssey 3.5L fitment; FRAM <b>CF11182</b> / ECOGARD <b>XC36080</b> family; K&N VF2033), and it is the identical element already verified in this catalog for the 2016–2022 HR-V and 2017+ CR-V. <b>Traps:</b> 80292-SDA-407 / 80292-TZ5-A41 are the OLD (pre-2018) Odyssey/Pilot element — do NOT use. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2025,
+        title: 'Front Brake Pads — 2018–2025 Honda Odyssey (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: '45022-THR-A01',
+        rows: [
+          { brand: 'Honda (OEM)', part: '45022-THR-A01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '45022-THR-A01', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad set <b>45022-THR-A01</b> — verified by two independent sources (a 5th-generation Odyssey brake write-up listing the OEM numbers, and the TRQ kit cross-reference 45022THRA01). FMSI <b>D2089</b> shape family. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2025,
+        title: 'Rear Brake Pads — 2018–2025 Honda Odyssey (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: '43022-TZ5-A11',
+        rows: [
+          { brand: 'Honda (OEM)', part: '43022-TZ5-A11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '43022-TZ5-A11', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad set <b>43022-TZ5-A11</b> — supersedes 43022-TZ5-A10 (Honda changed the rear pad design; A10 is the old number still seen in aftermarket crosses). FMSI <b>D1698</b> family. The electric parking brake must be put in service mode before the rear caliper pistons are retracted. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2025,
+        title: 'Front Brake Rotors — 2018–2025 Honda Odyssey (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: '45251-TK8-A02',
+        rows: [
+          { brand: 'Honda (OEM)', part: '45251-TK8-A02', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '45251-TK8-A02', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front disc <b>45251-TK8-A02</b> (supersedes -A00 / -A01) — a genuine-Honda listing confirms fitment including the 2018 Odyssey 3.5L; 320 mm vented front disc (matches the 12.6 in spec printed for the car). <b>Note:</b> the TK8 code is carried over from the prior generation — same disc, verified by the genuine-parts fitment list, not assumed. Sold each — replace in axle pairs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2025,
+        title: 'Coolant / Antifreeze — 2018–2025 Honda Odyssey (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: 'OL999-9011',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Honda <b>Long Life Antifreeze/Coolant Type 2</b> (blue, 50/50 premixed, 1-gallon bottle <b>OL999-9011</b>), the coolant Honda specifies for this Odyssey — the same Type 2 bottle already catalog-verified for the Passport / Ridgeline / MDX / RDX. Never mix in green or universal coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2025,
+        title: 'Transmission Fluid (ATF-Type 2.0) — 2018–2025 Honda Odyssey (3.5L V6, 10-Speed)',
+        oemBrand: 'Honda (OEM)', oemPart: '08200-9015 (ATF-Type 2.0)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '08200-9015', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '08200-9015', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>BOTH-DESIGNS / TRIM NOTE — read before ordering:</b> this Odyssey was sold with TWO automatics that take two different fluids, and the fluids are <b>NOT interchangeable</b>. The Honda-built <b>10-speed</b> — <b>ALL 2020–2025 Odyssey, plus 2018–2019 Touring and Elite only</b> — takes <b>Honda ATF-Type 2.0</b>, quart <b>08200-9015</b> (owner\'s-manual-based sources agree it must not be mixed; the bottle is already catalog-verified on the MDX / RDX 10-speed entries). The 2018–2019 LX / EX / EX-L have the ZF 9-speed and take ATF-Type 3.1 — see the separate entry. <b>Warning:</b> one secondary source found in this pass swapped that mapping; the manual-based mapping (10-speed = Type 2.0, 9-speed = Type 3.1) is the one that matches Honda\'s own Pilot / Passport documentation already in this catalog. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2019,
+        title: 'Transmission Fluid (ATF-Type 3.1) — 2018–2019 Honda Odyssey (3.5L V6, 9-Speed — LX / EX / EX-L only)',
+        oemBrand: 'Honda (OEM)', oemPart: '08200-9017 (ATF-Type 3.1)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '08200-9017', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '08200-9017', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>BOTH-DESIGNS / TRIM NOTE — 2018–2019 LX / EX / EX-L ONLY:</b> those trims have the <b>ZF 9HP 9-speed</b> and take <b>Honda ATF-Type 3.1</b>, quart <b>08200-9017</b> (bottle catalog-verified on the Passport / Pilot 9-speed entries). The fluid follows the gearbox, not the model year: 2018–2019 <b>Touring and Elite</b> have the 10-speed and take ATF-Type 2.0 (08200-9015, separate entry), and every 2020–2025 Odyssey is 10-speed / Type 2.0. The two fluids are <b>NOT interchangeable</b> and must never be mixed. <b>Warning:</b> one secondary source found in this pass swapped that mapping — the manual-based mapping here is the one that matches Honda\'s own Pilot / Passport documentation already in this catalog. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2025,
+        title: 'Brake Fluid (DOT 3) — 2018–2025 Honda Odyssey (3.5L V6)',
+        oemBrand: 'Honda (OEM)', oemPart: 'DOT 3 (Honda Heavy Duty)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'DOT 3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'DOT 3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Honda specifies <b>Honda Heavy Duty Brake Fluid DOT 3</b> for this generation (Honda service information names the DOT 3 bottle family as 08798-9008; the same spec-entry pattern as the Passport / Ridgeline). Replace <b>every 3 years regardless of mileage</b>. DOT 4 from a sealed container is a temporary top-up allowance only — flush back to DOT 3; <b>never DOT 5 silicone</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2025,
+        title: 'Wiper Blades — 2018–2025 Honda Odyssey (26 in / 22 in / 16 in rear)',
+        oemBrand: 'Honda spec', oemPart: '26 in driver / 22 in passenger / 16 in rear',
+        rows: [
+          { brand: 'Honda spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: '22 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — sizes consistent across every size source checked: <b>driver 26 in, passenger 22 in, rear 16 in</b>; front arms are Top Lock 19 mm fitment. Any quality blades in those sizes match the factory fitment. No Honda blade part number was verified in a primary source in this pass, so none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Honda', model: 'HR-V', engine: '1.8L', y0: 2016, y1: 2022,
+        title: 'Transmission Fluid (CVT — HCF-2) — 2016–2022 Honda HR-V (1.8L)',
+        oemBrand: 'Honda (OEM)', oemPart: '08200-HCF2 (HCF-2)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CVT cars take <b>Honda Genuine HCF-2 only</b>, quart <b>08200-HCF2</b> — Honda\'s own 2016 HR-V PDI / New Model Service Information bulletin states \"Use only Honda Genuine HCF-2 transmission fluid (P/N 08200-HCF2)\", and the 2018 owner\'s manual specifies HCF-2 and warns never to mix CVT fluids. <b>Traps:</b> ATF-Type 2.0 / Type 3.1 and DW-1 are stepped-automatic fluids — none belongs in this CVT. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Honda', model: 'HR-V', engine: '1.8L', y0: 2016, y1: 2022,
+        title: 'Coolant / Antifreeze — 2016–2022 Honda HR-V (1.8L)',
+        oemBrand: 'Honda (OEM)', oemPart: 'OL999-9011',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Honda <b>Long Life Antifreeze/Coolant Type 2</b> (blue, 50/50 premixed, 1-gallon bottle <b>OL999-9011</b>), the coolant the HR-V manuals specify — the same verified Type 2 bottle used across this catalog\'s Honda entries. Never mix in green or universal coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Honda', model: 'HR-V', engine: '1.8L', y0: 2016, y1: 2022,
+        title: 'Brake Fluid (DOT 3) — 2016–2022 Honda HR-V (1.8L)',
+        oemBrand: 'Honda (OEM)', oemPart: 'DOT 3 (Honda Heavy Duty)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'DOT 3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'DOT 3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Honda specifies <b>Honda Heavy Duty Brake Fluid DOT 3</b> for this HR-V (Honda service information names the DOT 3 bottle family as 08798-9008). Replace <b>every 3 years regardless of mileage</b>. DOT 4 from a sealed container is a temporary top-up allowance only — flush back to DOT 3; <b>never DOT 5 silicone</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Honda', model: 'HR-V', engine: '1.8L', y0: 2016, y1: 2018,
+        title: 'Front Brake Pads — 2016–2018 Honda HR-V (1.8L)',
+        oemBrand: 'Honda (OEM)', oemPart: '45022-T2G-A01',
+        rows: [
+          { brand: 'Honda (OEM)', part: '45022-T2G-A01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '45022-T2G-A01', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad set <b>45022-T2G-A01</b> — corroborated by the Zimmermann / Brembo OE cross lists (45022-T2G-A01 in the HR-V front fitment family; Akebono ACT1654 / FMSI <b>D1654</b>) plus the HR-V pad guide\'s 2016–2018 scoping. <b>Scope note:</b> this entry is published for <b>2016–2018 only</b> — 2019–2022 front-pad fitment was not confirmed by a primary source in this pass and is held for a dealer-catalog check rather than guessed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2023, y1: 2026,
+        title: 'Transmission Fluid (CVT — HCF-2) — 2023–2026 Honda HR-V (2.0L)',
+        oemBrand: 'Honda (OEM)', oemPart: '08200-HCF2 (HCF-2)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CVT cars take <b>Honda HCF-2 only</b>, quart <b>08200-HCF2</b> — the 2026 HR-V owner\'s manual specifies Honda HCF-2 for the CVT (change capacity <b>2.9 US qt 2WD / 3.7 US qt AWD</b>; Maintenance Minder sub-item 3), and warns never to mix CVT fluids. Same bottle as the 2016–2022 HR-V CVT entry. <b>Traps:</b> ATF-Type 2.0 / Type 3.1 and DW-1 are stepped-automatic fluids — none belongs in this CVT. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2023, y1: 2026,
+        title: 'Coolant / Antifreeze — 2023–2026 Honda HR-V (2.0L)',
+        oemBrand: 'Honda (OEM)', oemPart: 'OL999-9011',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — Honda <b>Long Life Antifreeze/Coolant Type 2</b> (blue, 50/50 premixed, 1-gallon bottle <b>OL999-9011</b>) — the 2025–2027 HR-V manuals print Type 2 coolant for this generation. Never mix in green or universal coolant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2023, y1: 2026,
+        title: 'Brake Fluid (DOT 3) — 2023–2026 Honda HR-V (2.0L)',
+        oemBrand: 'Honda (OEM)', oemPart: 'DOT 3 (Honda Heavy Duty)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'DOT 3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'DOT 3', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2026 HR-V manual lists <b>Honda Heavy Duty Brake Fluid DOT 3</b> for this generation (Honda service information names the DOT 3 bottle family as 08798-9008). Replace <b>every 3 years regardless of mileage</b>. DOT 4 from a sealed container is a temporary top-up allowance only — flush back to DOT 3; <b>never DOT 5 silicone</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2023, y1: 2026,
+        title: 'Rear Differential Fluid (AWD — DPSF-II) — 2023–2026 Honda HR-V (2.0L)',
+        oemBrand: 'Honda (OEM)', oemPart: '08200-9007 (DPSF-II)',
+        rows: [
+          { brand: 'Honda (OEM)', part: '08200-9007', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '08200-9007', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>AWD models only</b> — the HR-V manual specifies <b>Honda DPSF-II</b> for the AWD rear differential, change capacity <b>1.318 US qt</b>; Honda service information names the Dual Pump Fluid II bottle as <b>08200-9007</b> (the same DPSF-II bottle already catalog-verified on the MDX / RDX rear-differential entries). This is a clutch-pack fluid, not ordinary gear oil — do not substitute 75W-90. FWD HR-Vs have no rear differential and do not need this fluid. No verified specific listing yet — grey rows.'
+      },
+      // Batch 243: Hyundai Elantra 2021-25 + Kia Forte depth (16) — built 2026-12-07.
+{
+        partId: 'engine-air-filter', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: 'Engine Air Filter — 2021–2025 Hyundai Elantra (2.0L gas)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '28113-AA100',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '28113-AA100', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '28113-AA100', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Hyundai <b>28113-AA100</b>: A-Premium\'s maker OEM field and listings naming the 2021–2026 Elantra 2.0L/1.6L gas carry this number, and this catalog\'s Kona entry already asserts it as shared with the 2021+ Elantra. Crosses: FRAM CA12879 / WIX WA11233. <b>Scope:</b> gas cars only — listings explicitly exclude the Hybrid and the N. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: 'Cabin Air Filter — 2021–2025 Hyundai Elantra (2.0L gas)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Hyundai <b>97133-L1000</b> — FRAM\'s own cross for its CF12820 lists 97133-L1000 and names the Elantra 2021–2026. <b>Traps:</b> 97133-L0000 is the Sonata DN8 number, and 97133-N9100 appears only as an unconfirmed alternate in crosses — neither is published here. The expected 97133-AA000/AA100 numbers were found nowhere. The filter sits behind the glove box. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: 'Front Brake Pads — 2021–2025 Hyundai Elantra (2.0L gas)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '58101-AAA00',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '58101-AAA00', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '58101-AAA00', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad set <b>58101-AAA00</b> — convergent OE cross data for the FMSI D2302 pad names this number for the 2021–2026 Elantra (Kia equivalent 58101-ATA50); retailer fitments show the same pad shared with the Hybrid. <b>Honest note:</b> no Hyundai EPC page was fetched for this number in this pass, so confirm by VIN before ordering until a dealer-catalog check lands. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: 'Coolant / Antifreeze — 2021–2025 Hyundai Elantra (2.0L gas — Hyundai Pink)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '00232-19098 (Pink Antifreeze/Coolant, 1 gal)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '00232-19098', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '00232-19098', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Hyundai HMA TSB 25-EM-007H (Dec 2025) parts table for the CN7/CN7A lists <b>Pink Antifreeze/Coolant 00232-19098, 1 gal</b>. The owner manual specifies a <b>phosphate-based ethylene glycol</b> coolant, capacity <b>7.82 qt / 7.4 L</b>. <b>Trap:</b> 00232-19010 was NOT verified for the CN7 and is not published for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: 'Transmission Fluid (IVT) — 2021–2025 Hyundai Elantra (2.0L gas — SP-CVT1)',
+        oemBrand: 'Hyundai spec', oemPart: 'SP-CVT1 (bottle number held)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'SP-CVT1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'SP-CVT1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the CN7 owner manual specifies <b>Hyundai Genuine SP-CVT1</b> IVT fluid, capacity <b>6.87 qt / 6.5 L</b>. <b>Held:</b> the bottle part number (00232-19087 circulates unconfirmed) is not published until a Hyundai source verifies it. <b>Warning:</b> the Hybrid does NOT use this fluid — it has a 6-speed DCT with its own fluid (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: 'Wiper Blades — 2021–2025 Hyundai Elantra (24 in / 18 in)',
+        oemBrand: 'Hyundai spec', oemPart: '24 in driver / 18 in passenger (blade numbers held)',
+        rows: [
+          { brand: 'Hyundai spec', part: '24 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '18 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from the Bosch 2025 and HELLA 2026 wiper catalogs, which agree: <b>driver 24 in, passenger 18 in</b>. Any quality 24 in + 18 in hook-fit pair matches the factory sizes. <b>Trap:</b> one chart claims a 17 in passenger blade — an outlier against both maker catalogs. <b>Held:</b> the Hyundai blade part numbers were not verified, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+        title: '12V Battery — 2021–2025 Hyundai Elantra (2.0L gas — Group 47 / H5, size only)',
+        oemBrand: 'Hyundai spec', oemPart: 'Group 47 / H5 (~650–680 CCA)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Group 47 / H5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Group 47 / H5', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Size-only entry — the gas CN7 takes a <b>BCI Group 47 / H5</b> battery, roughly <b>650–680 CCA</b>. <b>Honest note:</b> sources conflict on battery type (flooded vs AGM/EFB), so no type and no Hyundai 37110- number is published — match the type and rating on the battery already in the car. <b>Scope:</b> gas cars only; do NOT apply this entry to the Hybrid. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'thermostat', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2023,
+        title: 'Thermostat / ITM — 2021–2023 Hyundai Elantra (2.0L — thermostat built into the ITM)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'Integrated Thermal Management Module (ITM) — no separate thermostat',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '25689-2J001QQH (ITM thermostat spring)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '25623-2J000QQH (thermostat-housing gasket)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This car has <b>NO conventional thermostat to buy</b>: Hyundai TSB 25-EM-007H states the CN7/CN7A 2.0L (production to mid-2023, DTC P218100) carries its thermostat <b>inside the Integrated Thermal Management Module (ITM)</b> — the thermostat and its housing are built into the module, so nothing is missing from this entry. The TSB\'s service parts are the ITM thermostat spring <b>25689-2J001QQH</b> and the thermostat-housing gasket <b>25623-2J000QQH</b>, shown in the rows. <b>Traps:</b> 25500-2E085 / 25500-2E000 are the 2017–2020 AD car\'s thermostat — do not carry them over. <b>Held:</b> the ITM assembly number and 2024–2025 ITM coverage were not verified, so this entry is scoped 2021–2023. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Hyundai', model: 'Elantra', engine: '1.6L', motor: 'Hybrid', y0: 2021, y1: 2025,
+        title: 'Oil Filter (Cartridge) — 2021–2025 Hyundai Elantra Hybrid (1.6L)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '26350-2M000',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '26350-2M000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '26350-2M000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Hybrid only.</b> CARTRIDGE filter <b>26350-2M000</b> — Baldwin/Parker\'s P40152 guide cross-references OE 26350-2M000 (also WIX WL10473, MAHLE OX 1121D) and lists by name the "Elantra 2021 1.6L Full Hybrid FHEV". It is a cartridge, not a spin-on. <b>Do not copy the gas car\'s filter question onto this car</b> — the Hybrid number is verified separately here. Hybrid oil: 0W-20, 4.02 qt / 3.8 L. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Elantra', engine: '1.6L', motor: 'Hybrid', y0: 2021, y1: 2025,
+        title: 'Coolant / Antifreeze — 2021–2025 Hyundai Elantra Hybrid (1.6L — two circuits)',
+        oemBrand: 'Hyundai spec', oemPart: 'Phosphate-based ethylene glycol (two circuits)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Hybrid only — TWO separate coolant circuits</b>, per the 2021 and 2025 Hybrid owner manuals: <b>engine 6.23 qt / 5.9 L</b> plus <b>inverter 2.22 qt / 2.1 L</b>, both the same <b>phosphate-based ethylene glycol</b> type as the gas car. <b>Do not lump this car in with the gas Elantra\'s single 7.4 L system</b> — the capacities and the service procedure differ. (The 00232-19098 Pink bottle was verified for the gas CN7 in TSB 25-EM-007H; it is not headlined here because no Hybrid-specific source was fetched for the bottle.) No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Elantra', engine: '1.6L', motor: 'Hybrid', y0: 2021, y1: 2025,
+        title: 'Transmission Fluid (DCT) — 2021–2025 Hyundai Elantra Hybrid (1.6L — HK D DCTF TGO-10)',
+        oemBrand: 'Hyundai spec', oemPart: 'HK D DCTF TGO-10 / TGO-10 PLUS (API GL-4, SAE 70W)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'HK D DCTF TGO-10', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'HK D DCTF TGO-10 PLUS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Hybrid only.</b> The Hybrid manuals specify <b>HK D DCTF TGO-10</b> (2021 manual) / <b>TGO-10 PLUS</b> (2025 manual), <b>API GL-4, SAE 70W</b>, capacity <b>1.7–1.8 qt</b> — the Hybrid runs a <b>6-speed DCT, NOT the IVT</b>. <b>Warning:</b> never put the gas car\'s SP-CVT1 IVT fluid in this transmission. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Forte', engine: '2.0L', y0: 2019, y1: 2024,
+        title: 'Transmission Fluid (IVT) — 2019–2024 Kia Forte (2.0L — SP-CVT1, UM018 CH130)',
+        oemBrand: 'Kia (OEM)', oemPart: 'UM018 CH130 (SP-CVT1)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'UM018 CH130', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'UM018 CH130', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Kia TSB TRA046 Rev 3 (2022) lists "19–23MY Forte (BDm) IVT — <b>SP-CVT1 — UM018 CH130</b>", corroborated by TSB TRA109 (2024, covering 2019–2024) and SA476; the manuals confirm the spec and the <b>7.1 qt / 6.7 L</b> capacity. <b>Trap:</b> UM090-CH042 is ATF SP-IV for the old 6-speed automatic — it is NOT SP-CVT1 and must never go in the BD IVT. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'Forte', engine: '2.0L', y0: 2019, y1: 2024,
+        title: '12V Battery — 2019–2024 Kia Forte (2.0L — Group 47/H5 AGM, 680 CCA)',
+        oemBrand: 'Kia (OEM)', oemPart: '37110-H5A00C',
+        rows: [
+          { brand: 'Kia (OEM)', part: '37110-H5A00C', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '37110-H5A00C', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Kia <b>37110-H5A00C</b> — <b>Group 47 / H5 AGM, 680 CCA, RC 100</b> per the Kia Battery Application Guide, verified there for <b>2019–2022</b>; for 2023–2024 the same H5 AGM 680 CCA fitment comes from secondary Interstate data and the OEM number is not yet Kia-confirmed for those years. <b>Trap:</b> the 1.6T Forte takes a different, flooded battery (37110-H5000U) — not this one. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Kia', model: 'Forte', engine: '2.0L', y0: 2019, y1: 2024,
+        title: 'Wiper Blades — 2019–2024 Kia Forte (26 in / 16 in)',
+        oemBrand: 'Kia spec', oemPart: '26 in driver / 16 in passenger (blade numbers held)',
+        rows: [
+          { brand: 'Kia spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '16 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from the Kia dealer wiper guide (both the 2019–22 and 2023–24 editions) plus Bosch: <b>driver 26 in, passenger 16 in</b>. The Forte is a sedan — there is no rear blade. Any quality 26 in + 16 in hook-fit pair matches the factory sizes. <b>Trap:</b> one guide claims an 18 in passenger blade — erroneous. <b>Held:</b> the Kia blade part numbers were not verified, so none is published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'Forte', engine: '2.0L', y0: 2019, y1: 2024,
+        title: 'Coolant / Antifreeze — 2019–2024 Kia Forte (2.0L — spec entry, bottle number held)',
+        oemBrand: 'Kia spec', oemPart: 'Phosphate-based ethylene glycol (bottle number held)',
+        rows: [
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene glycol', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'Phosphate-based ethylene glycol', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Forte manuals (2021 manual p.569; 2020 coolant section) specify a <b>phosphate-based ethylene glycol</b> coolant, capacity <b>6.6 L / 7.0 qt</b> with the IVT (manual-transmission cars 5.6 L). First change at 120k mi / 10 yr, then every 30k mi / 24 mo. <b>Held:</b> no bottle part number is published — UM020 CH263 pink is verified only for other Kias (EV6/Sportage/Telluride/Niro EV), never tied to the Forte BD, and 00232-19010 is Hyundai green concentrate with no Forte confirmation. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Kia', model: 'Forte', engine: '2.0L', y0: 2019, y1: 2024,
+        title: 'Engine Oil — 2019–2024 Kia Forte (2.0L — 5W-20 Full Synthetic)',
+        oemBrand: 'Kia spec', oemPart: '5W-20 full synthetic (API / ILSAC Latest)',
+        rows: [
+          { brand: 'Kia spec', part: '5W-20 full synthetic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '5W-20 full synthetic', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry (the oil companion to this car\'s existing filter/air/cabin/plug entries) — the Forte manuals (2020, 2021 and 2023 read directly) specify <b>5W-20 full synthetic, API/ILSAC Latest</b>, drain & refill <b>4.0 L / 4.2 qt</b>. <b>Trap:</b> aggregator pages claiming 0W-20 / 4.4 qt for the 2022–24 cars conflict with every manual checked — do not use them. No bottle part number is published — Kia does not verify one in the manuals. No verified specific listing yet — grey rows.'
       },
 
     ];
