@@ -403,19 +403,19 @@
   <script>
     // ================= DATA =================
     var MAKES_MODELS = {
-      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR Corolla', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser'],
+      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR Corolla', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser', 'bZ4X'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'Civic Si', 'Civic Type R', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport'],
       'Ford': ['F-150', 'F-250 Super Duty', 'F-350 Super Duty', 'F-450 Super Duty', 'F-550 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger', 'Transit'],
       'Chevrolet': ['Express', 'Silverado 1500', 'Silverado 2500HD', 'Silverado 3500HD', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer', 'Monte Carlo'],
       'GMC': ['Savana', 'Sierra 1500', 'Sierra 2500HD', 'Sierra 3500HD', 'Acadia', 'Yukon', 'Yukon XL', 'Canyon', 'Terrain'],
       'Buick': ['Encore', 'Envision', 'Encore GX', 'Envista', 'Enclave'],
       'Ram': ['1500', '2500', '3500', 'ProMaster'],
-      'Dodge': ['Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Journey'],
+      'Dodge': ['Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Hornet', 'Journey'],
       'Jeep': ['Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Gladiator', 'Renegade', 'Wagoneer'],
       'Nissan': ['Altima', 'Sentra', 'Rogue', 'Kicks', 'Versa', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada'],
-      'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX'],
-      'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Palisade', 'Kona', 'Venue'],
-      'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival'],
+      'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX', 'Solterra'],
+      'Hyundai': ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Ioniq 5', 'Palisade', 'Kona', 'Venue'],
+      'Kia': ['Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival', 'Niro', 'EV6'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Cadillac': ['Escalade', 'XT5', 'XT6', 'XT4', 'CT4', 'CT5'],
       'Lincoln': ['Navigator', 'Corsair', 'Nautilus', 'Aviator'],
@@ -506,7 +506,7 @@
       { name: 'Filters & Fluids', parts: [
         { id: 'oil-filter', name: 'Oil Filter' }, { id: 'engine-air-filter', name: 'Engine Air Filter' },
         { id: 'cabin-air-filter', name: 'Cabin Air Filter' }, { id: 'rear-cabin-air-filter', name: 'Rear Cabin Air Filter' }, { id: 'engine-oil', name: 'Engine Oil' },
-        { id: 'coolant-antifreeze', name: 'Coolant / Antifreeze' }, { id: 'transmission-fluid', name: 'Transmission Fluid' }, { id: 'brake-fluid', name: 'Brake Fluid' },
+        { id: 'coolant-antifreeze', name: 'Coolant / Antifreeze' }, { id: 'transmission-fluid', name: 'Transmission Fluid' }, { id: 'reduction-gear-fluid', name: 'Reduction Gear Fluid' }, { id: 'brake-fluid', name: 'Brake Fluid' },
         { id: 'power-steering-fluid', name: 'Power Steering Fluid' }, { id: 'washer-fluid', name: 'Windshield Washer Fluid' } ] },
       { name: 'Belts & Hoses', parts: [
         { id: 'serpentine-belt', name: 'Serpentine Belt' }, { id: 'water-pump-drive-belt', name: 'Water Pump Drive Belt' }, { id: 'belt-tensioner', name: 'Belt Tensioner' },
@@ -522,7 +522,7 @@
         { id: 'wiper-linkage', name: 'Wiper Linkage' }, { id: 'washer-pump', name: 'Windshield Washer Pump' },
         { id: 'windshield', name: 'Windshield' }, { id: 'side-mirror', name: 'Side Mirror' } ] },
       { name: 'Batteries (12V & Hybrid)', parts: [
-        { id: 'car-battery-12v', name: '12V Car Battery' }, { id: 'battery-terminal-ends', name: 'Battery Terminal Ends' },
+        { id: 'car-battery-12v', name: '12V Car Battery' }, { id: 'key-fob-battery', name: 'Key Fob Battery' }, { id: 'iccu', name: 'ICCU (Integrated Charging Control Unit)' }, { id: 'battery-terminal-ends', name: 'Battery Terminal Ends' },
         { id: 'hybrid-battery-pack', name: 'Hybrid Battery Pack' }, { id: 'hybrid-battery-fan', name: 'Hybrid Battery Cooling Fan' },
         { id: 'hybrid-battery-fan-filter', name: 'Hybrid Battery Fan Filter' },
         { id: 'battery-charger', name: 'Battery Charger / Maintainer' } ] },
@@ -29897,6 +29897,946 @@
           { brand: 'Mazda (OEM)', part: 'VAY0-26-43ZB', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Rear pad set <b>VAY0-26-43ZB</b> — Mazda bulletin (07/03/2025) Parts Information, applicable to 2023–2025 CX-50 including the 2025 Hybrid. This is the current modified rear pad (electric-parking-brake sticking/clunk fix); only the ZB suffix is verified — the pre-modification base number is not published. Put the EPB in service mode before pushing pistons back. No Brembo catalog number naming the CX-50 was verified. No verified specific listing yet — grey rows.'
+      },
+
+      // Batch 232: Mitsubishi Eclipse Cross depth (14) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Mitsubishi', model: 'Eclipse Cross', engine: '1.5L Turbo', y0: 2018, y1: 2025,
+        title: 'Oil Filter — 2018–2025 Mitsubishi Eclipse Cross (1.5L Turbo)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MZ690072',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MZ690072', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MZ690072', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Mitsubishi <b>MZ690072</b>: two manufacturer catalogs converge on it for this car — WIX fits its WL7134 to the Eclipse Cross (2017–2026) and lists MZ690072 in that filter\'s OE numbers, and MAHLE fits its OC 196 to the Eclipse Cross GK 1.5 T-Mivec with MZ690072 in its OE list; FRAM\'s own catalog independently fits its 7317 family to the Eclipse Cross 2018–20 / 2022–24. <b>Note:</b> 1230A182 is the global-market number inside the same interchange — the US service number published here is MZ690072. Note: there was no US 2021 Eclipse Cross. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Mitsubishi', model: 'Eclipse Cross', engine: '1.5L Turbo', y0: 2018, y1: 2025,
+        title: 'Engine Oil — 2018–2025 Mitsubishi Eclipse Cross (1.5L Turbo, 0W-20)',
+        oemBrand: 'Mitsubishi spec', oemPart: 'SAE 0W-20 (ILSAC)',
+        rows: [
+          { brand: 'Engine oil spec', part: '0W-20 full synthetic (ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Engine oil spec', part: '0W-20 full synthetic (ILSAC)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the US Eclipse Cross owner manual recommends <b>Mitsubishi Motors Genuine 0W-20 Synthetic Engine Oil</b> and oils with the <b>ILSAC certification</b> symbol; if genuine 0W-20 is unavailable, ILSAC 5W-20 may be used, with 0W-20 restored at the next change. Total refill quantity is <b>4.3 L including the filter and oil cooler</b> per the Eclipse Cross service manual\'s 4B40 oil-change procedure. <b>Trap:</b> the manual also requires a NEW drain-plug gasket at every change (plug torque 39 ± 5 N·m in that procedure). No Mitsubishi bottled-oil part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Transmission Fluid (CVT) — 2018–2025 Mitsubishi Eclipse Cross (CVTF-J4)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MZ320185 (CVTF-J4)',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MZ320185', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MZ320185', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Eclipse Cross owner manual is absolute: <b>use only Mitsubishi Motors Genuine CVTF-J4</b> — a different fluid could damage the transmission. Bottle <b>MZ320185</b> is the CVTF-J4 part number in Mitsubishi TSB-20-23-001 Parts Information, which names the <b>2018–2020 Eclipse Cross (4B40)</b> directly (6.9 L / 7.3 qt listed for a transmission service in that bulletin; the global owner book lists 7.8 L total CVT capacity — drain-and-fill takes less). The gearbox is the Jatco CVT8 (F1CJC 2WD / W1CJC AWD). <b>Traps:</b> never universal ATF, never the older CVTF-J1, and do NOT substitute the valve-body filter number 2824A018 — that lead could not be tied to this car\'s JF016E by a primary source and is held, not published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'differential-fluid', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Transfer Oil — 2018–2025 Mitsubishi Eclipse Cross (AWD models)',
+        oemBrand: 'Mitsubishi spec', oemPart: 'Super Hypoid Gear Oil API GL-5, SAE 80',
+        rows: [
+          { brand: 'Mitsubishi spec', part: 'Hypoid gear oil GL-5 SAE 80', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi spec', part: 'Hypoid gear oil GL-5 SAE 80', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, AWD cars only — the US Eclipse Cross owner manual\'s Transfer oil table specifies <b>Mitsubishi Motors Genuine Super Hypoid Gear Oil, API GL-5, SAE 80</b> (the global owner book lists a 0.5 L transfer capacity). No Mitsubishi bottle part number for this gear oil was verified — none is published here, so buy by the GL-5 / SAE 80 specification on the label. <b>Trap:</b> this is NOT CVTF-J4 — the transfer case and the CVT are separate units with different fluids. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Rear Axle Oil — 2018–2025 Mitsubishi Eclipse Cross (AWD models)',
+        oemBrand: 'Mitsubishi spec', oemPart: 'Super Hypoid Gear Oil API GL-5, SAE 80',
+        rows: [
+          { brand: 'Mitsubishi spec', part: 'Hypoid gear oil GL-5 SAE 80', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi spec', part: 'Hypoid gear oil GL-5 SAE 80', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, AWD cars only — the US Eclipse Cross owner manual\'s Rear axle oil table specifies the same fluid as the transfer case: <b>Mitsubishi Motors Genuine Super Hypoid Gear Oil, API GL-5, SAE 80</b>. No Mitsubishi bottle part number was verified — none is published here, so buy by the GL-5 / SAE 80 specification. <b>Trap:</b> do not fill the rear axle with CVTF-J4 or ATF, and 2WD cars have no rear axle to service. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-rotors', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Front Brake Rotors — 2018–2025 Mitsubishi Eclipse Cross',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '4615A159 family (4615A075 / 4615A117 / 4615A178 / 4615A227)',
+        rows: [
+          { brand: 'Brembo', part: '09.N264.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '4615A159', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front discs, <b>294 × 26 mm vented</b>, sold singly — Textar\'s manufacturer data for the 4B40 Eclipse Cross (disc 921844) lists the OE numbers <b>4615A075 / 4615A117 / 4615A178 / 4615A227 / 4615A159</b> as ONE interchange family, crossed by both Brembo <b>09.A637.21</b> and <b>09.N264.11</b> — the multiple OE numbers are supersessions of the same disc, not different discs. <b>Trap:</b> the 302 mm disc is the REAR rotor on this car (see the rear entry) — front and rear do not interchange even though the rear is larger. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-rotors', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Rear Brake Rotors — 2018–2025 Mitsubishi Eclipse Cross',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '4615A125',
+        rows: [
+          { brand: 'Brembo', part: '08.N267.11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '4615A125', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear discs, <b>302 × 10 mm solid</b>, sold singly — Mitsubishi <b>4615A125</b> is the OE number converged on by three manufacturer catalogs that all fit this disc to the Eclipse Cross: Brembo <b>08.N267.11</b> (fitment 2018–2020 / 2022–2024 Eclipse Cross; OE cross 4615A125 / 4615A142 / 4615A168), Zimmermann 380.2115.20 and ATE 24.0110-0395.1 (both OE 4615A125). <b>Note:</b> Mitsubishi\'s value-line Advantage Select rear rotor for this car is MZ690480 — a different, budget line, not the OE disc headlined here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'thermostat', make: 'Mitsubishi', model: 'Eclipse Cross', engine: '1.5L Turbo', y0: 2018, y1: 2025,
+        title: 'Thermostat — 2018–2025 Mitsubishi Eclipse Cross (1.5L Turbo)',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '1305A623',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: '1305A623', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '1305A623', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Thermostat kit <b>1305A623</b> — the Mitsubishi genuine parts catalog for the Eclipse Cross GK1W (PartSouq) lists THERMOSTAT KIT 1305A623 with specification <b>82</b> (82 °C) on the Cooling — Water Pipe & Thermostat diagram for this car. <b>Trap:</b> 1305A283 / 1305A803 belong to other Mitsubishi engines in aftermarket thermostat crosses — they are NOT the Eclipse Cross 4B40 kit and are not published here. The 4B40 is timing-CHAIN driven, so there is no timing-belt job to bundle with this part. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'headlight-bulb', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Headlight Bulb — 2018–2025 Mitsubishi Eclipse Cross (HIR2, halogen cars)',
+        oemBrand: 'Bulb spec (owner\'s manual)', oemPart: 'HIR2 (55 W)',
+        rows: [
+          { brand: 'By bulb number', part: 'HIR2 (9012)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'By bulb number', part: 'HIR2 (9012)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From the US Eclipse Cross owner manual\'s Replacement of light bulbs table: halogen headlight bulb <b>55 W, HIR2</b> (the 9012 trade number) — one bulb does high and low beam on halogen cars. <b>Split warning:</b> LED-headlight cars have NO replaceable bulb — the manual lists the LED headlight as dealer-serviced — so check which headlights your car has before ordering. <b>Trap:</b> H11 / 9005 listings for this car come from non-US market books and do NOT match the US manual. The manual also warns not to fit commercially available LED conversion bulbs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'fog-light', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Fog Light Bulb — 2018–2025 Mitsubishi Eclipse Cross (H8, halogen fog lamps)',
+        oemBrand: 'Bulb spec (owner\'s manual)', oemPart: 'H8 (35 W)',
+        rows: [
+          { brand: 'By bulb number', part: 'H8', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'By bulb number', part: 'H8', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'From the same US owner-manual bulb table: front fog light <b>35 W, H8</b>. The manual\'s front turn signal is 21 W PY21W and the stop / tail / high-mounted stop lights are LED (dealer-serviced, no bulb). <b>Trap:</b> H11 fog listings for this car are non-US market data — the US book says H8. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Wiper Blades — 2018–2025 Mitsubishi Eclipse Cross (24 in / 20 in / 12 in)',
+        oemBrand: 'Mitsubishi spec', oemPart: '24 in driver / 20 in passenger / 12 in rear',
+        rows: [
+          { brand: 'Wiper size spec', part: '24 in + 20 in front, 12 in rear', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Wiper size spec', part: '24 in + 20 in front, 12 in rear', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes: <b>driver 24 in, passenger 20 in, rear 12 in</b>, hook-fit fronts — the 24 + 20 + 12 set is the catalogued set for this car (PartsGeek application data for the 2024 car), the 20 in passenger blade is confirmed in Valeo\'s fitment data, and Bosch\'s own rear-blade data fits its 12 in H306 to the Eclipse Cross 2022–2025. No Mitsubishi boxed blade part number was verified — none is published here, so buy by size and hook fitting. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tie-rod-end', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Tie Rod Ends (Outer) — 2018–2025 Mitsubishi Eclipse Cross',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '4422A139',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: '4422A139', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '4422A139', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Outer tie rod end <b>4422A139</b> — the Orjin manufacturer steering catalog for the Eclipse Cross (GK_, from 10/2017) lists TIE ROD END OE 4422A139, with the inner axial joint at <b>4422A143</b>; replace in pairs and get an alignment afterwards. <b>Trap:</b> 4422A016 / 4422A018 are the older Outlander/Lancer ends in the same catalogs — not this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'control-arm', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Front Lower Control Arms — 2018–2025 Mitsubishi Eclipse Cross',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: '4013A543 (LH) / 4013A544 (RH)',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: '4013A543 (LH)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: '4013A544 (RH)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Complete front lower arms with ball joint — <b>4013A543 left, 4013A544 right</b> in the Orjin manufacturer catalog for the Eclipse Cross (GK_, from 10/2017): CONTROL ARM (COMPLETE) LH 4013A543 / RH 4013A544. The sides are handed — do not order two of one side. Alignment required after fitting. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'sway-bar-link', make: 'Mitsubishi', model: 'Eclipse Cross', y0: 2018, y1: 2025,
+        title: 'Front Sway Bar Link (RH) — 2018–2025 Mitsubishi Eclipse Cross',
+        oemBrand: 'Mitsubishi (OEM)', oemPart: 'MN184194 (RH)',
+        rows: [
+          { brand: 'Mitsubishi (OEM)', part: 'MN184194 (RH)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mitsubishi (OEM)', part: 'MN184194 (RH)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front stabilizer link, right side: <b>MN184194</b> — the Orjin manufacturer catalog for the Eclipse Cross (GK_, from 10/2017) lists STABILIZER LINK RH OE MN184194. <b>Honest hold:</b> the matching LEFT-side OE number could not be verified in that catalog extract, so it is not published here — confirm the left link by VIN before ordering a pair, and fit links in pairs where possible. A light clunk over small bumps at low speed is this part more often than anything else in the front end. No verified specific listing yet — grey rows.'
+      },
+      // Batch 233: Toyota bZ4X + Subaru Solterra (16) — built 2026-12-07.
+{
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Cabin Air Filter — 2023–2026 Toyota bZ4X (Charcoal)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-42050',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-42050', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-42050', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — Toyota\'s official Cabin Air Filters catalog (Toyota Parts & Service, 2024 updates) lists the bZ4X (X4BZ, 2023– ) with TWO factory elements: charcoal <b>87139-42050</b> (this entry) and pollen <b>87139-42040</b> — either fits the same case; charcoal is the upgrade. Install with the arrow pointing to the rear of the vehicle. <b>Trap:</b> the older Toyota cabin numbers (87139-0D010 family, RAV4/Camry) do NOT fit this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
+        title: '12V Battery — 2023–2026 Toyota bZ4X (LN1)',
+        oemBrand: 'Toyota spec', oemPart: 'LN1 (45Ah / 286A CCA)',
+        rows: [
+          { brand: 'Toyota spec', part: 'LN1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'LN1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Toyota sizes this battery in EN terms, not BCI groups: the bZ4X owner manual (2023–2026, identical wording) — replace with a battery conforming to European regulations, case size <b>LN1</b>, 20-hour capacity <b>45Ah or greater</b>, CCA <b>286A or greater</b>; a different case size cannot be properly secured. Industry cross-reference (not a Toyota claim): LN1 = H4 / Group 140R size class. No Toyota OEM battery part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Brake Fluid — 2023–2026 Toyota bZ4X (DOT 3)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03 (DOT 3)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The bZ4X owner manual specifies <b>FMVSS No.116 DOT 3 or SAE J1703</b>, and also permits DOT 4 / SAE J1704 — never DOT 5 silicone. Bottle <b>00475-1BF03</b> (12 oz) is Toyota Genuine DOT 3 brake fluid per Toyota\'s own recall parts data (NHTSA-filed dealer letters). Amazon row verified: the Amazon listing itself carries Brand Toyota / Model 00475-1BF03 (ASIN B00AKYP15A). No verified specific eBay listing yet — grey row.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Coolant — 2023–2026 Toyota bZ4X (Traction Battery + Heater Circuits)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2 (heater) / Traction Battery Coolant (battery circuit)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0071N5DM4?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Two separate circuits — do not mix them up:</b> (1) HEATER system (4.2 qt) takes <b>Toyota Super Long Life Coolant</b> — bottle <b>00272-SLLC2</b>, pink, 50/50 premixed (Amazon row verified: Brand + MPN 00272SLLC2 match, ASIN B0071N5DM4). (2) TRACTION BATTERY cooling system (6.2 qt 2WD / 7.8 qt AWD) takes <b>Toyota Genuine Traction Battery Coolant</b> — a low-electrical-conductivity ethylene-glycol coolant (non-amine, non-borate, azole additives) per the owner manual; no US bottle part number for it was verified, so it is not given a buy row here. Plain water alone is prohibited in both circuits.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'e-Transaxle Fluid (Reduction Gear) — 2023–2026 Toyota bZ4X (TE)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine e-Transaxle Fluid TE',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'e-Transaxle Fluid TE', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'e-Transaxle Fluid TE', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The owner manual specifies <b>e-Transaxle Fluid TE</b> for BOTH eAxles — front 4.1 qt (3.9 L), rear (AWD) 3.3 qt (3.1 L) — and warns any other fluid may cause abnormal noise/vibration or damage the eAxle. ENEOS (a Toyota factory-fill supplier) confirms the 2023–2025 bZ4X uses Toyota e-Transaxle Fluid TE, with ENEOS e-Axle Fluid TE #3010-311 as its approved equivalent. <b>Trap:</b> ATF WS is the OLDER hybrid fluid and is NOT this fluid. No US bottle part number was verified (a 4 L jug number circulates on forums only — held, not published). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Front Brake Pads — 2023–2026 Toyota bZ4X',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-0R040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-0R040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-0R040', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad kit <b>04465-0R040</b> — the bZ4X-specific (0R-series) pad kit in the Toyota EPC-derived brake parts list published by JLL Auto Parts\' EV brake guide (same list gives the bZ4X booster 47050-0R090 and rear kit 04466-0R010). Friction shape is the ADVICS D1324 family (Brembo P 83 145 catalog lists the bZ4X/Solterra in its fitments) — but the D1324 shape is shared with Sienna/RX/NX, so order by the 0R040 number, not by shape alone. Regenerative braking does most of the stopping — inspect for corrosion as well as wear. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Rear Brake Pads — 2023–2026 Toyota bZ4X',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-0R010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-0R010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-0R010', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad kit <b>04466-0R010</b> — the bZ4X-specific (0R-series) rear kit in the same Toyota EPC-derived brake list as the front kit (JLL EV brake guide). Put the electric parking brake in service mode before pushing the rear pistons back. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Key Fob (Electronic Key) Battery — 2023–2026 Toyota bZ4X (CR2450)',
+        oemBrand: 'Toyota spec', oemPart: 'CR2450 (lithium)',
+        rows: [
+          { brand: 'Toyota spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The owner manual\'s Electronic Key Battery section specifies a <b>lithium battery CR2450</b> — replace only with the same or equivalent type recommended by the manufacturer, + terminal up. <b>Trap:</b> most Toyota fobs take CR2032 — this one does NOT; it takes the larger CR2450. Standard battery life is 1–2 years. No verified specific listing pinned yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Front Wiper Blades — 2023–2026 Toyota bZ4X (28 in / 16 in)',
+        oemBrand: 'Toyota spec', oemPart: '28 in driver / 16 in passenger',
+        rows: [
+          { brand: 'Toyota spec', part: '28 in / 16 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '28 in / 16 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Bosch wiper catalog data lists BOTH a 28 in blade (BOS-WB-278 application list) and a 16 in blade (FS16 application list) for the 2023–2025 bZ4X — the standard Toyota pairing is 28 in driver / 16 in passenger. No Toyota OEM blade part number (85212-/85222-series) was verified for this car — none is published here. The bZ4X has NO rear wiper. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Cabin Air Filter — 2023–2026 Subaru Solterra (Charcoal)',
+        oemBrand: 'Toyota (OEM) via Subaru', oemPart: '87139-42050',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-42050', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-42050', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — the Solterra is Toyota-built and takes the SAME element as the bZ4X: charcoal <b>87139-42050</b> (pollen version 87139-42040), per Toyota\'s official cabin-filter catalog for the shared car and Subaru Solterra fitment guides listing 87139-42050 for 2023–2025 Solterra. <b>Do not order by Subaru habit:</b> the usual Subaru 72880-series cabin filters (FG000/FL000) do NOT fit this car. Install with the arrow pointing to the rear of the vehicle. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2023, y1: 2026,
+        title: '12V Battery — 2023–2026 Subaru Solterra (LN1)',
+        oemBrand: 'Subaru spec', oemPart: 'LN1 (45Ah / 286A CCA)',
+        rows: [
+          { brand: 'Subaru spec', part: 'LN1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'LN1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Solterra owner manual (Subaru edition of the shared manual) carries the identical battery spec as the bZ4X: replace with a battery conforming to European regulations, case size <b>LN1</b>, 20-hour capacity <b>45Ah or greater</b>, CCA <b>286A or greater</b>; a different case size cannot be properly secured. Industry cross-reference (not a Subaru claim): LN1 = H4 / Group 140R size class. No Subaru OEM battery part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Brake Fluid — 2023–2026 Subaru Solterra (DOT 3)',
+        oemBrand: 'Toyota (OEM) via Subaru', oemPart: '00475-1BF03 (DOT 3)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Solterra owner manual specifies <b>FMVSS No.116 DOT 3 or SAE J1703</b>, and also permits DOT 4 / SAE J1704 — never DOT 5 silicone. The car is Toyota-built and its manual names Toyota fluids throughout; bottle <b>00475-1BF03</b> (12 oz) is Toyota Genuine DOT 3 per Toyota\'s NHTSA-filed recall parts data. Amazon row verified: the Amazon listing itself carries Brand Toyota / Model 00475-1BF03 (ASIN B00AKYP15A). No Subaru-branded DOT 3 bottle number was verified. No verified specific eBay listing yet — grey row.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Coolant — 2023–2026 Subaru Solterra (Traction Battery + Heater Circuits)',
+        oemBrand: 'Toyota (OEM) via Subaru', oemPart: '00272-SLLC2 (heater) / Traction Battery Coolant (battery circuit)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B0071N5DM4?tag=redemptionm06-20' },
+          { brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Two separate circuits — do not mix them up:</b> (1) HEATER system (4.2 qt) takes <b>Toyota Super Long Life Coolant</b> — bottle <b>00272-SLLC2</b>, pink, 50/50 premixed (Amazon row verified: Brand + MPN 00272SLLC2 match, ASIN B0071N5DM4). (2) TRACTION BATTERY cooling system (7.8 qt — every Solterra is AWD) takes <b>Toyota Genuine Traction Battery Coolant</b>, a low-electrical-conductivity coolant per the Solterra manual, which names Toyota coolant explicitly; no US bottle number was verified for it. <b>Trap:</b> Subaru Super Coolant (the blue ICE-car coolant) is NOT specified for this car. Plain water alone is prohibited in both circuits.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'e-Transaxle Fluid (Reduction Gear) — 2023–2026 Subaru Solterra (TE)',
+        oemBrand: 'Toyota (OEM) via Subaru', oemPart: 'Toyota Genuine e-Transaxle Fluid TE',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'e-Transaxle Fluid TE', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'e-Transaxle Fluid TE', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Solterra owner manual specifies <b>e-Transaxle Fluid TE</b> for BOTH eAxles — front 4.1 qt (3.9 L), rear 3.3 qt (3.1 L); every Solterra is AWD, so both apply — and warns any other fluid may cause abnormal noise/vibration or damage the eAxle. <b>Traps:</b> ATF WS (older Toyota hybrid fluid) and Subaru CVT/gear fluids are NOT this fluid. No US bottle part number was verified (a 4 L jug number circulates on forums only — held, not published). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Key Fob (Electronic Key) Battery — 2023–2026 Subaru Solterra (CR2450)',
+        oemBrand: 'Subaru spec', oemPart: 'CR2450 (lithium)',
+        rows: [
+          { brand: 'Subaru spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Solterra owner manual\'s Electronic Key Battery section (shared Toyota-built manual) specifies a <b>lithium battery CR2450</b> — replace only with the same or equivalent type, + terminal up. <b>Trap:</b> most Subaru fobs take CR2032 — this one does NOT; it takes the larger CR2450. Standard battery life is 1–2 years. No verified specific listing pinned yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2023, y1: 2026,
+        title: 'Front Wiper Blades — 2023–2026 Subaru Solterra (28 in / 16 in)',
+        oemBrand: 'Subaru spec', oemPart: '28 in driver / 16 in passenger',
+        rows: [
+          { brand: 'Subaru spec', part: '28 in / 16 in', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: '28 in / 16 in', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Bosch wiper catalog data lists BOTH a 28 in blade and a 16 in blade (FS16 application list) for the 2023–2024/2025 Solterra, matching the shared car\'s 28 in driver / 16 in passenger pairing. No Subaru OEM blade part number (86542-series) was verified for this car — none is published here. The Solterra has NO rear wiper. No verified specific listing yet — grey rows.'
+      },
+      // Batch 234: Kia Niro (17) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Kia', model: 'Niro', engine: '1.6L', y0: 2017, y1: 2022,
+        title: 'Oil Filter — 2017–2022 Kia Niro Hybrid / Plug-In Hybrid (1.6L GDI)',
+        oemBrand: 'Kia (OEM)', oemPart: '26300-35505',
+        rows: [
+          { brand: 'FRAM', part: 'PH9688', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
+          { brand: 'Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
+          { brand: 'Kia (OEM)', part: '26300-35505', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — WIX catalog data for the Niro 1.6L (both Hybrid and Plug-In Hybrid fitments) lists OE number 26300-35504, the direct predecessor of the current <b>26300-35505</b> (chain -35503 / -35504 / -35505, WIX 51334 family). Verified for the Niro by name — not copied from another Kia. <b>Warning:</b> the shorter 26300-0250x can threads on but is a smaller, different filter — not this car\'s spec. The Niro EV has no engine oil filter. Amazon rows reuse the ASINs already verified in this catalog for this exact part number.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Kia', model: 'Niro', engine: '1.6L', y0: 2017, y1: 2022,
+        title: 'Engine Air Filter — 2017–2022 Kia Niro Hybrid / Plug-In Hybrid (1.6L GDI)',
+        oemBrand: 'Kia (OEM)', oemPart: '28113-G2100',
+        rows: [
+          { brand: 'Kia (OEM)', part: '28113-G2100', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '28113-G2100', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — WIX WA10770 catalog data for the 2017–2022 Niro lists Original Equipment Part Number <b>28113-G2100</b>. <b>Twin trap:</b> the Hyundai Ioniq Hybrid takes the identical element under the Hyundai number 28113-G2700 — same part, different box number; order by the Kia number for a Niro. The 2023+ SG2 car takes 28113-AT100 (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Kia', model: 'Niro', y0: 2017, y1: 2022,
+        title: 'Cabin Air Filter — 2017–2022 Kia Niro (Hybrid / Plug-In Hybrid / EV)',
+        oemBrand: 'Kia (OEM)', oemPart: '97133-G2000',
+        rows: [
+          { brand: 'Kia (OEM)', part: '97133-G2000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '97133-G2000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — <b>97133-G2000</b> is the DE-generation Niro cabin element for ALL powertrains, EV included: WIX WP2064 catalog data crosses 97133-G2000, and maker fitment data (MEYLE) lists the Niro (DE) 1.6 GDI Hybrid from 09/2016 for this element family. <b>Trap:</b> 97133-F2000 / F2100 belong to other Hyundai/Kia housings (Elantra/Kona/Tucson) and do not fit the DE Niro; the 2023+ SG2 car takes 97133-N9000 (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'Niro', engine: '1.6L', y0: 2017, y1: 2022,
+        title: 'Coolant / Antifreeze — 2017–2022 Kia Niro Hybrid / Plug-In Hybrid (Kia Long Life)',
+        oemBrand: 'Kia (OEM)', oemPart: 'UM040 CH012',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'UM040 CH012', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'UM040 CH012', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Kia Long Life Coolant <b>UM040 CH012</b> (Kia\'s own SDS identifies this as the Genuine Kia Antifreeze/Coolant part number) — the Niro owner manuals require a <b>phosphate-based ethylene glycol</b> coolant for the aluminum engine, never alcohol/methanol coolant, 35–60% mixture. Capacities (2020 US manual table): engine approx. 5.98 L, plus a separate inverter circuit on hybrid cars — both circuits take the same specified coolant. Do not mix coolant colors/types. The Niro EV coolant is a different, EV-designated product — see the EV entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'Niro', y0: 2017, y1: 2022,
+        title: 'Brake Fluid (DOT 3 or DOT 4) — 2017–2022 Kia Niro (All Powertrains)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'DOT 3 or DOT 4 (FMVSS116)',
+        rows: [
+          { brand: 'Kia (OEM spec)', part: 'DOT 3 or DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM spec)', part: 'DOT 3 or DOT 4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the DE Niro manuals (2017 Hybrid/PHEV and the 2020 Niro EV manual alike) call for hydraulic brake fluid conforming to <b>DOT 3 or DOT 4</b> specification, level between MIN and MAX, never mix types. <b>Split warning:</b> the 2023+ SG2 cars moved to DOT-4 LV (separate entry) — do not copy this spec forward, and never use DOT 5 silicone on any Niro. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Niro', engine: '1.6L', y0: 2017, y1: 2022,
+        title: 'Transmission Fluid (DCT) — 2017–2022 Kia Niro Hybrid / Plug-In Hybrid (6-Speed DCT, 70W)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'SAE 70W, API GL-4 (Kia Genuine DCTF 70W)',
+        rows: [
+          { brand: 'Kia (OEM spec)', part: 'DCTF 70W (SAE 70W, API GL-4)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM spec)', part: 'DCTF 70W (SAE 70W, API GL-4)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — this is a dry dual-clutch gearbox, NOT a conventional automatic: Kia\'s US lubricant tables for this generation (2019 / 2020 / 2022 manuals) specify <b>SAE 70W, API GL-4</b> DCT fluid, 1.6–1.7 L; the recommended product names shift by year (HK SYN DCTF 70W / HK D DCTF TGO-10, later TGO-10 PLUS; Shell Spirax S6 GHME/GHDE 70W DCTF) but the 70W GL-4 spec does not. <b>Warning:</b> never fill with ATF SP-IV or any automatic-transmission fluid. The engine clutch actuator reservoir is a separate DOT-4 fluid (see the brake-fluid spec family). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'Niro', motor: 'Plug-In Hybrid', y0: 2018, y1: 2022,
+        title: '12V Battery — 2018–2022 Kia Niro Plug-In Hybrid (Group T4)',
+        oemBrand: 'Kia (OEM)', oemPart: '37110-T4000U (Group T4, flooded, 470 CCA)',
+        rows: [
+          { brand: 'Kia (OEM)', part: '37110-T4000U', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '37110-T4000U', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Kia\'s own Battery Application Guide lists the Niro PHEV & EV (2018–2022) under <b>37110-T4000U — type 65-T4, flooded, 470 CCA, RC 70</b>; the PHEV\'s separate 12V battery sits in the right side of the luggage room. <b>Hybrid (HEV) cars are different:</b> the guide lists the 2017–2022 Niro HEV as "Not a Service Part" — its 12V is an integrated lithium module inside the hybrid battery, diagnosed/replaced only as part of that system, so there is no HEV battery to buy here. Match the label on the battery in the car before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'Niro', motor: 'Electric', y0: 2019, y1: 2022,
+        title: '12V Battery — 2019–2022 Kia Niro EV (Group T4)',
+        oemBrand: 'Kia (OEM)', oemPart: '37110-T4000U (Group T4, flooded, 470 CCA)',
+        rows: [
+          { brand: 'Kia (OEM)', part: '37110-T4000U', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '37110-T4000U', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Same Kia Battery Application Guide line as the Plug-In Hybrid: Niro PHEV & EV (2018–2022; US Niro EV sales start 2019) take <b>37110-T4000U — type 65-T4, flooded, 470 CCA, RC 70</b>. This is the small auxiliary battery only — it is not the traction battery. Match the label on the battery in the car before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Kia', model: 'Niro', engine: '1.6L', y0: 2023, y1: 2025,
+        title: 'Oil Filter — 2023–2025 Kia Niro Hybrid / Plug-In Hybrid (1.6L Smartstream GDi)',
+        oemBrand: 'Kia (OEM)', oemPart: '26300-35505',
+        rows: [
+          { brand: 'FRAM', part: 'PH9688', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
+          { brand: 'Kia (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
+          { brand: 'Kia (OEM)', part: '26300-35505', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — the SG2 car keeps the spin-on (it is NOT the 26350-2S000 cartridge of the larger Smartstream cars): WIX catalog data for the 2023 Niro 1.6L lists OE number 26300-35503, the chain running -35503 / -35504 / current <b>26300-35505</b> (WIX 51334 family), and the 2023 fitment is a spin-on can, M20x1.5. Oil itself changes with the generation: SG2 manuals specify full-synthetic 0W-16, 3.8 L. <b>Warning:</b> the shorter 26300-0250x can is a different, smaller filter. Amazon rows reuse the ASINs already verified in this catalog for this exact part number.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Kia', model: 'Niro', engine: '1.6L', y0: 2023, y1: 2025,
+        title: 'Engine Air Filter — 2023–2025 Kia Niro Hybrid / Plug-In Hybrid (1.6L Smartstream GDi)',
+        oemBrand: 'Kia (OEM)', oemPart: '28113-AT100',
+        rows: [
+          { brand: 'Kia (OEM)', part: '28113-AT100', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '28113-AT100', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — <b>28113-AT100</b> is the SG2-generation Niro engine air element: Aisin catalog data lists its SG2 Niro element (ARFKA-00516, 2023–2024) and multiple independent fitment sources name 28113-AT100 for the 2023–2024 Niro specifically. <b>Trap:</b> the DE car\'s 28113-G2100 does NOT fit the SG2 air box. Held to grey rows — no Kia dealer-catalog page for this number was read directly this run (see research file). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Kia', model: 'Niro', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Kia Niro (Hybrid / Plug-In Hybrid / EV)',
+        oemBrand: 'Kia (OEM)', oemPart: '97133-N9000',
+        rows: [
+          { brand: 'Kia (OEM)', part: '97133-N9000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '97133-N9000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — the SG2 Niro (all powertrains, EV included) takes the shared Hyundai/Kia cabin element whose Kia number is <b>97133-N9000</b>: Premium Guard\'s manufacturer catalog (PC99594X) lists the 2023–2026 Kia Niro and Niro EV by name and gives the replaced OE family as Hyundai 97133-N9100 / 97133-L1000 and Kia 97133-N9000, and WIX WP10651 catalog data crosses the same family. <b>Trap:</b> the DE car\'s 97133-G2000 does NOT fit the SG2 housing. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'Niro', engine: '1.6L', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Kia Niro Hybrid / Plug-In Hybrid (Kia Long Life)',
+        oemBrand: 'Kia (OEM)', oemPart: 'UM040 CH012',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'UM040 CH012', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'UM040 CH012', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Kia Long Life Coolant <b>UM040 CH012</b> — SG2 owner manuals again require a <b>phosphate-based ethylene glycol</b> coolant. Capacities (SG2 manual table): engine approx. 6.7 L; inverter approx. 1.8 L (HEV) / 4.8 L (PHEV — the PHEV inverter figure is a dealer-confirm item in the manual itself). Never alcohol/methanol coolant, 35–60% mixture, do not mix types. The SG2 Niro EV coolant is covered in the research file (phosphate-based, approx. 14.3–14.5 L) and is held as its own entry until an EV bottle number verifies. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'Niro', y0: 2023, y1: 2025,
+        title: 'Brake Fluid (DOT 4 LV) — 2023–2025 Kia Niro (All Powertrains)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'DOT-4 LV (SAE J1704 / FMVSS 116 DOT-4 / ISO 4925 Class-6)',
+        rows: [
+          { brand: 'Kia (OEM spec)', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM spec)', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — SG2 manuals for BOTH the Hybrid/PHEV and the Niro EV specify <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — the low-viscosity DOT-4 the ABS/ESC system is calibrated for. <b>Split warning:</b> the 2017–2022 DE cars specify plain DOT 3 or DOT 4 (separate entry); do not copy that spec forward, and never use DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Niro', engine: '1.6L', y0: 2023, y1: 2025,
+        title: 'Transmission Fluid (DCT) — 2023–2025 Kia Niro Hybrid / Plug-In Hybrid (6-Speed DCT, 70W PLUS)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'Kia Genuine DCTF 70W SYNTHETIC PLUS (SAE 70W, API GL-4)',
+        rows: [
+          { brand: 'Kia (OEM spec)', part: 'Kia Genuine DCTF 70W SYNTHETIC PLUS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM spec)', part: 'Kia Genuine DCTF 70W SYNTHETIC PLUS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the SG2 manual\'s lubricant table (read directly) specifies DCT fluid 1.6–1.7 L as <b>HK D DCTF TGO-10 PLUS (SK), SPIRAX S6 GHDE 70W DCTF PLUS (Shell), Kia Genuine DCTF 70W SYNTHETIC PLUS</b>, with the manual\'s own footnote "use only specified genuine dual clutch transmission fluid." Note the PLUS generation of the fluid — the DE car\'s table names the earlier non-PLUS products. <b>Warning:</b> never ATF. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Niro', motor: 'Electric', y0: 2019, y1: 2022,
+        title: 'Reduction Gear Fluid — 2019–2022 Kia Niro EV (70W, API GL-4)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'SAE 70W, API GL-4, TGO-9 (MS517-14)',
+        rows: [
+          { brand: 'Kia (OEM spec)', part: '70W GL-4 reduction gear fluid (TGO-9)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM spec)', part: '70W GL-4 reduction gear fluid (TGO-9)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the DE Niro EV has no transmission, only a reduction gear: its manual specifies <b>70W fluid, API GL-4, TGO-9 (MS517-14)</b>, approx. 1.0–1.1 L (named products in the manual: Shell Spirax S6 GHME 70W, SK HK MTF 70W, GS Caltex GS MTF HD 70W). <b>Generation trap:</b> the 2023+ SG2 Niro EV switches to ATF SP4M-1 (separate entry) — the two EV generations take completely different reduction-gear fluids. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'Niro', motor: 'Electric', y0: 2019, y1: 2022,
+        title: 'Coolant — 2019–2022 Kia Niro EV (Designated EV Coolant)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'Designated coolant water for electric vehicles',
+        rows: [
+          { brand: 'Kia (OEM spec)', part: 'Designated EV coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM spec)', part: 'Designated EV coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the DE Niro EV manual does NOT spec ordinary antifreeze: it requires <b>designated coolant water for electric vehicles</b> and warns not to add other types of water or antifreeze. Capacity approx. 12.5–13.0 L without heat pump, 13.0–13.4 L with heat pump. No Kia bottle part number for this EV coolant was verified this run, so no bottle number is printed — do not substitute the Hybrid cars\' UM040 CH012 on this evidence. The 2023+ SG2 EV coolant (phosphate-based, approx. 14.3–14.5 L) is documented in the research file and held as its own entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Kia', model: 'Niro', motor: 'Electric', y0: 2023, y1: 2025,
+        title: 'Reduction Gear Fluid — 2023–2025 Kia Niro EV (ATF SP4M-1)',
+        oemBrand: 'Kia (OEM spec)', oemPart: 'Kia Genuine ATF SP4M-1',
+        rows: [
+          { brand: 'Kia (OEM spec)', part: 'ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM spec)', part: 'ATF SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the SG2 Niro EV manual\'s lubricant table (read directly, p.506) specifies reduction gear fluid approx. 2.8–2.9 L as <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1, or Kia Genuine ATF SP4M-1</b>. <b>Generation trap:</b> the 2019–2022 Niro EV takes 70W GL-4 gear fluid instead (separate entry) — do not cross the two. No verified specific listing yet — grey rows.'
+      },
+      // Batch 235: Hyundai Ioniq 5 + Kia EV6 (16) — built 2026-12-07.
+{
+        partId: 'cabin-air-filter', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Cabin Air Filter — 2022–2026 Hyundai Ioniq 5',
+        oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter, accessed from the front trunk / glove-box area — manufacturer catalog data (Purflux PC8581 / FRAM CF12820 application sheets and WIX WP10651 / WP2244 cross data) lists OE <b>97133-L1000</b> for the Ioniq 5 (NE), shared with the Kia EV6 and Genesis GV60; the same catalogs also list 97133-L1100 and 97133-N9000 in this filter family, so match the number printed on the old filter before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
+        title: '12V Auxiliary Battery — 2022–2026 Hyundai Ioniq 5 (CMF60L-BCI)',
+        oemBrand: 'Hyundai spec', oemPart: 'CMF60L-BCI (12V-60Ah, 550 CCA)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'CMF60L-BCI', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'CMF60L-BCI', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This is the small 12V battery that wakes the car up — NOT the high-voltage drive battery. The Ioniq 5 owner manual battery-capacity label names the Hyundai battery model <b>CMF60L-BCI: 12V, 60 Ah (20HR), 92 RC, 550 CCA (SAE) / 440 A (EN)</b>, maintenance-free calcium type. Industry cross-reference (not a Hyundai claim): this case is the H5 / Group 47 size. A weak 12V battery is the first suspect when an E-GMP car will not start or throws power-supply warnings. No Hyundai OEM battery part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Brake Fluid — 2022–2026 Hyundai Ioniq 5 (DOT-4 LV)',
+        oemBrand: 'Hyundai spec', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Ioniq 5 owner manual Recommended Lubricants table specifies <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — the low-viscosity DOT-4 LV, not plain DOT 3 and never DOT 5 silicone. Hyundai US schedule: inspect regularly, replace every 60,000 miles / 48 months. Regenerative braking does not make the fluid last longer — it still absorbs water. No Hyundai bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Coolant — Low-Conductivity (Blue, Battery Circuit) — 2022–2026 Hyundai Ioniq 5',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'UM022-CH270 (BSC-2, Blue LCC)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'UM022-CH270', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'UM022-CH270', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Ioniq 5 has TWO coolant circuits. The high-voltage battery circuit takes the <b>blue low-conductivity coolant</b> — Hyundai/Kia TSB parts data (SA515 / SC258) names the gallon bottle <b>UM022-CH270</b>, the BSC-2 low-conductivity coolant. The owner manual warns in plain words: use only designated coolant water for electric vehicles — adding other antifreeze or water can damage the vehicle, because ordinary conductive coolant near high-voltage parts is a safety problem. US schedule: replace the low-conductivity coolant every 35,000 miles / 36 months. The separate motor/electronics circuit takes the standard designated EV coolant on a much longer first interval (120,000 miles / 120 months) — <b>do not mix the two circuits or their fluids</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'reduction-gear-fluid', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Reduction Gear Fluid — 2022–2026 Hyundai Ioniq 5 (SP4M-1)',
+        oemBrand: 'Hyundai spec', oemPart: 'HK ATF 65 SP4M-1 (spec)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'No transmission in the usual sense — each drive unit has a single-speed reduction gear, and the Ioniq 5 owner manual specifies <b>HK ATF 65 SP4M-1</b> for it. Capacities: 2WD rear unit 3.4–3.5 L; AWD adds a front unit at 3.2–3.3 L. Do NOT substitute ordinary gear oil or a generic ATF — the spec is SP4M-1 only. Normal use is inspect-only; the severe-use schedule replaces it every 80,000 miles. No Hyundai bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Front Brake Pads — 2022–2026 Hyundai Ioniq 5 (Non-N)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '58101-GIA60',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '58101-GIA60', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '58101-GIA60', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad set <b>58101-GIA60</b> — manufacturer brake catalog cross data (Brembo P 30 140 family) lists this OE number for the Ioniq 5 (NE) / Tucson (NX4) / EV6 (CV) front axle, FMSI D2398 shape; the earlier suffix 58101-GIA00 sits in the same OE family. Front disc is 325 mm (12.8 in) vented. <b>Traps:</b> the high-performance Ioniq 5 N takes larger brakes and different pads — this set is NOT for the N; most wear on these cars is corrosion, not pad wear, because regenerative braking does the daily stopping — inspect the discs when the pads come off. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Rear Brake Pads — 2022–2026 Hyundai Ioniq 5 (Non-N)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '58302-GIA60',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '58302-GIA60', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '58302-GIA60', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad set <b>58302-GIA60</b> — manufacturer brake catalog cross data (Brembo P 30 152 / P 30 153 family) lists this OE number for the Ioniq 5 (NE) / EV6 (CV) rear axle with electric parking brake, FMSI D2394 shape; 58302-GIA65 is the sibling suffix in the same OE family. Put the EPB in service mode before pushing the pistons back. <b>Trap:</b> not for the Ioniq 5 N. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'Front Wiper Blades — 2022–2024 Hyundai Ioniq 5 (26 in / 18 in)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '98350-S1000 (driver) / 98360-Q5000 (passenger)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '98350-S1000 / 98360-Q5000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '98350-S1000 / 98360-Q5000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Driver blade 26 in, passenger blade 18 in, standard 9x3 hook arms — TRICO manufacturer catalog application data for the 2022–2024 Ioniq 5 names OE <b>98350-S1000</b> (26 in, driver) and <b>98360-Q5000</b> (18 in, passenger). <b>Year trap:</b> 2022–2024 cars have NO rear wiper; the rear wiper arrived with the 2025 refresh, and the 2025–2026 front-blade numbers were not verified — neither is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'iccu', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2024,
+        title: 'ICCU — Integrated Charging Control Unit — 2022–2024 Hyundai Ioniq 5',
+        oemBrand: 'Hyundai Mobis (OEM)', oemPart: '36400-1XAA0',
+        rows: [
+          { brand: 'Hyundai Mobis (OEM)', part: '36400-1XAA0', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai Mobis (OEM)', part: '36400-1XAA0', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The ICCU is the box that charges the 12V battery from the high-voltage pack and runs AC charging — when it fails the car shows “Stop vehicle and check power supply” (DTC P1A9096) and loses drive power as the 12V battery drains. Mobis ICCU <b>36400-1XAA0</b> is the unit named in the NHTSA Recall 24V-868 (Hyundai campaign 272) coverage of 2022–2024 Ioniq 5 and in dealer repair records for this exact job. <b>Before buying one:</b> 2022–2024 cars are recall-covered — dealers inspect, update the ICCU software and replace the ICCU and its fuse free when it has failed, so check recall status by VIN first. This is a dealer-level high-voltage job, not a driveway swap. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Cabin Air Filter — 2022–2026 Kia EV6',
+        oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
+        rows: [
+          { brand: 'Kia (OEM)', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter, accessed under the front-trunk (frunk) cover — manufacturer catalog data (Purflux PC8581 / FRAM CF12820 application sheets and WIX WP10651 cross data, which lists the 2022–2026 EV6 by name) gives OE <b>97133-L1000</b>, the same element as the Hyundai Ioniq 5; the family also lists 97133-L1100 and 97133-N9000, so match the number on the old filter. Kia US schedule replaces it roughly every 15,000–30,000 miles. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2026,
+        title: '12V Auxiliary Battery — 2022–2026 Kia EV6 (AGM60L-DIN)',
+        oemBrand: 'Kia spec', oemPart: 'AGM60L-DIN (12V-60Ah AGM, 640 CCA)',
+        rows: [
+          { brand: 'Kia spec', part: 'AGM60L-DIN', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'AGM60L-DIN', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The small 12V battery — NOT the high-voltage drive battery. The Kia EV6 owner manual battery label names the Kia battery model <b>AGM60L-DIN: 12V, 60 Ah, CCA 640 A (SAE)</b>, and Kia service specification data lists the type as <b>eAGM60L-DIN</b>, 60 Ah (20HR), reserve capacity 100 min — an AGM battery, so replace it with an AGM of equal or higher performance, not a plain flooded battery. Industry cross-reference (not a Kia claim): this case is the H5 / Group 47 size. A tired 12V battery is the first check when an EV6 will not wake up. No Kia OEM battery part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Brake Fluid — 2022–2026 Kia EV6 (DOT-4 LV)',
+        oemBrand: 'Kia spec', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)',
+        rows: [
+          { brand: 'Kia spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The EV6 owner manual Recommended Lubricants table and the Kia brake-system specification both state <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — low-viscosity DOT-4 LV only; never DOT 5 silicone, and keep mineral oil away from the system entirely. Kia schedule: replace every 24 months / 30,000 km in the global manual (US dealers commonly run 48,000 miles / 4 years). Reservoir capacity is about 500 cc. No Kia bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Coolant — 2022–2026 Kia EV6 (Phosphate-Based Ethylene Glycol, EV)',
+        oemBrand: 'Kia spec', oemPart: 'Designated EV coolant (phosphate-based ethylene glycol)',
+        rows: [
+          { brand: 'Kia spec', part: 'EV coolant (phosphate-based)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'EV coolant (phosphate-based)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The EV6 owner manual specifies a <b>mixture of antifreeze and water — ethylene-glycol, phosphate-based coolant for the cooling device</b> — and warns that a different type of coolant or water may damage the electrical components. Total system capacity is big because the battery and power electronics share the thermal system: standard-range 17.7 L (2WD) / 17.9 L (AWD), extended-range 19.4 L (2WD) / 19.6 L (AWD). First replacement at 210,000 km / 120 months, then every 30,000 km / 24 months. <b>Do not borrow the Ioniq 5 blue low-conductivity bottle number for this car</b> — no Kia coolant bottle part number was verified for the EV6, so none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'reduction-gear-fluid', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Reduction Gear Fluid — 2022–2026 Kia EV6 (SP4M-1)',
+        oemBrand: 'Kia spec', oemPart: 'Kia Genuine ATF SP4M-1 (spec)',
+        rows: [
+          { brand: 'Kia spec', part: 'SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'SP4M-1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The EV6 owner manual names the approved reduction-gear fluids directly: <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1, or Kia Genuine ATF SP4M-1</b>. Capacities: rear unit 3.4–3.5 L on every car; AWD adds a front unit at 3.2–3.3 L. Same SP4M-1 family as the Hyundai Ioniq 5 — but do not substitute a generic ATF or gear oil. No Kia bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Front Brake Pads — 2022–2026 Kia EV6 (Non-GT)',
+        oemBrand: 'Kia (OEM)', oemPart: '58101-GIA60',
+        rows: [
+          { brand: 'Kia (OEM)', part: '58101-GIA60', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '58101-GIA60', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad set <b>58101-GIA60</b> — manufacturer brake catalog cross data (Brembo P 30 140 family) lists this OE number under BOTH Hyundai and Kia for the Ioniq 5 (NE) / EV6 (CV) front axle, FMSI D2398 shape (aftermarket catalogs confirm the D2398 fitment for 2022–2026 EV6). Kia service data: front disc 325 mm (12.79 in) vented, 30 mm thick, pad service limit 3 mm. <b>Trap:</b> the 576-hp EV6 GT takes larger performance brakes — this set is NOT for the GT. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2026,
+        title: 'Rear Brake Pads — 2022–2026 Kia EV6 (Non-GT)',
+        oemBrand: 'Kia (OEM)', oemPart: '58302-GIA60',
+        rows: [
+          { brand: 'Kia (OEM)', part: '58302-GIA60', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: '58302-GIA60', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad set <b>58302-GIA60</b> — manufacturer brake catalog cross data (Brembo P 30 152 / P 30 153 family) lists this OE number for the EV6 (CV) / Ioniq 5 (NE) rear axle with electric parking brake, FMSI D2394 shape (aftermarket catalogs confirm the D2394 fitment for 2022–2026 EV6). Kia service data: rear disc 325 mm (12.79 in) solid, 12 mm thick, pad service limit 2 mm. Put the EPB in service mode before pushing the pistons back. <b>Trap:</b> not for the EV6 GT. No verified specific listing yet — grey rows.'
+      },
+      // Batch 236: Dodge Hornet (13) — built 2026-12-07.
+{
+        partId: 'oil-filter', make: 'Dodge', model: 'Hornet', engine: '2.0L Turbo', y0: 2023, y1: 2025,
+        title: 'Oil Filter — 2023–2025 Dodge Hornet GT (2.0L Turbo)',
+        oemBrand: 'Mopar (OEM)', oemPart: '4892339BE',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '4892339BE', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '4892339BE', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — the Hornet GT 2.0L Hurricane4 takes Mopar <b>4892339BE</b>, the current suffix of the 04892339 / MO-339 family: WIX catalog data for its 57060 filter lists <b>4892339BE</b> among its Chrysler/Mopar OE numbers, and a Mopar dealer Hornet service table names 4892339BE for the 2023–2025 Hornet 2.0L. Oil: Mopar SAE 5W-30 full synthetic, MS-13340, 5.0 qt with filter (Hornet owner manual). <b>Trap:</b> MO-349 / 68191349AC is the Pentastar V6 cartridge — a different filter that does NOT fit this engine; the 1.3L R/T takes 68439517AA (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Dodge', model: 'Hornet', motor: 'Plug-In Hybrid', engine: '1.3L Turbo PHEV', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Dodge Hornet R/T (1.3L Turbo PHEV)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68439517AA',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68439517AA', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B08JJ9YR8N?tag=redemptionm06-20' },
+          { brand: 'Mopar (OEM)', part: '68439517AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spin-on filter — Mopar <b>68439517AA</b> for the R/T 1.3L FireFly turbo: Amazon\'s own product page for ASIN B08JJ9YR8N lists Brand Mopar / Manufacturer Part Number 68439517AA, and JS Filters\' manufacturer application data lists the Dodge Hornet 1.3L (from 06.23) on its C0121 filter, whose cross list includes 68439517AA; a Mopar dealer Hornet table names the same number for the 2024–2025 Hornet 1.3L PHEV. Oil: Mopar SAE 0W-30 full synthetic, MS-13340, 5.0 qt with filter (Hornet owner manual) — the gas engine still needs its oil change on time even if most trips are electric. <b>Trap:</b> the 2.0L GT takes 4892339BE — different filter. eBay row grey — no verified specific item yet.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Dodge', model: 'Hornet', engine: '2.0L Turbo', y0: 2023, y1: 2025,
+        title: 'Engine Air Filter — 2023–2025 Dodge Hornet GT (2.0L Turbo)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68469692AA',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68469692AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68469692AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter — Mopar <b>68469692AA</b>: WIX catalog data for the Hornet lists its WA11508 with Original Equipment Part Number <b>68469692AA</b> for the 2023–2025 Hornet 2.0L, and a Mopar dealer Hornet table names the same number for the 2.0L. Replace every 30,000 miles / 3 years (Hornet owner manual). <b>Conflict disclosed:</b> some WA11508 application lists also claim the 2024–2025 1.3L — the 1.3L element verified for the R/T is 68377763AA (separate entry), so match the number on the old element if your car is a 1.3L. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Dodge', model: 'Hornet', motor: 'Plug-In Hybrid', engine: '1.3L Turbo PHEV', y0: 2024, y1: 2025,
+        title: 'Engine Air Filter — 2024–2025 Dodge Hornet R/T (1.3L Turbo PHEV)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68377763AA',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68377763AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68377763AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Panel filter, located under the engine cover on the 1.3L (Hornet owner manual engine-compartment diagram) — Mopar <b>68377763AA</b>, the 1.3L FireFly element: a Mopar dealer Hornet table names it for the Hornet 1.3L, and manufacturer cross data for the ECOGARD XA11799 family — an application listed for the 2024–2025 Hornet — replaces Mopar 68377763AA (the same element serves the Jeep Renegade / Fiat 500X 1.3L). Replace every 30,000 miles / 3 years. <b>Trap:</b> the 2.0L GT takes 68469692AA — a different, larger element. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Dodge', model: 'Hornet', y0: 2023, y1: 2025,
+        title: 'Cabin Air Filter — 2023–2025 Dodge Hornet (Both Engines)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68338536AA',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68338536AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68338536AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Behind the glove box — Mopar <b>68338536AA</b>, named for the Hornet (both engines) in a Mopar dealer Hornet service table; FEBI Bilstein catalog data for its 100363 cabin filter — whose fit list includes the Alfa Romeo Tonale, the Hornet\'s platform twin — lists 68338536AA among its Jeep/Mopar OE numbers. Replace every 12,000 miles (Hornet owner manual). <b>Note:</b> this filter family carries several Mopar numbers (68267921AA / 68350346AA sit in the same manufacturer cross family, FRAM CF11810 / ECOGARD XC10336 pattern) — match the old element\'s number and size before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Dodge', model: 'Hornet', engine: '2.0L Turbo', y0: 2023, y1: 2025,
+        title: 'Spark Plugs — 2023–2025 Dodge Hornet GT (2.0L Turbo)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68292346AA',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68292346AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68292346AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4 — Mopar <b>68292346AA</b> (service number SP292346AA), the Hurricane4 2.0L turbo plug: a Mopar dealer Hornet table names it for the Hornet 2.0L, and the same number is the catalogued 2.0L plug for the Jeep Wrangler / Grand Cherokee 4xe with this engine family. Replace every 60,000 miles (Hornet owner manual, mileage only). <b>Traps:</b> the 1.3L R/T plug is a different part on a 40,000-mile interval — its Mopar number is held unverified in this catalog, so do not order this plug for an R/T; Pentastar plugs (SP149125AE / SP225755) do NOT fit this engine. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Dodge', model: 'Hornet', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Dodge Hornet (MS.90032 OAT)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68163849AB (50/50 Premix)',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68163849AB (50/50 Premix)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B017DP43ZC?tag=redemptionm06-20' },
+          { brand: 'Mopar (OEM)', part: '68163848AB (Concentrate)', price: 'See today\'s price', where: 'Amazon',
+            url: 'https://www.amazon.com/dp/B017DP433O?tag=redemptionm06-20' }
+        ],
+        companion: 'The Hornet owner manual (Technical Specifications) specifies <b>Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT meeting Material Standard MS.90032</b> for the engine, battery and power-electronics coolant circuits alike — flush and replace at 10 years / 150,000 miles. Premix <b>68163849AB</b> leads (ready to pour); concentrate <b>68163848AB</b> makes two gallons at 50/50. Rows reuse the verified Mopar coolant listings already carried in this catalog. Capacities: 2.0L engine 7 qt plus 2.3 qt low-temp circuit; 1.3L engine 5.9 qt plus 7.4 qt battery/power-electronics circuit (dealer service). <b>Traps:</b> never mix OAT with the older HOAT (Mopar 5-year) fluid; Dex-Cool is not MS.90032.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Dodge', model: 'Hornet', engine: '2.0L Turbo', y0: 2023, y1: 2025,
+        title: 'Transmission Fluid (ATF) — 2023–2025 Dodge Hornet GT (ZF 8 & 9 Speed ATF)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68218925AB',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68218925AB (1L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68218925AB (1L)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Hornet owner manual (Chassis Fluids) states for the 9-speed automatic (948TE, GT): <b>use only Mopar ZF 8 & 9 Speed ATF</b>, or equivalent. The bottle is <b>68218925AB</b> (1-liter) per Mopar\'s own chemical catalog — the same bottle this catalog carries for the Chrysler Pacifica 948TE. No scheduled fluid change in the Hornet maintenance plan; level inspection is a shop procedure. <b>Trap:</b> ATF+4 is NOT this fluid — it belongs to older Chrysler automatics; the R/T hybrid 6-speed takes AW-1 instead (separate entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Dodge', model: 'Hornet', motor: 'Plug-In Hybrid', engine: '1.3L Turbo PHEV', y0: 2024, y1: 2025,
+        title: 'Transmission Fluid (ATF) — 2024–2025 Dodge Hornet R/T (AW-1)',
+        oemBrand: 'Mopar (OEM)', oemPart: '68092912AC (AW-1)',
+        rows: [
+          { brand: 'Mopar (OEM)', part: '68092912AC (AW-1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: '68092912AC (AW-1)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Hornet owner manual (Chassis Fluids) states for the 6-speed automatic hybrid transmission (R/T): <b>use only Mopar AW-1 Automatic Transmission Fluid</b>, or equivalent. Mopar\'s own AW-1 safety data sheet lists the bottle family <b>68092912AA / AB / AC</b> (68092913 = the gallon family) — AC is the current suffix shown. No scheduled fluid change in the Hornet maintenance plan. <b>Traps:</b> the GT 9-speed takes ZF 8 & 9 Speed ATF, NOT AW-1 — the two Hornet transmissions use different fluids; ATF+4 fits neither. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Dodge', model: 'Hornet', y0: 2023, y1: 2025,
+        title: 'Brake Fluid — 2023–2025 Dodge Hornet (DOT 4)',
+        oemBrand: 'Mopar spec', oemPart: 'DOT 4 (TUTELA TOP EVO)',
+        rows: [
+          { brand: 'Mopar spec', part: 'DOT 4 (TUTELA TOP EVO)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar spec', part: 'DOT 4 (TUTELA TOP EVO)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Hornet owner manual (Chassis Fluids) specifies <b>Mopar DOT 4 (TUTELA TOP EVO)</b> for the brake master cylinder — DOT 4, not the DOT 3 most other Dodges in this catalog take — and the maintenance plan replaces it <b>every 2 years regardless of mileage</b>. No Mopar DOT 4 bottle part number was verified — none is published here. Never use DOT 5 silicone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Dodge', model: 'Hornet', engine: '2.0L Turbo', y0: 2023, y1: 2025,
+        title: '12V Battery — 2023–2025 Dodge Hornet GT (Group 48 / H6 AGM)',
+        oemBrand: 'Mopar spec', oemPart: 'Group 48 / H6 (AGM)',
+        rows: [
+          { brand: 'Mopar spec', part: 'Group 48 / H6 AGM', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar spec', part: 'Group 48 / H6 AGM', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Battery fitment records for the 2023–2025 Hornet 2.0L agree on <b>Group 48 (H6), AGM, ~760 CCA</b>; the Mopar service battery named for the 2.0L Hornet is <b>BBH6E001AA</b> (the BBH6 prefix is Mopar\'s H6 case code). Replace with an AGM of equal or higher rating — a weak 12V battery is a known cause of module-communication faults on this platform. <b>Traps:</b> the R/T PHEV 12V battery is the smaller H5 case (separate entry); a Group 51R claim circulating on dealer SEO pages was checked and rejected — no fitment record supports it. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Dodge', model: 'Hornet', motor: 'Plug-In Hybrid', engine: '1.3L Turbo PHEV', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Dodge Hornet R/T (Group 47 / H5 AGM)',
+        oemBrand: 'Mopar spec', oemPart: 'Group 47 / H5 (AGM)',
+        rows: [
+          { brand: 'Mopar spec', part: 'Group 47 / H5 AGM', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar spec', part: 'Group 47 / H5 AGM', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'This is the small 12V battery that wakes the R/T up — NOT the 15.5 kWh high-voltage drive pack. Battery fitment records for the Hornet 1.3L PHEV give <b>Group 47 (H5), AGM</b>, and Carquest battery catalog data (H5-AGM, 60 Ah / 680 CCA) lists the Hornet 1.3L application by name. No Mopar battery part number for the R/T was verified — none is published here. <b>Trap:</b> the GT gas car takes the larger Group 48 / H6 case — do not swap the two sizes. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Dodge', model: 'Hornet', y0: 2023, y1: 2025,
+        title: 'Wiper Blades — 2023–2025 Dodge Hornet (26 in / 20 in Front)',
+        oemBrand: 'Dodge spec', oemPart: '26 in driver / 20 in passenger (front)',
+        rows: [
+          { brand: 'Dodge spec', part: '26 in / 20 in (front pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Dodge spec', part: '26 in / 20 in (front pair)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pair: <b>26 in driver side / 20 in passenger side</b> — Hornet application listings from multiple wiper catalogs (Bosch / TRQ / Autopart Premium fitment data naming the 2023–2025 Hornet) agree on 26 + 20. <b>Conflict disclosed:</b> one Bosch set listing reads 25 in / 20 in — measure the driver blade if yours measures 25. Rear blade size was NOT verified (guides conflict) — no rear size is published here. No Mopar blade part number was verified. No verified specific listing yet — grey rows.'
+      },
+      // Batch 237: Subaru Impreza + Legacy depth (16) — built 2026-12-07.
+{
+        partId: 'front-brake-pads', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2017, y1: 2023,
+        title: 'Front Brake Pads — 2017–2023 Subaru Impreza (2.0L)',
+        oemBrand: 'Subaru (OEM)', oemPart: '26296FL05A',
+        rows: [
+          { brand: 'Subaru (OEM)', part: '26296FL05A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: '26296FL05A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad set <b>26296FL05A</b> — Brembo\'s own catalog data for its P 78 028 pad (FMSI D2045) lists the Subaru OE family 26296FL000 / FL030 / FL031 / FL032 / FL040 / <b>FL05A</b> and names the Impreza in its fit vehicles; FL05A is the latest FL suffix Brembo lists. <b>Trap:</b> a claimed newer 26296FL05B suffix is retailer-only and is held, not published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-brake-pads', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2017, y1: 2019,
+        title: 'Rear Brake Pads — 2017–2019 Subaru Impreza (2.0L)',
+        oemBrand: 'Subaru (OEM)', oemPart: '26696FJ000',
+        rows: [
+          { brand: 'Subaru (OEM)', part: '26696FJ000', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: '26696FJ000', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Rear pad set <b>26696FJ000</b> — Brembo\'s own catalog data for its P 78 020 pad (FMSI D1114) lists the Subaru OE family ending in <b>26696FJ000</b> and names the Impreza; FJ000 is the latest number in that list. <b>Scope note:</b> this entry is published for 2017–2019 only — 2020–2023 rear-pad fitment was not confirmed by a primary source in this pass and is held for a dealer-catalog check rather than guessed. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2017, y1: 2023,
+        title: 'Coolant / Antifreeze — 2017–2023 Subaru Impreza (SUBARU Super Coolant)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA868V9270 (Super Coolant, 1 gal 50/50)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA868V9270', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA868V9270', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Impreza owner manuals (2017 and 2022, Fluids table) specify <b>SUBARU SUPER COOLANT</b> — capacity 8.0 US qt (MT) / 8.2 US qt (CVT). Bottle <b>SOA868V9270</b> is the 1-gallon 50/50 Super Coolant in Subaru Service Bulletin 01-167-08R\'s Engine Coolants table (the manufacturer SDS for Subaru names the same part number). <b>Trap:</b> a claimed SOA868V9272 successor formula is retailer-only — the current bulletin still lists SOA868V9270. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2017, y1: 2023,
+        title: 'Brake Fluid — 2017–2023 Subaru Impreza (DOT 3 or DOT 4)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA868V9221 (DOT 3 / DOT 4, 12 oz)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA868V9221', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA868V9221', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Impreza owner manuals (2017 and 2022, Fluids table) specify <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid — never DOT 5 silicone, and do not mix DOT 3 and DOT 4. Bottle <b>SOA868V9221</b> (12 oz) is Subaru Genuine Brake Fluid per Service Bulletin 01-167-08R. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2017, y1: 2023,
+        title: 'Transmission Fluid (CVT) — 2017–2023 Subaru Impreza (CVTF-II, TR580)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA427V1660 (CVTF-II)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA427V1660', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA427V1660', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'CVT cars only — Subaru Service Bulletin 01-167-08R lists <b>Subaru CVTF-II, SOA427V1660</b> (case of 12 × 1 qt; 5-gal bulk SOA427V1610) as the fluid for <b>Lineartronic (TR580)</b> models except H6 — that is this Impreza. The owner manual does not name the fluid (it says consult your Subaru dealer; capacity 11.3 US qt), so the bulletin is the naming source. <b>Traps:</b> High Torque CVTF (SOA748V0200) is the TR690 fluid and CVTF-III (SOA427V2600) is listed for the 2020 Legacy/Outback 2.5L and Wilderness cars — NEITHER is this Impreza\'s fluid, whatever retailer articles claim. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2017, y1: 2023,
+        title: '12V Battery — 2017–2023 Subaru Impreza (75D23L)',
+        oemBrand: 'Subaru spec', oemPart: '75D23L',
+        rows: [
+          { brand: 'Subaru spec', part: '75D23L', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: '75D23L', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Impreza owner manual (Electrical System) specifies battery type <b>75D23L</b> (JIS type; alternator 12 V-130 A). Replace with a 75D23L of equal or higher performance. <b>Honest note:</b> no primary Subaru source states a US BCI group size for this car, so none is printed here — do not assume a Group 35 conversion without checking the tray and terminals. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2017, y1: 2023,
+        title: 'Engine Oil — 2017–2023 Subaru Impreza (0W-20 Synthetic)',
+        oemBrand: 'Subaru spec', oemPart: '0W-20 synthetic (API SP / ILSAC GF-6A)',
+        rows: [
+          { brand: 'Subaru spec', part: '0W-20 synthetic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: '0W-20 synthetic', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Impreza owner manual (Specifications) states <b>0W-20 synthetic oil is the required oil</b> — API SN "RESOURCE CONSERVING" / SN PLUS / SP, or ILSAC GF-5 / GF-6A. Capacity with filter: <b>4.7 US qt</b>. If 0W-20 is unavailable, 5W-30 conventional may be used for replenishment only and must be changed back to 0W-20 synthetic at the next oil change. No bottle part number is published — Subaru does not verify one in the manual. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2017, y1: 2023,
+        title: 'Wiper Blades — 2017–2023 Subaru Impreza (26 in / 16 in / 12 in rear, hatch)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA591B726 (driver) / SOA591B716 (passenger)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA591B726 (driver, 26 in)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA591B716 (passenger, 16 in)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from a Subaru dealer size chart: <b>driver 26 in, passenger 16 in, rear 12 in (5-door hatch only — the sedan has no rear blade)</b>. Blade numbers <b>SOA591B726 / SOA591B716</b> come from TRICO\'s (the wiper manufacturer\'s) OE cross for the Impreza, which also lists the Subaru blade numbers 86542FL031 / 86542FL091 (rear 86542FL08A); they were not confirmed on parts.subaru.com in this pass, so the rows stay grey. Any quality 26 in + 16 in hook-fit pair matches the factory sizes. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'front-brake-pads', make: 'Subaru', model: 'Legacy', y0: 2020, y1: 2024,
+        title: 'Front Brake Pads — 2020–2024 Subaru Legacy (2.5L & 2.4L Turbo)',
+        oemBrand: 'Subaru (OEM)', oemPart: '26296AN04A',
+        rows: [
+          { brand: 'Subaru (OEM)', part: '26296AN04A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: '26296AN04A', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Front pad kit <b>26296AN04A</b> — Subaru TSB 06-91-24R (front brake pad design change), applicable to 2020–24 Legacy & Outback, lists "PAD KIT-FRONT DISK BRAKE — <b>26296AN04A</b>" with no engine split, so one kit serves the 2.5L and the 2.4L Turbo. Brembo catalog data for the same pad shape lists the earlier OE family (26296AN00A / AN020) that AN04A supersedes in service. <b>Scope note:</b> 2025 front pads were not confirmed in a primary source and are held. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Subaru', model: 'Legacy', y0: 2020, y1: 2025,
+        title: 'Coolant / Antifreeze — 2020–2025 Subaru Legacy (SUBARU Super Coolant)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA868V9270 (Super Coolant, 1 gal 50/50)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA868V9270', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA868V9270', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Legacy owner manuals specify <b>SUBARU SUPER COOLANT</b> — the 2025 manual (Specifications) gives capacities of 9.5 US qt (2.5L) / 9.2 US qt (2.4L Turbo). Bottles per Subaru Bulletin 01-167-08R: <b>SOA868V9270</b> (1 gal 50/50) and SOA868V9260 (1 qt concentrate). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Subaru', model: 'Legacy', y0: 2020, y1: 2025,
+        title: 'Brake Fluid — 2020–2025 Subaru Legacy (DOT 3 or DOT 4)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA868V9221 (DOT 3 / DOT 4, 12 oz)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA868V9221', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA868V9221', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Legacy owner manuals\' Fluids table specifies <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid — never DOT 5 silicone, and Subaru warns against mixing DOT 3 and DOT 4 even of the same brand. Bottle <b>SOA868V9221</b> (12 oz) is Subaru Genuine Brake Fluid per Bulletin 01-167-08R. <b>Note:</b> a claimed supersession to SOA906V9222 is retailer-only and is not published. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Subaru', model: 'Legacy', engine: '2.5L', y0: 2020, y1: 2024,
+        title: 'Transmission Fluid (CVT) — 2020–2024 Subaru Legacy (2.5L — CVTF-III, TR580)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA427V2600 (CVTF-III)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA427V2600', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA427V2600', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>2.5L only.</b> Subaru Bulletin 01-167-08R lists <b>Subaru CVTF-III — SOA427V2600</b> (5 gal; per-quart warranty number SOA635319) as the CVT fluid for the <b>2020 Legacy / Outback (TR580) 2.5L</b>. The owner manual does not name the fluid (capacity 11.9 US qt; "consult your SUBARU dealer"), so the bulletin is the naming source. <b>Traps:</b> CVTF-II (SOA427V1660) is the earlier TR580 fluid for pre-2020 cars — NOT this Legacy — and the 2.4L Turbo takes CVTF-LV (separate entry). A 1-qt bottle number (SOA427V2610) circulates at retailers but was not found in a Subaru bulletin, so it is not headlined. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Subaru', model: 'Legacy', engine: '2.4L Turbo', y0: 2020, y1: 2024,
+        title: 'Transmission Fluid (CVT) — 2020–2024 Subaru Legacy (2.4L Turbo — CVTF-LV, TR690)',
+        oemBrand: 'Subaru (OEM)', oemPart: 'SOA748V0300 (CVTF-LV / High Torque CVTF-LV)',
+        rows: [
+          { brand: 'Subaru (OEM)', part: 'SOA748V0300', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: 'SOA748V0300', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>2.4L Turbo XT only.</b> Subaru Bulletin 01-167-08R lists <b>Subaru CVTF-LV (High Torque CVTF-LV) — SOA748V0300</b> (5 gal pail; per-quart SOA635312) for the <b>2020 Legacy / Outback (TR690) 2.4L Turbo</b>, corroborated by Subaru recall bulletin WRK-21/22R for the 2020–21 Legacy 2.4T, which names the same fluid and number. Capacity 12.3 US qt per the owner manual. <b>Trap:</b> the older orange High Torque CVTF (SOA748V0200) belongs to the 2015+ Legacy/Outback 3.6R H-6 and WRX — NOT this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Subaru', model: 'Legacy', y0: 2025, y1: 2025,
+        title: '12V Battery — 2025 Subaru Legacy (LN2)',
+        oemBrand: 'Subaru spec', oemPart: 'LN2',
+        rows: [
+          { brand: 'Subaru spec', part: 'LN2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'LN2', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2025 Legacy owner manual (Electrical System) specifies battery type <b>LN2</b> (the EN/DIN case size) for both engines. Replace with an LN2 of equal or higher performance. <b>Scope + honesty note:</b> this entry is published for 2025 only — the year the manual was read — and no primary Subaru source states a BCI group or CCA rating, so none is printed (LN2 is commonly sold as H5 / Group 47, but that conversion is industry practice, not a Subaru claim). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Subaru', model: 'Legacy', y0: 2020, y1: 2025,
+        title: 'Wiper Blades — 2020–2025 Subaru Legacy (26 in / 18 in)',
+        oemBrand: 'Subaru spec', oemPart: '26 in driver / 18 in passenger (blade numbers held)',
+        rows: [
+          { brand: 'Subaru spec', part: '26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: '18 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Sizes from a Subaru dealer wiper size chart: <b>driver 26 in, passenger 18 in</b>; the Legacy is a sedan — there is no rear blade. Any quality 26 in + 18 in hook-fit pair matches the factory sizes. <b>Held:</b> the Subaru blade part numbers (SOA591B726 / SOA591B718 circulate at retailers, and a second conflicting numbering scheme exists) were not verified in a primary source, so no blade number is published here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Subaru', model: 'Legacy', engine: '2.5L', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Subaru Legacy (2.5L only)',
+        oemBrand: 'Subaru (OEM)', oemPart: '22401AA940',
+        rows: [
+          { brand: 'Subaru (OEM)', part: '22401AA940', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru (OEM)', part: '22401AA940', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Set of 4, Laser Iridium — the 2025 Legacy owner manual (Electrical System) specifies NGK <b>DILKAR7Q8</b> for the 2.5L, the same plug type as 2020–2024, and DENSO\'s own OE cross-reference ties that type to Subaru number <b>22401AA940</b> — so the 2020–2024 plug carries into 2025. (The existing entry covers 2020–2024; this entry closes the 2025 gap.) <b>2.5L ONLY:</b> the 2025 2.4L Turbo still specifies NGK SILKFR8A6 per the same manual page, but its Subaru box number remains unverified and held. No verified specific listing yet — grey rows.'
       },
 
     ];
