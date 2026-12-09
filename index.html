@@ -68318,14 +68318,14 @@
         companion: 'Four-wheel-drive Suburbans fill the transfer case with <b>DEXRON-VI ATF</b> — the fluid the GM manual tables name for this generation\'s transfer case (the same DEXRON-VI as the K2XX 6-speed, which is why one fluid covers both jobs on a K2XX truck). Capacity verified for the T1XX cars from the 2021 manual: <b>1.6 qt (1.5 L)</b>; the K2XX figure in secondary summaries of the manual is the same 1.6 qt. Two-wheel-drive trucks have no transfer case. No verified specific listing yet — grey rows.'
       },
 {
-        partId: 'brake-fluid', make: 'Chevrolet', model: 'Suburban', y0: 2015, y1: 2025,
-        title: 'Brake Fluid — 2015–2025 Chevrolet Suburban (DOT 3)',
+        partId: 'brake-fluid', make: 'Chevrolet', model: 'Suburban', y0: 2015, y1: 2020,
+        title: 'Brake Fluid — 2015–2020 Chevrolet Suburban (K2XX — DOT 3)',
         oemBrand: 'Chevrolet spec', oemPart: 'DOT 3 brake fluid',
         rows: [
           { brand: 'Chevrolet spec', part: 'DOT 3 brake fluid', price: '—', where: 'Amazon', nolisting: true },
           { brand: 'Chevrolet spec', part: 'DOT 3 brake fluid', price: '—', where: 'eBay', nolisting: true }
         ],
-        companion: 'Whole-range entry: the Tahoe/Suburban manuals state it plainly — <b>"when you do need brake fluid, use only DOT-3 brake fluid. Use new brake fluid from a sealed container only."</b> The maintenance schedule calls for a brake-fluid replacement every five years. Do not top up with DOT 5 (silicone) under any circumstances. No verified specific listing yet — grey rows.'
+        companion: 'K2XX-generation entry (corrected 2026-12-09): the 2015–2020 Tahoe/Suburban manuals state it plainly — <b>"when you do need brake fluid, use only DOT-3 brake fluid. Use new brake fluid from a sealed container only."</b> <b>GENERATION SPLIT:</b> the 2021+ T1XX Suburban takes DOT 4 (see the T1XX entry) — DOT 3 is the previous generation\'s spec and must not be carried forward. The maintenance schedule calls for a brake-fluid replacement every five years. Do not top up with DOT 5 (silicone) under any circumstances. No verified specific listing yet — grey rows.'
       },
 {
         partId: 'front-brake-pads', make: 'Chevrolet', model: 'Suburban', y0: 2015, y1: 2020,
@@ -74619,6 +74619,1243 @@
           { brand: 'Ford', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
         ],
         companion: '<b>Held honestly:</b> no Ford dealer catalog page or Motorcraft catalog line pinning a rear pad number to the <b>2020–2024 US Transit</b> was verified this pass. The rear brakes are exactly where this line splits hardest — single-rear-wheel vans and the dual-rear-wheel Transit-350 HD (the manuals cover its 17-inch dual rear wheels) do not share rear hardware — so no number is headlined rather than guessed. Match the old pads by shape, note whether your van is single- or dual-rear-wheel, and confirm by VIN. Grey rows are placeholders only.'
+      },
+
+      // Batch 437: GMC Yukon T1XX depth — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2021, y1: 2025,
+        title: 'Engine Oil — 2021–2025 GMC Yukon (T1XX 5.3L L84 / 6.2L L87 — dexos1 0W-20, 8.0 US qt)',
+        oemBrand: 'GMC spec', oemPart: 'dexos1 SAE 0W-20 full synthetic',
+        rows: [
+          { brand: 'GMC spec', part: 'Engine oil dexos1 0W-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'Engine oil dexos1 0W-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The gas V8s take <b>dexos1 full-synthetic SAE 0W-20, 8.0 US qt (7.6 L) with filter</b> — the Capacities table of the Yukon\'s own manual, identical in the 2021 book (GMNA 13690468) and the 2025 book (GMNA 17942154), and the 2023 book\'s Recommended Fluids line (\'Engine oil meeting the dexos1 specification… ACDelco dexos1 full synthetic is recommended\'). <b>6.2L caution:</b> a 6.2L (L87) that has been through GM\'s L87 recall remedy may have been switched to a higher-viscosity oil with a new fill cap — <b>the grade printed on your oil fill cap governs your truck</b>, not this entry. The diesel takes a different oil entirely (dexosD entry below). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2021, y1: 2025,
+        title: 'Engine Oil — 2021–2025 GMC Yukon (3.0L Duramax Diesel LM2 / LZ0 — dexosD 0W-20, 7.0 US qt)',
+        oemBrand: 'GMC spec', oemPart: 'dexosD SAE 0W-20 diesel engine oil',
+        rows: [
+          { brand: 'GMC spec', part: 'Engine oil dexosD 0W-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'Engine oil dexosD 0W-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The diesel is its own spec: the GM 3.0L Duramax Diesel Supplement calls for <b>dexosD SAE 0W-20, 7.0 US qt (6.6 L) with filter</b> in these SUVs. <b>dexosD is NOT dexos1</b> — same 0W-20 viscosity, entirely different certification, and gas-engine dexos1 oil must not go in this engine. Engine scope: LM2 in the 2021–2024 SUVs; the refreshed LZ0 reached the full-size SUVs for 2025 — same dexosD spec either way. The diesel oil filter is ACDelco PF66 (entry below), not the V8\'s PF63. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2021, y1: 2025,
+        title: 'Oil Filter — 2021–2025 GMC Yukon (3.0L Duramax Diesel — ACDelco PF66, GM 55495105)',
+        oemBrand: 'ACDelco (GM)', oemPart: 'PF66 (GM 55495105)',
+        rows: [
+          { brand: 'ACDelco (GM)', part: 'PF66', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (GM)', part: 'PF66', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 3.0L Duramax takes the <b>ACDelco PF66 (GM 55495105)</b> — the exact line in the Duramax Diesel Supplement\'s Maintenance Replacement Parts table (\'Engine Oil Filter 55495105 PF66\'). <b>Trap:</b> it is NOT the V8\'s PF63 and the two must never be swapped — thread and bypass spec differ by engine. Pair with dexosD 0W-20 (entry above). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel-filter', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2021, y1: 2025,
+        title: 'Fuel Filter — 2021–2025 GMC Yukon (3.0L Duramax Diesel — ACDelco TP1015, GM 23304096)',
+        oemBrand: 'ACDelco (GM)', oemPart: 'TP1015 (GM 23304096)',
+        rows: [
+          { brand: 'ACDelco (GM)', part: 'TP1015', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (GM)', part: 'TP1015', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Diesel-only cartridge — <b>ACDelco TP1015 (GM 23304096)</b>, from the Duramax Diesel Supplement\'s Maintenance Replacement Parts table (\'Fuel Filter 23304096 TP1015\'). Change it every two years or when the CHANGE FUEL FILTER message appears, whichever comes first (the supplement\'s schedule). <b>Disclosure:</b> a later GM number, 13539108, appears in cross-reference data for this same TP1015 cartridge — the supplement number above is the one headlined. Gas Yukons have no serviceable fuel filter entry here. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-air-filter', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2021, y1: 2025,
+        title: 'Engine Air Filter — 2021–2025 GMC Yukon (3.0L Duramax Diesel — ACDelco A3244C, GM 84121219)',
+        oemBrand: 'ACDelco (GM)', oemPart: 'A3244C (GM 84121219)',
+        rows: [
+          { brand: 'ACDelco (GM)', part: 'A3244C (GM 84121219)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (GM)', part: 'A3244C (GM 84121219)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Diesel-scoped companion to this catalog\'s 2021–2024 gas engine-air entry: the Duramax Diesel Supplement\'s Maintenance Replacement Parts table lists <b>Engine Air Cleaner/Filter 84121219 / A3244C</b> for the diesel cars — the high-capacity element, with no A3246C standard-cleaner split printed for the diesel. <b>Trap:</b> A3181C from the 2015–2020 truck does NOT fit this housing. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2021, y1: 2024,
+        title: 'Oil Filter — 2021–2024 GMC Yukon (6.2L L87 — ACDelco PF63 Family, 22 psi Bypass)',
+        oemBrand: 'ACDelco (GM)', oemPart: 'PF63 family (2021: PF63E / GM 12690385; 2022–2024: PF63 / GM 12707246)',
+        rows: [
+          { brand: 'ACDelco (GM)', part: 'PF63E (GM 12690385)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (GM)', part: 'PF63E (GM 12690385)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'ACDelco (GM)', part: 'PF63 (GM 12707246)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Engine-scoped view of this catalog\'s Yukon oil-filter entries: the Yukon manuals\' Maintenance Replacement Parts tables are <b>not engine-split</b> — the same PF63 family serves the 6.2L L87 as the 5.3L, in the Yukon\'s own books (2021 GMNA 13690468; 2022 GMNA 15555988; 2023 GMNA 16417394; 2024 GMNA 17746371): <b>2021 = PF63E (GM 12690385); 2022–2024 = PF63 (GM 12707246)</b>. Scoped to 2024 honestly: the 2025 Yukon book carries no parts table in the text read, so no 2025 filter number is headlined. <b>Trap:</b> PF48/PF48E does NOT fit — GM bulletin 17-NA-157 puts this engine family on the 22 psi bypass PF63 spec, and the PF48 is a 15 psi part. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spark-plugs', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2021, y1: 2024,
+        title: 'Spark Plugs — 2021–2024 GMC Yukon (6.2L L87 — ACDelco 41-114, GM 12622441)',
+        oemBrand: 'ACDelco (GM)', oemPart: '41-114 (GM 12622441)',
+        rows: [
+          { brand: 'ACDelco (GM)', part: '41-114', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (GM)', part: '41-114', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Engine-scoped view of this catalog\'s Yukon plug entry: the Yukon manuals list the 5.3L L84 and the <b>6.2L L87</b> side by side in Engine Specifications with the <b>same plug and the same gap — ACDelco 41-114 (GM 12622441), gap 0.95–1.10 mm (0.037–0.043 in), preset</b> (2023 book p. 408; 2024 book p. 402), and the parts tables print 41-114 in every year 2021–2024. Set of 8, iridium. Scoped to 2024: the 2025 book carries no parts table in the text read, so no 2025 plug number is headlined rather than assumed. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'Coolant / Antifreeze — 2021–2025 GMC Yukon (DEX-COOL 50/50 — 5.3L 15.6 US qt / 6.2L 15.1 US qt)',
+        oemBrand: 'GMC spec', oemPart: 'DEX-COOL (50/50 with clean, drinkable water)',
+        rows: [
+          { brand: 'GMC spec', part: 'DEX-COOL coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'DEX-COOL coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The Yukon books are explicit: <b>\'50/50 mixture of clean, drinkable water and use only DEX-COOL Coolant\'</b> (2023 Yukon Recommended Fluids table). Capacities are identical in the 2021 and 2025 Yukon Capacities tables, read directly: <b>5.3L V8 15.6 US qt (14.8 L); 6.2L V8 15.1 US qt (14.3 L)</b> — the 6.2L system holds about half a quart LESS than the 5.3L, so do not fill a Denali\'s 6.2L to the 5.3L figure. <b>Trap:</b> green conventional coolant is not interchangeable with DEX-COOL in this truck. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'Transmission Fluid (10-Speed Automatic) — 2021–2025 GMC Yukon (DEXRON ULV)',
+        oemBrand: 'GMC spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid',
+        rows: [
+          { brand: 'GMC spec', part: 'DEXRON ULV ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'DEXRON ULV ATF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 10-speed automatic in every T1XX Yukon takes <b>DEXRON ULV</b> — the 2023 Yukon manual\'s Recommended Fluids table prints it verbatim (\'Automatic Transmission — DEXRON ULV Automatic Transmission Fluid\'), and the GM bottle for this fluid is 19352619. <b>Trap:</b> DEXRON ULV is NOT DEXRON-VI — the older VI fluid from the previous generation\'s transmissions must never be substituted into this gearbox. The manuals print no drain-and-fill quart figure for this transmission, so none is claimed here. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'Brake Fluid — 2021–2025 GMC Yukon (DOT 4 Hydraulic Brake Fluid)',
+        oemBrand: 'GMC spec', oemPart: 'DOT 4 Hydraulic Brake Fluid',
+        rows: [
+          { brand: 'GMC spec', part: 'DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Settled from the Yukon\'s own books: the 2023 Yukon manual\'s Recommended Fluids table prints <b>\'Hydraulic Brake System — DOT 4 Hydraulic Brake Fluid\'</b>, and the 2025 Yukon book\'s Brake Fluid section says the reservoir \'is filled with <b>GM approved DOT 4 brake fluid</b> as indicated on the reservoir cap\' and \'Use only GM approved DOT 4 brake fluid from a clean, sealed container.\' <b>Reconciliation:</b> an earlier Suburban entry in this catalog carried DOT 3 wording across this generation — that figure belongs to the 2020 K2XX book; every T1XX manual read for the Tahoe (Batch 426) and now for the Yukon prints DOT 4. Replace at the interval in your manual\'s Maintenance Schedule. <b>Trap:</b> DOT 5 silicone is never used in this system. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'Wheel Nut Torque — 2021–2025 GMC Yukon (140 lb-ft / 190 Nm)',
+        oemBrand: 'GMC spec', oemPart: '140 lbf·ft (190 N·m)',
+        rows: [
+          { brand: 'GMC spec', part: '140 lbf·ft (190 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: '140 lbf·ft (190 N·m)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — <b>wheel nut torque 140 lb-ft (190 N·m)</b>, identical in the Capacities tables of the 2021 and 2025 Yukon manuals, read directly. Tighten in a star sequence and re-check after a wheel change. Same table, Yukon-specific note: this is the <b>Short Wheelbase</b> car — its fuel tank line reads 24.0 gal (90.8 L) against the long-wheelbase Yukon XL\'s 28.0 gal, which is how the shared Yukon/Yukon XL book splits the two trucks. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2021,
+        title: 'Key Fob Battery — 2021 GMC Yukon (CR2032)',
+        oemBrand: 'GMC spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'GMC spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The 2021 Yukon manual\'s remote-key Battery Replacement section, verbatim: \'Insert the new battery, positive side toward the back cover. <b>Replace with a CR2032 or equivalent battery</b>\' (2021 book, GMNA 13690468). <b>Year trap — read before buying:</b> GMC changed this remote early — the 2023–2024 Yukon takes a CR2450 in a sealed remote (own entry), a different split from the Chevrolet Tahoe\'s. The 2022 Yukon book\'s cell line was not read this pass, so 2022 is not claimed on either entry — check the code printed on your 2022 remote\'s old cell. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'GMC', model: 'Yukon', y0: 2023, y1: 2024,
+        title: 'Key Fob Battery — 2023–2024 GMC Yukon (CR2450 Lithium, Sealed Remote)',
+        oemBrand: 'GMC spec', oemPart: 'CR2450 Lithium',
+        rows: [
+          { brand: 'GMC spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The sealed-remote Yukon key takes a <b>CR2450</b>: the 2023 Yukon manual (GMNA 16417394) says \'Replace with a <b>CR2450 or equivalent battery</b>\' and has you reseat the seal in its groove around the battery compartment; the 2024 book (GMNA 17746371) prints the same cell as \'a new <b>CR2450 Lithium</b> or equivalent battery.\' <b>Traps:</b> do NOT carry the 2021 Yukon\'s CR2032 forward into these years, and do not import the Chevrolet Tahoe\'s later split either — the GMC book changed first. The 2025 Yukon book\'s cell line was not read this pass, so 2025 is not claimed here — check the code on the old cell. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'washer-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'Windshield Washer Fluid — 2021–2025 GMC Yukon (Spec Wording)',
+        oemBrand: 'GMC spec', oemPart: 'Automotive windshield washer fluid that meets regional freeze protection requirements',
+        rows: [
+          { brand: 'GMC spec', part: 'Windshield washer fluid (freeze-protection rated)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC spec', part: 'Windshield washer fluid (freeze-protection rated)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Yukon manuals name no brand or part number for washer fluid; their exact spec (2023 Recommended Fluids table) is <b>\'Automotive windshield washer fluid that meets regional freeze protection requirements.\'</b> Pick a fluid whose freeze rating covers your climate and fill the underhood reservoir. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transfer-case-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'Transfer Case Fluid — 2021–2025 GMC Yukon (Capacity 1.6 US qt — Fluid Spec HELD)',
+        oemBrand: 'GMC', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Held honestly:</b> the Yukon manuals print the transfer-case <b>capacity — 1.6 US qt (1.5 L)</b>, identical in the 2021 and 2025 Capacities tables — but their Recommended Fluids tables say only <b>\'Transfer Case (4WD Only) — See your dealer\'</b> in every year read, so no fluid is headlined rather than guessed. A DEXRON-VI lead circulates for this case in service data; it is labeled here as a <b>lead only, not verified from a Yukon primary source</b> — confirm the fluid by VIN at a GMC dealer before filling. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-axle-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'Rear Axle Fluid — 2021–2025 GMC Yukon (Fluid Spec HELD)',
+        oemBrand: 'GMC', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Held honestly:</b> the Yukon manuals\' Recommended Fluids tables say <b>\'Front Axle (4WD Only) and Rear Axle — See your dealer\'</b> in every year read (2023 table verbatim), and the later Capacities tables drop the rear-axle line entirely, so no fluid and no capacity is headlined rather than guessed. A 75W-90 GL-5 lead circulates for this axle in service data; it is labeled here as a <b>lead only, not verified from a Yukon primary source</b> — confirm by VIN at a GMC dealer before filling. Grey rows are placeholders only.'
+      },
+{
+        partId: 'car-battery-12v', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: '12V Battery — 2021–2025 GMC Yukon — HELD (Group Size)',
+        oemBrand: 'GMC', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Held honestly:</b> the Yukon manuals confirm the truck carries an <b>Absorbed Glass Mat (AGM) 12-volt battery</b> and instruct \'Refer to the replacement number shown on the original battery label when a new battery is needed\' (2022 book) — but no Yukon manual read prints a BCI group size, and ACDelco offers both 94R/H7 and H8/Group 49 AGM batteries for this platform (gas vs diesel and dual-battery variants differ), so no group is headlined rather than guessed. <b>Match the group and rating printed on your fitted battery\'s label</b> before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'A/C Refrigerant — 2021–2025 GMC Yukon — HELD (Underhood Label Governs)',
+        oemBrand: 'GMC', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Held honestly:</b> the Yukon manuals defer verbatim to the vehicle itself — the 2021 Capacities table reads, in full: \'Air Conditioning Refrigerant — <b>For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood.</b> See your dealer for more information.\' No refrigerant type or charge is headlined here rather than copied from a sibling model — read the underhood label on YOUR truck. Service is qualified-personnel work — the system is under high pressure. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades-front', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'Front Wiper Blades — 2021–2025 GMC Yukon — HELD (Size)',
+        oemBrand: 'GMC', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Held honestly:</b> no Yukon manual read this pass prints a front wiper blade size, and secondary sources conflict, so no size is headlined rather than guessed. <b>Measure both fitted blades before ordering</b> — driver and passenger sides can differ — and match the attachment type on the truck. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-pads', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'Front Brake Pads — 2021–2025 GMC Yukon — HELD',
+        oemBrand: 'GMC', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Held honestly:</b> no GM dealer catalog page or ACDelco catalog line pinning a front pad number to the <b>2021–2025 GMC Yukon</b> was verified this pass, so no pad set is headlined rather than guessed. Match the old pads by shape and confirm the kit by VIN at a GMC dealer before ordering. The brake fluid for this truck is DOT 4 (own entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
+        title: 'Rear Brake Pads — 2021–2025 GMC Yukon — HELD',
+        oemBrand: 'GMC', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GMC', part: 'HELD', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: '<b>Held honestly:</b> no GM dealer catalog page or ACDelco catalog line pinning a rear pad number to the <b>2021–2025 GMC Yukon</b> was verified this pass, so no pad set is headlined rather than guessed. Match the old pads by shape and confirm the kit by VIN at a GMC dealer before ordering. The brake fluid for this truck is DOT 4 (own entry). Grey rows are placeholders only.'
+      },
+      // Batch 438: Nissan Pathfinder R53 depth — built 2026-12-09.
+{
+        partId: 'fuel', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Fuel — 2022–2025 Nissan Pathfinder (3.5L V6 — Unleaded Regular, 87 AKI Minimum; 18-1/2 gal Tank)',
+        oemBrand: 'Nissan spec', oemPart: 'Unleaded regular gasoline, at least 87 AKI (RON 91) — 18-1/2 gal (70 L) tank',
+        rows: [
+          { brand: 'Nissan spec', part: '87 AKI unleaded regular', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '87 AKI unleaded regular', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — every Pathfinder manual read (2022–2025) prints the same base call: <b>unleaded regular gasoline, octane at least 87 AKI</b> (Research octane 91), tank <b>18-1/2 gal (70 L)</b>. Hard limits from the same pages: <b>no fuel over 15% ethanol, no E-85, no MMT octane booster, and never leaded gasoline</b> (it damages the three-way catalyst). <b>Rock Creek split:</b> the 2022 manual predates that trim and prints 87 AKI for the whole line; from 2023 the manuals add a Rock Creek page — <b>premium 91 AKI is RECOMMENDED for Rock Creek</b> (regular 87 may be used with a decrease in performance). Premium is a recommendation for that trim, not a requirement. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-differential-fluid', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Rear Differential Gear Oil (4WD) — 2022–2025 Nissan Pathfinder (GL-5 SAE 75W-90, Hypoid Super Semi-Synthetic)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN Differential Oil Hypoid Super — semi-synthetic API GL-5, SAE 75W-90',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Differential Oil Hypoid Super GL-5 75W-90', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Differential Oil Hypoid Super GL-5 75W-90', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — 4WD models only (front-wheel-drive cars have no rear differential). The capacities table in every manual read (2022–2025) specifies <b>Genuine NISSAN Differential Oil Hypoid Super, semi-synthetic API GL-5, viscosity SAE 75W-90</b>, and warns that any other differential gear oil may cause malfunctions and non-warranty repairs. <b>No capacity is printed here because Nissan prints none</b> — the manual\'s capacity column for this fluid is a dash in all four years, so the fill is set by the level plug, not a quart figure. <b>Trap:</b> this is the differential oil; the transfer fluid (own entry) is the related but differently named Super-S synthetic. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transfer-case-fluid', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Transfer Fluid (4WD) — 2022–2025 Nissan Pathfinder (Hypoid Super-S GL-5 Synthetic 75W-90)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN Differential Oil Hypoid Super-S — GL-5 synthetic 75W-90',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Differential Oil Hypoid Super-S GL-5 75W-90', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Differential Oil Hypoid Super-S GL-5 75W-90', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — 4WD models only. Every manual read (2022–2025) specifies the transfer fluid as <b>Genuine NISSAN Differential Oil Hypoid Super-S GL-5 synthetic 75W-90</b> (or equivalent — the one driveline fluid where the manual itself allows an equivalent). <b>No capacity is printed</b> — the manual\'s capacity column is a dash, so the fill is set by the level plug. <b>Do not confuse the three 4WD fluids:</b> the rear differential takes Hypoid Super <i>semi-synthetic</i> GL-5 75W-90 (own entry), the transfer takes this Super-S <i>synthetic</i>, and the coupling takes its own fluid — <b>Genuine NISSAN LSC Coupling Transmission Fluid 12-301</b> (also straight from the manual; it rides here because the Finder has no coupling partId yet). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'A/C Refrigerant — 2022–2025 Nissan Pathfinder (HFO-1234yf / R-1234yf, PAG VC100YF Oil)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'HFO-1234yf (R-1234yf) — A/C oil: Genuine NISSAN A/C System Oil Type PAG (VC100YF)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'HFO-1234yf (R-1234yf)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'HFO-1234yf (R-1234yf)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The R53\'s air conditioner is an <b>R-1234yf</b> system in every manual read (2022–2025): it <b>must be charged with HFO-1234yf (R-1234yf) and NISSAN A/C System Oil Type PAG (VC100YF)</b> or the exact equivalents — the manual warns any other refrigerant or oil may cause severe damage requiring replacement of all A/C components. <b>Trap:</b> web specification pages that call this car R-134a are wrong against all four Nissan manuals — do not charge it as an R-134a car. <b>No charge weight is printed here:</b> the owner\'s manuals publish none; the charge is on the underhood A/C specification label. Service is trained-and-certified-technician work (SAE J2845). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Wheel Nut Torque — 2022–2025 Nissan Pathfinder (83 ft-lb / 113 N·m)',
+        oemBrand: 'Nissan spec', oemPart: '83 ft-lb (113 N·m)',
+        rows: [
+          { brand: 'Nissan spec', part: '83 ft-lb (113 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '83 ft-lb (113 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the wheel-nut tightening torque is <b>83 ft-lb (113 N·m)</b>, identical in the 2022 and 2025 manuals (flat-tire and specifications sections agree). Tighten in the star sequence the manual illustrates, keep the nuts at specification at all times, and <b>re-tighten after 621 miles (1,000 km)</b> of driving after any wheel change. One figure covers the whole line — the manuals print no separate torque for the 18-inch vs 20-inch wheels or the temporary spare. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Tires & Wheels — 2022–2025 Nissan Pathfinder (255/60R18 or 255/50R20; Spare T165/90D18)',
+        oemBrand: 'Nissan spec', oemPart: '255/60R18 (18 x 8J) / 255/50R20 (20 x 8J) — temporary spare T165/90D18',
+        rows: [
+          { brand: 'Nissan spec', part: '255/60R18', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '255/60R18', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Nissan spec', part: '255/50R20', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — from the manuals\' Wheels and Tires specifications table (2022 and 2025 read directly, identical): <b>255/60R18 on an 18 x 8J alloy wheel</b> or <b>255/50R20 on a 20 x 8J alloy wheel</b>, wheel offset 50 mm (1.97 in) either way; the temporary spare is a <b>T165/90D18</b> on an 18 x 4T wheel (offset 25 mm). Match the size printed on the fitted tire and the Tire and Loading Information label on the driver\'s door jamb — <b>cold inflation pressures live on that label, not in the manual, so no psi figure is printed here</b>. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Key Fob (Intelligent Key) Battery — 2022–2025 Nissan Pathfinder (CR2032)',
+        oemBrand: 'Nissan spec', oemPart: 'CR2032 (lithium)',
+        rows: [
+          { brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'One coin cell per Intelligent Key: the manuals\' battery-replacement section (2022 and 2025 read directly) states <b>"Recommended battery: CR2032 or equivalent"</b> — a 3-volt lithium coin cell. The R53 kept the same cell as the 2017–2020 car (own entry); this entry covers the new car\'s years. Match the code printed on the old cell before buying — CR2025 and CR2032 are the same diameter but different thicknesses and are not interchangeable. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'washer-fluid', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Windshield Washer Fluid — 2022–2025 Nissan Pathfinder (Reservoir 4.2 L / 1-1/8 gal)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze (reservoir 4.2 L)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Windshield Washer Concentrate Cleaner & Antifreeze', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Windshield Washer Concentrate Cleaner & Antifreeze', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the washer reservoir holds <b>4.2 L (1-1/8 US gal)</b> in every manual read (2022–2025), and the specified fill is <b>Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze or equivalent</b>. In freezing weather use a mix rated for the temperature — plain water gives no freeze protection and can crack the reservoir. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'exterior-light-bulbs', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Exterior Light Bulbs — 2022–2025 Nissan Pathfinder (Rear Turn WY21W / Side Marker W5W / Backup W16W)',
+        oemBrand: 'Nissan spec', oemPart: 'WY21W (rear turn) / W5W (rear side marker) / W16W (backup) / 168 (step light)',
+        rows: [
+          { brand: 'Nissan spec', part: 'WY21W', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'WY21W', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Nissan spec', part: 'W16W', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From the manual\'s Exterior and Interior Lights table: the serviceable bulbs on this car are the <b>rear turn signal WY21W (21 W)</b>, <b>rear side marker W5W (5 W)</b>, <b>backup light W16W (16 W)</b> and the <b>step light 168 (5 W)</b>. The front turn signal is printed as a 28/8 W lamp with <b>no bulb number</b>, so none is claimed for it. Everything else in the table — headlights, stop/tail, fog, license plate, high-mounted stop — is LED or marked dealer-replacement (see the headlight entry), so no wedge bulb should be bought for those positions. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'headlight-bulb', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Headlight Bulb — 2022–2025 Nissan Pathfinder (LED Assembly — No Serviceable Bulb)',
+        oemBrand: 'Nissan spec', oemPart: 'LED headlight assembly — no replaceable bulb (dealer replacement per manual)',
+        rows: [
+          { brand: 'Nissan spec', part: 'LED assembly (no bulb)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'LED assembly (no bulb)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — there is <b>no headlight bulb to buy for this car</b>. The manual\'s lights table prints a dash for high beam, low beam and park/daytime-running wattage and bulb number, and its headlight section states plainly: <i>"If LED headlight bulb replacement is required, it is recommended that you visit a NISSAN dealer for this service."</i> The same applies to the LED fog lights. Any listing selling a plug-in "headlight bulb" for a 2022–2025 Pathfinder is selling a part this car does not take. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Nissan', model: 'Pathfinder', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Nissan Pathfinder (3.5L V6 — 0W-20 SP, 5-1/8 qt With Filter)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'SAE 0W-20 SP, 5-1/8 qt (4.8 L) with filter',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '0W-20 SP (Nissan Motor Oil or equivalent)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '0W-20 SP (Nissan Motor Oil or equivalent)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual (OM25EA 0R53U0/U1, read directly) carries the R53 oil call unchanged: <b>Genuine NISSAN Motor Oil 0W-20 SP</b> (or a synthetic 0W-20 SP GF-6A), <b>5-1/8 qt (4.8 L) with filter / 4-3/4 qt (4.5 L) without</b>. This entry extends the catalog\'s 2022–2024 Pathfinder oil entry by the one year it does not cover — the spec did not change, only the manual edition did. The filter is Nissan 15208-65F0E (own entry, already scoped through 2025). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Nissan', model: 'Pathfinder', y0: 2025, y1: 2025,
+        title: 'Coolant / Antifreeze — 2025 Nissan Pathfinder (3.5L V6 — Blue Long Life, 11.9 / 11.6 L)',
+        oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P — Long Life Antifreeze/Coolant (blue), prediluted',
+        rows: [
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P (Blue, 50/50 premixed)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: '999MP-L25500P (Blue, 50/50 premixed)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2025 manual (read directly) keeps the R53 coolant call: <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)</b>, bottle 999MP-L25500P from the catalog\'s verified 2022–2024 entry, capacity <b>11.9 L with the tow package / 11.6 L without</b> (both print 3-1/8 US gal with the reservoir). This entry extends that entry by the one year it does not cover. <b>Trap:</b> do not carry the 2017–2020 car\'s ~9.8 L figure into this generation. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Nissan', model: 'Pathfinder', y0: 2025, y1: 2025,
+        title: 'Transmission Fluid (Matic R ATF) — 2025 Nissan Pathfinder (9-Speed Automatic GE9F01A)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'Matic R ATF (9-speed GE9F01A only)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Matic R ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Matic R ATF', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual (read directly) keeps the R53 fluid call: <b>Genuine NISSAN Matic R ATF</b> for the GE9F01A 9-speed automatic, with the same warning — Nissan recommends Matic R <b>only</b>, do not mix with other fluids. This entry extends the catalog\'s 2022–2024 Pathfinder ATF entry by the one year it does not cover. <b>Traps:</b> NS-3 CVT fluid (the 2017–2020 car\'s fluid) and Matic S are both wrong for this transmission. No capacity is printed — Nissan publishes none in the owner\'s manual. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'Nissan', model: 'Pathfinder', y0: 2025, y1: 2025,
+        title: 'Brake Fluid — 2025 Nissan Pathfinder (DOT 3)',
+        oemBrand: 'Nissan (OEM)', oemPart: 'DOT 3 (Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent)',
+        rows: [
+          { brand: 'Nissan (OEM)', part: 'Super Heavy Duty Brake Fluid (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan (OEM)', part: 'Super Heavy Duty Brake Fluid (DOT 3)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual (read directly) keeps the specification unchanged: <b>Genuine NISSAN Super Heavy Duty Brake Fluid or an equivalent DOT 3</b>. This entry extends the catalog\'s 2022–2024 Pathfinder brake-fluid entry by the one year it does not cover. DOT 5 silicone must never go in, and no Nissan bottle number is printed — none was confirmed in a Nissan source this pass. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Rear Brake Pads — 2022–2025 Nissan Pathfinder — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog page or pad-maker catalog line pinning a rear pad number to the <b>2022–2025 Pathfinder</b> was verified this pass. The OE candidates in circulation (D4060-6TA5A / D4060-6CA0B family) rest on non-primary cross-reference data that does not agree with itself, and the Bendix SBC2200 attribution traces to a secondary roundup, not a Bendix catalog page. Power Stop\'s own store does verify its K9219 rear pad-and-rotor <i>kit</i> for the 2022–2024 car — but a kit number does not isolate the pad, so no pad set is headlined rather than guessed. Two job notes that ARE verified from the car itself: the rear brakes work with an <b>electronic parking brake</b> (follow the service procedure before compressing the pistons), and the front pads are a different, already-catalogued part (D2413 shape) — front and rear are not interchangeable. Match the old pads by shape and confirm by VIN at a Nissan dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-rotors', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Front Brake Rotors — 2022–2025 Nissan Pathfinder — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog page or rotor-maker catalog line (Brembo / Bendix / DBA) pinning a front rotor number to the <b>2022–2025 Pathfinder</b> was verified this pass, and retailer data conflicts — a widely sold pad-and-rotor kit listing prints a 300 mm front rotor diameter that does not square with this car\'s front hardware, so even the diameter is not headlined. <b>Trap:</b> the 2017–2020 car\'s front rotor (40206-3JA0A family, own entry) belongs to the previous generation — do not order it for an R53 on the strength of the shared Pathfinder name. Measure the fitted rotor and confirm by VIN before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-rotors', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Rear Brake Rotors — 2022–2025 Nissan Pathfinder — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the one maker candidate found this pass contradicts itself in non-primary sources — DBA\'s rear rotor for the R53 is printed as <b>3907E</b> by one retailer and <b>3908E</b> by another for the same application, and no DBA catalog page or Nissan dealer catalog page settled which (if either) is right. A number that cannot survive its own listings is not published here. The rear rotors are vented discs working with the electronic parking brake; measure the fitted rotor (diameter and thickness are stamped/cast on it) and confirm by VIN at a Nissan dealer before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'serpentine-belt', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Serpentine (Drive) Belt — 2022–2025 Nissan Pathfinder (3.5L V6) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly on the number:</b> the manuals verify the drive itself — a <b>single drive belt with an automatic tensioner</b>, routed crankshaft pulley → tensioner → generator pulley → A/C compressor pulley on the VQ35DD (diagram read directly in the 2022 manual) — but Nissan prints <b>no belt part number and no belt length</b> in the owner\'s manual, and no Gates or Dayco catalog line for this exact car was verified this pass, so no belt is headlined rather than guessed. Count the ribs and measure the old belt, or confirm by VIN, before ordering — belts sold for the 2017–2020 Pathfinder\'s engine bay are not verified for this car. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ignition-coils', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Ignition Coils — 2022–2025 Nissan Pathfinder (3.5L V6) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan catalog page or NGK/NTK catalog line pinning a coil number to the <b>R53 VQ35DD</b> was verified this pass. <b>Trap:</b> the coils sold everywhere for "Pathfinder 3.5L" — the UF550 / 22448-JA10-family packs — are documented for the older VQ35 cars (350Z / Altima / Murano / the previous Pathfinder generation); a seller\'s year-range claim stretching them to 2025 is not a catalog verification, and this catalog does not carry a part across a generation change on a listing\'s say-so. Six coils, one per plug; the plugs themselves are verified (FXE22HR-11, own entry). Confirm the coil number from the old coil\'s label or by VIN before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+        title: 'Wiper Blades — 2022–2025 Nissan Pathfinder — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the Nissan owner\'s manuals for this car print <b>no wiper blade sizes at all</b> (the wiper chapter covers cleaning and replacement only), and the non-primary size guides conflict head-on for the R53: one chart prints <b>26 in driver / 20 in passenger / 12 in rear</b>, two others print <b>26 / 19 / 10</b>, and a third prints a 26 / 18 front pair for 2022 alone. No maker application catalog (Bosch / TRICO) page settled the split this pass, so no size is headlined rather than guessed. <b>Measure the fitted blades end to end before ordering</b> — and note this car\'s front arms are not the previous generation\'s hook style, so a blade that fit a 2017–2020 Pathfinder is not verified here even if the length matches. Grey rows are placeholders only.'
+      },
+      // Batch 439: Hyundai Palisade depth — built 2026-12-09.
+{
+        partId: 'lug-nuts', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
+        title: 'Wheel Nut Torque — 2020–2022 Hyundai Palisade (79–94 lb-ft / 107–127 Nm)',
+        oemBrand: 'Hyundai spec', oemPart: '79–94 lbf·ft (107–127 N·m)',
+        rows: [
+          { brand: 'Hyundai spec', part: '79–94 lbf·ft (107–127 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '79–94 lbf·ft (107–127 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — read directly from the 2020 Palisade owner\'s manual, Tires and Wheels table (p. 8-5) and the spare-tire chapter: <b>wheel lug nut torque 11–13 kgf·m = 79–94 lb-ft (107–127 Nm)</b>, tightened in the sequence shown, and re-checked by a dealer as soon as possible after a wheel change. The compact spare inflates to 60 psi (see the spare entry). Scoped 2020–2022 — the pre-facelift manual family read this pass; the 2023–2025 facelift manual was not read, so those years are not assumed. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
+        title: 'A/C Refrigerant — 2020–2022 Hyundai Palisade (R-134a, 31.75 oz / 900 g)',
+        oemBrand: 'Hyundai spec', oemPart: 'R-134a — 31.75 oz (900 g) ± 0.88 oz (25 g)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'R-134a (900 g)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'R-134a (900 g)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2020 Palisade owner\'s manual Air Conditioning System table (p. 8-6) prints <b>refrigerant R-134a, 31.75 oz (900 g) ± 0.88 oz (25 g)</b>, with <b>PAG compressor lubricant 6.35 oz (180 cc)</b>. <b>Trap:</b> do not apply R-1234yf figures from newer Hyundai models to this SUV, and do not assume this charge for the 2023–2025 facelift cars — their manual was not read this pass, so this entry is scoped 2020–2022. Service is qualified-personnel work — the system is under high pressure. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'headlight-bulb', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
+        title: 'Headlight Bulbs — 2020–2022 Hyundai Palisade (Type A Halogen — HB3 Low / H7 High)',
+        oemBrand: 'Hyundai spec', oemPart: 'HB3 60W (low beam, Type A) / H7 55W (high beam, Type A)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'HB3', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'HB3', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hyundai spec', part: 'H7', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From the 2020 Palisade owner\'s manual Bulb Wattage table (p. 8-3): on <b>Type A (halogen)</b> cars the <b>low beam is HB3, 60W</b> and the <b>high beam is H7, 55W</b>. <b>Type B cars are full LED</b> — headlamp, DRL/parking and turn signal are all LED units with no replaceable bulb, so check which front end your Palisade has before buying bulbs. Scoped 2020–2022 (the manual read this pass). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'license-plate-bulb', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
+        title: 'License Plate Bulb — 2020–2022 Hyundai Palisade (W5W, 5W)',
+        oemBrand: 'Hyundai spec', oemPart: 'W5W — 5W',
+        rows: [
+          { brand: 'Hyundai spec', part: 'W5W', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'W5W', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From the 2020 Palisade owner\'s manual Bulb Wattage table (p. 8-3): the <b>license plate lamp is a W5W, 5W</b> bulb — the one small incandescent bulb at the rear of this SUV that is the same across Type A and Type B lighting. Scoped 2020–2022 (the manual read this pass). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'exterior-light-bulbs', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
+        title: 'Rear Bulbs — 2020–2022 Hyundai Palisade (Type A — P28/8W Tail/Stop/Turn, P21W Backup)',
+        oemBrand: 'Hyundai spec', oemPart: 'P28/8W (tail / tail-stop / rear turn, Type A) / P21W (backup)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'P28/8W', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'P28/8W', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Hyundai spec', part: 'P21W', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From the 2020 Palisade owner\'s manual Bulb Wattage table (p. 8-3): on <b>Type A</b> cars the <b>tail lamp, tail/stop lamp and rear turn signal are all P28/8W (28/8W)</b>, and the <b>backup lamp is P21W, 21W</b> on both types. <b>Type B cars are LED</b> for tail/stop/turn and side marker — no bulb to buy. The high-mounted stop lamp and rear fog lamp are LED on both types. Scoped 2020–2022 (the manual read this pass). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
+        title: 'Fuel — 2020–2022 Hyundai Palisade (Unleaded 87 Octane, 18.75 US gal Tank)',
+        oemBrand: 'Hyundai spec', oemPart: 'Unleaded gasoline, 87 (R+M)/2 octane or higher — 18.75 US gal (71 L)',
+        rows: [
+          { brand: 'Hyundai spec', part: '87 octane unleaded', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '87 octane unleaded', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2020 Palisade owner\'s manual requires <b>unleaded gasoline of 87 (R+M)/2 octane (RON 91) or higher</b>, forbids methanol blends and E85 (this is not a flex-fuel vehicle), and lists the <b>fuel tank at 18.75 US gal (71 L)</b> in its lubricant/capacity tables. Gasohol up to 15% ethanol is the manual\'s stated limit. Scoped 2020–2022 (the manual read this pass). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spare-tire-kit', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2022,
+        title: 'Compact Spare Tire — 2020–2022 Hyundai Palisade (T155/90R18, 60 psi)',
+        oemBrand: 'Hyundai spec', oemPart: 'T155/90R18 on 4.0T x 18 wheel — 60 psi (420 kPa)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'T155/90R18', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'T155/90R18', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From the 2020 Palisade owner\'s manual Tires and Wheels table (p. 8-5): the <b>compact spare is T155/90R18 on a 4.0T x 18 wheel, inflated to 60 psi (420 kPa)</b> — far above the 35 psi of the full-size 245/60R18 and 245/50R20 road tires (see the existing Tires entry). Check the spare\'s pressure before you need it; a soft compact spare is the common failure. Scoped 2020–2022 (the manual read this pass). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'catalytic-converter', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Catalytic Converter (Manifold, Left) — 2020–2025 Hyundai Palisade (3.8L V6 — 28510-3L270)',
+        oemBrand: 'Hyundai', oemPart: '28510-3L270 (left manifold converter)',
+        rows: [
+          { brand: 'Hyundai', part: '28510-3L270', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: '28510-3L270', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 3.8L Palisade\'s front converters are built into the exhaust manifolds, one per bank. Hyundai\'s genuine-parts catalog (Hyundai Parts Deal / Hyundai OEM Parts Direct listings) identifies <b>28510-3L270 as the LEFT manifold catalytic converter</b> (ULEV 70 application, FWD and AWD) and <b>28510-3L290 as the right side</b> — the two sides are different parts and are not interchangeable. <b>VIN trap:</b> the catalog lists further variants (28510-3L280, 28510-3L510, 28510-3L520, 28510-3L530) by emissions/build configuration, so confirm the exact number by VIN at a Hyundai dealer before ordering — this entry headlines the catalog\'s left-side ULEV number only. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'water-pump', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Water Pump — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog page pinning a water pump number to the LX2 Palisade 3.8L was verified this pass — the 3L-family candidates circulating in aftermarket crosses were not confirmed against a primary Hyundai source, so no number is headlined rather than guessed. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'thermostat', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Thermostat — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog line pinning a thermostat (or thermostat housing assembly) number to the LX2 Palisade 3.8L was verified this pass. On this engine the thermostat lives in a housing assembly, so do not order a bare insert on a cross-reference alone — confirm the assembly number by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'radiator', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Radiator — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog page pinning a radiator number to the LX2 Palisade was verified this pass. FWD/AWD and tow-package builds may not share a core, so no number is headlined rather than guessed — confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'starter', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Starter Motor — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog page pinning a starter number to the LX2 Palisade 3.8L was verified this pass — aftermarket starter crosses for other Hyundai V6s do not settle this SUV, and the idle stop-and-go (ISG) system makes the correct starter specification matter. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-rotors', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Front Brake Rotors — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog page pinning a front disc number to the LX2 Palisade was verified this pass, so no rotor is headlined rather than guessed. Aftermarket fitment data puts the front rotor at 340 mm, but diameter alone does not verify the Hyundai number — confirm by VIN and measure the fitted rotor. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-rotors', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Rear Brake Rotors — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog page pinning a rear disc number to the LX2 Palisade was verified this pass. Aftermarket kits split these cars by rear rotor size (12.01 in / 305 mm kits are listed), so measure the fitted rotor and confirm the Hyundai number by VIN before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-pump', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Fuel Pump — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog page pinning a fuel pump module number to the LX2 Palisade was verified this pass. FWD and AWD tanks/modules differ on most Hyundai SUVs of this era, so no number is headlined rather than guessed — confirm by VIN and drivetrain. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Upstream Oxygen Sensor — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog page pinning an upstream (pre-cat) sensor number to the LX2 Palisade 3.8L was verified this pass. The two banks\' manifold converters (see the catalytic converter entry) take position-specific sensors — confirm bank and number by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-compressor', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'A/C Compressor — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the only source found this pass for a Palisade compressor number (97701-S8500) was a marketplace/manufacturer listing, not a Hyundai EPC or dealer catalog page, so it does NOT meet the verified-only standard and no number is headlined. Confirm by VIN — clutch/pulley configuration varies. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wheel-hub-assembly', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Wheel Hub Assembly — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog page pinning a front or rear hub/bearing number to the LX2 Palisade was verified this pass, and front vs rear (and FWD vs AWD rear) hubs are different parts — confirm position, drivetrain and number by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'cv-axle', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'CV Axle — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog page pinning a CV axle number to the LX2 Palisade was verified this pass. Left/right and FWD/AWD shafts differ — confirm side, drivetrain and number by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'blower-motor', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
+        title: 'Blower Motor — 2020–2025 Hyundai Palisade (3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai EPC / dealer catalog page pinning a blower motor number to the LX2 Palisade was verified this pass (front HVAC blower; rear auxiliary HVAC is a separate unit on three-row builds). Confirm which blower and its number by VIN. Grey rows are placeholders only.'
+      },
+      // Batch 440: Toyota Sequoia XK80 depth — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2023, y1: 2025,
+        title: 'Engine Oil — 2023–2025 Toyota Sequoia (3.4L V6 Twin-Turbo Hybrid, V35A-FTS — 0W-20, 7.7 US qt With Filter)',
+        oemBrand: 'Toyota', oemPart: 'SAE 0W-20 (ILSAC GF-6A) — 7.7 US qt (7.3 L) with filter',
+        rows: [
+          { brand: 'Toyota', part: 'SAE 0W-20 (ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'SAE 0W-20 (ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — every 2023–2025 Sequoia runs the same V35A-FTS i-FORCE MAX hybrid, and its oil call is read directly from the Sequoia manuals: <b>Toyota Genuine Motor Oil or equivalent, ILSAC GF-6A, SAE 0W-20, capacity 7.7 US qt (7.3 L) with filter / 7.4 qt (7.0 L) without</b> (2023 manual OM0C043U p.551; the 2025 manual OM0C069U prints the identical figures). SAE 0W-20 is the best choice for fuel economy and cold starting; if it is not available, SAE 5W-20 may be used but <b>must be replaced with 0W-20 at the next oil change</b>. <b>Trap:</b> the old V8 Sequoia figures do not apply to this truck. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2023, y1: 2025,
+        title: 'Transmission Fluid (10-Speed Automatic) — 2023–2025 Toyota Sequoia (Toyota Genuine ATF WS, 12.4 US qt)',
+        oemBrand: 'Toyota', oemPart: 'Toyota Genuine ATF WS — 12.4 US qt (11.7 L) reference',
+        rows: [
+          { brand: 'Toyota', part: 'Toyota Genuine ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'Toyota Genuine ATF WS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The hybrid motor sits inside a conventional <b>10-speed automatic</b> on this truck — there is NO e-CVT / e-Transaxle and NO separate transaxle or reduction-gear fluid on a Sequoia. The manuals\' only transmission specification, read directly (2023 p.553; 2025 identical), is <b>Toyota Genuine ATF WS, fluid capacity 12.4 qt (11.7 L)</b>, stated as a reference quantity — if replacement is necessary, Toyota directs you to a dealer. The manual warns that using any other fluid type may cause abnormal noise or vibration, or damage the transmission. <b>Trap:</b> do not apply Prius/RAV4-Hybrid transaxle-fluid practice to this truck. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transfer-case-fluid', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2023, y1: 2025,
+        title: 'Transfer Case Fluid (4WD) — 2023–2025 Toyota Sequoia (Toyota Genuine ATF WS, 2.17 US qt)',
+        oemBrand: 'Toyota', oemPart: 'Toyota Genuine ATF WS — 2.17 US qt (2.05 L)',
+        rows: [
+          { brand: 'Toyota', part: 'Toyota Genuine ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'Toyota Genuine ATF WS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '4WD models only. Read directly from the Sequoia manuals (2023 p.553; 2025 identical): the transfer case takes <b>Toyota Genuine ATF WS, oil capacity 2.17 qt (2.05 L)</b> — the same ATF as the transmission, NOT gear oil. <b>GENERATION TRAP:</b> the previous-generation Sequoia transfer case took API GL-5 SAE 75W-90 gear oil; that fluid does NOT carry forward to this truck, and the differentials on THIS truck still take gear oil (own entries) — do not swap the two by habit. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-differential-fluid', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2023, y1: 2025,
+        title: 'Front Differential Fluid (4WD) — 2023–2025 Toyota Sequoia (LT 75W-85 GL-5, 1.4 US qt)',
+        oemBrand: 'Toyota', oemPart: 'Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 — 1.4 US qt (1.29 L)',
+        rows: [
+          { brand: 'Toyota', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '4WD models only. Read directly from the Sequoia manuals (2023 p.554; 2025 identical): front differential oil is <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 or equivalent, capacity 1.4 qt (1.29 L)</b>. <b>Trap:</b> the transfer case on this same truck takes ATF WS — the front differential does NOT; it takes gear oil. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-differential-fluid', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2023, y1: 2025,
+        title: 'Rear Differential Fluid — 2023–2025 Toyota Sequoia (LT 75W-85 GL-5 — 6.0 / 5.8 US qt)',
+        oemBrand: 'Toyota', oemPart: 'Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 — 6.0 US qt (5.73 L) without lock / 5.8 US qt (5.51 L) with lock',
+        rows: [
+          { brand: 'Toyota', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'Differential Gear Oil LT 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Read directly from the 2023 Sequoia manual (p.554): rear differential oil is <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 or equivalent</b> in both versions — <b>BOTH DESIGNS:</b> capacity is <b>6.0 qt (5.73 L) without the rear differential lock system</b> and <b>5.8 qt (5.51 L) with it</b> (the locking rear is fitted to off-road grades). Check whether your truck has the rear diff lock before filling. <b>Trap:</b> this axle takes gear oil, not the ATF WS the transmission and transfer case use. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Wheel Nut Torque — 2023–2025 Toyota Sequoia (Steel 154 lb-ft / Aluminum 97 lb-ft)',
+        oemBrand: 'Toyota spec', oemPart: '154 lbf·ft (209 N·m) steel wheels / 97 lbf·ft (131 N·m) aluminum wheels',
+        rows: [
+          { brand: 'Toyota spec', part: '154 lbf·ft (209 N·m) — steel', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '154 lbf·ft (209 N·m) — steel', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota spec', part: '97 lbf·ft (131 N·m) — aluminum', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the torque SPLITS BY WHEEL MATERIAL on this truck, and both figures are printed in the Sequoia manuals (2023 pp.555–557; 2024 identical): <b>steel wheels 154 ft·lbf (209 N·m)</b>, <b>aluminum wheels 97 ft·lbf (131 N·m)</b>. <b>BOTH DESIGNS:</b> most Sequoias ride on aluminum wheels (97), while the spare is a steel wheel (154) — use the figure for the wheel you are actually tightening, in a star sequence. One torque does NOT fit both on this vehicle. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Tires — 2023–2025 Toyota Sequoia (18-Inch — 265/70R18 116T, 35 psi)',
+        oemBrand: 'Toyota spec', oemPart: '265/70R18 116T — 35 psi (240 kPa) cold',
+        rows: [
+          { brand: 'Toyota spec', part: '265/70R18 116T', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '265/70R18 116T', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 18-inch fitments from the Sequoia manual (2023 pp.555–556): <b>265/70R18 116T at 35 psi cold</b> on 18 x 7-1/2J wheels, spare 245/75R18 112T at 36 psi or 265/70R18 depending on type; add <b>3 psi when loaded or towing</b>. The TRD Pro type runs <b>285/65R18 116T</b> on 18 x 8-1/2J wheels at the same 35 psi. <b>Trap:</b> the 20- and 22-inch trucks take different sizes and pressures (own entry) — match the tire placard on YOUR truck. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Tires — 2023–2025 Toyota Sequoia (20 / 22-Inch — 265/60R20 / 265/50R22)',
+        oemBrand: 'Toyota spec', oemPart: '265/60R20 112H — 36 psi / 265/50R22 112H — 38 psi front, 42 psi rear',
+        rows: [
+          { brand: 'Toyota spec', part: '265/60R20 112H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '265/60R20 112H', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota spec', part: '265/50R22 112H', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — from the Sequoia manual (2023 p.556): the 20-inch trucks run <b>265/60R20 112H at 36 psi cold</b> (spare 245/75R18); the 22-inch trucks run <b>265/50R22 112H at 38 psi front / 42 psi rear</b> (spare 36 psi) — the 22-inch fitment is the only one on this truck with a front/rear pressure split. Add 3 psi when loaded or towing where the manual states it. <b>Trap:</b> the 18-inch trucks run 265/70R18 at 35 psi all round (own entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Key Fob Battery — 2023–2025 Toyota Sequoia (CR2450)',
+        oemBrand: 'Toyota spec', oemPart: 'CR2450 lithium',
+        rows: [
+          { brand: 'Toyota spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Read directly from the 2023 Sequoia manual\'s electronic-key battery section (p.493): the key takes a <b>lithium battery CR2450</b>, one cell, installed with the \'+\' terminal facing up; replace only with the same or equivalent type recommended by the manufacturer. <b>TRAP:</b> the previous-generation Sequoia key takes a CR2032, and secondary sources split between CR2032 and CR2450 for this generation — the manual for THIS truck says CR2450. Match the code on the old cell if yours differs. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Fuel — 2023–2025 Toyota Sequoia (Unleaded, 87 Octane or Higher, 22.5 gal)',
+        oemBrand: 'Toyota spec', oemPart: 'Unleaded gasoline, octane rating 87 (RON 91) or higher — 22.5 gal (85 L)',
+        rows: [
+          { brand: 'Toyota spec', part: '87 octane unleaded', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '87 octane unleaded', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — from the Sequoia manuals\' fuel information (2023 pp.550/558): <b>unleaded gasoline only, octane rating 87 (Research Octane Number 91) or higher</b>, meeting ASTM D4814; fuel tank capacity <b>22.5 gal (85 L)</b>. Use only gasoline containing up to 15% ethanol — <b>do NOT use flex-fuel or any gasoline over 15% ethanol (E30/E50/E85)</b>, and Toyota does not recommend gasoline containing methanol. Persistent knocking on lower-octane fuel can damage the engine. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'washer-fluid', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Windshield Washer Fluid — 2023–2025 Toyota Sequoia (Water or Washer Fluid With Antifreeze)',
+        oemBrand: 'Toyota spec', oemPart: 'Water or washer fluid containing antifreeze (for winter use)',
+        rows: [
+          { brand: 'Toyota spec', part: 'Washer fluid with antifreeze', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Washer fluid with antifreeze', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Sequoia manual\'s do-it-yourself maintenance list specifies, for the washer reservoir: <b>water or washer fluid containing antifreeze (for winter use)</b>, added with a funnel. Toyota publishes no part number and no reservoir capacity for washer fluid on this truck, so none is printed here — in freezing weather use the antifreeze-type fluid, not plain water. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Exterior Light Bulbs — 2023–2025 Toyota Sequoia (Front Turn Signal / Parking — 7444NA)',
+        oemBrand: 'Toyota spec', oemPart: '7444NA — 28/8 W, wedge base (type A)',
+        rows: [
+          { brand: 'Toyota spec', part: '7444NA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '7444NA', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From the Sequoia manual\'s Light bulbs table (2023 p.557): the <b>front turn signal / parking lights take bulb 7444NA, 28/8 W, wedge base, type A (amber)</b>. That is the ONLY exterior bulb number the table prints for this truck — no other exterior bulb number is claimed here, because the manual gives none; the remaining exterior lamps have no owner-replaceable bulb number in the manual. Match the number on the old bulb before buying. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'power-steering-fluid', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Power Steering — 2023–2025 Toyota Sequoia (Electric Power Steering — No Fluid)',
+        oemBrand: 'Toyota spec', oemPart: 'No fluid — EPS (electric power steering)',
+        rows: [
+          { brand: 'Toyota spec', part: 'No fluid — EPS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'No fluid — EPS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Verified negative, stated so a lookup answers the question instead of selling a fluid this truck does not use: the 2023–2025 Sequoia steers with <b>EPS (electric power steering)</b> — there is <b>no power-steering fluid, no reservoir, and no fluid specification</b>. The manual\'s only steering specification is free play of <b>less than 1.2 in (30 mm)</b> (2023 p.555). Heavy or uneven steering on this truck is an EPS/alignment diagnosis, not a fluid top-up. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Front Brake Pads — 2023–2025 Toyota Sequoia — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer-catalog or FMPC number pinning a front pad set to the <b>2023–2025 Sequoia</b> was verified this pass, so no pad set is headlined rather than guessed. The manual verifies only the service limit — <b>brake pad wear limit 0.04 in (1 mm)</b> — not a part number, and aftermarket shape listings are not primary sources. Match the old pads by shape and confirm the set by VIN at a Toyota dealer before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Rear Brake Pads — 2023–2025 Toyota Sequoia — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer-catalog or FMPC number pinning a rear pad set to the <b>2023–2025 Sequoia</b> was verified this pass, so no pad set is headlined rather than guessed. The manual verifies only the service limit — <b>brake pad wear limit 0.04 in (1 mm)</b> — not a part number, and aftermarket shape listings are not primary sources. Match the old pads by shape and confirm the set by VIN at a Toyota dealer before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-rotors', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Front Brake Rotors — 2023–2025 Toyota Sequoia — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer-catalog number pinning a front rotor to the <b>2023–2025 Sequoia</b> was verified this pass, so no rotor is headlined rather than guessed. Rotor size and specification vary by grade and wheel package on this truck — measure the fitted rotor and confirm by VIN at a Toyota dealer before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-rotors', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Rear Brake Rotors — 2023–2025 Toyota Sequoia — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer-catalog number pinning a rear rotor to the <b>2023–2025 Sequoia</b> was verified this pass, so no rotor is headlined rather than guessed. Rotor size and specification vary by grade and wheel package on this truck — measure the fitted rotor and confirm by VIN at a Toyota dealer before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: '12V Battery — 2023–2025 Toyota Sequoia — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the Sequoia manual\'s electrical section prints NO battery group size for this truck — only open voltage (12.0 V or higher) and a 5 A max charging rate — and no Toyota primary application chart pinning one group to the <b>2023–2025 Sequoia hybrid</b> by name was verified this pass. <b>Trap:</b> the old Sequoia\'s Group 27F must NOT be carried forward — secondary application data for this hybrid splits by configuration, which is exactly why nothing is headlined. Match the group, CCA and terminal layout printed on the fitted battery\'s label, and confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'Wiper Blades — 2023–2025 Toyota Sequoia — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota or FMPC wiper-blade number for the <b>2023–2025 Sequoia</b> was verified this pass, and the Sequoia manuals print no blade lengths — so neither a number nor a length is claimed here rather than guessed. Measure the fitted blades and confirm the Toyota number by VIN at a dealer before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
+        title: 'A/C Refrigerant — 2023–2025 Toyota Sequoia — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the Sequoia manual shows the under-hood refrigerant label and a <b>flammable-refrigerant</b> warning (2023 p.409) but prints <b>no refrigerant name and no charge amount</b> in its specifications — so neither is headlined here rather than inferred from the warning or copied from another Toyota model. Read the refrigerant name and charge on the under-hood label of YOUR truck, and leave service to a registered technician as the manual requires. Grey rows are placeholders only.'
+      },
+      // Batch 441: Honda Passport depth — built 2026-12-09.
+{
+        partId: 'lug-nuts', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Wheel Nut Torque — 2019–2025 Honda Passport (94 lbf·ft / 127 N·m)',
+        oemBrand: 'Honda spec', oemPart: '94 lbf·ft (127 N·m, 13 kgf·m)',
+        rows: [
+          { brand: 'Honda spec', part: '94 lbf·ft (127 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: '94 lbf·ft (127 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the wheel-nut torque is printed in the Passport owner\'s manual\'s flat-tire procedure, read directly from the 2023 manual (p.558) and confirmed identical in the 2024 manual: <b>94 lbf·ft (127 N·m, 13 kgf·m)</b>, tightened in the star order the manual shows, going around two to three times. The manuals print one figure for the whole 2019–2025 line — no separate figure for the 18-inch TrailSport wheels or the 20-inch wheels. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'A/C Refrigerant — 2019–2025 Honda Passport (HFO-1234yf / R-1234yf — 21.3–23.1 oz)',
+        oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — 21.3–23.1 oz (605–655 g)',
+        rows: [
+          { brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Air Conditioning table in the Passport owner\'s manual Specifications (2023 manual, p.586, read directly): <b>refrigerant HFO-1234yf (R-1234yf), charge 21.3–23.1 oz (605–655 g)</b>; compressor lubricant <b>RB100EV-01 (POE), 7.75–9.33 cu-in (127–153 cm3)</b>. <b>Trap:</b> this is NOT R-134a — do not charge this system with R-134a or PAG oil meant for it. Service is qualified-personnel work — the system is under high pressure. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Honda', model: 'Passport', y0: 2019, y1: 2021,
+        title: 'Tires — 2019–2021 Honda Passport (245/50R20 — 35 psi / 265/45R20 — 37 psi)',
+        oemBrand: 'Honda spec', oemPart: '245/50R20 102H / 265/45R20 104H',
+        rows: [
+          { brand: 'Honda spec', part: '245/50R20 / 265/45R20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: '245/50R20 / 265/45R20', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — every 2019–2021 Passport rides on 20-inch wheels: <b>245/50R20 102H at 35 psi (240 kPa)</b> (Sport / EX-L) or <b>265/45R20 104H at 37 psi (255 kPa)</b> (Touring / Elite) — tire table in the 2019 owner\'s manual, corroborated by Honda\'s own 2019 Passport press kit (Honda News). Compact spare is T165/80D17 104M at 60 psi (own entry). <b>Trap:</b> the 2022 facelift added an 18-inch fitment (see the 2022–2025 entry) — do not carry these sizes forward by year alone; read the doorjamb tire label. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Honda', model: 'Passport', y0: 2022, y1: 2025,
+        title: 'Tires — 2022–2025 Honda Passport (245/60R18 — 35 psi / 265/45R20 — 37 psi)',
+        oemBrand: 'Honda spec', oemPart: '245/60R18 105H / 265/45R20 104H',
+        rows: [
+          { brand: 'Honda spec', part: '245/60R18 / 265/45R20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: '245/60R18 / 265/45R20', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the facelifted Passport\'s tire table, read directly from the 2023 owner\'s manual Specifications (p.587): <b>245/60R18 105H at 35 psi (240 kPa)</b> on 18 x 8J wheels (TrailSport), or <b>265/45R20 104H at 37 psi (255 kPa)</b> on 20 x 8-1/2J wheels. Compact spare is T165/80D17 104M at 60 psi (own entry). The 2023 manual brackets this generation (the same sizes are printed for the surrounding facelift years). <b>Trap:</b> the 2019–2021 cars never came on 18s from the factory (see that entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spare-tire-kit', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Compact Spare Tire — 2019–2025 Honda Passport (T165/80D17 104M — 60 psi)',
+        oemBrand: 'Honda spec', oemPart: 'T165/80D17 104M',
+        rows: [
+          { brand: 'Honda spec', part: 'T165/80D17 104M', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'T165/80D17 104M', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the compact spare is the same across the whole run, in both the 2019 and the 2023 owner\'s manuals: <b>T165/80D17 104M on a 17 x 4T wheel, inflated to 60 psi (420 kPa)</b> — far above the road tires\' 35/37 psi, so check it with a gauge, not by eye. Temporary use only, at the speed and distance limits printed on the spare\'s sidewall and in the manual. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Fuel — 2019–2025 Honda Passport (Unleaded 87 Octane or Higher — 19.5 US gal Tank)',
+        oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane 87 or higher — 19.5 US gal (73.8 L)',
+        rows: [
+          { brand: 'Honda spec', part: 'Unleaded 87 octane or higher', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'Unleaded 87 octane or higher', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Fuel line of the Passport owner\'s manual Specifications (2023 manual, p.586, read directly): <b>unleaded gasoline, pump octane number 87 or higher; fuel tank capacity 19.5 US gal (73.8 L)</b>. No premium-fuel requirement and no separate E85 call is printed for this engine — regular 87 is the specified fuel for every 2019–2025 Passport. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'washer-fluid', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Windshield Washer Fluid — 2019–2025 Honda Passport (Tank 4 US qt, U.S. Models)',
+        oemBrand: 'Honda spec', oemPart: 'Windshield washer fluid — tank capacity 4 US qt (3.8 L) U.S. / 5.6 US qt (5.3 L) Canada',
+        rows: [
+          { brand: 'Honda spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Washer Fluid line of the Passport owner\'s manual Specifications (2023 manual, p.586, read directly) gives the reservoir size, which is the part owners actually get wrong: <b>U.S. models 4 US qt (3.8 L); Canada models 5.6 US qt (5.3 L)</b>. Use a commercially available windshield washer fluid; the manual warns against engine coolant/antifreeze in the washer tank (it damages paint and the pump). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'headlight-bulb', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Headlight Bulbs — 2019–2025 Honda Passport (Low Beam LED / High Beam HB3 60 W)',
+        oemBrand: 'Honda spec', oemPart: 'Low beam LED (assembly) / High beam 60 W (HB3)',
+        rows: [
+          { brand: 'Honda spec', part: 'HB3 (9005) 60 W', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'HB3 (9005) 60 W', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Light Bulbs table in the Passport owner\'s manual Specifications (2023 manual, p.586, read directly): <b>headlights (low beam) LED</b> — an assembly, not a replaceable bulb — and <b>headlights (high beam) 60 W (HB3)</b>, the one serviceable headlight bulb on this truck; HB3 is the 9005 base. Fog lights are LED. <b>Trap:</b> a \'low-beam bulb\' sold for this Passport does not exist as a Honda service bulb — a dead low beam is a headlight-assembly job. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'exterior-light-bulbs', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Exterior Light Bulbs — 2019–2025 Honda Passport (Front Turn 28/8 W Amber / Back-Up 21 W / Rear Turn 21 W Amber)',
+        oemBrand: 'Honda spec', oemPart: 'Front turn signal 28/8 W (amber) / Back-up 21 W / Rear turn signal 21 W (amber)',
+        rows: [
+          { brand: 'Honda spec', part: '28/8 W amber (front turn)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: '28/8 W amber (front turn)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Honda spec', part: '21 W (back-up / rear turn)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the full Light Bulbs table, read directly from the Passport owner\'s manual Specifications (2023 manual, p.586). The only replaceable exterior bulbs: <b>front turn signal 28/8 W (amber), back-up lights 21 W, rear turn signal 21 W (amber)</b>. Everything else on the outside is LED and serviced as an assembly: brake/taillights, front and rear side markers, parking/daytime running lights, mirror turn signals, high-mount brake light and license-plate lights. Interior service bulbs from the same table: front/rear map 5 W, cargo area 8 W, vanity 1.4 W, glove box 1.4 W. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-drain-plug', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Oil Drain Plug & Washer — 2019–2025 Honda Passport (New Washer Every Change — Torque 29 lbf·ft)',
+        oemBrand: 'Honda spec', oemPart: 'Drain bolt torque 29 lbf·ft (39 N·m, 4.0 kgf·m) — new washer at every change',
+        rows: [
+          { brand: 'Honda spec', part: '29 lbf·ft (39 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: '29 lbf·ft (39 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Passport owner\'s manual\'s own oil-change procedure, read directly from the 2019 manual (p.574) and the 2023 manual\'s procedure: <b>\'Put a new washer on the drain bolt\' — the washer is a one-time-use crush washer, never reused — and tighten the drain bolt to 29 lbf·ft (39 N·m, 4.0 kgf·m)</b>. <b>Flag:</b> the 2026 redesign raised this to 30 lbf·ft — do not carry that figure back to these years. The bolt/washer Honda part numbers were not verified from a Honda catalog this pass, so none is headlined; match the washer to the bolt you remove. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'timing-belt-kit', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Timing Belt — 2019–2025 Honda Passport (3.5L V6 J35Y6 — Honda 14400-R9P-A01)',
+        oemBrand: 'Honda', oemPart: '14400-R9P-A01',
+        rows: [
+          { brand: 'Honda', part: '14400-R9P-A01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda', part: '14400-R9P-A01', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The J35Y6 in every 2019–2025 Passport is a timing-BELT engine (Maintenance Minder sub item 4 replaces the belt with the spark plugs; Honda\'s dealer manual pages for the 2025 car still call for a timing belt, and the severe-use rule — regular driving over 110°F or under -20°F — shortens it). The belt itself is Honda <b>14400-R9P-A01</b>: that number is the timing belt Honda itself lists in its own 2019 timing-belt recall filing, and genuine-Honda kit listings for this engine name Passport 2019–2023 fitment explicitly; the engine and belt service are unchanged for 2024–2025. Do the job as a kit — belt, hydraulic tensioner, idlers and the timing-belt-driven water pump (own entry) — never the belt alone. This is an interference engine: a failed belt bends valves. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'water-pump', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Water Pump — 2019–2025 Honda Passport (3.5L V6 J35Y6 — Honda 19200-RDV-J01)',
+        oemBrand: 'Honda', oemPart: '19200-RDV-J01',
+        rows: [
+          { brand: 'Honda', part: '19200-RDV-J01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda', part: '19200-RDV-J01', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The water pump is driven by the timing belt and lives behind the timing covers, so it is replaced WITH the timing belt (own entry), not on its own labor. Genuine Honda pump <b>19200-RDV-J01</b> (Yamada-built; supersedes 19200-RDM-A01 / 19200-R70-A11 / 19200-RCA-A01) — the pump named in genuine-Honda timing-kit listings whose fitment list names the Passport 2019–2023 3.5L V6 explicitly, on the same unchanged J35Y6 for 2024–2025; AISIN is the OE-supplier equivalent line for this pump. The owner\'s manual\'s sub item 4 wording is \'replace timing belt and INSPECT water pump\' — inspection is the floor, replacement while the covers are off is the practice this entry follows. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ignition-coils', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+        title: 'Ignition Coils — 2019–2025 Honda Passport (3.5L V6 — Honda 30520-5G0-A01, Superseded by 30520-5G0-S01)',
+        oemBrand: 'Honda', oemPart: '30520-5G0-S01 (supersedes 30520-5G0-A01)',
+        rows: [
+          { brand: 'Honda', part: '30520-5G0-S01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda', part: '30520-5G0-S01', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Six individual plug-hole coils, one per cylinder. Honda\'s Passport parts diagrams list the coil as <b>30520-5G0-A01</b>, with <b>30520-5G0-S01</b> as its documented replacement/supersession, and Honda\'s 2024 Passport ignition catalog carries 30520-5G0-S01 for the 3.5L application — the application is catalogued for the whole 2019–2025 Passport run. Diagnose before replacing: swap the suspect coil to another cylinder and see whether the misfire code follows it. Coils are sold singly; the number above is per coil. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'thermostat', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Thermostat — 2019–2025 Honda Passport — HELD',
+        oemBrand: 'Honda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda DreamShop/dealer catalog line pinning a thermostat number (19301-family candidates exist for other J35 cars) to the 2019–2025 US Passport was verified this pass. No number is headlined rather than guessed. Grey rows are placeholders only.'
+      },
+{
+        partId: 'alternator', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Alternator — 2019–2025 Honda Passport — HELD',
+        oemBrand: 'Honda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda dealer catalog page pinning an alternator number to the 2019–2025 Passport was verified this pass — output rating and part number both stay unclaimed rather than borrowed from the Pilot. No number is headlined rather than guessed. Grey rows are placeholders only.'
+      },
+{
+        partId: 'starter', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Starter Motor — 2019–2025 Honda Passport — HELD',
+        oemBrand: 'Honda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda dealer catalog page pinning a starter number to the 2019–2025 Passport was verified this pass. No number is headlined rather than guessed. Grey rows are placeholders only.'
+      },
+{
+        partId: 'radiator', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Radiator — 2019–2025 Honda Passport — HELD',
+        oemBrand: 'Honda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda dealer catalog page pinning a radiator number to the 2019–2025 Passport was verified this pass — the facelift cars cannot be assumed to share the 2019–2021 radiator, so no single number is headlined. No number is headlined rather than guessed. Grey rows are placeholders only.'
+      },
+{
+        partId: 'pcv-valve', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'PCV Valve — 2019–2025 Honda Passport — HELD',
+        oemBrand: 'Honda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the older J35 PCV number 17130-RCA-A02 is catalogued for Pilots only through 2019 and was NOT verified for the direct-injected J35Y6 Passport — publishing it here would be exactly the cross-model guess this catalog does not make. No number is headlined rather than guessed. Grey rows are placeholders only.'
+      },
+{
+        partId: 'valve-cover-gasket', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'Valve Cover Gasket — 2019–2025 Honda Passport — HELD',
+        oemBrand: 'Honda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda dealer catalog line pinning a valve-cover gasket set number to the 2019–2025 Passport was verified this pass; the J35Y6 uses VCM bank-specific covers, so no single gasket number is assumed. No number is headlined rather than guessed. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
+        title: 'TPMS Sensor — 2019–2025 Honda Passport — HELD',
+        oemBrand: 'Honda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda dealer catalog page pinning a TPMS sensor number to the 2019–2025 Passport was verified this pass — match the sensor by the number on the unit removed and confirm by VIN before ordering. No number is headlined rather than guessed. Grey rows are placeholders only.'
+      },
+      // Batch 442: Ford Bronco 2025 depth — built 2026-12-09.
+{
+        partId: 'oil-filter', make: 'Ford', model: 'Bronco', engine: '2.3L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Ford Bronco (2.3L EcoBoost — Motorcraft FL-2127)',
+        oemBrand: 'Motorcraft', oemPart: 'FL-2127',
+        rows: [
+          { brand: 'Motorcraft', part: 'FL-2127', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FL-2127', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2025 Bronco manual\'s Motorcraft Parts table for the 2.3L lists the engine oil filter as <b>FL-2127</b> — a CHANGE from the FL-910-S spin-on the 2021–2024 trucks take (see that entry). Motorcraft\'s current Oil Quick Reference chart agrees: FL-2127 for 2025–2026 2.3L Broncos, FL-910-S for 2021–2024. The 2025 manual adds that if a Motorcraft filter is not available, use one meeting SAE/USCAR-36 Performance Specifications, Filter Type B. <b>Trap:</b> do not carry the FL-910-S forward into a 2025 truck, and do not put an FL-2127 on a 2021–2024 2.3L — the year line is the split. This is the full-size Bronco, not the Bronco Sport. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Ford', model: 'Bronco', engine: '2.7L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Ford Bronco (2.7L EcoBoost — Motorcraft FL-2062-A Cartridge)',
+        oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+        rows: [
+          { brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'CARTRIDGE element on top of the engine — the 2025 Bronco manual\'s 2.7L Motorcraft table lists <b>FL-2062-A</b>, unchanged from the 2021–2024 trucks (see that entry); this entry exists so a 2025 lookup lands on a verified number instead of the catalog gap panel. <b>Trap:</b> the 2025 2.3L switched to FL-2127 — the two 2025 Bronco engines do NOT share an oil filter, and FL-910-S / FL-500-S fit neither 2025 engine. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Ford', model: 'Bronco', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Ford Bronco Raptor (3.0L EcoBoost — Motorcraft FL-2062-A Cartridge)',
+        oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+        rows: [
+          { brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The Raptor\'s cartridge is unchanged for 2025: the 2025 manual\'s Motorcraft Parts – 3.0L, Raptor table lists <b>FL-2062-A</b>, the same element as the 2.7L and as the 2022–2024 Raptor (see those entries). <b>Trap:</b> the Raptor shares the V6 cartridge — it does not take the 2025 2.3L\'s FL-2127. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Bronco', engine: '2.3L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Ford Bronco (2.3L EcoBoost — 5W-30, 5.6 US qt With Filter)',
+        oemBrand: 'Motorcraft', oemPart: 'XO-5W30-Q1SP / XO-5W30-Q1FS — SAE 5W-30 (WSS-M2C961-A1), 5.6 US qt (5.3 L) with filter',
+        rows: [
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP (SAE 5W-30)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP (SAE 5W-30)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Bronco manual\'s 2.3L oil page, read directly: <b>SAE 5W-30 meeting WSS-M2C961-A1, capacity 5.6 US qt (5.3 L) including the oil filter</b> (Motorcraft XO-5W30-Q1SP / XO-5W30-Q1FS). Motorcraft\'s current chart renumbers the same spec WSS-M2C971-A1. <b>Traps:</b> the capacity DROPPED for 2025 — the 2021 manual printed 6.2 qt for this engine (the figure on the 2021–2024 entry; Motorcraft\'s current chart lists 6.0 qt for those years) — do not pour a 2021–2024 quantity into a 2025 truck; always confirm on the dipstick. The matching 2025 filter is FL-2127 (own entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Bronco', engine: '2.7L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Ford Bronco (2.7L EcoBoost — 5W-30, 6.0 US qt With Filter)',
+        oemBrand: 'Motorcraft', oemPart: 'XO-5W30-Q1SP / XO-5W30-Q1FS — SAE 5W-30 (WSS-M2C961-A1), 6.0 US qt (5.7 L) with filter',
+        rows: [
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP (SAE 5W-30)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP (SAE 5W-30)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Bronco manual\'s 2.7L oil page, read directly: <b>SAE 5W-30 meeting WSS-M2C961-A1, capacity 6.0 US qt (5.7 L) including the oil filter</b>. <b>Disclosed conflict:</b> the 2021 owner\'s manual printed 7.0 qt for this engine — the figure carried on this catalog\'s 2021–2024 entry — while Motorcraft\'s CURRENT Oil Quick Reference chart lists 6.0 qt for the 2.7L for every year 2021–2026, matching this 2025 manual. Fill toward the manual figure for YOUR year and confirm on the dipstick rather than topping to a remembered number. The matching filter is FL-2062-A (own entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Bronco', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Ford Bronco Raptor (3.0L EcoBoost — 5W-30, 7.0 US qt With Filter)',
+        oemBrand: 'Motorcraft', oemPart: 'XO-5W30-Q1SP / XO-5W30-Q1FS — SAE 5W-30 (WSS-M2C961-A1), 7.0 US qt (6.62 L) with filter',
+        rows: [
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP (SAE 5W-30)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP (SAE 5W-30)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Raptor\'s oil call is unchanged for 2025: the 2025 manual\'s 3.0L oil page prints <b>SAE 5W-30 meeting WSS-M2C961-A1, capacity 7.0 US qt (6.62 L) including the oil filter</b> — the same figure as the 2022–2024 Raptor entry. Motorcraft\'s current chart renumbers the spec WSS-M2C971-A1. <b>Trap:</b> the 7.0 qt figure belongs to the 3.0L only; the 2025 2.7L takes 6.0 qt and the 2.3L 5.6 qt. The matching filter is FL-2062-A (own entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spark-plugs', make: 'Ford', model: 'Bronco', engine: '2.3L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Ford Bronco (2.3L EcoBoost — Motorcraft SP-597-X)',
+        oemBrand: 'Motorcraft', oemPart: 'SP-597-X',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-597-X', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-597-X', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Set of 4, gap 0.028–0.031 in (2025 manual, Engine Specifications – 2.3L). The 2025 manual\'s 2.3L Motorcraft table lists the spark plug as <b>SP-597-X</b> — a CHANGE from the SP-594 the 2021–2024 2.3L entry headlines (that entry\'s own manual split was SP-578 for 2021, SP-594 from 2022). <b>Trap:</b> do not assume SP-594 carries into 2025 on this engine — the 2025 V6 engines still list SP-594 (own entries), the 2025 four-cylinder does not. No NGK row: no maker-catalog NGK equivalent for SP-597-X on the Bronco was verified this pass. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spark-plugs', make: 'Ford', model: 'Bronco', engine: '2.7L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Ford Bronco (2.7L EcoBoost — Motorcraft SP-594)',
+        oemBrand: 'Motorcraft', oemPart: 'SP-594',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-594', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-594', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Set of 6, gap 0.028–0.031 in (2025 manual, Engine Specifications – 2.7L). The 2025 manual\'s 2.7L Motorcraft table lists <b>SP-594</b> — unchanged from the 2022–2024 trucks (see that entry); this entry scopes the number to 2025 on the 2025 manual\'s own table. <b>Trap:</b> the 2025 2.3L moved to SP-597-X — do not cross the two engines\' plugs in either direction. No NGK row, consistent with the standing Bronco hold (retailer-tier only). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spark-plugs', make: 'Ford', model: 'Bronco', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Ford Bronco Raptor (3.0L EcoBoost — Motorcraft SP-594)',
+        oemBrand: 'Motorcraft', oemPart: 'SP-594',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-594', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-594', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Set of 6, gap 0.028–0.031 in (2025 manual, Engine Specifications – 3.0L Raptor: 180 in³, 10.5:1, coil-on-plug). The 2025 manual\'s Motorcraft Parts – 3.0L, Raptor table lists <b>SP-594</b>, unchanged from the 2022–2024 Raptor entry. <b>Trap:</b> SP-597-X belongs to the 2025 2.3L only — the Raptor did not move to it. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-air-filter', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
+        title: 'Engine Air Filter — 2025 Ford Bronco (2.3L & 2.7L EcoBoost — Motorcraft FA-2022)',
+        oemBrand: 'Motorcraft', oemPart: 'FA-2022',
+        rows: [
+          { brand: 'Motorcraft', part: 'FA-2022', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FA-2022', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Panel filter — both the 2.3L and 2.7L Motorcraft tables in the 2025 Bronco manual list <b>FA-2022</b>, unchanged from 2021–2024 (see that entry); this entry scopes it to 2025 on the 2025 manual\'s own tables. <b>Traps:</b> the Raptor takes FA-2058 (own entry), and the Bronco SPORT\'s FA-1939 does NOT fit the full-size Bronco in any year. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-air-filter', make: 'Ford', model: 'Bronco', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Engine Air Filter — 2025 Ford Bronco Raptor (3.0L EcoBoost — Motorcraft FA-2058)',
+        oemBrand: 'Motorcraft', oemPart: 'FA-2058',
+        rows: [
+          { brand: 'Motorcraft', part: 'FA-2058', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FA-2058', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The Raptor keeps its own filter for 2025: the 2025 manual\'s Motorcraft Parts – 3.0L, Raptor table lists <b>FA-2058</b>, the same number as the 2022–2024 Raptor entry. <b>Trap:</b> FA-2022 (the 2.3L/2.7L filter) does not fit the Raptor airbox, and neither does the Bronco Sport\'s FA-1939. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'cabin-air-filter', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
+        title: 'Cabin Air Filter — 2025 Ford Bronco (Motorcraft FP-93)',
+        oemBrand: 'Motorcraft', oemPart: 'FP-93',
+        rows: [
+          { brand: 'Motorcraft', part: 'FP-93', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FP-93', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'All three 2025 Motorcraft tables (2.3L, 2.7L and 3.0L Raptor) list the cabin air filter as <b>FP-93</b> — unchanged across the whole 2021–2025 run (see the 2021–2024 entry). <b>Trap:</b> the Bronco Sport\'s FP-89 / FP-100-A family is a different car\'s filter; retailer lists that conflate the two Broncos are wrong for this truck. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-filter', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
+        title: 'Transmission Fluid Filter — 2025 Ford Bronco (2.3L & 2.7L — Motorcraft FT-202)',
+        oemBrand: 'Motorcraft', oemPart: 'FT-202',
+        rows: [
+          { brand: 'Motorcraft', part: 'FT-202', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FT-202', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'In-pan filter for the 10-speed automatic. BOTH the 2.3L and 2.7L Motorcraft tables in the 2025 Bronco manual list the transmission fluid filter as <b>FT-202</b> — a CHANGE at the 2025 line: the earlier manuals split FT-218 (2021) / FT-215 (2022), carried as a qualifier on the 2021–2024 entry. <b>Traps:</b> do not extend FT-215 or FT-218 into a 2025 non-Raptor truck, and do not put FT-202 in the Raptor — the 2025 Raptor table still lists FT-218 (own entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-filter', make: 'Ford', model: 'Bronco', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Transmission Fluid Filter — 2025 Ford Bronco Raptor (3.0L EcoBoost — Motorcraft FT-218)',
+        oemBrand: 'Motorcraft', oemPart: 'FT-218',
+        rows: [
+          { brand: 'Motorcraft', part: 'FT-218', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FT-218', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The Raptor did NOT move to the new filter: the 2025 manual\'s Motorcraft Parts – 3.0L, Raptor table lists the transmission fluid filter as <b>FT-218</b> — the same number its 2022–2024 entry carries, while the 2025 2.3L/2.7L tables moved to FT-202 (own entry). <b>Trap:</b> FT-202 is the non-Raptor 2025 filter; it is not this truck\'s number. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'wiper-blades', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
+        title: 'Wiper Blades — 2025 Ford Bronco (Motorcraft WW-1703 Front / WW-801-A Rear)',
+        oemBrand: 'Motorcraft', oemPart: 'WW-1703 (front) / WW-801-A (rear)',
+        rows: [
+          { brand: 'Motorcraft', part: 'WW-1703', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-1703', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-801-A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2025 manual\'s 2.3L and 2.7L Motorcraft tables list <b>WW-1703 — windshield wiper blade, front</b> (two required, sold each) and <b>WW-801-A — windshield wiper blade, rear</b>. The rear blade gains the <b>-A suffix</b> in the 2025 tables; the 2021–2024 entry carries WW-801. <b>Disclosed:</b> the 2025 Raptor table still prints WW-801 without the suffix — if you have a Raptor, order against the Raptor table. Ford\'s tables give part numbers, not inch lengths, so no length is printed here. The Bronco Sport takes different blades. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
+        title: 'Coolant / Antifreeze — 2025 Ford Bronco (VC-13DL-G Yellow — 10.5 / 10.0 qt 2.3L, 12.4 qt V6)',
+        oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G',
+        rows: [
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Motorcraft <b>Yellow Prediluted Antifreeze/Coolant VC-13DL-G</b> (spec WSS-M97B57-A2, 50/50 prediluted — do not add water), read directly from the 2025 manual\'s cooling-system capacity pages: <b>2.3L — 10.5 US qt (9.9 L) with automatic transmission, 10.0 US qt (9.5 L) with manual transmission; 2.7L and 3.0L Raptor share one page — 12.4 US qt (11.7 L), all variants</b>. <b>Trap:</b> the 2.3L manual-transmission figure moved for 2025 (the 2021 manual printed 9.6 qt — the figure in the 2021–2024 entry\'s qualifier); the automatic and V6 figures are unchanged. This is Ford\'s YELLOW coolant — do not mix with the older orange or green. Capacities are total system figures; a drain-and-fill takes less. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
+        title: 'Wheel Nut Torque — 2025 Ford Bronco, Excluding Raptor (M12 x 1.5 — 100 lb-ft / 135 Nm)',
+        oemBrand: 'Ford spec', oemPart: '100 lbf·ft (135 N·m), bolt size M12 x 1.5',
+        rows: [
+          { brand: 'Ford spec', part: '100 lbf·ft (135 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: '100 lbf·ft (135 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Bronco manual\'s Wheel Nuts – Excluding: Raptor page (p.463), read directly: <b>bolt size M12 x 1.5, torque 135 Nm (100 lb-ft)</b>, on threads free of dirt and rust, using only Ford\'s recommended replacement fasteners, with the nuts re-torqued to spec within 100 miles (160 km) after any wheel disturbance. <b>Trap:</b> the Raptor is a different stud and a much higher torque (M14 x 1.5, 150 lb-ft — own entry); do not carry either figure across the split. Scoped to 2025 because that is the manual read for this batch; the 2021–2024 manuals were not re-read for this page. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Ford', model: 'Bronco', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Wheel Nut Torque — 2025 Ford Bronco Raptor (M14 x 1.5 — 150 lb-ft / 204 Nm)',
+        oemBrand: 'Ford spec', oemPart: '150 lbf·ft (204 N·m), bolt size M14 x 1.5',
+        rows: [
+          { brand: 'Ford spec', part: '150 lbf·ft (204 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: '150 lbf·ft (204 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Bronco manual\'s Wheel Nuts – Raptor page (p.464), read directly: <b>bolt size M14 x 1.5, torque 204 Nm (150 lb-ft)</b> — half again the non-Raptor figure, on a bigger stud. Re-torque to spec within 100 miles (160 km) after any wheel disturbance, threads clean and dry, Ford-recommended fasteners only. <b>Trap:</b> a non-Raptor Bronco takes M12 x 1.5 at 100 lb-ft (own entry) — the two trucks\' wheel hardware is not interchangeable and neither torque applies to the other. Scoped to 2025, the manual read for this batch. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
+        title: '12V Battery — 2025 Ford Bronco — HELD (2025 Manual Prints No Battery Number)',
+        oemBrand: 'Motorcraft', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> all three Motorcraft tables in the 2025 Bronco manual (2.3L, 2.7L, 3.0L Raptor) list the battery only as <b>"See note below"</b>, and the note reads <b>"See your dealer for the most current part number"</b> — Ford prints NO battery number for the 2025 truck, so none is headlined here. The 2021–2024 entry\'s BAGM-94RH7-800 (Group 94R/H7 AGM, 800 CCA) is verified for those years only and is NOT carried forward to 2025 as fact. The 2025 manual does require configuring the battery management system to match the replacement battery. Read the group size and spec on your old battery\'s label and confirm the current Motorcraft number by VIN at a Ford dealer before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ignition-coils', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Ignition Coils — 2021–2025 Ford Bronco — HELD',
+        oemBrand: 'Motorcraft', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> every Bronco manual read for this catalog (2021–2025) confirms the ignition system is <b>coil-on-plug</b> but no Motorcraft Parts table lists a coil, and no Ford dealer-catalog or Motorcraft-catalog line pinning a coil number to the full-size Bronco (U725) was verified this pass or in Batches 332/345 — so no coil is headlined rather than guessed. Do NOT borrow an Explorer or Ranger coil number for this truck until a Ford source ties it to the Bronco by engine and year; confirm by VIN at a Ford dealer. Grey rows are placeholders only.'
+      },
+      // Correction 2026-12-09: Suburban T1XX brake fluid DOT 4 (Batch 406 reconciliation).
+      {
+        partId: 'brake-fluid', make: 'Chevrolet', model: 'Suburban', y0: 2021, y1: 2025,
+        title: 'Brake Fluid — 2021–2025 Chevrolet Suburban (T1XX — DOT 4)',
+        oemBrand: 'Chevrolet spec', oemPart: 'DOT 4 brake fluid',
+        rows: [
+          { brand: 'Chevrolet spec', part: 'DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: 'DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'T1XX-generation entry (added 2026-12-09, reconciling Batch 406): the T1XX Tahoe/Suburban manuals\' Recommended Fluids tables state <b>\'Hydraulic Brake System — DOT 4 Hydraulic Brake Fluid\'</b> — verified in the Tahoe books (Batches 426/437 research, incl. the 2023 and 2025 Yukon manuals printing the same DOT 4 line). <b>Trap:</b> DOT 3 is the PREVIOUS K2XX generation\'s spec — do not carry it forward to a T1XX truck, and never use DOT 5 (silicone). The maintenance schedule calls for a brake-fluid replacement every five years. Use new fluid from a sealed container only. No verified specific listing yet — grey rows.'
       },
 
     ];
