@@ -412,18 +412,18 @@
   <script>
     // ================= DATA =================
     var MAKES_MODELS = {
-      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR Corolla', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser', 'bZ4X'],
+      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR Corolla', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', 'Yaris', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser', 'bZ4X'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'Civic Si', 'Civic Type R', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport', 'Prologue'],
-      'Ford': ['Mustang Mach-E', 'F-150 Lightning', 'F-150', 'F-250 Super Duty', 'F-350 Super Duty', 'F-450 Super Duty', 'F-550 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger', 'Transit'],
+      'Ford': ['Mustang Mach-E', 'F-150 Lightning', 'F-150', 'F-250 Super Duty', 'F-350 Super Duty', 'F-450 Super Duty', 'F-550 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Taurus', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger', 'Transit'],
       'Chevrolet': ['Corvette', 'Bolt EV', 'Bolt EUV', 'Blazer EV', 'Silverado EV', 'Equinox EV', 'Express', 'Silverado 1500', 'Silverado 2500HD', 'Silverado 3500HD', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer', 'Monte Carlo'],
       'GMC': ['Hummer EV Pickup', 'Savana', 'Sierra 1500', 'Sierra 2500HD', 'Sierra 3500HD', 'Acadia', 'Yukon', 'Yukon XL', 'Canyon', 'Terrain'],
       'Buick': ['Encore', 'Envision', 'Encore GX', 'Envista', 'Enclave'],
       'Ram': ['1500', '2500', '3500', 'ProMaster'],
-      'Dodge': ['Charger Daytona', 'Charger', 'Challenger', 'Durango', 'Grand Caravan', 'Hornet', 'Journey'],
+      'Dodge': ['Charger Daytona', 'Charger', 'Challenger', 'Durango', 'Dart', 'Grand Caravan', 'Hornet', 'Journey'],
       'Jeep': ['Wagoneer S', 'Wrangler', 'Grand Cherokee', 'Cherokee', 'Compass', 'Gladiator', 'Renegade', 'Wagoneer'],
       'Nissan': ['Altima', 'Sentra', 'Rogue', 'Kicks', 'Versa', 'Maxima', 'Frontier', 'Titan', 'Pathfinder', 'Z', 'Murano', 'Armada', 'Ariya', 'Leaf'],
       'Subaru': ['Outback', 'Forester', 'Crosstrek', 'Impreza', 'Legacy', 'Ascent', 'BRZ', 'WRX', 'Solterra'],
-      'Hyundai': ['Kona Electric', 'Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Ioniq 5', 'Ioniq 6', 'Palisade', 'Kona', 'Venue', 'Ioniq 9'],
+      'Hyundai': ['Kona Electric', 'Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Santa Cruz', 'Accent', 'Ioniq Hybrid', 'Ioniq 5', 'Ioniq 6', 'Palisade', 'Kona', 'Venue', 'Veloster', 'Ioniq 9'],
       'Kia': ['Rio', 'Stinger', 'Niro EV', 'Optima', 'Forte', 'Sorento', 'Sportage', 'Soul', 'Telluride', 'Seltos', 'K5', 'K4', 'Carnival', 'Niro', 'EV6', 'EV9'],
       'Mazda': ['Mazda3', 'Mazda6', 'CX-5', 'CX-9', 'CX-30', 'CX-50', 'CX-70', 'CX-90'],
       'Cadillac': ['Lyriq', 'Escalade', 'XT5', 'XT6', 'XT4', 'CT4', 'CT5', 'Optiq', 'Vistiq', 'Escalade IQ'],
@@ -62883,6 +62883,1283 @@
           { brand: 'Toyota (OEM)', part: 'Transfer gear oil LF 75W', price: '—', where: 'eBay', nolisting: true }
         ],
         companion: 'Spec entry — transfer case (4WD models), verified identically in the 2015, 2018 and 2020 manuals: <b>Toyota Genuine Transfer gear oil LF or equivalent, SAE 75W; capacity 1.1 qt (1.0 L) on part-time 4WD models, 1.5 qt (1.4 L) on full-time 4WD (Limited) models</b>. <b>Trap:</b> the transfer case takes its own LF 75W oil — it is NOT the differentials\' 75W-85 LT oil and NOT ATF, however similar the bottles look on the shelf. Toyota notes the truck leaves the factory filled with Transfer Gear oil LF and an equivalent must match its quality. No verified specific listing yet — grey rows.'
+      },
+
+      // Batch 376: Chevrolet Sonic depth — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Chevrolet', model: 'Sonic', engine: '1.4L Turbo', y0: 2012, y1: 2020,
+        title: 'Engine Oil — 2012–2020 Chevrolet Sonic (1.4L Turbo — SAE 5W-30 dexos1, 4.2 qt)',
+        oemBrand: 'ACDelco spec', oemPart: 'SAE 5W-30 dexos1 — 4.2 qt (4.0 L) with filter',
+        rows: [
+          { brand: 'ACDelco', part: 'dexos1 5W-30', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'dexos1 5W-30', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified across the whole run: the 2012 manual (Sec. 10-10) says <b>SAE 5W-30 is the best viscosity grade for the vehicle</b> and warns against 10W-30, 10W-40 or 20W-50; the 2020 book repeats the same 5W-30 line. Oil must be <b>licensed to the dexos1 specification</b>, and the capacity with filter is <b>4.0 L (4.2 qt)</b> in every book checked — 2012, 2013, 2014, 2015, 2017 and 2020. Below -29 C (-20 F), SAE 0W-30 dexos oil may be used for easier cold starting. <b>Wording drift, disclosed:</b> early books recommend ACDelco dexos1 Synthetic Blend; the 2020 book recommends dexos1 <b>full synthetic</b> — the spec and grade never change, only the blend wording. <b>Trap:</b> the 1.8L car takes MORE oil (4.8 qt) on the same grade — do not swap the capacities. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Chevrolet', model: 'Sonic', engine: '1.8L', y0: 2012, y1: 2017,
+        title: 'Engine Oil — 2012–2017 Chevrolet Sonic (1.8L — SAE 5W-30 dexos1, 4.8 qt)',
+        oemBrand: 'ACDelco spec', oemPart: 'SAE 5W-30 dexos1 — 4.8 qt (4.5 L) with filter',
+        rows: [
+          { brand: 'ACDelco', part: 'dexos1 5W-30', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'dexos1 5W-30', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the naturally aspirated 1.8L runs the same oil story as the turbo car, one size bigger: <b>SAE 5W-30 licensed to dexos1, 4.5 L (4.8 qt) with filter</b>, printed identically in the 2012, 2013, 2014, 2015 and 2017 manuals. Range is held to 2017, the last book checked that lists this engine — the 2020 book drops the 1.8L entirely (the engine was discontinued before 2020), so no later year is claimed here. <b>Trap:</b> filling this engine to the 1.4L turbo figure underfills it by over half a quart. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Sonic', engine: '1.4L Turbo', y0: 2012, y1: 2020,
+        title: 'Coolant / Antifreeze — 2012–2020 Chevrolet Sonic (1.4L Turbo — DEX-COOL 50/50, 6.9 qt)',
+        oemBrand: 'ACDelco spec', oemPart: 'DEX-COOL 50/50 — system 6.9 qt (6.5 L)',
+        rows: [
+          { brand: 'ACDelco', part: 'DEX-COOL Coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'DEX-COOL Coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — every book checked (2012 through 2020) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, and the 1.4L turbo system capacity is <b>6.5 L (6.9 qt)</b> in all of them, including the 2020 book where this is the only engine left. Never mix green conventional coolant into DEX-COOL. Capacities are system totals — fill to the reservoir marks and recheck after a heat cycle. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Sonic', engine: '1.8L', y0: 2012, y1: 2017,
+        title: 'Coolant / Antifreeze — 2012–2017 Chevrolet Sonic (1.8L — DEX-COOL 50/50, 6.3 qt)',
+        oemBrand: 'ACDelco spec', oemPart: 'DEX-COOL 50/50 — system 6.3 qt (6.0 L)',
+        rows: [
+          { brand: 'ACDelco', part: 'DEX-COOL Coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'DEX-COOL Coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — same coolant as the turbo car (<b>50/50 clean drinkable water + DEX-COOL only</b>), smaller system: <b>6.0 L (6.3 qt)</b> in the 2012, 2013, 2014, 2015 and 2017 manuals. Range held to 2017, the last book listing this engine. <b>Trap:</b> the two Sonic engines differ by 0.6 qt of coolant — a chart that prints one Sonic capacity is wrong for one of the cars. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2013,
+        title: 'Brake Fluid — 2012–2013 Chevrolet Sonic (DOT 3, GM 88863461)',
+        oemBrand: 'GM spec', oemPart: 'DOT 3 Hydraulic Brake Fluid — GM 88863461 (Canada 88863462)',
+        rows: [
+          { brand: 'ACDelco', part: 'DOT 3 Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'DOT 3 Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2012 and 2013 manuals list <b>DOT 3 Hydraulic Brake Fluid, GM Part No. 88863461 (Canada 88863462)</b> for the hydraulic brake/clutch system. The fluid itself never changes on this car — only the GM bottle number does (see the 2014–2017 and 2020 entries). Any fresh DOT 3 from a sealed container meeting the spec serves. Never substitute DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Chevrolet', model: 'Sonic', y0: 2014, y1: 2017,
+        title: 'Brake Fluid — 2014–2017 Chevrolet Sonic (DOT 3, GM 19299818)',
+        oemBrand: 'GM spec', oemPart: 'DOT 3 Hydraulic Brake Fluid — GM 19299818 (Canada 19299819)',
+        rows: [
+          { brand: 'ACDelco', part: 'DOT 3 Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'DOT 3 Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2014, 2015 and 2017 manuals all list <b>DOT 3 Hydraulic Brake Fluid, GM Part No. 19299818 (Canada 19299819)</b> — a new bottle number for the same DOT 3 the early cars take (GM 88863461 in the 2012–2013 books). Any fresh DOT 3 from a sealed container meeting the spec serves. Never substitute DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Chevrolet', model: 'Sonic', y0: 2020, y1: 2020,
+        title: 'Brake Fluid — 2020 Chevrolet Sonic (DOT 3, GM 19353126)',
+        oemBrand: 'GM spec', oemPart: 'DOT 3 Hydraulic Brake Fluid — GM 19353126 (Canada 19353127)',
+        rows: [
+          { brand: 'ACDelco', part: 'DOT 3 Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'DOT 3 Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2020 manual (p.287) lists <b>DOT 3 Hydraulic Brake Fluid, GM Part No. 19353126 (Canada 19353127)</b>, the third bottle number of the run for the same DOT 3 fluid. Range is held to 2020, the year verified — the 2018–2019 books were not read this pass, so the change year from 19299818 is not claimed. Any fresh DOT 3 from a sealed container meeting the spec serves. Never substitute DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'Transmission Fluid — 2012–2020 Chevrolet Sonic (Auto DEXRON-VI; Manual GM 19259104 from 2013)',
+        oemBrand: 'ACDelco spec', oemPart: 'Automatic: DEXRON-VI — Manual (2013+ books): GM 19259104 (Canada 19259105)',
+        rows: [
+          { brand: 'ACDelco', part: 'Transmission Fluid (type by gearbox — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'Transmission Fluid (type by gearbox — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the automatic is simple and stable: <b>DEXRON-VI Automatic Transmission Fluid</b> in every book from 2012 to 2020. The manual gearbox has a disclosed wrinkle: the <b>2012 book prints no part number at all — its fluids table says only See your dealer</b> — while the 2013, 2014, 2015 and 2017 books specify <b>Manual Transmission Fluid, GM Part No. 19259104 (Canada 19259105)</b>. The 2020 book lists no manual-transmission fluid row. <b>Never put DEXRON-VI in the manual box or manual fluid in the automatic.</b> No dipstick service is presented as a routine owner top-up in these books. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'Power Steering Fluid — 2012–2020 Chevrolet Sonic (NONE: Electric EPS)',
+        oemBrand: 'GM spec', oemPart: 'No power steering fluid — electric power steering (EPS)',
+        rows: [
+          { brand: 'GM spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'There is <b>no power steering fluid to buy or top up</b> on any Sonic: the 2012 manual (Sec. 9-4) states it directly — <b>Your vehicle has electric power steering. It does not have power steering fluid. Regular maintenance is not required.</b> No steering fluid appears in any year of the Recommended Fluids table, and the same EPS section is in the 2015 book. There is no steering reservoir under the hood. Heavy steering on this car is an electrical diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy.'
+      },
+      {
+        partId: 'washer-fluid', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'Windshield Washer Fluid — 2012–2020 Chevrolet Sonic (Fill As Required)',
+        oemBrand: 'GM spec', oemPart: 'Automotive windshield washer fluid meeting regional freeze protection requirements',
+        rows: [
+          { brand: 'GM spec', part: 'Washer fluid (fill as required)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Washer fluid (fill as required)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — one wording across the run: the Recommended Fluids tables (2012 Sec. 11-12 through the 2020 book, p.287) specify <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>. <b>No reservoir capacity is printed in these books, so none is claimed.</b> Never put engine coolant in the washer reservoir. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'Key Fob (RKE Transmitter) Battery — 2012–2020 Chevrolet Sonic (CR2032)',
+        oemBrand: 'GM spec', oemPart: 'CR2032 (3V lithium coin) or equivalent',
+        rows: [
+          { brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified at both ends of the run: the 2012 manual (Sec. 2-4) says <b>Replace with a CR2032 or equivalent battery</b>, fitted <b>positive side facing up</b>, and the 2020 book repeats the same CR2032 instruction. A swap does not unpair the transmitter. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'Wheel Nuts — 2012–2020 Chevrolet Sonic (Torque 100 lb-ft / 140 N·m)',
+        oemBrand: 'GM spec', oemPart: 'Wheel nut torque 100 lb-ft (140 N·m)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, cross-checked across SIX manual years — the capacities tables of the <b>2012, 2013, 2014, 2015, 2017 and 2020 Sonic manuals all print wheel nut torque 140 N·m (100 lb-ft)</b>, no split anywhere in the run. The nut thread size and hex are NOT printed in these manuals, so they are not claimed here — match the nuts on the car before ordering replacements. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'exterior-light-bulbs', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2012,
+        title: 'Exterior Light Bulbs — 2012 Chevrolet Sonic (Low-Beam H11; Table in Note)',
+        oemBrand: 'GM spec', oemPart: 'Low-beam H11 / High-beam 9005LL — full bulb table in note',
+        rows: [
+          { brand: 'GM spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Replacement Bulbs table of the 2012 Sonic manual (Sec. 10-32): <b>Low-Beam Headlamp H11; High-Beam Headlamp 9005LL; Front Parking/Turn Signal 7444NA; Rear Turn Signal 4157NAK; Stoplamp/Taillamp 7444LL; Back-Up Lamp 921; License Plate Lamp W5W LL; Rear Sidemarker 194LL</b>. <b>Held within the entry:</b> the fog lamp is NOT in the 2012 table — the table closes by sending unlisted bulbs to the dealer, so no fog number is claimed. Range is held to 2012, the book actually read — later-year tables were not retrieved this pass. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'A/C Refrigerant — 2012–2020 Chevrolet Sonic (Charge HELD, Label Governs; R-134a Named 2012–2013 Only)',
+        oemBrand: 'GM spec', oemPart: 'Refrigerant charge HELD — see the refrigerant label under the hood; type printed as R-134a in 2012–2013 books only',
+        rows: [
+          { brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Part-held entry, stated plainly. <b>Charge: held for every year</b> — all books checked defer it: <b>For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood</b> (2014, 2015, 2017 and 2020 books, capacities sections). <b>Type: printed only early</b> — the 2012 and 2013 books head the row <b>Air Conditioning Refrigerant R134a</b> while still deferring the charge to the label. <b>No Sonic manual checked names R-1234yf</b>, so no changeover year is claimed either way: <b>read the label under the hood of the car in front of you before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2012,
+        title: 'Spark Plugs — 2012 Chevrolet Sonic (GM 55580961 / ACDelco 41-120 — Book Prints No Engine Split)',
+        oemBrand: 'GM (OEM)', oemPart: '55580961 (ACDelco 41-120) — gap 0.7 mm (0.028 in)',
+        rows: [
+          { brand: 'ACDelco', part: '41-120', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: '41-120', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2012 manual Maintenance Replacement Parts table (Sec. 11-14): a SINGLE spark plug line, <b>GM 55580961 / ACDelco 41-120</b>, with the plug gap at <b>0.7 mm (0.028 in)</b> in the capacities section. <b>Disclosed limit:</b> the 2012 table does NOT split the plug by engine — the split first appears in the 2015 book (where 55580961 lines up with the 1.8L), but that later split is NOT back-dated here as fact for 2012; confirm the plug against the engine in the car before ordering. This entry fills the year gap ahead of the existing 2015+ Sonic plug entries. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Sonic', y0: 2013, y1: 2013,
+        title: 'Spark Plugs — 2013 Chevrolet Sonic (GM 55580961 / ACDelco 41-117 — ACDelco Number Differs From 2012 Book)',
+        oemBrand: 'GM (OEM)', oemPart: '55580961 (ACDelco 41-117 per the 2013 book) — gap 0.7 mm (0.028 in)',
+        rows: [
+          { brand: 'ACDelco', part: '41-117', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: '41-117', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2013 manual Maintenance Replacement Parts table (Sec. 11-14), with a book-to-book conflict disclosed rather than flattened: the GM number is unchanged at <b>55580961</b>, but the 2013 book prints <b>ACDelco 41-117</b> where the 2012 book printed <b>41-120</b> for the same GM number. Both book figures are on record (see the 2012 entry); when the two disagree, <b>the GM number 55580961 is the safer ordering key</b>. Gap: <b>0.7 mm (0.028 in)</b> per the 2013 capacities section. Like the 2012 book, the 2013 table prints one plug line with no engine split — no engine is assigned here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Sonic', y0: 2014, y1: 2014,
+        title: 'Spark Plugs — 2014 Chevrolet Sonic (GM 55585534 / ACDelco 41-122 — Book Prints No Engine Split)',
+        oemBrand: 'GM (OEM)', oemPart: '55585534 (ACDelco 41-122) — gap 0.60–0.70 mm (0.024–0.028 in)',
+        rows: [
+          { brand: 'ACDelco', part: '41-122', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: '41-122', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2014 manual Maintenance Replacement Parts table (Sec. 11-14, read in the GM PDF itself): a single plug line, <b>GM 55585534 / ACDelco 41-122</b>, and the gap widens on paper to a range — <b>0.60–0.70 mm (0.024–0.028 in)</b> — where the 2012–2013 books printed a flat 0.7 mm. <b>Disclosed limit:</b> the 2014 table still prints no engine split; the 2015 book later lines 55585534 up with an 1.8L variant, but no engine is assigned to the 2014 number here. This entry completes the 2012–2014 plug gap ahead of the existing 2015+ entries. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'fuel-filter', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'Fuel Filter — 2012–2020 Chevrolet Sonic (HELD: No Service Spec in the Owner Books)',
+        oemBrand: 'GM spec', oemPart: 'Fuel filter spec HELD — no replacement part or interval printed in the owner manuals checked',
+        rows: [
+          { brand: 'GM spec', part: 'Fuel filter (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Fuel filter (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no fuel filter part number or service interval is printed here, on purpose:</b> the term fuel filter does not appear in the 2012 manual at all, it is absent from every Maintenance Replacement Parts table checked (2012–2020 books), and no fuel-filter replacement appears in the maintenance schedules read. That absence is consistent with a non-serviceable in-tank filter, but <b>no manual states that in words, so it is not claimed as fact here</b> — an OEM catalog or service-manual check is the route to settle it. Do not order a Sonic fuel filter off a generic chart. Grey rows are placeholders only.'
+      },
+      {
+        partId: 'serpentine-belt', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'Serpentine (Accessory Drive) Belt — 2012–2020 Chevrolet Sonic (HELD: No Part Number in the Owner Books)',
+        oemBrand: 'GM spec', oemPart: 'Belt part number HELD — manuals print routing diagrams and an inspection note only',
+        rows: [
+          { brand: 'GM spec', part: 'Accessory drive belt (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Accessory drive belt (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no belt part number is printed in any Sonic owner manual checked</b> (2012–2020 books print Engine Drive Belt Routing diagrams — separate diagrams for the 1.8L with A/C, 1.8L without A/C, and the 1.4L — but no number). What the books DO say, from the maintenance schedule: <b>visually inspect the accessory drive belts; inspect for fraying, excessive cracking, or damage and replace if needed</b>. Belt length differs by engine and A/C fitment, so match the belt on the car or an OEM catalog number before ordering — never a generic Sonic belt. Grey rows are placeholders only.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+        title: 'Car Battery (12V) — 2012–2020 Chevrolet Sonic (HELD: Books Defer to the Battery Label)',
+        oemBrand: 'GM spec', oemPart: 'Battery group size HELD — see the replacement number on the original battery label',
+        rows: [
+          { brand: 'GM spec', part: '12V battery (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: '12V battery (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no battery group size is claimed here:</b> the 2012 manual Battery section (Sec. 10-23) says only <b>Refer to the replacement number shown on the original battery label when a new battery is needed</b>, and no book checked prints a BCI group size. Copy the number off the battery in the car, and match terminal layout and hold-down before buying — a wrong-group battery that almost fits is the classic Sonic parts-counter mistake. Grey rows are placeholders only.'
+      },
+      // Batch 377: Volkswagen Jetta A6 depth — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Jetta', engine: '2.0L', y0: 2011, y1: 2015,
+        title: 'Engine Oil — 2011–2015 Volkswagen Jetta (2.0L MPI — VW 502 00, 3.9 qt)',
+        oemBrand: 'VW spec', oemPart: 'VW 502 00 synthetic, SAE 5W-40 or 5W-30 — 3.9 qt (3.7 L) with filter',
+        rows: [
+          { brand: 'VW spec', part: 'VW 502 00 Engine Oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'VW 502 00 Engine Oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the A6 base 2.0L (CBPA) takes oil meeting <b>VW 502 00</b> (the manual table lists VW 502 00 / 503 00 / 504 00 for gasoline engines; factory fill is synthetic SAE 5W-40, and 5W-40 or 5W-30 meeting the spec is the change oil), at <b>3.7 L (3.9 qt) with filter</b> — the figure agrees between the 2014 manual capacities table and the 2013/2014 VW Fluid Capacity Charts. This is the smallest oil capacity in the A6 line: do not borrow the 2.5L figure (6.3 qt) for this car. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Jetta', engine: '2.5L', y0: 2011, y1: 2013,
+        title: 'Engine Oil — 2011–2013 Volkswagen Jetta (2.5L — VW 502 00, 6.3 qt)',
+        oemBrand: 'VW spec', oemPart: 'VW 502 00 synthetic, SAE 5W-40 or 5W-30 — 6.3 qt (6.0 L) with filter',
+        rows: [
+          { brand: 'VW spec', part: 'VW 502 00 Engine Oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'VW 502 00 Engine Oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the five-cylinder 2.5L (CBTA/CBUA) takes <b>VW 502 00</b> synthetic (5W-40 or 5W-30 meeting the spec) at <b>6.0 L (6.3 qt) with filter</b>, the biggest gasoline capacity in the A6 line — confirmed by the manual capacities table family and the 2013 VW Fluid Capacity Chart. The 2.5L left the US Jetta line after 2013, replaced by the 1.8T, whose capacity story is messier (see that entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Jetta', engine: '1.8T', y0: 2014, y1: 2018,
+        title: 'Engine Oil — 2014–2018 Volkswagen Jetta (1.8T — VW 502 00; Capacity CONFLICT in VW Sources, See Note)',
+        oemBrand: 'VW spec', oemPart: 'VW 502 00 synthetic, SAE 5W-40 or 5W-30 — capacity CONFLICT, see note',
+        rows: [
+          { brand: 'VW spec', part: 'VW 502 00 Engine Oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'VW 502 00 Engine Oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry with a conflict inside VW\'s own documents, disclosed rather than settled. The oil itself is not in dispute: <b>VW 502 00</b> synthetic, 5W-40 or 5W-30. The CAPACITY is: the <b>2014 owner\'s manual prints about 5.2 qt (5.0 L)</b> with filter for the 1.8T (CPKA/CPRA), the <b>VW Fluid Capacity Chart prints 5.5 L (5.7 qt)</b>, and a later <b>VW Oil Capacity Job Aid prints 5.8 qt</b>. The chart figure (5.5 L) is the better-supported service number, but the book in the glovebox disagrees — so <b>fill toward the manual figure, then bring the level up on the dipstick</b>, never pour a full chart volume blind. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Jetta', engine: '1.4T', y0: 2016, y1: 2018,
+        title: 'Engine Oil — 2016–2018 Volkswagen Jetta (1.4T — VW 502 00, 4.2 qt)',
+        oemBrand: 'VW spec', oemPart: 'VW 502 00 synthetic, SAE 5W-40 or 5W-30 — 4.2 qt (4.0 L) with filter',
+        rows: [
+          { brand: 'VW spec', part: 'VW 502 00 Engine Oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'VW 502 00 Engine Oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 1.4T (CZTA) takes <b>VW 502 00</b> synthetic at <b>4.0 L (4.2 qt) with filter</b>, per the VW 2016 and 2017 maintenance charts and the 2018 owner\'s manual. <b>Trap:</b> this is a full 1.5+ qt less than the 1.8T it sold alongside — engine size on the badge decides the fill, not the model name. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Jetta', engine: '2.0T GLI', y0: 2012, y1: 2018,
+        title: 'Engine Oil — 2012–2018 Volkswagen Jetta GLI (2.0T — VW 502 00; Capacity Splits by Engine Generation)',
+        oemBrand: 'VW spec', oemPart: 'VW 502 00 synthetic — 200 hp engines 4.9 qt (4.6 L) / 210 hp engines 5.8 qt (5.5 L) with filter',
+        rows: [
+          { brand: 'VW spec', part: 'VW 502 00 Engine Oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'VW 502 00 Engine Oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry with the GLI split printed, not flattened. Both generations take <b>VW 502 00</b> synthetic (5W-40 or 5W-30). Capacity splits by engine: the <b>200 hp CCTA/CBFA cars (2012 to early 2013) take 4.6 L (4.9 qt)</b> with filter per the 2013 GLI Fluid Capacity Chart; the <b>210 hp CPLA/CPPA cars (mid-2013 onward) take 5.5 L (5.8 qt)</b> per the 2015 GLI chart and the 2016/2017 VW maintenance charts. A 2013 GLI can be either engine — <b>check the engine code before filling</b>; the two differ by nearly a quart. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Jetta', engine: '2.0 TDI', y0: 2011, y1: 2016,
+        title: 'Engine Oil — 2011–2016 Volkswagen Jetta TDI (2.0 TDI — VW 507 00 Only; Capacity Splits by Engine)',
+        oemBrand: 'VW spec', oemPart: 'VW 507 00 synthetic SAE 5W-30 ONLY — CJAA 4.5 qt (4.3 L) / EA288 5.8 qt (5.5 L) with filter',
+        rows: [
+          { brand: 'VW spec', part: 'VW 507 00 Engine Oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'VW 507 00 Engine Oil', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the diesels are the strict ones: <b>VW 507 00 synthetic, SAE 5W-30, nothing else</b> — a 502 00 gasoline oil is NOT a substitute in a DPF-equipped TDI. Capacity splits by engine generation: the <b>CJAA (2011–2014) takes 4.3 L (4.5 qt)</b> with filter (2014 manual table; 2013/2014 VW charts agree); the <b>EA288 (2015–2016) takes 5.5 L (5.8 qt)</b> per the 2016 VW maintenance chart, which prints the engine code as DELA. Check which diesel is in the car before filling — the two differ by over a quart. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Coolant / Antifreeze — 2011–2018 Volkswagen Jetta (G 13 / G 12 plus-plus — Spec History in Note)',
+        oemBrand: 'VW spec', oemPart: 'G 13 (TL-VW 774 J) or G 12 plus-plus (TL-VW 774 G), at least 40% with distilled water — capacities in note',
+        rows: [
+          { brand: 'VW spec', part: 'VW G13 / G12++ Coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'VW G13 / G12++ Coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry with a disclosed spec-history wrinkle. The owner\'s books (2012 manual; same wording in the 2014 GLI and 2015 Hybrid books) describe the factory fill as <b>at least 40% G 13 (TL-VW 774 J), pink</b>, topped up with distilled water and at least 40% <b>G 13 or G 12 plus-plus (TL-VW 774 G)</b>, never above 60% — and <b>never mix G 13 with G 12 plus or G 11</b>. BUT VW\'s own 2013 Fluid Capacity Charts still list the service additive as <b>G 12 plus-plus, PN G 012 A8G</b>; only from the 2014 chart onward does the footnote switch to <b>G 13, PN G 013A8J</b>. Both records are shown: match the additive family already in the car. <b>Capacities come from the VW charts only</b> (the owner\'s manuals print none): <b>2.0L 5.0 L, 2.5L 9.0 L, 1.8T 8.0 L, TDI CJAA 8.0 L, GLI 8.0 L, Hybrid 8.0 L</b>. HELD: no chart figure was retrieved for the 1.4T or the EA288 TDI, so none is claimed for those engines. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Brake Fluid — 2011–2018 Volkswagen Jetta (VW 501 14 / DOT 4, B 000 750)',
+        oemBrand: 'VW spec', oemPart: 'Brake fluid to VW Standard 501 14 (PN B 000 750) — FMVSS 116 DOT 4 fallback; system approx. 1.2 L',
+        rows: [
+          { brand: 'VW spec', part: 'VW 501 14 / DOT 4 Brake Fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'VW 501 14 / DOT 4 Brake Fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2015 Jetta manual Brake Fluid Specifications section states: <b>Volkswagen recommends brake fluid that expressly conforms to VW Standard 501 14</b>, and if that fluid is not available, a high-quality fluid complying with <b>FMVSS 116 DOT 4</b> may be used. VW\'s Fluid Capacity Charts give the fluid part number as <b>B 000 750</b> and the system quantity as <b>approximately 1.2 L (1.3 qt)</b> across the A6 line. Use only fresh fluid from a sealed container. Never substitute DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Transmission Fluid — 2011–2018 Volkswagen Jetta (By Gearbox — VW Chart Part Numbers in Note)',
+        oemBrand: 'VW spec', oemPart: 'Fluid by gearbox — see note (manuals print no trans fluid spec; VW Fluid Capacity Charts govern)',
+        rows: [
+          { brand: 'VW spec', part: 'Transmission Fluid (type by gearbox — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'Transmission Fluid (type by gearbox — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — stated up front: <b>the A6 owner\'s manuals print NO transmission fluid spec or part number</b> (they defer service to the Warranty and Maintenance booklet). Every figure here is from VW\'s own Fluid Capacity Charts. <b>Manuals:</b> 5-speed 0A4 (2.5L, 1.8T) — <b>G 052 512 A2</b>, 1.9 L; 5-speed 0AF (2.0L) — <b>G 070 726 A2</b>, 2.0 L; 6-speed 02Q (TDI, GLI) — <b>G 052 171 A2</b>, 2.3 L. <b>6-speed Tiptronic automatic 09G:</b> Gen 1 — <b>G 055 025 A2</b> (new fill 7.0 L, change approx. 3.0 L); Gen 2 — <b>G 055 540 A2</b> (new fill 6.1 L) — the two 09G fluids are NOT interchangeable. <b>6-speed DSG 02E (GLI, TDI):</b> <b>G 052 182 A2</b>, change 5.2 L, with fluid and filter service every 40,000 miles per VW US schedules. <b>7-speed DSG 0CG (Hybrid):</b> G 052 512 A2 — HELD detail: VW\'s 2013 chart prints a 1.7 L new fill and its 2016 chart prints 2.1 L; both are on record, neither is settled here. Wrong-fluid damage in a DSG is severe — match the gearbox code, not just the model name. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'power-steering-fluid', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Power Steering Fluid — 2011–2018 Volkswagen Jetta (SPLIT: Gasoline Hydraulic / TDI + Hybrid Electric — Conflict in Note)',
+        oemBrand: 'VW spec', oemPart: 'Gasoline: G 002 000 or G 004 000, 1.0 L — TDI and Hybrid: none (electromechanical)',
+        rows: [
+          { brand: 'VW spec', part: 'Power Steering Fluid (engine-dependent — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'Power Steering Fluid (engine-dependent — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Split entry with a genuine conflict inside VW\'s documents, published as a split rather than a single answer. <b>VW\'s engine-specific Fluid Capacity Charts</b> (2013 sedan, 2014, 2013 GLI, 2015 GLI) list power steering fluid for every GASOLINE row — <b>G 002 000 or G 004 000, 1.0 L (1.1 qt)</b>, the electro-hydraulic system with a reservoir — while the <b>TDI and Hybrid rows print ElectroMechanical</b>: no fluid, nothing to top up. <b>The conflict:</b> the 2011 owner\'s manual steering text calls the system electro-mechanical in general wording, which contradicts the charts for the gasoline cars; the engine-specific charts are treated as governing here. So: <b>gasoline car — check the reservoir and use only G 002 000 / G 004 000; TDI or Hybrid — there is no steering fluid, and heavy steering is an electrical diagnosis.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'washer-fluid', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Windshield Washer Fluid — 2011–2018 Volkswagen Jetta (VW-Recommended Cleaner; Reservoir 3–4 L)',
+        oemBrand: 'VW spec', oemPart: 'Clear water (not distilled) with a VW-recommended cleaning solution — reservoir approx. 3.0–4.0 L',
+        rows: [
+          { brand: 'VW spec', part: 'Washer fluid (fill as required)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'Washer fluid (fill as required)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2016 manual (p.129; same wording in the 2015 and 2018 books) says: <b>Use clear water (not distilled water) with a cleaning solution recommended by Volkswagen.</b> The VW-recommended cleaners named in the books are Windscreen Clear Summer <b>G 052 184 A1</b> (1:100) and All-season Windscreen Clear <b>G 052 164 A2</b> (1:2 in winter, otherwise 1:4). The reservoir holds <b>about 3–4 liters (3.1–4.2 qt)</b> per the manual, agreeing with the VW fluid charts (3.0–4.0 L). Never mix antifreeze into the washer reservoir. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Key Fob (Remote Key) Battery — 2011–2018 Volkswagen Jetta (HELD: Cell Size Not Named by VW)',
+        oemBrand: 'VW spec', oemPart: 'Key fob cell HELD — VW manuals do not name the cell size',
+        rows: [
+          { brand: 'VW spec', part: 'Key fob battery (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'Key fob battery (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no cell size is printed here, on purpose:</b> the A6 manuals (2016, 2017 and 2018 books, Replacing the Remote Control Vehicle Key Battery) say only <b>Replace a dead battery with a new one that has the same voltage, size, and specifications</b> — they never name the cell. The 2018 book warns about 20 mm button cells, which fits the CR20xx family, but <b>CR2032 is NOT verified from any VW source checked</b>, and third-party guides disagree (some later A6 keys are reported as CR2025). <b>Open the fob and read the cell in it before buying</b> — the old cell is the spec. Grey rows are placeholders only.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Wheel Bolts — 2011–2018 Volkswagen Jetta (Torque 88 lb-ft / 120 N·m)',
+        oemBrand: 'VW spec', oemPart: 'Wheel bolt torque 88 lb-ft (120 N·m), steel and alloy rims',
+        rows: [
+          { brand: 'VW (OEM)', part: 'Wheel bolt (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW (OEM)', part: 'Wheel bolt (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, cross-checked in FOUR manual years — the <b>2014 Hybrid book (p.335), the 2015, 2017 and 2018 Jetta manuals all print wheel bolt torque 88 ft-lbs (120 Nm)</b> for steel and alloy rims alike, no split. Note these are BOLTS, not nuts — the Jetta threads bolts into the hub, so a loose wheel means checking bolt seating and the correct ball/radius seat for the rim fitted. Bolt thread and seat dimensions are not printed in the manuals checked, so they are not claimed here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'exterior-light-bulbs', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Exterior Light Bulbs — 2011–2018 Volkswagen Jetta (HELD: No Bulb Table in the Manuals; H7 Named Only)',
+        oemBrand: 'VW spec', oemPart: 'Bulb table HELD — only the H7 halogen headlamp type is named in the owner books',
+        rows: [
+          { brand: 'VW spec', part: 'Exterior bulbs (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'Exterior bulbs (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no bulb table is printed here, because the A6 owner\'s manuals do not publish one:</b> the Replacing Light Bulbs section (2015 manual, pp.396–397) instructs owners to replace a bulb with one of the <b>same specifications, printed on the glass bulb or the metal base</b>. The only bulb type the books name is the <b>H7</b> halogen headlamp bulb (flagged in the book as a pressurized bulb for qualified-technician replacement, alongside the HID/Xenon option), and the books state <b>LEDs cannot be replaced</b>. Full A6 bulb tables exist only in aftermarket guides, which were not treated as primary sources — so <b>read the number off the bulb being replaced</b> until a VW-source table is verified. Grey rows are placeholders only.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'A/C Refrigerant — 2011–2018 Volkswagen Jetta (R-134a Per VW Charts; 2017–2018 Chart Not Retrieved)',
+        oemBrand: 'VW spec', oemPart: 'R-134a — charge 525 ± 25 g (TDI CJAA 600 ± 25 g) per VW Fluid Capacity Charts',
+        rows: [
+          { brand: 'VW spec', part: 'R-134a Refrigerant (see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'R-134a Refrigerant (see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — unlike many cars, the US A6 Jetta shows <b>no refrigerant changeover in any VW source checked</b>: every VW Fluid Capacity Chart retrieved (2013 sedan, 2013 GLI, 2014, 2015 GLI, 2013/2014/2016 Hybrid) states <b>Use only R134a</b>, with charge <b>525 ± 25 g (18.5 ± 0.9 oz)</b> for the gasoline and Hybrid cars and <b>600 ± 25 g for the TDI CJAA</b>; compressor oil is PAG, Sanden PN G 052 200 A2. <b>Disclosed limit:</b> a 2017–2018 chart was not retrieved this pass, so the last two years rest on the 2016 chart plus the absence of any contrary VW source — and the underhood label on the individual car still governs. Never mix R-1234yf equipment or refrigerant into an R-134a system. A/C charging is weighed, licensed work. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.4T', y0: 2016, y1: 2018,
+        title: 'Oil Filter — 2016–2018 Volkswagen Jetta (1.4T CZTA — VW 04E 115 561 H)',
+        oemBrand: 'VW (OEM)', oemPart: '04E 115 561 H',
+        rows: [
+          { brand: 'VW (OEM)', part: '04E 115 561 H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW (OEM)', part: '04E 115 561 H', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from Volkswagen Group of America maintenance parts charts: the 1.4T (CZTA) oil filter is <b>04E 115 561 H</b>, printed identically in the VW 2016 and 2017 charts. Pair it with the 1.4T oil spec (VW 502 00, 4.0 L with filter — see the engine-oil entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.8T / 2.0T GLI Gen3', y0: 2014, y1: 2018,
+        title: 'Oil Filter — 2014–2018 Volkswagen Jetta 1.8T + GLI Gen3 (VW Chart Number CONFLICT, See Note)',
+        oemBrand: 'VW (OEM)', oemPart: '06L 115 562 (2016 VW chart) / 06K 115 562 (2017 VW chart) — conflict, see note',
+        rows: [
+          { brand: 'VW (OEM)', part: 'Oil filter (chart numbers in note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW (OEM)', part: 'Oil filter (chart numbers in note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified with a conflict inside VW\'s own charts, disclosed rather than flattened: the <b>VW 2016 maintenance chart prints 06L 115 562</b> for the 1.8T (CPKA/CPRA) and the Gen3 GLI (CPLA/CPPA), while the <b>VW 2017 chart prints 06K 115 562</b> for the same engines. Both numbers are on record; neither is settled here. <b>Order by VIN or match the filter on the car</b> — these spin-on/cartridge numbers are not safely interchangeable on a chart\'s say-so. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Volkswagen', model: 'Jetta', engine: '2.0 TDI EA288', y0: 2015, y1: 2016,
+        title: 'Oil Filter — 2015–2016 Volkswagen Jetta TDI (EA288 — VW 03N 115 562)',
+        oemBrand: 'VW (OEM)', oemPart: '03N 115 562',
+        rows: [
+          { brand: 'VW (OEM)', part: '03N 115 562', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW (OEM)', part: '03N 115 562', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the VW 2016 maintenance parts chart: the EA288 TDI oil filter is <b>03N 115 562</b>. <b>Not covered here:</b> the earlier CJAA diesel (2011–2014) filter number was not verified from an A6 VW chart this pass, so no CJAA number is printed — do not assume the EA288 filter fits the earlier engine. Pair with VW 507 00 oil only (see the TDI engine-oil entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Engine Air Filter — 2011–2018 Volkswagen Jetta (Numbers by Engine, VW Charts)',
+        oemBrand: 'VW (OEM)', oemPart: '1.4T: 04E 129 620 — 1.8T / GLI Gen3: 5C0 129 620 — TDI EA288: 1K0 129 620',
+        rows: [
+          { brand: 'VW (OEM)', part: 'Engine air filter (number by engine — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW (OEM)', part: 'Engine air filter (number by engine — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from Volkswagen Group of America maintenance parts charts (2016 and 2017 charts agree): <b>1.4T (CZTA) — 04E 129 620; 1.8T and Gen3 GLI — 5C0 129 620; TDI EA288 — 1K0 129 620</b>. <b>Not covered here:</b> air filter numbers for the 2.0L, 2.5L, early GLI (CCTA/CBFA) and TDI CJAA were not verified from an A6 VW chart this pass, so none are printed for those engines — the A6 airbox differs by engine, and a Jetta filter bought by model name alone is the classic wrong-part order. Match the engine, then the number. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Cabin (Pollen) Filter — 2011–2018 Volkswagen Jetta (VW 1K0 819 644 B)',
+        oemBrand: 'VW (OEM)', oemPart: '1K0 819 644 B',
+        rows: [
+          { brand: 'VW (OEM)', part: '1K0 819 644 B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW (OEM)', part: '1K0 819 644 B', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from Volkswagen Group of America maintenance parts charts: the A6 pollen (cabin) filter is <b>1K0 819 644 B</b>, listed for the A6 line in both the VW 2016 and 2017 charts — one number across the engines, unlike the engine air filter. Mind the airflow arrow direction on fitting. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'fuel-filter', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Fuel Filter — 2011–2018 Volkswagen Jetta (TDI Serviceable; Gasoline Mostly Not Scheduled — 1.4T Exception)',
+        oemBrand: 'VW (OEM)', oemPart: 'TDI EA288: 5Q0 127 177 — 1.4T: 1K0 201 051 K (VW chart, every 20K miles) — other gasoline: no scheduled filter in VW sources',
+        rows: [
+          { brand: 'VW (OEM)', part: 'Fuel filter (engine-dependent — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW (OEM)', part: 'Fuel filter (engine-dependent — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Split entry, because the A6 line genuinely splits. <b>TDI: serviceable and scheduled</b> — VW US maintenance schedules list Fuel filter: Replace for the 2.0 TDI (every 20,000 miles), and the VW 2016 chart gives the EA288 filter as <b>5Q0 127 177</b> (20K only). The CJAA filter number was not verified from an A6 chart, so none is printed for the early diesel. <b>Gasoline: mostly NOT scheduled</b> — VW US schedules and parts charts show no fuel-filter line for the 2.0L, 2.5L, 1.8T or GLI, consistent with an in-tank filter that carries no service interval. <b>The exception VW itself prints:</b> the 2016 chart lists a fuel filter for the 1.4T (CZTA), <b>1K0 201 051 K</b>, annotated every 20K miles — that engine is reported separately rather than folded into a blanket gasoline claim. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Volkswagen', model: 'Jetta', y0: 2011, y1: 2018,
+        title: 'Spark Plugs — 2011–2018 Volkswagen Jetta (HELD: No OEM Plug Number in VW Sources; Intervals Only)',
+        oemBrand: 'VW spec', oemPart: 'Plug part numbers HELD — verified service intervals in note',
+        rows: [
+          { brand: 'VW spec', part: 'Spark plugs (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'VW spec', part: 'Spark plugs (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no OEM spark plug number is printed here, on purpose:</b> VW\'s A6 owner\'s manuals do not list plug numbers, and the VW maintenance parts charts checked do not list spark plugs at all. Candidate numbers circulating in aftermarket cross-references were not treated as verified. What IS verified, from VW US maintenance schedules: <b>plug replacement intervals — 2.5L every 40,000 miles; 1.4T every 40,000 miles / 4 years; 1.8T every 60,000 miles / 6 years (2014 schedule); GLI-era 4-cylinder plugs at 40,000 miles / 4 years on the 2018 sheet</b>. Order plugs by VIN or by the number printed on the plugs in the engine until a VW catalog number is verified for this catalog. Grey rows are placeholders only.'
+      },
+      // Batch 378: Ford Taurus depth — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Taurus', engine: '3.5L V6', y0: 2013, y1: 2019,
+        title: 'Engine Oil — 2013–2019 Ford Taurus (3.5L V6 Duratec)',
+        oemBrand: 'Motorcraft spec', oemPart: 'SAE 5W-20 — 6.0 qt (5.7 L) with filter — Ford spec WSS-M2C945-A (2013 book) / WSS-M2C945-B1 (2019 book)',
+        rows: [
+          { brand: 'Motorcraft', part: 'SAE 5W-20 (WSS-M2C945)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SAE 5W-20 (WSS-M2C945)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, verified at both ends of the run: the 2013 Taurus manual lists <b>Motorcraft SAE 5W-20 meeting WSS-M2C945-A at 6.0 quarts (5.7 L) with filter</b> for the 3.5L V6, and the 2019 manual lists the same <b>5W-20 grade and the same 6.0 qt capacity</b>, with the spec suffix updated to <b>WSS-M2C945-B1</b> — a spec revision, not a grade change; either suffix oil is the right family for these cars. The 2019 book also names the extreme-cold alternative: below −30 °C (−22 °F), <b>SAE 0W-20 meeting WSS-M2C947-B1</b> may be used for cold starting. <b>Traps:</b> the pre-facelift 2010–2012 car took 5.5 qt — do not carry that figure forward; and the SHO and 2.0L EcoBoost in the same years take 5W-30 (see their entries). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Ford', model: 'Taurus', engine: '3.5L EcoBoost V6 (SHO)', y0: 2013, y1: 2019,
+        title: 'Engine Oil — 2013–2019 Ford Taurus SHO (3.5L EcoBoost V6)',
+        oemBrand: 'Motorcraft spec', oemPart: 'SAE 5W-30 — 6.0 qt (5.7 L) with filter — Ford spec WSS-M2C946-A (2013 book)',
+        rows: [
+          { brand: 'Motorcraft', part: 'SAE 5W-30 (WSS-M2C946)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SAE 5W-30 (WSS-M2C946)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the twin-turbo SHO is a different oil story from the base V6: <b>SAE 5W-30 at 6.0 quarts (5.7 L) with filter</b>. Grade and capacity are verified in BOTH books checked — the 2013 manual (which names the spec <b>WSS-M2C946-A</b>) and the 2019 manual\'s 3.5L EcoBoost capacities page (6.0 qt). The 2019 book\'s EcoBoost materials page, which would confirm the spec suffix for the late cars, was not retrieved this pass, so the spec number itself rests on the 2013 book — disclosed, not hidden. <b>Trap:</b> 5W-20 is the base 3.5L\'s oil, not the SHO\'s — the two 3.5s in this car take different grades. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Ford', model: 'Taurus', engine: '2.0L EcoBoost', y0: 2013, y1: 2017,
+        title: 'Engine Oil — 2013–2017 Ford Taurus (2.0L EcoBoost)',
+        oemBrand: 'Motorcraft spec', oemPart: 'SAE 5W-30 — 5.7 qt (5.4 L) with filter — Ford spec WSS-M2C946-A',
+        rows: [
+          { brand: 'Motorcraft', part: 'SAE 5W-30 (WSS-M2C946)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SAE 5W-30 (WSS-M2C946)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the 2013 Taurus manual: the 2.0L EcoBoost takes <b>Motorcraft SAE 5W-30 meeting WSS-M2C946-A, 5.7 quarts (5.4 L) with filter</b> — the smallest fill in the car, on the only four-cylinder. <b>Year range:</b> the 2.0L EcoBoost was offered in the Taurus for 2013–2017 only (dropped after 2017), so there is no 2018–2019 version of this entry; the figures themselves are from the 2013 book, the only 2.0L-year manual read this pass, and are stated as such. <b>Trap:</b> do not borrow the SHO\'s 6.0 qt just because both are EcoBoosts and both take 5W-30. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Coolant / Antifreeze — 2013–2019 Ford Taurus (Motorcraft Orange VC-3DIL-B)',
+        oemBrand: 'Motorcraft spec', oemPart: 'Orange Antifreeze/Coolant Prediluted VC-3DIL-B (WSS-M97B44-D2) — system: 3.5L V6 11.1 qt / SHO 11.4 qt / 2.0L EcoBoost 11.6 qt',
+        rows: [
+          { brand: 'Motorcraft', part: 'Orange Prediluted Coolant VC-3DIL-B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'Orange Prediluted Coolant VC-3DIL-B', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — one coolant for the whole run: <b>Motorcraft Orange Antifreeze/Coolant Prediluted, VC-3DIL-B (Canada CVC-3DIL-B), meeting WSS-M97B44-D2</b>, printed in the 2013 manual for all three engines and again in the 2019 manual\'s materials table. <b>There is NO Orange-to-Yellow split on the Taurus</b> — Ford\'s Yellow VC-13 coolant arrived as this car ended production, so a 2019 Taurus still takes Orange; do not let a generic Ford chart talk you into Yellow for this car. System capacities (2013 book, with the two V6 figures confirmed again in the 2019 book): <b>3.5L V6 11.1 qt (10.5 L), 3.5L SHO 11.4 qt (10.8 L), 2.0L EcoBoost 11.6 qt (11.0 L)</b>. The manual\'s own rule: add the coolant type originally equipped in the vehicle, and never mix colors. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Brake Fluid — 2013–2019 Ford Taurus (DOT 4 LV, PM-20 — NOT DOT 3)',
+        oemBrand: 'Motorcraft spec', oemPart: 'DOT 4 LV High Performance Brake Fluid — PM-20 / WSS-M6C65-A2 (ISO 4925 Class 6)',
+        rows: [
+          { brand: 'Motorcraft', part: 'DOT 4 LV Brake Fluid PM-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'DOT 4 LV Brake Fluid PM-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, verified in both books: the 2013 manual\'s capacities table specifies <b>Motorcraft DOT 4 LV High Performance Motor Vehicle Brake Fluid, PM-20, meeting WSS-M6C65-A2 and ISO 4925 Class 6</b>, with the warning that any other fluid may cause brake system damage; the 2019 manual repeats the same DOT 4 LV / PM-20 / WSS-M6C65-A2 line. <b>The trap on this nameplate:</b> the 2010–2012 Taurus took <b>DOT 3 (PM-1-C)</b> — the facelift car changed brake-fluid spec along with the body, so a chart that covers \'2010–2019 Taurus\' with one fluid is wrong for one end or the other. Use only fresh fluid from a sealed container. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Transmission Fluid — 2013–2019 Ford Taurus (MERCON LV)',
+        oemBrand: 'Motorcraft spec', oemPart: 'MERCON LV ATF — XT-10-QLV (WSS-M2C938-A in the 2019 book)',
+        rows: [
+          { brand: 'Motorcraft', part: 'MERCON LV ATF XT-10-QLV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'MERCON LV ATF XT-10-QLV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — every automatic in this car takes <b>MERCON LV only</b>: the 2013 manual warns that transmissions requiring MERCON LV should only use MERCON LV, and the 2019 manual repeats it (bottle <b>XT-10-QLV</b>, spec <b>WSS-M2C938-A</b>). Approximate DRY-fill capacities from the 2013 book, by gearbox code (4th-from-last VIN / door-label TR code territory — match the unit, not the trim): <b>6F35 9.0 qt (8.5 L), 6F50 10.9 qt (10.3 L), 6F55 11.6 qt (11.0 L)</b>; the 2019 book confirms 10.9 qt for the 3.5L V6 car and 11.6 qt for the EcoBoost car. Dry fill is a build figure, not a drain-and-fill amount — a service refill takes far less. <b>Never substitute MERCON V or a \'multi-vehicle\' ATF.</b> No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'rear-differential-fluid', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Rear Differential Fluid (AWD) — 2013–2019 Ford Taurus (SAE 80W-90)',
+        oemBrand: 'Motorcraft spec', oemPart: 'SAE 80W-90 Premium Rear Axle Lubricant — XY-80W90-QL / WSP-M2C197-A — 2.4 pt (1.15 L)',
+        rows: [
+          { brand: 'Motorcraft', part: 'SAE 80W-90 Rear Axle Lubricant XY-80W90-QL', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SAE 80W-90 Rear Axle Lubricant XY-80W90-QL', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry for AWD cars only — verified in both books: the rear differential takes <b>Motorcraft SAE 80W-90 Premium Rear Axle Lubricant, XY-80W90-QL, meeting WSP-M2C197-A, at 2.4 pints (1.15 L)</b> (2013 manual capacities table; 2019 manual capacities AND materials pages agree). <b>Traps:</b> this is NOT the PTU fluid — the front power transfer unit takes a different oil entirely (see the transfer-case entry); and FWD cars have no rear differential at all. If the axle has been submerged in water, the manual says to check and change the lubricant. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transfer-case-fluid', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Power Transfer Unit (PTU) Fluid (AWD) — 2013–2019 Ford Taurus (SAE 75W-140 Synthetic)',
+        oemBrand: 'Motorcraft spec', oemPart: 'SAE 75W-140 Synthetic Rear Axle Lubricant — XY-75W140-QL / WSL-M2C192-A — 18 oz (0.53 L)',
+        rows: [
+          { brand: 'Motorcraft', part: 'SAE 75W-140 Synthetic XY-75W140-QL', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SAE 75W-140 Synthetic XY-75W140-QL', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry for AWD cars — the PTU is the small, hard-working unit beside the transaxle that sends drive rearward, and it holds very little oil: <b>18 ounces (0.53 L) of Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant, XY-75W140-QL, meeting WSL-M2C192-A</b> (2013 manual; the 2019 manual prints 17.9 fl oz / 0.53 L and the same XY-75W140-QL / WSL-M2C192-A materials line). <b>Traps:</b> despite the bottle saying \'rear axle lubricant\', this 75W-140 is the PTU oil — the actual rear differential takes 80W-90 (see that entry); swapping the two is the classic mistake on this platform. The car will even tell you when it wants this changed — watch for the \'Change AWD Power Transfer Unit Lube\' message. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'power-steering-fluid', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Power Steering Fluid — 2013–2019 Ford Taurus (NONE: Electric EPAS)',
+        oemBrand: 'Ford spec', oemPart: 'No power steering fluid — electric power-assisted steering (EPAS)',
+        rows: [
+          { brand: 'Ford spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'There is <b>no power steering fluid to buy or top up</b> on the 2013–2019 Taurus: the 2013 manual\'s steering section states it verbatim — <b>\"Your vehicle is equipped with an electric power-assisted steering system. There is no fluid reservoir to check or fill.\"</b> — and neither book\'s capacities or materials tables list any steering fluid, nor does either engine-compartment diagram show a steering reservoir. <b>Trap:</b> the 2010–2012 car before the facelift is the hydraulic one people remember; do not go hunting for a reservoir on the 2013-up car. Heavy steering or a \'Power Steering Assist Fault\' message on this car is an electrical diagnosis (the system even has its own recall history), never a fluid top-up. Grey rows are placeholders only — there is nothing to buy.'
+      },
+      {
+        partId: 'oil-filter', make: 'Ford', model: 'Taurus', engine: '3.5L V6', y0: 2013, y1: 2019,
+        title: 'Oil Filter — 2013–2019 Ford Taurus (3.5L V6 + SHO: Motorcraft FL-500-S)',
+        oemBrand: 'Motorcraft', oemPart: 'FL-500-S',
+        rows: [
+          { brand: 'Motorcraft', part: 'FL-500-S', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FL-500-S', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Motorcraft Part Numbers table of the 2013 Taurus manual: <b>FL-500-S</b> is the oil filter for BOTH 3.5L V6 engines — the naturally aspirated Duratec and the SHO\'s EcoBoost. <b>Verification level, stated plainly:</b> that table is from the 2013 book; a 2019 part-number table was not retrieved this pass, so the number is single-book verified for the range and flagged as such — it is also the filter Ford catalogs pair with these engines throughout the run, but the in-manual evidence here is 2013. <b>Trap:</b> the 2.0L EcoBoost in the same car takes a different, smaller filter (FL-910-S — see that entry). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Ford', model: 'Taurus', engine: '2.0L EcoBoost', y0: 2013, y1: 2017,
+        title: 'Oil Filter — 2013–2017 Ford Taurus (2.0L EcoBoost: Motorcraft FL-910-S)',
+        oemBrand: 'Motorcraft', oemPart: 'FL-910-S',
+        rows: [
+          { brand: 'Motorcraft', part: 'FL-910-S', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FL-910-S', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Motorcraft Part Numbers table of the 2013 Taurus manual: the 2.0L EcoBoost takes <b>FL-910-S</b> — NOT the FL-500-S the V6 cars use, even though the engines share the same 5W-30 oil grade. Range note: the 2.0L EcoBoost was a 2013–2017 Taurus engine, and the part number is verified from the 2013 book (single-book, disclosed). <b>Trap:</b> FL-910-S also appears on Focus/Escape charts for other engines — the number is right for this car because THIS car\'s manual prints it, not because of the cross-application. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Engine Air Filter — 2013–2019 Ford Taurus (Motorcraft FA-1884, All Engines)',
+        oemBrand: 'Motorcraft', oemPart: 'FA-1884',
+        rows: [
+          { brand: 'Motorcraft', part: 'FA-1884', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FA-1884', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Motorcraft Part Numbers table of the 2013 Taurus manual: one air filter element serves the whole car — <b>FA-1884</b> for the 3.5L V6, the 3.5L SHO and the 2.0L EcoBoost alike, because all three breathe through the same airbox. Verification level: the table is from the 2013 book and was not re-verified against a 2019 part-number table this pass (single-book, disclosed). <b>Trap:</b> one filter for all engines is the exception, not the rule — the oil filters and spark plugs in this same car DO split by engine. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Cabin Air Filter — 2013–2019 Ford Taurus (Motorcraft FP68)',
+        oemBrand: 'Motorcraft', oemPart: 'FP68',
+        rows: [
+          { brand: 'Motorcraft', part: 'FP68', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FP68', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Motorcraft Part Numbers table of the 2013 Taurus manual: the cabin (pollen) filter is <b>FP68</b> for every engine and trim in the car. Verification level: 2013-book table, not re-verified against a 2019 part-number table this pass (single-book, disclosed). The same table also lists a separate <b>seat air filter FS-104</b> for the climate-controlled seats — a different part in a different place; do not order it expecting the cabin filter. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'Taurus', engine: '3.5L V6', y0: 2013, y1: 2019,
+        title: 'Spark Plugs — 2013–2019 Ford Taurus (3.5L V6: Motorcraft SP-520)',
+        oemBrand: 'Motorcraft', oemPart: 'SP-520 — gap 0.049–0.053 in (1.25–1.35 mm)',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-520', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-520', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2013 Taurus manual — part number from its Motorcraft table, gap from its engine-specifications page: the naturally aspirated 3.5L V6 takes <b>Motorcraft SP-520</b>, gapped <b>0.049–0.053 in (1.25–1.35 mm)</b> — the widest plug gap in the car, because there is no boost. Verification level: 2013 book (single-book for the range, disclosed). <b>Traps:</b> each engine in this car takes a DIFFERENT plug and a different gap (SHO SP-528 at 0.033–0.037, 2.0L SP-527 at 0.027–0.031) — a \'Taurus plug\' sold without an engine qualifier is a guess; and iridium plugs are checked, not re-gapped with force. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'Taurus', engine: '3.5L EcoBoost V6 (SHO)', y0: 2013, y1: 2019,
+        title: 'Spark Plugs — 2013–2019 Ford Taurus SHO (3.5L EcoBoost: Motorcraft SP-528)',
+        oemBrand: 'Motorcraft', oemPart: 'SP-528 — gap 0.033–0.037 in (0.84–0.94 mm)',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-528', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-528', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2013 Taurus manual — part number from its Motorcraft table, gap from its engine-specifications page: the SHO\'s twin-turbo 3.5L takes <b>Motorcraft SP-528</b>, gapped <b>0.033–0.037 in (0.84–0.94 mm)</b> — much tighter than the base V6\'s plug, as boosted engines run. Verification level: 2013 book (single-book for the range, disclosed). <b>Trap:</b> SP-520 (the base 3.5L plug) and SP-528 are NOT interchangeable just because both engines displace 3.5 liters — heat range and gap both differ, and a wide-gapped plug in the SHO is a misfire under boost waiting to happen. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Ford', model: 'Taurus', engine: '2.0L EcoBoost', y0: 2013, y1: 2017,
+        title: 'Spark Plugs — 2013–2017 Ford Taurus (2.0L EcoBoost: Motorcraft SP-527)',
+        oemBrand: 'Motorcraft', oemPart: 'SP-527 — gap 0.027–0.031 in (0.70–0.80 mm)',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-527', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-527', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2013 Taurus manual — part number from its Motorcraft table, gap from its engine-specifications page: the 2.0L EcoBoost takes <b>Motorcraft SP-527</b>, gapped <b>0.027–0.031 in (0.70–0.80 mm)</b> — the tightest gap in the car. Range note: the 2.0L was a 2013–2017 Taurus engine, and the figures are from the 2013 book (single-book, disclosed). <b>Trap:</b> three engines, three plugs, three gaps in this one model — SP-520 / SP-528 / SP-527 are a matched set of ways to buy the wrong plug if the listing does not name the engine. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'car-battery-12v', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: '12V Battery — 2013–2019 Ford Taurus (BXT-59 on 3.5L V6 / BXT-65-650 on SHO + 2.0L)',
+        oemBrand: 'Motorcraft', oemPart: 'BXT-59 (3.5L V6) — BXT-65-650 (3.5L SHO + 2.0L EcoBoost)',
+        rows: [
+          { brand: 'Motorcraft', part: 'BXT-59 / BXT-65-650 (by engine — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'BXT-59 / BXT-65-650 (by engine — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Motorcraft Part Numbers table of the 2013 Taurus manual — and this car splits its battery by engine: <b>BXT-59 for the 3.5L V6, BXT-65-650 for the 3.5L SHO and the 2.0L EcoBoost</b>. The turbo cars get the bigger-case, 650-CCA battery. Verification level: the table is from the 2013 book; a 2019 part-number table was not retrieved this pass, so treat the numbers as 2013-verified for the range (disclosed) and match the case size and CCA against the battery in YOUR car before ordering — a BXT-59 dropped into a SHO tray is the wrong battery even if the cables reach. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Wheel Nuts — 2013–2019 Ford Taurus (Torque 100 lb-ft / 135 N·m, 1/2 x 20)',
+        oemBrand: 'Ford spec', oemPart: 'Wheel nut torque 100 lb-ft (135 N·m) — stud 1/2 x 20',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, cross-checked at both ends of the run: the 2013 manual\'s wheel section prints <b>lug nut torque 100 lb-ft (135 N·m) on a 1/2 x 20 stud</b>, and the 2019 manual prints the same 100 lb-ft (135 N·m) figure. Ford\'s own conditions, from the same page: torque specs are for threads <b>free of dirt and rust</b>, use only Ford-recommended replacement fasteners, and <b>retighten within 100 miles (160 km) after any wheel disturbance</b> — rotation, flat, or removal. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'A/C Refrigerant — 2013–2019 Ford Taurus (R-134a, Motorcraft YN-19)',
+        oemBrand: 'Motorcraft spec', oemPart: 'R-134a Refrigerant YN-19 (WSH-M17B19-A) — charge: 2.0L 26 oz (0.768 L) / 3.5L 23 oz (0.680 L); PAG oil YN-12-D 5.2 oz',
+        rows: [
+          { brand: 'Motorcraft', part: 'R-134a Refrigerant YN-19', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'R-134a Refrigerant YN-19', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — unlike many cars of its era, this one\'s manuals PRINT the charge: the 2013 book lists <b>Motorcraft R-134a Refrigerant YN-19 (spec WSH-M17B19-A)</b> at <b>26 oz (0.768 L) for the 2.0L GTDI and 23 oz (0.680 L) for the 3.5L Ti-VCT</b>, with <b>Motorcraft PAG compressor oil YN-12-D at 5.2 oz (0.153 L)</b>; the 2019 book confirms the same refrigerant and oil materials lines and prints the 3.5L charge as <b>1.43 lb (0.65 kg)</b> with 5.24 fl oz of compressor oil. <b>No R-1234yf split:</b> the Taurus stayed on R-134a to the end of production in 2019 — do not let a generic \'late Ford = yf\' chart near this car. A/C charging is weighed, licensed work — the underhood label on the individual car still governs. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'wiper-blades', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Wiper Blades — 2013–2019 Ford Taurus (26 in Driver / 20 in Passenger)',
+        oemBrand: 'Motorcraft', oemPart: 'WW-2601-PF (driver side) / WW-2001-PF (passenger side)',
+        rows: [
+          { brand: 'Motorcraft', part: 'WW-2601-PF + WW-2001-PF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-2601-PF + WW-2001-PF', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Motorcraft Part Numbers table of the 2013 Taurus manual: <b>WW-2601-PF on the driver side (26-inch class) and WW-2001-PF on the passenger side (20-inch class)</b> — an asymmetric pair, so a \'two of the same\' blade pack is wrong for this car. The table is shared across all three engines. Verification level: 2013 book (single-book for the range, disclosed). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Key Fob Battery — 2013–2019 Ford Taurus (CR2032, Both Fob Types)',
+        oemBrand: 'Ford spec', oemPart: 'CR2032 (3V lithium coin) or equivalent — one per fob',
+        rows: [
+          { brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Taurus owner\'s manual\'s Keys and Remote Controls chapter: <b>\"The remote control uses one coin-type three-volt lithium battery CR2032 or equivalent\"</b> — and that line covers BOTH fob types this car uses, the Integrated Keyhead Transmitter and the Intelligent Access (push-button start) transmitter; the Intelligent Access cell installs with the <b>+ facing downward</b> per the same chapter. A swap does not unpair the fob. <b>Trap:</b> other Ford models of the era use two CR2032s, or a CR2450 — those instructions are for other cars; the Taurus fob takes ONE CR2032. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'exterior-light-bulbs', make: 'Ford', model: 'Taurus', y0: 2013, y1: 2019,
+        title: 'Exterior Light Bulbs — 2013–2019 Ford Taurus (Headlamp HIR2 Halogen / D3S HID; Table in Note)',
+        oemBrand: 'Ford spec', oemPart: 'Low/high beam: HIR2 (low series) or D3S (high series HID) — full bulb chart in note',
+        rows: [
+          { brand: 'Ford spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Bulb Specification Chart of the 2013 Taurus manual (p.316): <b>Low/high beam headlamp — low series HIR2 (the 9012 bulb), high series HID D3S; Front park/turn lamp 3457AK (amber); Front sidemarker 194NA; Backup lamp 921; License plate lamp C5W; Map and dome/reading lamps W5WL</b>. The chart marks the <b>rear sidemarker, tail/brake, rear turn, high-mount brake and supplemental park lamps as LED</b> — sealed units, dealer items, not bulbs you buy. <b>The headlamp trap:</b> ONE bulb does low AND high beam in this car, and which one your car takes depends on the lamp series fitted — check the housing before ordering, because an HIR2 bought for a D3S car (or the reverse) fits nothing. Chart is from the 2013 book; lamp equipment varies by trim and year, so the housing in front of you governs. No verified specific listing yet — grey rows.'
+      },
+      // Batch 379: Dodge Dart depth — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Dodge', model: 'Dart', engine: '1.4L Turbo', y0: 2013, y1: 2016,
+        title: 'Engine Oil — 2013–2016 Dodge Dart (1.4L Turbo MultiAir: 5W-40 Synthetic ONLY)',
+        oemBrand: 'Mopar spec', oemPart: 'SAE 5W-40 synthetic — 4.0 qt (3.8 L) with filter — Chrysler MS-10725 (2013 book) / MS-12991 (2014–2016 books)',
+        rows: [
+          { brand: 'Mopar', part: 'SAE 5W-40 Synthetic (MS-12991)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'SAE 5W-40 Synthetic (MS-12991)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the most oil-sensitive engine FCA sold in this era: the 1.4L Turbo\'s MultiAir intake system is run BY engine oil pressure, and the manuals specify <b>SAE 5W-40 API Certified SYNTHETIC oil at 4.0 quarts (3.8 L) with filter</b> — verified in the 2013 factory specification table and again in the 2014, 2015 and 2016 manuals, which never change the grade or the amount. <b>Spec-name split, disclosed:</b> the 2013 spec table names the standard <b>MS-10725</b>; the 2014–2016 manuals name <b>MS-12991</b> for the same 5W-40 synthetic (Mopar, Pennzoil and Shell Helix are the manuals\' named examples). <b>Traps:</b> the 0W-20 the other two Dart engines take will starve and fault the MultiAir unit — wrong-oil MultiAir codes (the P106x family) are this car\'s signature failure; and 91 octane is recommended for this engine (87 acceptable). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Dodge', model: 'Dart', engine: '2.0L', y0: 2013, y1: 2016,
+        title: 'Engine Oil — 2013–2016 Dodge Dart (2.0L Tigershark)',
+        oemBrand: 'Mopar spec', oemPart: 'SAE 0W-20 — 5.0 qt (4.7 L) with filter — Chrysler MS-6395',
+        rows: [
+          { brand: 'Mopar', part: 'SAE 0W-20 (MS-6395)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'SAE 0W-20 (MS-6395)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the 2013 factory specification table and the 2014–2016 manuals alike: the 2.0L takes <b>SAE 0W-20 API Certified oil meeting Chrysler MS-6395, 5.0 quarts (4.7 L) with filter</b>. The books add one sanctioned fallback: if 0W-20 is not available, <b>SAE 5W-20 API Certified may be used as a temporary alternative</b> — temporary is the manual\'s word, not a permanent spec change. <b>Trap:</b> the 2.4L in the same car takes the same oil but MORE of it (5.5 qt) — see that entry before topping off by habit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Dodge', model: 'Dart', engine: '2.4L', y0: 2013, y1: 2016,
+        title: 'Engine Oil — 2013–2016 Dodge Dart (2.4L Tigershark MultiAir)',
+        oemBrand: 'Mopar spec', oemPart: 'SAE 0W-20 — 5.5 qt (5.2 L) with filter — Chrysler MS-6395',
+        rows: [
+          { brand: 'Mopar', part: 'SAE 0W-20 (MS-6395)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'SAE 0W-20 (MS-6395)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the 2013 factory specification table and the 2014–2016 manuals alike: the 2.4L takes <b>SAE 0W-20 API Certified oil meeting Chrysler MS-6395, 5.5 quarts (5.2 L) with filter</b> — the largest fill in the Dart line. This engine is also a MultiAir engine (on the intake side), so oil LEVEL discipline matters beyond lubrication: a 2.4L run low on oil can lose proper valve actuation, and this engine family has a known oil-consumption service history — check the level between changes rather than trusting the indicator alone. <b>Trap:</b> same grade as the 2.0L, half a quart more — the two Tigersharks are not the same fill. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Dodge', model: 'Dart', y0: 2013, y1: 2014,
+        title: 'Coolant / Antifreeze — 2013–2014 Dodge Dart (Mopar OAT 10-Year, MS-12106)',
+        oemBrand: 'Mopar spec', oemPart: 'OAT 10 Year/150,000 Mile Formula (MS-12106) — 68163848AA concentrate / 68163849AA 50/50 — system 7.2 qt (6.8 L), all engines',
+        rows: [
+          { brand: 'Mopar', part: 'OAT Coolant 68163849AA (50/50)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'OAT Coolant 68163849AA (50/50)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2013 factory specification table and the 2013–2014 manuals agree: <b>Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT meeting Chrysler MS-12106</b> (gallon concentrate <b>68163848AA</b>, gallon 50/50 <b>68163849AA</b>), and the system capacity is <b>7.2 quarts (6.8 L) for ALL THREE engines</b>, 1.4L Turbo included — system fill includes the heater and the recovery bottle at MAX. <b>Traps:</b> this OAT coolant must never be mixed with the older HOAT coolant from earlier Chryslers — the Dart was OAT from launch; and the 1.4L capacity figure CHANGES in the later books (see the 2015–2016 entry) — which book is right for a given car is disclosed there rather than papered over here. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Dodge', model: 'Dart', y0: 2015, y1: 2016,
+        title: 'Coolant / Antifreeze — 2015–2016 Dodge Dart (OAT; 1.4L Capacity Differs From Early Books, See Note)',
+        oemBrand: 'Mopar spec', oemPart: 'OAT 10 Year/150,000 Mile Formula (MS.90032) — system: 1.4L Turbo 5.8 qt (5.5 L) / 2.0L + 2.4L 7.2 qt (6.8 L)',
+        rows: [
+          { brand: 'Mopar', part: 'OAT Coolant 10-Year Formula', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'OAT Coolant 10-Year Formula', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry with a disclosed book-to-book change — the coolant itself is the same <b>Mopar 10 Year/150,000 Mile OAT</b> throughout, but the later manuals print two differences against the 2013–2014 books: <b>(1) capacity — the 2015 and 2016 manuals split the system fill: 1.4L Turbo 5.8 qt (5.5 L), 2.0L and 2.4L 7.2 qt (6.8 L)</b>, where the 2013 spec table and 2014 manual put every engine at 7.2 qt; and <b>(2) the standard\'s name — MS-12106 in the early books becomes MS.90032</b> in the 2015 spec table (bottle 68163848AB) and the 2016 manual. Both versions are shown in their own year entries rather than one figure flattened across the run. Practical upshot, as on every car: capacities are nominal — <b>fill to the recovery-bottle marks and recheck</b>, and never mix OAT with HOAT. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Dodge', model: 'Dart', y0: 2013, y1: 2016,
+        title: 'Brake Fluid — 2013–2016 Dodge Dart (Mopar DOT 3)',
+        oemBrand: 'Mopar spec', oemPart: 'DOT 3 Brake Fluid, SAE J1703 — 04318080AB (12 oz) / 04318081AB (32 oz)',
+        rows: [
+          { brand: 'Mopar', part: 'DOT 3 Brake Fluid 04318080AB', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'DOT 3 Brake Fluid 04318080AB', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the 2013 Dart manual\'s chassis table (\'We recommend you use MOPAR DOT 3, SAE J1703\') and the 2013 factory specification table, which prints the bottles: <b>Mopar Brake Fluid DOT 3, 04318080AB (12 oz) and 04318081AB (32 oz)</b>. The same reservoir feeds the clutch master cylinder on manual-transaxle cars. The spec table\'s own fallback: if Mopar DOT 3 is not available, <b>Mopar Brake and Clutch Fluid DOT 4 is acceptable</b> — DOT 4 as the substitute, never DOT 5 (silicone). Use only fresh fluid from a sealed container. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Dodge', model: 'Dart', y0: 2013, y1: 2016,
+        title: 'Transmission Fluid — 2013–2016 Dodge Dart (6F24 Automatic: Mopar SP-IV M)',
+        oemBrand: 'Mopar spec', oemPart: 'SP-IV M Automatic Transmission Fluid — 68171866AB',
+        rows: [
+          { brand: 'Mopar', part: 'SP-IV M ATF 68171866AB', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'SP-IV M ATF 68171866AB', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry for the conventional automatic fitted behind the 2.0L and 2.4L: the manuals say <b>use only MOPAR SP-IV M Automatic Transmission Fluid or equivalent</b> (bottle <b>68171866AB</b> per the factory specification tables, 2013 and 2015 alike). Factory fill is 7.1 L (7.5 qt); there is no dipstick service fill — the books specify the service level as a <b>measured level in mm</b> checked by procedure, which is why this is level-check-by-gauge work, not pour-a-number work. <b>Traps:</b> this 6F24 is a Hyundai-Powertech-design unit and its SP-IV M fluid is NOT interchangeable with the C635 fluids the 1.4L cars use (see those entries), nor with ATF+4 from older Chryslers. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Dodge', model: 'Dart', engine: '1.4L Turbo', y0: 2013, y1: 2016,
+        title: 'Transmission Fluid — 2013–2016 Dodge Dart (C635 DDCT: TWO Different Fluids)',
+        oemBrand: 'Mopar spec', oemPart: 'Gearbox: C Series DDCT/MTX Fluid 68092630AA, 1.66 L (1.75 qt) — Hydraulic control: C Series DDCT SAE 75W Hydraulic Fluid 68092638AA/AB, 0.9 L (0.95 qt)',
+        rows: [
+          { brand: 'Mopar', part: 'C635 DDCT/MTX Fluid 68092630AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'C635 DDCT/MTX Fluid 68092630AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry for the dual-dry-clutch automatic fitted behind the 1.4L Turbo — the Dart\'s most expensive fluid mistake lives here, because the DDCT takes <b>TWO different fluids in two different places</b>: the <b>gearbox</b> takes <b>Mopar C Series Manual & Dual Dry Clutch Transmission Fluid, 68092630AA, 1.66 L (1.75 qt)</b>, and the <b>hydraulic control reservoir</b> takes <b>Mopar C Series DDCT SAE 75W Hydraulic Fluid, 0.9 L (0.95 qt)</b> — bottle 68092638AA in the 2013 spec table, superseded to <b>68092638AB</b> in the 2015 table (suffix change disclosed, not flattened). The manuals are blunt: use ONLY the specified fluid in each. Swapping them, or filling the gearbox with SP-IV M from the 2.0/2.4 automatic, damages the unit. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Dodge', model: 'Dart', y0: 2013, y1: 2016,
+        title: 'Transmission Fluid — 2013–2016 Dodge Dart (C635 6-Speed Manual)',
+        oemBrand: 'Mopar spec', oemPart: 'C Series Manual & Dual Dry Clutch Transmission Fluid — 68092630AA — 1.7 L (1.8 qt)',
+        rows: [
+          { brand: 'Mopar', part: 'C635 DDCT/MTX Fluid 68092630AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'C635 DDCT/MTX Fluid 68092630AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry for the C635 six-speed manual offered with all three engines: the manuals recommend <b>Mopar C Series Manual & Dual Dry Clutch Transmission Fluid</b> — bottle <b>68092630AA</b>, fill <b>1.7 L (1.8 qt)</b>, per the factory specification tables (2013 and 2015 agree). Yes, the manual gearbox and the DDCT\'s gearbox side share the same fluid and bottle — the DDCT ADDITIONALLY has its separate hydraulic fluid (see that entry), which the manual car does not use. <b>Trap:</b> this is a dedicated transaxle fluid, not a generic 75W-90 gear oil and not engine oil — older Chrysler manuals that specced ATF or motor oil in manual boxes do not apply to the C635. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'power-steering-fluid', make: 'Dodge', model: 'Dart', y0: 2013, y1: 2016,
+        title: 'Power Steering Fluid — 2013–2016 Dodge Dart (NONE: Electric EPS)',
+        oemBrand: 'FCA spec', oemPart: 'No power steering fluid — electronic power steering (EPS)',
+        rows: [
+          { brand: 'FCA spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'FCA spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'There is <b>no power steering fluid to buy or top up</b> on the Dart: FCA\'s own service information for this car opens its alignment procedure with <b>\"This vehicle is equipped with an Electronic Power Steering (EPS) system\"</b>, and no Dart manual\'s fluids table lists any steering fluid or reservoir — the assist is an electric motor on the column/rack. Heavy steering, an EPS warning, or assist cutting out is an electrical diagnosis (battery voltage first — EPS is a big electrical load), never a fluid top-up. Grey rows are placeholders only — there is nothing to buy.'
+      },
+      {
+        partId: 'oil-filter', make: 'Dodge', model: 'Dart', engine: '1.4L Turbo', y0: 2013, y1: 2016,
+        title: 'Oil Filter — 2013–2016 Dodge Dart (1.4L Turbo: Mopar 68102241AA, Cartridge)',
+        oemBrand: 'Mopar', oemPart: '68102241AA (cartridge element)',
+        rows: [
+          { brand: 'Mopar', part: '68102241AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: '68102241AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2013 factory specification table: the 1.4L Turbo\'s oil filter is <b>Mopar 68102241AA</b> — a <b>cartridge element</b> that drops into a reusable housing on top of the engine, Fiat-style, not a spin-on can. <b>Traps:</b> the other two Dart engines take spin-on filters with completely different numbers (see their entries) — a \'Dart oil filter\' listing that does not name the engine is a coin flip; and the cartridge\'s housing cap O-ring is replaced with the element — a reused, pinched O-ring is this engine\'s classic post-oil-change leak. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Dodge', model: 'Dart', engine: '2.0L', y0: 2013, y1: 2016,
+        title: 'Oil Filter — 2013–2016 Dodge Dart (2.0L: Mopar 5047769AA)',
+        oemBrand: 'Mopar', oemPart: '5047769AA (spin-on)',
+        rows: [
+          { brand: 'Mopar', part: '5047769AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: '5047769AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2013 factory specification table: the 2.0L Tigershark\'s oil filter is <b>Mopar 5047769AA</b>, a spin-on. <b>Trap — read the number carefully:</b> the 2.4L\'s filter is <b>68197769AA</b>; the two numbers share a long digit run (…7769AA) and are routinely confused in listings and on parts counters, but they are different filters for the two engines. Match the FULL number, not the shape of it. The 1.4L Turbo takes a cartridge instead (68102241AA). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Dodge', model: 'Dart', engine: '2.4L', y0: 2013, y1: 2016,
+        title: 'Oil Filter — 2013–2016 Dodge Dart (2.4L: Mopar 68197769AA)',
+        oemBrand: 'Mopar', oemPart: '68197769AA (spin-on)',
+        rows: [
+          { brand: 'Mopar', part: '68197769AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: '68197769AA', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2013 factory specification table: the 2.4L Tigershark\'s oil filter is <b>Mopar 68197769AA</b>, a spin-on. <b>Trap — read the number carefully:</b> the 2.0L\'s filter is <b>5047769AA</b>; the shared …7769AA ending makes these two the easiest wrong-filter buy in the whole Dart catalog. Match the full number to the engine. And remember the fill differs too: this engine takes 5.5 qt of 0W-20 against the 2.0L\'s 5.0 qt. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Dodge', model: 'Dart', engine: '1.4L Turbo', y0: 2013, y1: 2016,
+        title: 'Spark Plugs — 2013–2016 Dodge Dart (1.4L Turbo: Mopar 68070507AB)',
+        oemBrand: 'Mopar', oemPart: '68070507AB (plug type SIKR9A7) — gap 0.025 in (0.65 mm)',
+        rows: [
+          { brand: 'Mopar', part: '68070507AB', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: '68070507AB', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2013 factory specification table, with the gap confirmed in the 2013 manual\'s fluids pages: the 1.4L Turbo takes <b>Mopar 68070507AB</b> (plug type <b>SIKR9A7</b>), gapped <b>0.025 in (0.65 mm)</b> — the tightest gap in the car, as a boosted engine runs. (The 2015 spec table rounds the same gap to 0.026 in against the same 0.65 mm — a rounding difference in print, disclosed; the manuals\' 0.025 in / 0.65 mm is the figure used.) <b>Traps:</b> the Dart\'s three engines take three unrelated plugs at three gaps — nothing crosses over; and this engine\'s plugs are a SCHEDULED replacement item far sooner than the Tigersharks\' (the 2013 maintenance schedule calls them out by name), because the little turbo works its plugs hard. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Dodge', model: 'Dart', engine: '2.0L', y0: 2013, y1: 2016,
+        title: 'Spark Plugs — 2013–2016 Dodge Dart (2.0L: Mopar SP079888AB)',
+        oemBrand: 'Mopar', oemPart: 'SP079888AB (plug type REC10WMPB) — gap 0.043 in (1.10 mm)',
+        rows: [
+          { brand: 'Mopar', part: 'SP079888AB', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'SP079888AB', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2013 factory specification table, gaps confirmed in the 2013 manual: the 2.0L takes <b>Mopar SP079888AB</b> (plug type <b>REC10WMPB</b>), gapped <b>0.043 in (1.10 mm)</b>. <b>Trap:</b> the 2.4L\'s plug is the near-identically named REC10WMPB4 at a DIFFERENT gap (0.047 in) — the plug family name being almost the same is exactly why the boxed Mopar number and the gap both have to be checked, not just the type stamp. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Dodge', model: 'Dart', engine: '2.4L', y0: 2013, y1: 2016,
+        title: 'Spark Plugs — 2013–2016 Dodge Dart (2.4L: REC10WMPB4, Gap 0.047 in)',
+        oemBrand: 'Mopar', oemPart: 'REC10WMPB4 (type as printed in the factory spec table) — gap 0.047 in (1.20 mm)',
+        rows: [
+          { brand: 'Mopar', part: 'REC10WMPB4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'REC10WMPB4', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the 2013 factory specification table, gap confirmed in the 2013 manual: the 2.4L takes the plug the table prints as <b>REC10WMPB4</b>, gapped <b>0.047 in (1.20 mm)</b> — the widest gap in the Dart line. <b>Stated plainly:</b> unlike the 2.0L row beside it in the same table (which prints a boxed Mopar number, SP079888AB), the 2.4L row prints ONLY the plug type — so no boxed Mopar part number is claimed here, and any listing should be matched on the REC10WMPB4 type AND the 0.047 in gap. Do not assume the 2.0L\'s boxed number covers this engine. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Dodge', model: 'Dart', y0: 2013, y1: 2016,
+        title: 'Wheel Bolts — 2013–2016 Dodge Dart (Torque 100 lb-ft / 135 N·m, M12 x 1.25)',
+        oemBrand: 'FCA spec', oemPart: 'Lug bolt torque 100 lb-ft (135 N·m) — bolt M12 x 1.25, 19 mm socket',
+        rows: [
+          { brand: 'Mopar (OEM)', part: 'Wheel bolt (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar (OEM)', part: 'Wheel bolt (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the 2016 Dart manual\'s Wheel and Tire Torque Specifications (p.547): <b>lug bolt torque 100 lb-ft (135 N·m), bolt size M12 x 1.25, socket 19 mm</b>. <b>The Dart difference:</b> this car uses wheel BOLTS that thread into the hub, European-style — there are no studs and no lug nuts, whatever a generic listing calls them; a \'lug nut\' kit for a Dart is the wrong hardware. The manual\'s procedure: tighten in a star pattern until each bolt has been tightened twice, use only dealer-recommended bolts cleaned of dirt and oil, and <b>recheck the torque after 25 miles (40 km)</b>. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Dodge', model: 'Dart', y0: 2013, y1: 2016,
+        title: 'A/C Refrigerant — 2013–2016 Dodge Dart (R-134a, 1.25 lb — Label Governs)',
+        oemBrand: 'Mopar spec', oemPart: 'R-134a — 1.25 lb (0.567 kg) — Mopar refrigerant 82300101AB',
+        rows: [
+          { brand: 'Mopar', part: 'R-134a Refrigerant 82300101AB', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'R-134a Refrigerant 82300101AB', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry with its verification level stated: the 2013 factory specification table lists the Dart\'s A/C system as <b>R-134a, charge 1.25 lb (0.567 kg)</b>, Mopar refrigerant number <b>82300101AB</b>. A later-year Dart manual printing the refrigerant line was not retrieved this pass, so — because FCA was changing some models over to R-1234yf in these years — <b>read the underhood A/C label on YOUR car before any charge work</b>: if the label disagrees with this entry, the label governs, and mixing refrigerants or fittings is an expensive mistake. A/C charging is weighed, licensed work. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Dodge', model: 'Dart', y0: 2013, y1: 2016,
+        title: 'Key Fob (RKE Transmitter) Battery — 2013–2016 Dodge Dart (CR2032)',
+        oemBrand: 'FCA spec', oemPart: 'CR2032 (3V lithium coin) — one per transmitter',
+        rows: [
+          { brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Dart\'s own manuals at both ends of the run: the Transmitter Battery Replacement sections of the <b>2014 manual</b> and the <b>2016 manual</b> both state <b>\"The recommended replacement battery is CR2032\"</b> (2016: \'one CR2032 battery\'), fitted with the <b>+ sign matched to the + on the inside of the battery clip</b>. The manuals put expected battery life at a minimum of three years, and a swap does not unpair the transmitter. Skin oils shorten cell life — the books say to avoid touching the new battery, or clean it with rubbing alcohol if you do. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Dodge', model: 'Dart', y0: 2013, y1: 2016,
+        title: 'Engine Air Filter — 2013–2016 Dodge Dart (Mopar Number HELD, See Note)',
+        oemBrand: 'Mopar', oemPart: 'Mopar part number HELD — not printed in the manuals, see note',
+        rows: [
+          { brand: 'Mopar', part: 'Engine air filter (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'Engine air filter (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no Mopar part number is printed for the Dart\'s engine air filter here, on purpose:</b> the Dart manuals put \'replace the engine air cleaner filter\' on the maintenance schedule but never print an element number, and this pass found no factory catalog page for the Dart element to verify one from — the numbers attached to this filter in secondary sources were not primary-verified, so none is claimed. What the manuals DO settle: the filter exists on all three engines, lives in the sealed airbox, and is a scheduled replacement (sooner in dusty or off-road use). <b>Match the element by the old filter and the airbox before buying</b> — and if a listing cannot show you a Mopar number traceable to a factory catalog, treat it as unverified. Grey rows are placeholders only.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Dodge', model: 'Dart', y0: 2013, y1: 2016,
+        title: 'Cabin Air Filter — 2013–2016 Dodge Dart (Mopar Number HELD, See Note)',
+        oemBrand: 'Mopar', oemPart: 'Mopar part number HELD — conflicting secondary numbers, see note',
+        rows: [
+          { brand: 'Mopar', part: 'Cabin air filter (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'Cabin air filter (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no Mopar part number is printed for the Dart\'s cabin filter here, on purpose:</b> the manuals schedule the cabin/air-conditioning filter for replacement (it sits behind the glove box) but print no number for it, and the OE numbers circulating in secondary sources for this filter CONFLICT — two different Mopar numbers are claimed by different sellers and guides, and neither could be traced to a factory catalog page this pass. Printing one would be a coin flip dressed as a fact. <b>Match by the old element\'s dimensions and frame before buying</b>; a verified factory-catalog number will replace this held entry when one is sourced. Grey rows are placeholders only.'
+      },
+      // Batch 380: Hyundai Veloster depth — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Hyundai', model: 'Veloster', engine: '1.6L', y0: 2012, y1: 2012,
+        title: 'Engine Oil — 2012 Hyundai Veloster (1.6L GDI — 3.5 qt, SAE 5W-20)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE 5W-20, API SM / ILSAC GF-4 or above — 3.3 L (3.5 US qt) drain and refill',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Engine oil SAE 5W-20 (API SM / ILSAC GF-4+)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Engine oil SAE 5W-20 (API SM / ILSAC GF-4+)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the 2012 Veloster manual\'s Recommended Lubricants and Capacities table: <b>3.3 L (3.5 US qt) drain and refill</b> for the 1.6L GDI, oil of <b>API Service SM / ILSAC GF-4 or above</b>, with <b>SAE 5W-20</b> the recommended grade for fuel economy on the book\'s viscosity page. <b>Trap:</b> this 3.5 qt figure is the FIRST-year book only — the 2015 and 2016 manuals raise the same engine to 3.8 qt (see that entry), so do not pour a later chart\'s volume into a 2012 car on autopilot; fill, then check the dipstick. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Hyundai', model: 'Veloster', engine: '1.6L', y0: 2015, y1: 2017,
+        title: 'Engine Oil — 2015–2017 Hyundai Veloster (1.6L GDI — 3.8 qt, SAE 5W-20)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE 5W-20, API SM / ILSAC GF-4 or above — 3.6 L (3.8 US qt) drain and refill',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Engine oil SAE 5W-20 (API SM / ILSAC GF-4+)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Engine oil SAE 5W-20 (API SM / ILSAC GF-4+)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the capacity steps up in the later books: the <b>2015 US manual and the 2016 manual both print 3.6 L (3.8 US qt) drain and refill</b> for the 1.6L GDI, API Service SM / ILSAC GF-4 or above, <b>SAE 5W-20</b> recommended. <b>Traps:</b> the 2012 book prints 3.5 qt for this same engine (see the 2012 entry — the split is real in the books, not a typo to average out); the Turbo takes MORE oil and a different grade (4.8 qt of 5W-30, see its entry); and the 2013–2014 capacity is honestly held in its own entry because neither book figure could be tied to those years. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Hyundai', model: 'Veloster', y0: 2013, y1: 2014,
+        title: 'Engine Oil — 2013–2014 Hyundai Veloster (Grades Verified — Capacity HELD, See Note)',
+        oemBrand: 'Hyundai spec', oemPart: 'Grades verified (1.6L: SAE 5W-20 / Turbo: SAE 5W-30) — capacity HELD, see note',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Engine oil (grade by engine — capacity held, see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Engine oil (grade by engine — capacity held, see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Partial-held entry — what IS verified for these years comes from the 2014 US manual\'s viscosity page: the <b>1.6L GDI takes SAE 5W-20 (API SM / ILSAC GF-4)</b> and the <b>Turbo GDI takes 5W-30 (API SM / ILSAC GF-4 / ACEA A5 or above)</b>. What is HELD is the <b>drain-and-refill capacity</b>: the 2012 book prints 3.5 qt for the NA engine and the 2015 book prints 3.8 qt, and the year the figure changed was not verified this pass — the 2013/2014 books\' lubricants tables could not be retrieved. So no capacity is settled here: <b>fill in stages and finish on the dipstick</b> rather than pouring any chart volume blind. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-oil', make: 'Hyundai', model: 'Veloster', engine: '1.6L Turbo', y0: 2015, y1: 2017,
+        title: 'Engine Oil — 2015–2017 Hyundai Veloster Turbo (1.6L T-GDI — 4.8 qt, SAE 5W-30)',
+        oemBrand: 'Hyundai spec', oemPart: 'SAE 5W-30, API SM / ILSAC GF-4 / ACEA A5 or above — 4.5 L (4.8 US qt) drain and refill',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Engine oil SAE 5W-30 (ACEA A5 / ILSAC GF-4)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Engine oil SAE 5W-30 (ACEA A5 / ILSAC GF-4)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Turbo is its own oil story: <b>4.5 L (4.8 US qt) drain and refill of 5W-30</b> meeting <b>API SM, ILSAC GF-4, ACEA A5 or above</b>, printed identically in the 2015 US manual and the 2016 manual. <b>Traps:</b> that is a FULL QUART more than the NA car takes, in a heavier grade — a "Veloster takes 5W-20" chart underfills and under-grades the Turbo twice over; the Turbo also runs a shorter oil interval in the same books (first change at 3,000 miles, then every 5,000). Range note: the Turbo was sold from 2013, but its capacity is book-verified only for 2015–2017 — 2013–2014 sits in the held entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'Coolant / Antifreeze — 2012–2017 Hyundai Veloster (Ethylene Glycol, Aluminum-Radiator Type)',
+        oemBrand: 'Hyundai spec', oemPart: 'Ethylene glycol base coolant for aluminum radiator — MT/DCT 5.0 L (5.28 US qt) / AT 5.2 L (5.5 US qt)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Ethylene glycol coolant (aluminum radiator)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Ethylene glycol coolant (aluminum radiator)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the 2012 manual and again in the 2015 manual: the cooling system takes an <b>ethylene glycol base coolant for aluminum radiator</b> (mixed with water per the book\'s chart), at <b>5.0 L (5.28 US qt) for manual and DCT cars and 5.2 L (5.5 US qt) for the Turbo\'s automatic</b>. Capacities are system totals — a drain-and-refill takes less, so fill to the reservoir marks and recheck after a heat cycle rather than pouring the chart volume blind. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'Brake / Clutch Fluid — 2012–2017 Hyundai Veloster (DOT 3 or DOT 4)',
+        oemBrand: 'Hyundai spec', oemPart: 'FMVSS116 DOT-3 or DOT-4 — 0.7~0.8 L (0.7~0.8 US qt)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Brake fluid DOT 3 or DOT 4 (FMVSS116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Brake fluid DOT 3 or DOT 4 (FMVSS116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2012 and 2015 Veloster manuals both specify <b>FMVSS116 DOT-3 or DOT-4</b> brake/clutch fluid, system volume <b>0.7~0.8 L</b>; one reservoir feeds the brakes and (on manual cars) the clutch. Use only fresh fluid from a sealed container. Never substitute DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Veloster', engine: '1.6L Turbo', y0: 2013, y1: 2015,
+        title: 'Transmission Fluid — 2013–2015 Hyundai Veloster Turbo (6-Speed Automatic — ATF SP-IV)',
+        oemBrand: 'Hyundai spec', oemPart: 'Hyundai Genuine ATF SP-IV — 7.1 L (7.5 US qt)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'ATF SP-IV automatic transmission fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'ATF SP-IV automatic transmission fluid', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the early Turbo\'s conventional 6-speed automatic takes <b>Hyundai Genuine ATF SP-IV</b> (the books also name MICHANG, SK and NOCA ATF SP-IV), <b>7.1 L (7.5 US qt)</b> total capacity, per the 2015 US manual and confirmed in the 2016 manual. <b>Traps:</b> the NA Veloster never had this gearbox — it uses the EcoShift DCT with a gear-oil-type fluid (see the DCT entry), and pouring ATF into the DCT (or DCT fluid into this automatic) is the expensive mistake; from 2016 the Turbo switched to a 7-speed DCT, so this entry ends at 2015. No dipstick service presented as a routine top-up in these books — level service is a dealer procedure. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2015,
+        title: 'Transmission Fluid — 2012–2015 Hyundai Veloster (6-Speed Manual — API GL-4 SAE 75W-85)',
+        oemBrand: 'Hyundai spec', oemPart: 'API GL-4, SAE 75W-85 Hyundai genuine transaxle fluid — GDI 1.8~1.9 L / Turbo 1.9~2.0 L',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Manual transaxle fluid API GL-4 SAE 75W-85', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Manual transaxle fluid API GL-4 SAE 75W-85', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the 2012 through 2015 books agree: the 6-speed manual takes <b>API GL-4, SAE 75W-85</b> (Hyundai genuine transaxle fluid; the 2015 US book names HK MTF and HD MTF), at <b>1.8~1.9 L (1.90~2.01 US qt) for the GDI and 1.9~2.0 L (2.01~2.11 US qt) for the Turbo</b>. <b>Trap:</b> this spec ENDS at 2015 — the 2016 book switches the manual box to a straight SAE 70W fluid at smaller volumes (see that entry); do not carry 75W-85 forward by model name alone. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Veloster', y0: 2016, y1: 2016,
+        title: 'Transmission Fluid — 2016 Hyundai Veloster (6-Speed Manual — API GL-4 SAE 70W)',
+        oemBrand: 'Hyundai spec', oemPart: 'API GL-4, SAE 70W (HK MTF 70W / SPIRAX S6 GHME 70W / GS MTF HD 70W) — GDI 1.6~1.7 L / T-GDI 1.7~1.8 L',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Manual transaxle fluid API GL-4 SAE 70W', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Manual transaxle fluid API GL-4 SAE 70W', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — a genuine mid-run change, kept separate rather than flattened: the <b>2016 manual</b> replaces the earlier 75W-85 spec with <b>API GL-4, SAE 70W</b> manual-transaxle fluid (named products: <b>HK MTF 70W, SPIRAX S6 GHME 70W, GS MTF HD 70W</b>) and the volumes shrink with it — <b>GDI 1.6~1.7 L (1.7~1.8 US qt), T-GDI 1.7~1.8 L (1.8~1.9 US qt)</b>. Range is held to 2016, the year actually verified — the 2017 book was not read this pass, so no 2017 claim is made. Use the fluid approved by Hyundai for YOUR car\'s year; the two specs are not interchangeable by assumption. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Veloster', engine: '1.6L', y0: 2012, y1: 2017,
+        title: 'Transmission Fluid — 2012–2017 Hyundai Veloster (EcoShift DCT — API GL-4 SAE 75W-85)',
+        oemBrand: 'Hyundai spec', oemPart: 'API GL-4, SAE 75W-85 Hyundai genuine transaxle fluid — 1.9~2.0 L (2.01~2.11 US qt)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'DCT fluid API GL-4 SAE 75W-85', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'DCT fluid API GL-4 SAE 75W-85', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the NA car\'s EcoShift dual-clutch transmission is a manual gearbox at heart and takes gear oil, NOT ATF: <b>API GL-4, SAE 75W-85</b> Hyundai genuine transaxle fluid at <b>1.9~2.0 L (2.01~2.11 US qt)</b>, per the 2012 manual and the 2016 book (which also names the TGO-8 / MS517-14 spec and calls the fill for-life). <b>Traps:</b> ATF SP-IV belongs only to the early Turbo\'s conventional automatic (see that entry); and the Turbo\'s later 7-speed DCT is a different unit whose fluid was not separately verified this pass — it is not covered by this entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'power-steering-fluid', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'Power Steering Fluid — 2012–2017 Hyundai Veloster (NONE: Electric MDPS)',
+        oemBrand: 'Hyundai spec', oemPart: 'No power steering fluid — motor-driven power steering (MDPS)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'There is <b>no power steering fluid to buy or top up</b> on any FS Veloster: the manuals describe <b>MDPS — motor-driven power steering</b>, an electric motor that senses steering-wheel torque and vehicle speed to command assist. There is no steering reservoir or pump under the hood. Heavy or dead steering on this car is an electrical diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy.'
+      },
+      {
+        partId: 'washer-fluid', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'Windshield Washer Fluid — 2012–2017 Hyundai Veloster (Fill As Required)',
+        oemBrand: 'Hyundai spec', oemPart: 'Automotive windshield washer fluid meeting regional freeze protection requirements',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Washer fluid (fill as required)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Washer fluid (fill as required)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Veloster manuals direct owners to fill the reservoir with <b>automotive windshield washer fluid meeting regional freeze protection requirements</b>. <b>No reservoir capacity is printed in the books checked, so none is claimed.</b> Never put engine coolant in the washer reservoir. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'Key Fob / Smart Key Battery — 2012–2017 Hyundai Veloster (CR2032)',
+        oemBrand: 'Hyundai spec', oemPart: 'CR2032 (3V lithium coin) — transmitter and smart key',
+        rows: [
+          { brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the car\'s own books at both ends of the run: the 2012 manual and the 2014 US manual both specify a <b>CR2032</b> for the remote transmitter AND for the smart key — the 2014 book\'s procedure reads <b>"Replace the battery with a new battery (CR2032)"</b> with the positive side facing up. One cell type covers every Veloster key in this range. A swap does not unpair the key. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'Wheel Nuts — 2012–2017 Hyundai Veloster (Torque 65–79 lb-ft / 88–107 N·m)',
+        oemBrand: 'Hyundai spec', oemPart: 'Wheel nut tightening torque 65~79 lb-ft (9~11 kgf·m, 88~107 N·m) — steel and aluminum wheels',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, cross-checked across the run — the wheel nut tightening torque is printed identically in the <b>2012, 2014 and 2016 Veloster manuals: 65~79 lb-ft (9~11 kgf·m, 88~107 N·m)</b> for steel and aluminum wheels alike, in both the flat-tire section and the Tires and Wheels table. <b>Trap:</b> the second-generation (2019+) Veloster raised the spec to 79~94 lb-ft — same nameplate, different torque; do not carry either figure across the generation break. The nut\'s thread size and hex are NOT printed in these manuals, so they are not claimed here — match the nuts on the car before ordering replacements. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'Tires — 2012–2017 Hyundai Veloster (P215/45R17 / 215/40R18; Pressures by Book Year)',
+        oemBrand: 'Hyundai spec', oemPart: 'P215/45R17 on 7.0J×17 / 215/40R18 on 7.5J×18 — cold pressure 32 psi (2012 book) / 33 psi (2014 + 2016 books); spare T125/80D15 or D16 at 60 psi',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Tire (size + pressure — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Tire (size + pressure — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the Tires and Wheels tables print two factory fitments: <b>P215/45R17 on a 7.0J×17 wheel</b> and <b>215/40R18 on a 7.5J×18</b>, plus a <b>T125/80D15 or T125/80D16 compact spare at 60 psi (420 kPa)</b> where equipped (some cars carry a Tire Mobility Kit instead). The cold inflation pressure DRIFTS by book year and both figures are shown rather than flattened: <b>32 psi (220 kPa) front and rear in the 2012 book; 33 psi (230 kPa) in the 2014 and 2016 books</b>. Your car\'s door-jamb tire label governs — read it before setting pressures. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'exterior-light-bulbs', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'Exterior Light Bulbs — 2012–2017 Hyundai Veloster (Book Wattage Table; US Fitment Conflict in Note)',
+        oemBrand: 'Hyundai spec', oemPart: 'Low/High H7 55W per book table — full table + US-guide conflict in note',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Bulb Wattage table of the Veloster manual (2015 book, p.8-2): <b>High beam H7 55W; Low beam H7 (or LED) 55W; Front turn PY21W 21W; Side repeater W5W 5W; Front fog H27W 27W; Stop/tail P21/5W 21/5W; Rear turn PY21W 21W; Back-up W16W 16W; Rear fog P21W 21W; License plate W5W 5W</b> (interior: map/room FASTON 8W, luggage FASTON 5W). <b>Conflict disclosed, not hidden:</b> US-market bulb guides list DIFFERENT fitments for US cars — low beam H11B, front/rear turn 1156NA, stop/tail 2357, fog 881 — because US lamps use different sockets than the book\'s table assumes. <b>Match the bulb that comes out of YOUR car before ordering</b>; where the two disagree, the bulb in your hand wins. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'A/C Refrigerant — 2012–2017 Hyundai Veloster (Type + Charge HELD, Label Governs)',
+        oemBrand: 'Hyundai spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+        rows: [
+          { brand: 'Hyundai spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for the Veloster here, on purpose:</b> none of the manuals checked this pass (2012, 2014, 2015, 2016) states the refrigerant type or charge amount in its specification tables — the books send A/C service to the vehicle\'s refrigerant label and the dealer. This run of cars sits in the industry\'s R134a era, but "era-typical" is not verification, and a wrong-refrigerant charge is an expensive mistake. <b>Read the label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'Spark Plugs — 2012–2017 Hyundai Veloster (Plug Type HELD, See Note)',
+        oemBrand: 'Hyundai spec', oemPart: 'Spark plug type HELD — no verified number printed, see note',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'Spark plug (type held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'Spark plug (type held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no plug number is printed as verified for the Veloster here:</b> Hyundai\'s owner\'s manuals do not print a spark plug part number, and no NGK catalog page naming the Veloster was retrieved this pass. Retailer data points at candidates — <b>NGK SILZKR6B10E (Hyundai 18846-11070)</b> for the NA 1.6L, with <b>SILZKR7B11</b> crossing in retailer data for hotter Hyundai/Kia applications — but retailer crosses conflict often enough on this engine family (NGK 9723 is cross-listed against BOTH numbers) that neither is settled here. <b>Match the plug that comes out of YOUR engine, or confirm by VIN at a Hyundai dealer, before ordering.</b> Grey rows are placeholders only.'
+      },
+      {
+        partId: 'oil-filter', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+        title: 'Oil Filter — 2012–2017 Hyundai Veloster (OEM Number HELD — Retailer Crosses Conflict)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'OEM filter number HELD — see note (spin-on type)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'Oil filter (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'Oil filter (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — the Veloster takes a common Hyundai <b>spin-on</b> oil filter, but the OEM number is <b>not printed as verified</b>: retailer catalogs conflict — Baldwin (via PartsGeek) crosses the 2013 Veloster 1.6L to OE <b>26300-35503</b>, while WIX (via the same PartsGeek page) prints OE <b>26300-11100</b> — and no Hyundai OEM catalog page naming the Veloster was retrieved this pass to settle it. The 26300-3550x family is Hyundai\'s standard spin-on line (current number 26300-35505 elsewhere in this catalog), so a dealer VIN lookup will land in that family — but <b>confirm the exact number by VIN before ordering</b> rather than trusting either retailer cross. Grey rows are placeholders only.'
+      },
+      // Batch 381: Toyota Yaris depth — built 2026-12-08.
+{
+        partId: 'engine-oil', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Engine Oil — 2012–2019 Toyota Yaris Liftback (1.5L 1NZ-FE — SAE 5W-30, 3.9 qt)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 5W-30, ILSAC GF-5 multigrade — 3.9 qt (3.7 L) with filter / 3.6 qt (3.4 L) without',
+        rows: [
+          { brand: 'Toyota spec', part: 'Engine oil SAE 5W-30 (ILSAC GF-5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Engine oil SAE 5W-30 (ILSAC GF-5)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — verified in the US Yaris manual (2015 book, §8-1): <b>SAE 5W-30 ILSAC GF-5 multigrade, 3.9 qt (3.7 L) with filter</b> for the 1.5L 1NZ-FE; the book calls 5W-30 "the best choice for good fuel economy and good starting in cold weather" (10W-30 may substitute once, then back to 5W-30). <b>Correction worth knowing:</b> dealer and blog pages widely claim this car takes 0W-20 — the US owner\'s manual says 5W-30, and the manual governs. The prior US book (2011) prints the same 5W-30 grade and 3.9 qt capacity. <b>Trap:</b> the Yaris SEDAN of 2017–2019 is a Mazda-built car with a different engine and a 0W-20 spec — see its own entry; never swap figures between the two cars. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'oil-filter', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Oil Filter — 2012–2019 Toyota Yaris Liftback (Toyota 90915-YZZF2 → 90915-YZZN1)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZF2 (current number 90915-YZZN1) — spin-on',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZF2 / 90915-YZZN1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90915-YZZF2 / 90915-YZZN1', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The liftback\'s 1NZ-FE takes Toyota\'s small spin-on filter, <b>90915-YZZF2</b> — and Toyota\'s own parts catalog (autoparts.toyota.com) lists that number among the previous versions of the current filter, <b>90915-YZZN1</b>, so either number on a genuine Toyota box is the right filter. It is a spin-on canister, not a cartridge — if a listing shows a paper cartridge element for this car, it is the wrong part. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Engine Air Filter — 2012–2019 Toyota Yaris Liftback (Toyota 17801-21050)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-21050',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-21050', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-21050', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The liftback\'s engine air filter is Toyota <b>17801-21050</b> — the number the filter manufacturers\' own catalogs (FRAM CA10190, WIX WA9627) cross to for the Yaris/Vitz application; Toyota\'s owner\'s manual prints no filter number, so the maker-catalog cross is the sourcing here, stated plainly. <b>Trap:</b> the Mazda-built Yaris sedan (2017–2019) uses a Mazda filter, not this one — the two cars share a badge and nothing under the hood. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Cabin Air Filter — 2012–2019 Toyota Yaris Liftback (Toyota 87139-52040)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-52040',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-52040', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-52040', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'The liftback\'s cabin filter is Toyota <b>87139-52040</b> — the Yaris-series number in the filter makers\' application data (FRAM CF10285 names the Yaris 2007–2018 and crosses this number); the owner\'s manual prints no cabin-filter number, so the maker-catalog application data is the sourcing, stated plainly. The filter sits behind the glove box. Mind the airflow arrow on the frame when fitting the new one. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'spark-plugs', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Spark Plugs — 2012–2019 Toyota Yaris Liftback (DENSO SK16R11 / NGK IFR5A11, Iridium)',
+        oemBrand: 'Toyota spec', oemPart: 'DENSO SK16R11 / NGK IFR5A11 — iridium, gap 0.043 in (1.1 mm)',
+        rows: [
+          { brand: 'DENSO', part: 'SK16R11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'SK16R11', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, cross-checked in three US books (2009, 2011 and 2015): the 1NZ-FE takes <b>DENSO SK16R11 or NGK IFR5A11</b>, gap <b>0.043 in (1.1 mm)</b>. The books\' notice is explicit: <b>use only iridium-tipped spark plugs, and do not adjust the plug gap</b> — the gap is set at the factory and bending the ground strap on an iridium plug damages it. Copper or plain platinum plugs sold "for Yaris" are a downgrade the manual rules out. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Coolant / Antifreeze — 2012–2019 Toyota Yaris Liftback (Toyota Super Long Life Coolant)',
+        oemBrand: 'Toyota spec', oemPart: 'Toyota Super Long Life Coolant — system: AT 4.9 qt (4.6 L) / MT 5.0 qt (4.7 L)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Super Long Life Coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Super Long Life Coolant', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the US manual (2015 book, §8-1) specifies <b>Toyota Super Long Life Coolant</b> (the pink premix) or a similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology — <b>never plain water alone</b>. System capacity: <b>4.9 qt (4.6 L) with the automatic, 5.0 qt (4.7 L) with the manual</b>. (The prior body\'s book printed 5.0/5.1 qt — the newer book governs for this car.) Capacities are system totals; fill to the reservoir marks and recheck. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Brake Fluid — 2012–2019 Toyota Yaris Liftback (DOT 3)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE J1703 or FMVSS No.116 DOT 3',
+        rows: [
+          { brand: 'Toyota spec', part: 'Brake fluid DOT 3 (SAE J1703 / FMVSS116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Brake fluid DOT 3 (SAE J1703 / FMVSS116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the US manual\'s Brakes specification reads <b>fluid type SAE J1703 or FMVSS No.116 DOT 3</b> (the clutch section allows the same DOT 3, or J1704/DOT 4 for the clutch circuit). Any fresh DOT 3 meeting the spec serves; use only new fluid from a sealed container. Never substitute DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Transmission Fluid — 2012–2019 Toyota Yaris Liftback (4-Speed Automatic — ATF WS)',
+        oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine ATF WS — fluid capacity 6.8 qt (6.4 L)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the liftback\'s 4-speed automatic takes <b>Toyota Genuine ATF WS</b> only; the manual\'s notice warns that fluid other than ATF WS "may cause deterioration in shift quality, locking up of the transmission accompanied by vibration and, ultimately, damage." The book\'s <b>6.8 qt (6.4 L)</b> is the unit\'s total fluid capacity (a drain-and-refill takes less) and is flagged in the book as a reference quantity — dealer service if replacement is needed. <b>Trap:</b> the Mazda-built Yaris sedan\'s 6-speed automatic is a different unit with a different fluid story — see its entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Transmission Fluid — 2012–2019 Toyota Yaris Liftback (5-Speed Manual — Gear Oil LV / GL-4 75W)',
+        oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine Manual Transmission Gear Oil LV (or API GL-4 SAE 75W) — 2.0 qt (1.9 L)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Manual Transmission Gear Oil LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Manual Transmission Gear Oil LV', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry with a disclosed change — the XP130 manual (2015 book) specifies <b>Toyota Genuine Manual Transmission Gear Oil LV, or other gear oil meeting API GL-4 and SAE 75W</b>, at <b>2.0 qt (1.9 L)</b>, and recommends the genuine LV oil for optimal shift feel. <b>Split disclosed:</b> the PRIOR US Yaris book (2011) printed API GL-4 or GL-5 SAE <b>75W-90</b> for its manual box — Toyota changed the spec with this body, so do not carry the older 75W-90 forward into a 2012+ car (or the LV spec backward) on the strength of the badge. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'lug-nuts', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Wheel Nuts — 2012–2019 Toyota Yaris Liftback (Torque 76 ft·lbf / 103 N·m)',
+        oemBrand: 'Toyota spec', oemPart: 'Wheel nut torque 76 ft·lbf (103 N·m, 10.5 kgf·m)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, cross-checked in three US books — the 2015 manual prints <b>wheel nut torque 76 ft·lbf (103 N·m, 10.5 kgf·m)</b> against every tire row (15-inch, 16-inch and the compact spare alike), and the 2011 and 2009 US books print the identical figure. The nut\'s thread size and hex are NOT printed in these manuals, so they are not claimed here — match the nuts on the car before ordering replacements. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Tires — 2012–2019 Toyota Yaris Liftback (P175/65R15 / P195/50R16)',
+        oemBrand: 'Toyota spec', oemPart: 'P175/65R15 on 15×5.5J at 33/33 psi — P195/50R16 on 16×6J at 32 front / 29 rear psi — spare T125/70D16 at 60 psi',
+        rows: [
+          { brand: 'Toyota spec', part: 'Tire (size + pressure — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Tire (size + pressure — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the manual\'s Tires and Wheels table (2015 book): <b>P175/65R15 84H on a 15×5.5J wheel, 33 psi (230 kPa) front and rear</b>; <b>P195/50R16 83V on a 16×6J, 32 psi (220 kPa) front and 29 psi (200 kPa) rear</b> — note the 16-inch fitment runs LESS pressure at the rear, not more; compact spare <b>T125/70D16 at 60 psi (420 kPa)</b>. Your car\'s door-jamb label governs if it differs. Wheel nut torque for all three fitments is 76 ft·lbf — see the wheel-nut entry. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Exterior Light Bulbs — 2012–2019 Toyota Yaris Liftback (Headlight 9003 or HIR2; Table in Note)',
+        oemBrand: 'Toyota spec', oemPart: 'Headlight Type A 9003 (60/55W) / Type B HIR2 (55W) — full bulb table in note',
+        rows: [
+          { brand: 'Toyota spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Light Bulbs table of the US manual (2015 book, §8-1): <b>Headlights — Type A: 9003, 60/55W (HB2 halogen); Type B: HIR2, 55W; Front fog (if equipped) H16-type, 19W; Front side marker 5W wedge; Front turn/parking 7444NA 28/8W; Rear turn 21W; Stop/tail and rear side marker 7443 21/5W; Back-up 921 16W; License plate 5W wedge</b> (interior: personal/interior 5W, luggage 5W). <b>Trap:</b> the headlight splits by lamp type — check whether your car has the Type A (9003) or Type B (HIR2) assembly before ordering. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Key Fob (Wireless Remote) Battery — 2012–2019 Toyota Yaris Liftback (CR2016)',
+        oemBrand: 'Toyota spec', oemPart: 'CR2016 (lithium coin) — wireless remote control key',
+        rows: [
+          { brand: 'CR2016', part: 'CR2016 coin cell', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'CR2016', part: 'CR2016 coin cell', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the car\'s own book: the US manual\'s Wireless Remote Control Battery section (§6-3) lists the items needed as a flathead screwdriver and a <b>lithium battery CR2016</b>, fitted with the <b>"+" terminal facing up</b>. <b>Note:</b> Toyota\'s other-market books for this platform split the cell by key type (CR2032 for smart-entry keys) — the US liftback range was sold with the plain remote key, and its US book specifies CR2016; if your key is not the standard US remote, match the cell that comes out of it. A swap does not unpair the remote. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'washer-fluid', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'Windshield Washer Fluid — 2012–2019 Toyota Yaris Liftback (Fill As Required)',
+        oemBrand: 'Toyota spec', oemPart: 'Automotive windshield washer fluid meeting regional freeze protection requirements',
+        rows: [
+          { brand: 'Toyota spec', part: 'Washer fluid (fill as required)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Washer fluid (fill as required)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — fill the reservoir with <b>automotive windshield washer fluid meeting regional freeze protection requirements</b>. <b>No reservoir capacity is printed in the US book, so none is claimed.</b> Never put engine coolant in the washer reservoir. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+        title: 'A/C Refrigerant — 2012–2019 Toyota Yaris Liftback (Type + Charge HELD, Label Governs)',
+        oemBrand: 'Toyota spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+        rows: [
+          { brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for the liftback here, on purpose:</b> the US manual\'s specification section states neither for this car, and no other primary page naming both was retrieved this pass. Cars of this era usually carry R134a, but "usual" is not verification — and the Mazda-built Yaris sedan\'s book DOES name its refrigerant (see that entry), which is exactly why the two cars are never merged here. <b>Read the label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+      },
+      {
+        partId: 'engine-oil', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
+        title: 'Engine Oil — 2017–2019 Toyota Yaris Sedan (Mazda-Built 1.5L — SAE 0W-20, 4.4 qt)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 0W-20 — 4.4 qt (4.2 L) with filter / 4.1 qt (3.9 L) without',
+        rows: [
+          { brand: 'Toyota spec', part: 'Engine oil SAE 0W-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Engine oil SAE 0W-20', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry for a different car wearing the same badge: the 2017–2019 Yaris SEDAN is a Mazda2 built by Mazda (sold first as the 2016 Scion iA), and its Toyota-published book (Scion iA manual, iA_OM_OM99M17z) specifies <b>SAE 0W-20 — "Toyota Genuine Motor Oil 0W-20 is required to achieve optimum fuel economy" — at 4.4 qt (4.2 L) with filter</b> for its SkyActiv 1.5L. <b>Traps:</b> everything differs from the liftback (which takes 5W-30 at 3.9 qt) — grade, capacity and engine; and this sedan\'s oil filter and plugs are Mazda parts, not the liftback\'s Toyota numbers. Years shown are the Toyota-badged years; the identical 2016 Scion iA follows the same book. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
+        title: 'Coolant / Antifreeze — 2017–2019 Toyota Yaris Sedan (Mazda-Built — iA-Specified Coolant)',
+        oemBrand: 'Toyota spec', oemPart: 'Ethylene glycol coolant specified for this car (see note) — system: MT 5.7 qt (5.4 L) / AT 5.9 qt (5.6 L)',
+        rows: [
+          { brand: 'Toyota spec', part: 'Engine coolant (type — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Engine coolant (type — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the sedan\'s book (2016 Scion iA manual, the Toyota-published book for this Mazda-built car) requires <b>"engine coolant specifically designed for the Scion iA"</b>: an <b>ethylene-glycol-based</b> coolant for the aluminum engine, with <b>NO alcohol, methanol, borate or silicate</b>, mixed at no more than 60% antifreeze. (On the Mazda side of the parts counter this coolant family is sold as FL22 — that name does NOT appear in the Toyota-published book, so it is flagged here as the Mazda-side name, not a book quote.) System capacity: <b>5.7 qt (5.4 L) manual, 5.9 qt (5.6 L) automatic</b>. <b>Trap:</b> do NOT pour the liftback\'s Toyota Super Long Life Coolant spec into this car by badge — different car, different book. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'brake-fluid', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
+        title: 'Brake / Clutch Fluid — 2017–2019 Toyota Yaris Sedan (Mazda-Built — DOT 3)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE J1703 or FMVSS116 DOT-3',
+        rows: [
+          { brand: 'Toyota spec', part: 'Brake fluid DOT 3 (SAE J1703 / FMVSS116)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Brake fluid DOT 3 (SAE J1703 / FMVSS116)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the sedan\'s book (2016 Scion iA manual, §8-2) lists brake/clutch fluid as <b>SAE J1703 or FMVSS116 DOT-3</b>; one reservoir system serves brakes and (on manual cars) clutch. Use only fresh fluid from a sealed container. Never substitute DOT 5 (silicone). No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
+        title: 'Transmission Fluid — 2017–2019 Toyota Yaris Sedan (Mazda-Built — MT Verified; AT Type Partially Held)',
+        oemBrand: 'Toyota spec', oemPart: 'MT: API GL-4 SAE 75W-80, 1.68 qt (1.59 L) — AT: 7.6 qt (7.2 L), type name held, see note',
+        rows: [
+          { brand: 'Toyota spec', part: 'Transmission fluid (type by gearbox — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Transmission fluid (type by gearbox — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry, half verified and half honestly held — from the sedan\'s book (2016 Scion iA manual, §8-2). <b>Manual (verified): API Service GL-4, SAE 75W-80, 1.68 qt (1.59 L).</b> <b>Automatic (capacity verified, type held):</b> the book\'s table gives the 6-speed automatic\'s fluid capacity as <b>7.6 qt (7.2 L)</b> but names the fluid only as <b>"ATF required"</b> — it never prints a fluid specification in the pages read. Mazda\'s own book for this same SkyActiv-Drive unit specifies <b>ATF FZ</b>, and FZ is the fluid this gearbox is serviced with — but that name is flagged here as Mazda-side, NOT verified from the Toyota-published book, so confirm before buying. <b>Trap:</b> the liftback\'s ATF WS does NOT belong in this Mazda automatic. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'tire', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
+        title: 'Tires — 2017–2019 Toyota Yaris Sedan (Mazda-Built — P185/65R15 / P185/60R16)',
+        oemBrand: 'Toyota spec', oemPart: 'P185/65R15 86H at 37 front / 33 rear psi — P185/60R16 86H at 36 front / 33 rear psi — spare T125/70D15 at 60 psi',
+        rows: [
+          { brand: 'Toyota spec', part: 'Tire (size + pressure — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Tire (size + pressure — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Spec entry — the sedan\'s book (2016 Scion iA manual, §8-2) prints <b>P185/65R15 86H at 255 kPa (37 psi) front / 230 kPa (33 psi) rear</b> and <b>P185/60R16 86H at 250 kPa (36 psi) front / 230 kPa (33 psi) rear</b>, with a <b>T125/70D15 temporary spare at 420 kPa (60 psi)</b>. Note the front-heavy pressure split — the reverse habit from the liftback\'s table. The book sends you to the car\'s tire pressure label for the final word; the sedan\'s wheel-nut torque was not located in the book pages read, so it is not printed here (see the research file) — do not borrow the liftback\'s 76 ft·lbf by badge. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
+        title: 'Exterior Light Bulbs — 2017–2019 Toyota Yaris Sedan (Mazda-Built — Headlight H4; Table in Note)',
+        oemBrand: 'Toyota spec', oemPart: 'Headlight H4 60/55W — full bulb table in note',
+        rows: [
+          { brand: 'Toyota spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Verified from the Light Bulbs table of the sedan\'s book (2016 Scion iA manual, §8-2; SAE numbers in parentheses): <b>Headlights H4 60/55W (the 60W filament doubles as the DRL); Front side-marker WY5W 5W; Parking WY21W (7443NA) 21W; Front turn 7444NA 28/8W; Fog (if equipped) H11 55W; Side turn and high-mount brake LED; Rear turn WY21W (7443NA) 21W; Brake/tail W21/5W (7443) 21/5W; Rear side-marker W5W 5W; Reverse W16W (921) 18W; License W5W 5W</b> (interior: trunk 3W, overhead 8W). Nothing here matches the liftback\'s bulb table — different car, different lamps. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'ac-refrigerant', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
+        title: 'A/C Refrigerant — 2017–2019 Toyota Yaris Sedan (Mazda-Built — HFC134a Verified; Charge HELD)',
+        oemBrand: 'Toyota spec', oemPart: 'HFC134a (R-134a) — charge amount HELD, see the refrigerant label under the hood',
+        rows: [
+          { brand: 'Toyota spec', part: 'A/C refrigerant R-134a (charge held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'A/C refrigerant R-134a (charge held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Partial-held entry — the TYPE is verified from the sedan\'s own book: the 2016 Scion iA manual\'s specification table (§8-2) lists <b>Air Conditioner — Refrigerant Type HFC134a (R-134a)</b>. The CHARGE amount is held: the same book says the refrigerant information is on <b>the label inside the engine compartment — check it before recharging</b> — and no charge weight is printed here. <b>Contrast kept deliberate:</b> the liftback\'s book names no refrigerant at all, so its entry is fully held; never merge the two cars\' A/C specs by badge. A/C charging is weighed, licensed work. No verified specific listing yet — grey rows.'
+      },
+      {
+        partId: 'key-fob-battery', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
+        title: 'Smart Key Battery — 2017–2019 Toyota Yaris Sedan (Mazda-Built — Cell Type HELD, See Note)',
+        oemBrand: 'Toyota spec', oemPart: 'Smart key coin cell — type HELD, see note',
+        rows: [
+          { brand: 'Toyota spec', part: 'Smart key battery (type held — see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Smart key battery (type held — see note)', price: '—', where: 'eBay', nolisting: true }
+        ],
+        companion: 'Held-spec entry — the sedan\'s book (2016 Scion iA manual, §5-3) HAS a Key Battery Replacement procedure — pull the auxiliary key out, twist a tape-wrapped screwdriver to open the cover — and the low-battery signs it lists are a flashing green KEY light after shutdown, dead buttons and shrinking range. But the <b>cell type itself sits on the following page, which was not retrieved this pass, so no cell is named as verified</b>. Mazda keys of this era commonly take a CR2025 — treat that as a lead only: <b>match the cell that comes out of YOUR key</b> (all three 20 mm cells — CR2016, CR2025, CR2032 — differ only in thickness, and the wrong one fits badly). Grey rows are placeholders only.'
       },
 
     ];
