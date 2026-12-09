@@ -455,10 +455,10 @@
     var CATEGORIES = [
       { name: 'Engine', parts: [
         { id: 'timing-belt-kit', name: 'Timing Belt Kit' }, { id: 'timing-chain', name: 'Timing Chain' }, { id: 'timing-chain-kit', name: 'Timing Chain Kit' }, { id: 'timing-chain-tensioner', name: 'Timing Chain Tensioner' },
-        { id: 'engine-mount', name: 'Engine Mount' }, { id: 'valve-cover-gasket', name: 'Valve Cover Gasket' }, { id: 'timing-cover-gasket', name: 'Timing Cover Gasket' },
+        { id: 'engine-mount', name: 'Engine Mount' }, { id: 'valve-cover-gasket', name: 'Valve Cover Gasket' }, { id: 'engine-valve-springs', name: 'Engine Valve Springs' }, { id: 'camshaft-position-sensor', name: 'Camshaft Position Sensor' }, { id: 'crankshaft-position-sensor', name: 'Crankshaft Position Sensor' }, { id: 'mass-air-flow-sensor', name: 'Mass Air Flow Sensor' }, { id: 'timing-cover-gasket', name: 'Timing Cover Gasket' },
         { id: 'oil-pan-gasket', name: 'Oil Pan Gasket' }, { id: 'head-gasket-set', name: 'Head Gasket Set' },
         { id: 'intake-manifold-gasket', name: 'Intake Manifold Gasket' }, { id: 'turbocharger', name: 'Turbocharger' }, { id: 'diverter-valve', name: 'Diverter Valve (Turbo Bypass)' },
-        { id: 'pcv-valve', name: 'PCV Valve' }, { id: 'pcv-hose', name: 'PCV Hose' }, { id: 'crank-position-sensor', name: 'Crankshaft Position Sensor' },
+        { id: 'pcv-valve', name: 'PCV Valve' }, { id: 'purge-control-valve', name: 'Purge Control Valve' }, { id: 'evap-canister', name: 'EVAP Canister' }, { id: 'canister-close-valve', name: 'Canister Close Valve' }, { id: 'pcv-hose', name: 'PCV Hose' }, { id: 'crank-position-sensor', name: 'Crankshaft Position Sensor' },
         { id: 'cam-position-sensor', name: 'Camshaft Position Sensor' },
         { id: 'throttle-body-gasket', name: 'Throttle Body Gasket' }, { id: 'oil-filter-housing-gasket', name: 'Oil Filter Bracket Gasket' },
         { id: 'oil-cooler-gasket', name: 'Oil Cooler Gasket' }, { id: 'crankshaft-seal', name: 'Crankshaft Front Seal' },
@@ -470,8 +470,8 @@
         { id: 'turbo-outlet-o-ring', name: 'Turbo Outlet Pipe O-Ring' }, { id: 'breather-flange-gasket', name: 'Breather Tube Flange Gasket' } ] },
       { name: 'Cooling', parts: [
         { id: 'radiator', name: 'Radiator' }, { id: 'inverter-radiator', name: 'Hybrid Inverter Radiator' },
-        { id: 'water-pump', name: 'Water Pump' }, { id: 'auxiliary-water-pump', name: 'Auxiliary Water Pump' }, { id: 'inverter-water-pump', name: 'Inverter Water Pump' }, { id: 'thermostat', name: 'Thermostat' },
-        { id: 'upper-radiator-hose', name: 'Upper Radiator Hose' },
+        { id: 'water-pump', name: 'Water Pump' }, { id: 'auxiliary-water-pump', name: 'Auxiliary Water Pump' }, { id: 'intercooler-water-pump', name: 'Intercooler Water Pump' }, { id: 'intercooler-coolant', name: 'Intercooler Coolant' }, { id: 'inverter-water-pump', name: 'Inverter Water Pump' }, { id: 'thermostat', name: 'Thermostat' },
+        { id: 'upper-radiator-hose', name: 'Upper Radiator Hose' }, { id: 'radiator-hoses', name: 'Radiator Hoses' },
         { id: 'lower-radiator-hose', name: 'Lower Radiator Hose' }, { id: 'cooling-fan', name: 'Cooling Fan' },
         { id: 'inverter-coolant-hoses', name: 'Inverter Coolant Hoses' }, { id: 'radiator-core-support', name: 'Radiator Core Support' },
         { id: 'radiator-cap', name: 'Radiator Cap' }, { id: 'coolant-reservoir', name: 'Coolant Reservoir' },
@@ -489,8 +489,8 @@
       { name: 'Suspension & Steering', parts: [
         { id: 'shock-absorber', name: 'Shock Absorber' }, { id: 'strut-assembly', name: 'Strut Assembly' },
         { id: 'control-arm', name: 'Control Arm' }, { id: 'ball-joint', name: 'Ball Joint' },
-        { id: 'tie-rod-end', name: 'Tie Rod End' }, { id: 'sway-bar-link', name: 'Sway Bar Link' },
-        { id: 'wheel-hub-assembly', name: 'Wheel Bearing & Hub Assembly' }, { id: 'strut-mount', name: 'Strut / Shock Mount' }, { id: 'front-control-arm', name: 'Front Control Arm' }, { id: 'front-suspension-strut', name: 'Front Suspension Strut' }, { id: 'rear-shock-absorber', name: 'Rear Shock Absorber' }, { id: 'power-steering-pump', name: 'Power Steering Pump' },
+        { id: 'tie-rod-end', name: 'Tie Rod End' }, { id: 'tie-rod-inner', name: 'Inner Tie Rod' }, { id: 'sway-bar-link', name: 'Sway Bar Link' }, { id: 'sway-bar-bushing', name: 'Sway Bar Bushing' },
+        { id: 'wheel-hub-assembly', name: 'Wheel Bearing & Hub Assembly' }, { id: 'strut-mount', name: 'Strut / Shock Mount' }, { id: 'front-control-arm', name: 'Front Control Arm' }, { id: 'front-suspension-strut', name: 'Front Suspension Strut' }, { id: 'rear-shock-absorber', name: 'Rear Shock Absorber' }, { id: 'rear-shock-mount', name: 'Rear Shock Mount' }, { id: 'power-steering-pump', name: 'Power Steering Pump' },
         { id: 'steering-rack', name: 'Rack & Pinion Steering Gear' } ] },
       { name: 'Electrical & Starting/Charging', parts: [
         { id: 'alternator', name: 'Alternator' }, { id: 'starter', name: 'Starter Motor' },
@@ -526,9 +526,9 @@
         { id: 'oil-filter', name: 'Oil Filter' }, { id: 'oil-drain-plug-gasket', name: 'Oil Drain Plug Gasket' }, { id: 'engine-air-filter', name: 'Engine Air Filter' },
         { id: 'cabin-air-filter', name: 'Cabin Air Filter' }, { id: 'rear-cabin-air-filter', name: 'Rear Cabin Air Filter' }, { id: 'engine-oil', name: 'Engine Oil' }, { id: 'engine-specs', name: 'Engine Specifications' },
         { id: 'coolant-antifreeze', name: 'Coolant / Antifreeze' }, { id: 'ev-system-coolant', name: 'EV System Coolant' }, { id: 'transmission-fluid', name: 'Transmission Fluid' }, { id: 'transmission-fluid-manual', name: 'Manual Transmission Fluid' }, { id: 'reduction-gear-fluid', name: 'Reduction Gear Fluid' }, { id: 'brake-fluid', name: 'Brake Fluid' }, { id: 'clutch-fluid', name: 'Clutch Fluid' }, { id: 'chassis-lubrication', name: 'Chassis Lubrication (Spec)' },
-        { id: 'power-steering-fluid', name: 'Power Steering Fluid' }, { id: 'washer-fluid', name: 'Windshield Washer Fluid' } ] },
+        { id: 'power-steering-fluid', name: 'Power Steering Fluid' }, { id: 'washer-fluid', name: 'Windshield Washer Fluid' }, { id: 'washer-reservoir', name: 'Washer Reservoir' }, { id: 'fuel-filler-cap', name: 'Fuel Filler Cap' }, { id: 'liftgate-support-strut', name: 'Liftgate Support Strut' } ] },
       { name: 'Belts & Hoses', parts: [
-        { id: 'serpentine-belt', name: 'Serpentine Belt' }, { id: 'drive-belt', name: 'Drive Belt' }, { id: 'water-pump-drive-belt', name: 'Water Pump Drive Belt' }, { id: 'belt-tensioner', name: 'Belt Tensioner' },
+        { id: 'serpentine-belt', name: 'Serpentine Belt' }, { id: 'drive-belt', name: 'Drive Belt' }, { id: 'water-pump-drive-belt', name: 'Water Pump Drive Belt' }, { id: 'belt-tensioner', name: 'Belt Tensioner' }, { id: 'drive-belt-tensioner', name: 'Drive Belt Tensioner' },
         { id: 'idler-pulley', name: 'Idler Pulley' }, { id: 'heater-hose', name: 'Heater Hose' },
         { id: 'vacuum-hose', name: 'Vacuum Hose' } ] },
       { name: 'Lighting', parts: [
@@ -54906,7 +54906,7 @@
       {
         partId: 'tire', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
         title: 'Tires — 2021–2025 Nissan Rogue (T33, 235/65R17 / 235/60R18 / 235/55R19, 80 ft-lb)',
-        oemBrand: 'Nissan spec', oemPart: '235/65R17 (S), 235/60R18 (SV), 235/55R19 (SL/Platinum); wheel nut torque 80 ft-lb (108 N·m)',
+        oemBrand: 'Nissan spec', oemPart: '235/65R17 (S), 235/60R18 (SV), 235/55R19 (SL/Platinum); wheel nut torque 83 ft-lb (2021–2023) / 80 ft-lb (2024–2025)',
         rows: [
           { brand: 'Nissan spec', part: '235/65R17 / 235/60R18 / 235/55R19', price: '—', where: 'Amazon', nolisting: true },
           { brand: 'Nissan spec', part: '235/65R17 / 235/60R18 / 235/55R19', price: '—', where: 'eBay', nolisting: true }
@@ -59032,7 +59032,7 @@
       {
         partId: 'tire', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2025,
         title: 'Tires — 2021–2025 Toyota Sienna (Hybrid — 235/65R17 or 235/60R18)',
-        oemBrand: 'Toyota spec', oemPart: '235/65R17 or 235/60R18 by trim — pressure per door-jamb placard',
+        oemBrand: 'Toyota spec', oemPart: '235/65R17 (35 psi), 235/60R18 (35 psi) or 235/50R20 (36 psi) by trim; spare 60 psi — OM08031U',
         rows: [
           { brand: 'Toyota spec', part: '235/65R17 tire', price: '—', where: 'Amazon', nolisting: true },
           { brand: 'Toyota spec', part: '235/60R18 tire', price: '—', where: 'eBay', nolisting: true }
@@ -59042,7 +59042,7 @@
       {
         partId: 'lug-nuts', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2025,
         title: 'Wheel Nuts — 2021–2025 Toyota Sienna (Hybrid — Torque HELD, See Note)',
-        oemBrand: 'Toyota spec', oemPart: 'Wheel nut torque HELD (see note)',
+        oemBrand: 'Toyota spec', oemPart: '76 ft-lbf (103 N·m) — verified, OM08031U',
         rows: [
           { brand: 'Toyota (OEM)', part: 'Wheel nut (torque held — see note)', price: '—', where: 'Amazon', nolisting: true },
           { brand: 'Toyota (OEM)', part: 'Wheel nut (torque held — see note)', price: '—', where: 'eBay', nolisting: true }
@@ -59052,7 +59052,7 @@
       {
         partId: 'key-fob-battery', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2025,
         title: 'Electronic Key Battery — 2021–2025 Toyota Sienna (Hybrid — Cell Type HELD, See Note)',
-        oemBrand: 'Toyota spec', oemPart: 'Electronic key battery type HELD (see note)',
+        oemBrand: 'Toyota spec', oemPart: 'CR2450 — verified, OM08031U',
         rows: [
           { brand: 'Toyota spec', part: 'Key fob coin cell (type held — read the old cell)', price: '—', where: 'Amazon', nolisting: true },
           { brand: 'Toyota spec', part: 'Key fob coin cell (type held — read the old cell)', price: '—', where: 'eBay', nolisting: true }
@@ -82924,6 +82924,1223 @@
           { brand: 'Subaru', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
         ],
         companion: '<b>Held honestly:</b> no Subaru dealer catalog page or Brembo maker catalog line pinned a front rotor number or a single rotor diameter to the <b>GU Crosstrek</b> this pass. <b>The split that forces the hold, disclosed from secondary sources:</b> this catalog\'s GK entry already notes \'the 316 mm rotor is the 2024+ car\', and a retailer brake-kit note describes 2024–2025 Crosstrek kits with <b>12.44 in (316 mm) front and 11.22 in (285 mm) rear rotors</b> — but a rotor-size guide reports a smaller-disc split by trim on this same car, so no single diameter is printed as settled. <b>Measure before ordering:</b> measure your disc across the face and confirm the rotor number by VIN. <b>Trap:</b> the GK car\'s 294 mm front rotor does not describe this generation. Priced each — rotors are replaced in pairs. Grey rows are placeholders only.'
+      },
+
+      // Batch 479: Toyota Sienna 2021-2025 depth — built 2026-12-09.
+{
+        partId: 'oil-drain-plug-gasket', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Oil Drain Plug Gasket (Crush Washer) — 2021–2025 Toyota Sienna (Hybrid 2.5L)',
+        oemBrand: 'Toyota', oemPart: '90430-12031',
+        rows: [
+          { brand: 'Toyota', part: '90430-12031', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: '90430-12031', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Single-use aluminium crush washer — Toyota <b>90430-12031</b> (M12, about 12 mm ID / 21 mm OD on the genuine-part data). Verified for this van\'s engine two ways: genuine Toyota gasket data lists the Sienna among this gasket\'s applications, and this catalog already verifies <b>90430-12031</b> on the Camry Hybrid\'s identical <b>A25A-FXS</b> engine — the XL40 Sienna runs the same engine and the same spin-on 90915-YZZN1 filter. Fit the new washer with its thicker blue-coated side against the oil pan, and replace it at EVERY oil change — a reused washer is the classic cause of a slow drain-plug weep. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuses-relays', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Fuses — 2021–2025 Toyota Sienna (Hybrid — Types A / B / C, Rating on the Fuse Box Lid)',
+        oemBrand: 'Toyota spec', oemPart: 'Type A / Type B / Type C — same amperage rating as the blown fuse',
+        rows: [
+          { brand: 'Toyota spec', part: 'Type A / B / C fuse (match the rating)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Type A / B / C fuse (match the rating)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2021 Sienna owner\'s manual\'s \'Checking and replacing fuses\' section (pp.449–450) covers THREE fuse boxes on this van: <b>engine compartment, left side of the instrument panel, and right side of the luggage compartment</b>, and THREE fuse types — <b>Type A, Type B and Type C</b> (only Type A can be removed with the pullout tool). The rule the manual prints: <b>replace a blown fuse with a new fuse of the appropriate amperage rating — the rating is on the fuse box lid</b> — and never fit a higher rating or substitute wire. Match the TYPE as well as the rating: photograph the blown fuse next to its slot before ordering an assortment, because the three types are not interchangeable. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'headlight-bulb', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Headlight Bulbs — 2021–2025 Toyota Sienna (Hybrid — LED, No Replaceable Bulb)',
+        oemBrand: 'Toyota spec', oemPart: 'LED headlamp — no replaceable bulb',
+        rows: [
+          { brand: 'Toyota spec', part: 'LED headlamp (no bulb)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'LED headlamp (no bulb)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'There is <b>no headlight bulb to buy</b> for this van: every XL40 Sienna carries <b>LED headlamps</b>, and the owner\'s manual\'s Light bulbs section (p.451) lists only a small set of replaceable bulbs on this car — the headlights are not among them, so a failed headlight function is a lamp-unit / wiring diagnosis, not a bulb swap. <b>Trap:</b> the 2011–2020 van\'s H11 / 9005 / D4S bulb chart does NOT apply here — any \'Sienna headlight bulb\' listing quoting those sizes is describing the old van. The replaceable rear bulbs on this van have their own entries (brake-light-bulb, license-plate-bulb). Grey rows are placeholders only — there is no bulb to buy here.'
+      },
+{
+        partId: 'brake-light-bulb', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Brake / Tail Light Bulbs — 2021–2025 Toyota Sienna (Hybrid — LED, No Replaceable Bulb)',
+        oemBrand: 'Toyota spec', oemPart: 'LED stop/tail lamps — no replaceable bulb',
+        rows: [
+          { brand: 'Toyota spec', part: 'LED stop/tail lamp (no bulb)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'LED stop/tail lamp (no bulb)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The stop/tail lamps on this van are <b>LED units — there is no brake-light bulb to replace</b>: the owner\'s manual\'s Light bulbs section lists the replaceable exterior bulbs on the XL40, and the stop/tail position is not one of them (the replaceable rear items are the rear turn signal, the reverse light and the license plate light — the license plate bulb has its own entry). A dark stop/tail lamp here means checking the fuse (see the fuses-relays entry), the connector and the lamp unit itself. <b>Trap:</b> 7443 / 7440-style bulb listings for \'Sienna brake lights\' describe the older vans. Grey rows are placeholders only.'
+      },
+{
+        partId: 'license-plate-bulb', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'License Plate Light Bulb — 2021–2025 Toyota Sienna (Hybrid — W5W, 5 W)',
+        oemBrand: 'Toyota spec', oemPart: 'W5W (5 W, clear wedge base)',
+        rows: [
+          { brand: 'Toyota spec', part: 'W5W', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'W5W', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'One of the few bulbs an owner CAN change on this van: the owner\'s manual\'s bulb wattage table lists the license plate light as a <b>W5W clear wedge-base bulb, 5 W</b> — the same W5W family the manual lists for the van\'s small wedge positions. It is a push-in wedge bulb behind the plate lamp lens; match the old bulb\'s base before fitting an LED substitute, and check the fuse first if both plate lamps are out together. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'serpentine-belt', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Serpentine (Accessory Drive) Belt — 2021–2025 Toyota Sienna (Hybrid — NONE: No Belt Fitted)',
+        oemBrand: 'Toyota spec', oemPart: 'No accessory drive belt fitted',
+        rows: [
+          { brand: 'Toyota spec', part: 'No belt fitted (see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'No belt fitted (see note)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'There is <b>no serpentine belt to buy</b> on this van: on the A25A-FXS hybrid every accessory the old van drove by belt is <b>electrically driven</b> — electric power steering (see the power-steering-fluid entry), the electric A/C compressor, the electric engine water pump and the electric cooling fan all appear in the owner\'s manual\'s hybrid-system and engine-compartment component lists, and no drive belt appears anywhere in them. The same no-belt fact is already recorded in this catalog for the Crown Signia\'s identical 2.5L hybrid system. <b>Trap:</b> a \'Sienna serpentine belt\' listing is the 2011–2020 V6 van\'s part carried forward. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'fuel-filter', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Fuel Filter — 2021–2025 Toyota Sienna (Hybrid — In-Tank, No Service Filter)',
+        oemBrand: 'Toyota spec', oemPart: 'In-tank filter (part of the fuel pump module) — no scheduled replacement',
+        rows: [
+          { brand: 'Toyota spec', part: 'In-tank fuel filter (no service part)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'In-tank fuel filter (no service part)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'There is <b>no serviceable inline fuel filter</b> on this van: the filter lives <b>inside the fuel tank as part of the fuel pump module</b>, and the owner\'s manual\'s maintenance schedule lists <b>no fuel-filter replacement interval</b> for the XL40 — the same in-tank arrangement this catalog already records for the Crown Signia\'s 2.5L hybrid system. A fuel-delivery problem here is diagnosed at the pump module, not cured with a filter swap. <b>Trap:</b> universal inline filters and the old van\'s service parts do not belong on this hybrid\'s fuel system. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-compressor-oil', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'A/C Compressor Oil — 2021–2025 Toyota Sienna (Hybrid — ND-OIL 11 ONLY)',
+        oemBrand: 'Toyota / DENSO spec', oemPart: 'ND-OIL 11 (electric inverter compressor oil)',
+        rows: [
+          { brand: 'DENSO', part: 'ND-OIL 11', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'ND-OIL 11', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — this van\'s A/C compressor is a <b>high-voltage electric inverter compressor</b> (see the ac-compressor entry), and Toyota\'s repair-manual A/C precautions for that compressor type are absolute: <b>\'Only use ND-OIL 11 for the electric inverter compressor… Using other compressor oils may be dangerous, as they may conduct electricity.\'</b> Even a small amount of regular ND-OIL 8 or a generic PAG oil collapses the system\'s electrical insulation and sets DTC P0AA6; a heavily contaminated system needs its main A/C components replaced, per the same manual. <b>Never let a shop top this system up with PAG 46 or ND-OIL 8.</b> No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-filter', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Transmission Filter — 2021–2025 Toyota Sienna (Hybrid eCVT — Internal, No Service Part)',
+        oemBrand: 'Toyota spec', oemPart: 'Internal filter — no service part number',
+        rows: [
+          { brand: 'Toyota spec', part: 'Internal filter (no service part)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Internal filter (no service part)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The hybrid eCVT on this van has <b>no owner- or service-replaceable transmission filter</b>: the owner\'s manual lists no filter service for the transaxle, and the fluid side of the job is the ATF WS fill already covered in this catalog\'s transmission-fluid entry — there is no pan-drop filter kit for this unit the way there is for a conventional automatic. Any \'Sienna CVT filter kit\' listing should be matched against the transaxle code by VIN before it is trusted; most describe other Toyota CVTs. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tire-repair-kit', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Tire Repair Kit (Emergency Puncture Kit) — 2021–2025 Toyota Sienna (Hybrid — Vans Without the Spare)',
+        oemBrand: 'Toyota spec', oemPart: 'Emergency tire puncture repair kit (sealant + compressor) — sealant has a limited life',
+        rows: [
+          { brand: 'Toyota spec', part: 'Tire puncture repair kit', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Tire puncture repair kit', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the owner\'s manual carries a full \'emergency tire puncture repair kit\' procedure for this van: Siennas built <b>without the optional spare</b> (see the spare-tire-kit entry — the spare is a T155/80R17 at 60 psi where fitted) carry this <b>sealant-and-compressor kit</b> instead. The manual\'s warning that matters at buying time: <b>the sealant has a limited life</b> — check the expiry date on the bottle in YOUR van and replace an expired bottle before a trip, not after a puncture. The kit is a get-you-to-a-tire-shop measure, not a repair. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'radiator-cap', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Radiator / Coolant Reservoir Cap — 2021–2025 Toyota Sienna (Hybrid) — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer catalog page pinned a coolant-cap number or pressure to the <b>XL40 Sienna</b> this pass, so none is printed. <b>Verified context:</b> this hybrid runs <b>two coolant loops</b> (engine and power-control-unit/inverter — see the coolant-antifreeze entry) with pressurized reservoir caps rather than an old-style radiator-neck cap, and the owner\'s manual covers the reservoirs in its coolant-level checks without printing a cap part number or pressure rating. <b>Why the common listing is not headlined:</b> 16401-31480 is a conventional Toyota radiator cap whose Sienna fit claims are retailer-level and span the old van — it is not verified for this hybrid\'s reservoir caps. Match the cap off YOUR reservoir and confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oil-drain-plug', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Oil Drain Plug — 2021–2025 Toyota Sienna (Hybrid 2.5L) — HELD (Gasket Verified, Plug Number Held)',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the drain plug\'s own Toyota part number was not pinned from a Toyota dealer catalog this pass, so no plug number is printed rather than guessed. <b>What IS verified:</b> the plug seals with the single-use aluminium gasket <b>90430-12031</b> (own entry — the A25A-FXS gasket this catalog verifies on the Camry Hybrid\'s identical engine), so the plug is the M12 plug that gasket fits; in practice the plug is reused for the life of the van unless its head or threads are damaged, and the GASKET is the part bought at every oil change. If the plug itself must be replaced, confirm its number by VIN — do not order a plug off a generic \'Toyota M12\' listing without matching the thread and the washer face. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oxygen-sensor-upstream', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Oxygen Sensor, Upstream (Air-Fuel Ratio) — 2021–2025 Toyota Sienna (Hybrid 2.5L) — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer catalog page or DENSO maker-catalog line pinned the upstream air-fuel ratio sensor number to the <b>XL40 Sienna</b> this pass, so none is headlined. <b>Disclosed secondary lead:</b> a sensor supplier listing names <b>89467-06190 / DENSO 234-9155</b> for A25A-family cars including Sienna in its title — supplier-level only, never confirmed on a Toyota or DENSO primary source for this van, so it is a lead to check by VIN, not a fitment. Upstream and downstream sensors on this engine are different parts with different connectors — never order one position\'s sensor for the other (see the downstream entry). Read the number off the old sensor\'s body where it is still legible. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oxygen-sensor-downstream', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Oxygen Sensor, Downstream (Post-Catalyst) — 2021–2025 Toyota Sienna (Hybrid 2.5L) — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer catalog page or DENSO maker-catalog line pinned the downstream (post-catalyst, 89465-family) sensor number to the <b>XL40 Sienna</b> this pass, so none is printed — and the upstream lead disclosed in the upstream entry must NOT be reused here: the two positions take different sensors. <b>Verified context:</b> a downstream fault on this van is a catalyst-monitoring complaint first — confirm the sensor itself (heater circuit, wiring, exhaust leak ahead of the sensor) before replacing it, because a tired catalyst sets the same codes. Confirm the number by VIN and compare the connector and lead length against the old sensor before fitting. Grey rows are placeholders only.'
+      },
+{
+        partId: 'strut-assembly', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Front Struts — 2021–2025 Toyota Sienna (Hybrid, MacPherson) — HELD (Side / Trim Splits)',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer catalog page or KYB/Monroe maker-catalog line pinned front strut numbers to the <b>XL40 Sienna</b> this pass. <b>Disclosed secondary lead:</b> a secondary suspension guide names <b>48510-8Z472</b> as the front right strut for 2021–2025 — one side only, from a non-primary source, with the left side and any trim/AWD splits unstated, so it is not headlined. <b>Verified context:</b> the XL40 rides on a MacPherson front suspension on the TNGA platform and shares NOTHING with the 2011–2020 van\'s struts — retailer pages are dominated by XL30 fitments (KYB 3350010/3350011 era) that must not be ordered for this van. Struts are side-specific and replaced in pairs, with an alignment afterwards. Confirm both sides by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-shock-absorber', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Rear Shock Absorbers — 2021–2025 Toyota Sienna (Hybrid) — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer catalog page or KYB maker-catalog line pinned a rear shock number to the <b>XL40 Sienna</b> this pass. A secondary guide\'s rear-shock lead (an 48531-08190-family number) arrived truncated and could not even be read in full, let alone verified — it is recorded here only so the next pass knows where to dig. <b>Verified context:</b> the rear dampers on this van are separate shock absorbers (the fronts are MacPherson struts, own entry), they are replaced in pairs, and FWD vs AWD rear suspension hardware should be confirmed by VIN before ordering. The 2011–2020 van\'s rear shocks do not fit the TNGA van. Grey rows are placeholders only.'
+      },
+{
+        partId: 'sway-bar-link', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Front Sway Bar Links — 2021–2025 Toyota Sienna (Hybrid) — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer catalog page or MOOG/555 maker-catalog line pinned a front stabilizer link number to the <b>XL40 Sienna</b> this pass, so none is printed. <b>The trap that forces the hold:</b> the Sienna sway-link market is dominated by the <b>2011–2020 van\'s</b> links (the 48820-08030 replacement family) — those pages rank first for every \'Sienna sway bar link\' search and none of them is verified for the TNGA van. A front-end clunk over bumps on an XL40 is diagnosed first (links are the usual suspect, but the strut mounts and the bar bushings make the same noise), then the link is matched by length and stud size against the old part and confirmed by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'control-arm', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Front Lower Control Arms — 2021–2025 Toyota Sienna (Hybrid) — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer catalog page pinned left/right front lower control arm numbers to the <b>XL40 Sienna</b> this pass, so none is printed. <b>Verified context:</b> the arms are <b>side-specific</b>, carry the front ball joint and the bushings whose wear shows up as clunks and inside-edge tire wear on these heavy hybrid vans, and an arm swap is always followed by an alignment. Retailer fit data for \'Sienna control arms\' is again dominated by the 2011–2020 van — a TNGA arm must be confirmed by VIN and compared casting-for-casting against the old arm before it is fitted. Grey rows are placeholders only.'
+      },
+{
+        partId: 'engine-mount', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Engine Mounts — 2021–2025 Toyota Sienna (Hybrid 2.5L) — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer catalog page pinned the A25A-FXS Sienna\'s mount numbers (the set differs by position — engine side, transaxle side and the lower torque strut) this pass, so no position\'s number is printed. <b>Verified context:</b> mount diagnosis on a hybrid is different from a gas van — the engine starts and stops constantly in traffic, so a torn mount shows as a <b>thunk on engine start/stop and a shudder pulling away</b>, not a steady idle vibration; identify WHICH mount has failed (a pry-bar movement check with the engine rocked) before ordering anything, because the positions are not interchangeable. The 2011–2020 V6 van\'s mounts do not fit. Confirm by VIN and position. Grey rows are placeholders only.'
+      },
+{
+        partId: 'headlight-assembly', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+        title: 'Headlight Assemblies — 2021–2025 Toyota Sienna (Hybrid, LED) — HELD (Trim / Side Splits)',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota dealer catalog page pinned headlight assembly numbers to the <b>XL40 Sienna</b> this pass. <b>Why this one can never be a single number:</b> the assemblies are <b>side-specific LED units</b> (there is no bulb inside to service — see the headlight-bulb entry) and the lamp content varies by trim, so a correct order needs the van\'s year, trim AND side, confirmed by VIN. A collision-damaged lamp should also be checked for its mounting tabs and the aim adjusted after fitting. Aftermarket \'2021+ Sienna\' lamp listings that do not state trim and side plainly should not be trusted. Grey rows are placeholders only.'
+      },
+      // Batch 480: Nissan Rogue 2021-2025 depth — built 2026-12-09.
+{
+        partId: 'intercooler-coolant', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+        title: 'Intercooler Coolant — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT — Blue Coolant, 3-1/8 qt)',
+        oemBrand: 'Nissan', oemPart: '999MP-L25500P',
+        rows: [
+          { brand: 'Nissan', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'KR15DDT cars only — the VC-Turbo runs a SEPARATE low-temperature cooling circuit for its charge air cooler, with its own reservoir and an electric pump (own entry). The owner\'s manual capacities table gives <b>intercooler coolant 3-1/8 qt (3 L) with reservoir, reservoir alone 1/2 qt (0.5 L)</b>, and the fluid is the SAME <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue), 999MP-L25500P</b>, as the engine circuit — one bottle serves both systems, but they are filled and bled separately; do not top the intercooler reservoir from the engine reservoir\'s level marks. The 2.5L car has no intercooler circuit at all. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-drain-plug', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Oil Drain Plug — 2021–2025 Nissan Rogue (T33 — Torque: 22–29 ft-lb PR25DD / 22–27 ft-lb KR15DDT)',
+        oemBrand: 'Nissan spec', oemPart: 'Drain plug torque 22–29 ft-lb (PR25DD) / 22–27 ft-lb (KR15DDT) — plug number HELD, see note',
+        rows: [
+          { brand: 'Nissan spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the torques ARE verified from the owner\'s manuals, the plug\'s own part number is not, so it is not headlined. Manual figures: <b>oil drain plug tightening torque 22–29 ft-lb (29.4–39.2 N·m) on the 2.5L PR25DD; 22–27 ft-lb (30.0–37.0 N·m) on the 1.5L KR15DDT</b> (2022 manual splits the KR15DDT line out), and <b>oil filter 11–15 ft-lb</b> on both engines. Always fit a NEW crush washer (11026-01M02, own entry) — the manual\'s procedure says \'re-install the drain plug with a new washer\'. Match the old plug\'s thread and head before ordering a replacement plug; magnetic and oversize \'repair\' plugs are not the factory part. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-shock-mount', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2023,
+        title: 'Rear Shock Absorber Mount Insulator & Debris Cap — 2021–2023 Nissan Rogue (T33 — 55320-5MP1A / 56204-5MP0B, TSB NTB24-011)',
+        oemBrand: 'Nissan', oemPart: '55320-5MP1A',
+        rows: [
+          { brand: 'Nissan', part: '55320-5MP1A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: '55320-5MP1A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From Nissan\'s own PARTS INFORMATION in <b>Technical Service Bulletin NTB24-011</b> (Feb 2, 2024, \'Road debris present on rear shock mounts\', applied vehicles <b>2021–2023 Rogue (T33) built on or before Oct 18, 2023</b>): if the car clicks, rattles or squeaks from the rear over bumps and has NO debris cap on the rear shock mounting bracket with road debris present on it, replace BOTH rear shock absorber mounting brackets/insulators and install debris caps — <b>INSULATOR ASSY – MOUNTING, SHOCK ABSORBER 55320-5MP1A ×2, CAP – REAR SHOCK ABSORBER (debris cap) 56204-5MP0B ×2, NUT 01223-A2011 ×2</b>. Scope ends at 2023 because that is the bulletin\'s applied range — do not extend it to 2024–25 on this source. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'timing-chain', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Timing Chain — 2021–2025 Nissan Rogue (T33, Both Engines — Chain, No Belt Service Interval)',
+        oemBrand: 'Nissan spec', oemPart: 'Timing chain (both engines) — chain number HELD, see note',
+        rows: [
+          { brand: 'Nissan spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2022 Rogue owner\'s manual\'s engine specifications table states <b>\'Camshaft operation: Timing chain\' for BOTH the PR25DD and the KR15DDT</b>: there is no timing belt on any T33 Rogue and no belt-replacement interval to schedule. The chain itself is a repair part, not a maintenance item — it is serviced on symptoms (rattle on cold start, timing correlation codes) with the guides, tensioner and sprockets inspected at the same time. <b>Held honestly:</b> no Nissan catalog chain or kit number was verified this pass, so none is printed — timing-kit listings that span the T32 and T33 cars in one fitment line are not evidence for this generation. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Fuel Tank Capacity — 2021–2025 Nissan Rogue (T33 — 14-1/2 gal / 55 L)',
+        oemBrand: 'Nissan spec', oemPart: '14-1/2 gal (55 L) fuel tank',
+        rows: [
+          { brand: 'Nissan spec', part: '14-1/2 gal (55 L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: '14-1/2 gal (55 L)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the owner\'s manual capacities table gives the T33 fuel tank at <b>14-1/2 gal (55 L)</b> for both engines and both drivetrains, so range math and fuel-additive dosing can be figured off that figure. The in-tank fuel pump and level sender are serviced as a tank unit on this car; no pump or sender number was verified from a Nissan catalog this pass, so none is printed here. Grey rows are placeholders only.'
+      },
+{
+        partId: 'power-steering-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Power Steering — 2021–2025 Nissan Rogue (T33 — Electric Power Steering, No Fluid)',
+        oemBrand: 'Nissan spec', oemPart: 'Electric power steering — no hydraulic fluid',
+        rows: [
+          { brand: 'Nissan spec', part: 'EPS — no fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan spec', part: 'EPS — no fluid', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — there is NO power steering fluid to buy or change on the T33: the car uses <b>electric power steering</b>, and the owner\'s manual\'s engine-compartment contents list the reservoirs as coolant, engine oil, brake fluid and washer fluid only — no steering reservoir exists under the hood. Heavy steering, a steering warning light or uneven assist on this car is an electrical/rack diagnosis (battery voltage, EPS motor, torque sensor, rack), never a fluid top-up. Any \'power steering fluid for 2021–2025 Rogue\' listing is selling a fluid this car does not use. Grey rows are placeholders only.'
+      },
+{
+        partId: 'water-pump', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+        title: 'Water Pump — 2021 Nissan Rogue (T33, 2.5L PR25DD) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog or pump-maker (AISIN/Gates) catalog line pinned the PR25DD pump number this pass. <b>Disclosed secondary claim:</b> a single aftermarket OEM-fitment table names <b>21010-3RC2A</b> for this car, shared with the 2020–2025 Sentra 2.0L — plausible, but one secondary source is not verification, so it is not headlined. The PR25DD pump is belt-driven (see the serpentine-belt entry). <b>Trap:</b> the T32 car\'s 21010-3TA0B-family pumps fit the QR25DE, a different engine — a \'Rogue 2.5L\' listing spanning 2014–2021 is describing the old car. Confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'water-pump', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+        title: 'Water Pump — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog or maker catalog line pinned the KR15DDT engine-coolant pump number this pass. <b>Verified context:</b> the T33 factory service manual\'s KR15DDT drive-belt exploded view shows the (mechanical, belt-driven) water pump alongside the crankshaft pulley and A/C compressor — that is the ENGINE circuit pump; the intercooler circuit has its own ELECTRIC pump (own entry), and the two are not interchangeable. <b>Disclosed secondary claim:</b> an aftermarket OEM-fitment table names <b>21010-6RC0A</b> as this engine\'s unique pump — not headlined on one secondary source. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oxygen-sensor-upstream', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+        title: 'Oxygen Sensor — Upstream / A/F Sensor 1 — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned the KR15DDT air/fuel ratio sensor number this pass (this catalog\'s upstream entry covers the 2021 2.5L car only — 22693-6RA0A — and that number is not carried across to the 3-cylinder engine). <b>Verified context</b> from the T33 factory service manual: <b>A/F sensor 1 is installed on the exhaust manifold</b> and reports exhaust oxygen concentration to the ECM for mixture control; the KR15DDT is a 3-cylinder turbo with its own exhaust manifold and catalyst layout, so neither the PR25DD sensor nor any T32 Rogue sensor should be assumed to fit. Read the number off the old sensor\'s body or confirm by VIN before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oxygen-sensor-downstream', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Oxygen Sensor — Downstream / Heated Oxygen Sensor 2 — 2021–2025 Nissan Rogue (T33) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned the downstream sensor number for either T33 engine this pass. <b>Verified context</b> from the T33 factory service manual: <b>heated oxygen sensor 2 is installed on the downstream side of the three-way catalyst (manifold)</b>; under normal conditions it is not used for engine control — it monitors the catalyst, and its signal is only used for A/F control if A/F sensor 1 fails — so a downstream code on this car is a catalyst/sensor diagnosis, not a tune-up item. <b>Trap:</b> the 226A0-family downstream sensors sold for the 2014–2020 Rogue are T32 parts. Confirm by VIN and compare the connector and lead length against the old sensor. Grey rows are placeholders only.'
+      },
+{
+        partId: 'pcv-valve', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+        title: 'PCV Valve — 2021 Nissan Rogue (T33, 2.5L PR25DD) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned the PR25DD PCV valve number this pass — this entry fills the 2021 scope next to the catalog\'s (also held) 2022–2025 KR15DDT PCV entry, and neither scope gets a guessed number. <b>Disclosed secondary claim:</b> an aftermarket buying guide names <b>11810-6RC0A</b> for \'2021–2026 Rogue\' PCV service — a single unverified source that does not even split the two engines, so it is not headlined for either. <b>Trap:</b> 11810-1KC0A is the QR25DE (T32/older) valve. On a direct-injection engine a clogged PCV system shows up as oil consumption and intake-valve deposits — diagnose before replacing, and confirm the number by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'thermostat', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+        title: 'Thermostat — 2021 Nissan Rogue (T33, 2.5L PR25DD) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned the PR25DD thermostat / water-control-valve number this pass — this entry fills the 2021 scope next to the catalog\'s (also held) 2022–2025 KR15DDT thermostat entry. <b>Trap, stated plainly:</b> the thermostats that dominate \'Nissan Rogue\' listings — <b>21200-EA000 and 21200-6N210</b> — are QR25DE-era parts for the older cars; the PR25DD is a different engine family (Altima L34 generation) and those numbers must not be carried over on a listing\'s year-range claim. Overheating or slow warm-up on this car also implicates the coolant control valve and the electric fans — diagnose before parts. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ignition-coils', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2023,
+        title: 'Ignition Coils — 2022–2023 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT) — HELD (Scope Gap)',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> this entry closes the scope gap between the catalog\'s verified 2021 coil entry (22448-6CA1A — the 2.5L PR25DD car) and its 2024–2025 KR15DDT entries — but the KR15DDT coil number for 2022–2023 production was not pinned from a Nissan catalog this pass, so none is printed. <b>Why the 2024–25 numbers are not back-applied:</b> the catalog\'s own 2024–25 entry splits coils by build plant and a December 2023 production break (22448-6RC0C Japan-built / 22448-6RR0A US-built) — a split like that is exactly why earlier production cannot be assumed to take the same coil. Three coils, one per cylinder, over NGK ILMAR8G8GS plugs (own entry). Read the number off the old coil or confirm by VIN and build plant. Grey rows are placeholders only.'
+      },
+{
+        partId: 'radiator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Radiator — 2021–2025 Nissan Rogue (T33) — HELD (Build-Plant Split)',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned a T33 radiator number (21410 family) this pass. <b>The split that forces the hold, disclosed from secondary fit data:</b> used/OEM fitment data for the KR15DDT car specifies a radiator for <b>US-built models with the 1.5L only, explicitly not fitting Japan-built cars or the 2.5L</b> — so build plant AND engine both matter on this part, and a single headline number would be wrong for part of the range. The cap is 21430-AX30A (own entry) and the reservoir is 21710-6RC0A (own entry); neither verifies the radiator itself. Note your car\'s build plant (VIN plate: US-built VINs start 5N1/JN8 pattern by plant — read the plate, do not guess) and confirm the radiator by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-shock-absorber', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Rear Shock Absorber — 2021–2025 Nissan Rogue (T33) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog or shock-maker (KYB/Monroe) catalog line pinned the T33 rear shock number this pass. <b>Verified context:</b> Nissan TSB NTB24-011 documents rear-shock-area noise on 2021–2023 cars — but the bulletin\'s parts are the MOUNT insulator and debris cap (55320-5MP1A / 56204-5MP0B, own verified entry), NOT the shock itself; check the mounts and caps before condemning a shock for a rear rattle. <b>Disclosed secondary claim:</b> an aftermarket suspension guide names 56210-6RR0E among T33 shock numbers — not headlined on that evidence. Shocks are replaced in pairs. The front struts are a separate (held) entry. Grey rows are placeholders only.'
+      },
+{
+        partId: 'alternator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Alternator / Generator — 2021–2025 Nissan Rogue (T33) — HELD (KR15DDT Uses a Sub Starter & Generator)',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned a charging-unit number for either engine this pass. <b>Verified context that changes the shopping:</b> the T33 factory service manual\'s KR15DDT drive-belt layout names a <b>\'sub starter & generator\'</b> — the 1.5L VC-Turbo car does NOT use a conventional alternator + starter pair, so a generic \'2022 Rogue alternator\' listing built around a standard 23100-family unit is suspect for that engine on its face. The 2021 2.5L PR25DD car does use a conventional belt-driven alternator, but its number is equally unverified here. <b>Trap:</b> 23100-4BA0A / 23100-4BB0A units are T32 Rogue / Rogue Sport parts. Diagnose charging complaints (battery, cables, then charging output) before ordering, and confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'starter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Starter Motor — 2021–2025 Nissan Rogue (T33) — HELD (KR15DDT Uses a Sub Starter & Generator)',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned a starter number for either engine this pass. <b>Verified context:</b> as with the alternator entry, the factory service manual shows the KR15DDT (2022–2025) car cranking through its <b>sub starter & generator</b> unit rather than a separate conventional starter — stop/start restarts on this engine are part of that system\'s job. The 2021 PR25DD car uses a conventional starter, number unverified here. <b>Trap:</b> 23300-3TA0A-family and 23300-ET80A starters are QR25DE (T32/older) parts, whatever a listing\'s year range claims. A no-crank on either car is battery, terminal and ground diagnosis first — the 12V battery is a Group 48/H6 EFB (own entry). Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'mass-air-flow-sensor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Mass Air Flow (MAF) Sensor — 2021–2025 Nissan Rogue (T33) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog or sensor-maker (Hitachi/DENSO) catalog line pinned a T33 MAF number this pass. <b>Trap:</b> the MAF numbers that fill \'Nissan Rogue\' listings — the 22680-7S000 family and 22680-3VA0A / AFH60M-47 — are documented for earlier Nissan cars (through the mid-2010s); neither is verified for the PR25DD or the KR15DDT, and the turbo car\'s intake metering is not assumed to share the 2.5L car\'s sensor. A MAF code on this car is a diagnosis first (intake leaks, a contaminated element, wiring) — cleaning or replacing on the code alone wastes money. Read the number off the fitted sensor\'s housing or confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'drive-belt-tensioner', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+        title: 'Drive Belt Auto-Tensioner — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the tensioner\'s existence and service check are verified, its part number is not — no Nissan catalog or tensioner-maker (INA/Gates/Litens) catalog line pinned it this pass. <b>Verified context</b> from the T33 factory service manual\'s KR15DDT engine-maintenance section: the drive belt runs an <b>auto-tensioner</b>, and belt service starts by checking that <b>the tensioner\'s indicator (notch on the fixed side) sits within the possible-use range</b> — an indicator out of range means belt/tensioner service, judged on the car, not by mileage alone. The belt itself is a separate (held) entry in this catalog. Chirps on this engine also come from the water pump and A/C compressor pulleys in the same layout — spin-check each before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tie-rod-inner', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+        title: 'Inner Tie Rod — 2021–2025 Nissan Rogue (T33) — HELD (NHTSA PE24020 Context)',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Nissan dealer catalog or MOOG catalog line pinned the T33 inner tie rod number this pass. <b>Verified context worth knowing before you buy:</b> NHTSA\'s Office of Defects Investigation opened <b>PE24020 (Aug 5, 2024)</b> into allegations of inner tie rod bending/deformation on 2021 Rogues — and closed it after finding a low number of allegations relative to the population, with <b>no consistent failure pattern and no trend of bending in normal operation without external impact</b>; a bent inner tie rod on this car is therefore impact damage until proven otherwise, and the closing is not a finding that no defect can exist on an individual car. <b>Trap:</b> T32 tie rod ends (the ES800582/ES800583 and K750094-family kits) fit the old car. Any tie rod work needs an alignment afterwards. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'intercooler-water-pump', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+        title: 'Intercooler (Charge Air Cooler) Electric Water Pump — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT) — HELD',
+        oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the pump is verified to exist as a distinct service part, but the factory service manual sections read this pass do not print its part number, and no Nissan catalog line pinned it — so none is headlined. <b>Verified context:</b> the T33 service manual\'s KR15DDT cooling procedure services the charge-air-cooler circuit separately and checks the <b>\'charge air cooler cooling electric water pump\'</b> by its duty value at idle (in range at <b>68–83%</b>) while refilling the sub-radiator/intercooler reservoir (capacity and fluid in the intercooler-coolant entry). It is NOT the belt-driven engine water pump (own entry) and the two do not interchange. Low intercooler coolant, an inoperative electric pump or air locked in the low-temp circuit shows up as power loss and heat-soak complaints on the turbo car. Confirm by VIN. Grey rows are placeholders only.'
+      },
+      // Batch 481: Hyundai Palisade 2023-2025 depth — built 2026-12-09.
+{
+        partId: 'fuses-relays', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Fuses — 2023–2025 Hyundai Palisade (LX2 Facelift — Blade / Cartridge / Multi, Panel Tables in the Manual)',
+        oemBrand: 'Hyundai spec', oemPart: 'Fuse panels (2 or 3) — replace only with the same rating; headline circuits: MDPS 100A, COOLING FAN 1 80A, EPB 1 60A',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Blade / cartridge / multi fuses — match rating', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Blade / cartridge / multi fuses — match rating', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the facelift owner manual\'s Fuses section states this car has <b>2 (or 3) fuse panels</b> — one in the driver\'s side panel bolster, the other in the engine compartment — with three fuse types: <b>A blade, B cartridge, C multi</b>, and the rule is absolute: <b>always replace a blown fuse with one of the same rating</b>, using the fuse puller in the engine compartment panel. Ratings read from the manual\'s own engine-compartment panel table include <b>MULTI FUSE-1 MDPS 100A, COOLING FAN 1 80A, EPB 1 60A, B+5 50A (door lock)</b> and <b>EOP 40A (Electronic Oil Pump Module)</b>. The label inside YOUR car\'s fuse-box cover is the final word for its exact panel — the manual warns not every printed description applies to every car. Never substitute a higher rating or a metal object for a fuse. Grey rows are placeholders only.'
+      },
+{
+        partId: 'cooling-fan', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Cooling Fan — 2023–2025 Hyundai Palisade (LX2 Facelift — Twin Relay Circuits 80A / 600W and 50A / 400W) — Fan Number HELD',
+        oemBrand: 'Hyundai spec', oemPart: 'Cooling fan relay circuits: COOLING FAN 1 80A (600W relay) / COOLING FAN 2 50A (400W relay) — fan assembly number HELD, see note',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Cooling fan — HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Cooling fan — HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec-verified system, held number: the facelift owner manual\'s engine-compartment fuse table lists TWO cooling-fan relay circuits — <b>COOLING FAN 1, 80A, Cooling Fan Relay (600W)</b> and <b>COOLING FAN 2, 50A, Cooling Fan Relay (400W)</b> — so this car\'s cooling-fan system is a high-output electric system with two separately fused relay feeds; check BOTH fuses and both relays before condemning a fan motor. <b>Held honestly:</b> no Hyundai catalog line pinning the fan / motor / shroud assembly number to the LX2 facelift was verifiable this pass, so no assembly number is printed. Confirm by VIN at a Hyundai parts counter and match the shroud and connector before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'engine-valve-springs', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Valve Springs — 2023–2025 Hyundai Palisade (22221-3L310 — Recall 24V-106, Certain 2024 Cars Only)',
+        oemBrand: 'Hyundai', oemPart: '22221-3L310',
+        rows: [
+          { brand: 'Hyundai', part: '22221-3L310', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: '22221-3L310', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Verified from Hyundai\'s own primary regulatory filing: NHTSA Part 573 report <b>24V-106</b> (Hyundai recall 255) names the component <b>SPRING-VALVE, part number 22221-3L310</b>, for <b>certain 2024 Palisade vehicles produced Aug 21, 2023 – Oct 12, 2023</b> — springs damaged in the supplier\'s manufacturing process may fracture, causing sudden loss of motive power and, rarely, a hole in the engine block. <b>The bound matters:</b> this number is verified ONLY for that recall population — it is not printed here as a blanket service number for every 2023–2025 car. The recall remedy is replacement of the engine sub-assembly by a Hyundai dealer, free of charge — if your 2024 car falls in that production window, check its VIN for recall 255 before buying any spring. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-mount', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Engine Mount — 2023–2025 Hyundai Palisade (LX2 Facelift, 3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai dealer catalog or mount-maker (DEA / Anchor) catalog line pinning an engine-mount number to the <b>LX2 facelift</b> car was verifiable this pass, so no mount number is headlined rather than guessed. <b>Verified context:</b> the powertrain is the manual\'s transverse <b>3.8L GDI V6 with an 8-speed automatic</b>, in FWD and HTRAC AWD forms — mount positions and loadings differ by side and by drive configuration, which is exactly why a borrowed number is dangerous here. <b>Traps:</b> Telluride mount numbers are NOT borrowed on twin logic, and pre-facelift Palisade mounts are not carried over without a facelift source. Identify the failed mount by position, match its bracket and bolt pattern against the old part, and confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'strut-mount', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Strut Mount (Front) — 2023–2025 Hyundai Palisade (LX2 Facelift) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or strut-maker (KYB / Monroe / Sachs) line pinned a front strut-mount or bearing number to the <b>LX2 facelift</b> car this pass. <b>Verified context:</b> the front suspension is a strut design — the strut assemblies themselves already sit in this catalog as a held entry — and the mount and its bearing are serviced with the strut top; a clunk or binding on steering input at parking speed is the classic mount-bearing symptom. State whether you need the mount, the bearing, or the mount-and-bearing kit when ordering, and confirm by VIN — facelift top-mount geometry is not assumed to match the 2020–2022 car. Grey rows are placeholders only.'
+      },
+{
+        partId: 'high-pressure-fuel-pump', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'High-Pressure Fuel Pump (GDI) — 2023–2025 Hyundai Palisade (LX2 Facelift, 3.8L GDI) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog line pinned the cam-driven high-pressure pump number for the <b>LX2 facelift 3.8L</b> this pass. <b>Verified context:</b> this is a <b>GDI</b> engine — the manual\'s engine-compartment overview labels it <b>3.8 GDI</b> — so fuel delivery is two-stage: the in-tank low-pressure pump (already in this catalog) feeds a cam-driven high-pressure pump that supplies the direct injectors. The two pumps are different parts at very different pressures; never substitute one for the other, and treat every high-pressure line fitting as a torque-and-replace-seal job per the service information. Diagnose rail pressure before replacing — a weak in-tank pump mimics a failed high-pressure pump. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-injector', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Fuel Injectors (GDI, Set of 6) — 2023–2025 Hyundai Palisade (LX2 Facelift, 3.8L GDI V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or injector-maker line pinned the direct-injector number for the <b>LX2 facelift</b> car this pass. <b>Verified context:</b> six <b>gasoline direct injectors</b>, one per cylinder, fed by the high-pressure pump (own held entry) — these are high-pressure GDI injectors, NOT port injectors, and the older Lambda MPI injector numbers do not fit this fuel system. GDI injectors are sealed with single-use Teflon tip seals and retaining hardware in service practice — plan seals with the job, and never pry an injector out against its seal without the proper puller. Confirm the number by VIN and match the connector and spray-tip style against the old injector. Grey rows are placeholders only.'
+      },
+{
+        partId: 'headlight-assembly', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Headlight Assembly — 2023–2025 Hyundai Palisade (LX2 Facelift, LED) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog line pinned a left or right headlamp assembly number for the <b>LX2 facelift</b> this pass, and assemblies split by side and by trim equipment, so none is guessed. <b>Verified context from the manual\'s bulb wattage table (p.2-10):</b> on the facelift car the <b>headlight low beam, high beam and low-beam-assist are all LED</b>, as are the DRL/position lamp and front turn signal — there is no replaceable headlight bulb on this car, which is why the pre-facelift headlight-bulb entry in this catalog stops at 2022. A failed beam on a facelift car means diagnosis of the LED unit and its driver/power feed first, then the assembly. <b>Trap:</b> 2020–2022 housings are a different shape and do NOT fit the facelift front end. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tail-light-assembly', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Tail Light Assembly — 2023–2025 Hyundai Palisade (LX2 Facelift — Type A Bulb / Type B LED Split) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog line pinned a tail-lamp assembly number for the <b>LX2 facelift</b> this pass. <b>Verified context from the manual\'s bulb wattage table (p.2-10):</b> the facelift rear lamps carry a printed <b>Type A / Type B split — tail lamp and tail/stop are Type A P28/8W (28/8W bulb) or Type B LED</b>, and the rear turn signal splits the same way; the <b>reverse lamp is W16W 16W</b> and the high-mounted stop lamp is LED. The manual does not map Type A/B to trim names — look at YOUR lamp before ordering anything: a Type A car may need only a bulb, a Type B car needs the LED unit diagnosed as an assembly. The bulb-level detail already sits in this catalog\'s exterior-light-bulbs entry at 2023–2025 scope. Grey rows are placeholders only.'
+      },
+{
+        partId: 'side-mirror', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Side Mirror (Outside Rearview) — 2023–2025 Hyundai Palisade (LX2 Facelift) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog line pinned a mirror assembly, glass, or cap number for the <b>LX2 facelift</b> this pass, and mirrors split by side and by equipment (power adjust, heating, turn signal, blind-spot and camera content vary). <b>Verified context:</b> the manual\'s instrument-panel fuse table puts the <b>Driver/Passenger Power Side view Mirror</b> on the <b>MODULE 2 (7.5A)</b> circuit with the door modules — check that fuse before condemning a dead power mirror. Order by side, match the connector pin count and the option content of YOUR car, and confirm by VIN — a mirror with different equipment will plug-and-not-play. Grey rows are placeholders only.'
+      },
+{
+        partId: 'door-lock-actuator', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Door Lock Actuator / Latch — 2023–2025 Hyundai Palisade (LX2 Facelift) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog line pinned a door latch/actuator number for the <b>LX2 facelift</b> this pass, and the units split by door position. <b>Verified context:</b> the manual\'s engine-compartment fuse table lists <b>B+5, 50A, feeding the ICU Junction Block (DOOR LOCK)</b> — the lock system\'s main feed — and the instrument-panel table ties the Driver Door Module to the MODULE circuits; if ALL locks die together, check power and the door module first, and only a single dead door points at that door\'s actuator. Match the latch by door, count the cable and connector arrangement against the old unit, and confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'abs-wheel-speed-sensor', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'ABS Wheel Speed Sensor — 2023–2025 Hyundai Palisade (LX2 Facelift) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or sensor-maker (SKF / Standard) line pinned a wheel-speed-sensor number to the <b>LX2 facelift</b> car this pass, and the sensors split by corner and by FWD vs AWD harness routing. <b>Verified context:</b> the car\'s braking system is electronically managed — the manual\'s fuse tables carry the <b>EPB control module on 60A and 40A circuits</b> and the ABS/ESC functions share the same wheel-speed signals, so one failed sensor typically lights ABS, ESC and EPB-related warnings together. Read the fault code to identify the corner before ordering, inspect the harness and tone ring first (road damage and bearing wear mimic sensor failure), and confirm the sensor by VIN and corner. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tie-rod-end', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Tie Rod End (Outer) — 2023–2025 Hyundai Palisade (LX2 Facelift, MDPS Electric Steering) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or steering-maker (Moog / TRW) line pinned an outer tie-rod-end number to the <b>LX2 facelift</b> car this pass. <b>Verified context:</b> steering on this car is <b>MDPS (motor-driven power steering)</b> — the manual\'s fuse table protects the MDPS unit with a <b>100A multi fuse</b> — and there is no hydraulic steering hardware (this catalog\'s power-steering-fluid entry for this car is a verified NONE). Tie rod ends are replaced in axle pairs in good practice, the jam-nut position must be counted off the old inner rod to preserve toe approximately, and a <b>wheel alignment is mandatory</b> after replacement. Confirm thread and taper by VIN and side before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ball-joint', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Ball Joint (Front Lower) — 2023–2025 Hyundai Palisade (LX2 Facelift) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or chassis-maker line pinned a front lower ball-joint number — or settled whether the facelift joint is serviced separately or only with the control arm — for the <b>LX2 facelift</b> car this pass. <b>Verified context:</b> the front control arms already sit in this catalog as a held entry at this scope; on many Hyundai strut suspensions the lower ball joint is part of, or pressed into, that arm, so establish the service level on YOUR car (separate joint vs arm assembly) before ordering either part. Check for play with the suspension loaded per the service information, and never reuse a stretched pinch bolt. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-condenser', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'A/C Condenser — 2023–2025 Hyundai Palisade (LX2 Facelift, R-1234yf) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or condenser-maker (Denso / Spectra) line pinned a condenser number to the <b>LX2 facelift</b> car this pass. <b>Verified context from the manual\'s A/C table (p.2-12):</b> the system is <b>R-1234yf, 850 ± 25 g charge, with PAG compressor lubricant (180 cc)</b> — any condenser replacement is a recover / evacuate / recharge job to that charge weight, with the receiver-drier element and line seals renewed as the service information directs, and PAG oil — never the POE oil used in Hyundai EV systems. Front-end damage is the usual condenser killer on this car; pressure-test before assuming the compressor (own catalog entry) has failed. Grey rows are placeholders only.'
+      },
+{
+        partId: 'radiator-cap', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Radiator Cap — 2023–2025 Hyundai Palisade (LX2 Facelift) — HELD (Pressure Rating Not Printed)',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the facelift owner manual\'s engine-compartment overview lists the <b>radiator cap as item 2</b> and carries its checking procedure (Maintenance, p.9-18 in the 2023 book), but <b>no Hyundai primary source read this pass prints the cap\'s pressure rating or its 25330-series part number</b> — so neither is guessed here, and the generic 1.1-bar figure on aftermarket cap catalogs is NOT presented as this car\'s spec. <b>Service context:</b> never open the cap hot; a cap that vents early or fails to hold pressure causes coolant loss and overheating that mimics a head-gasket failure, so pressure-test the cap and the system together. Read the rating stamped on YOUR car\'s fitted cap and match it exactly. Grey rows are placeholders only.'
+      },
+{
+        partId: 'valve-cover-gasket', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Valve Cover Gaskets (Both Banks) — 2023–2025 Hyundai Palisade (LX2 Facelift, 3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or gasket-maker (Fel-Pro / Mahle) line pinned a valve-cover gasket number for either bank of the <b>LX2 facelift 3.8L</b> this pass. <b>Verified context:</b> this is a <b>V6 — two banks, two covers, two different gaskets</b>; order by bank (left/driver vs right/passenger), never as one generic V6 gasket. <b>Disclosed secondary claims, NOT headlined:</b> retailer guides name a right-bank cover assembly in the 22420-3LFxx family and generic gasket pages recycle the older Lambda 22441-3C710 number — neither was confirmed on a Hyundai primary source for this facelift car, so neither is printed as the number. The valve SPRINGS under these covers are a separate, verified entry (22221-3L310 recall context). Confirm by VIN and bank, and renew the spark-plug tube seals with the gasket where the design uses them. Grey rows are placeholders only.'
+      },
+{
+        partId: 'belt-tensioner', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Drive Belt Tensioner — 2023–2025 Hyundai Palisade (LX2 Facelift, 3.8L V6) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or belt-drive maker (Gates / Litens / INA) line pinned a tensioner assembly number to the <b>LX2 facelift</b> car this pass. <b>Verified context:</b> one serpentine drive belt (already in this catalog) runs this engine\'s accessories, tensioned automatically — there is no manual belt adjustment, so a squealing or fluttering belt on this car points at the tensioner, an idler, or a driven accessory, in that diagnostic order. State whether you need the tensioner assembly, its pulley alone, or both when ordering, spin every idler by hand while the belt is off, and confirm by VIN. <b>Trap:</b> tensioners for the older Lambda applications and for the Telluride are not carried over without a Hyundai source for THIS car. Grey rows are placeholders only.'
+      },
+{
+        partId: 'crankshaft-position-sensor', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Crankshaft Position Sensor — 2023–2025 Hyundai Palisade (LX2 Facelift, 3.8L GDI) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or sensor-maker (NGK / NTK / Denso) line pinned a crankshaft position sensor number to the <b>LX2 facelift 3.8L</b> this pass. <b>Trap, verified from the older cars\' data:</b> the widely cross-listed <b>39310-3C100 family belongs to 2006–2012 Lambda applications</b> — it is documented for those cars only and must NOT be carried onto this engine. A crank-sensor failure on this car typically presents as a crank-no-start or hot stall with a P0335-family code; confirm the code and the sensor\'s signal before replacing, match the connector keying and harness length against the old sensor, and confirm the number by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'camshaft-position-sensor', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+        title: 'Camshaft Position Sensors (D-CVVT) — 2023–2025 Hyundai Palisade (LX2 Facelift, 3.8L GDI) — HELD',
+        oemBrand: 'Hyundai', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or sensor-maker line pinned a camshaft position sensor number — or the intake vs exhaust sensor split — for the <b>LX2 facelift</b> car this pass. <b>Verified context:</b> this engine runs <b>D-CVVT (dual continuously variable valve timing)</b> per Hyundai\'s own engine description for this car, which requires cam-position feedback on the controlled cams — expect more than one cam sensor across the two banks, and intake and exhaust sensors are not assumed interchangeable. Diagnose by the specific bank and position named in the fault code (P0340/P0341 family and their bank-2 equivalents), swap-testing only between truly identical positions, and confirm each number by VIN. Grey rows are placeholders only.'
+      },
+      // Batch 482: Kia Telluride 2023-2025 depth — built 2026-12-09.
+{
+        partId: 'front-differential-fluid', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Front Differential Fluid — 2023–2025 Kia Telluride Facelift (3.8L V6 — NONE Separate: Inside the Transaxle, Serviced as ATF)',
+        oemBrand: 'Kia spec', oemPart: 'NONE — no separate front differential fill; see the transmission-fluid entry (ATF SP4M-1)',
+        rows: [
+          { brand: 'Kia spec', part: 'NONE', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'NONE', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'There is <b>no front differential oil to buy or change separately</b> on the facelift car: the 2024 Telluride owner manual\'s Recommended lubricants and capacities table (read this pass) lists engine oil, ATF, coolant, brake fluid, a <b>rear differential fill (AWD, 0.74 US qt, GL-5 75W/85)</b> and a <b>transfer case fill (AWD, 0.74 US qt, GL-5 75W/85)</b> — and <b>no front differential line at all</b>. On this front-drive-based layout the front differential lives inside the 8-speed automatic transaxle and is lubricated by the ATF itself (SP4M-1 — see the transmission-fluid entry). This entry expands Batch 458\'s 2025-only finding to the full facelift scope on the 2024 manual\'s table. A shop quoting a separate front-diff service on a Telluride is quoting a service this car does not have. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'engine-valve-springs', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Engine Valve Springs — 2023–2025 Kia Telluride Facelift (3.8L V6 — RECALL SC296 on Certain 2024 Cars: Spring 22221-3L310)',
+        oemBrand: 'Kia', oemPart: '22221-3L310 (recall-affected spring — remedy is engine subassembly, see companion)',
+        rows: [
+          { brand: 'Kia', part: '22221-3L310', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: '22221-3L310', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Recall entry — check your VIN before anything else:</b> under Kia campaign <b>SC296 (NHTSA 24V-077)</b>, certain <b>2024</b> Tellurides built <b>October 1 – December 6, 2023</b> (2,872 cars) received valve springs — Kia part <b>22221-3L310</b>, supplier Daewonkangup per Kia\'s Part 573 filing — whose surfaces were damaged in manufacturing; a spring can fatigue-crack and break, causing loss of drive power and possibly a hole in the block. Kia\'s remedy is NOT a spring swap: dealers replace the <b>engine subassembly free of charge</b>. The spring number is headlined only as the recall-identified part — it is not a DIY buy recommendation, and springs are not serviced individually on this engine in the field. 2023 and 2025 cars are not in SC296; a broken-spring symptom (sudden misfire, power loss, metallic noise) on ANY year is a stop-and-tow event, not a parts order. Check status at nhtsa.gov/recalls or Kia Customer Care. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-drain-plug-gasket', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Oil Drain Plug Gasket (Crush Washer) — 2023–2025 Kia Telluride Facelift (3.8L V6 — M14-1.5 Plug; Kia Gasket Number HELD)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion (plug thread M14-1.5)',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly on the number:</b> no Kia catalog page tying a gasket number to the facelift Telluride was verified this pass, so none is headlined. <b>Verified context:</b> the drain plug thread is <b>M14-1.5</b> — Dorman\'s own fitment data for its 090-033 plug family names the 2020–2025 Kia Telluride outright (maker catalog, carried from Batch 458) — and the plug itself is a separate entry in this catalog. <b>Why the circulating number is not printed:</b> the Hyundai/Kia gasket family number 21513-23001 that follows this thread around the internet was never tied to THIS car in a Kia source — family resemblance is not verification, the same rule that held the plug\'s own OE number in Batch 458. Practical rule: fit a <b>fresh crush washer at every oil change</b>, never reuse a distorted one — a weeping plug on this car is a washer problem far more often than a plug problem. Confirm the gasket number by VIN at a Kia parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'purge-control-valve', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Canister Purge Control Solenoid Valve (PCSV) — 2023–2025 Kia Telluride Facelift (3.8L V6) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia/Mobis catalog line pinning a purge valve number to the facelift Telluride was verified this pass, so none is headlined. <b>Verified system context (Kia owner manual, Emission control system):</b> fuel vapors stored in the carbon canister are drawn into the intake surge tank through the <b>Purge Control Solenoid Valve</b>, controlled by the ECM — closed while the engine is cold at idle, opening as it warms. A PCSV stuck open is a constant vacuum/vapor leak (rough idle, lean or rich-at-idle codes, hard start after refueling); stuck closed it fails the EVAP purge test. <b>Disclosed secondary candidate, NOT headlined:</b> diagnostic secondary sources name 28910-3L135 for the 2020–2026 Telluride — plausible on the unchanged 3.8L, but it rests on no Kia catalog page retrieved this pass, and the older 28910-3C200 valve belongs to earlier 3.8L cars and must not be substituted on engine-size logic. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-filler-cap', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Fuel Filler Cap — 2023–2025 Kia Telluride Facelift (3.8L V6 — Genuine Kia Cap Required; Number HELD)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly on the number:</b> no Kia catalog page tying a cap number to the facelift Telluride was verified this pass. <b>Verified from the Kia owner manual:</b> the cap installs clockwise until it <b>clicks one time</b> — if it is not tightened to the click, the engine warning light can illuminate — and the manual warns in plain words: <b>if the fuel filler cap requires replacement, use only a genuine Kia cap or the equivalent specified for your vehicle; an incorrect cap can cause a serious malfunction of the fuel system or emission control system</b>. The vapor hose and fuel filler cap are scheduled-inspection items in the same manual. <b>Disclosed secondary candidate, NOT headlined:</b> diagnostic secondary sources name 31010-S9000 as this car\'s cap — it was not confirmed on a Kia dealer catalog page this pass, so it is recorded here as a lead only. A loose or failed-seal cap is the first suspect on an EVAP large-leak code (P0455) before any valve is condemned. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-injector', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Fuel Injectors (GDI, Set of 6) — 2023–2025 Kia Telluride Facelift (3.8L V6) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia/Mobis catalog line pinning an injector number to the facelift Telluride was verified this pass, so none is headlined. <b>Verified context:</b> this is a gasoline direct-injection engine (the manual\'s own engine designation is (Gasoline) 3.8 GDi) — six high-pressure injectors seated directly in the combustion chambers, fed by the engine-driven high-pressure pump (separate entry in this catalog). GDI injectors use <b>single-use Teflon combustion seals</b>: an injector that comes out goes back with new seals fitted with the correct sizing tool, or it will leak compression and fuel — seal discipline is part of the job, not an extra. Access is under the intake plenum, so the plenum gaskets are disturbed on this job too. <b>Disclosed secondary candidates, NOT headlined:</b> diagnostic sources name 35310-3L200 (superseding 35310-3L000, with a 35310-3L210 also circulating) for the 2020–2025 car — none confirmed on a Kia catalog page this pass. Diagnose circuit vs leak faults before ordering; confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'evap-canister', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'EVAP Vapor Canister (Charcoal Canister) — 2023–2025 Kia Telluride Facelift (3.8L V6) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page pinning a canister number to the facelift Telluride was verified this pass, so none is headlined. <b>Verified system context (Kia owner manual):</b> the facelift car\'s evaporative system includes the <b>Onboard Refueling Vapor Recovery (ORVR)</b> system — the carbon canister absorbs fuel vapors from the tank, including refueling vapors, and stores them until the PCSV draws them into the intake to be burned. A canister is condemned on evidence — fuel-soaked from repeated overfilling (topping off past the click floods it), cracked housing, or a failed leak test after the cap, purge valve and close valve have been proven — not on a code alone. Never blow shop air through a canister to \'clean\' it. Confirm the number by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'canister-close-valve', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Canister Close Valve (EVAP Vent Valve) — 2023–2025 Kia Telluride Facelift (3.8L V6) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog line pinning a canister close valve number to the facelift Telluride was verified this pass, so none is headlined. <b>Verified context:</b> the close valve is the EVAP system\'s vent gate at the canister — normally open so the tank breathes through the canister, it must close on ECM command to seal the system for the leak test; a valve stuck open (or a perished seal or a spider-blocked vent hose) makes every EVAP leak test fail, and a valve stuck closed makes refueling burp and click off. It lives at the canister, exposed to road splash and dust — connector corrosion and a clogged vent filter are as common as valve failure, so test the circuit and the vent path before ordering the valve. No secondary candidate is printed: none for this valve on this car met even the disclosure bar this pass. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'throttle-body', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Throttle Body (Electronic Throttle Control) — 2023–2025 Kia Telluride Facelift (3.8L V6) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page pinning a throttle body number to the facelift Telluride was verified this pass, so none is headlined — a retailer listing for an upper intake manifold \'with throttle body\' under a 29210- family number was seen in search and is NOT used: a bundled used-part listing is not a Kia catalog verification, and the manifold and throttle body are separate service parts. <b>Context:</b> the 3.8L uses electronic throttle control (no cable); the throttle body sits at the intake plenum entry, and carbon at the bore and plate edge is the usual cause of a hunting idle on a GDI car — clean before condemning, never force the plate open by hand with the connector live, and expect an idle relearn after service. Confirm the number by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'camshaft-position-sensor', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Camshaft Position Sensors — 2023–2025 Kia Telluride Facelift (3.8L V6) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog or NGK/NTK maker catalog line pinning a camshaft position sensor number to the facelift Telluride was verified this pass, so none is headlined. <b>Context:</b> the dual-overhead-cam Lambda II runs cam sensors on both banks, intake and exhaust — up to four sensors that may or may not share one number; correlation codes (P0016–P0019 family) point at the timing system as often as at a sensor, so a sensor is swapped on a scope/pattern test or a known-good swap, not on the code alone. <b>Trap:</b> the 39350-2Bxxx cam sensor family that fills search results belongs to Kia\'s four-cylinder cars — a 39350- prefix is a parts family, not a fitment. Confirm each position\'s number by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'crankshaft-position-sensor', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Crankshaft Position Sensor — 2023–2025 Kia Telluride Facelift (3.8L V6) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog or maker catalog line pinning a crankshaft position sensor number to the facelift Telluride was verified this pass, so none is headlined. <b>Context:</b> the crank sensor is the engine\'s primary speed/position signal — its failure is a crank-no-start or a stall with a dead tachometer, and on this engine it reads a tone wheel at the crank; oil contamination at the connector and harness chafe are worth ruling out before the sensor itself. <b>Trap:</b> search results for a Kia 39180- number return the 39180-3E100 sensor of the older G6EA-generation V6 cars — an engine-family ancestor is not this engine, and that number is not carried over. Confirm by VIN, and check the tone wheel for damage whenever the sensor is out. Grey rows are placeholders only.'
+      },
+{
+        partId: 'blower-motor', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'HVAC Blower Motor (Front) — 2023–2025 Kia Telluride Facelift — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page pinning a front blower motor number to the facelift Telluride was verified this pass, so none is headlined. <b>Disclosed maker-catalog context:</b> blower maker application data (the MOCA 700258 cross) lists the <b>2020–2024 Kia Telluride 3.8L</b> among its fitments and crosses several 97113- family OE numbers (97113-1U000 / 97113-2B005 / 97113-B8000 among them) — a cross that lumps multiple OE numbers cannot say which one the facelift car takes, which is exactly why this entry is held rather than picking one. Diagnose first: a blower dead on all speeds is usually power, ground or the motor; dead on some speeds points at the control/resistor side; and a clogged cabin filter (own entry) strangles airflow with a healthy motor. The motor is accessed from under the passenger side of the dash. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'transmission-mount', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Transmission (Transaxle) Mount — 2023–2025 Kia Telluride Facelift (3.8L V6, 8-Speed Automatic) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page pinning a transaxle mount number to the facelift Telluride was verified this pass, so none is headlined. <b>Context:</b> the transaxle mount works with the engine mount (separate entry in this catalog at this same scope) as one system — a collapsed mount on either side shows as a clunk on throttle tip-in and on Drive/Reverse engagement, and excess movement that stresses the CV axles and exhaust flex. Replace a failed mount and then re-check its partners: a new mount next to a collapsed one inherits the movement and fails early. <b>Disclosed retailer-only lead, NOT headlined:</b> used-parts listings pair a 21830-S8400 transaxle-side number with a 21810-S8300 engine mount for the pre-facelift car — retailer evidence, unverified for the facelift, and not printed as this car\'s number. Support the transaxle correctly before unbolting, and confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'sway-bar-bushing', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Sway Bar Bushings (Front) — 2023–2025 Kia Telluride Facelift (3.8L V6) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page pinning a front stabilizer bushing number — or the bar diameter that decides it — to the facelift Telluride was verified this pass, so neither is headlined. <b>Context:</b> bushings are sized to the bar, and the facelift range is trim-split underneath (X-Line/X-Pro cars sit 10 mm higher per Kia Media, carried in this catalog\'s strut-mount entry), so a bushing bought on model name alone can be a bar-diameter guess. Worn bushings knock over broken pavement in a straight line; the links (own entries) knock too — prove which by prying the bar with the suspension loaded. <b>Measure before ordering:</b> wrap the bar with a caliper or an open-end wrench set at the bushing and order by that diameter plus VIN. Bushings are replaced as a pair on the bar. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ball-joint', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Lower Ball Joints — 2023–2025 Kia Telluride Facelift (3.8L V6 — Carried in the Control Arm; Number HELD)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog line pinning a ball joint number to the facelift Telluride was verified this pass, so none is headlined. <b>Verified context from this catalog\'s own control-arm research:</b> the front lower control arms are assemblies <b>carrying the lower ball joint</b> and the compliance bushings — on this car a worn lower ball joint is therefore normally serviced as the arm assembly (see the control-arm entry), not as a press-in joint, and any source selling a standalone joint for this car must prove it against the arm on YOUR car before money changes hands. Play is checked with the joint loaded correctly for its design; a torn boot alone on a tight joint is a watch item, play is a replace-now item on a three-row SUV. Order by side, confirm by VIN, alignment afterwards. Grey rows are placeholders only.'
+      },
+{
+        partId: 'brake-master-cylinder', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Brake Master Cylinder — 2023–2025 Kia Telluride Facelift — HELD (DOT-4 LV System)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page pinning a master cylinder number to the facelift Telluride was verified this pass, so none is headlined. <b>Verified system context (2024 owner manual):</b> the brake system it feeds runs <b>SAE J1704 DOT-4 LV / ISO 4925 Class-6 / FMVSS 116 DOT-4</b> fluid, as required — never DOT 5, and never a DOT-3 top-up habit on this car (see the brake-fluid entry, whose Telluride split year is 2022, not the Palisade\'s 2023). A master cylinder is condemned on a sinking pedal with no external leak and no air in the system — internal seal bypass — after the booster and the ABS unit are ruled out; a pedal that sinks only with the engine running can be booster-side. Bench-bleed any new unit before fitting and budget a full system bleed with the specified fluid. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'liftgate-support-strut', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Liftgate / Power Tailgate Supports — 2023–2025 Kia Telluride Facelift — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page pinning a liftgate support number to the facelift Telluride was verified this pass, so none is headlined. <b>Context:</b> the facelift car\'s tailgate is a power unit on most trims (the owner manual covers the power tailgate and its emergency release) — on a power tailgate the supports are part of a driven system, and a gate that drifts down, struggles to open or reverses mid-travel can be a weak support, a spindle/drive fault, or an obstruction-sensor input, in that diagnostic order; do not condemn the drive unit for a tired strut, or a strut for a drive fault. Trims differ, so a support bought on model name alone is a guess. Read the number off the support body on the car and confirm by VIN and trim. Grey rows are placeholders only.'
+      },
+{
+        partId: 'washer-reservoir', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Windshield Washer Reservoir — 2023–2025 Kia Telluride Facelift — HELD (Level-Sensor Split)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page pinning a washer reservoir number to the facelift Telluride was verified this pass, so none is headlined. <b>The split that forces care, disclosed from secondary sources:</b> replacement-reservoir data for the 2020–2025 Telluride shows TWO variants — a basic tank-and-cap version and a version including the <b>fluid level sensor</b> (and pump) — told apart by whether YOUR tank carries the level-sensor electrical connector, behind the passenger-side fender liner. Order the variant your car is wired for: the sensor version on a car without the harness wastes money, and the basic version on a wired car leaves a low-washer warning with no sender. The washer fluid itself is a spec entry in this catalog; the pump is serviced with the tank on most replacements. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'coolant-reservoir', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Coolant Reservoir (Surge Tank) — 2023–2025 Kia Telluride Facelift (3.8L V6) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page pinning a coolant reservoir number to the facelift Telluride was verified this pass, so none is headlined. <b>Verified context:</b> the reservoir is item 1 in the owner manual\'s engine-compartment layout and is the level-check and top-up point for a system of <b>approx. 12.2 L of phosphate-based ethylene glycol coolant</b> (2024 manual) — the Telluride prints that capacity consistently, unlike its Palisade twin\'s conflicting books (see the coolant entry). A reservoir is replaced for cracks, a failed cap seal surface, or contamination you cannot flush out — but a falling level is a leak hunt first (hoses, pump, radiator), not a tank order. The pressure cap\'s own entry is in this catalog (radiator-cap). Use only distilled/deionized water for mixing, per the manual. Confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'radiator-hoses', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+        title: 'Radiator Hoses (Upper & Lower) — 2023–2025 Kia Telluride Facelift (3.8L V6) — HELD',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page and no Gates/Dayco maker catalog line pinning upper and lower hose numbers to the facelift Telluride was verified this pass, so none is headlined. <b>Context:</b> upper and lower hoses are separate molded parts, shaped to this engine bay — a universal flex hose is not a substitute on a modern SUV. Hoses are condemned on condition, not mileage alone: swelling or oil-softening, cracking at the clamps, a crunchy feel (electrochemical degradation) in the middle of the run, or weeping at the necks. Any hose disturbance is the moment to inspect the reservoir, cap and thermostat housing area (own entries) and to refill with the specified phosphate-based coolant (approx. 12.2 L system) rather than topping a drained system with water. Match the old hose\'s shape bend-for-bend before fitting. Confirm both numbers by VIN. Grey rows are placeholders only.'
+      },
+      // Batch 483: Ford Bronco 2021-2025 depth — built 2026-12-09.
+{
+        partId: 'wiper-blades-rear', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Rear Wiper Blade — 2021–2025 Ford Bronco (U725 — Motorcraft WW-801)',
+        oemBrand: 'Motorcraft', oemPart: 'WW-801',
+        rows: [
+          { brand: 'Motorcraft', part: 'WW-801', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-801', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Rear-glass blade on hard-top Broncos — Motorcraft <b>WW-801</b>, printed in the Motorcraft Parts table of every Bronco owner\'s manual read (2021, 2022, 2023) for BOTH the 2.3L and the 2.7L, alongside the front pair WW-1703 (own entry under wiper-blades). The rear wiper is fitted with the hard top; soft-top-only trucks may have no rear wiper to service. <b>Trap:</b> the Bronco Sport\'s rear blade is a different part — the two Broncos share almost nothing. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-compressor-oil', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'A/C Compressor Oil — 2021–2025 Ford Bronco (U725 — Motorcraft YN-35 PAG, 2.71 fl oz / 80 ml Total)',
+        oemBrand: 'Motorcraft', oemPart: 'YN-35 (R-1234yf PAG Oil) — 2.71 fl oz (80 ml)',
+        rows: [
+          { brand: 'Motorcraft', part: 'YN-35', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'YN-35', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Bronco owner\'s manual\'s Air Conditioning System Capacity and Specification table (2024 manual, p.484, one table for ALL variants; the 2023 manual\'s 3.0L table prints the same figures) specifies refrigerant oil <b>Motorcraft R-1234yf Refrigerant PAG Oil, YN-35</b>, specification <b>WSS-M2C300-A2</b>, total system oil <b>2.71 fl oz (80 ml)</b>, with refrigerant <b>R-1234yf YN-33-A, 19.4 oz (0.55 kg)</b> (WSS-M17B21-A; refrigerant itself is the ac-refrigerant entry). The 80 ml is the TOTAL system charge, not a per-component add — replace only the oil drained with a removed component, measured. <b>Trap:</b> YN-35 is the R-1234yf PAG oil; the older R-134a PAG oils (YN-12 family) are NOT this truck\'s oil. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid-manual', make: 'Ford', model: 'Bronco', engine: '2.3L EcoBoost', y0: 2021, y1: 2025,
+        title: 'Manual Transmission Fluid (7-Speed) — 2021–2025 Ford Bronco (2.3L EcoBoost — Motorcraft XT-11-QDC, 2.5 qt)',
+        oemBrand: 'Motorcraft', oemPart: 'XT-11-QDC (Dual Clutch Transmission Fluid, WSS-M2C200-D2) — 2.5 US qt (2.4 L)',
+        rows: [
+          { brand: 'Motorcraft', part: 'XT-11-QDC', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XT-11-QDC', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '7-speed manual cars only — the manual gearbox is offered only with the 2.3L, so this entry is engine-scoped. The Bronco owner\'s manual\'s Manual Transmission Fluid Capacity and Specification table (2022 manual p.415; 2023 manual p.481, identical) specifies <b>Motorcraft Dual Clutch Transmission Fluid, XT-11-QDC</b>, specification <b>WSS-M2C200-D2</b>, capacity <b>2.5 qt (2.4 L)</b> approximate total — and prints Ford\'s note verbatim in substance: <b>transmission oil is filled-for-life, with no requirement to service it</b>. <b>Traps:</b> the name says "Dual Clutch" but this IS the Bronco manual\'s specified fluid — do not substitute a MERCON automatic fluid, a generic 75W-90 gear oil, or the automatic\'s MERCON ULV (XT-12-QULV, own transmission-fluid entry). Ford\'s scheduled maintenance nonetheless lists a manual-transmission fluid change at 150,000 miles. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'clutch-fluid', make: 'Ford', model: 'Bronco', engine: '2.3L EcoBoost', y0: 2021, y1: 2025,
+        title: 'Clutch Fluid — 2021–2025 Ford Bronco (7-Speed Manual, 2.3L — DOT 4 LV, Shares the Brake Reservoir)',
+        oemBrand: 'Motorcraft', oemPart: 'DOT 4 LV (WSS-M6C65-A2) — fill as required, shared brake/clutch reservoir',
+        rows: [
+          { brand: 'Motorcraft', part: 'DOT 4 LV brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'DOT 4 LV brake fluid', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry, 7-speed-manual (2.3L) cars only. The Bronco owner\'s manual\'s Clutch Fluid Capacity and Specification section states in full: <b>"The clutch and brake systems share the same fluid reservoir. See Brake Fluid Specification"</b> — there is no separate clutch reservoir and no separate clutch capacity; quantity is <b>fill as required</b>. The fluid is therefore the manual\'s brake fluid: <b>Motorcraft DOT 4 LV High Performance Motor Vehicle Brake Fluid</b>, specification <b>WSS-M6C65-A2</b> (the same fluid as this catalog\'s brake-fluid entry). A sinking clutch pedal with a low shared reservoir is a leak in one of the two systems — find it before topping up. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-specs', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Engine Specifications — 2021–2025 Ford Bronco (2.3L & 2.7L EcoBoost — 10.0:1, Plug Gap 0.028–0.031 in)',
+        oemBrand: 'Ford spec', oemPart: '2.3L: 138 in³ (2,261 cm³), firing order 1-3-4-2 · 2.7L: 165 in³ (2,700 cm³), firing order 1-4-2-5-3-6',
+        rows: [
+          { brand: 'Ford spec', part: 'Engine specifications (2.3L / 2.7L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'Engine specifications (2.3L / 2.7L)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Bronco owner\'s manual\'s Engine Specifications tables (2022 manual, Capacities and Specifications): <b>2.3L EcoBoost</b> — compression ratio <b>10.0:1</b>, displacement <b>138 in³ (2,261 cm³)</b>, firing order <b>1-3-4-2</b>; <b>2.7L EcoBoost</b> — compression ratio <b>10.0:1</b>, displacement <b>165 in³ (2,700 cm³)</b>, firing order <b>1-4-2-5-3-6</b>. Both engines: <b>coil-on-plug ignition</b> and spark plug gap <b>0.028 in (0.7 mm) – 0.031 in (0.8 mm)</b> — the gap figure that governs the spark-plugs entries. The 3.0L Raptor\'s table sits in the same manual section from 2022 on; its figures were not read into this entry, so nothing here is stated for the 3.0L. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Fuel — 2021–2025 Ford Bronco (U725 — 87 AKI Minimum / 91 AKI Best Performance; Tank 16.9 gal 2-Door / 20.8 gal 4-Door)',
+        oemBrand: 'Ford spec', oemPart: 'Unleaded 87 AKI minimum (91 AKI for best performance) — 16.9 US gal (2-door) / 20.8 US gal (4-door)',
+        rows: [
+          { brand: 'Ford spec', part: '87 AKI min / 91 AKI best', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: '87 AKI min / 91 AKI best', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — Ford\'s Bronco Technical Specifications (Ford Media, 2021 and 2026 sheets, identical) list fuel tank capacity <b>16.9 gal on the 2-door and 20.8 gal on the 4-door</b> (the Raptor is 4-door only, 20.8 gal), and the owner\'s manual\'s Fuel section sets <b>87 AKI regular unleaded as the minimum</b> with <b>91 AKI premium for best overall vehicle and engine performance</b> — the EcoBoosts run on 87 but give up power doing it. <b>Disclosed conflict:</b> a secondary site claims the 2025 4-door tank grew to 21.5 gal; no Ford document read supports that and Ford\'s own current tech specs still print 20.8 gal, so 20.8 is headlined and the claim is noted, not adopted. E85 is NOT approved for these engines. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel-pump', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Fuel Pump & Sender Assembly (In-Tank) — 2021–2025 Ford Bronco (U725 — MB3Z-9H307-U / -V by Body & Engine)',
+        oemBrand: 'Ford', oemPart: 'MB3Z-9H307-U / MB3Z-9H307-V (confirm by VIN)',
+        rows: [
+          { brand: 'Ford', part: 'MB3Z-9H307-U', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'MB3Z-9H307-V', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'In-tank low-pressure pump and sender assembly (the fuel delivery module; the in-tank filter is part of it — see the fuel-filter entry). Ford\'s own Bronco parts catalog (ford.com, Bronco Fuel System page) lists <b>MB3Z9H307U</b> "Fuel Pump and Sender In Tank, Includes Gauge Sending Unit" and a 3.0L-tagged <b>MB3Z9H307V</b> — the suffix varies by body style / tank and engine (2-door 16.9 gal vs 4-door 20.8 gal tanks), so <b>confirm the suffix by VIN before ordering</b>; earlier suffixes (-E, -Q) are superseded into this family per secondary catalog data. <b>Recall first:</b> Ford recall <b>25S75</b> (NHTSA 25V455) covers certain 2021–2023 Broncos built 07/01/2021–07/30/2022 (109,881 vehicles) for low-pressure fuel pump failure — check your VIN before paying for a pump. This is the LOW-pressure in-tank pump; the engine-mounted high-pressure direct-injection pump is a different part. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-hose', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Brake Hydraulic Hose — 2021–2025 Ford Bronco (U725 — Motorcraft BRHR-349)',
+        oemBrand: 'Motorcraft', oemPart: 'BRHR-349',
+        rows: [
+          { brand: 'Motorcraft', part: 'BRHR-349', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'BRHR-349', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Flexible brake hydraulic hose — <b>Motorcraft BRHR-349</b> (Ford BRHR349), listed on Ford\'s own Bronco Brake Hydraulics catalog page (ford.com, Bronco selected). Hoses are position-specific in service even where the Motorcraft line is shared — match the hose coming off (front vs rear, side, length and bracket) and confirm by VIN before fitting. Any hose swap opens the hydraulic system: bleed the corner and check for leaks at full steering lock and full suspension droop, the two positions that stress a Bronco\'s front hoses off-road. Lifted trucks may need longer hoses than stock — a stock-length BRHR-349 is not a lift part. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'cooling-fan', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Engine Cooling Fan — 2021–2025 Ford Bronco (U725 — RF876 7-Speed Manual / RF456 3.0L / RF889)',
+        oemBrand: 'Motorcraft', oemPart: 'RF876 / RF456 / RF889 (by variant — confirm by VIN)',
+        rows: [
+          { brand: 'Motorcraft', part: 'RF876', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'RF456', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Electric cooling fan motor and assembly — Ford\'s Bronco Engine Cooling catalog page (ford.com, Bronco selected) splits this truck three ways: <b>RF876</b> "Engine Cooling Fan Motor and (7-MT)" for the 7-speed-manual cars, <b>RF456</b> "Engine Cooling Fan Motor and – 3.0L" (Ford MB3Z8C607C) for the Raptor, and <b>RF889</b> fan motor and assembly on the same page. The automatic 2.3L / 2.7L fitment was not separately tagged on the page read, so <b>confirm your variant by VIN</b> rather than assuming RF889. <b>Trap:</b> the 7-MT fan is its own part — a manual-transmission Bronco does not take the automatic\'s fan. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'heater-hose', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Heater Hose — 2021–2025 Ford Bronco (U725 — 2.7L MB3Z-18N344-B / 2.3L RB3Z-18N344-B)',
+        oemBrand: 'Ford', oemPart: 'MB3Z-18N344-B (2.7L) / RB3Z-18N344-B (2.3L)',
+        rows: [
+          { brand: 'Ford', part: 'MB3Z-18N344-B', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'RB3Z-18N344-B', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Heater water hose — Ford\'s Bronco Heater Repair Parts catalog page (ford.com, Bronco selected) lists the engine-split pair: <b>MB3Z18N344B</b> "Hose Heater Water – 2.7L" and <b>RB3Z18N344B</b> "Heater Water Hose – 2.3L". The same page carries a family of related heater / coolant hoses with their own numbers (MB3Z18472-series connectors and outlet hoses, split further by 7-MT) — <b>match the exact hose by routing, not by the family name</b>, and confirm by VIN. The 3.0L Raptor\'s heater hose was not separately tagged on the page read. Refill with the VC-13 Yellow coolant of the coolant-antifreeze entry after any hose swap. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'pcv-valve', make: 'Ford', model: 'Bronco', engine: '2.3L EcoBoost', y0: 2021, y1: 2025,
+        title: 'PCV Valve (Air-Oil Separator Assembly) — 2021–2025 Ford Bronco (2.3L EcoBoost) — HELD',
+        oemBrand: 'Motorcraft', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Ford dealer catalog page pinned the Bronco\'s PCV / separator number this pass, so none is headlined. <b>Verified context:</b> on the 2.3L the PCV valve is <b>integrated in the air-oil separator assembly</b> — there is no standalone screw-in PCV valve to buy; the separator sits under the intake manifold (manifold and the liquid-to-liquid oil cooler come off to reach it), and it is serviced as the assembly with a new gasket. <b>Disclosed secondary candidate, not headlined:</b> an owner\'s documented separator swap on an actual 2021 Bronco 2.3L names Ford <b>K2GZ-6A785-A / Motorcraft EV-297</b> for the assembly — plausible (the 6A785 base number is Ford\'s crankcase-vent separator family) but confirmed only at forum / retailer level, so confirm by VIN at a Ford counter before ordering. The 2.7L / 3.0L separators are different parts again and no candidate was verified for them. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oxygen-sensor-downstream', make: 'Ford', model: 'Bronco', engine: '2.3L EcoBoost', y0: 2021, y1: 2025,
+        title: 'Oxygen Sensor — Downstream (Post-Catalyst) — 2021–2025 Ford Bronco (2.3L EcoBoost) — HELD',
+        oemBrand: 'Motorcraft', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Ford or Motorcraft catalog line pinned a downstream sensor number to the <b>Bronco 2.3L</b> this pass. <b>Verified context:</b> the 2.3L is a single-bank engine — one downstream (Bank 1 Sensor 2, catalyst monitor) sensor behind the catalytic converter; it only monitors catalyst efficiency and does not trim fuel. <b>Disclosed secondary candidate, not headlined:</b> a repair guide names <b>Motorcraft DY-1609 (Ford K2GZ-9G444-D)</b> for the 2.0L / 2.3L downstream position across Edge / Bronco / Ranger — consistent but retailer-tier only, so confirm by VIN. <b>Trap:</b> <b>DY-1503</b> is the F-150 2.7L\'s downstream sensor — a different vehicle, not evidence for this truck, and the V6 Broncos use different sensors again. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oxygen-sensor-upstream', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Oxygen Sensor — Upstream (Pre-Catalyst) — 2021–2025 Ford Bronco (U725) — HELD',
+        oemBrand: 'Motorcraft', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Ford dealer catalog page or Motorcraft catalog line pinned an upstream sensor number to the full-size Bronco this pass, for any engine. <b>Verified context:</b> the upstream sensors are the fuel-trim sensors — <b>one on the 2.3L</b> (single bank) and <b>one per bank on the 2.7L / 3.0L V6s</b> — wideband-style sensors ahead of the catalysts, and they are engine- and bank-specific, so a single headline number would be wrong even if a candidate existed. Retailer sensor listings for "Bronco" overwhelmingly resolve to Bronco Sport or classic-Bronco parts and were rejected. Confirm the sensor by VIN, engine and bank at a Ford parts counter, and match the connector and lead length against the old sensor. Grey rows are placeholders only.'
+      },
+{
+        partId: 'radiator', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Radiator — 2021–2025 Ford Bronco (U725) — HELD',
+        oemBrand: 'Ford', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> Ford\'s Bronco Engine Cooling catalog page lists the fans, pumps and hoses around the radiator but no radiator SKU was read off a Ford primary source this pass, so no Ford number is headlined. <b>Maker-verified upgrades that DO exist for this truck:</b> Mishimoto\'s own catalog lists its performance aluminum radiator <b>MMRAD-BR-21</b> for the 2021–2024 Bronco 2.3L / 2.7L, and CSF lists its heavy-duty all-metal radiator for the 2021+ Bronco / Ranger 2.3L & 2.7L — both are upgrade parts, not the OE number. <b>Disclosed, not adopted:</b> a CSF page gives OEM cross MB3Z-8005-A for the Ranger Raptor application; the Bronco and Ranger share a platform but that cross was not pinned to the Bronco by Ford, so it is not headlined here. Confirm the OE radiator by VIN (tow / cooling packages differ). Grey rows are placeholders only.'
+      },
+{
+        partId: 'coolant-reservoir', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Coolant Reservoir (Degas Bottle) — 2021–2025 Ford Bronco (U725) — HELD',
+        oemBrand: 'Ford', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Ford catalog page pinned the Bronco\'s coolant reservoir (pressurized degas bottle) number this pass. <b>Verified context from Ford\'s Bronco pages:</b> the parts AROUND the bottle are catalogued — overflow hoses <b>KM7042</b> (2.3L, 7-MT) and <b>KM7043</b> (2.7L), overflow hose NB3Z8063D, and the reservoir seal <b>RTS1073</b> — and the bottle is capped by the RS-531-family pressure cap of this catalog\'s radiator-cap entry; a bottle that no longer holds pressure mimics a leak, so pressure-test the cap before condemning the tank. <b>Trap:</b> FL3Z8A080A, the tank that surfaces in Ford searches, is an F-150 reservoir — not this truck\'s part. Confirm the bottle by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oil-drain-plug', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Oil Drain Plug — 2021–2025 Ford Bronco (U725) — HELD (Two Ford Candidates, Engine Mapping Unpinned)',
+        oemBrand: 'Ford', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> Ford\'s Bronco Engine catalog page (ford.com, Bronco selected) lists TWO oil drain plugs — <b>EJ7Z6730B</b>, described "Engine Oil Drain Plug Pan – M12 × 1.75", and <b>ML3Z6730B</b> "Plug Oil Drain" — but the page does not state which Bronco engine takes which, and the engines\' sump arrangements differ, so neither number is headlined against an engine here. <b>Do not guess by thread alone:</b> match the plug that comes out of YOUR pan (thread, head style and seal type) and confirm by VIN. The drain-plug gasket / seal question rides with the plug — see the oil-drain-plug-gasket scope in this catalog\'s other Ford entries for the replace-at-every-change practice. Grey rows are placeholders only.'
+      },
+{
+        partId: 'sway-bar-link', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Sway Bar Link (Front Stabilizer Link) — 2021–2025 Ford Bronco (U725) — HELD',
+        oemBrand: 'Ford', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Ford or MOOG catalog number was pinned to the full-size Bronco\'s front stabilizer links this pass — retailer "Bronco" link listings resolve to Bronco Sport parts (the L1MZ family) and were rejected. <b>Verified context (Ford Performance instruction sheet M-18000-B2/B2A, a Ford document for this truck):</b> the links use low-friction ball joints with low breakaway torque, the link nuts are <b>single-use — remove and discard, fit new</b> — and the torque is <b>122 lb-ft (165 Nm)</b> at the link nuts. <b>System split:</b> Badlands / Sasquatch trucks carry the hydraulic front sway-bar DISCONNECT — links and service differ around that actuator, and Raptor links differ again; confirm by VIN and trim. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tie-rod-end', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Tie Rod End (Outer) — 2021–2025 Ford Bronco (U725) — HELD (HOSS Rack Split)',
+        oemBrand: 'Ford', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Ford or maker catalog number was pinned to the full-size Bronco\'s outer tie rod ends this pass. <b>Verified context:</b> Ford Performance\'s Bronco sheet (M-18000-B2/B2A) torques the outer tie-rod end nut to <b>46 lb-ft (63 Nm)</b> with a new nut, and the maker literature for this truck (ICON\'s U725 tie-rod documentation) records the stock tie rods\' <b>14 mm adjustment threads</b> as the known weak point off-road. <b>The split that forces the hold:</b> steering racks differ by package — HOSS 1.0 / 2.0 standard racks vs the HOSS 3.0 severe-duty rack (Wildtrak, optional on 2025 Badlands, standard Raptor) take different tie rods, and Raptor rods differ again. Order by VIN and rack, count the old rod\'s exposed threads before removal, and align the truck afterwards. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ball-joint', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Ball Joints (Front Upper & Lower) — 2021–2025 Ford Bronco (U725) — HELD',
+        oemBrand: 'Ford', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Ford or MOOG catalog number was pinned to the Bronco\'s front ball joints this pass, and whether a joint is serviced separately or only with its control arm was not confirmed from a Ford source — so no number and no service claim is headlined. <b>Verified context (Ford Performance instruction sheet M-18000-B2/B2A):</b> the front suspension is a twin-A-arm layout with the knuckle separated using Ford tool 204-592 (lower-arm ball joint separator); fastener torques are <b>upper ball joint nut 46 lb-ft (63 Nm)</b> and <b>lower ball joint nut 85 lb-ft (115 Nm)</b>, with new nuts. Check joint play with the suspension loaded correctly for the joint being tested — the upper and lower joints are not checked the same way. Confirm serviceability and numbers by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'brake-master-cylinder', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+        title: 'Brake Master Cylinder — 2021–2025 Ford Bronco (U725) — HELD (Repair Kits Catalogued, Cylinder Split by Transmission)',
+        oemBrand: 'Ford', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no complete master-cylinder number was read off a Ford primary source this pass. <b>Verified context from Ford\'s Bronco Brake Hydraulics catalog page:</b> Ford services this cylinder by KIT and splits the kits by transmission — master cylinder repair kits <b>MB3Z2140T / MB3Z2140A</b> and the (7-MT)-tagged <b>MB3Z2140N / MB3Z2140D</b>, reservoir kits <b>RB3Z2L210A / MB3Z2L210A</b>, and separate reservoir expansion tanks for the manual cars (MB3Z2K478 family) — because the 7-speed cars\' reservoir also feeds the clutch (see the clutch-fluid entry). An automatic truck\'s cylinder / kit is therefore not a manual truck\'s. Confirm by VIN and transmission before ordering any of it, and bench-bleed before fitting. Grey rows are placeholders only.'
+      },
+      // Batch 484: Chevrolet Traverse 2024-2025 depth — built 2026-12-09.
+{
+        partId: 'oil-drain-plug', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Oil Drain Plug — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no GM or ACDelco catalog line pinning a drain plug number, thread size or a drain-plug torque to the LK0 Traverse was verified this pass — the owner manual itself prints no drain-plug torque (independently noted when its oil pages were transcribed), so neither figure is printed. <b>Verified context:</b> the manual verifies the fill the plug holds back: <b>5.5 qt (5.2 L) of SAE 0W-20 full synthetic meeting dexos1, with filter</b> (Capacities and Specifications), changed on the Engine Oil Life System and at least once a year. Match the thread and sealing face of the plug coming out before fitting any replacement, and check for a weep after the first heat cycle. <b>Trap:</b> the Gen2 3.6L plug and its torque belong to a different oil pan. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oil-drain-plug-gasket', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Oil Drain Plug Gasket / Seal — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no GM catalog line pinning a separate gasket / seal number for the LK0 Traverse drain plug was verified this pass, and whether YOUR plug seals on a separate replaceable seal or an integrated plug seal was not pinned from a primary source — so no seal number or construction is printed. <b>Verified context:</b> oil is <b>SAE 0W-20 dexos1 full synthetic, 5.5 qt with filter</b> (owner manual capacities). Inspect the plug coming out: if it carries a separate seal, replace that seal at every change and never stack a second seal over the old one; if the seal is integrated, a damaged seal means a new plug (see the drain-plug entry). <b>Trap:</b> Gen2 3.6L drain seals are a different pan\'s parts and are not carried over. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'pcv-valve', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'PCV Valve / Crankcase Ventilation — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no GM or ACDelco catalog line pinning a PCV valve number to the LK0 Traverse was verified this pass, and whether this engine services PCV as a standalone valve, a valve-cover-integrated separator, or a pipe assembly was NOT pinned from a primary source — so no construction and no number is printed. A GM PCV pipe number seen in search results (25193343) belongs to an earlier GM turbo application and is explicitly NOT claimed for this car. <b>Verified context:</b> the LK0 is a <b>2.5L Turbo DOHC SIDI (direct-injection) engine with VVT, 328 hp / 326 lb-ft</b> (GM specification data) — a boosted direct-injection engine\'s crankcase ventilation handles boost as well as vacuum, and oil in the intake tract, oil consumption or a whistling seal on this engine starts with a ventilation diagnosis, not a parts order. Oil spec is <b>0W-20 dexos1</b> — stretched intervals sludge ventilation passages first. <b>Trap:</b> PCV parts from GM\'s earlier 2.0L / 2.7L turbo fours are unverified here without a GM source naming the Traverse. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-pump', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Fuel Pump (In-Tank Low-Pressure Pump) — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning an in-tank fuel pump / sender module number to the 2024–2025 Traverse was verified this pass, so none is printed — pump modules are tank- and drivetrain-specific. <b>Verified context:</b> the manual verifies the tanks the pump sits in: <b>19.4 gal (73 L) FWD / 21.7 gal (82 L) AWD</b> (Capacities and Specifications) — an AWD module is not assumed to be the FWD module. This is the LOW-pressure supply pump: the LK0 is direct-injection and also carries a cam-driven high-pressure pump (see that entry in this catalog) — a fuel-pressure diagnosis must separate the two before either is ordered. Fuel is <b>regular unleaded 87 octane, no E85</b> (see the fuel entry). <b>Trap:</b> Gen2 3.6L pump modules are the old platform\'s parts. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-filter', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Fuel Filter — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no GM catalog line pinning a serviceable fuel filter number to the 2024–2025 Traverse was verified this pass, and the owner manual\'s maintenance schedule retrieved for this car names no fuel-filter replacement part — so no filter is headlined and no \'lifetime filter\' claim is printed either; both would need a GM source. <b>Verified context:</b> if a fuel-delivery fault is being chased, start with pressure testing at both pumps (in-tank low-pressure and cam-driven high-pressure, see those entries) before assuming a filter that may not exist as a separate service part on this car. Fuel is <b>87 octane regular unleaded, ethanol no higher than 15%, no E85</b> (see the fuel entry). <b>Trap:</b> an inline filter from a Gen2 or older GM application must not be spliced into this car\'s lines on assumption. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oxygen-sensor-upstream', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Upstream Oxygen Sensor (Pre-Cat, Bank 1 Sensor 1) — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning an upstream (pre-catalyst) oxygen sensor number to the LK0 Traverse was verified this pass, so none is printed. An ACDelco oxygen sensor number surfaced in retailer search results this pass carried no Traverse application from a primary source and is not claimed here. <b>Verified context:</b> the LK0 is a <b>turbocharged direct-injection four</b> — its upstream sensor is a heated wide-band-style feedback sensor living in a turbo exhaust stream, and thread, connector and heater circuit all have to match the car, not just the sensor tip. Diagnose before replacing: boost / exhaust leaks ahead of the sensor and oil or coolant contamination present as sensor failure. Confirm by VIN and sensor position at a GM parts counter and compare the connector on the old sensor before fitting. <b>Trap:</b> sensors for the Gen2 3.6L V6 (which has two banks and a different sensor set) do not describe this single-bank four. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oxygen-sensor-downstream', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Downstream Oxygen Sensor (Post-Cat, Bank 1 Sensor 2) — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning a downstream (post-catalyst) oxygen sensor number to the LK0 Traverse was verified this pass, so none is printed — upstream and downstream sensors on GM turbo fours are different parts and are not interchangeable even when the threads match. <b>Verified context:</b> the downstream sensor\'s job is catalyst monitoring, not fuel control: a downstream code on this car is as often a catalyst or exhaust-leak finding as a sensor finding, so read the upstream data and check for leaks before ordering. Confirm by VIN and position at a GM parts counter, and match the harness length and connector of the sensor coming out. <b>Trap:</b> do not order the upstream sensor for this position, and do not borrow Gen2 V6 sensor numbers. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-condenser', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'A/C Condenser — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning a condenser number (or core dimensions) to the 2024–2025 Traverse was verified this pass, so none is printed. <b>Verified context:</b> the manuals deliberately print no refrigerant type or charge for this car — both live on the <b>underhood refrigerant label</b> (see the A/C refrigerant entry) — so the condenser\'s refrigerant and oil requirements must be read off YOUR car before any order, and on many modern GM cars the receiver-drier / desiccant is serviced with or inside the condenser (see the desiccant entry — replace every seven years per the schedule). A bent-fin or road-damage diagnosis should also check the charge-air and transmission cooling stacked in the same nose. Confirm by VIN and compare core size and fittings against the old condenser. <b>Trap:</b> Gen2 condensers are the old platform\'s cooling pack and do not carry over. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'cooling-fan', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Engine Cooling Fan — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning a cooling fan / fan module number to the 2024–2025 Traverse was verified this pass, so none is printed. <b>Verified context:</b> the owner manual\'s Cooling System section lists the <b>engine cooling fan (out of view)</b> as part of the system, and its overheating procedure is the verified first check: <b>if the engine is overheating, the fan should be running — if it is not, do not continue to run the engine and have the vehicle serviced</b>. On a turbo engine an inoperative fan overheats the car fast, and a fan that never runs is a power / control diagnosis (fuse block, relay control, fan module) before it is a fan order. System fill is <b>DEX-COOL 50/50, 17.9 qt total</b> (see the coolant entry). <b>Trap:</b> Gen2 fan assemblies are a different platform\'s parts. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'blower-motor', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'HVAC Blower Motor — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning a blower motor number to the 2024–2025 Traverse was verified this pass, so none is printed. <b>Verified context:</b> this generation carries <b>dual automatic climate control</b> (owner manual) — on an automatic system a dead or one-speed blower is as often the control module / resistor function or a cabin-filter restriction as the motor itself, so check airflow with a fresh cabin filter (CF11966 family, see the cabin-filter entry) and test power and ground at the motor before ordering. Rear-seat climate airflow complaints are a separate duct / auxiliary-system diagnosis, not this motor. <b>Trap:</b> Gen2 blower motors and resistor parts are the old car\'s HVAC and are not carried over. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'headlight-assembly', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Headlight Assembly (LED) — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'GM (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no GM catalog line pinning a headlamp assembly number to the 2024–2025 Traverse was verified this pass, so none is printed — assemblies are side-specific and split by trim (the RS adds walk-up / exit animation and sequential turn signals per GM order-guide data already verified in this catalog). <b>Verified context:</b> there is <b>no bulb to try first</b>: GM feature data for this generation lists <b>LED headlamps with IntelliBeam auto high beam, LED DRL and LED taillamps</b> (see the exterior-light-bulbs entry) — a dead lamp is a power, ground, control or LED-module / assembly diagnosis. The manual\'s Headlamp Wiring note adds that an electrical overload may cause lamps to go on and off or remain off. Match side and trim exactly and confirm by VIN. <b>Trap:</b> Gen2 headlamp assemblies (and their replaceable bulbs) belong to the old car. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'engine-mount', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Engine Mounts — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning an engine mount number to the LK0 Traverse was verified this pass, so none is printed — mounts are position-specific and a turbo four\'s mounts are tuned for a four-cylinder\'s shake, not a V6\'s. <b>Verified context:</b> the LK0 makes <b>326 lb-ft at 3,500 rpm</b> (GM specification data) and is a stop-start engine — its mounts absorb a restart event at every stop as well as drive torque, so a clunk on restart or take-off is a mount inspection item on this car, not just a worn-car symptom. Inspect every mount position before ordering one: a collapsed mount overloads the rest. Confirm by VIN and position at a GM parts counter. <b>Trap:</b> Gen2 3.6L mounts are a heavier, different engine\'s parts and do not fit this engine\'s cradle. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'transmission-mount', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Transmission Mount — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning a transmission mount number to the 2024–2025 Traverse was verified this pass, so none is printed. <b>Verified context:</b> the transmission it carries is verified: the <b>8T65 8-speed automatic transaxle, RPO MF8</b>, with Electronic Precision Shift (GM order / specification data; see the transmission-fluid entry — DEXRON-VI). A shift clunk or driveline thump on this car starts with a mount and half-shaft inspection before any transmission-internal diagnosis. Confirm by VIN at a GM parts counter. <b>Trap:</b> the Gen2 car\'s 9-speed transaxle mount is a different transmission\'s part. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'belt-tensioner', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Drive Belt Tensioner — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or belt-maker (Gates / Dayco) catalog line pinning a tensioner number to the LK0 Traverse was verified this pass, so none is printed. <b>Verified context:</b> the owner manual prints an <b>Engine Drive Belt Routing diagram (Technical Data, p.339 in the 2025 book)</b> — photograph or copy YOUR car\'s routing before the belt comes off, because a mis-routed belt on reassembly is the classic self-inflicted fault on a new platform. The belt drives a <b>170-amp alternator</b> on most trims (GM specification data; a 220-amp unit appears on some 2025 builds — read your car\'s data before ordering driven accessories). A chirp or belt dust on this car is a tensioner / pulley diagnosis, not just a belt (see the serpentine-belt entry). Confirm by VIN. <b>Trap:</b> Gen2 3.6L tensioners are a different accessory drive entirely. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'radiator-cap', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Coolant Surge Tank Pressure Cap — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning a pressure cap number — or a verified pressure rating — to the 2024–2025 Traverse was verified this pass, so neither is printed; a cap with the wrong rating changes the system\'s boiling point and must never be chosen by \'close enough\'. <b>Verified context:</b> this car has <b>no radiator cap on the radiator</b>: the pressure cap lives on the <b>coolant surge tank, driver side of the engine compartment</b>, and the manual\'s fill procedure turns on it — remove it only when the system is cold, turn slowly about a quarter-turn and wait for any hiss to stop before removing, fill to the indicated mark with <b>50/50 DEX-COOL</b>, run the engine cap-off until the upper hose gets hot, then refit the cap tightly (a loose cap causes coolant loss and engine damage, per the manual). Never turn the cap on a hot system. <b>Trap:</b> a Gen2 or generic cap with an unverified rating is not a substitute. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'coolant-reservoir', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Coolant Surge Tank / Reservoir — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning a surge tank number to the 2024–2025 Traverse was verified this pass, so none is printed. <b>Verified context:</b> the manual locates the tank in the <b>engine compartment on the driver side</b> and makes it the system\'s only fill and level point: coolant must be <b>visible in the tank and at the indicated level mark when cold</b>, topped with <b>50/50 clean drinkable water and DEX-COOL meeting GM Standard GMW3420</b> — plain water or another coolant family is expressly not to be used. If coolant is not visible in the tank at all, the manual directs you to the dealer rather than a blind fill — on a turbo engine a disappearing-coolant complaint is a leak diagnosis (hoses, pump, turbo cooling) before it is a tank order. Total system capacity is <b>17.9 qt</b> (see the coolant entry). <b>Trap:</b> Gen2 surge tanks are a different engine bay\'s part. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'transmission-filter', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Transmission Filter (8T65) — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning a transmission filter number to the 8T65 Traverse was verified this pass, so none is printed — and whether the 8T65\'s filter is a serviceable pan filter on YOUR build must be confirmed in GM service information by VIN before a fluid service is quoted around one. <b>Verified context:</b> what IS verified for this transmission: <b>8T65 8-speed automatic, RPO MF8, DEXRON-VI fluid</b> (GM TechLink capacity-chart data for this platform; see the transmission-fluid entry), <b>no dipstick</b> — level is set by the check-plug procedure at temperature, not by a stick. Do not substitute DEXRON-HP or ULV: GM\'s charts put those in the rear-drive transmissions, not this front-drive transaxle. <b>Trap:</b> the Gen2 car\'s 9T65 filter and fluid-service parts are a different transaxle\'s. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuses-relays', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Fuses & Circuit Breakers (Three Fuse Blocks) — 2024–2025 Chevrolet Traverse',
+        oemBrand: 'GM spec', oemPart: 'Three fuse blocks — ratings on block covers / manual charts',
+        rows: [
+          { brand: 'GM spec', part: 'Fuse (match type + amperage)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Fuse (match type + amperage)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the owner manual verifies this car\'s electrical protection layout: <b>three fuse blocks — Engine Compartment, Instrument Panel and Rear Compartment</b> — with a fuse puller stored in the engine compartment block, and the charts for each block printed in the manual\'s Electrical System section and on the block covers. The rule that governs every fuse on the car, from the manual: <b>fuses and circuit breakers are marked with their ampere rating — never exceed it; borrow a same-amperage fuse only as a get-home measure and have the blown fuse replaced at the next opportunity</b>. An oversized fuse can cause a vehicle fire. Match type and amperage off the fuse coming out and the block chart — no fuse part number is needed or printed for a standard blade fuse. <b>Trap:</b> do not up-rate a fuse to stop it blowing — a repeatedly blowing fuse is a short-circuit diagnosis. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'abs-wheel-speed-sensor', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'ABS Wheel Speed Sensors — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning a wheel speed sensor number to the 2024–2025 Traverse was verified this pass, so none is printed — sensors are corner-specific and on some hubs the sensor reads a tone ring built into the hub / bearing (see the wheel-hub entry). <b>Verified context:</b> this car carries <b>ABS and StabiliTrak / Electronic Stability Control</b> (owner manual systems) fed by these sensors: a single-corner sensor fault lights the ABS / stability warnings and can also upset AWD and cruise functions that share the wheel-speed data. Diagnose to the corner with a scan tool and inspect the harness and connector for road damage before ordering — harness damage mimics sensor failure. Confirm by VIN and corner, and compare the connector on the old sensor before fitting. <b>Trap:</b> Gen2 sensors and tone-ring arrangements belong to the old platform\'s hubs. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'strut-mount', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Front Strut Mounts / Bearings — 2024–2025 Chevrolet Traverse (2.5L Turbo LK0) — HELD',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no ACDelco or strut-maker catalog line pinning a strut mount / bearing number to the 2024–2025 Traverse was verified this pass, so none is printed. <b>Verified context:</b> the mount is the strut\'s steering pivot as well as its top insulator (see the front-strut entry): a groan or pop when steering at parking speeds, or a clunk that survives a strut replacement, is the mount / bearing talking. Replace mounts with the struts as an axle pair rather than reusing a worn bearing on a new strut, and align the car afterwards. <b>Trap:</b> Gen2 mounts are the old platform\'s geometry. Confirm by VIN and side at a GM parts counter. <b>Trap:</b> Gen2 strut mounts do not carry over to this platform. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
       },
 
     ];
