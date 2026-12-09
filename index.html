@@ -454,7 +454,7 @@
     // Category tree: part NAMES only. Part numbers live exclusively in VERIFIED below.
     var CATEGORIES = [
       { name: 'Engine', parts: [
-        { id: 'timing-belt-kit', name: 'Timing Belt Kit' }, { id: 'timing-chain-kit', name: 'Timing Chain Kit' }, { id: 'timing-chain-tensioner', name: 'Timing Chain Tensioner' },
+        { id: 'timing-belt-kit', name: 'Timing Belt Kit' }, { id: 'timing-chain', name: 'Timing Chain' }, { id: 'timing-chain-kit', name: 'Timing Chain Kit' }, { id: 'timing-chain-tensioner', name: 'Timing Chain Tensioner' },
         { id: 'engine-mount', name: 'Engine Mount' }, { id: 'valve-cover-gasket', name: 'Valve Cover Gasket' }, { id: 'timing-cover-gasket', name: 'Timing Cover Gasket' },
         { id: 'oil-pan-gasket', name: 'Oil Pan Gasket' }, { id: 'head-gasket-set', name: 'Head Gasket Set' },
         { id: 'intake-manifold-gasket', name: 'Intake Manifold Gasket' }, { id: 'turbocharger', name: 'Turbocharger' }, { id: 'diverter-valve', name: 'Diverter Valve (Turbo Bypass)' },
@@ -470,7 +470,7 @@
         { id: 'turbo-outlet-o-ring', name: 'Turbo Outlet Pipe O-Ring' }, { id: 'breather-flange-gasket', name: 'Breather Tube Flange Gasket' } ] },
       { name: 'Cooling', parts: [
         { id: 'radiator', name: 'Radiator' }, { id: 'inverter-radiator', name: 'Hybrid Inverter Radiator' },
-        { id: 'water-pump', name: 'Water Pump' }, { id: 'inverter-water-pump', name: 'Inverter Water Pump' }, { id: 'thermostat', name: 'Thermostat' },
+        { id: 'water-pump', name: 'Water Pump' }, { id: 'auxiliary-water-pump', name: 'Auxiliary Water Pump' }, { id: 'inverter-water-pump', name: 'Inverter Water Pump' }, { id: 'thermostat', name: 'Thermostat' },
         { id: 'upper-radiator-hose', name: 'Upper Radiator Hose' },
         { id: 'lower-radiator-hose', name: 'Lower Radiator Hose' }, { id: 'cooling-fan', name: 'Cooling Fan' },
         { id: 'inverter-coolant-hoses', name: 'Inverter Coolant Hoses' }, { id: 'radiator-core-support', name: 'Radiator Core Support' },
@@ -485,12 +485,12 @@
         { id: 'front-brake-rotors', name: 'Front Brake Rotors' }, { id: 'rear-brake-rotors', name: 'Rear Brake Rotors' },
         { id: 'brake-caliper', name: 'Brake Caliper' }, { id: 'brake-hose', name: 'Brake Hose' },
         { id: 'brake-master-cylinder', name: 'Brake Master Cylinder' }, { id: 'brake-booster', name: 'Brake Booster' },
-        { id: 'abs-wheel-speed-sensor', name: 'ABS Wheel Speed Sensor' } ] },
+        { id: 'abs-wheel-speed-sensor', name: 'ABS Wheel Speed Sensor' }, { id: 'electric-parking-brake-actuator', name: 'Electric Parking Brake Actuator' } ] },
       { name: 'Suspension & Steering', parts: [
         { id: 'shock-absorber', name: 'Shock Absorber' }, { id: 'strut-assembly', name: 'Strut Assembly' },
         { id: 'control-arm', name: 'Control Arm' }, { id: 'ball-joint', name: 'Ball Joint' },
         { id: 'tie-rod-end', name: 'Tie Rod End' }, { id: 'sway-bar-link', name: 'Sway Bar Link' },
-        { id: 'wheel-hub-assembly', name: 'Wheel Bearing & Hub Assembly' }, { id: 'strut-mount', name: 'Strut / Shock Mount' }, { id: 'power-steering-pump', name: 'Power Steering Pump' },
+        { id: 'wheel-hub-assembly', name: 'Wheel Bearing & Hub Assembly' }, { id: 'strut-mount', name: 'Strut / Shock Mount' }, { id: 'front-control-arm', name: 'Front Control Arm' }, { id: 'front-suspension-strut', name: 'Front Suspension Strut' }, { id: 'rear-shock-absorber', name: 'Rear Shock Absorber' }, { id: 'power-steering-pump', name: 'Power Steering Pump' },
         { id: 'steering-rack', name: 'Rack & Pinion Steering Gear' } ] },
       { name: 'Electrical & Starting/Charging', parts: [
         { id: 'alternator', name: 'Alternator' }, { id: 'starter', name: 'Starter Motor' },
@@ -505,7 +505,7 @@
         { id: 'fuel', name: 'Fuel (Spec)' }, { id: 'fuel-pump', name: 'Fuel Pump' }, { id: 'fuel-filter', name: 'Fuel Filter' },
         { id: 'fuel-injector', name: 'Fuel Injector' }, { id: 'fuel-pressure-regulator', name: 'Fuel Pressure Regulator' },
         { id: 'throttle-body', name: 'Throttle Body' }, { id: 'maf-sensor', name: 'Mass Air Flow (MAF) Sensor' },
-        { id: 'fuel-level-sending-unit', name: 'Fuel Level Sending Unit' },
+        { id: 'fuel-level-sending-unit', name: 'Fuel Level Sending Unit' }, { id: 'fuel-tank', name: 'Fuel Tank' },
         { id: 'high-pressure-fuel-pump', name: 'High-Pressure Fuel Pump' }, { id: 'cam-follower', name: 'HPFP Cam Follower' },
         { id: 'injector-seal-kit', name: 'Fuel Injector Seal Kit' }, { id: 'hpfp-seal', name: 'HPFP Mounting Seal' },
         { id: 'fuel-pump-flange-seal', name: 'Fuel Pump Flange Seal' } ] },
@@ -515,7 +515,7 @@
         { id: 'exhaust-pipe', name: 'Exhaust Pipe / Resonator' }, { id: 'egr-valve', name: 'EGR Valve' },
         { id: 'exhaust-manifold-gasket', name: 'Exhaust Manifold Gasket' }, { id: 'turbo-outlet-gasket', name: 'Turbo-to-Catalyst Gasket' } ] },
       { name: 'Transmission & Drivetrain', parts: [
-        { id: 'cv-axle', name: 'CV Axle' }, { id: 'clutch-kit', name: 'Clutch Kit' },
+        { id: 'cv-axle', name: 'CV Axle' }, { id: 'half-shaft-drive-axle', name: 'Half Shaft / Drive Axle' }, { id: 'clutch-kit', name: 'Clutch Kit' },
         { id: 'transmission-filter', name: 'Transmission Filter' }, { id: 'torque-converter', name: 'Torque Converter' },
         { id: 'complete-transmission', name: 'Complete Transmission' },
         { id: 'u-joint', name: 'Universal Joint (U-Joint)' },
@@ -541,7 +541,7 @@
         { id: 'wiper-linkage', name: 'Wiper Linkage' }, { id: 'washer-pump', name: 'Windshield Washer Pump' },
         { id: 'windshield', name: 'Windshield' }, { id: 'side-mirror', name: 'Side Mirror' } ] },
       { name: 'Batteries (12V & Hybrid)', parts: [
-        { id: 'car-battery-12v', name: '12V Car Battery' }, { id: 'key-fob-battery', name: 'Key Fob Battery' }, { id: 'iccu', name: 'ICCU (Integrated Charging Control Unit)' }, { id: 'battery-terminal-ends', name: 'Battery Terminal Ends' },
+        { id: 'car-battery-12v', name: '12V Car Battery' }, { id: 'key-fob-battery', name: 'Key Fob Battery' }, { id: 'key-fob', name: 'Key Fob / Smart Key' }, { id: 'iccu', name: 'ICCU (Integrated Charging Control Unit)' }, { id: 'battery-terminal-ends', name: 'Battery Terminal Ends' },
         { id: 'hybrid-battery-pack', name: 'Hybrid Battery Pack' }, { id: 'hybrid-battery-fan', name: 'Hybrid Battery Cooling Fan' },
         { id: 'hybrid-battery-fan-filter', name: 'Hybrid Battery Fan Filter' },
         { id: 'battery-charger', name: 'Battery Charger / Maintainer' } ] },
@@ -552,7 +552,7 @@
       { name: 'Wheels & Tires', parts: [
         { id: 'tire', name: 'Tire' }, { id: 'wheel-rim', name: 'Wheel / Rim' },
         { id: 'lug-nuts', name: 'Lug Nuts' }, { id: 'tpms-sensor', name: 'TPMS Sensor' },
-        { id: 'spare-tire-kit', name: 'Spare Tire & Jack Kit' } ] }
+        { id: 'spare-tire-kit', name: 'Spare Tire & Jack Kit' }, { id: 'spare-tire', name: 'Spare Tire' }, { id: 'tire-repair-kit', name: 'Tire Repair Kit' }, { id: 'tire-mobility-kit', name: 'Tire Mobility Kit' } ] }
     ];
 
     // VERIFIED entries — the ONLY place part numbers appear on this site.
@@ -81717,6 +81717,1213 @@
           { brand: 'ACDelco (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
         ],
         companion: '<b>Held honestly:</b> no ACDelco or GM catalog line pinning a high-pressure fuel pump number to the LK0 Traverse was verified this pass, so none is headlined. <b>Context:</b> the LK0 is a <b>direct-injection (SIDI)</b> engine, so it carries a cam-driven high-pressure pump in addition to the in-tank pump — the two are different parts with different symptoms, and a fuel-pressure diagnosis must separate them before either is ordered. Fuel is <b>regular unleaded 87 octane, no E85 / no ethanol above 15%</b> on this engine (see the fuel entry). High-pressure fuel work is a fire-risk, depressurize-first job. <b>Trap:</b> pumps from the related GM turbo fours are unverified here without a GM source naming the Traverse. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+
+      // Batch 473: Honda CR-V 2023-2025 depth — built 2026-12-09.
+{
+        partId: 'wiper-blades-rear', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Rear Wiper Blade — 2023–2025 Honda CR-V (10 in — Honda 76730-TG4-T01)',
+        oemBrand: 'Honda (OEM)', oemPart: '76730-TG4-T01',
+        rows: [
+          { brand: 'Honda (OEM)', part: '76730-TG4-T01', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: '76730-TG4-T01', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Verified:</b> the 2023–2025 CR-V rear blade is <b>76730-TG4-T01, 10 in (250 mm)</b> — the Honda number carried in this catalog\'s verified wiper entry for this generation and cross-checked against Trico maker data for the same car. It is a standalone depth entry here because the combined front+rear wiper entry buries it in a qualifier. <b>Traps:</b> the 2017–2022 car\'s rear blade is a different, longer (12 in) part, and front blades on this car are 24 in driver / 19 in passenger on a <b>narrow push-button</b> fitting — not the old J-hook. On this generation the blade is replaced as a whole assembly; there is no separate rubber refill. Grey rows are placeholders only — no verified specific listing yet.'
+      },
+{
+        partId: 'spare-tire', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+        title: 'Compact Spare Tire — 2023–2025 Honda CR-V (1.5L Turbo — T155/90D17 at 60 psi)',
+        oemBrand: 'Honda spec', oemPart: 'T155/90D17 112M — compact spare, 17 x 4T wheel, 60 psi',
+        rows: [
+          { brand: 'Honda spec', part: 'T155/90D17 112M', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'T155/90D17 112M', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the gas CR-V\'s owner manual Specifications (2024 book, techinfo.honda.com) list the compact spare as <b>T155/90D17 112M on a 17 x 4T wheel at 60 psi (420 kPa)</b>. No Honda spare-tire part number is printed in the manual, so the size IS the specification: match it exactly, and torque the wheel nuts to <b>80 lbf·ft</b> (see the lug-nuts entry). <b>Hybrid trap:</b> the CR-V Hybrid has NO spare at all — it carries a tire repair kit (see the tire-repair-kit entry in this batch); do not assume a Hybrid has a spare well with a tire in it. A compact spare is a get-to-a-tire-shop tire, not a rotation tire. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tire-repair-kit', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Tire Repair Kit (TRK) — 2023–2025 Honda CR-V Hybrid (NO Spare Tire Fitted)',
+        oemBrand: 'Honda spec', oemPart: 'NONE — no spare tire; temporary tire repair kit only (kit number HELD)',
+        rows: [
+          { brand: 'Honda spec', part: 'Tire repair kit (no spare fitted)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'Tire repair kit (no spare fitted)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — <b>the Hybrid carries no spare tire.</b> Honda\'s own Hybrid manual (2023 book, techinfo.honda.com, \'If a Tire Goes Flat\') gives the car a <b>temporary tire repair kit</b> — sealant + compressor, stored on the left side of the cargo area — and the Maintenance Minder B service includes <b>checking the sealant bottle\'s expiration date</b>. The kit\'s stated limits, from the same manual: do NOT use it if the puncture or cut is <b>larger than 3/16 in (4 mm)</b>, the sidewall is damaged, the bead is unseated, the rim is damaged, more than one tire is punctured, or the sealant has expired — those are tow situations. Inflate to the placard pressures for your tire size (235/60R18: 35 front / 32 rear psi; 235/55R19: 33 / 33 psi). The Honda kit part number was not verified this pass, so none is printed. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+        title: 'TPMS Sensor — 2023–2025 Honda CR-V (1.5L Turbo — NONE: Indirect TPMS, No In-Wheel Sensor)',
+        oemBrand: 'Honda spec', oemPart: 'NONE — indirect TPMS, no in-wheel sensor fitted',
+        rows: [
+          { brand: 'Honda spec', part: 'TPMS sensor — none fitted (see note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'TPMS sensor — none fitted (see note)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — <b>there is no TPMS sensor to buy for the gas car either.</b> Honda\'s manual language for this system: instead of directly measuring pressure in each tire, the TPMS <b>monitors and compares the rolling radius and rotational characteristics of each wheel</b> — an indirect system run off the wheel-speed sensors, calibrated from the touchscreen (the matching Hybrid entry in this catalog quotes the Hybrid book saying the same). Calibration takes about <b>30 minutes of cumulative driving at 30–65 mph</b> and must be restarted after any pressure adjustment, rotation or tire replacement; it cannot be calibrated with the compact spare fitted. Every 42753-… sensor sold \'for Honda\' belongs to older direct-TPMS cars. If the light comes on: gauge all four tires, inflate to the doorjamb placard, then calibrate. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-tank', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Fuel Tank / Fuel Spec — 2023–2025 Honda CR-V (14 US gal, 87 Octane — Tank Number HELD)',
+        oemBrand: 'Honda spec', oemPart: 'HELD — see companion (capacity and fuel grade verified)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Capacity verified, number held:</b> both owner manuals\' Specifications (2024 gas and Hybrid books, techinfo.honda.com) agree — <b>fuel tank capacity 14 US gal (53 L)</b>, fuel <b>unleaded gasoline, pump octane 87 or higher</b>, for BOTH the 1.5L Turbo and the 2.0L Hybrid. No Honda catalog line pinning a fuel tank part number to the 2023–2025 CR-V was verified this pass, so none is printed. A tank is a VIN-and-drivetrain part (2WD vs AWD saddle/pump arrangement can differ) — confirm by VIN at a Honda dealer, and never order a 2017–2022 tank for this car on \'CR-V\' name alone. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wheel-rim', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Wheels / Rims — 2023–2025 Honda CR-V (17 / 18 in Gas, 18 / 19 in Hybrid — Wheel Numbers HELD)',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion (sizes verified)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Sizes verified, numbers held:</b> the manuals\' Specifications pair the tires with <b>17 x 7 1/2J wheels (gas, 235/65R17) and 18 x 7 1/2J (235/60R18)</b>, and the Hybrid adds a <b>19 x 7 1/2J wheel (235/55R19, Sport Touring)</b> — see the tire entry in this catalog; the gas car\'s compact spare rides on a <b>17 x 4T</b> wheel. No Honda catalog line pinning a wheel part number, offset or bolt-pattern figure to this car was verified this pass, so none is printed: match the size and markings stamped on the wheel coming off and confirm a replacement by VIN. Wheel nuts torque to <b>80 lbf·ft (108 N·m)</b> in a star sequence (see the lug-nuts entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-compressor', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'A/C Compressor — 2023–2025 Honda CR-V (R-1234yf — Compressor Number HELD, Oil Splits by Engine)',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda DreamShop/dealer catalog line pinning an A/C compressor number to the 2023–2025 CR-V was verified this pass, so none is headlined — compressor numbers circulating for older CR-Vs (the 2015–2022 car\'s unit among them) are NOT this car\'s part. <b>System context (verified from both manuals):</b> refrigerant is <b>R-1234yf, charge 17.1–18.9 oz (485–535 g)</b> on both cars, but the compressor OIL splits by engine — <b>gas: RB100EV-01 (POE), 110–123 cm3; Hybrid: ND-OIL 11 (POE), 120–135 cm3</b> — and the two must never be cross-filled (see the A/C refrigerant entries). A compressor quoted without its oil spec risks arriving set up for the wrong car. A/C work is recovery-and-weighed-charge work for a certified technician. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'brake-caliper', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Brake Calipers — 2023–2025 Honda CR-V (Electric Parking Brake at Rear — Caliper Numbers HELD)',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning a front or rear caliper number to the 2023–2025 CR-V was verified this pass, so none is printed — calipers are side-, axle- and bracket-specific, and the 2017–2022 car\'s caliper numbers in circulation are the old generation\'s parts. <b>Verified context:</b> the rear calipers carry the <b>electric parking brake</b> — Honda\'s manual describes the EPB motor operating from the rear wheel area — so rear caliper/pad service needs the EPB placed in service (maintenance) mode with the correct procedure or a scan tool; never force the pistons back. The system runs <b>Honda Heavy Duty Brake Fluid DOT 3</b> (see the brake-fluid entry). Confirm by VIN and side at a Honda dealer, and compare the EPB connector on a rear unit against the old caliper before fitting. Grey rows are placeholders only.'
+      },
+{
+        partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Electric Parking Brake (EPB) Actuator — 2023–2025 Honda CR-V (Rear-Caliper Motor — Number HELD)',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning an EPB actuator/motor number to the 2023–2025 CR-V was verified this pass, so none is printed. <b>Verified context (owner manual):</b> the electric parking brake can be applied <b>any time the vehicle has 12-volt battery power</b>, regardless of power mode; you may hear the EPB motor operating <b>from the rear wheel area</b> on apply/release, which is normal; and the automatic parking brake feature applies it when the power mode is set to VEHICLE OFF (it can be deactivated for conveyor car washes and towing). An EPB that will not release is a 12V-battery check first, not an actuator order. Whether the motor is serviced separately from the rear caliper on this car is a VIN-level catalog question — confirm at a Honda dealer before ordering either piece. Grey rows are placeholders only.'
+      },
+{
+        partId: 'cv-axle', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Drive Shafts / CV Axles — 2023–2025 Honda CR-V (Front; AWD Adds Rear Driveline) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning a half-shaft / CV axle number to the 2023–2025 CR-V was verified this pass, so none is printed. <b>Verified context:</b> the Maintenance Minder B inspection on both cars includes the <b>driveshaft boots</b> — a torn boot found there is the usual start of a CV complaint. Layout: 2WD cars drive the front wheels only; AWD cars add the rear driveline fed from the transfer assembly, and the rear differential takes <b>Honda DPSF-II, change 1.32 US qt</b> (see the differential-fluid entry). Shafts are side-, drivetrain- and engine-specific — the Hybrid\'s e-CVT driveline is not the gas CVT\'s. <b>Trap:</b> 2017–2022 CR-V shafts belong to the old platform. Confirm by VIN, drivetrain and side at a Honda dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-control-arm', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Front Lower Control Arms — 2023–2025 Honda CR-V — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog or suspension-maker (Moog / Mevotech) line pinning a front lower control arm number to the 2023–2025 CR-V was verified this pass, so none is headlined. <b>Verified context:</b> suspension components are on the Maintenance Minder B inspection list in both manuals, and any arm replacement ends with a <b>wheel alignment</b> and a TPMS calibration check (the indirect TPMS relearns rolling radius — see the tpms-sensor entry). Arms are side-specific and the ball joint / bushing serviceability question (separate vs arm-only) is a catalog question for THIS car — do not assume the 2017–2022 car\'s arrangement carries over. Confirm by VIN and side at a Honda dealer, and compare bushing and ball-joint positions against the old arm before fitting. Grey rows are placeholders only.'
+      },
+{
+        partId: 'sway-bar-link', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Sway Bar (Stabilizer) Links — 2023–2025 Honda CR-V — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog or maker-catalog line pinning a stabilizer link number (front or rear) to the 2023–2025 CR-V was verified this pass, so none is printed. A clunk over low-speed bumps is the classic worn-link complaint on this platform family, but link length, stud size and clocking are generation-specific — a link borrowed from the 2017–2022 CR-V or from a Civic/Accord chart is unverified here even where the engines match. Links are normally replaced in axle pairs. Confirm by VIN and axle at a Honda dealer and compare the new link\'s length and stud orientation against the old one before fitting. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tie-rod-end', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Tie Rod Ends (Steering) — 2023–2025 Honda CR-V (Electric Power Steering) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning an outer (or inner) tie rod number to the 2023–2025 CR-V was verified this pass, so none is headlined. <b>Verified context:</b> <b>tie rod ends, the steering gearbox and its boots are named inspection items</b> in the Maintenance Minder B service in both owner manuals — play found there is the order trigger, not a mileage. Steering is electric (see the power-steering-fluid entry: there is no PS fluid on this car), so a heavy-steering complaint is electrical diagnosis, not a fluid top-up. Any tie rod replacement ends with a <b>toe alignment</b>. Ends are side-specific; count and record the exposed threads before removal to get the new end close. Confirm by VIN and side at a Honda dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'abs-wheel-speed-sensor', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'ABS Wheel Speed Sensors — 2023–2025 Honda CR-V (Also Feed the Indirect TPMS) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning a wheel speed sensor number to the 2023–2025 CR-V was verified this pass, so none is printed — sensors are corner-specific (harness length and connector differ by position). <b>Verified context:</b> these sensors do double duty on this car — beyond ABS/VSA, the <b>indirect TPMS compares rolling radius and rotational characteristics wheel-to-wheel</b> (see the tpms-sensor entry), so a failing sensor can light the TPMS, ABS and VSA lamps together; diagnose which corner with a scan tool before ordering anything. The manual also notes those indicators may come on together after a 12V battery reconnect and should clear after a short drive above 12 mph — check that before condemning a sensor. Confirm by VIN and corner at a Honda dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'timing-chain', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Timing Chain — 2023–2025 Honda CR-V (Chain-Driven, NO Timing Belt — Chain Number HELD)',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion (chain drive verified, no belt exists)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Drive type verified, number held:</b> BOTH engines in this car are <b>timing-CHAIN driven — there is no timing belt and no belt interval</b>: neither owner manual schedules any timing belt or chain replacement, and Honda parts catalogs list chain, guides and tensioner for this generation, not a belt kit. Any \'timing belt kit\' sold for a 2023–2025 CR-V is the wrong part, full stop. No Honda catalog line pinning the chain / guide / tensioner numbers to this car was verified this pass, so none is printed — chain work is diagnosis-driven (rattle, stretch codes), not scheduled maintenance, and oil discipline is the chain\'s service life: <b>0W-20, gas 3.7 qt with filter / Hybrid 4.2 qt with filter</b> (see the engine-oil entries). Confirm component numbers by VIN at a Honda dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'turbocharger', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+        title: 'Turbocharger — 2023–2025 Honda CR-V (1.5L Turbo — Turbo Number HELD)',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning a turbocharger number to the 2023–2025 CR-V 1.5L was verified this pass, so none is headlined. <b>Verified context:</b> the gas manual carries a dedicated <b>Turbo Engine Vehicle</b> care section — the turbo lives and dies on its oil supply, and this engine\'s oil spec is <b>Honda 0W-20, 3.7 US qt with filter</b> (see the engine-oil entry); a turbo quoted for a Civic or Accord 1.5L is NOT verified for this car even though the engine family matches — exhaust manifold, calibration and part suffixes are application-specific. Diagnose boost complaints (underboost codes, oil in the intake tract, shaft play) before ordering a turbo; the part is expensive and often innocent. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-pump', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Fuel Pump (In-Tank Module) — 2023–2025 Honda CR-V — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning an in-tank fuel pump module number to the 2023–2025 CR-V was verified this pass, so none is printed. <b>Verified context:</b> the tank both pumps sit in holds <b>14 US gal (53 L)</b> and the fuel spec is <b>87 octane or higher</b> for both engines (see the fuel-tank entry). The in-tank filter is part of the module story on modern Hondas — see this catalog\'s fuel-filter entry before assuming a serviceable external filter exists. Pump modules differ by drivetrain and engine, and recall/service-bulletin coverage on late-model Honda pumps makes a <b>VIN check for open campaigns the first step</b> before paying for a pump out of pocket. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'engine-mount', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Engine / Transmission Mounts — 2023–2025 Honda CR-V — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning any engine or transmission mount number to the 2023–2025 CR-V was verified this pass, so none is printed. Mounts are position-specific (front / side / transmission / torque rod) and engine-specific — the Hybrid\'s powertrain (2.0L Atkinson + two-motor e-CVT) hangs differently from the 1.5L Turbo + CVT car, so a mount verified for one powertrain says nothing about the other. <b>Trap:</b> mount numbers for the 2017–2022 CR-V and for Civic/Accord 1.5L cars circulate widely; none is verified here. Diagnose by inspection (torn rubber, fluid-filled mount leakage, excessive powertrain rock on a brake-torque check) and confirm the exact position by VIN at a Honda dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'headlight-assembly', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Headlight Assemblies — 2023–2025 Honda CR-V (Full LED — Assembly Numbers HELD)',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion (LED system verified)',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>System verified, numbers held:</b> both manuals\' Light Bulbs tables list <b>low beam, high beam, front turn/parking/DRL and front side markers all as LED</b> (see the exterior-light-bulbs entry) — there is no bulb to buy for a dead headlight on this car; the repair is an LED module / lamp-assembly diagnosis. No Honda catalog line pinning a left or right headlight assembly number to the 2023–2025 CR-V was verified this pass, so none is printed. Assemblies are side- and trim-specific (aiming and DRL signature equipment vary), and a replacement needs its aim checked after fitting. <b>Trap:</b> the only conventional exterior bulb on this whole car is the rear turn signal, 21 W amber. Confirm by VIN, side and trim at a Honda dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'cooling-fan', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+        title: 'Radiator / Condenser Cooling Fan Module — 2023–2025 Honda CR-V — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning a cooling fan motor / shroud / module number to the 2023–2025 CR-V was verified this pass, so none is printed. <b>Verified context:</b> the cooling system the fan serves takes <b>Honda Long Life Antifreeze/Coolant Type 2 (50/50)</b> — change capacity <b>1.56 US gal gas / 1.51 US gal Hybrid</b> (see the coolant entries) — and an overheating complaint on this car starts with fan operation, coolant level in the reserve tank and the radiator/condenser faces (see the radiator and A/C condenser entries) before any fan order. Fan configuration can differ between the turbo gas car (charge-air cooling load) and the Hybrid, so do not cross-order between them. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+      },
+      // Batch 474: Toyota RAV4 2023-2025 depth — built 2026-12-09.
+{
+        partId: 'wheel-rim', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Wheels / Rims — 2023–2025 Toyota RAV4 (2.5L Gas, 17x7J / 18x7J / 19x7-1/2J by Trim — Wheel Numbers HELD)',
+        oemBrand: 'Toyota spec', oemPart: '17 x 7J (225/65R17), 18 x 7J (225/60R18), 19 x 7-1/2J (235/55R19); spare 17 x 4T or 18 x 4T',
+        rows: [
+          { brand: 'Toyota spec', part: '17x7J / 18x7J / 19x7.5J', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '17x7J / 18x7J / 19x7.5J', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Fitment entry — the owner manual\'s Tires and wheels table pairs each tire with its wheel: <b>225/65R17 on 17×7J, 225/60R18 on 18×7J, 235/55R19 on 19×7½J</b>, with the compact spare on a <b>17×4T</b> wheel (17 in cars) or <b>18×4T</b> (18/19 in cars). Wheel nut torque is <b>76 ft·lbf (103 N·m)</b> on every row (see the lug-nuts entry). The Hybrid wears the same three wheel sizes. No Toyota wheel part number, offset or bolt-pattern figure was verified this pass, so none is printed — match a replacement by the size stamped on the wheel coming off and by VIN, and keep load capacity equal to the original. Grey rows are placeholders only.'
+      },
+{
+        partId: 'spare-tire-kit', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Spare Tire — 2023–2025 Toyota RAV4 (2.5L Gas, Compact Spare T165/80R17 / T165/80D17 or T165/90D18 — 60 psi)',
+        oemBrand: 'Toyota spec', oemPart: 'T165/80R17 104M or T165/80D17 104M (17/18 in cars); T165/90D18 107M (19 in cars) — 60 psi (420 kPa)',
+        rows: [
+          { brand: 'Toyota spec', part: 'T165/80R17 / T165/90D18 compact spare', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'T165/80R17 / T165/90D18 compact spare', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — every car in this scope carries a compact spare under the cargo floor, and the manual\'s table splits it by road wheel: <b>T165/80R17 104M</b> (some build types print <b>T165/80D17 104M</b>) on the 17 and 18 in cars, <b>T165/90D18 107M</b> on the 19 in cars — all at <b>60 psi (420 kPa)</b> cold. Read the size molded on YOUR spare before ordering a replacement tire; the R and D designations are not interchangeable on the order form even though the fitment is the same family. After fitting the spare, torque the wheel nuts to <b>76 ft·lbf (103 N·m)</b> as soon as possible. The Hybrid uses the same spare fitments. No Toyota spare-wheel part number was verified this pass, so none is printed. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Fuel — 2023–2025 Toyota RAV4 (2.5L Gas, Unleaded 87 Octane or Higher — 14.5 gal Tank)',
+        oemBrand: 'Toyota spec', oemPart: 'Unleaded gasoline only, octane rating 87 (Research Octane Number 91) or higher; fuel tank capacity 14.5 gal (55 L)',
+        rows: [
+          { brand: 'Toyota spec', part: 'Unleaded 87+', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Unleaded 87+', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the manual\'s Fuel section for the A25A-FKS reads <b>unleaded gasoline only, octane rating 87 (RON 91) or higher</b>, with a <b>14.5 gal (55 L)</b> tank. Premium buys nothing on this engine — it is tuned for 87. The Hybrid (A25A-FXS) carries the same 87-octane requirement and the same 14.5 gal tank. <b>History note:</b> the widely reported fuel-tank fill complaint (pump shutting off well short of full) belongs to the 2019–2020 Hybrid; these 2023–2025 cars carry the redesigned tank — a short fill on one of these is a venting/EVAP diagnosis, not the old known issue. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tire', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Tires — 2023–2025 Toyota RAV4 (2.5L Gas, 225/65R17 / 225/60R18 / 235/55R19 — Pressure by Build Type)',
+        oemBrand: 'Toyota spec', oemPart: '225/65R17 102H / 225/60R18 100H / 235/55R19 101V — cold pressure per door-jamb label (33–36 psi by build type)',
+        rows: [
+          { brand: 'Toyota spec', part: '225/65R17 / 225/60R18 / 235/55R19', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '225/65R17 / 225/60R18 / 235/55R19', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the manual\'s Tires and wheels table lists <b>225/65R17 102H, 225/60R18 100H and 235/55R19 101V</b> for this scope, but the cold pressure is NOT one number: the 17 in fitment alone prints five build types at <b>35, 36, 33, 35 and 36 psi</b>, the 18 in prints 33 psi and the 19 in prints 33 or 35 psi. <b>The driver-door jamb label on YOUR car governs</b> — never set pressures off a generic chart for this model. The Hybrid wears the same three sizes. Replace in matched sets on AWD cars and keep overall diameter matched axle-to-axle; a mismatched spare or tire can wind up the AWD coupling. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'TPMS Sensor — 2023–2025 Toyota RAV4 (2.5L Gas, Direct System, 315 MHz — Sensor Number HELD)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> this generation runs a <b>direct TPMS at 315 MHz</b> with a sensor in each road wheel, but the Toyota sensor number splits by build plant and the sources conflict — one diagnostic guide prints 42607-0C091 (North America-built) vs 42607-60010 (Japan-built), a 2023–2025 OEM listing carries 42607-0E030, and aftermarket crosses point at the 42607-02050 family. No Toyota catalog line pinning ONE number to the 2023–2025 RAV4 was verified this pass, so none is headlined. <b>Read the number off the sensor coming out of YOUR wheel</b> (or read the sensor ID with a TPMS tool) and match it exactly; a new sensor must be registered to the car with a TPMS tool / Techstream procedure. The Hybrid uses the same system. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades-rear', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Rear Wiper Blade — 2023–2025 Toyota RAV4 (2.5L Gas, 12 in Rear Blade — Toyota Number HELD)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion (12 in size verified)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '12 in rear blade', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '12 in rear blade', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Size verified, number held:</b> application data for the 2023 and 2024 RAV4 (AutoZone fitment) puts a <b>12 in blade</b> on the rear glass — the fronts are the 26 / 16 in pair already in this catalog. The Toyota rear-blade number splits by build plant in the secondary guides (North America-built vs Japan-built cars take different numbers), and no Toyota catalog line pinning either number to this scope was verified this pass, so neither is printed: check the first digit of your VIN and the connector on the blade coming off before ordering — the rear blade uses its own exact-fit connector, not the front blades\' hook. <b>Trap:</b> the 2013–2018 RAV4 rear blade is 10 in and does not fit. The Hybrid takes the same 12 in rear blade. Grey rows are placeholders only.'
+      },
+{
+        partId: 'serpentine-belt', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Drive Belt (Serpentine) — 2023–2025 Toyota RAV4 (2.5L Gas A25A-FKS, Automatic Tensioner) — HELD',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog or belt-maker (Gates / Bando / Mitsuboshi) line pinning a drive belt number to the 2023–2025 gas RAV4 was verified this pass, so none is printed. <b>Verified context:</b> the manual\'s engine specification table lists <b>drive belt tension: automatic adjustment</b> — there is no manual tension to set, and a squeal is a belt/tensioner diagnosis, not an adjustment. Know what this belt does NOT drive: the engine water pump on this generation is <b>electric</b> (see the water-pump entry), so a thrown belt does not instantly overheat the engine the way it would on an older car — it takes out charging and A/C. <b>Hybrid note:</b> the Hybrid\'s belt arrangement differs (no alternator or A/C load on it) — do not order a gas-car belt for a Hybrid on engine-family resemblance. Confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'alternator', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Alternator — 2023–2025 Toyota RAV4 (2.5L Gas, Belt-Driven) — HELD',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'DENSO', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog or DENSO (the OEM alternator maker) line pinning an alternator number or an amperage rating to the 2023–2025 gas RAV4 was verified this pass, so neither is printed — alternators split by output rating and stop-start equipment. <b>Hybrid warning:</b> the RAV4 Hybrid has <b>NO alternator at all</b> — a DC-DC converter off the hybrid system charges its 12V battery — so a \'RAV4 alternator\' listing that claims hybrid fitment is wrong by construction, and a dead 12V battery on a Hybrid is a battery / DC-DC diagnosis, not an alternator order. Before condemning a gas car\'s alternator, load-test the 12V battery (see the car-battery entry) and check the belt and tensioner. Confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'starter', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Starter Motor — 2023–2025 Toyota RAV4 (2.5L Gas) — HELD (Hybrid Has No Starter)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'DENSO', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog or DENSO line pinning a starter number to the 2023–2025 gas RAV4 was verified this pass, so none is printed — starters split by stop-start equipment on this platform, and the wrong one is a no-crank with extra steps. <b>Hybrid warning:</b> the RAV4 Hybrid has <b>NO starter motor</b> — the hybrid motor-generator spins the engine to start it — so there is no starter to order for a Hybrid, and a Hybrid no-start is a 12V battery / hybrid system diagnosis. On the gas car, prove the 12V battery and the starter relay/signal before ordering the motor. Confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'A/C Refrigerant — 2023–2025 Toyota RAV4 (2.5L Gas, HFO-1234yf — Charge Weight on Underhood Label)',
+        oemBrand: 'Toyota spec', oemPart: 'HELD — see companion (HFO-1234yf type; charge on underhood label)',
+        rows: [
+          { brand: 'Toyota spec', part: 'HFO-1234yf (R-1234yf)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'HFO-1234yf (R-1234yf)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Type verified, charge held:</b> this generation runs <b>HFO-1234yf (R-1234yf)</b> — NOT the R-134a of the 2013–2018 car — and the two refrigerants, oils and service fittings are not interchangeable. The charge weight is deliberately NOT printed here: published figures for this generation conflict (one service guide prints 420–460 g for the gas car while a Toyota refrigerant-procedure summary prints 520–580 g), so the <b>underhood refrigerant label on YOUR car is the only charge spec to use</b>, and the system is charged by weight after recovery, never topped off by pressure guesswork. Gas cars use a PAG-type compressor oil (ND-Oil 12 family); <b>the Hybrid\'s electric compressor takes ND-OIL 11 (POE) only</b> — see the A/C compressor entry. A/C work is certified-technician, recovery-and-weighed-charge work. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-compressor', make: 'Toyota', model: 'RAV4', engine: '2.5L Hybrid', y0: 2023, y1: 2025,
+        title: 'A/C Compressor — 2023–2025 Toyota RAV4 Hybrid (High-Voltage Electric, ND-OIL 11 Only) — HELD',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'DENSO', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog or DENSO line pinning a compressor number to the 2023–2025 RAV4 Hybrid was verified this pass, so none is printed. <b>Verified system context:</b> the Hybrid\'s compressor is a <b>high-voltage electric</b> unit driven off the hybrid system — there is no belt drive and no clutch — and it is lubricated with <b>ND-OIL 11, a non-conductive POE oil</b>. Ordinary PAG oil is electrically conductive: even a small PAG contamination can damage the compressor\'s motor insulation and the inverter, so every oil, dye and refrigerant product that touches this system must be POE-compatible. <b>Trap:</b> the gas RAV4\'s belt-driven compressor is a completely different part, and the RAV4 Prime\'s compressor is also a different unit. Refrigerant is HFO-1234yf, charged by the underhood label (see the A/C refrigerant entry). Confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'radiator', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Radiator — 2023–2025 Toyota RAV4 (2.5L Gas) — HELD',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog or radiator-maker (DENSO / TYC / Koyo) line pinning a radiator number or core dimensions to the 2023–2025 RAV4 was verified this pass, so none is printed. <b>Verified context:</b> the cooling system holds <b>7.3 qt (6.9 L)</b> of Toyota Super Long Life Coolant, or <b>7.4 qt (7.0 L)</b> on cars with the engine oil cooler (manual, Specifications) — refill spec is in the coolant entry, and the water pump on this generation is electric, so an overheat complaint is a pump / fan / airflow diagnosis before it is a radiator order. The Hybrid carries a separate inverter cooling circuit as well as the engine radiator — do not cross-order between the two systems. Compare core size, hose positions and cooler fittings against the old radiator before fitting, and confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'brake-caliper', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Brake Calipers — 2023–2025 Toyota RAV4 (2.5L Gas, Electric Parking Brake at Rear) — HELD',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog line pinning a front or rear caliper number to the 2023–2025 RAV4 was verified this pass, so none is printed — calipers are side- and axle-specific. <b>Verified context:</b> the rear calipers carry the <b>electric parking brake</b> motors — rear brake service needs the EPB wound back with a scan tool or the manual\'s service procedure, never by forcing the piston. The manual\'s brake wear limit is <b>0.04 in (1.0 mm)</b> of pad material (see the brake-pads entries), and the system runs DOT 3 or DOT 4 fluid (see the brake-fluid entry). Pad and rotor numbers for this car are already verified in this catalog — a caliper is ordered only on a leak, a seized piston or a failed EPB motor, by VIN and side. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wheel-hub-assembly', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Wheel Bearings / Hubs — 2023–2025 Toyota RAV4 (2.5L Gas) — HELD',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog or bearing-maker (NSK / Koyo / SKF) line pinning a hub / bearing number to the 2023–2025 RAV4 was verified this pass, so none is headlined. Hubs are axle-, drive- (FWD vs AWD) and ABS-sensor-specific on this platform, and front and rear units are not interchangeable. On refitting, wheel nuts go to the manual\'s <b>76 ft·lbf (103 N·m)</b> (see the lug-nuts entry). A hub noise that changes with steering load at speed is the classic test — confirm the corner by lift-and-spin and by the ABS live data before ordering, because tire noise on the 19 in fitment imitates a bad bearing well. Confirm by VIN and axle at a Toyota parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'cv-axle', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Drive Shafts / CV Axles — 2023–2025 Toyota RAV4 (2.5L Gas, FWD / AWD Front Half-Shafts) — HELD',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog line pinning a half-shaft / CV axle number to the 2023–2025 RAV4 was verified this pass, so none is printed. <b>Layout (verified):</b> FWD cars drive the front wheels only; AWD gas cars add a propeller shaft, transfer case and rear differential (fluids already cataloged) — the rear wheels on the gas AWD car are shaft-driven, while on the <b>Hybrid AWD the rear axle is a separate electric motor with no propeller shaft at all</b>, so \'RAV4 AWD rear driveline\' parts do not cross between gas and Hybrid. Front shafts are side-specific and differ FWD vs AWD. A clicking on full-lock turns is the outer joint; a shudder on acceleration is the inner joint or a collapsed engine mount — diagnose before ordering. Confirm by VIN, drivetrain and side at a Toyota parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'pcv-valve', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'PCV Valve — 2023–2025 Toyota RAV4 (2.5L Gas A25A-FKS) — HELD',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog line pinning a PCV valve number to the A25A-FKS in the 2023–2025 RAV4 was verified this pass, so none is headlined — and a RAV4 number is not borrowed from the Camry or Highlander A25A applications, which are sibling evidence only. <b>Why it matters on this engine:</b> a sticking PCV valve on the Dynamic Force four shows up as oil consumption, a whistling idle, crankcase-pressure or lean codes — all complaints that get mis-sold as internal engine work. The valve is cheap and external; check it before any oil-consumption verdict. Order by VIN, or match the number and hose configuration on the valve coming out. Grey rows are placeholders only.'
+      },
+{
+        partId: 'power-steering-fluid', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Power Steering Fluid — 2023–2025 Toyota RAV4 (NONE: Electric Power Steering, No Fluid)',
+        oemBrand: 'Toyota spec', oemPart: 'NONE — electric power steering (EPS), no fluid, no pump, no reservoir',
+        rows: [
+          { brand: 'Toyota spec', part: 'NONE — EPS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'NONE — EPS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — this car\'s steering is <b>fully electric (EPS)</b>: there is <b>no power steering fluid, pump or reservoir to service</b>, and the owner manual\'s Specifications carry no steering fluid at all — only a steering free-play spec of <b>less than 1.2 in (30 mm)</b>. Any \'power steering fluid for RAV4\' listing aimed at this generation is selling a product the car cannot use. Heavy steering, a steering warning light or uneven assist on this car is a 12V battery / EPS motor / torque-sensor diagnosis — start with battery voltage, because a weak 12V battery makes EPS complaints on an otherwise healthy rack. The Hybrid is EPS as well. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oxygen-sensor', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Oxygen / Air-Fuel Sensors — 2023–2025 Toyota RAV4 (2.5L Gas, Upstream A/F + Downstream O2) — HELD',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'DENSO', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'DENSO', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog or DENSO (the OEM sensor maker) line pinning an upstream air-fuel sensor or downstream oxygen sensor number to the 2023–2025 RAV4 was verified this pass, so neither is printed — the two positions take different sensors with different connectors and heater circuits, and listings routinely swap them. <b>Diagnosis first:</b> a sensor code on this engine is as often a vacuum leak, an exhaust leak ahead of the sensor, or a wiring fault as a dead sensor — read the fuel trims and inspect before ordering, and never order \'the oxygen sensor\' without naming the position (upstream = air-fuel ratio sensor, downstream = heated O2 sensor). Confirm by VIN and position at a Toyota parts counter, and match the connector on the sensor coming out. Grey rows are placeholders only.'
+      },
+{
+        partId: 'shock-absorber', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Shock Absorbers / Struts — 2023–2025 Toyota RAV4 (2.5L Gas, Trim-Specific Tuning) — HELD',
+        oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota catalog or damper-maker line pinning a strut or shock number to the 2023–2025 RAV4 was verified this pass, so none is printed. <b>Why trim matters here:</b> this scope spans standard tuning, the Adventure / TRD Off-Road\'s off-road-tuned dampers and the Hybrid Woodland Edition — dampers are valved per trim and per axle, and a standard-trim unit on a TRD car (or the reverse) changes the ride the owner paid for. Order by VIN and trim, in axle pairs, and budget an alignment afterward. A leaking or topping-out damper is a replacement verdict; a single bouncy corner with dry dampers points at mounts and bushings first. Grey rows are placeholders only.'
+      },
+{
+        partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'RAV4', engine: '2.5L Hybrid', y0: 2023, y1: 2025,
+        title: 'Hybrid Battery Cooling Intake Filter — 2023–2025 Toyota RAV4 Hybrid (G92DH-42010, Rear Seat Intake)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'G92DH-42010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'G92DH-42010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'G92DH-42010', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Verified from Toyota\'s own service bulletin parts table (<b>T-SB-0074-20</b> lists the RAV4 HV intake filter as <b>G92DH-42010</b>, qty 1; the same filter carries across this generation\'s Hybrid). The screen sits behind the intake vent at the <b>rear seat</b> and keeps dust and pet hair out of the hybrid battery cooling fan — the owner manual carries the \'Cleaning the hybrid battery (traction battery) air intake vent\' procedure, and Toyota\'s maintenance guidance is to <b>inspect it every 5,000 miles and clean it every 20,000 miles</b>, replacing it only if torn or clogged. Vacuum it only — the manual warns against blowing it out with compressed air, which pushes debris into the vent. A clogged filter is the documented trigger for the \'Maintenance required for traction battery cooling parts\' message and for DTCs P0A80 / P0A7F stored against a healthy battery — clean this $20 screen before anyone condemns the hybrid battery. <b>Not the Prime:</b> the plug-in car cools differently and does not use this screen the same way. Grey rows are placeholders only.'
+      },
+      // Batch 475: Ford Maverick 2022-2025 depth — built 2026-12-09.
+{
+        partId: 'tire', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'Tires — 2022–2025 Ford Maverick (225/65R17 Base / 225/60R18 2022–24 / 235/65R17 Tremor / 225/55R19 2025)',
+        oemBrand: 'Ford spec', oemPart: 'SPEC — see companion (sizes verified)',
+        rows: [
+          { brand: 'Ford spec', part: 'See companion', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'See companion', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — Ford\'s own specification data for this truck lists <b>225/65R17</b> as the base fitment (XL/XLT), <b>225/60R18</b> on the 2022–2024 Lariat, <b>235/65R17 all-terrain</b> on the Tremor (and A/T packages), and — new for 2025 — <b>225/55R19</b> on the Lariat and Lobo, replacing the 18 in fitment. The 2022 owner\'s manual\'s snow-chain note independently names 225/65R17 and 225/60R18 for this truck. <b>The door-jamb Tire and Loading label on YOUR truck is the final word</b> — packages change the fitment on trucks wearing the same trim badge. Wheel nuts torque to <b>148 lb-ft</b> (see the lug-nuts entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'wheel-rim', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'Wheels / Rims — 2022–2025 Ford Maverick (17 / 18 / 19 in by Year and Trim — Wheel Numbers HELD)',
+        oemBrand: 'Ford (OEM)', oemPart: 'HELD — see companion (sizes verified)',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Sizes verified, numbers held:</b> Ford\'s specification data pairs this truck\'s tires with <b>17 in wheels</b> (base and Tremor), <b>18 in wheels on the 2022–2024 Lariat</b> and <b>19 in wheels on the 2025 Lariat / Lobo</b> — see the tire entry. No Ford catalog line pinning a wheel part number to the 2022–2025 Maverick was verified this pass, so none is printed: match the size and the markings stamped on the wheel coming off, and confirm a replacement by VIN. Wheel nuts torque to <b>148 lb-ft (200 Nm)</b> in a crisscross sequence (see the lug-nuts entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'Fuel — 2022–2025 Ford Maverick (Regular Unleaded 87 Octane Minimum; Tanks 16.5 gal EcoBoost / 13.8 gal Hybrid)',
+        oemBrand: 'Ford spec', oemPart: 'SPEC — regular unleaded, 87 octane minimum',
+        rows: [
+          { brand: 'Ford spec', part: '87 octane unleaded', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: '87 octane unleaded', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Maverick owner\'s manual (the 2025 manual read directly, same wording across the run) states the truck <b>operates on regular unleaded gasoline with a minimum pump (R+M)/2 octane rating of 87</b>, warns that fuel posted below 87 (sold in some high-altitude areas) can cause engine damage not covered by warranty, and <b>recommends premium 91 or higher for best performance, most noticeably in hot weather and when towing</b>. Tank capacity splits by powertrain (Ford technical specifications): <b>16.5 gal EcoBoost, 13.8 gal Hybrid</b> — the Hybrid\'s smaller tank is why its range figures still beat the gas truck\'s. Neither Maverick engine is a flex-fuel/E85 vehicle on this run. Grey rows are placeholders only.'
+      },
+{
+        partId: 'exterior-light-bulbs', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'Exterior Light Bulbs — 2022–2025 Ford Maverick (LED Headlamps; W5W / 4257NA / WT21-7W / WT21W / 912 Serviceable Bulbs)',
+        oemBrand: 'Ford spec', oemPart: 'SPEC — see companion (bulb chart verified)',
+        rows: [
+          { brand: 'Ford spec', part: 'See companion', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'See companion', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Maverick owner\'s manual\'s <b>Exterior Bulb Specification Chart</b> (quoted in full from the manual) lists: <b>headlamp low and high beam — LED, not serviceable</b> (a failed headlamp is a lamp-assembly diagnosis, not a bulb); front side marker <b>W5W (5W)</b>; front turn signal <b>4257NA amber</b>; rear lamp / brake / rear turn / rear side marker <b>WT21-7W</b> (low series; high series rear side marker is LED); reversing lamp <b>WT21W</b>; license plate, cargo box and underhood lamps <b>LED, not serviceable</b>; central high-mounted cargo lamp <b>912</b>. Interior lamps are all LED and not serviceable. <b>Trap:</b> generic bulb guides selling 9005/9006 halogen headlamp bulbs for this truck contradict Ford\'s own chart — there is no halogen headlamp bulb on a 2022–2025 Maverick. Grey rows are placeholders only.'
+      },
+{
+        partId: 'power-steering-fluid', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'Power Steering Fluid — 2022–2025 Ford Maverick (NONE — Electric Power Steering, No Reservoir)',
+        oemBrand: 'Ford spec', oemPart: 'NONE — electric power steering, no fluid',
+        rows: [
+          { brand: 'Ford spec', part: 'NONE — EPAS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'NONE — EPAS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Maverick owner\'s manual\'s Electric Power Steering section states it plainly: <b>there is no fluid reservoir to check or fill</b> — assist is by electric motor (EPAS), and no power-steering fluid exists for this truck at any year 2022–2025. If assist is lost the truck still steers manually with more effort, and after a battery disconnect/replacement the system relearns its strategy over a short drive. <b>Do not buy power steering fluid for this truck</b>, and do not let a generic Ford fluid chart sell you Motorcraft power-steering fluid for it. A steering-effort complaint on a Maverick is an electrical/EPAS diagnosis, not a fluid top-off. Grey rows are placeholders only.'
+      },
+{
+        partId: 'spare-tire-kit', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'Spare Tire / Jack Kit — 2022–2025 Ford Maverick (Dissimilar Spare Rules Verified — Spare Size/Number HELD)',
+        oemBrand: 'Ford (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly on the hardware:</b> no Ford catalog line pinning the Maverick\'s spare wheel/tire assembly number was verified this pass, and trucks left the factory with different spare packages, so no size is headlined — read the size molded on YOUR spare\'s sidewall. <b>Verified from the owner\'s manual\'s Changing a Road Wheel section:</b> a dissimilar (T-type mini-spare or labeled full-size) spare is <b>temporary use only — do not exceed 50 mph (80 km/h), do not tow, do not use snow chains on that end of the truck, and never run two dissimilar spares at once</b>; an unlabeled full-size dissimilar spare caps at 70 mph. The jack and tool bag live behind the rear passenger seat. Wheel nuts go back on at <b>148 lb-ft</b> (see the lug-nuts entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
+        title: 'TPMS Sensor — 2022–2024 Ford Maverick (315 MHz System — Sensor Number HELD)',
+        oemBrand: 'Ford (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly on the number:</b> the 2022–2024 Maverick\'s TPMS runs on <b>315 MHz</b> valve-stem sensors (the frequency split is the trap on this truck — see the 2025 entry), but the Ford sensor numbers circulating for this platform (the F2GZ-1A189 family) rest on secondary sources this pass, so no sensor number is headlined. Read the number off the sensor coming out of YOUR wheel and match it exactly, and relearn the sensors after fitting — the owner manual carries the TPMS reset/relearn procedure. <b>Trap:</b> a 433 MHz sensor will never learn to a 2022–2024 truck. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Ford', model: 'Maverick', y0: 2025, y1: 2025,
+        title: 'TPMS Sensor — 2025 Ford Maverick (433 MHz System — Sensor Number HELD)',
+        oemBrand: 'Ford (OEM)', oemPart: 'HELD — see companion (433 MHz verified)',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Frequency verified, number held:</b> Ford\'s own accessories catalog sells a <b>433 MHz TPMS kit that it lists as fitting the 2025 Maverick by name</b> — the 2025 truck switched from the earlier trucks\' 315 MHz system to <b>433 MHz</b>. No Ford catalog line pinning the individual 2025 sensor part number was verified this pass, so none is headlined: read the number off the sensor coming out of YOUR wheel. Owner reports add a practical warning, labeled as such: new 2025 sensors pair through the brake-pedal/ignition relearn sequence, not the hazard-button position-relearn used for rotations. <b>Trap:</b> 2022–2024 315 MHz sensors will not learn to a 2025 truck, and wheel/tire sets swapped between the two groups carry the wrong sensors. Grey rows are placeholders only.'
+      },
+{
+        partId: 'water-pump', make: 'Ford', model: 'Maverick', engine: '2.0L EcoBoost', y0: 2022, y1: 2024,
+        title: 'Water Pump — 2022–2024 Ford Maverick (2.0L EcoBoost — Motorcraft PW609 / K2GZ-8501-A)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'PW609',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'PW609', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'PW609', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Ford\'s own parts catalog lists <b>Motorcraft PW609 (Ford K2GZ-8501-A)</b> in the <b>Maverick\'s engine-cooling catalog</b> — the 2.0L EcoBoost\'s main belt-driven water pump. It is a different part from the truck\'s electric auxiliary pump (LX6Z-18D473-P, own entry) — read a listing\'s title carefully before ordering, because the two pumps fail independently and are not interchangeable. <b>Scope note:</b> the 2025 EcoBoost\'s revised engine carries a different pump lead (the P2GZ-8501-A / PW689 family) that was not verified to the Maverick by a Ford source this pass, so this entry is scoped 2022–2024 rather than stretched. Refill with Motorcraft Yellow VC-13DL-G only (see the coolant entries). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'water-pump', make: 'Ford', model: 'Maverick', engine: '2.5L Hybrid', y0: 2022, y1: 2025,
+        title: 'Water Pump — 2022–2025 Ford Maverick (2.5L Hybrid — Motorcraft PW710 / LX6Z-8501-G)',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'PW710',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'PW710', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'PW710', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Ford.com names this one directly: <b>"Motorcraft Engine Water Pump 2.5L Maverick/Escape — PW710" (Ford LX6Z-8501-G)</b> — the Hybrid powertrain\'s engine coolant pump. The Hybrid runs electric coolant pumping (there is no belt-driven main pump like the EcoBoost\'s PW609), and the hybrid system has more than one electric pump across its high- and low-temperature circuits (see the Hybrid coolant entry) — confirm WHICH pump has failed by its circuit and connector before ordering, and confirm fit by VIN. <b>Trap:</b> the EcoBoost\'s PW609 and the platform\'s earlier 2.0L/2.3L pumps (PW625/PW578) are not this truck\'s pump. Refill with Motorcraft Yellow VC-13DL-G only. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'auxiliary-water-pump', make: 'Ford', model: 'Maverick', engine: '2.0L EcoBoost', y0: 2022, y1: 2025,
+        title: 'Auxiliary (Electric) Water Pump — 2022–2025 Ford Maverick (2.0L EcoBoost — LX6Z-18D473-P)',
+        oemBrand: 'Ford (OEM)', oemPart: 'LX6Z-18D473-P',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'LX6Z-18D473-P', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'LX6Z-18D473-P', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Ford.com names this application directly: <b>"Ford Engine Auxiliary Water Pump 2.0L Bronco Sport/Escape/Maverick — LX6Z18D473P."</b> Read the title carefully: this is the <b>auxiliary (electric) pump</b> — it circulates coolant for the turbocharger after shutdown and supports heater-core flow — not the main belt-driven water pump (Motorcraft PW609, own entry). The two pumps fail independently; a truck can need either, or both, and neither substitutes for the other. <b>Scope disclosure:</b> the Ford.com listing names model and engine, not years — the 2022–2025 scope is this generation\'s run; confirm by VIN. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'thermostat', make: 'Ford', model: 'Maverick', engine: '2.0L EcoBoost', y0: 2022, y1: 2025,
+        title: 'Thermostat — 2022–2025 Ford Maverick (2.0L EcoBoost) — HELD',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft catalog line pinning a thermostat (or thermostat housing assembly) number to the Maverick 2.0L EcoBoost was verified this pass — Ford\'s Maverick cooling catalog surfaces the surrounding hardware (water outlet / connection neck, pump housing) without settling the thermostat itself, and numbers borrowed from the Escape/Bronco Sport on platform resemblance are not printed unverified. <b>System context (verified):</b> the cooling system takes Motorcraft Yellow VC-13DL-G only (see the coolant entries), and the first coolant change is not due until 200,000 mi / 10 years on the normal schedule — a thermostat complaint on this truck is a diagnosis first (scan data, warm-up behavior), not a scheduled part. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'alternator', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'Alternator — 2022–2025 Ford Maverick — HELD',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft catalog line pinning an alternator number to the 2022–2025 Maverick was verified this pass, so none is headlined. <b>Why the engines split:</b> the EcoBoost charges conventionally through its alternator, while the Hybrid\'s 12V charging runs through the hybrid system (its 12V battery is the small BXT-99RT4-A, own entry) — a \'no-charge\' complaint is diagnosed completely differently on the two trucks, and an alternator quoted for one powertrain is meaningless for the other. Amperage ratings also vary by equipment. Confirm by VIN and powertrain at a Ford parts counter, and test the charging system before ordering — a failed 12V battery mimics alternator failure on both trucks. Grey rows are placeholders only.'
+      },
+{
+        partId: 'starter', make: 'Ford', model: 'Maverick', engine: '2.0L EcoBoost', y0: 2022, y1: 2025,
+        title: 'Starter Motor — 2022–2025 Ford Maverick (2.0L EcoBoost) — HELD',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft catalog line pinning a starter motor number to the Maverick 2.0L EcoBoost was verified this pass, so none is headlined. <b>Hybrid note (verified by design):</b> the 2.5L Hybrid has <b>no conventional starter motor</b> — its engine is cranked by the hybrid drive motor through the eCVT, so there is no starter to buy for a Hybrid truck; a Hybrid that will not crank is a 12V-battery / hybrid-system diagnosis (start with the BXT-99RT4-A 12V battery, own entry), not a starter order. On the EcoBoost, confirm by VIN and test the 12V battery and cables first — most \'bad starter\' calls on a late-model truck are battery or connection faults. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ignition-coils', make: 'Ford', model: 'Maverick', engine: '2.0L EcoBoost', y0: 2022, y1: 2025,
+        title: 'Ignition Coils — 2022–2025 Ford Maverick (2.0L EcoBoost) — HELD',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft catalog line pinning an ignition coil number to the Maverick 2.0L EcoBoost was verified this pass, so none is headlined rather than imported from the platform-mate Escape/Bronco Sport. The EcoBoost takes <b>SP-594 plugs gapped 0.028–0.031 in</b> (own entry) on a 100,000 mi normal-schedule replacement interval — on a misfire complaint, read the code, swap the suspect coil to another cylinder and see whether the misfire follows it before ordering anything. Coils are sold singly; replace the failed one, and inspect its plug and boot while you are there. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ignition-coils', make: 'Ford', model: 'Maverick', engine: '2.5L Hybrid', y0: 2022, y1: 2025,
+        title: 'Ignition Coils — 2022–2025 Ford Maverick (2.5L Hybrid) — HELD',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft catalog line pinning an ignition coil number to the Maverick 2.5L Hybrid was verified this pass, so none is headlined. The Hybrid\'s Atkinson-cycle engine takes <b>SP-530 plugs gapped a wide 0.049–0.053 in</b> (own entry) — a very different ignition setup from the EcoBoost\'s, and its coils are not assumed to interchange with the EcoBoost\'s or with the same-engine Escape Hybrid\'s on resemblance alone. Plugs are a 100,000 mi normal-schedule item; on a misfire, swap-and-retest the suspect coil before ordering. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-rotors', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'Front Brake Rotors — 2022–2025 Ford Maverick — HELD',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft (BRR-) catalog line or brake-maker (Brembo/Akebono) catalog line naming the <b>Maverick</b> was verified this pass, so no front rotor number is headlined rather than guessed from the platform-mate Escape/Bronco Sport — those cars\' rotor numbers are NOT assumed to transfer, and the Tremor/off-road packages may split the brake hardware further. Measure the old rotor\'s diameter and thickness and match by VIN before ordering; rotors and pads (own entry) are serviced as a matched axle set. Brake fluid is DOT 4 LV PM-20 (own entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-rotors', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'Rear Brake Rotors — 2022–2025 Ford Maverick — HELD',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft (BRR-) catalog line or maker-catalog line naming the <b>Maverick</b> was verified this pass, so no rear rotor number is headlined. The rear brakes work with the <b>electric parking brake</b> — whatever rotor/pad set is fitted, the EPB must be put in service mode before the caliper pistons are retracted, and never forced back by hand. Measure the old rotor and confirm by VIN before ordering. Brake fluid is DOT 4 LV PM-20 (own entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-filter', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'Fuel Filter — 2022–2025 Ford Maverick — HELD',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft catalog line pinning a serviceable fuel filter number to the 2022–2025 Maverick was verified this pass, so none is headlined. <b>Schedule context (verified):</b> the owner\'s manual\'s Normal Scheduled Maintenance chart for this truck lists <b>no routine fuel-filter replacement interval</b> (the chart\'s items run oil/filter, rotations, cabin filter at 20,000 mi, engine air filter at 30,000 mi, plugs at 100,000 mi, transmission fluid at 150,000 mi, coolant at 200,000 mi) — the manual\'s only fuel-filter line is a California-registration note. A fuel-delivery complaint on this truck starts with pressure/volume testing, not a filter order. Confirm the filter arrangement by VIN at a Ford parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'pcv-valve', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2025,
+        title: 'PCV Valve / Crankcase Ventilation — 2022–2025 Ford Maverick — HELD',
+        oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft catalog line pinning a PCV valve / crankcase-ventilation separator number to either Maverick engine was verified this pass, so none is headlined — on modern Ford fours the ventilation hardware is often integrated with the valve cover or sold as a separator assembly, and the EcoBoost\'s turbocharged crankcase system differs from the Hybrid\'s Atkinson-cycle setup, so the two engines are not assumed to share a part. An oil-consumption or oil-leak complaint starts with diagnosis of the ventilation system as fitted to YOUR engine. Confirm by VIN and engine at a Ford parts counter. Grey rows are placeholders only.'
+      },
+      // Batch 476: Hyundai Santa Fe 2024-2025 depth — built 2026-12-09.
+{
+        partId: 'spark-plugs', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Spark Plugs — 2024–2025 Hyundai Santa Fe MX5 (2.5L Turbo — Replace Every 48,000 mi, Number HELD)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> Hyundai\'s manuals print no plug number for this engine and the candidates in circulation conflict (retailer listings variously push NGK 96496 / 9723, and a blog-sourced 18846-10060 belongs to a non-turbo engine the US MX5 does not even offer), so no number is headlined. <b>Interval verified:</b> Hyundai\'s published normal schedule replaces the Smartstream 2.5 T-GDi plugs every <b>48,000 mi (78,000 km)</b> — half the non-turbo interval, so do not stretch these to 96,000 mi. Set of 4. Read the number off a plug coming out of YOUR engine and match it exactly. Grey rows are placeholders only.'
+      },
+{
+        partId: 'spark-plugs', make: 'Hyundai', model: 'Santa Fe', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Spark Plugs — 2024–2025 Hyundai Santa Fe MX5 (1.6L Turbo Hybrid: 18875-08085)',
+        oemBrand: 'Hyundai (OEM)', oemPart: '18875-08085',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: '18875-08085', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: '18875-08085', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Set of 4, Laser Iridium, gap 0.7–0.8 mm. Hyundai <b>18875-08085</b> = <b>NGK SILZKR8J8GS (stock 95077)</b> — NGK\'s own application data names the <b>Santa Fe V (MX5) 1.6 T-GDI Hybrid (G4FT) 2024–2026</b> for this plug by name, and it is the same plug this catalog verified for the TM Santa Fe Hybrid. <b>Warning:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit this engine despite retailer listings, and the gas 2.5T plug situation is separate — see its own (held) entry. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Coolant / Antifreeze — 2024–2025 Hyundai Santa Fe MX5 (Gas 9.65 US qt / Hybrid 8.9 L — First Change 120,000 mi)',
+        oemBrand: 'Hyundai spec', oemPart: 'Ethylene glycol (phosphate-based) for aluminum radiator — see companion',
+        rows: [
+          { brand: 'Hyundai spec', part: 'Ethylene glycol 50/50', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'Ethylene glycol 50/50', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — verified from the cars\' own books: the gas MX5 system holds <b>9.65 US qt (9.13 L)</b> and the Hybrid system <b>8.9 L</b>, both a <b>mixture of antifreeze and water (phosphate-based ethylene glycol coolant for aluminum radiator)</b>. Hyundai\'s schedule: <b>first replacement at 120,000 mi (200,000 km) or 120 months, then every 24,000 mi / 24 months</b>. <b>Traps:</b> the TM Santa Fe figures in this catalog (7.5 / 8.17 US qt) are the OLD car — do not carry them over; never use silicate green coolant or hard water in this system. The Hybrid\'s separate battery-system coolant (PHEV) is dealer service only. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Hyundai Santa Fe MX5 (DOT-4 LV — Replace Every 48,000 mi / 48 Months)',
+        oemBrand: 'Hyundai spec', oemPart: 'DOT-4 LV (SAE J1704 / FMVSS 116 DOT-4 / ISO 4925 Class-6)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — both MX5 manuals specify genuine brake fluid conforming to <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b>, filled as required (no system capacity — the reservoir is topped to the line). Hyundai\'s schedule: <b>inspect every 8,000 mi / 12 months, replace every 48,000 mi (78,000 km) or 48 months</b>. Use a fresh sealed bottle — brake fluid absorbs water from the air. <b>Trap:</b> plain DOT 3 from older Hyundais is NOT the spec for this car, and the low-viscosity (LV) grade matters for the ABS/ESC unit. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Transmission Fluid — 2024–2025 Hyundai Santa Fe MX5 (2.5L Turbo 8-Speed Wet DCT: TWO Fluids)',
+        oemBrand: 'Hyundai spec', oemPart: 'Cooling oil GS WDCTF HD G / Control oil GS WDCTF HD H — see companion',
+        rows: [
+          { brand: 'Hyundai spec', part: 'GS WDCTF HD G + HD H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'GS WDCTF HD G + HD H', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — verified from the gas car\'s own book: the 8-speed wet dual-clutch takes <b>TWO different fluids</b> — <b>cooling oil 3.49–3.6 US qt (3.3–3.4 L), GS WDCTF HD G (Wet DCT Fluid)</b>, and <b>control oil 2.59–2.64 US qt (2.45–2.5 L), GS WDCTF HD H (Wet DCT Hydraulic Control Oil)</b>. Hyundai\'s normal schedule is <b>inspect every 32,000 mi with no routine replacement</b> — a quoted DCT fluid swap should name WHICH fluid and why. <b>Traps:</b> this is NOT the Hybrid\'s ATF SP4M-1 (its own entry), NOT the TM turbo\'s DCT fill carried over by habit, and never a generic CVT/DCT fluid. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-differential-fluid', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Rear Differential Oil (AWD) — 2024–2025 Hyundai Santa Fe MX5 (Hypoid GL-5 75W/85)',
+        oemBrand: 'Hyundai spec', oemPart: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 — see companion',
+        rows: [
+          { brand: 'Hyundai spec', part: 'GL-5 75W/85', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'GL-5 75W/85', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — AWD cars only, verified from both books: <b>HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W/85 or equivalent)</b> at <b>0.56–0.67 US qt (0.53–0.63 L)</b> on the gas car and <b>0.53–0.63 L</b> on the Hybrid. The manuals add: <b>if the differential is submerged, have the oil replaced</b> — there is no routine interval otherwise. FWD cars have no rear differential to service. <b>Trap:</b> do not substitute a 75W-90 or an LS-additive oil on generic SUV advice — the book\'s grade is 75W/85. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transfer-case-fluid', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Transfer Case Oil (AWD) — 2024–2025 Hyundai Santa Fe MX5 (Gas 0.5–0.55 US qt / Hybrid 0.62–0.68 L)',
+        oemBrand: 'Hyundai spec', oemPart: 'See companion (AWD only)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'AWD transfer case oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'AWD transfer case oil', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — AWD cars only, verified from both books: the gas car\'s transfer case holds <b>0.5–0.55 US qt (0.47–0.52 L)</b> and the Hybrid\'s <b>0.62–0.68 L</b> — the two powertrains do NOT share a fill figure, so quote the one for YOUR car. The manuals tie replacement to the same condition as the rear differential: <b>replace if submerged</b>; there is no routine interval in the normal schedule. The fluid classification is the book\'s transfer-case specification — confirm it against the under-vehicle label / dealer counter before filling, because no aftermarket bottle is verified for this unit in this catalog. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Hyundai', model: 'Santa Fe', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'A/C Refrigerant — 2024–2025 Hyundai Santa Fe MX5 Hybrid (R-1234yf, 625 g Front — POE Oil)',
+        oemBrand: 'Hyundai spec', oemPart: 'R-1234yf — 625 g ± 25 g (front system)',
+        rows: [
+          { brand: 'Hyundai spec', part: 'R-1234yf', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'R-1234yf', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — verified from the Hybrid book\'s Air Conditioning System table: refrigerant <b>R-1234yf</b>, front-system charge <b>625 g (22.05 oz) ± 25 g</b> (front+rear cars 800 g — the standard US Santa Fe is front-only), compressor lubricant <b>POE, 150 g (5.29 oz) ± 10 g</b> for the front system. Note the oil is <b>POE, not PAG</b> — the Hybrid\'s electric compressor requires it. <b>Traps:</b> R-134a fittings and PAG oil do NOT belong in this system, and the TM car\'s PAG figure does not carry over. The gas MX5 charge was not read in its own book this pass — the <b>underhood refrigerant label on YOUR car is the final authority</b>. A/C charging is weighed, licensed work. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Tires — 2024–2025 Hyundai Santa Fe MX5 (235/60R18 or 255/45R20 — 35 psi)',
+        oemBrand: 'Hyundai spec', oemPart: '235/60R18 / 255/45R20 by trim — see companion',
+        rows: [
+          { brand: 'Hyundai spec', part: '235/60R18', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: '235/60R18', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — verified from the manual\'s Tyres and Wheels table: <b>235/60R18 on 7.5Jx18</b> (load index 107, V) and <b>255/45R20 on 8.5Jx20</b> (load index 105, V), both at <b>35 psi (240 kPa)</b> normal load front and rear (37 front / 40 rear at maximum load). Trim data beyond the book adds the XRT\'s 245/60R18 and the Calligraphy\'s 245/45R21 — read YOUR door-jamb label before ordering. Compact spare (if equipped): <b>T135/90D17 at 60 psi</b>. Wheel nuts torque to <b>79–94 lbf·ft (107–127 N·m)</b> — see the lug-nuts entry. <b>Trap:</b> the TM car\'s 235/65R17 Hybrid and 235/55R19 sizes are the old generation. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Key Fob (Smart Key) Battery — 2024–2025 Hyundai Santa Fe MX5 (CR2450)',
+        oemBrand: 'Hyundai spec', oemPart: 'CR2450',
+        rows: [
+          { brand: 'Hyundai spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Verified from Hyundai\'s own MX5 manual (Smart Key, Replacing the Battery): <b>"Battery type: CR2450"</b> — insert a slim tool into the slot, open the rear cover, and fit the new 3V cell as shown. A battery swap does not unpair the key. <b>Trap:</b> every Santa Fe before this generation in this catalog takes a <b>CR2032</b> — the MX5 key is a new, larger-cell design, and a CR2032 rattling in a CR2450 key is the classic wrong-battery comeback. The car also supports Hyundai Digital Key (phone / NFC card), which does not change the fob cell. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'exterior-light-bulbs', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Exterior Light Bulbs — 2024–2025 Hyundai Santa Fe MX5 (NONE: LED Headlamps / Taillamps / DRL)',
+        oemBrand: 'Hyundai spec', oemPart: 'NONE — LED lamp assemblies, no replaceable bulbs',
+        rows: [
+          { brand: 'Hyundai spec', part: 'LED (all positions)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai spec', part: 'LED (all positions)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — this generation\'s signature lighting is <b>LED throughout: LED headlamps, LED daytime running lamps in the H-pattern, and LED taillamps</b> per Hyundai\'s trim specifications. There is <b>no replaceable bulb to buy</b> for the headlamp or tail positions — a dead lamp is an LED module / lamp-assembly diagnosis, not a bulb swap, and the owner manuals print no bulb wattage table for this car. <b>Trap:</b> do not order bulb numbers from the TM Santa Fe entries for this generation. Grey rows are placeholders only.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Hyundai Santa Fe MX5 (AGM70L-DIN Spec — Part Number HELD)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion (spec verified)',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Spec verified, number held:</b> the manual\'s battery specification for this car is <b>AGM70L-DIN — 12V, 70 Ah (20HR), reserve capacity 120 min, CCA 750 A (SAE/EN)</b> — an AGM battery, sized for the 2.5T\'s Idle Stop & Go system. No Hyundai parts-catalog line pinning the battery\'s orderable part number to the MX5 was verified this pass, so none is printed: match the <b>AGM70L-DIN designation, case size and terminal layout on the label of the battery coming out</b>. <b>Traps:</b> a flooded (non-AGM) battery is out of spec for an ISG car, and the Hybrid\'s auxiliary-battery arrangement is a different setup — do not cross-shop the two. The manual also carries a battery-sensor calibration step after replacement. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Front Wiper Blades — 2024–2025 Hyundai Santa Fe MX5 (26 in Driver — Passenger Size HELD, Sources Conflict)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly on the passenger blade:</b> MX5 fitment sources agree on a <b>26 in driver blade</b> but conflict on the passenger side — one current fitment family lists <b>26 / 18 in</b> (with a 22 mm wide push-button attachment) while another lists <b>26 / 16 in</b> for the same 2024–2026 car — and no Hyundai or Bosch catalog line was read directly this pass to settle it, so no pair is printed. <b>Why no size is borrowed:</b> the TM car\'s 26 / 16 in pair is the old windshield. Measure BOTH blades coming off YOUR car and match the attachment before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades-rear', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Rear Wiper Blade — 2024–2025 Hyundai Santa Fe MX5 (Rear Wiper With Washer — Size HELD)',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the MX5 carries a <b>rear window wiper (intermittent, with washer)</b> as standard equipment per Hyundai\'s specifications — but no verified rear blade length or Hyundai blade number for this generation was found this pass (one MX5 wiper chart lists no rear blade for this generation at all), so neither is printed. <b>Trap:</b> the TM car\'s 12–13 in rear blades belong to the old liftgate — do not assume they carry over. Measure the blade coming off the liftgate before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Front Brake Pads — 2024–2025 Hyundai Santa Fe MX5 — HELD',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> friction-maker listings tie the <b>D2380</b> pad-shape family (OE cross numbers 58101-P2A00 / -P2A70 / -P2A80) to the MX5 Hybrid — but 58101-P2A00 is catalog-confirmed for the <b>TM Santa Fe and the Santa Cruz</b>, several suffixes circulate, and no Hyundai dealer catalog line pinning ONE number to the US MX5 was verified this pass, so none is headlined. Compare the pad shape, wear-sensor arrangement and hardware against the pads coming off YOUR car, and confirm by VIN at a Hyundai parts counter. The system runs <b>DOT-4 LV</b> fluid — see the brake-fluid entry. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Rear Brake Pads — 2024–2025 Hyundai Santa Fe MX5 (Electric Parking Brake) — HELD',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog or friction-maker line pinning a rear pad number to the 2024–2025 MX5 was verified this pass, so none is printed. <b>Verified context:</b> the rear brakes integrate the <b>electric parking brake</b> (Hyundai specifications) — rear pad service needs the EPB placed in service mode with a scan tool; never force the pistons back by hand. <b>Trap:</b> TM Santa Fe rear pads are the old platform\'s brakes and do not carry over on platform logic. Confirm by VIN and side at a Hyundai parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-rotors', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Front Brake Rotors — 2024–2025 Hyundai Santa Fe MX5 (Vented Discs) — HELD',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog line pinning a front rotor number (or a verified diameter / minimum-thickness figure) to the 2024–2025 MX5 was verified this pass, so none is printed. <b>Context:</b> the car runs <b>4-wheel disc brakes with vented front discs</b> and an electric parking brake (Hyundai specifications). Rotor dimensions circulating in dealer spec tables were not confirmed against a Hyundai parts source, so they are not quoted here. Measure the rotor coming off (diameter, thickness, hat height) and confirm by VIN before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-rotors', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Rear Brake Rotors — 2024–2025 Hyundai Santa Fe MX5 — HELD',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog line pinning a rear rotor number or verified dimensions to the 2024–2025 MX5 was verified this pass, so none is printed. The rear rotors work with the <b>electric parking brake</b> calipers — see the rear-brake-pads entry for the service-mode warning before any rear brake work. <b>Trap:</b> TM-generation rear rotors are a different platform\'s parts. Measure the old rotor and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'serpentine-belt', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo & 1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+        title: 'Drive Belt (Serpentine) — 2024–2025 Hyundai Santa Fe MX5 — HELD',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog line pinning a drive belt number to either MX5 engine was verified this pass, so none is printed — the 2.5T and the 1.6T Hybrid route their accessories differently, and a belt borrowed from the TM cars or the Sonata/K5 on engine-family logic is unverified here. <b>Interval verified:</b> Hyundai\'s normal schedule <b>first inspects the drive belts at 48,000 mi (78,000 km) or 72 months, then every 8,000 mi / 12 months</b> — cracking, glazing or fraying at inspection is the replacement trigger. Match the rib count and length of the belt coming off and confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'thermostat', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo', y0: 2024, y1: 2025,
+        title: 'Thermostat — 2024–2025 Hyundai Santa Fe MX5 (2.5L Turbo) — HELD',
+        oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Hyundai catalog line pinning a thermostat (or thermostat-housing assembly) number to the MX5 2.5T was verified this pass, so none is printed — on modern Smartstream engines the thermostat may be serviced as part of a housing / water-temperature-control assembly, and guessing the service form is how wrong parts get ordered. <b>System context (verified):</b> refill is the book\'s <b>phosphate-based ethylene glycol coolant, 9.65 US qt system</b> — see the coolant entry — and the first scheduled coolant change is 120,000 mi, so a thermostat job done early should still refill with the correct coolant, not a generic green. The water pump for this engine is likewise unpinned in this catalog and is held with it. Confirm the assembly form and number by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+      },
+      // Batch 477: Kia EV6 2022-2025 depth — built 2026-12-09.
+{
+        partId: 'front-brake-rotors', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Front Brake Rotors — 2022–2025 Kia EV6 (Non-GT, 325 mm Vented — Rotor Number HELD)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly — a live conflict is why:</b> Kia service specification data for this car is clear — <b>front disc 325 mm (12.79 in) vented, 30 mm thick, service limit 28 mm</b>, single-piston caliper — but the brake-maker cross data circulating for an EV6/Ioniq 5 front rotor (OE 51712-L1700 family, Zimmermann 285.3546.20 / Textar 92341603 crosses) describes a <b>345 mm</b> disc, which does NOT match Kia\'s 325 mm spec for the standard car, so that number is NOT headlined here. Measure the disc coming off YOUR car before ordering anything. <b>Trap:</b> the EV6 GT runs roughly 380 mm front discs — a different brake entirely. Regenerative braking means these rotors usually die of corrosion, not wear — inspect the faces, not just the thickness. Confirm by VIN at a Kia parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-rotors', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Rear Brake Rotors — 2022–2025 Kia EV6 (Non-GT, 325 mm Solid, EPB — Rotor Number HELD)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog or brake-maker (Brembo / Textar / Zimmermann) line pinning a rear rotor number to the 2022–2025 EV6 was verified this pass, so none is printed. <b>Verified context (Kia service specification):</b> rear disc is <b>325 mm (12.79 in) SOLID, 12 mm thick, service limit 10 mm</b> — note the rear is solid on this car, not vented, and it works with the <b>electric parking brake</b>, so put the EPB in service mode before caliper work. <b>Traps:</b> the EV6 GT rear disc is about 360 mm and vented in US spec data — not this part; and a solid disc quoted from an older Kia (the 58411- family crosses in circulation belong to Carens / Soul-era cars) is not evidence here. Confirm by VIN at a Kia parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Front Wiper Blades — 2022–2025 Kia EV6 (26 in Driver / 16 in Passenger — Kia Blade Numbers HELD)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion (sizes verified)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Sizes verified, Kia numbers held:</b> maker application data (Bosch ICON / Evolution application listings for the EV6, confirmed across multiple blade catalogs) gives a <b>26 in (650 mm) driver blade and a 16 in (400 mm) passenger blade on hook-style arms</b> — the Bosch ICON 26A16A pair is the application those catalogs name. No Kia catalog line pinning a Kia blade part number to this car was verified this pass, so none is printed. The two sides are different lengths — fit each blade to its own side. The wipers are rain-sensing / variable intermittent per Kia equipment data. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades-rear', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Rear Wiper Blade — 2022–2025 Kia EV6 (Pre-Facelift Cars Have NO Rear Wiper — See Companion)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Read before ordering:</b> EV6 wiper application guides for the 2021–2026 car list the front pair only and state plainly there is <b>no rear wiper to buy</b> on the pre-facelift car — the sloped liftgate glass has no wiper arm, so a generic \'EV6 rear blade\' listing is selling you a part your car cannot use. The 2025 facelift changed the rear of the car, so on a 2025 look at YOUR liftgate first: if there is no arm, there is no blade, whatever a fitment chart says. No Kia rear-blade number was verified this pass and none is printed. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tire', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Tires — 2022–2025 Kia EV6 (235/55R19 / 255/45R20 / GT 255/40R21)',
+        oemBrand: 'Kia spec', oemPart: '235/55R19 / 255/45R20 (GT: 255/40R21)',
+        rows: [
+          { brand: 'Kia spec', part: '235/55R19 / 255/45R20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '235/55R19 / 255/45R20', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Kia owner manual / service specification tire table gives <b>235/55R19 on 7.5Jx19 wheels</b> and <b>255/45R20 on 8.0Jx20 wheels</b>; the GT adds <b>255/40R21</b> in Kia\'s year-by-year manual tables. Cold pressure on the 19 in fitment is <b>36 psi (250 kPa) front and rear at normal load</b> per the manual summary — YOUR car\'s tire-and-loading label in the driver door frame is the final word for its fitment. Rotate every <b>8,000 miles (13,000 km)</b> per the US schedule. This is a heavy EV on instant torque: match the load index on the placard and prefer EV-rated tires — a cheap standard-load tire in the right size is still the wrong tire. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wheel-rim', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Wheels / Rims — 2022–2025 Kia EV6 (7.5Jx19 / 8.0Jx20 — Wheel Numbers HELD)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion (sizes verified)',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Sizes verified, numbers held:</b> Kia service specification data pairs this car\'s tires with <b>7.5J x 19 and 8.0J x 20 alloy wheels</b> (GT cars run 21 in). No Kia catalog line pinning a wheel part number or offset to the 2022–2025 EV6 was verified this pass, so none is printed. Aftermarket fitment data for this car (EV Sportline test-fit data — aftermarket, not a Kia claim) lists a <b>5x114.3 bolt pattern and 67.1 mm hub bore</b> — verify against the markings on YOUR wheel before relying on either figure. There is <b>no spare wheel</b> — the car carries a Tire Mobility Kit (see that entry). Wheel nuts torque to the manual\'s <b>79–94 lb-ft range</b> (see the lug-nuts entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'TPMS Sensor — 2022–2025 Kia EV6 (433 MHz — Sensor Number HELD, Multiple Numbers Circulate)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Schrader', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Schrader', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> Schrader (Sensata) — the OE sensor maker — publishes its sensor 29171 (OE family <b>52940-T4000 / 52940-L8100 / 52940-T4100 / 52940-T1100, 433 MHz</b>) with a <b>Kia EV6 2023–2025</b> application, but other 52940- numbers (52940-CG100, 52940-L1100, 52940-Q3100) also circulate for this car in supplier data, and no single number was verified for the whole 2022–2025 span, so none is headlined. Read the number off the sensor coming out of YOUR wheel and match it exactly, and note the Schrader application starts at 2023 — a 2022 car especially must be matched by its old sensor. The car reads pressures on the cluster (owner manual) — a sensor that will not wake is usually a frequency or part-number mismatch. Grey rows are placeholders only.'
+      },
+{
+        partId: 'lug-nuts', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Wheel Lug Nuts / Torque — 2022–2025 Kia EV6 (Torque 79–94 lb-ft RANGE)',
+        oemBrand: 'Kia spec', oemPart: 'Torque: 79–94 lb-ft (107–127 N·m, 11–13 kgf·m)',
+        rows: [
+          { brand: 'Kia spec', part: '79–94 lb-ft', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: '79–94 lb-ft', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the EV6 owner manual\'s Tires and wheels table prints the wheel nut torque as a RANGE: <b>79–94 lbf·ft (107–127 N·m, 11–13 kgf·m)</b>, and the figure is the same across the 2022, 2024 and 2026 US manuals read this pass — any setting inside the range is in spec. Tighten in a star pattern with a torque wrench, in stages, and re-check after the first short drive, especially after a rotation (due every 8,000 miles — see the tire entry). <b>Trap:</b> do not borrow a single-value torque from a Telluride or Sorento chart — this car\'s book figure is the range above. No lug-nut part number was verified this pass, so none is printed. Grey rows are placeholders only — the spec is the entry.'
+      },
+{
+        partId: 'key-fob', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Smart Key Fob — 2022–2025 Kia EV6 (Multiple Fob Numbers by Button Count — Fob Number HELD)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly — this car uses several fobs:</b> OEM key-supplier data for the 2022–2024 EV6 distinguishes <b>95440-CV000 (five-button)</b> from <b>95440-CV010 (seven-button, with Remote Smart Parking Assist forward/back buttons)</b>, both under FCC ID CQOFD01340 at 433/434 MHz on an ID4A chip, with 95440-CV100 / CV150 and later CV5xx numbers also in circulation for other builds and the facelift — no ONE number fits every 2022–2025 car, so none is headlined. Match the part number AND FCC ID printed on YOUR fob, count its buttons, and budget for professional programming — a replacement smart key must be programmed to the car (the manual notes a maximum of two smart keys registered to one vehicle). The fob battery is a CR2032 (see the key-fob-battery entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Key Fob Battery — 2022–2025 Kia EV6 (CR2032, 3V)',
+        oemBrand: 'Kia spec', oemPart: 'CR2032 (3V)',
+        rows: [
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — Kia\'s own owner-manual web help for the EV6 (CV1) states it directly: <b>\'The battery is CR2032 (3V)\'</b> — pry the key cover open gently and replace the cell, observing polarity (a reversed cell discharges and renders the key unusable, per the same manual page). The manual warns the smart key can malfunction if exposed to moisture or static, and that the wrong battery can cause a malfunction. <b>Trap:</b> other Kias in this catalog take a CR2450 — do not carry that cell over to this car. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'A/C Refrigerant — 2022–2025 Kia EV6 (R-1234yf, 850 g With Heat Pump / 750 g Without)',
+        oemBrand: 'Kia spec', oemPart: 'R-1234yf — 850±25 g (heat pump) / 750±25 g (no heat pump)',
+        rows: [
+          { brand: 'Kia spec', part: 'R-1234yf', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'R-1234yf', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the EV6 owner manual\'s Air conditioning system specification table gives <b>R-1234yf at 850±25 g with heat pump / 750±25 g without heat pump</b>, with <b>POE compressor lubricant 180±10</b> — note POE oil on this electric-compressor car, not the PAG oil a belt-driven system takes (a 550 g / PAG table circulating online belongs to a different Kia — do not use it here). The manual also states all Kia A/C systems are filled with R-1234yf and the system should only be serviced by trained, certified technicians; the refrigerant label in the motor compartment states YOUR car\'s charge. On an EV the A/C also conditions the battery thermal system — a wrong charge costs range, not just comfort. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-compressor', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'A/C Compressor (Electric) — 2022–2025 Kia EV6 — HELD',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog line pinning an electric A/C compressor number to the 2022–2025 EV6 was verified this pass, so none is printed. <b>Verified context:</b> this is a <b>high-voltage electric compressor</b> — there is no belt and no engine-driven compressor on this car — running <b>R-1234yf with POE lubricant 180±10</b> (see the A/C refrigerant entry); a compressor quoted for a gas Kia, or set up with PAG oil, is the wrong part in the wrong oil. Compressor work means high-voltage isolation plus refrigerant recovery and a weighed recharge — certified-technician work. Confirm by VIN at a Kia parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'exterior-light-bulbs', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Exterior Light Bulbs — 2022–2025 Kia EV6 (NONE: LED Headlamps / Taillamps)',
+        oemBrand: 'Kia spec', oemPart: 'NONE — LED lamp assemblies, no replaceable bulbs',
+        rows: [
+          { brand: 'Kia spec', part: 'LED (all positions)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'LED (all positions)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — Kia\'s EV6 equipment data lists <b>dual-projection LED headlamps</b> (with auto / adaptive driving beam on equipped trims) and LED rear lighting — there is <b>no replaceable bulb to buy</b> for the headlamp or tail positions; a dead lamp is an LED module / lamp-assembly diagnosis, not a bulb swap. <b>Traps:</b> the 2025 facelift restyled the front lighting, so a pre-facelift lamp assembly is not a facelift part — confirm by VIN and build; and a bulb-wattage table from a gas Kia does not apply to this car. Grey rows are placeholders only.'
+      },
+{
+        partId: 'brake-caliper', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Brake Calipers — 2022–2025 Kia EV6 (Single-Piston, EPB at Rear — Caliper Numbers HELD)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog line pinning a front or rear caliper number to the 2022–2025 EV6 was verified this pass, so none is printed — calipers are side- and axle-specific. <b>Verified context (Kia service specification):</b> both axles use <b>single-piston calipers</b> (front cylinder ID 60.6 mm, rear 45 mm), and the rear calipers integrate the <b>electric parking brake</b> — rear caliper service needs the EPB placed in service mode; never force the pistons back by hand. The system runs <b>DOT-4 LV</b> fluid (see the brake-fluid entry in this catalog). <b>Trap:</b> the EV6 GT\'s larger performance brakes use different calipers — a GT caliper is not an upgrade path for a standard car without the matching discs and pads. Confirm by VIN and side at a Kia parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wheel-hub-assembly', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Wheel Bearings / Hubs — 2022–2025 Kia EV6 — HELD',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog or bearing-maker (Timken / SKF / NSK) line pinning a hub / bearing number to the 2022–2025 EV6 was verified this pass, so none is headlined. This is a heavy EV — hub load ratings, ABS tone rings and stud patterns are model-specific, and a hub borrowed on E-GMP platform resemblance (Ioniq 5 / GV60) is unverified for this car until a maker catalog names the EV6. RWD cars are driven at the rear and AWD cars at both ends, so confirm driven vs non-driven application as well as axle and side. On refitting, wheel nuts go to the manual\'s <b>79–94 lb-ft range</b> (see the lug-nuts entry). Confirm by VIN and axle at a Kia parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-suspension-strut', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Front Struts — 2022–2025 Kia EV6 (MacPherson, Gas-Charged — Strut Numbers HELD)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog or damper-maker line pinning a front strut number to the 2022–2025 EV6 was verified this pass, so none is printed. <b>Verified context:</b> Kia specification data gives a <b>MacPherson strut front suspension with a gas-charged strut</b> (Kia press data adds a single lower arm and, on most trims, selective damping control valve with hydraulic rebound stop) — a strut quoted without the damping specification risks changing the car\'s ride and headlamp aim. Kia service torque data read this pass: strut upper mounting nuts <b>53.9–73.5 N·m (39.8–54.2 lb-ft)</b>. <b>Trap:</b> the EV6 GT uses electronically controlled suspension — its dampers are not this car\'s part. Confirm by VIN and side at a Kia parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-shock-absorber', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Rear Shock Absorbers — 2022–2025 Kia EV6 (Multi-Link, Gas-Charged — Shock Numbers HELD)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog or damper-maker line pinning a rear shock number to the 2022–2025 EV6 was verified this pass, so none is printed. <b>Verified context:</b> the rear suspension is <b>multi-link (five-link in Kia press data) with a gas-charged shock absorber</b> and coil springs, with stabilizer bars front and rear. Kia service torque data read this pass: rear shock-to-body bolt <b>117.7–137.3 N·m (86.8–101.3 lb-ft)</b>, shock-to-lower-arm bolt/nut <b>176.5–196.1 N·m (130.2–144.7 lb-ft)</b>. The rear shocks carry a heavy battery over the rear axle on RWD cars — replace in axle pairs and check ride height afterwards. <b>Trap:</b> GT electronically controlled dampers do not interchange. Confirm by VIN at a Kia parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'sway-bar-link', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Stabilizer (Sway) Bar Links — 2022–2025 Kia EV6 — HELD',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog or chassis-maker (CTR / Moog) line pinning a stabilizer link number to the 2022–2025 EV6 was verified this pass, so none is printed — links are front/rear- and side-specific in length and stud orientation. <b>Verified context:</b> the car runs <b>stabilizer bars front and rear</b> (Kia / US spec data), and Kia service torque data read this pass puts the front strut-to-stabilizer-link nut at <b>98.1–117.7 N·m (72.3–86.8 lb-ft)</b>. A clunk over low-speed bumps on these cars is a link check before it is a strut order. Confirm by VIN, axle and side at a Kia parts counter, and compare link length against the old part before fitting. Grey rows are placeholders only.'
+      },
+{
+        partId: 'half-shaft-drive-axle', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Drive Half-Shafts — 2022–2025 Kia EV6 (Rear on RWD / Front + Rear on AWD — Shaft Numbers HELD)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog line pinning a half-shaft number to the 2022–2025 EV6 was verified this pass, so none is printed. <b>Layout (verified):</b> RWD cars drive the <b>rear wheels only</b> through the rear reduction gear; AWD cars add a front motor and front shafts — so the shaft count and positions differ by drivetrain, and every shaft is side- and position-specific. The reduction gears they plug into run <b>Kia Genuine ATF SP4M-1</b> (see the reduction-gear-fluid entry in this catalog) — a shaft job that disturbs a seal is a fluid-level check afterwards, not just a parts swap. <b>Towing note from the manual summary:</b> do not tow a 2WD EV6 with the driven (rear) wheels on the ground — flatbed or dollies. Confirm by VIN, drivetrain and side at a Kia parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'tire-mobility-kit', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2025,
+        title: 'Tire Mobility Kit / Spare — 2022–2025 Kia EV6 (NO Spare Tire — Sealant + Inflator Kit)',
+        oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>System verified, kit number held:</b> the EV6 carries <b>no spare wheel</b> — Kia brochure / spec data lists the spare provision as a <b>repair kit</b>, and US spec data lists the kit as <b>inflator + tire sealant (Tire Mobility Kit)</b>. The owner manual\'s Tire Mobility Kit procedure: shake the sealant bottle, connect it and the filling hose to the valve, and inflate with the kit compressor. No Kia catalog line pinning the kit or a replacement sealant-bottle number to this car was verified this pass, so none is printed — and sealant has a shelf life, so check the date on the bottle in YOUR frunk/underfloor before trusting it, and replace an expired bottle by VIN at a Kia counter. A sealed tire is a temporary repair: drive gently to a tire shop and tell them the tire contains sealant before they break it down (it also coats the TPMS sensor — see the TPMS entry). Grey rows are placeholders only.'
+      },
+      // Batch 478: Subaru Crosstrek 2024-2025 depth — built 2026-12-09.
+{
+        partId: 'oil-filter', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Oil Filter — 2024–2025 Subaru Crosstrek (GU, 2.0L & 2.5L)',
+        oemBrand: 'Subaru', oemPart: '15208AA21A',
+        rows: [
+          { brand: 'Subaru', part: '15208AA21A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: '15208AA21A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spin-on filter — Subaru\'s current <b>15208AA21A</b> (superseding AA15A / AA160 / AA20A). Verified for THIS car two ways: a Subaru dealer service invoice for an actual 2024 Crosstrek Limited lists <b>15208AA21A</b> as the fitted oil filter, and genuine Subaru filter-kit fit data names the Crosstrek through 2025. One filter serves both the 2.0L and the 2.5L. Change the crush washer (<b>803916010</b>, own entry) with the filter. <b>Traps:</b> 15208AA170 is the WRX/BRZ turbo filter and does not fit. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-air-filter', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Engine Air Filter — 2024–2025 Subaru Crosstrek (GU, 2.0L & 2.5L)',
+        oemBrand: 'Subaru', oemPart: '16546AA16A',
+        rows: [
+          { brand: 'Subaru', part: '16546AA16A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: '16546AA16A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Panel filter in the engine airbox — Subaru <b>16546AA16A</b>: the genuine Subaru element listing names the <b>2024–2025 Crosstrek and Impreza</b> for this exact number, and a dealer invoice for a 2024 Crosstrek Limited lists it as the fitted element. Fits both the 2.0L and the 2.5L air box. <b>Trap:</b> 16546AA12A is the pre-2017 generation\'s element and does NOT fit. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'cabin-air-filter', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Cabin Air Filter — 2024–2025 Subaru Crosstrek (GU)',
+        oemBrand: 'Subaru', oemPart: '72880FN00A',
+        rows: [
+          { brand: 'Subaru', part: '72880FN00A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: '72880FN00A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Behind the glove box. Subaru <b>72880FN00A</b> is the GU car\'s filter — a dealer invoice for a 2024 Crosstrek Limited lists it as the fitted cabin filter, and this catalog\'s 2018–2023 Crosstrek entry already records FN00A as the 2024+ filter. <b>Warnings:</b> the GK car\'s <b>72880FL00A</b> does NOT fit the GU car, and 72880FG000 is older still. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-drain-plug-gasket', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Oil Drain Plug Gasket (Crush Washer) — 2024–2025 Subaru Crosstrek (GU)',
+        oemBrand: 'Subaru', oemPart: '803916010',
+        rows: [
+          { brand: 'Subaru', part: '803916010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: '803916010', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Single-use crush washer — Subaru <b>803916010</b>, listed on a dealer invoice for a 2024 Crosstrek Limited alongside the 15208AA21A filter and also sold in genuine Subaru filter kits whose fit data names the Crosstrek through 2025: replace it at EVERY oil change and never reuse the old washer — a reused washer is the classic cause of a slow drain-plug weep on these cars. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spark-plugs', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Spark Plugs — 2024–2025 Subaru Crosstrek (GU, 2.0L & 2.5L — NGK DILKAR7Q8)',
+        oemBrand: 'NGK', oemPart: 'DILKAR7Q8 (91899)',
+        rows: [
+          { brand: 'NGK', part: 'DILKAR7Q8 (91899)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILKAR7Q8 (91899)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Set of 4, Laser Iridium. The 2024 Crosstrek owner\'s manual\'s Electrical System table (Specifications, p.507) specifies <b>DILKAR7Q8 (NGK)</b> for BOTH the 2.0L and the 2.5L engine models — one plug for the whole GU range, so this entry is not engine-split. NGK stock number <b>91899</b>, factory gap 0.032 in (0.8 mm) per NGK application data. <b>Generation trap:</b> the GK 2.0L plug <b>DILKAR7B8 / 22401AA880</b> does NOT carry over — on the old car DILKAR7B8 was the 2.0L plug and DILKAR7Q8 the 2.5L plug; the GU unified on Q8. The Subaru-box number for this plug was not pinned from a Subaru dealer catalog this pass, so only the manual-verified NGK number is headlined. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Engine Oil — 2024–2025 Subaru Crosstrek (GU, 2.0L & 2.5L — 0W-16 Synthetic, 4.7 US qt With Filter)',
+        oemBrand: 'Subaru spec', oemPart: '0W-16 synthetic, ILSAC GF-6B — 4.7 US qt (4.4 L) with filter',
+        rows: [
+          { brand: 'Subaru spec', part: '0W-16 synthetic (ILSAC GF-6B)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: '0W-16 synthetic (ILSAC GF-6B)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2024 Crosstrek owner\'s manual (Specifications, Engine Oil, p.505) states <b>0W-16 synthetic oil is the required oil</b>, grade <b>ILSAC GF-6B</b> (Shield mark; GF-6A / API SP Resource Conserving also listed). Capacity is a SINGLE line for this car — <b>4.7 US qt (4.4 L) changing oil and filter; 4.4 US qt oil only</b>; L-to-F on the dipstick is 1.1 US qt — so the oil entry is not engine-split. A dealer invoice for a 2024 Crosstrek Limited confirms the fill in practice: Subaru <b>SOA635335</b> 0W-16 synthetic. <b>GENERATION TRAP:</b> the GK car (2018–2023) took 0W-20 — the GU does NOT; 0W-20 conventional is allowed only as a top-up when 0W-16 is unavailable and must be changed back to 0W-16 at the next oil change. Ignore third-party pages still listing 0W-20 / 5.1 qt / 5.9 qt for this generation — those are GK figures. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Coolant / Antifreeze — 2024–2025 Subaru Crosstrek (GU — SUBARU Super Coolant, 8.4 US qt 2.0L / 8.9 US qt 2.5L)',
+        oemBrand: 'Subaru', oemPart: 'SOA868V9270',
+        rows: [
+          { brand: 'Subaru', part: 'SOA868V9270', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: 'SOA868V9270', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2024 Crosstrek owner\'s manual (Engine Coolant table, p.507) specifies <b>SUBARU SUPER COOLANT</b> — capacity <b>8.4 US qt (7.9 L) for 2.0L models, 8.9 US qt (8.4 L) for 2.5L models</b>, which is why this entry carries both figures. Bottle <b>SOA868V9270</b> is the 1-gallon 50/50 Super Coolant in Subaru Service Bulletin 01-167-08R\'s Engine Coolants table. <b>Trap:</b> the GK capacities (8.0 MT / 8.2 CVT 2.0L / 8.8 qt 2.5L) do not carry over, and a claimed SOA868V9272 successor formula is retailer-only. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Transmission Fluid (CVT) — 2024–2025 Subaru Crosstrek (GU, Lineartronic — Subaru CVTF III, SOA427V2600)',
+        oemBrand: 'Subaru', oemPart: 'SOA427V2600',
+        rows: [
+          { brand: 'Subaru', part: 'SOA427V2600', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: 'SOA427V2600', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'CVT cars only (the GU Crosstrek is CVT-only in the US). The owner\'s manual Fluids table (p.506) gives total capacities — <b>10.8 US qt (10.2 L) for 2.0L models, 11.9 US qt (11.3 L) for 2.5L models</b> — but for the fluid type it says only <b>\'Consult your SUBARU dealer\'</b>. The fluid itself IS verified for this car, unlike its Impreza twin: Subaru Bulletin 01-167-08R (rev. 03/17/25) lists <b>Subaru CVTF III, SOA427V2600</b>, described as CVT fluid for <b>\'2021 and later Crosstrek\'</b> — the GU car falls squarely in that line. <b>Traps:</b> CVTF-II (SOA427V1660, green) is the earlier TR580 fluid, High-Torque CVTF (orange) is for TR690 turbo/H6 cars, and CVTF LV is for the Ascent/turbo TR690 — none of them is this car\'s fluid, and the fluids are NOT interchangeable. Service fill is partial, not the total capacity. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Brake Fluid — 2024–2025 Subaru Crosstrek (GU, DOT 3 or DOT 4)',
+        oemBrand: 'Subaru', oemPart: 'SOA868V9221',
+        rows: [
+          { brand: 'Subaru', part: 'SOA868V9221', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: 'SOA868V9221', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2024 Crosstrek owner\'s manual Fluids table (p.506) specifies <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid — never DOT 5 silicone, and do not mix DOT 3 and DOT 4. Bottle <b>SOA868V9221</b> (12 oz) is Subaru Genuine Brake Fluid per Service Bulletin 01-167-08R. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-axle-fluid', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Front Differential Gear Oil — 2024–2025 Subaru Crosstrek (GU — GL-5 75W-90, 1.4 US qt)',
+        oemBrand: 'Subaru spec', oemPart: 'SUBARU Extra MT / API GL-5 (75W-90) — 1.4 US qt (1.3 L)',
+        rows: [
+          { brand: 'Subaru spec', part: 'GL-5 75W-90 (Extra MT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'GL-5 75W-90 (Extra MT)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2024 Crosstrek owner\'s manual\'s differential table (p.506): front differential oil grade <b>SUBARU Extra MT (the factory fill) / API GL-5 (75W-90)</b>, capacity <b>1.4 US qt (1.3 L)</b>. On CVT cars the front differential is serviced separately from the CVT fluid — do not confuse the two fills. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-differential-fluid', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Rear Differential Gear Oil — 2024–2025 Subaru Crosstrek (GU — GL-5 75W-90, 0.8 US qt)',
+        oemBrand: 'Subaru spec', oemPart: 'API GL-5 (75W-90) — 0.8 US qt (0.8 L)',
+        rows: [
+          { brand: 'Subaru spec', part: 'GL-5 75W-90', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'GL-5 75W-90', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2024 Crosstrek owner\'s manual\'s differential table (p.506): rear differential oil grade <b>API GL-5 (75W-90)</b>, capacity <b>0.8 US qt (0.8 L)</b>. Check the level after refilling — the manual\'s figure is a guideline. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: '12V Battery — 2024–2025 Subaru Crosstrek (GU, Type-A LN2 / Type-B Q-85)',
+        oemBrand: 'Subaru spec', oemPart: 'LN2 (Type-A) / Q-85 (Type-B)',
+        rows: [
+          { brand: 'Subaru spec', part: 'LN2 / Q-85', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'LN2 / Q-85', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2024 Crosstrek owner\'s manual (Electrical System, p.507) specifies TWO battery types for this car: <b>Type-A: LN2; Type-B: Q-85</b> (alternator 12 V-130 A on 2.0L, 12 V-150 A on 2.5L). Read the type off YOUR car\'s fitted battery before ordering — the manual does not map the types to trims in the table retrieved. <b>GENERATION TRAP:</b> the GK car\'s <b>75D23L</b> (non-start-stop) designation does NOT carry over as the headline — the GU book lists LN2 / Q-85. No primary Subaru source states a US BCI group size for this car, so none is printed here — match the fitted battery\'s label and tray before substituting. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Key Fob Battery — 2024–2025 Subaru Crosstrek (GU — CR2032 Access Key Fob)',
+        oemBrand: 'Subaru spec', oemPart: 'CR2032 (access key fob)',
+        rows: [
+          { brand: 'Subaru spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From the 2024 Crosstrek owner\'s manual\'s \'Replacing Battery of Access Key Fob\' section (p.497): <b>Battery: Button battery CR2032 or equivalent</b>, inserted with the positive (+) side facing upward. Every US GU trim uses the push-button-start access key, so CR2032 is the cell this car takes. The manual also carries a separate transmitter-battery procedure (p.498) for the remote keyless entry transmitter — match the code printed on the old cell before buying if your key is not the access fob; the cells are not interchangeable. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Wheel Nut Torque — 2024–2025 Subaru Crosstrek (GU — 89 lb-ft / 120 Nm)',
+        oemBrand: 'Subaru spec', oemPart: '89 lbf·ft (120 N·m)',
+        rows: [
+          { brand: 'Subaru spec', part: '89 lbf·ft (120 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: '89 lbf·ft (120 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2024 Crosstrek owner\'s manual Tires table (p.507): <b>wheel nut tightening torque 89 lbf·ft (120 N·m, 12 kgf·m)</b>, and have it checked with a torque wrench as soon as possible after hand-tightening. <b>GENERATION NOTE, secondary-source disclosed:</b> wheel-fitment data reports the GU switched bolt pattern to <b>5×114.3</b> (GK was 5×100) while keeping M12×1.25 nuts — GK wheels do not bolt onto a GU car; verify against your car before ordering wheels or nuts. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Tires — 2024–2025 Subaru Crosstrek (GU — 225/60R17 99H / 225/55R18 98V by Trim)',
+        oemBrand: 'Subaru spec', oemPart: '225/60R17 99H / 225/55R18 98V',
+        rows: [
+          { brand: 'Subaru spec', part: '225/60R17 99H / 225/55R18 98V', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: '225/60R17 99H / 225/55R18 98V', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2024 Crosstrek owner\'s manual Tires table (p.507) lists two factory sizes: <b>225/60R17 99H</b> on 17×7J wheels (Base, Premium and Wilderness — the Wilderness wears all-terrain tires in this size) and <b>225/55R18 98V</b> on 18×7J wheels (Sport, Limited). Cold pressure for both sizes per the manual table: <b>33 psi front / 32 psi rear</b> — the door-jamb placard for YOUR car is the final word. AWD: replace tires as a matched set of four with even wear. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'A/C Refrigerant — 2024–2025 Subaru Crosstrek (GU — R-1234yf; Charge Amount on the Underhood Label)',
+        oemBrand: 'Subaru spec', oemPart: 'R-1234yf (HFO-1234yf) — charge amount HELD, see note',
+        rows: [
+          { brand: 'Subaru spec', part: 'R-1234yf', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru spec', part: 'R-1234yf', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2024 Crosstrek owner\'s manual (Climate Control, \'Refrigerant for Your Climate Control System\') states: <b>\'Your air conditioner uses ozone friendly refrigerant R-1234yf (HFO-1234yf)\'</b> and directs you to the air conditioner label under the hood to confirm the type, with service by a Subaru dealer. <b>Charge amount HELD:</b> the manual prints no gram figure — read it off YOUR car\'s underhood A/C label rather than trusting any round-number figure online. <b>Trap:</b> R-134a is NOT this car\'s refrigerant, whatever generic Crosstrek recharge guides say; the fittings differ and mixing is not covered under warranty. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'wiper-blades', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Wiper Blades — 2024–2025 Subaru Crosstrek (GU) — HELD',
+        oemBrand: 'Subaru', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Subaru', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Subaru dealer size chart or wiper-maker (TRICO/Bosch) catalog line naming the <b>GU Crosstrek</b> was verified this pass, so no blade lengths or SOA591 numbers are headlined rather than guessed. <b>Why the GK sizes are not carried over:</b> the 2018–2023 car\'s verified 26 in driver / 16 in passenger pair belongs to the old body, and size guides spanning both generations conflict on the GU car — a chart that blends generations is not evidence. Measure the fitted blades (front pair and the rear-gate blade) before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Front Brake Pads — 2024–2025 Subaru Crosstrek (GU) — HELD (Build-Plant Split)',
+        oemBrand: 'Subaru', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Subaru', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Subaru dealer catalog page or Brembo/Akebono maker catalog line pinned a front pad number to the <b>GU Crosstrek</b> this pass. <b>The splits that force the hold, disclosed from secondary catalog data:</b> retailer fit data splits this car by <b>build plant (Japan-built vs US-built)</b> and by a <b>production break at 08/28/2023</b>, and a secondary cost guide names two different OE pad kits on that split (an FN060 / FN06A pair) with a 316 mm front rotor — none of it confirmed on a Subaru primary source, so neither number is headlined. Rotor-size guides also disagree on which trims run the smaller disc. Match the old pads by shape, note your car\'s build plant (VIN plate) and production date, and confirm the pad kit by VIN. <b>Trap:</b> the GK car\'s D2045 / 26296FL family must NOT be carried over without a GU source. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Rear Brake Pads — 2024–2025 Subaru Crosstrek (GU, Electric Parking Brake) — HELD',
+        oemBrand: 'Subaru', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Subaru', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Subaru dealer catalog page or maker catalog line pinned a rear pad number to the <b>GU Crosstrek</b> this pass, so none is printed. <b>Verified context:</b> the GU car carries an <b>electric parking brake</b> (owner manual; the manual even carries an \'Electronic Parking Brake – If the EPB Cannot Be Released\' procedure) — rear pad service needs the EPB placed in service mode; never force the pistons back by hand. Retailer data splits rear pads by build plant the same way as the fronts, which is a second reason not to guess. Confirm by VIN and build plant at a Subaru parts counter, and compare the old pads\' shape before fitting. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-rotors', make: 'Subaru', model: 'Crosstrek', y0: 2024, y1: 2025,
+        title: 'Front Brake Rotors — 2024–2025 Subaru Crosstrek (GU) — HELD (Rotor-Size Split)',
+        oemBrand: 'Subaru', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Subaru', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Subaru', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Subaru dealer catalog page or Brembo maker catalog line pinned a front rotor number or a single rotor diameter to the <b>GU Crosstrek</b> this pass. <b>The split that forces the hold, disclosed from secondary sources:</b> this catalog\'s GK entry already notes \'the 316 mm rotor is the 2024+ car\', and a retailer brake-kit note describes 2024–2025 Crosstrek kits with <b>12.44 in (316 mm) front and 11.22 in (285 mm) rear rotors</b> — but a rotor-size guide reports a smaller-disc split by trim on this same car, so no single diameter is printed as settled. <b>Measure before ordering:</b> measure your disc across the face and confirm the rotor number by VIN. <b>Trap:</b> the GK car\'s 294 mm front rotor does not describe this generation. Priced each — rotors are replaced in pairs. Grey rows are placeholders only.'
       },
 
     ];
