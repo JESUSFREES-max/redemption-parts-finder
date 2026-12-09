@@ -1,19 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Parts Finder sitemap — approved by De 2026-12-04; submit to Google Search Console after deploy. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://jesusfrees-max.github.io/redemption-parts-finder/</loc>
-  </url>
-  <url>
-    <loc>https://jesusfrees-max.github.io/redemption-parts-finder/toyota-prius-2010-2015-aisin-wpt-190-water-pump.html</loc>
-  </url>
-  <url>
-    <loc>https://jesusfrees-max.github.io/redemption-parts-finder/audi-a4-2012-water-pump-06h121026ed.html</loc>
-  </url>
-  <url>
-    <loc>https://jesusfrees-max.github.io/redemption-parts-finder/autel-ap200-scanner.html</loc>
-  </url>
-  <url>
-    <loc>https://jesusfrees-max.github.io/redemption-parts-finder/castrol-edge-extended-performance-5w-30.html</loc>
-  </url>
+<url>
+<loc>https://jesusfrees-max.github.io/redemption-parts-finder/</loc>
+</url>
+<url>
+<loc>https://jesusfrees-max.github.io/redemption-parts-finder/toyota-prius-2010-2015-aisin-wpt-190-water-pump.html</loc>
+</url>
+<url>
+<loc>https://jesusfrees-max.github.io/redemption-parts-finder/audi-a4-2012-water-pump-06h121026ed.html</loc>
+</url>
+<url>
+<loc>https://jesusfrees-max.github.io/redemption-parts-finder/autel-ap200-scanner.html</loc>
+</url>
+<url>
+<loc>https://jesusfrees-max.github.io/redemption-parts-finder/castrol-edge-extended-performance-5w-30.html</loc>
+</url>
+<url>
+<loc>https://jesusfrees-max.github.io/redemption-parts-finder/honda-k24-aluminum-valve-cover-12310-rdf-a01.html</loc>
+</url>
 </urlset>
