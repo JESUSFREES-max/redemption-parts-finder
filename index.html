@@ -502,7 +502,7 @@
         { id: 'spark-plug-wires', name: 'Spark Plug Wire Set' }, { id: 'distributor-cap-rotor', name: 'Distributor Cap & Rotor' },
         { id: 'ignition-control-module', name: 'Ignition Control Module' } ] },
       { name: 'Fuel System', parts: [
-        { id: 'fuel-pump', name: 'Fuel Pump' }, { id: 'fuel-filter', name: 'Fuel Filter' },
+        { id: 'fuel', name: 'Fuel (Spec)' }, { id: 'fuel-pump', name: 'Fuel Pump' }, { id: 'fuel-filter', name: 'Fuel Filter' },
         { id: 'fuel-injector', name: 'Fuel Injector' }, { id: 'fuel-pressure-regulator', name: 'Fuel Pressure Regulator' },
         { id: 'throttle-body', name: 'Throttle Body' }, { id: 'maf-sensor', name: 'Mass Air Flow (MAF) Sensor' },
         { id: 'fuel-level-sending-unit', name: 'Fuel Level Sending Unit' },
@@ -519,16 +519,16 @@
         { id: 'transmission-filter', name: 'Transmission Filter' }, { id: 'torque-converter', name: 'Torque Converter' },
         { id: 'complete-transmission', name: 'Complete Transmission' },
         { id: 'u-joint', name: 'Universal Joint (U-Joint)' },
-        { id: 'differential-fluid', name: 'Differential Fluid' }, { id: 'front-axle-fluid', name: 'Front Axle Fluid' }, { id: 'rear-axle-fluid', name: 'Rear Axle Fluid' }, { id: 'rear-differential-fluid', name: 'Rear Differential Fluid' }, { id: 'transfer-case-fluid', name: 'Transfer Case Fluid' }, { id: 'e-lsd-fluid', name: 'e-LSD Fluid' }, { id: 'transmission-mount', name: 'Transmission Mount' }, { id: 'shift-cable', name: 'Shift Cable' },
+        { id: 'differential-fluid', name: 'Differential Fluid' }, { id: 'front-differential-fluid', name: 'Front Differential Fluid' }, { id: 'rear-differential-fluid-lsd', name: 'Rear Differential Fluid — LSD' }, { id: 'rear-transaxle-fluid', name: 'Rear Transaxle / e-Motor Fluid' }, { id: 'front-axle-fluid', name: 'Front Axle Fluid' }, { id: 'rear-axle-fluid', name: 'Rear Axle Fluid' }, { id: 'rear-differential-fluid', name: 'Rear Differential Fluid' }, { id: 'transfer-case-fluid', name: 'Transfer Case Fluid' }, { id: 'e-lsd-fluid', name: 'e-LSD Fluid' }, { id: 'transmission-mount', name: 'Transmission Mount' }, { id: 'shift-cable', name: 'Shift Cable' },
         { id: 'transmission-axle-seal', name: 'Transmission Axle Seal (Front Diff)' }, { id: 'transmission-output-seal', name: 'Transmission Output Shaft Seal' },
         { id: 'transmission-pump-seal', name: 'Transmission Front Pump Seal' } ] },
       { name: 'Filters & Fluids', parts: [
         { id: 'oil-filter', name: 'Oil Filter' }, { id: 'oil-drain-plug-gasket', name: 'Oil Drain Plug Gasket' }, { id: 'engine-air-filter', name: 'Engine Air Filter' },
         { id: 'cabin-air-filter', name: 'Cabin Air Filter' }, { id: 'rear-cabin-air-filter', name: 'Rear Cabin Air Filter' }, { id: 'engine-oil', name: 'Engine Oil' },
-        { id: 'coolant-antifreeze', name: 'Coolant / Antifreeze' }, { id: 'transmission-fluid', name: 'Transmission Fluid' }, { id: 'reduction-gear-fluid', name: 'Reduction Gear Fluid' }, { id: 'brake-fluid', name: 'Brake Fluid' },
+        { id: 'coolant-antifreeze', name: 'Coolant / Antifreeze' }, { id: 'ev-system-coolant', name: 'EV System Coolant' }, { id: 'transmission-fluid', name: 'Transmission Fluid' }, { id: 'transmission-fluid-manual', name: 'Manual Transmission Fluid' }, { id: 'reduction-gear-fluid', name: 'Reduction Gear Fluid' }, { id: 'brake-fluid', name: 'Brake Fluid' },
         { id: 'power-steering-fluid', name: 'Power Steering Fluid' }, { id: 'washer-fluid', name: 'Windshield Washer Fluid' } ] },
       { name: 'Belts & Hoses', parts: [
-        { id: 'serpentine-belt', name: 'Serpentine Belt' }, { id: 'water-pump-drive-belt', name: 'Water Pump Drive Belt' }, { id: 'belt-tensioner', name: 'Belt Tensioner' },
+        { id: 'serpentine-belt', name: 'Serpentine Belt' }, { id: 'drive-belt', name: 'Drive Belt' }, { id: 'water-pump-drive-belt', name: 'Water Pump Drive Belt' }, { id: 'belt-tensioner', name: 'Belt Tensioner' },
         { id: 'idler-pulley', name: 'Idler Pulley' }, { id: 'heater-hose', name: 'Heater Hose' },
         { id: 'vacuum-hose', name: 'Vacuum Hose' } ] },
       { name: 'Lighting', parts: [
@@ -537,7 +537,7 @@
         { id: 'brake-light-bulb', name: 'Brake Light Bulb' }, { id: 'fog-light', name: 'Fog Light' },
         { id: 'license-plate-bulb', name: 'License Plate Bulb' }, { id: 'exterior-light-bulbs', name: 'Exterior Light Bulbs' } ] },
       { name: 'Wipers & Glass', parts: [
-        { id: 'wiper-blades', name: 'Wiper Blades' }, { id: 'wiper-blades-rear', name: 'Rear Wiper Blade' }, { id: 'wiper-motor', name: 'Wiper Motor' },
+        { id: 'wiper-blades', name: 'Wiper Blades' }, { id: 'wiper-blades-front', name: 'Front Wiper Blades' }, { id: 'wiper-blades-rear', name: 'Rear Wiper Blade' }, { id: 'wiper-motor', name: 'Wiper Motor' },
         { id: 'wiper-linkage', name: 'Wiper Linkage' }, { id: 'washer-pump', name: 'Windshield Washer Pump' },
         { id: 'windshield', name: 'Windshield' }, { id: 'side-mirror', name: 'Side Mirror' } ] },
       { name: 'Batteries (12V & Hybrid)', parts: [
@@ -73378,6 +73378,1247 @@
           { brand: 'Subaru', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
         ],
         companion: '<b>Held honestly:</b> no Subaru dealer catalog page or Brembo/Akebono maker catalog line pinned a front pad number to the <b>GU Impreza</b> this pass. <b>The split that forces the hold, disclosed from Subaru dealer spec pages (secondary):</b> the base 2.0L car runs an <b>11.6 in front rotor</b> while the RS runs a <b>12.4 in</b> rotor — two different brake packages, so no single pad set can be assumed across trims, and the GK car\'s 26296FL05A / D2045 family must NOT be carried over without a GU source. Match the old pads by shape, note your trim\'s rotor diameter, and confirm the pad kit by VIN. Grey rows are placeholders only.'
+      },
+
+      // Batch 431: Ford Maverick depth — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2022, y1: 2024,
+        title: 'Engine Oil — 2022–2024 Ford Maverick (2.0L EcoBoost — 5W-30, 5.5 qt With Filter)',
+        oemBrand: 'Motorcraft', oemPart: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C961-A1, 5.5 qt (5.2 L) with filter',
+        rows: [
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Maverick owner\'s manual (2022 and 2024 read directly, identical figures) specifies <b>Motorcraft SAE 5W-30 meeting WSS-M2C961-A1</b>, capacity <b>5.5 qt (5.2 L) including the oil filter</b> (FL-910-S, own entry). US bottle XO-5W30-Q1SP (synthetic blend; the 2024 manual also lists the Q1FS full-synthetic bottle). Extremely cold climates (-22°F / -30°C and below): the manual\'s alternative is SAE 0W-30 meeting WSS-M2C963-A1. <b>Traps:</b> the Hybrid\'s 0W-20 is a different engine\'s oil — never cross them; and 2025+ EcoBoost capacity/filter numbers change (held out of this entry — see the batch header). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2022, y1: 2024,
+        title: 'Engine Oil — 2022–2024 Ford Maverick (2.5L Hybrid — 0W-20 Full Synthetic, 5.7 qt With Filter)',
+        oemBrand: 'Motorcraft', oemPart: 'XO-0W20-QFS — SAE 0W-20 full synthetic, WSS-M2C962-A1, 5.7 qt (5.4 L) with filter',
+        rows: [
+          { brand: 'Motorcraft', part: 'XO-0W20-QFS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XO-0W20-QFS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Maverick owner\'s manual (2022 and 2024, identical) specifies <b>Motorcraft SAE 0W-20 Full Synthetic meeting WSS-M2C962-A1</b> for the 2.5L Atkinson-cycle hybrid, capacity <b>5.7 qt (5.4 L) including the oil filter</b> (FL-910-S, own entry) — a LARGER fill than the EcoBoost despite the thinner oil, which is why the oil entries are engine-split. <b>Trap:</b> the newest (2026) manual renumbers this spec to WSS-M2C972-A1 — that renumber is NOT applied to 2022–2024 trucks here. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2022, y1: 2022,
+        title: 'Coolant / Antifreeze — 2022 Ford Maverick (2.0L EcoBoost — Motorcraft Yellow VC-13DL-G, 9.2 / 8.7 qt)',
+        oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G',
+        rows: [
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2022 Maverick owner\'s manual specifies <b>Motorcraft Yellow Prediluted Antifreeze/Coolant VC-13DL-G</b>, meeting <b>WSS-M97B57-A2</b> — capacity <b>9.2 qt (8.72 L) with the trailer tow package, 8.7 qt (8.2 L) without</b>. <b>Traps:</b> this truck took YELLOW coolant from day one — the older Motorcraft Orange VC-3 used on earlier Fords is NOT this truck\'s coolant, whatever generic Ford guides say; and Ford revised these capacities upward in the 2024 manual (9.5 / 9.0 qt — own entry), so this entry is scoped to 2022 only rather than blended. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2024, y1: 2024,
+        title: 'Coolant / Antifreeze — 2024 Ford Maverick (2.0L EcoBoost — Motorcraft Yellow VC-13DL-G, 9.5 / 9.0 qt)',
+        oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G',
+        rows: [
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2024 Maverick owner\'s manual specifies the same <b>Motorcraft Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)</b> as the 2022 truck, but with revised capacities: <b>9.5 qt (9.02 L) with the trailer tow package, 9.0 qt (8.5 L) without</b> — half a quart up from the 2022 manual\'s 9.2 / 8.7 qt (own entry). The coolant itself did not change; the printed capacity did, so the entries stay year-split. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2022, y1: 2022,
+        title: 'Coolant / Antifreeze — 2022 Ford Maverick (2.5L Hybrid, Two Circuits — VC-13DL-G, 12.5 qt High-Temp / 5.3 qt Low-Temp)',
+        oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G',
+        rows: [
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The Hybrid runs TWO cooling circuits, both filled with <b>Motorcraft Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)</b>. The 2022 Maverick owner\'s manual (read directly) gives <b>high-temperature circuit 12.5 qt (11.87 L)</b> and <b>low-temperature circuit 5.3 qt (5.04 L)</b> — the low-temp loop cools the hybrid electronics and has its own reservoir cap under the hood. <b>Why this entry is 2022-only:</b> the 2025 manual prints different figures (9.6 / 5.0 qt), so these capacities demonstrably change across the run and are not carried to later years unverified. Never mix coolant colors or types. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2022, y1: 2024,
+        title: 'Transmission Fluid (8-Speed Auto) — 2022–2024 Ford Maverick (2.0L EcoBoost — MERCON ULV, XT-12-QULV)',
+        oemBrand: 'Motorcraft', oemPart: 'XT-12-QULV — MERCON ULV, WSS-M2C949-A',
+        rows: [
+          { brand: 'Motorcraft', part: 'XT-12-QULV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XT-12-QULV', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The EcoBoost\'s 8-speed automatic takes <b>Motorcraft MERCON ULV automatic transmission fluid, XT-12-QULV, meeting WSS-M2C949-A</b> — the fluid named in Ford\'s Maverick owner\'s-manual transmission specification. <b>Traps:</b> MERCON LV and MERCON V are different fluids and are NOT substitutes for ULV; and the Hybrid\'s eCVT fluid is a separate, still-held question (own entry) — do not assume the two gearboxes share a fill. <b>Capacity held:</b> no manual refill or total-fill figure was verified this pass, so none is printed — the level is set by the transmission\'s own check procedure, not by a quart figure from the internet. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2022, y1: 2024,
+        title: 'Transmission Fluid (eCVT) — 2022–2024 Ford Maverick (2.5L Hybrid) — HELD',
+        oemBrand: 'Motorcraft', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly — the sources conflict:</b> Ford-manual-derived Maverick schedule pages state the Hybrid\'s power-split eCVT transaxle takes the same <b>MERCON ULV (XT-12-QULV)</b> as the EcoBoost\'s 8-speed, while a Ford dealer service guide states <b>MERCON LV</b> for the hybrid transaxle. ULV and LV are not interchangeable, so neither is headlined until a Maverick Hybrid owner\'s-manual transmission page is read directly and settles it. Do not service the eCVT on either lead alone — confirm by VIN at a Ford dealer. Grey rows are placeholders only.'
+      },
+{
+        partId: 'brake-fluid', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
+        title: 'Brake Fluid — 2022–2024 Ford Maverick (DOT 4 LV, PM-20)',
+        oemBrand: 'Motorcraft', oemPart: 'PM-20',
+        rows: [
+          { brand: 'Motorcraft', part: 'PM-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'PM-20', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The Maverick owner\'s manual (2022 and 2024) specifies <b>Motorcraft DOT 4 LV High Performance Brake Fluid PM-20</b>, meeting <b>WSS-M6C65-A2 / ISO 4925 Class 6</b> — a low-viscosity DOT 4 for the ABS/ESC system. Fill as required; keep it clean and dry. <b>Trap:</b> plain DOT 3 or standard-viscosity DOT 4 is not the specified fluid for this truck, and DOT 5 silicone must never be used. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'washer-fluid', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
+        title: 'Windshield Washer Fluid — 2022–2024 Ford Maverick (ZC-32-B2)',
+        oemBrand: 'Motorcraft', oemPart: 'ZC-32-B2',
+        rows: [
+          { brand: 'Motorcraft', part: 'ZC-32-B2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'ZC-32-B2', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Maverick owner\'s manual (2022 and 2024) lists <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant ZC-32-B2</b>, meeting <b>WSS-M14P19-A</b>; reservoir is fill-as-required (the manual prints no capacity). Never put coolant in the washer reservoir. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2022, y1: 2022,
+        title: '12V Battery — 2022 Ford Maverick (2.0L EcoBoost — BHEF-48H6)',
+        oemBrand: 'Motorcraft', oemPart: 'BHEF-48H6',
+        rows: [
+          { brand: 'Motorcraft', part: 'BHEF-48H6', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'BHEF-48H6', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2022 Maverick owner\'s manual\'s Motorcraft Parts table lists the EcoBoost battery as <b>BHEF-48H6</b> — an H6 (Group 48) flooded battery. <b>Mid-run change:</b> by the 2024 manual the EcoBoost battery is the AGM BAGM-48H6-760 (own entry), so this entry is scoped to 2022 only. Whichever battery is fitted, the manual requires the battery management system to be configured to match it — a mismatched configuration shortens battery life and can disable features. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2024, y1: 2024,
+        title: '12V Battery — 2024 Ford Maverick (2.0L EcoBoost — AGM BAGM-48H6-760)',
+        oemBrand: 'Motorcraft', oemPart: 'BAGM-48H6-760',
+        rows: [
+          { brand: 'Motorcraft', part: 'BAGM-48H6-760', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'BAGM-48H6-760', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2024 Maverick owner\'s manual\'s Motorcraft Parts table lists the EcoBoost battery as <b>BAGM-48H6-760</b> — an AGM H6 (Group 48), 760 CCA class — replacing the 2022 truck\'s flooded BHEF-48H6 (own entry). The manual\'s footnote is explicit: configure the battery management system to match the replacement battery, and any substitute must match the listed battery\'s specification. Do not drop a flooded battery into an AGM-configured truck (or the reverse) without reconfiguring. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2022, y1: 2024,
+        title: '12V Battery — 2022–2024 Ford Maverick (2.5L Hybrid — BXT-99RT4-A)',
+        oemBrand: 'Motorcraft', oemPart: 'BXT-99RT4-A',
+        rows: [
+          { brand: 'Motorcraft', part: 'BXT-99RT4-A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'BXT-99RT4-A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The Hybrid\'s 12V battery is its OWN part — <b>Motorcraft BXT-99RT4-A</b> (T4/LB1 size), listed identically in the 2022 and 2024 Maverick manuals\' Motorcraft Parts tables, which is why this entry spans the run while the EcoBoost battery entries are year-split. This is the small 12V battery that boots the hybrid system — not the high-voltage traction battery. <b>Trap:</b> the EcoBoost\'s H6 batteries do not interchange with this T4 battery. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
+        title: 'Key Fob Battery — 2022–2024 Ford Maverick (CR2450 Push-Button Start / CR2032 Flip Key)',
+        oemBrand: 'Ford spec', oemPart: 'CR2450 (push-button start remote) / CR2032 (flip-key remote)',
+        rows: [
+          { brand: 'Ford spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Ford spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From the Maverick owner\'s manual\'s \'Changing the Remote Control Battery\' section (read directly): the <b>push-button-start remote uses one CR2450</b> coin cell; the <b>flip-key remote (trucks without push-button start) uses one CR2032</b>. The two cells are different diameters and thicknesses — match the code on the old cell before buying; most Maverick trims carry the push-button remote, so CR2450 is the cell most owners need. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
+        title: 'Wheel Nut Torque — 2022–2024 Ford Maverick (148 lb-ft / 200 Nm, M14×1.5)',
+        oemBrand: 'Ford spec', oemPart: '148 lbf·ft (200 N·m) — M14 x 1.5',
+        rows: [
+          { brand: 'Ford spec', part: '148 lbf·ft (200 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: '148 lbf·ft (200 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Maverick owner\'s manual\'s Wheel Nuts table (read directly) specifies <b>148 lb-ft (200 Nm) for the M14×1.5 wheel nuts</b>, on threads free of dirt and rust, using only Ford-recommended replacement fasteners — and to <b>retighten to spec within 100 mi (160 km) after any wheel disturbance</b> (rotation, flat change, wheel removal). <b>Trap:</b> 148 lb-ft is far higher than the ~100 lb-ft figures for older Ford compacts and the platform-mate Escape — do not substitute another model\'s number. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'wiper-blades', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
+        title: 'Wiper Blades — 2022–2024 Ford Maverick (WW-2249 Driver / WW-2054 Passenger)',
+        oemBrand: 'Motorcraft', oemPart: 'WW-2249 (driver) / WW-2054 (passenger)',
+        rows: [
+          { brand: 'Motorcraft', part: 'WW-2249', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-2249', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-2054', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Front blades only (the Maverick has no rear wiper). The Maverick owner\'s manual\'s Motorcraft Parts tables — both engines, 2022 and 2024 alike — list <b>WW-2249 for the driver side and WW-2054 for the passenger side</b>: the two sides take DIFFERENT blades, so a matched pair of one part number is wrong for this truck. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2022, y1: 2024,
+        title: 'A/C Refrigerant — 2022–2024 Ford Maverick (2.0L EcoBoost — R-1234yf, 19.4 oz)',
+        oemBrand: 'Motorcraft', oemPart: 'R-1234yf (WSS-M17B21-A) — 19.4 oz (0.55 kg); PAG oil YN-35, 3.4 fl oz (100 ml)',
+        rows: [
+          { brand: 'Motorcraft', part: 'R-1234yf', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'R-1234yf', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The Maverick owner\'s manual (2022 and 2024) specifies <b>R-1234yf refrigerant (WSS-M17B21-A), charge 19.4 oz (0.55 kg)</b>, with <b>Motorcraft R-1234yf PAG oil YN-35 (WSS-M2C300-A2), 3.4 fl oz (100 ml)</b> for the belt-driven compressor. <b>Traps:</b> R-134a is NOT this truck\'s refrigerant, and the Hybrid\'s charge and oil are both different (own entry) — its electric compressor takes POE oil, and PAG in that system is a costly mistake. Service by qualified personnel only. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2022, y1: 2024,
+        title: 'A/C Refrigerant — 2022–2024 Ford Maverick (2.5L Hybrid — R-1234yf, 17.6 oz, POE Oil)',
+        oemBrand: 'Motorcraft', oemPart: 'R-1234yf (WSS-M17B21-A) — 17.6 oz (0.5 kg); POE oil YN-34, 5.1 fl oz (150 ml)',
+        rows: [
+          { brand: 'Motorcraft', part: 'R-1234yf', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'R-1234yf', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The Hybrid\'s A/C is its own system: the Maverick owner\'s manual specifies <b>R-1234yf (WSS-M17B21-A), charge 17.6 oz (0.5 kg)</b> — less than the EcoBoost\'s 19.4 oz — and, because the Hybrid\'s compressor is electrically driven, <b>Motorcraft POE oil (2022 manual: YN-34; WSS-M2C31-B2), 5.1 fl oz (150 ml)</b>. <b>Trap:</b> never use the EcoBoost\'s PAG oil YN-35 in this system — PAG in an electric compressor can damage it and create a shock hazard path; the two Maverick A/C entries are not interchangeable. Service by qualified personnel only. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
+        title: 'Front Brake Pads — 2022–2024 Ford Maverick — HELD',
+        oemBrand: 'Motorcraft', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft (BR-) catalog line or Brembo/Akebono maker-catalog line naming the <b>Maverick</b> was verified this pass, so no front pad number is headlined rather than guessed from the platform-mate Escape/Bronco Sport — those cars\' pad numbers are NOT assumed to transfer. Off-road packages (Tremor/FX4) may split the brake hardware further. Match the old pads by shape and confirm the kit by VIN before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
+        title: 'Rear Brake Pads — 2022–2024 Ford Maverick — HELD',
+        oemBrand: 'Motorcraft', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Motorcraft (BR-) catalog line or maker-catalog line naming the <b>Maverick</b> was verified this pass, so no rear pad number is headlined. The rear brakes work with the electric parking brake — whatever pad set is fitted, the EPB must be put in service mode before the caliper pistons are retracted. Match the old pads by shape and confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'transfer-case-fluid', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
+        title: 'AWD Transfer Case (PTU) & Rear Drive Unit Fluid — 2022–2024 Ford Maverick (AWD) — HELD',
+        oemBrand: 'Motorcraft', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the Maverick owner\'s manuals read this pass print no PTU (power transfer unit) or rear-drive-unit fluid specification or capacity, so none is headlined. <b>Lead, labeled unverified for this truck:</b> Ford\'s platform family commonly specifies a 75W-85 premium synthetic hypoid gear lubricant (WSS-M2C942-A) for PTU/RDU service — that is a family pattern, NOT a Maverick-verified number; confirm the fluid and fill by VIN before any AWD fluid service. AWD EcoBoost trucks only — FWD and Hybrid FWD trucks have no PTU. Grey rows are placeholders only.'
+      },
+{
+        partId: 'serpentine-belt', make: 'Ford', model: 'Maverick', y0: 2022, y1: 2024,
+        title: 'Drive Belt — 2022–2024 Ford Maverick — HELD',
+        oemBrand: 'Motorcraft', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the Maverick owner\'s manuals show the drive-belt routing (the EcoBoost runs a long belt on the pulley groove closest to the engine and a short belt on the second groove) but print no Motorcraft belt part number, and no belt-maker (Gates/Continental) catalog line naming the Maverick was verified this pass — so no belt number is headlined for either engine rather than imported from the Escape. Note the Hybrid\'s belt drive differs from the EcoBoost\'s; expect the two engines to take different belts and confirm by VIN. Grey rows are placeholders only.'
+      },
+      // Batch 432: Toyota Crown depth — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'Toyota', model: 'Crown', motor: 'Hybrid', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Engine Oil — 2023–2025 Toyota Crown (2.5L Hybrid, A25A-FXS — 0W-8 JASO GLV-1, 4.5 US qt With Filter)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 0W-8, JASO GLV-1 — 4.5 US qt (4.3 L) with filter',
+        rows: [
+          { brand: 'Toyota spec', part: '0W-8 (JASO GLV-1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '0W-8 (JASO GLV-1)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Crown owner\'s manual (Specifications, Lubrication System, A25A-FXS) requires <b>SAE 0W-8, oil grade JASO GLV-1</b>. Capacity: <b>4.5 US qt (4.3 L) with filter; 4.2 US qt without</b>. <b>Stopgap rule:</b> if 0W-8 is unavailable, SAE 0W-16 may be used ONCE and must be replaced with 0W-8 at the next oil change. <b>Traps:</b> the 2.4L Hybrid MAX in the same sedan takes 0W-20 at 5.6 qt (own entry) — the two Crown oils are not interchangeable, and 0W-20 is NOT an approved grade for this engine. No bottle part number is published in the manual. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Toyota', model: 'Crown', motor: 'Hybrid', engine: '2.4L', y0: 2023, y1: 2025,
+        title: 'Engine Oil — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo, T24A-FTS — 0W-20 GF-6A, 5.6 US qt With Filter)',
+        oemBrand: 'Toyota spec', oemPart: 'SAE 0W-20, ILSAC GF-6A — 5.6 US qt (5.3 L) with filter',
+        rows: [
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '0W-20 (ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — engine split inside the Crown sedan for the Platinum\'s Hybrid MAX powertrain (the separate \'Crown Hybrid MAX\' model entries cover its filters and plugs; this oil spec lives here with the rest of the sedan\'s fluid specs). The Crown owner\'s manual (Specifications, T24A-FTS) requires <b>SAE 0W-20, ILSAC GF-6A multigrade</b>. Capacity: <b>5.6 US qt (5.3 L) with filter; 5.3 US qt without</b> — over a quart more than the 2.5L car. <b>Stopgap rule:</b> SAE 5W-20 may be used once if 0W-20 is unavailable, then replaced with 0W-20 at the next change. <b>Trap:</b> do not pour the 2.5L Hybrid\'s 0W-8 / 4.5 qt spec into this engine. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Crown', motor: 'Hybrid', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Hybrid Transaxle Fluid — 2023–2025 Toyota Crown (2.5L Hybrid, A25A-FXS — ATF WS, 4.1 US qt)',
+        oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine ATF WS — 4.1 US qt (3.9 L)',
+        rows: [
+          { brand: 'Toyota spec', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Crown owner\'s manual (Specifications, Transmission) gives the A25A-FXS hybrid transaxle a reference capacity of <b>4.1 US qt (3.9 L)</b> and one fluid type: <b>Toyota Genuine ATF WS</b>. The manual warns that any other fluid \'may cause abnormal noise or vibration, or ultimately damage the transmission\'. <b>Traps:</b> the 2.4L Hybrid MAX transmission takes the same ATF WS but 6.8 qt (own entry), and this car\'s REAR e-motor is a separate 1.8 qt ATF WS fill (own entry) — front and rear are serviced separately. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Crown', motor: 'Hybrid', engine: '2.4L', y0: 2023, y1: 2025,
+        title: 'Transmission Fluid (6-Speed Automatic) — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo, T24A-FTS — ATF WS, 6.8 US qt)',
+        oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine ATF WS — 6.8 US qt (6.4 L)',
+        rows: [
+          { brand: 'Toyota spec', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Hybrid MAX is the only Crown with a stepped automatic (Direct Shift 6-speed) instead of an eCVT, and the Crown owner\'s manual (Specifications, Transmission) gives it a reference capacity of <b>6.8 US qt (6.4 L)</b> of <b>Toyota Genuine ATF WS</b> — the same fluid name as the 2.5L car but 2.7 qt more of it, which is why the entries are engine-split. <b>Major trap:</b> this car\'s REAR transaxle does NOT take ATF WS at all — it takes e-Transaxle Fluid TE (own entry). Do not fill the rear unit from the front unit\'s bottle. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-differential-fluid', make: 'Toyota', model: 'Crown', motor: 'Hybrid', engine: '2.5L', y0: 2023, y1: 2025,
+        title: 'Rear Differential / Rear E-Motor Fluid — 2023–2025 Toyota Crown (2.5L Hybrid, A25A-FXS — ATF WS, 1.8 US qt)',
+        oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine ATF WS — 1.8 US qt (1.7 L)',
+        rows: [
+          { brand: 'Toyota spec', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — every Crown is AWD with a rear electric motor, and on the 2.5L car the Crown owner\'s manual (Specifications, \'Rear differential (rear electric motor)\') specifies <b>1.8 US qt (1.7 L) of Toyota Genuine ATF WS</b> for that rear unit — a separate fill from the front transaxle\'s 4.1 qt. <b>Trap:</b> despite the \'differential\' heading this is NOT a 75W-90 gear-oil unit, and the 2.4L car\'s rear unit takes a completely different fluid (e-Transaxle Fluid TE, own entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-transaxle-fluid', make: 'Toyota', model: 'Crown', motor: 'Hybrid', engine: '2.4L', y0: 2023, y1: 2025,
+        title: 'Rear Transaxle / Rear E-Motor Fluid — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo, T24A-FTS — e-Transaxle Fluid TE, 3.2 US qt)',
+        oemBrand: 'Toyota spec', oemPart: 'e-Transaxle Fluid TE — 3.2 US qt (3.1 L)',
+        rows: [
+          { brand: 'Toyota spec', part: 'e-Transaxle Fluid TE', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'e-Transaxle Fluid TE', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Hybrid MAX\'s rear e-motor unit is bigger and pickier than the 2.5L car\'s: the Crown owner\'s manual (Specifications, \'Rear transaxle (rear electric motor)\') specifies <b>3.2 US qt (3.1 L) of e-Transaxle Fluid TE</b> and warns that any other fluid may damage the transaxle. <b>THE trap of this car:</b> ATF WS is correct for this car\'s FRONT 6-speed and for the 2.5L car\'s rear unit — but it is the WRONG fluid here. Confirm the bottle says TE before filling. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Crown', motor: 'Hybrid', engine: '2.4L', y0: 2023, y1: 2025,
+        title: 'Coolant / Antifreeze — 2023–2025 Toyota Crown Hybrid MAX (2.4L Turbo, T24A-FTS — SLLC, 9.7 + 5.5 US qt)',
+        oemBrand: 'Toyota', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Toyota', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Engine split inside the Crown sedan (the 2.5L Hybrid\'s coolant entry already exists; the same bottle number, <b>00272-SLLC2</b> Toyota Super Long Life Coolant pink premix, is verified there). The Crown owner\'s manual (Specifications, Cooling System, T24A-FTS) gives the turbo car much larger loops: engine <b>9.7 US qt (9.2 L)</b> and intercooler/power control unit <b>5.5 US qt (5.2 L)</b> — the 2.5L figures (6.3 / 1.9 qt) do NOT apply. Do not use plain water alone, and do not substitute the old red Long Life concentrate for SLLC. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Wheel Bolt Torque — 2023–2025 Toyota Crown (103 ft·lbf / 140 N·m — Bolts, Not Nuts)',
+        oemBrand: 'Toyota spec', oemPart: '103 ft·lbf (140 N·m, 14.3 kgf·m)',
+        rows: [
+          { brand: 'Toyota spec', part: '103 ft·lbf (140 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '103 ft·lbf (140 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — all four tire tables in the Crown owner\'s manual (19-in and 21-in, types A and B) give the same figure: <b>wheel bolt torque 103 ft·lbf (140 N·m, 14.3 kgf·m)</b>. Note the wording: this car fastens its wheels with <b>bolts</b>, not lug nuts on studs — a nut-style hardware kit will not fit. <b>Trap:</b> 103 ft·lbf is well above the 76 ft·lbf many other Toyotas use — do not carry a Camry/RAV4 torque over to this car. Torque in a star pattern and re-check after the first miles. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Tires — 2023–2025 Toyota Crown (225/55R19 99V / 225/45R21 95W by Trim)',
+        oemBrand: 'Toyota spec', oemPart: '225/55R19 99V / 225/45R21 95W',
+        rows: [
+          { brand: 'Toyota spec', part: '225/55R19 99V', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '225/55R19 99V', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Toyota spec', part: '225/45R21 95W', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Crown owner\'s manual Tires tables list two factory sizes: <b>225/55R19 99V</b> on a 19×7J wheel at <b>30 psi front and rear</b>, and <b>225/45R21 95W</b> on a 21×7½J wheel at <b>33 psi front and rear</b> (Platinum/21-in cars). The compact spare is a T165/80D17 (type B) or T165/80R17 (type A) on a 17×4T wheel at 60 psi. Add 3 psi all round for sustained driving above 100 mph where legal. AWD: replace tires as a matched set of four. Use your door-jamb placard if it differs. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Key Fob Battery — 2023–2025 Toyota Crown (CR2450 — Not CR2032)',
+        oemBrand: 'Toyota spec', oemPart: 'CR2450',
+        rows: [
+          { brand: 'Toyota spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From the Crown owner\'s manual\'s DIY section (\'Electronic key battery\'): prepare a <b>lithium battery CR2450</b>, replace only with the same or equivalent type, and insert the new cell with the <b>\'+\' terminal facing up</b>. <b>Major trap:</b> most web guides say this fob takes a CR2032 — that is the generic Toyota answer, and it is WRONG for this car per the Crown\'s own manual; a CR2032 is thinner than a CR2450 and will not sit correctly in this fob. Match the code on the old cell if it differs. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Fuel — 2023–2025 Toyota Crown (Unleaded, 87 Octane or Higher, 14.5 gal Tank)',
+        oemBrand: 'Toyota spec', oemPart: 'Unleaded gasoline, 87 octane (RON 91) or higher — 14.5 gal (55 L)',
+        rows: [
+          { brand: 'Toyota spec', part: '87 octane unleaded', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '87 octane unleaded', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Crown owner\'s manual (Fuel Information): <b>unleaded gasoline only, octane rating 87 (Research Octane Number 91) or higher</b>, meeting ASTM D4814; fuel tank capacity <b>14.5 gal (55 L)</b> for both engines. Use only gasoline with up to 15% ethanol — no E30/E50/E85 flex-fuel, no methanol blends, no MMT additive gasoline; persistent knocking on lower octane can damage the engine. Toyota recommends Top Tier detergent gasoline. This entry exists so the spec is on the record — there is nothing to order. Grey rows by design.'
+      },
+{
+        partId: 'headlight-bulb', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Headlight / Exterior Bulbs — 2023–2025 Toyota Crown (LED Assemblies — No Replaceable Bulb)',
+        oemBrand: 'Toyota spec', oemPart: 'LED assembly — no bulb number',
+        rows: [
+          { brand: 'Toyota spec', part: 'LED assembly', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'LED assembly', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The Crown owner\'s manual (DIY, \'Exterior lights / LED lights\') states the lights \'consist of a number of LEDs\' and: <b>\'If any of the LEDs burn out, take your vehicle to your Toyota dealer to have the light replaced\'</b> — there is no replaceable halogen-style bulb and no bulb size for this car. Any listing selling a \'headlight bulb\' for a 2023–2025 Crown by bulb size is guessing. A failed lamp is an assembly/LED-unit diagnosis, ordered by VIN. Grey rows by design.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'A/C Refrigerant & Compressor Oil — 2023–2025 Toyota Crown — HELD (Charge on Underhood Label)',
+        oemBrand: 'Toyota spec', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the Crown owner\'s manual prints no refrigerant type or charge amount, and no Toyota service source naming the Crown sedan was sighted this pass, so neither is headlined. <b>Leads, secondary sources only:</b> Crown-sedan spec tables list <b>R-1234yf (HFO-1234yf)</b> as the refrigerant with the charge weight varying by build — read the exact type and grams off YOUR car\'s underhood A/C label before any service; the same secondary tables list <b>ND-11</b> oil for the electric compressor (generic PAG oil must never go into a hybrid electric compressor). <b>Trap:</b> R-134a fittings and equipment are not interchangeable with R-1234yf. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Front Brake Pads — 2023–2025 Toyota Crown — HELD (Conflicting Leads)',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly — two leads, neither primary-verified for the sedan:</b> (1) <b>04465-30520</b> circulates at cross-catalog grade only — an earlier research pass sighted no Toyota EPC/dealer page for it, so it was held then and stays held; (2) Toyota\'s FMPC Crown-family brake chart rows show <b>04465-78010</b> on the AZSH row, but that chart\'s text does not cleanly separate Crown sedan from Crown Signia attribution (the same problem that held the Signia pads). Publishing either number now would be a guess. A PartSouq AZSH35/TZSH35 VIN-frame check settles it — and confirm whether the 2.5L and 2.4L cars even share a front pad before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Rear Brake Pads — 2023–2025 Toyota Crown — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Toyota EPC/dealer page naming the Crown sedan\'s rear pad was sighted this pass. <b>Lead, labeled:</b> Toyota FMPC Crown-family rows show rear pad <b>04466-30410</b> shared across the TZSH/AZSH rows from 2301 production — the same sedan-vs-Signia attribution problem as the front pads, so it is recorded as a lead, not a fitment. Settles with the same PartSouq VIN-frame check as the front. Service note whatever pad is fitted: the rear calipers carry the <b>electric parking brake — service mode is required</b> before the pistons can be retracted. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades-front', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Front Wiper Blades — 2023–2025 Toyota Crown — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Crown sedan row was sighted in a Toyota FMPC wiper chart this pass, and no Toyota-box blade number (85212-/85222- series) could be verified for this car from a Toyota source. <b>Lead, secondary sources only:</b> size guides give the Crown SEDAN <b>26 in driver / 18 in passenger</b> — recorded here as an unverified lead, NOT as this car\'s fitment. The sedan has no rear wiper. Measure the fitted blades or confirm by VIN before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oil-drain-plug-gasket', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Oil Drain Plug Gasket — 2023–2025 Toyota Crown — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the drain plug washer is a single-use part that should be replaced at every oil change, but no primary Toyota source naming the <b>Crown sedan</b> pinned its part number this pass — generic Toyota washer numbers circulate at retailer grade for many models, and publishing one here on that evidence would be a guess. Order the washer with the 90915-YZZN1 filter by VIN until a Toyota catalog page names this car. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ignition-coils', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Ignition Coils — 2023–2025 Toyota Crown — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> both Crown engines run four coil-on-plug units, but no primary source — Toyota catalog, owner\'s manual, or DENSO application data — sighted this pass names the Crown sedan\'s coil number for either engine, and the two engines use different plugs (DENSO FC16HR-Q8 vs NGK DILZKAR8E7H), so a shared coil must not be assumed either. A25A sibling-car coil numbers circulate at retailer grade only and are not carried over. Diagnose the failed coil first, then order by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'water-pump', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Engine Water Pump — 2023–2025 Toyota Crown — HELD',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> on the 2.5L A25A-FXS hybrid the engine coolant pump is <b>electrically driven</b> (the hybrid has no accessory belt driving it), but no primary source sighted this pass gives the Crown sedan\'s pump number for either engine, and the gas A25A-FKS pump from sibling cars is a different application that must not be assumed. A failing electric pump typically sets hybrid/coolant warnings before it strands the car — diagnose first, then order by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2023, y1: 2025,
+        title: 'Hybrid Battery Cooling Intake Filter / Vent — 2023–2025 Toyota Crown — HELD (Service Verified, Number Not Found)',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Service verified, number held:</b> the Crown owner\'s manual carries a DIY procedure, \'Cleaning the hybrid battery (traction battery) air intake vent\' — the vent/filter must be kept clear of dust and lint or the traction battery overheats, so this is a real service item on this car. But the sedan\'s own G92DH-series filter number could not be found in any primary source this pass. <b>Trap:</b> the Prius-family G92DH numbers are a different housing — not assumed to fit and not published here. Clean the fitted filter per the manual and order a replacement by VIN. Grey rows are placeholders only.'
+      },
+      // Batch 433: Lexus IS depth — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'Lexus', model: 'IS', engine: '2.0L Turbo', y0: 2021, y1: 2025,
+        title: 'Engine Oil — 2021–2025 Lexus IS 300 RWD (2.0L Turbo, 8AR-FTS — 0W-20, 4.9 US qt With Filter)',
+        oemBrand: 'Lexus spec', oemPart: 'SAE 0W-20, ILSAC GF-5 multigrade — 4.9 US qt (4.6 L) with filter',
+        rows: [
+          { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2021 IS owner\'s manual (OM53E98U, Specifications) requires <b>SAE 0W-20, ILSAC GF-5 multigrade</b> (\'Toyota Genuine Motor Oil\' or Lexus-approved equivalent); 5W-20 is allowed only until the next oil change if 0W-20 is unavailable. Capacity for the IS 300 RWD turbo car: <b>4.9 US qt (4.6 L) with filter, 4.5 US qt without</b>; dipstick low-to-full is 1.6 qt. Filter is the 04152-YZZA1 cartridge — see the IS 2.0L Turbo oil-filter entry. <b>Trap:</b> do not use the V6 capacities below on this car. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Lexus', model: 'IS', engine: '3.5L RWD', y0: 2021, y1: 2025,
+        title: 'Engine Oil — 2021–2025 Lexus IS 350 RWD (3.5L V6, 2GR-FKS — 0W-20, 6.0 US qt With Filter)',
+        oemBrand: 'Lexus spec', oemPart: 'SAE 0W-20, ILSAC GF-5 multigrade — 6.0 US qt (5.7 L) with filter',
+        rows: [
+          { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — same manual oil call as the turbo car (<b>SAE 0W-20, ILSAC GF-5</b>), but the rear-drive 2GR-FKS V6 holds <b>6.0 US qt (5.7 L) with filter, 5.8 US qt without</b> per the 2021 IS manual. <b>Traps:</b> the AWD V6 car takes 6.8 qt (next entry) and the pre-2018 2GR-FSE RWD car took 6.6 qt — filling this car to the old figure overfills it. Filter: see the IS V6 oil-filter entry and match your drivetrain (RWD short cartridge). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Lexus', model: 'IS', engine: '3.5L AWD', y0: 2021, y1: 2025,
+        title: 'Engine Oil — 2021–2025 Lexus IS 350 AWD / IS 300 AWD (3.5L V6, 2GR-FKS — 0W-20, 6.8 US qt With Filter)',
+        oemBrand: 'Lexus spec', oemPart: 'SAE 0W-20, ILSAC GF-5 multigrade — 6.8 US qt (6.4 L) with filter',
+        rows: [
+          { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: '0W-20 (ILSAC GF-5)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the all-wheel-drive V6 cars (IS 350 AWD and the V6 IS 300 AWD) take <b>6.8 US qt (6.4 L) with filter, 6.3 US qt without</b> of <b>SAE 0W-20, ILSAC GF-5</b> per the 2021 IS manual — 0.8 qt more than the RWD V6 car, which is why the V6 oil entries are drivetrain-split. Filter: see the IS V6 oil-filter entry — AWD cars take the LONG cartridge, not the RWD element. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'IS', engine: '3.5L', y0: 2021, y1: 2025,
+        title: 'Coolant / Antifreeze — 2021–2025 Lexus IS 350 / IS 300 AWD (3.5L V6 — Toyota SLLC, 9.8 US qt)',
+        oemBrand: 'Toyota', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Toyota', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2021 IS manual\'s Cooling System table gives <b>9.8 US qt (9.3 L)</b> for the V6 cars (IS 350 RWD/AWD and IS 300 AWD) and specifies <b>\'Toyota Super Long Life Coolant\'</b> or a similar ethylene-glycol HOAT coolant (non-silicate, non-amine, non-nitrite, non-borate) — never plain water alone. US bottle <b>00272-SLLC2</b> is the 1-gallon 50/50 premix (Canada uses a 55/45 mix). <b>Trap:</b> the older red Long Life Coolant (00272-1LLAC) is a different chemistry — do not mix the two. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Lexus', model: 'IS', engine: '2.0L Turbo', y0: 2021, y1: 2025,
+        title: 'Coolant / Antifreeze — 2021–2025 Lexus IS 300 RWD (2.0L Turbo — Toyota SLLC, Engine 9.1 US qt + Intercooler 3.0 US qt)',
+        oemBrand: 'Toyota', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Toyota', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The turbo car has TWO coolant fills in the 2021 IS manual: <b>engine 9.1 US qt (8.6 L)</b> and a separate <b>intercooler circuit 3.0 US qt (2.8 L)</b> with its own reservoir — quoting only the engine figure underfills a full service by three quarts. Coolant is the same <b>\'Toyota Super Long Life Coolant\'</b> (US 50/50 bottle <b>00272-SLLC2</b>) as the V6 cars. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Lexus', model: 'IS', engine: '3.5L RWD', y0: 2021, y1: 2025,
+        title: 'Transmission Fluid (ATF WS) — 2021–2025 Lexus IS 350 RWD (3.5L V6 — Total Capacity 10.0 US qt)',
+        oemBrand: 'Toyota', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2021 IS manual specifies <b>Toyota Genuine ATF WS</b> only — its notice warns other fluids may cause noise, vibration or transmission damage. Total capacity for the rear-drive V6 car: <b>10.0 US qt (9.5 L)</b>. Quart bottle <b>00289-ATFWS</b>. <b>Read the figure right:</b> the manual\'s capacity is a total (dry) reference quantity, NOT a drain-and-fill amount — a pan drain returns far less; the level is set by the factory overflow procedure at the specified fluid temperature. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Lexus', model: 'IS', engine: '3.5L AWD', y0: 2021, y1: 2025,
+        title: 'Transmission Fluid (ATF WS) — 2021–2025 Lexus IS 350 AWD / IS 300 AWD (3.5L V6 — Total Capacity 10.6 US qt)',
+        oemBrand: 'Toyota', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Same fluid, bigger fill: the AWD V6 cars take <b>Toyota Genuine ATF WS</b> (quart <b>00289-ATFWS</b>) at a total capacity of <b>10.6 US qt (10.0 L)</b> per the 2021 IS manual — 0.6 qt more than the RWD V6 car, which is why the ATF entries are drivetrain-split. Total capacity is a dry reference figure, not a drain-and-fill amount; set the level by the factory overflow procedure. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Lexus', model: 'IS', engine: '2.0L Turbo', y0: 2021, y1: 2025,
+        title: 'Transmission Fluid (ATF WS) — 2021–2025 Lexus IS 300 RWD (2.0L Turbo — Total Capacity 9.2 US qt)',
+        oemBrand: 'Toyota', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The turbo car\'s 8-speed automatic also specifies <b>Toyota Genuine ATF WS</b> only (quart <b>00289-ATFWS</b>), total capacity <b>9.2 US qt (8.7 L)</b> per the 2021 IS manual — the smallest of the three IS fills, so do not borrow the V6 figures. Total capacity is a dry reference figure, not a drain-and-fill amount. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'Brake Fluid — 2021–2025 Lexus IS (DOT 3 or DOT 4)',
+        oemBrand: 'Lexus spec', oemPart: 'SAE J1703 / FMVSS No.116 DOT 3, or SAE J1704 / FMVSS No.116 DOT 4',
+        rows: [
+          { brand: 'Lexus spec', part: 'DOT 3 / DOT 4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'DOT 3 / DOT 4', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2021 IS manual\'s Brakes table specifies <b>SAE J1703 or FMVSS No. 116 DOT 3, or SAE J1704 or FMVSS No. 116 DOT 4</b> brake fluid, and the DIY chapter lists the same two options for topping the reservoir. Never DOT 5 silicone. The same table gives the brake pad wear limit as 0.04 in (1 mm). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-differential-fluid', make: 'Lexus', model: 'IS', engine: '3.5L AWD', y0: 2021, y1: 2025,
+        title: 'Front Differential Gear Oil — 2021–2025 Lexus IS AWD (GL-5 — 0.74 US qt)',
+        oemBrand: 'Lexus spec', oemPart: 'Toyota Genuine Differential Gear Oil GL-5 (SAE 90 / 80W) — 0.74 US qt (0.70 L)',
+        rows: [
+          { brand: 'Lexus spec', part: 'GL-5 SAE 90 / 80W-90', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'GL-5 SAE 90 / 80W-90', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'AWD cars only — spec entry from the 2021 IS manual: front differential capacity <b>0.74 US qt (0.70 L)</b>, oil <b>Toyota Genuine Differential Gear Oil GL-5 or equivalent — SAE 90 above 0 °F (−18 °C), SAE 80W or 80W-90 below</b>. This is a separate fill from both the ATF and the rear differential — three different oils on an AWD car. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-differential-fluid', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'Rear Differential Gear Oil (Without LSD) — 2021–2025 Lexus IS (LT 75W-85 GL-5, 1.42 US qt)',
+        oemBrand: 'Lexus spec', oemPart: 'Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 — 1.42 US qt (1.35 L)',
+        rows: [
+          { brand: 'Lexus spec', part: 'LT 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'LT 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — for cars WITHOUT the limited-slip differential, the 2021 IS manual specifies <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5</b> (or Lexus-approved equivalent), capacity <b>1.42 US qt (1.35 L)</b>. <b>Trap:</b> LSD cars take the LX oil in the next entry — same capacity, different oil; check for the LSD option before ordering. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-differential-fluid-lsd', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'Rear Differential Gear Oil (With LSD) — 2021–2025 Lexus IS (LX 75W-85 GL-5, 1.42 US qt)',
+        oemBrand: 'Lexus spec', oemPart: 'Toyota Genuine Differential Gear Oil LX 75W-85 GL-5 — 1.42 US qt (1.35 L)',
+        rows: [
+          { brand: 'Lexus spec', part: 'LX 75W-85 GL-5', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'LX 75W-85 GL-5', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — cars WITH the Torsen limited-slip differential (F SPORT Dynamic Handling cars) take <b>Toyota Genuine Differential Gear Oil LX 75W-85 GL-5</b> per the 2021 IS manual\'s LSD table, capacity <b>1.42 US qt (1.35 L)</b> — identical capacity to the open-diff car, different oil, which is why the rear-diff entries are split. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'Wheel Bolt Torque — 2021–2025 Lexus IS (103 ft·lbf / 140 N·m)',
+        oemBrand: 'Lexus spec', oemPart: '103 ft·lbf (140 N·m, 14.3 kgf·m)',
+        rows: [
+          { brand: 'Lexus spec', part: '103 ft·lbf (140 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: '103 ft·lbf (140 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — this car uses wheel BOLTS, not lug nuts, and the 2021 IS manual\'s Tires and Wheels tables give <b>wheel bolt torque 103 ft·lbf (140 N·m)</b> for EVERY wheel type (18 in and both 19 in fitments). <b>Trap:</b> that is far above the ~76–80 ft·lbf lug-nut figure used on most Toyotas — do not torque these bolts to a generic Toyota number. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'Tires — 2021–2025 Lexus IS (235/45R18 / 235/40R19 / Staggered 235/40R19 + 265/35R19)',
+        oemBrand: 'Lexus spec', oemPart: '235/45R18 94V/Y / 235/40R19 92–96 / 265/35R19 94 (rear, staggered)',
+        rows: [
+          { brand: 'Lexus spec', part: '235/45R18', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: '235/40R19', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Lexus spec', part: '265/35R19 (rear)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2021 IS manual\'s Tires and Wheels tables (Types A–F) list: <b>235/45R18</b> square on 18×8½J wheels; <b>235/40R19</b> square on 19×8½J; and the F SPORT staggered set, <b>235/40R19 front / 265/35R19 rear</b> on 19×8½J / 19×9½J. Spare is T155/70D17 at 60 psi. Cold pressures: 35 psi front / 35 psi rear on the 18 in fitment, 35 / 36 psi on the 19 in fitments — the door-jamb placard governs your car. Staggered cars cannot rotate front-to-rear. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'Key Fob Battery — 2021–2025 Lexus IS (CR2032)',
+        oemBrand: 'Lexus spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Lexus spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'From the 2021 IS manual\'s \'Electronic key battery\' section: the smart key takes a <b>lithium CR2032</b>, fitted with the <b>\'+\' terminal facing up</b>; replace only with the same or manufacturer-recommended equivalent type. <b>Traps:</b> earlier Lexus smart keys took the smaller CR1632 — it does not fit this key — and the optional card key\'s battery is dealer-only per the manual, so do not pry a card key open. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'A/C Refrigerant — 2021–2025 Lexus IS — HELD (Type + Charge on the Underhood Label)',
+        oemBrand: 'Lexus spec', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Lexus spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the IS owner\'s manual prints no refrigerant type or charge amount for this car — it defers to the air-conditioner label under the hood — and no Lexus service source pinning the facelift car\'s charge was verified this pass, so no refrigerant or gram figure is headlined rather than guessed. <b>Lead, labeled:</b> XE30-era service data points to HFC-134a (R-134a) for this generation — confirm the type AND the charge weight on YOUR car\'s underhood A/C label before any service, and do not import an R-1234yf figure from newer Lexus models. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'Front Brake Pads — 2021–2025 Lexus IS 300 / IS 350 (04465-24050, ADVICS)',
+        oemBrand: 'Lexus', oemPart: '04465-24050',
+        rows: [
+          { brand: 'Lexus', part: '04465-24050', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus', part: '04465-24050', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Pad kit — Lexus <b>04465-24050</b> (ADVICS) per the Lexus Fast Moving Parts Catalog (2023): production 2009– (Sept 2020 onward), series 3#GSE/ASE30, models IS 300 / IS 350 — one kit across the facelift range, with shim kit <b>04945-24020</b> and fit kit <b>04947-22070</b> (reuse only if in acceptable condition). <b>Traps:</b> the pre-facelift car (2015–2020) takes <b>04465-30510</b> — a different pad — and the IS 500 takes 04465-24060; neither belongs on this car. Pad wear limit is 1 mm per the owner\'s manual. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'Rear Brake Pads — 2021–2025 Lexus IS 300 / IS 350 (04466-30400)',
+        oemBrand: 'Lexus', oemPart: '04466-30400',
+        rows: [
+          { brand: 'Lexus', part: '04466-30400', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus', part: '04466-30400', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Pad kit — Lexus <b>04466-30400</b> (NBK) per the Lexus Fast Moving Parts Catalog (2023) for the facelift IS 300 / IS 350, production 2009– onward. <b>Kit split to know:</b> the PAD number never changes, but the hardware does — cars built to June 2022 use fit kit <b>04948-12070</b> / shim kit <b>04946-30250</b>, cars built from June 2022 use fit kit <b>04948-52060</b> / shim kit <b>04946-42060</b>; order kits by your car\'s production date. <b>Trap:</b> the IS 500 rear pad (04466-4020F family) is a different part. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-air-filter', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'Engine Air Filter — 2021–2025 Lexus IS 300 / IS 350 — HELD',
+        oemBrand: 'Lexus', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Lexus', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Lexus catalog page naming the facelift car\'s engine air element was verified this pass, so the number is not headlined rather than carried over on faith. <b>Lead, secondary parts data only:</b> Lexus parts listings continue <b>17801-31170</b> — the element this catalog verifies for the 2014–2017 IS — onto the 2022 IS 300/350, while the IS 500 V8 takes 17801-38021; treat 31170 as the strong lead it is, confirm against the fitted element or by VIN, and see the 2014–2017 entry for its verified crosses. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades', make: 'Lexus', model: 'IS', y0: 2021, y1: 2025,
+        title: 'Wiper Blades — 2021–2025 Lexus IS — HELD',
+        oemBrand: 'Lexus', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Lexus', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Lexus wiper chart or wiper-maker catalog line naming the facelift IS was verified this pass, so no Lexus blade numbers are headlined. <b>Lead, secondary application data only:</b> fitment data naming the 2022 IS 300 lists <b>24 in driver / 18 in passenger</b>, hook fitment, with TRICO citing OE <b>85212-53100</b> for the 18 in side — measure the fitted blades before ordering and treat those figures as a lead, not a verification. Grey rows are placeholders only.'
+      },
+      // Batch 434: Volkswagen Golf Mk7 depth — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Golf', engine: '1.8L Turbo', y0: 2015, y1: 2018,
+        title: 'Engine Oil — 2015–2018 Volkswagen Golf (1.8T — VW 502 00 Synthetic, 5.5 L With Filter)',
+        oemBrand: 'Volkswagen spec', oemPart: 'VW 502 00 synthetic, SAE 5W-40 / 5W-30 — 5.5 L (5.7 qt) with filter',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'VW 502 00 synthetic 5W-40', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'VW 502 00 synthetic 5W-40', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — VWGoA\'s Golf fluid capacity chart requires <b>VW 502 00 synthetic, SAE 5W-40 or 5W-30</b> for the 1.8T (the manual also allows VW 504 00). Capacity: VWGoA\'s 2018 Golf service chart gives <b>5.5 L (5.7 qt)</b> with filter for the CXBA 1.8L. <b>Conflict disclosed:</b> the owner\'s manual rounds this to \'about 6.0 qt (5.7 L)\' — fill to the chart figure, then settle the level on the dipstick, never by the jug count. Pairs with the 06K 115 562 cartridge filter and the 06L 103 801 drain plug (own entries). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Golf', engine: '1.4L Turbo', y0: 2019, y1: 2021,
+        title: 'Engine Oil — 2019–2021 Volkswagen Golf (1.4T — VW 508 00, 0W-20, 4.0 L With Filter)',
+        oemBrand: 'Volkswagen spec', oemPart: 'VW 508 00 synthetic, SAE 0W-20 — 4.0 L (4.2 qt) with filter',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'VW 508 00 synthetic 0W-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'VW 508 00 synthetic 0W-20', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2019 Golf owner\'s manual requires <b>VW 508 00, SAE 0W-20</b> for the 1.4L (DGXA) — a different oil from the 1.8T car\'s VW 502 00, and the two entries are engine-split for exactly that reason. Capacity <b>about 4.2 qt (4.0 L)</b> with filter per the manual, confirmed for the Golf/Golf GTI (AU2) 1.4L in VWGoA\'s engine-oil capacity job aid. <b>Trap:</b> a 502 00 5W-40 is NOT a substitute in this engine — 508 00 oils are dyed so the fill can be identified. Pairs with the spin-on filter (existing entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Golf', engine: '1.8L Turbo', y0: 2015, y1: 2018,
+        title: 'Coolant / Antifreeze — 2015–2018 Volkswagen Golf (1.8T — G 13, 8.0 L System)',
+        oemBrand: 'Volkswagen', oemPart: 'G 013 A8J (G 13 additive, TL-VW 774 J)',
+        rows: [
+          { brand: 'Volkswagen', part: 'G 013 A8J', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen', part: 'G 013 A8J', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA\'s Golf fluid chart: the cooling system holds <b>8.0 L (8.45 qt)</b> and the additive is <b>G 13 (TL-VW 774 J)</b>, part <b>G 013 A8J</b>, pink, diluted with distilled water — the factory repair procedure\'s mixture table (3.2 L of additive at 40% of 8.0 L) corroborates the system size. The manual\'s rules: keep the concentration <b>between 40% and 60%</b>; G 12 plus-plus (TL-VW 774 G) may be used to top off, but <b>never mix G 13 with G 12 plus or G 11</b> — corrosion protection collapses. <b>Note:</b> later VW coolant G 12evo is a different additive generation and is not what this car\'s manual calls for. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Golf', engine: '1.4L Turbo', y0: 2019, y1: 2021,
+        title: 'Coolant / Antifreeze — 2019–2021 Volkswagen Golf (1.4T — G 13; Capacity HELD)',
+        oemBrand: 'Volkswagen', oemPart: 'G 13 additive (TL-VW 774 J) — system capacity HELD, see note',
+        rows: [
+          { brand: 'Volkswagen', part: 'G 13 (TL-VW 774 J)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen', part: 'G 13 (TL-VW 774 J)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2019 Golf owner\'s manual factory-fills this car with <b>G 13 (TL-VW 774 J)</b>, pink, at least 40% additive in distilled water (never above 60%); G 12 plus-plus may top off, G 12 plus and G 11 must never be mixed in. <b>Capacity HELD on purpose:</b> no VWGoA chart figure for the 1.4L car\'s cooling system was pinned this pass, and the 1.8L car\'s verified 8.0 L is NOT carried across engines as if it were this car\'s number. For a drain-and-fill, buy by the manual\'s mixture rule and fill to the expansion-tank marks. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: 'Brake Fluid — 2015–2021 Volkswagen Golf (VW 501 14 / DOT 4 LV — B 000 750)',
+        oemBrand: 'Volkswagen', oemPart: 'B 000 750',
+        rows: [
+          { brand: 'Volkswagen', part: 'B 000 750', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen', part: 'B 000 750', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA\'s Golf fluid chart names the fluid <b>B 000 750</b> and the specification <b>VW Standard 501 14, or FMVSS 116 DOT 4</b> — the owner\'s manual says the same in the same order: VW 501 14 fluid is the developed-for-the-car choice, a high-quality FMVSS 116 DOT 4 is the fallback, and not all DOT 4 fluids share a chemistry. This is the low-viscosity DOT 4 class the Mk8 GTI/R entries in this catalog carry as DOT 4 LV. New fluid only, from a sealed container; change it on the maintenance schedule (brake fluid absorbs water whether the car is driven or not). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Volkswagen', model: 'Golf', engine: '1.8L Turbo', y0: 2015, y1: 2018,
+        title: 'Transmission Fluid (Automatic) — 2015–2018 Volkswagen Golf (1.8T, 09G — G 055 540 A2)',
+        oemBrand: 'Volkswagen', oemPart: 'G 055 540 A2 — new fill 7.0 L, drain-and-fill change 3.0 L',
+        rows: [
+          { brand: 'Volkswagen', part: 'G 055 540 A2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen', part: 'G 055 540 A2', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Automatic cars only — the 1.8T Golf\'s 6-speed automatic is the <b>09G</b>, and VWGoA\'s Golf fluid chart gives its oil as <b>G 055 540 A2</b>, with a <b>7.0 L (7.4 qt) new fill and a 3.0 L (3.1 qt) change quantity</b> — a service drain only exchanges part of the fill, which is why the two numbers differ. <b>Trap:</b> the older 09G fluid number G 055 025 A2 belongs to earlier-generation cars; VWGoA\'s chart for THIS car prints G 055 540 A2. Level is set by temperature and the overflow procedure in the repair manual, not by a dipstick (there is none). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid-manual', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: 'Transmission Fluid (Manual) — 2015–2021 Volkswagen Golf (G 052 512 A2 Gear Oil)',
+        oemBrand: 'Volkswagen', oemPart: 'G 052 512 A2',
+        rows: [
+          { brand: 'Volkswagen', part: 'G 052 512 A2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen', part: 'G 052 512 A2', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Manual cars only. VWGoA\'s Golf fluid chart gives the manual-gearbox oil as <b>G 052 512 A2</b> for this car — for the 5-speed box it prints a <b>1.9 L new fill / 1.7 L change</b>. <b>Qualifier:</b> the 6-speed manual fitted to later cars is a different gearbox with a larger fill — the fluid number is the same chart line, but confirm the quantity against your gearbox code before ordering; do not pour the 5-speed figure into a 6-speed car and call it full. Generic parts-store GL-4/GL-5 shelf oil is not a verified substitute for the VW number. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Volkswagen', model: 'Golf', engine: '1.4L Turbo', y0: 2019, y1: 2021,
+        title: 'Transmission Fluid (Automatic) — 2019–2021 Volkswagen Golf (1.4T, 8-Speed Auto) — HELD',
+        oemBrand: 'Volkswagen spec', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the 1.4T car\'s 8-speed automatic is a different gearbox from the 1.8T car\'s 09G, and no VWGoA Golf fluid chart naming THIS box\'s fluid was verified this pass, so no fluid number is headlined. <b>Lead, labeled as such:</b> G 055 540 A2 is verified — for the 09G in the 2015–2018 car (own entry). It is NOT verified for this 8-speed and must not be assumed across. Confirm the fluid by VIN/gearbox code at a Volkswagen dealer before any service; automatic fluids are not interchangeable. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2017,
+        title: 'A/C Refrigerant — 2015–2017 Volkswagen Golf (R-134a — 500 ± 15 g)',
+        oemBrand: 'Volkswagen spec', oemPart: 'R-134a — 500 ± 15 g (17.6 ± 0.5 oz)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'R-134a', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'R-134a', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA\'s 2017 Golf fluid chart is explicit: <b>\'Use only R134a\'</b>, charge <b>500 ± 15 grams</b>, with PAG refrigerant oil <b>G 052 300 A2</b> (Delphi/Denso compressors, 110 cc) or <b>G 052 154 A2</b> (Sanden, 75 cc) — the compressor maker decides the oil, so read the compressor label before adding any. A/C charging is weighed, licensed work; a can-and-gauge top-off cannot hit a ±15 g window. <b>Scope note:</b> this entry ends at 2017 because that is where the verified chart ends — 2018–2021 cars are the held entry next to this one, not an extension of this one. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Volkswagen', model: 'Golf', y0: 2018, y1: 2021,
+        title: 'A/C Refrigerant — 2018–2021 Volkswagen Golf — HELD (Label Governs)',
+        oemBrand: 'Volkswagen spec', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> VWGoA\'s verified Golf chart (R-134a, 500 ± 15 g) runs through the 2017 car, and Volkswagen\'s switch to R-1234yf reached different US models in different years — no primary source pinned the changeover year or a charge weight for the 2018–2021 base Golf this pass, so neither the type nor a gram figure is printed rather than guessed. <b>Read the refrigerant label in YOUR car\'s engine compartment before any A/C service</b> — it states the type and the charge, and the two refrigerants use different fittings and service equipment by design. Grey rows are placeholders only.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: '12V Battery — 2015–2021 Volkswagen Golf — HELD (Fitted Size Varies)',
+        oemBrand: 'Volkswagen spec', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> secondary battery-fitment data conflicts for this car — H4, H5 (Group 47) and H6 (Group 48) are all listed against the same model years — and no Volkswagen dealer catalog page pinned the Golf\'s factory-fitted battery this pass, so no group size or VW number is headlined. <b>Lead, labeled as such:</b> Ross-Tech\'s VW battery reference lists <b>000 915 105 DE</b> as a 61 Ah VW battery supersession, but it is not pinned to the Golf. Match the label, dimensions and terminal layout of the battery actually fitted to your car — and note these cars want the replacement battery <b>adapted/coded</b> to the battery-management system after a swap, not just bolted in. Grey rows are placeholders only.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: 'Key Fob Battery — 2015–2021 Volkswagen Golf (CR2025 Flip Key / CR2032 Keyless Fob)',
+        oemBrand: 'Volkswagen spec', oemPart: 'CR2025 (flip key) / CR2032 (keyless fob)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'CR2025', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'CR2025', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'BOTH key designs are shown because this car shipped with both: key-supplier and dealer data puts a <b>CR2025</b> in the MQB flip key (key 5G6 959 752) and a <b>CR2032</b> in the keyless KESSY fob. The owner\'s manual itself prints no cell code — it directs you to replace with a cell of the <b>same voltage, size and specification</b>, which makes the code on the OLD cell the governing evidence: read it before buying. <b>Trap:</b> the cells share a diameter but not a thickness (2.5 mm vs 3.2 mm) — forcing a CR2032 into a CR2025 key stresses the case and contacts, and a CR2025 rattles loose in a CR2032 key. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: 'Wheel Bolt Torque — 2015–2021 Volkswagen Golf (88 ft-lb / 120 Nm)',
+        oemBrand: 'Volkswagen spec', oemPart: '88 lbf·ft (120 N·m)',
+        rows: [
+          { brand: 'Volkswagen spec', part: '88 lbf·ft (120 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: '88 lbf·ft (120 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Golf owner\'s manual states the wheel-bolt tightening torque outright: <b>88 ft-lbs (120 Nm)</b>, and requires the torque to be <b>checked with an accurate torque wrench as soon as possible</b> after a wheel change. These are bolts, not stud-and-nut — they thread into the hub, so start every bolt by hand before any tool touches it, and work in a star pattern. <b>Trap:</b> generic VW torque tables quote several figures across the range; 120 Nm is THIS car\'s manual figure. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: 'Tires — 2015–2021 Volkswagen Golf (195/65R15 / 205/55R16 / 225/45R17 / 225/40R18 by Trim)',
+        oemBrand: 'Volkswagen spec', oemPart: '195/65R15 / 205/55R16 / 225/45R17 / 225/40R18',
+        rows: [
+          { brand: 'Volkswagen spec', part: '205/55R16', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: '195/65R15', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Volkswagen spec', part: '225/45R17', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — trim-level fitment data for the Mk7 Golf family agrees on four factory sizes: <b>195/65R15</b> (S), <b>205/55R16</b>, <b>225/45R17</b> and <b>225/40R18</b> on the upper trims (sourcing disclosed: the manual itself does not print a size table — it defers to the car). <b>The door-jamb placard governs</b> your car\'s size and pressures; the manual\'s own rules are to replace tires in axle pairs with the same specifications Volkswagen approved for the car, and never to fit a larger or wider tire than approved. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'wiper-blades', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: 'Front Wiper Blades — 2015–2021 Volkswagen Golf (VW Set 5GM 998 002 — 26 in / 18 in)',
+        oemBrand: 'Volkswagen', oemPart: '5GM 998 002',
+        rows: [
+          { brand: 'Volkswagen', part: '5GM 998 002', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen', part: '5GM 998 002', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA\'s 2018 Golf service chart lists the <b>front wiper set as 5GM 998 002</b> for this car — one set, both blades. Lengths are <b>26 in (650 mm) driver / 18 in (450 mm) passenger</b>, on which two independent fitment guides for the Mk7/Mk7.5 agree (secondary sourcing for the lengths disclosed; the VW set number is VWGoA\'s own). The blades use the narrow top-lock fitting — a universal hook blade will not seat on these arms, whatever the shelf tag says. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'wiper-blades-rear', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: 'Rear Wiper Blade — 2015–2021 Volkswagen Golf (VW 5GM 955 427 A — 11 in)',
+        oemBrand: 'Volkswagen', oemPart: '5GM 955 427 A',
+        rows: [
+          { brand: 'Volkswagen', part: '5GM 955 427 A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen', part: '5GM 955 427 A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Every US Mk7 Golf is a hatchback, so every car has this blade. VWGoA\'s 2018 Golf service chart lists the <b>rear wiper blade (Golf) as 5GM 955 427 A</b> — note the chart prints a DIFFERENT number (5GM 955 427, no A) for the GTI, so the suffix is doing real work here; do not drop it. Length <b>11 in (275 mm)</b> per Mk7 hatch fitment guides (secondary sourcing for the length disclosed). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: 'Front Brake Pads — 2015–2021 Volkswagen Golf (VW 5Q0 698 151 D Family — Brembo P 85 147)',
+        oemBrand: 'Volkswagen', oemPart: '5Q0698151D',
+        rows: [
+          { brand: 'Volkswagen', part: '5Q0698151D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen', part: '5Q0698151D', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Brembo', part: 'P 85 147', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Brembo\'s own catalog data for its <b>P 85 147</b> set (WVA 25683, TRW caliper system) cross-references the VW <b>5Q0698151D / 5Q0698151M</b> pad family and lists Golf fitment spanning 2012–2021. <b>Qualifier that matters:</b> MQB cars shipped with more than one front brake package — confirm your car\'s brake PR code / rotor diameter and match the old pads by shape before ordering; the larger-brake cars take a different pad (the 24738-shape family), and a cross-reference table is not a fitment guarantee for a specific VIN. Pads are an axle set — replace both sides together. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: 'Rear Brake Pads — 2015–2021 Volkswagen Golf (VW 5Q0 698 451 Family — Brembo P 85 124)',
+        oemBrand: 'Volkswagen', oemPart: '5Q0698451',
+        rows: [
+          { brand: 'Volkswagen', part: '5Q0698451', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen', part: '5Q0698451', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Brembo', part: 'P 85 124', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Brembo\'s catalog data for <b>P 85 124</b> (WVA 25009/25011, Teves system) cross-references the VW <b>5Q0698451</b> family and lists Golf fitment spanning 2012–2021. <b>The split, disclosed:</b> Brembo ALSO catalogs a second rear shape, <b>P 85 135X</b> (WVA 25110), crossing to 5Q0698451B/F — two rear pad shapes live under this VW family, so match the old pads by shape (and note whether yours carry the wear-sensor provision) before ordering; the number alone does not settle it. The rear calipers have an electronic parking brake — retraction is a scan-tool service function, never a clamp job. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-drain-plug', make: 'Volkswagen', model: 'Golf', engine: '1.8L Turbo', y0: 2015, y1: 2018,
+        title: 'Oil Drain Plug — 2015–2018 Volkswagen Golf (1.8T — VW 06L 103 801, Plastic, Single-Use)',
+        oemBrand: 'Volkswagen', oemPart: '06L 103 801',
+        rows: [
+          { brand: 'Volkswagen', part: '06L103801', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen', part: '06L103801', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA\'s 2018 Golf service chart lists the 1.8L\'s <b>drain plug with gasket as 06L 103 801</b> — and it is a <b>plastic quarter-turn plug in a plastic sump</b>, not a threaded steel bolt: it turns out with the VW plug tool (or a wide flat driver), and it is a <b>replace-at-every-oil-change</b> part, never a reuse — a reused plug\'s tired seal is the classic cause of a \'mystery\' oil weep after a change. <b>Trap:</b> the old VAG steel plug N 902 889 01 does NOT fit this sump, and cranking on the plastic plug like a steel bolt cracks it. Pairs with the engine-oil and oil-filter entries. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'headlight-bulb', make: 'Volkswagen', model: 'Golf', y0: 2015, y1: 2021,
+        title: 'Headlight Bulbs — 2015–2021 Volkswagen Golf — HELD (Halogen / LED Split)',
+        oemBrand: 'Volkswagen spec', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> this car shipped with halogen reflector headlights on the volume trims and LED units on upper trims, and the owner\'s-manual bulb chart naming each replaceable bulb type was not retrieved and verified this pass — so no bulb codes are headlined rather than guessed from generic \'H7 fits everything\' charts. <b>What is settled:</b> if your car has the LED headlights there are no serviceable bulbs to buy (the unit is serviced as an assembly, the same pattern as this catalog\'s Mk8 Golf R lighting entry); if it has halogens, read the bulb type printed on the back of the fitted bulb before ordering. Grey rows are placeholders only.'
+      },
+      // Batch 435: Mazda CX-70 depth — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'Mazda', model: 'CX-70', motor: 'Gas', engine: '3.3L Turbo', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Mazda CX-70 (3.3L Turbo — SAE 0W-20, 6.3 US qt With Filter)',
+        oemBrand: 'Mazda spec', oemPart: 'SAE 0W-20 (API Certified / ILSAC) — 6.0 L (6.3 US qt) with filter',
+        rows: [
+          { brand: 'Mazda spec', part: 'SAE 0W-20 (API Certified / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'SAE 0W-20 (API Certified / ILSAC)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 CX-70 owner\'s manual (Recommended Oil + Capacities, read directly): <b>SAE 0W-20</b> certified for gasoline engines by the API and conforming to ILSAC (Mazda Genuine 0W-20 recommended for optimum fuel economy). Capacity <b>6.0 L (6.3 US qt) with oil filter replacement; 5.7 L (6.0 US qt) without</b>. Oil and filter together every 10,000 miles / 12 months (5,000 / 6 under severe conditions). <b>Trap:</b> the PHEV four-cylinder takes the same grade at a much smaller fill — see its own entry; do not pour 6.3 qt into a PHEV. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Mazda', model: 'CX-70', motor: 'Plug-In Hybrid', engine: '2.5L PHEV', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Mazda CX-70 PHEV (2.5L — SAE 0W-20, 4.8 US qt With Filter)',
+        oemBrand: 'Mazda spec', oemPart: 'SAE 0W-20 (API Certified / ILSAC) — 4.5 L (4.8 US qt) with filter',
+        rows: [
+          { brand: 'Mazda spec', part: 'SAE 0W-20 (API Certified / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'SAE 0W-20 (API Certified / ILSAC)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the CX-70 Plug-In Hybrid book specifies the same <b>SAE 0W-20</b> (API Certified / ILSAC) as the six-cylinder car, but its 2.5L four holds far less: <b>4.5 L (4.8 US qt) with oil filter replacement; 4.3 L (4.5 US qt) without</b>. Oil and filter every 10,000 miles / 12 months on the calendar even if most driving is electric (5,000 / 6 severe). <b>Trap:</b> the 3.3L Turbo\'s 6.3 qt fill would badly overfill this engine. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Mazda', model: 'CX-70', motor: 'Gas', engine: '3.3L Turbo', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Mazda CX-70 (3.3L Turbo — SH01-14-302A)',
+        oemBrand: 'Mazda', oemPart: 'SH01-14-302A',
+        rows: [
+          { brand: 'Mazda', part: 'SH01-14-302A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda', part: 'SH01-14-302A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spin-on filter — Mazda <b>SH01-14-302A</b>: the genuine Mazda filter listing from a Mazda-authorized retailer names the <b>2025–2026 CX-70 3.3L inline-6</b> for this number and explicitly distinguishes it from the smaller PHEV filter — the by-name, engine-split evidence that resolves this car\'s earlier oil-filter hold (the old PY8W forum claim, MAHLE OC338 and 51348-family candidates are NOT used). Change it with every oil change. <b>Trap:</b> the PHEV takes 1WPY-14-302 — see its own entry; the two filters do not substitute. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Mazda', model: 'CX-70', motor: 'Plug-In Hybrid', engine: '2.5L PHEV', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Mazda CX-70 PHEV (2.5L — 1WPY-14-302)',
+        oemBrand: 'Mazda', oemPart: '1WPY-14-302',
+        rows: [
+          { brand: 'Mazda', part: '1WPY-14-302', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda', part: '1WPY-14-302', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spin-on filter — Mazda <b>1WPY-14-302</b>, the smaller filter the Mazda-authorized CX-70 listing assigns to the <b>2.5L PHEV</b> in explicit contrast to the 3.3L car\'s SH01-14-302A. Change it with every oil change (the PHEV schedule replaces oil and filter together). <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; the older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined here — no CX-70 PHEV source names them for this car. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Mazda', model: 'CX-70', motor: 'Gas', engine: '3.3L Turbo', y0: 2025, y1: 2025,
+        title: 'Transmission Fluid (ATF-A7) — 2025 Mazda CX-70 (3.3L Turbo — 9.0 US qt)',
+        oemBrand: 'Mazda', oemPart: '0000-A7-115-QT (Mazda Original Oil ATF-A7)',
+        rows: [
+          { brand: 'Mazda', part: '0000-A7-115-QT', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda', part: '0000-A7-115-QT', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the CX-70 manual\'s Lubricant Quality table specifies <b>Mazda Original Oil ATF-A7</b> for the 8-speed automatic, with the footnote <b>\'Periodic replacement is unnecessary\'</b>; total capacity <b>8.5 L (9.0 US qt)</b>. Bottle <b>0000-A7-115-QT</b> (1 qt) is the parts-information number in Mazda\'s ATF-A7 Service Alert. <b>CRITICAL trap:</b> ATF-A7 is RED and Mazda\'s older ATF-FZ is BLUE — the bulletin states there is <b>NO interchangeability</b> between them, and no universal ATF substitutes. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Mazda', model: 'CX-70', motor: 'Plug-In Hybrid', engine: '2.5L PHEV', y0: 2025, y1: 2025,
+        title: 'Transmission Fluid (ATF-A7) — 2025 Mazda CX-70 PHEV (2.5L — 7.7 US qt)',
+        oemBrand: 'Mazda', oemPart: '0000-A7-115-QT (Mazda Original Oil ATF-A7)',
+        rows: [
+          { brand: 'Mazda', part: '0000-A7-115-QT', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda', part: '0000-A7-115-QT', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the CX-70 PHEV takes the same <b>Mazda Original Oil ATF-A7</b> (bottle <b>0000-A7-115-QT</b>) as the gas car, but its transmission holds less: <b>7.3 L (7.7 US qt)</b> total per Mazda\'s PHEV capacity data, which is why the ATF entries are powertrain-split. Periodic replacement is unnecessary per the manual. <b>CRITICAL trap:</b> ATF-A7 (red) and ATF-FZ (blue) are NOT interchangeable per Mazda\'s bulletin, and the wet-clutch 8-speed gives no second chances on fluid. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transfer-case-fluid', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Transfer Case Oil — 2025 Mazda CX-70 (All Engines — Hypoid Gear Oil SG1, 0.54 US qt)',
+        oemBrand: 'Mazda spec', oemPart: 'Mazda Long Life Hypoid Gear Oil SG1 — 0.51 L (0.54 US qt)',
+        rows: [
+          { brand: 'Mazda spec', part: 'Long Life Hypoid Gear Oil SG1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'Long Life Hypoid Gear Oil SG1', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — every CX-70 is i-ACTIV AWD. Both manuals\' Lubricant Quality tables specify <b>Mazda Long Life Hypoid Gear Oil SG1</b> for the transfer case, capacity <b>0.51 L (0.54 US qt)</b>. Mazda schedules no periodic replacement — its note is that replacement is necessary when the component is submerged in water. No bottle part number is published in the manual, so none is printed here. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-axle-fluid', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Front Differential Oil — 2025 Mazda CX-70 (All Engines — Hypoid Gear Oil SG1, 0.37 US qt)',
+        oemBrand: 'Mazda spec', oemPart: 'Mazda Long Life Hypoid Gear Oil SG1 — 0.35 L (0.37 US qt)',
+        rows: [
+          { brand: 'Mazda spec', part: 'Long Life Hypoid Gear Oil SG1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'Long Life Hypoid Gear Oil SG1', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — both CX-70 manuals specify <b>Mazda Long Life Hypoid Gear Oil SG1</b> for the front differential, capacity <b>0.35 L (0.37 US qt)</b> — the smallest fill on the car, so measure it, do not eyeball it. No periodic replacement is scheduled; Mazda\'s note requires replacement if the component is submerged in water. Do not substitute a generic 75W-90 GL-5 for the SG1 specification on this entry\'s evidence. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-differential-fluid', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Rear Differential Oil — 2025 Mazda CX-70 (All Engines — Hypoid Gear Oil SG1, 1.0 US qt)',
+        oemBrand: 'Mazda spec', oemPart: 'Mazda Long Life Hypoid Gear Oil SG1 — 0.90 L (1.0 US qt)',
+        rows: [
+          { brand: 'Mazda spec', part: 'Long Life Hypoid Gear Oil SG1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'Long Life Hypoid Gear Oil SG1', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — both CX-70 manuals specify <b>Mazda Long Life Hypoid Gear Oil SG1</b> for the rear differential, capacity <b>0.90 L (1.0 US qt)</b> — nearly three times the front differential\'s fill, so the two ends do not share a quantity. No periodic replacement is scheduled; replacement is necessary when the component is submerged in water, per the manual\'s footnote. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Wheel Nut Torque — 2025 Mazda CX-70 (All Engines — 80–108 lb-ft / 108–147 Nm)',
+        oemBrand: 'Mazda spec', oemPart: '108–147 N·m (80–108 lbf·ft)',
+        rows: [
+          { brand: 'Mazda spec', part: '108–147 N·m (80–108 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: '108–147 N·m (80–108 lbf·ft)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — both 2025 CX-70 manuals\' Tires sections print the torque as a RANGE: <b>108―147 N·m (12―14 kgf·m, 80―108 ft·lbf)</b>; any setting inside the range is in spec, and the manuals publish no single nominal figure for 2025 (a nominal figure printed in a later model year\'s book is not back-applied here). Reinstall the same nuts or metric nuts of the same configuration — the studs are metric thread. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Tires — 2025 Mazda CX-70 (All Engines — 265/55R19 / 275/45R21, 36 psi)',
+        oemBrand: 'Mazda spec', oemPart: '265/55R19 109V / 275/45R21 107W',
+        rows: [
+          { brand: 'Mazda spec', part: '265/55R19 109V', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: '275/45R21 107W', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — both CX-70 manuals\' Tires tables list two factory sizes (USA/Canada): <b>265/55R19 109V</b> and <b>275/45R21 107W</b>, both inflated to <b>250 kPa (36 psi) front and rear</b>; the temporary spare is <b>T155/90D18 at 420 kPa (60 psi)</b>. Your car\'s door-jamb tire label governs its fitted size and pressure. AWD: replace tires as a matched set of four. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Key Fob Battery — 2025 Mazda CX-70 (All Engines — CR2032)',
+        oemBrand: 'Mazda spec', oemPart: 'CR2032',
+        rows: [
+          { brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The CX-70 manual\'s Key Battery Replacement section: <b>\'Replace only with the same type battery (CR2032 or equivalent)\'</b>, positive pole facing up. Mazda Service Alert SA-020-24 (2025 CX-70 named) rates the cell <b>CR2032, 3V, 225 mAh</b>. <b>Trap:</b> the previous Mazda generation\'s transmitter took a CR2025 (3V, 160 mAh) — the thinner cell is wrong for this fob and can cause malfunctions, per the same alert. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ev-system-coolant', make: 'Mazda', model: 'CX-70', motor: 'Plug-In Hybrid', engine: '2.5L PHEV', y0: 2025, y1: 2025,
+        title: 'EV System Coolant — 2025 Mazda CX-70 PHEV (FL-22, 6.5 L Separate Circuit)',
+        oemBrand: 'Mazda', oemPart: 'FL-22 (Mazda 0000-77-508E-20)',
+        rows: [
+          { brand: 'Mazda', part: '0000-77-508E-20 (FL-22 Premix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda', part: '0000-77-508E-20 (FL-22 Premix)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'PHEV only — this is the SEPARATE EV-system cooling circuit, not the engine circuit in the existing coolant entry. The PHEV book gives its capacity as <b>≈6.5 L (6.9 US qt)</b> of <b>FL-22 type</b> coolant (pre-mixed bottle 0000-77-508E-20, do NOT add water), first replacement at <b>120,000 miles / 180 months</b>, then every 60,000 miles / 60 months — note the EV circuit\'s first-change clock (180 months) is LONGER than the engine coolant\'s (120 months). High-voltage system: leave service to a qualified shop. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'exterior-light-bulbs', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Exterior / Interior Light Bulbs — 2025 Mazda CX-70 (All LED, Integrated Units)',
+        oemBrand: 'Mazda spec', oemPart: 'LED integrated units — no replaceable bulbs',
+        rows: [
+          { brand: 'Mazda spec', part: 'LED integrated unit', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'LED integrated unit', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the CX-70 manual\'s Light Bulbs section states it plainly: <b>\'All the light bulbs are the LED type. The LED bulb cannot be replaced as a single unit because it is an integrated unit. The LED bulb has to be replaced with the unit.\'</b> There is no bulb number to buy for this car — a failed lamp means the lamp UNIT, sourced by VIN at a Mazda dealer. Do not order halogen or LED \'bulb upgrades\' sold against generic CX-70 fitments. Grey rows are placeholders only.'
+      },
+{
+        partId: 'engine-air-filter', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Engine Air Filter — 2025 Mazda CX-70 (All Engines) — HELD',
+        oemBrand: 'Mazda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Mazda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly — the Batch 205 hold stands:</b> no Mazda source or filter-maker catalog line naming the <b>CX-70</b> for an air element was verified this pass either. <b>Lead, labeled held:</b> WIX WA12004 / OE PXFV-13-3A0 is maker-verified for the CX-90 (this catalog\'s CX-90 entry) and the CX-70 shares that air-box family — but shared hardware is not a by-name verification, so the number is NOT headlined for the CX-70 rather than copied from its sibling. Mazda schedules the element every 30,000 miles / 36 months; match the fitted element by its printed number before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Wiper Blades — 2025 Mazda CX-70 — HELD (Maker-vs-Dealer Conflict)',
+        oemBrand: 'Mazda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Mazda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly — the Batch 205 conflict is unresolved:</b> Bosch maker fitment data is internally consistent at <b>26 in driver / 17 in passenger / 12 in rear</b> for this car, but a Mazda dealer\'s published Bosch guide for the platform says <b>20 in passenger / 14 in rear</b> — two of three positions in conflict, so no lengths are headlined rather than guessed. Measure the fitted blades before ordering; the driver position (26 in) is the only one both sources agree on and is still not headlined while the set is held. Grey rows are placeholders only.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Front Brake Pads — 2025 Mazda CX-70 — HELD (Brake-Size Split)',
+        oemBrand: 'Mazda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Mazda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Mazda dealer catalog page or Brembo/Akebono maker catalog line pinned a front pad number to the <b>CX-70</b> this pass. <b>The split that forces the hold, disclosed from secondary spec data:</b> standard-power cars run a <b>328 mm</b> front rotor while high-power and PHEV cars run <b>347 mm</b> — two brake packages, so no single pad set can be assumed across the range, and no CX-90 pad number is copied here without a CX-70 source. Match the old pads by shape, note your car\'s rotor diameter, and confirm the kit by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Rear Brake Pads — 2025 Mazda CX-70 — HELD',
+        oemBrand: 'Mazda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Mazda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Mazda dealer catalog page or pad-maker catalog line pinned a rear pad number to the <b>CX-70</b> this pass, and the rear caliper carries the electric parking brake — service requires the manual\'s maintenance-mode procedure before the pistons are touched, which is a second reason not to guess a kit here. Secondary spec data puts the rear rotor at 350 mm solid, but a rotor size is not a pad number. Match the old pads by shape and confirm by VIN. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'A/C Refrigerant — 2025 Mazda CX-70 — HELD (Type + Charge on the Underhood Label)',
+        oemBrand: 'Mazda spec', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Mazda spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the CX-70 owner\'s manual prints <b>no refrigerant type and no charge amount</b>, and no Mazda primary source verified either for this car this pass — so neither is headlined rather than guessed. The controlling source is the <b>air-conditioner label under YOUR car\'s hood</b>, which states the refrigerant type and charge weight for that vehicle; service is by weight with the equipment that matches the label. Do not connect R-134a equipment to a system whose label calls for a different refrigerant. Grey rows are placeholders only.'
+      },
+{
+        partId: 'drive-belt', make: 'Mazda', model: 'CX-70', y0: 2025, y1: 2025,
+        title: 'Drive Belt — 2025 Mazda CX-70 (All Engines) — HELD',
+        oemBrand: 'Mazda', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Mazda', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mazda', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> both CX-70 manuals schedule drive-belt <b>inspection every 10,000 miles / 12 months</b> but print no belt part number, and no Mazda catalog or belt-maker (Gates/Bando) line naming the CX-70 was verified this pass — the 3.3L six and the 2.5L PHEV four plainly take different belts, so no single number could be headlined in any case. Read the number printed on the fitted belt\'s back, or confirm by VIN at a Mazda dealer. Grey rows are placeholders only.'
+      },
+      // Batch 436: Ford Transit depth — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Transit', engine: '3.5L V6', y0: 2020, y1: 2022,
+        title: 'Engine Oil — 2020–2022 Ford Transit (3.5L V6 PFDi — 5W-20, 6.0 US qt With Filter)',
+        oemBrand: 'Motorcraft', oemPart: 'XO-5W20-Q1SP — SAE 5W-20, 6.0 US qt (5.7 L) with filter',
+        rows: [
+          { brand: 'Motorcraft', part: 'XO-5W20-Q1SP (SAE 5W-20)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XO-5W20-Q1SP (SAE 5W-20)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the PFDi (the manuals\' \'3.5L Duratec\') oil call for the 2020–2022 vans, read directly from the manuals: <b>SAE 5W-20, 6.0 US qt (5.7 L) with filter</b>; dipstick minimum-to-nominal is 1.0 qt. Ford\'s spec number moved inside these years — <b>WSS-M2C945-B1</b> in the 2020 manual, <b>WSS-M2C960-A1</b> in the 2021–2022 manuals — same viscosity and capacity. <b>GENERATION TRAP:</b> the 2024 manual changed this engine to 5W-30 at 12.0 qt (see that entry) — do not apply either figure across the split, and 2023 is not covered here because no distinct 2023 manual exists to settle which side of the change it falls on. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Transit', engine: '3.5L V6', y0: 2024, y1: 2024,
+        title: 'Engine Oil — 2024 Ford Transit (3.5L V6 PFDi — 5W-30, 12.0 US qt With Filter)',
+        oemBrand: 'Motorcraft', oemPart: 'XO-5W30-Q1SP / XO-5W30-Q1FS — SAE 5W-30 (WSS-M2C961-A1), 12.0 US qt (11.4 L) with filter',
+        rows: [
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP (SAE 5W-30)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP (SAE 5W-30)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2024 Transit manual\'s PFDi (Duratec) oil page, read directly, is a real change from the earlier vans: <b>SAE 5W-30 meeting WSS-M2C961-A1, capacity 12.0 US qt (11.4 L) with filter</b> — double the 6.0 qt the 2020–2022 manuals print, and a viscosity step up from their 5W-20. Dipstick minimum-to-nominal is 2.0 qt on this engine. <b>Traps:</b> do not back-apply the 12.0 qt / 5W-30 call to a 2020–2022 van, and do not assume it for 2023 — no distinct 2023 manual exists. The EcoBoost\'s 6.0 qt call did NOT change (see its entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Transit', engine: '3.5L EcoBoost', y0: 2020, y1: 2024,
+        title: 'Engine Oil — 2020–2024 Ford Transit (3.5L EcoBoost — 5W-30, 6.0 US qt With Filter)',
+        oemBrand: 'Motorcraft', oemPart: 'XO-5W30-Q1SP — SAE 5W-30, 6.0 US qt (5.7 L) with filter',
+        rows: [
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP (SAE 5W-30)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XO-5W30-Q1SP (SAE 5W-30)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the EcoBoost oil call never split: every Transit manual read (2020, 2022, 2024) prints <b>SAE 5W-30, 6.0 US qt (5.7 L) with filter</b>; dipstick minimum-to-nominal is 1.0 qt. Ford\'s spec number updated along the way — <b>WSS-M2C946-B1</b> in the 2020 manual, <b>WSS-M2C961-A1</b> in the 2022 and 2024 manuals — same viscosity and capacity. <b>Trap:</b> the 12.0 qt figure in the 2024 manual belongs to the PFDi engine only; the EcoBoost still takes 6.0 qt. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Transit', engine: '3.5L V6', y0: 2020, y1: 2021,
+        title: 'Coolant / Antifreeze — 2020–2021 Ford Transit (3.5L V6 PFDi — VC-13DL-G Yellow, 15.1 US qt)',
+        oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G',
+        rows: [
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Motorcraft <b>Yellow Prediluted Antifreeze/Coolant VC-13DL-G</b> (spec WSS-M97B57-A2, 50/50 prediluted — do not add water). Capacity for the 2020–2021 PFDi van is <b>15.1 US qt (14.25 L)</b>, all variants — read directly from the 2020 manual and corroborated by Ford\'s own 2021 Transit Technical Specifications. <b>Trap:</b> the capacity dropped for 2022 (12.26/13.21 qt — see that entry); do not carry 15.1 qt forward. The fluid itself never changed — VC-13DL-G yellow in every manual for this generation; there is no orange-coolant era in these US manuals. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Transit', engine: '3.5L V6', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Ford Transit (3.5L V6 PFDi — VC-13DL-G Yellow, 12.26 / 13.21 US qt)',
+        oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G',
+        rows: [
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Motorcraft <b>Yellow Prediluted Antifreeze/Coolant VC-13DL-G</b> (spec WSS-M97B57-A2, 50/50 prediluted — do not add water). Capacity for the 2022–2024 PFDi van: <b>12.26 US qt (11.6 L)</b>, or <b>13.21 US qt (12.5 L)</b> on vans with the auxiliary heater — identical figures read directly from both the 2022 and the 2024 manuals. <b>Trap:</b> the 2020–2021 PFDi van held 15.1 qt (see that entry); do not carry that figure into these years. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Transit', engine: '3.5L EcoBoost', y0: 2020, y1: 2021,
+        title: 'Coolant / Antifreeze — 2020–2021 Ford Transit (3.5L EcoBoost — VC-13DL-G Yellow, 14.9 / 16.4 US qt)',
+        oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G',
+        rows: [
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Motorcraft <b>Yellow Prediluted Antifreeze/Coolant VC-13DL-G</b> (spec WSS-M97B57-A2, 50/50 prediluted — do not add water). Capacity for the 2020–2021 EcoBoost van: <b>14.9 US qt (14.1 L)</b>, or <b>16.4 US qt (15.5 L)</b> with the auxiliary heater — read directly from the 2020 manual and corroborated by Ford\'s own 2021 Transit Technical Specifications. <b>Trap:</b> capacities dropped for 2022 (13.31/14.27 qt — see that entry), and the same-year PFDi figure (15.1 qt, no heater split) is a different number for a different engine. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Transit', engine: '3.5L EcoBoost', y0: 2022, y1: 2024,
+        title: 'Coolant / Antifreeze — 2022–2024 Ford Transit (3.5L EcoBoost — VC-13DL-G Yellow, 13.31 / 14.27 US qt)',
+        oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G',
+        rows: [
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Motorcraft <b>Yellow Prediluted Antifreeze/Coolant VC-13DL-G</b> (spec WSS-M97B57-A2, 50/50 prediluted — do not add water). Capacity for the 2022–2024 EcoBoost van: <b>13.31 US qt (12.6 L)</b>, or <b>14.27 US qt (13.5 L)</b> with the auxiliary heater — identical figures read directly from both the 2022 and the 2024 manuals, about a quart more than the same-year PFDi van. <b>Trap:</b> the 2020–2021 EcoBoost held 14.9/16.4 qt (see that entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+        title: 'Transmission Fluid (10R80 Automatic) — 2020–2024 Ford Transit (MERCON ULV, XT-12-QULV)',
+        oemBrand: 'Motorcraft', oemPart: 'XT-12-QULV — MERCON ULV (WSS-M2C949-A)',
+        rows: [
+          { brand: 'Motorcraft', part: 'XT-12-QULV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XT-12-QULV', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Every Transit manual identifies this van\'s gearbox as the <b>10-speed automatic 10R80</b> (transmission code U on the certification label) and lists its filter (FT-216, own entry) — but the owner\'s manuals print no fluid name and no ATF capacity for this van, so the sourcing is stated plainly: the fluid is Ford\'s own service specification for the 10R80, <b>Motorcraft MERCON ULV meeting WSS-M2C949-A</b>, bottle <b>XT-12-QULV</b>. <b>No capacity is printed here because Ford does not publish one for the Transit</b> — the level is set by the transmission\'s own check procedure, not by a quart figure. <b>Trap:</b> MERCON LV (the 6R80 fluid) is a different fluid and is NOT interchangeable with ULV. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-filter', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+        title: 'Automatic Transmission Fluid Filter — 2020–2024 Ford Transit (10R80 — Motorcraft FT-216)',
+        oemBrand: 'Motorcraft', oemPart: 'FT-216',
+        rows: [
+          { brand: 'Motorcraft', part: 'FT-216', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FT-216', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'In-pan filter for the 10R80 10-speed automatic — Motorcraft <b>FT-216</b> is the \'Automatic transmission fluid filter\' line in every Transit Motorcraft table read (2020, 2022 and 2024 manuals, both engines; the 2020–2021 diesel table lists it too). Change it with the fluid (MERCON ULV, own entry) when the transmission is serviced. <b>Trap:</b> FT-216 is this van\'s filter for the whole 2020–2024 run — do not substitute a 6R80 truck filter. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+        title: 'Brake Fluid — 2020–2024 Ford Transit (DOT 4 LV, Motorcraft PM-20)',
+        oemBrand: 'Motorcraft', oemPart: 'PM-20',
+        rows: [
+          { brand: 'Motorcraft', part: 'PM-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'PM-20', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The brake fluid specification is identical in the 2020, 2022 and 2024 Transit manuals: <b>Motorcraft DOT 4 LV High Performance Motor Vehicle Brake Fluid, PM-20</b>, meeting <b>WSS-M6C65-A2</b> (ISO 4925 Class 6 low-viscosity). The manuals warn that any other fluid can reduce brake performance. <b>Trap:</b> plain DOT 3 or standard DOT 4 is not the specified fluid for this van, and DOT 5 silicone is never used. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-axle-fluid', make: 'Ford', model: 'Transit', y0: 2020, y1: 2022,
+        title: 'Rear Axle Fluid — 2020–2022 Ford Transit (75W-85, XY-75W85-QL — 2.9 / 3.0 US qt)',
+        oemBrand: 'Motorcraft', oemPart: 'XY-75W85-QL',
+        rows: [
+          { brand: 'Motorcraft', part: 'XY-75W85-QL', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XY-75W85-QL', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'XL-3 (friction modifier, limited-slip only)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Motorcraft <b>SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant XY-75W85-QL</b> (spec WSS-M2C942-A) in both the 2020 and 2022 manuals. Capacities: <b>2.9 US qt limited-slip / 3.0 US qt conventional</b> (the 2022 manual prints the conventional fill as a 3.0–3.1 qt range). Limited-slip axles also take Motorcraft friction modifier <b>XL-3</b> — the manuals disagree slightly on the dose (0.1 qt / 118 ml in the 2020 manual; 0.2 qt / 148–178 ml in the 2022 manual), so follow the manual for YOUR year. Ford notes the factory synthetic fill needs no change unless the axle is submerged. <b>Trap:</b> the 2024 manual cuts these capacities (see that entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-axle-fluid', make: 'Ford', model: 'Transit', y0: 2024, y1: 2024,
+        title: 'Rear Axle Fluid — 2024 Ford Transit (75W-85, XY-75W85-QL — 2.1–2.2 / 2.3 US qt)',
+        oemBrand: 'Motorcraft', oemPart: 'XY-75W85-QL',
+        rows: [
+          { brand: 'Motorcraft', part: 'XY-75W85-QL', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XY-75W85-QL', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'XL-3 (friction modifier, limited-slip only)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Same lubricant as the earlier vans — Motorcraft <b>SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant XY-75W85-QL</b> (spec WSS-M2C942-A) — but the 2024 manual\'s printed capacities DROP: <b>2.1–2.2 US qt limited-slip / 2.3 US qt conventional</b>, plus 0.2 qt (148–178 ml) of friction modifier <b>XL-3</b> on limited-slip axles. <b>Trap:</b> do not carry the 2020–2022 manuals\' 2.9/3.0 qt figures into a 2024 van, and 2023 is not assumed either way — no distinct 2023 manual exists. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+        title: '12V Battery — 2020–2024 Ford Transit (Group 48 / H6 — BXT-48H6-610 / BAGM-48H6-760)',
+        oemBrand: 'Motorcraft', oemPart: 'BAGM-48H6-760',
+        rows: [
+          { brand: 'Motorcraft', part: 'BAGM-48H6-760', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'BAGM-48H6-760', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'BXT-48H6-610', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Both Transit batteries are <b>Group 48 (H6)</b>; the Motorcraft numbers carry their ratings — flooded <b>BXT-48H6-610</b> (610 CCA) and AGM <b>BAGM-48H6-760</b> (760 CCA). The manuals\' story by year: the 2020–2022 PFDi tables list the BXT as standard with the BAGM as the alternative, the EcoBoost tables list the AGM (Ford\'s 2021 Technical Specifications likewise make AGM standard on the EcoBoost, available on the PFDi), and the <b>2024 manual lists BAGM-48H6-760 only</b> for both engines — so the AGM row leads. Some vans carry a dual-battery option; match the group and type printed on the fitted battery before substituting. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+        title: 'Key Fob Battery — 2020–2024 Ford Transit (CR2032 Keyed Ignition / CR2450 Push-Button Start)',
+        oemBrand: 'Ford spec', oemPart: 'CR2032 (keyed ignition remote) / CR2450 (push-button start remote)',
+        rows: [
+          { brand: 'Ford spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Ford spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The split is by KEY TYPE, not by year. From the Transit manuals\' remote-control battery sections: the <b>keyed-ignition remote takes a CR2032</b> (the only cell the 2020 manual lists, and the 2024 manual\'s keyed-ignition section agrees), while the <b>push-button-start remote takes a CR2450</b> per the 2024 manual. Both are one coin-type 3-volt lithium cell, positive side up. Match the code printed on the old cell before buying — the two cells are not interchangeable. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+        title: 'Wheel Nut Torque — 2020–2024 Ford Transit (M14 x 1.5 — 150 lb-ft / 204 Nm)',
+        oemBrand: 'Ford spec', oemPart: '150 lbf·ft (204 N·m), bolt size M14 x 1.5',
+        rows: [
+          { brand: 'Ford spec', part: '150 lbf·ft (204 N·m)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: '150 lbf·ft (204 N·m)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Lug Nut Torque table is identical in the 2020, 2022 and 2024 Transit manuals: <b>bolt size M14 x 1.5, torque 150 lb-ft (204 Nm)</b>, tightened in the star sequence the wheel chapter shows, with tightness and tire pressure re-checked as soon as possible after a wheel change. The manuals print one figure for the whole van line — no separate single- vs dual-rear-wheel torque. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Ford', model: 'Transit', y0: 2020, y1: 2021,
+        title: 'A/C Refrigerant — 2020–2021 Ford Transit (R-134a, YN-19 — 28.2 oz / 39.2 oz With Rear A/C)',
+        oemBrand: 'Motorcraft', oemPart: 'YN-19',
+        rows: [
+          { brand: 'Motorcraft', part: 'YN-19 (R-134a)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'YN-19 (R-134a)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The gas Transit runs <b>R-134a</b> — Motorcraft <b>YN-19</b>, spec WSH-M17B19-A — in every manual for this generation. Charge for the 2020–2021 vans, read directly from the 2020 manual (both engine sections agree) and matched by the 2021 specifications: <b>28.2 oz (0.8 kg)</b> front A/C only, <b>39.2 oz (1.11 kg)</b> with rear A/C; PAG compressor oil YN-12-D at 5.4 / 9.5 fl oz. <b>Traps:</b> the charge rose for 2022 (30.0/50.3 oz — see that entry), and R-1234yf figures from newer Fords do NOT apply to this van. Service is qualified-personnel work — the system is under high pressure. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Ford', model: 'Transit', y0: 2022, y1: 2024,
+        title: 'A/C Refrigerant — 2022–2024 Ford Transit (R-134a, YN-19 — 30.0 oz / 50.3 oz With Rear A/C)',
+        oemBrand: 'Motorcraft', oemPart: 'YN-19',
+        rows: [
+          { brand: 'Motorcraft', part: 'YN-19 (R-134a)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'YN-19 (R-134a)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Still <b>R-134a</b> — Motorcraft <b>YN-19</b>, spec WSH-M17B19-A. Charge for the 2022–2024 vans, identical in the 2022 and 2024 manuals and read directly from both: <b>30.0 oz (0.85 kg)</b> front A/C only, <b>50.3 oz (1.425 kg)</b> with rear A/C; PAG compressor oil YN-12-D at 3.7 / 7.4 fl oz. <b>Traps:</b> the 2020–2021 vans took less (28.2/39.2 oz — see that entry), and this van never switched to R-1234yf in these years, whatever generic Transit recharge guides say. Service is qualified-personnel work — the system is under high pressure. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'wiper-blades', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+        title: 'Wiper Blades — 2020–2024 Ford Transit (Medium-Low Roof — WW-2955 / WW-2112)',
+        oemBrand: 'Motorcraft', oemPart: 'WW-2955 (driver) / WW-2112 (passenger)',
+        rows: [
+          { brand: 'Motorcraft', part: 'WW-2955', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-2955', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-2112', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Transit wiper blades split by ROOF, not by year or engine — every Motorcraft table read (2020, 2022, 2024 manuals, both engines) gives the <b>medium-low roof</b> van <b>WW-2955 driver side / WW-2112 passenger side</b>. The 2024 manual prints the same blades with an <b>-A suffix</b> (WW-2955-A / WW-2112-A), Ford\'s current service form of the same numbers. <b>Trap:</b> low/medium/high-roof vans take a different pair (WW-2901 / WW-2049, own entry) — check your roof before ordering. The manuals never print blade lengths, so none are claimed here. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'wiper-blades', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+        title: 'Wiper Blades — 2020–2024 Ford Transit (Low / Medium / High Roof — WW-2901 / WW-2049)',
+        oemBrand: 'Motorcraft', oemPart: 'WW-2901 (driver) / WW-2049 (passenger)',
+        rows: [
+          { brand: 'Motorcraft', part: 'WW-2901', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-2901', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-2049', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'For <b>low, medium and high roof</b> vans — the manuals\' own grouping — every Motorcraft table read (2020, 2022, 2024, both engines) gives <b>WW-2901 driver side / WW-2049 passenger side</b>. The 2024 manual prints the same blades with an <b>-A suffix</b> (WW-2901-A / WW-2049-A), Ford\'s current service form. <b>Trap:</b> the medium-low roof van takes WW-2955 / WW-2112 instead (own entry) — the two pairs are not interchangeable, so confirm the roof first. The manuals never print blade lengths, so none are claimed here. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+        title: 'Front Brake Pads — 2020–2024 Ford Transit — HELD',
+        oemBrand: 'Ford', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Ford dealer catalog page or Motorcraft catalog line pinning a front pad number to the <b>2020–2024 US Transit</b> was verified this pass, so no pad set is headlined rather than guessed. The line spans Transit-150 through dual-rear-wheel Transit-350 HD models, so no single front pad set can be assumed across the range — match the old pads by shape and confirm the kit by VIN at a Ford dealer before ordering. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
+        title: 'Rear Brake Pads — 2020–2024 Ford Transit — HELD',
+        oemBrand: 'Ford', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Ford dealer catalog page or Motorcraft catalog line pinning a rear pad number to the <b>2020–2024 US Transit</b> was verified this pass. The rear brakes are exactly where this line splits hardest — single-rear-wheel vans and the dual-rear-wheel Transit-350 HD (the manuals cover its 17-inch dual rear wheels) do not share rear hardware — so no number is headlined rather than guessed. Match the old pads by shape, note whether your van is single- or dual-rear-wheel, and confirm by VIN. Grey rows are placeholders only.'
       },
 
     ];
