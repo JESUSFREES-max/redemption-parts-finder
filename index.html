@@ -412,7 +412,7 @@
   <script>
     // ================= DATA =================
     var MAKES_MODELS = {
-      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR Corolla', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Sienna', 'Avalon', 'Yaris', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser', 'bZ4X'],
+      'Toyota': ['Camry', 'Corolla', 'Corolla Cross', 'Corolla Cross Hybrid', 'GR Corolla', 'GR86', 'GR Supra', 'Prius', 'RAV4', 'Tacoma', 'Tundra', 'Sequoia', 'Highlander', 'Grand Highlander', 'Grand Highlander Hybrid', 'Grand Highlander Hybrid MAX', 'Sienna', 'Avalon', 'Yaris', '4Runner', 'C-HR', 'Venza', 'Crown', 'Crown Hybrid MAX', 'Crown Signia', 'Land Cruiser', 'bZ4X'],
       'Honda': ['Accord', 'Accord Hybrid', 'Civic', 'Civic Si', 'Civic Type R', 'CR-V', 'CR-V Hybrid', 'Pilot', 'Odyssey', 'Fit', 'HR-V', 'Ridgeline', 'Passport', 'Prologue'],
       'Ford': ['Mustang Mach-E', 'F-150 Lightning', 'F-150', 'F-250 Super Duty', 'F-350 Super Duty', 'F-450 Super Duty', 'F-550 Super Duty', 'Escape', 'Bronco', 'Bronco Sport', 'Maverick', 'Explorer', 'Expedition', 'Fusion', 'Taurus', 'Focus', 'Fiesta', 'Mustang', 'Edge', 'Ranger', 'Transit'],
       'Chevrolet': ['Corvette', 'Camaro', 'Bolt EV', 'Bolt EUV', 'Blazer EV', 'Silverado EV', 'Equinox EV', 'Express', 'Silverado 1500', 'Silverado 2500HD', 'Silverado 3500HD', 'Equinox', 'Malibu', 'Tahoe', 'Suburban', 'Traverse', 'Colorado', 'Impala', 'Cruze', 'Sonic', 'Trax', 'Blazer', 'Trailblazer', 'Monte Carlo'],
@@ -524,8 +524,8 @@
         { id: 'transmission-pump-seal', name: 'Transmission Front Pump Seal' } ] },
       { name: 'Filters & Fluids', parts: [
         { id: 'oil-filter', name: 'Oil Filter' }, { id: 'oil-drain-plug-gasket', name: 'Oil Drain Plug Gasket' }, { id: 'engine-air-filter', name: 'Engine Air Filter' },
-        { id: 'cabin-air-filter', name: 'Cabin Air Filter' }, { id: 'rear-cabin-air-filter', name: 'Rear Cabin Air Filter' }, { id: 'engine-oil', name: 'Engine Oil' },
-        { id: 'coolant-antifreeze', name: 'Coolant / Antifreeze' }, { id: 'ev-system-coolant', name: 'EV System Coolant' }, { id: 'transmission-fluid', name: 'Transmission Fluid' }, { id: 'transmission-fluid-manual', name: 'Manual Transmission Fluid' }, { id: 'reduction-gear-fluid', name: 'Reduction Gear Fluid' }, { id: 'brake-fluid', name: 'Brake Fluid' }, { id: 'clutch-fluid', name: 'Clutch Fluid' },
+        { id: 'cabin-air-filter', name: 'Cabin Air Filter' }, { id: 'rear-cabin-air-filter', name: 'Rear Cabin Air Filter' }, { id: 'engine-oil', name: 'Engine Oil' }, { id: 'engine-specs', name: 'Engine Specifications' },
+        { id: 'coolant-antifreeze', name: 'Coolant / Antifreeze' }, { id: 'ev-system-coolant', name: 'EV System Coolant' }, { id: 'transmission-fluid', name: 'Transmission Fluid' }, { id: 'transmission-fluid-manual', name: 'Manual Transmission Fluid' }, { id: 'reduction-gear-fluid', name: 'Reduction Gear Fluid' }, { id: 'brake-fluid', name: 'Brake Fluid' }, { id: 'clutch-fluid', name: 'Clutch Fluid' }, { id: 'chassis-lubrication', name: 'Chassis Lubrication (Spec)' },
         { id: 'power-steering-fluid', name: 'Power Steering Fluid' }, { id: 'washer-fluid', name: 'Windshield Washer Fluid' } ] },
       { name: 'Belts & Hoses', parts: [
         { id: 'serpentine-belt', name: 'Serpentine Belt' }, { id: 'drive-belt', name: 'Drive Belt' }, { id: 'water-pump-drive-belt', name: 'Water Pump Drive Belt' }, { id: 'belt-tensioner', name: 'Belt Tensioner' },
@@ -546,7 +546,7 @@
         { id: 'hybrid-battery-fan-filter', name: 'Hybrid Battery Fan Filter' },
         { id: 'battery-charger', name: 'Battery Charger / Maintainer' } ] },
       { name: 'Heating & A/C', parts: [
-        { id: 'ac-compressor', name: 'A/C Compressor' }, { id: 'ac-condenser', name: 'A/C Condenser' },
+        { id: 'ac-compressor', name: 'A/C Compressor' }, { id: 'ac-condenser', name: 'A/C Condenser' }, { id: 'ac-desiccant', name: 'A/C Desiccant / Receiver-Drier' },
         { id: 'blower-motor', name: 'Blower Motor' }, { id: 'heater-core', name: 'Heater Core' },
         { id: 'blend-door-actuator', name: 'Blend Door Actuator' }, { id: 'ac-refrigerant', name: 'A/C Refrigerant' }, { id: 'ac-o-ring', name: 'A/C O-Ring (by Size)' } ] },
       { name: 'Wheels & Tires', parts: [
@@ -50330,7 +50330,7 @@
           { brand: 'Motorcraft spec', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'Amazon', nolisting: true },
           { brand: 'Motorcraft spec', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'eBay', nolisting: true }
         ],
-        companion: 'Spec entry — the Bronco owner\'s manual (2021, Capacities and Specifications) states capacity <b>7.0 qt (6.6 L) including the oil filter</b> and oil meeting <b>Ford specification WSS-M2C961-A1</b> — Motorcraft SAE 5W-30 Synthetic Blend (XO-5W30-Q1SP); any 5W-30 meeting API SP with the API Certification Mark is acceptable per the manual. For extremely cold climates (−22°F / −30°C and below) Ford specifies SAE 0W-30 meeting WSS-M2C963-A1 instead. Do not use the 2.3L\'s 6.2 qt figure on this engine. No verified specific listing yet — grey rows.'
+        companion: 'Spec entry — the Bronco owner\'s manual (2021, Capacities and Specifications) states capacity <b>6.0 qt (5.7 L) including the oil filter</b> — <b>CORRECTED 2026-12-09:</b> the 2021 manual\'s first printing listed 7.0 qt for this engine, but Ford\'s current Motorcraft Oil Quick Reference chart and Ford\'s 2026 Bronco Technical Specifications both list 6.0 qt for the 2.7L for every year 2021–2026; the current figure governs — fill to the dipstick and oil meeting <b>Ford specification WSS-M2C961-A1</b> — Motorcraft SAE 5W-30 Synthetic Blend (XO-5W30-Q1SP); any 5W-30 meeting API SP with the API Certification Mark is acceptable per the manual. For extremely cold climates (−22°F / −30°C and below) Ford specifies SAE 0W-30 meeting WSS-M2C963-A1 instead. Do not use the 2.3L\'s 6.2 qt figure on this engine. No verified specific listing yet — grey rows.'
       },
       {
         partId: 'coolant-antifreeze', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
@@ -78135,6 +78135,1184 @@
           { brand: 'Lexus', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
         ],
         companion: '<b>Held honestly, with the system facts the manual DOES verify stated:</b> the GX 550\'s tire pressure warning system monitors <b>all five tires including the spare</b>, lets the driver register two wheel sets and set the warning pressure from the door-jamb placard values (§8-1 pressures in the tire entry). But neither the manual nor a Lexus catalog line retrieved this pass pins a 42607- sensor number to the GX 550, so none is headlined — TPMS sensors are frequency/protocol-specific and a same-looking Toyota sensor is not automatically this truck\'s. Confirm the sensor number by VIN, and re-register IDs after any sensor swap. Grey rows are placeholders only.'
+      },
+
+      // Batch 455: Ford Explorer 2025 — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Explorer', engine: '2.3L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Ford Explorer 2.3L EcoBoost (5W-30, WSS-M2C961-A1, 5.0 qt With Filter)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 5W-30 (XO-5W30-Q1SP, WSS-M2C961-A1) — 5.0 US qt (4.8 L) with filter',
+        rows: [
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Explorer Owner\'s Manual\'s Engine Oil section for the 2.3L specifies <b>Motorcraft SAE 5W-30, spec WSS-M2C961-A1</b>, capacity <b>5.0 US qt (4.8 L) including the oil filter</b>. Extreme-cold alternative in the same section: SAE 0W-30, WSS-M2C963-A1. <b>Traps:</b> the capacity DROPPED for the facelift — the 2020–2024 car takes 5.2 qt (see those entries) — and the spec moved from the 2020 book\'s WSS-M2C946-B1 to WSS-M2C961-A1; dealer pages printing WSS-M2C971-A1 are quoting the 2026 manual, not this car. The matching filter is FL-2127 (own entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Ford', model: 'Explorer', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Ford Explorer 3.0L EcoBoost incl. ST (5W-30, WSS-M2C961-A1, 6.0 qt With Filter)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 5W-30 (XO-5W30-Q1SP, WSS-M2C961-A1) — 6.0 US qt (5.7 L) with filter',
+        rows: [
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: '5W-30 (WSS-M2C961-A1)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s 3.0L Engine Oil section specifies the same <b>Motorcraft SAE 5W-30, spec WSS-M2C961-A1</b> as the 2.3L, but capacity <b>6.0 US qt (5.7 L) including the oil filter</b> — do not use the 2.3L\'s 5.0 qt fill on this engine. Extreme-cold alternative: SAE 0W-30, WSS-M2C963-A1. Covers the ST and the Platinum\'s optional 3.0L. The matching filter is the FL-2062-A cartridge (own entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Ford', model: 'Explorer', engine: '2.3L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Ford Explorer 2.3L EcoBoost (Motorcraft FL-2127)',
+        oemBrand: 'Motorcraft', oemPart: 'FL-2127',
+        rows: [
+          { brand: 'Motorcraft', part: 'FL-2127', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FL-2127', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spin-on filter — the 2025 manual\'s Motorcraft Parts table for the 2.3L lists <b>FL-2127</b>, with Ford\'s footnote: if a Motorcraft filter is not available, use one meeting SAE/USCAR-36 Performance Specifications, Filter Type B. <b>Big trap:</b> the 2020–2024 Explorer\'s <b>FL-910S does NOT carry over</b> — the facelift changed the filter (the older entries\' own notes already warned the 2025 car takes a different filter). The 3.0L takes a different filter again (FL-2062-A cartridge). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Ford', model: 'Explorer', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Ford Explorer 3.0L EcoBoost incl. ST (Motorcraft FL-2062-A Cartridge)',
+        oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+        rows: [
+          { brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Cartridge filter — the 2025 manual\'s Motorcraft Parts table for the 3.0L lists <b>FL-2062-A</b>. <b>Traps:</b> this engine does NOT take the 2.3L\'s spin-on FL-2127, and it does not take FL-500-S either — that number belongs to the 3.3L Police/fleet engine printed in the same manual, despite generic "2025 Explorer oil filter" pages claiming it. Replace the housing O-ring that comes with the new cartridge and do not reuse the old one. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-air-filter', make: 'Ford', model: 'Explorer', engine: '2.3L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Engine Air Filter — 2025 Ford Explorer 2.3L EcoBoost (Motorcraft FA-2067)',
+        oemBrand: 'Motorcraft', oemPart: 'FA-2067',
+        rows: [
+          { brand: 'Motorcraft', part: 'FA-2067', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FA-2067', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Panel filter — the 2025 manual\'s Motorcraft Parts table for the 2.3L lists <b>FA-2067</b>. <b>Trap:</b> the 2020–2024 2.3L car\'s <b>FA-1884 does NOT fit the 2025 2.3L</b> — Ford moved this engine to FA-2067 for the facelift, while the 2025 3.0L (next entry) kept FA-1884. Same shelf, opposite engines by year — check the engine before ordering. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-air-filter', make: 'Ford', model: 'Explorer', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Engine Air Filter — 2025 Ford Explorer 3.0L EcoBoost incl. ST (Motorcraft FA-1884)',
+        oemBrand: 'Motorcraft', oemPart: 'FA-1884',
+        rows: [
+          { brand: 'Motorcraft', part: 'FA-1884', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FA-1884', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Panel filter — the 2025 manual\'s Motorcraft Parts table for the 3.0L lists <b>FA-1884</b>: the V6 kept the element the 2.3L used through 2024. <b>Trap:</b> do not assume the facelift changed every filter the same way — the 2025 2.3L moved to FA-2067 while this engine stayed on FA-1884, so a single "2025 Explorer air filter" listing that does not split by engine will be wrong for one of them. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'cabin-air-filter', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Cabin Air Filter — 2025 Ford Explorer (Motorcraft FP-100-A, Both Engines)',
+        oemBrand: 'Motorcraft', oemPart: 'FP-100-A',
+        rows: [
+          { brand: 'Motorcraft', part: 'FP-100-A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'FP-100-A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Behind the glove box. The 2025 manual\'s Motorcraft Parts tables list <b>FP-100-A</b> for BOTH the 2.3L and the 3.0L. <b>Trap:</b> the 2020–2024 Explorer\'s <b>FP-89 does NOT carry over</b> — the facelift changed the cabin filter along with the redesigned dash, so a 2020–2024 cabin filter listing will not fit this car. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spark-plugs', make: 'Ford', model: 'Explorer', engine: '2.3L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Ford Explorer 2.3L EcoBoost (Motorcraft SP-597-X, Gap 0.026–0.030 in)',
+        oemBrand: 'Motorcraft', oemPart: 'SP-597-X',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-597-X', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-597-X', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Set of 4. The 2025 manual\'s Motorcraft Parts table for the 2.3L lists <b>SP-597-X</b>, and its Engine Specifications print the gap: <b>0.026–0.030 in (0.65–0.75 mm)</b>, coil-on-plug ignition. <b>Traps:</b> the 2020–2024 car\'s <b>SP-578 does NOT carry over</b> to the facelift, and the gap tightened with it — do not gap these plugs to the older car\'s 0.028–0.031 in range as a default. The 3.0L takes SP-594 (own entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spark-plugs', make: 'Ford', model: 'Explorer', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Ford Explorer 3.0L EcoBoost incl. ST (Motorcraft SP-594, Gap 0.028–0.031 in)',
+        oemBrand: 'Motorcraft', oemPart: 'SP-594',
+        rows: [
+          { brand: 'Motorcraft', part: 'SP-594', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'SP-594', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Set of 6. The 2025 manual\'s Motorcraft Parts table for the 3.0L lists <b>SP-594</b>, and its Engine Specifications print the gap: <b>0.028–0.031 in (0.7–0.8 mm)</b>, coil-on-plug ignition. <b>Trap:</b> the 2.3L in the same model year takes SP-597-X at a tighter gap — the two engines\' plugs look alike on a shelf and are not interchangeable. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Coolant / Antifreeze — 2025 Ford Explorer (Motorcraft Yellow VC-13DL-G — 2.3L 14.3 qt / 3.0L 15.5–18.0 qt)',
+        oemBrand: 'Motorcraft', oemPart: 'Yellow Prediluted Antifreeze/Coolant VC-13DL-G (WSS-M97B57-A2)',
+        rows: [
+          { brand: 'Motorcraft', part: 'Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'Yellow Prediluted VC-13DL-G (WSS-M97B57-A2)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — both engines take <b>Motorcraft Yellow Prediluted Antifreeze/Coolant VC-13DL-G, spec WSS-M97B57-A2</b>, per the 2025 manual\'s Cooling System sections; capacities split by engine: <b>2.3L: 14.3 US qt (13.5 L), all variants. 3.0L: 18.0 US qt (17.0 L) with rear heat, 15.5 US qt (14.7 L) without</b>. <b>Trap:</b> do not import the 2020 entry\'s trailer-tow split (14.1/15.2 qt) — the 2025 book splits the 3.0L by rear heat instead, and prints one figure for the 2.3L. It is the Yellow coolant — never mix in the older Orange VC-3. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Transmission Fluid — 2025 Ford Explorer 10-Speed (MERCON ULV, XT-12-QULV)',
+        oemBrand: 'Motorcraft', oemPart: 'MERCON ULV Automatic Transmission Fluid XT-12-QULV (WSS-M2C949-A)',
+        rows: [
+          { brand: 'Motorcraft', part: 'XT-12-QULV MERCON ULV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XT-12-QULV MERCON ULV', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s Automatic Transmission Fluid section specifies <b>Motorcraft MERCON ULV, XT-12-QULV, spec WSS-M2C949-A</b> for the 10-speed, with Ford\'s printed note: only use fluid that conforms to the defined specification. <b>Held honestly:</b> no dry-fill capacity was read on a 2025 manual page this pass, so none is printed — the 2020 book\'s 12.6 qt figure is NOT carried forward to this car. <b>Trap:</b> MERCON <b>ULV</b> goes in the gearbox; MERCON <b>LV</b> belongs in this truck\'s transfer case (see that entry) — the two are not interchangeable. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Brake Fluid — 2025 Ford Explorer (Motorcraft DOT 4 LV, PM-20)',
+        oemBrand: 'Motorcraft', oemPart: 'DOT 4 LV High Performance Brake Fluid PM-20 (WSS-M6C65-A2)',
+        rows: [
+          { brand: 'Motorcraft', part: 'PM-20 DOT 4 LV (WSS-M6C65-A2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'PM-20 DOT 4 LV (WSS-M6C65-A2)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual specifies <b>Motorcraft DOT 4 LV High Performance Brake Fluid, PM-20, spec WSS-M6C65-A2</b> (ISO 4925 Class 6), filled as required between MIN and MAX on the reservoir. Ford\'s note in the same section: use only DOT 4 LV meeting that spec — any other fluid could cause reduced brake performance. It is the low-viscosity DOT 4 LV formulation, not plain DOT 3 or standard DOT 4. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transfer-case-fluid', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Transfer Case Fluid — 2025 Ford Explorer 4WD (MERCON LV, XT-10-QLVC, 1.1 qt)',
+        oemBrand: 'Motorcraft', oemPart: 'MERCON LV Automatic Transmission Fluid XT-10-QLVC (WSS-M2C938-A) — 1.1 US qt (1 L)',
+        rows: [
+          { brand: 'Motorcraft', part: 'XT-10-QLVC MERCON LV', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XT-10-QLVC MERCON LV', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — 4WD cars only: the 2025 manual\'s Transfer Case section specifies <b>Motorcraft MERCON LV, XT-10-QLVC, spec WSS-M2C938-A</b>, capacity <b>1.1 US qt (1 L)</b>. <b>Trap:</b> the transfer case takes MERCON <b>LV</b> while the 10-speed transmission takes MERCON <b>ULV</b> — same shelf, different fluids, not interchangeable on this truck. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-differential-fluid', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Front Axle Fluid — 2025 Ford Explorer 4WD (75W-140, XY-75W140-QL, 0.6 qt)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 75W-140 Synthetic Rear Axle Lubricant XY-75W140-QL (WSL-M2C192-A) — 0.6 US qt (0.6 L)',
+        rows: [
+          { brand: 'Motorcraft', part: 'XY-75W140-QL 75W-140 (WSL-M2C192-A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XY-75W140-QL 75W-140 (WSL-M2C192-A)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — 4WD cars only: the 2025 manual\'s Front Axle section specifies <b>Motorcraft SAE 75W-140 Synthetic Lubricant, XY-75W140-QL, spec WSL-M2C192-A</b>, capacity <b>0.6 US qt (0.6 L)</b>. <b>Trap:</b> the front axle takes 75W-140 while the rear axle on the same truck takes 75W-85 (see that entry) — do not fill both ends from one bottle. New partId for the Explorer in this catalog (the 2020 batch covered the rear axle only). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-differential-fluid', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Rear Axle Fluid — 2025 Ford Explorer (75W-85, XY-75W85-QL — 1.6 L / 1.8 L by Variant)',
+        oemBrand: 'Motorcraft', oemPart: 'SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant XY-75W85-QL (WSS-M2C942-A)',
+        rows: [
+          { brand: 'Motorcraft', part: 'XY-75W85-QL 75W-85 (WSS-M2C942-A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'XY-75W85-QL 75W-85 (WSS-M2C942-A)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — <b>Motorcraft SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant, XY-75W85-QL, spec WSS-M2C942-A</b>, per the 2025 manual\'s Rear Axle section. Capacities are printed in fluid ounces this year: <b>2.3L non-Timberline 54.1 fl oz (1.6 L); 2.3L Timberline and all other engines 60.9 fl oz (1.8 L)</b>. A limited-slip differential also requires <b>3 oz (90 mL) of friction modifier EST-M2C118-A</b> in addition to the lubricant. <b>Trap:</b> the 2025 split is by engine/Timberline, NOT the 2020 book\'s 2WD/4WD split — and the front axle takes a different oil entirely (75W-140, own entry). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'A/C Refrigerant — 2025 Ford Explorer (R-1234yf, 35 oz With Rear A/C; Oil YN-35)',
+        oemBrand: 'Motorcraft', oemPart: 'R-1234yf Refrigerant YN-33-A (WSS-M17B21-A) — 35 oz (0.99 kg) with rear air conditioning; oil YN-35 (WSS-M2C300-A2), 5.41 fl oz (160 ml)',
+        rows: [
+          { brand: 'Motorcraft', part: 'YN-33-A R-1234yf (WSS-M17B21-A)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'YN-33-A R-1234yf (WSS-M17B21-A)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s Air Conditioning sections (printed identically for the 2.3L, p.437, and the 3.0L, p.438) specify <b>R-1234yf refrigerant YN-33-A, spec WSS-M17B21-A, charge 35 oz (0.99 kg) with rear air conditioning</b>, with <b>Motorcraft R-1234yf Refrigerant PAG Oil YN-35, spec WSS-M2C300-A2, 5.41 fl oz (160 ml)</b>. <b>Traps:</b> this is NOT R-134a, and the oil is the R-1234yf PAG — the POE oil (YN-50) printed elsewhere in the same manual belongs to the 3.3L hybrid\'s electric compressor, not this car. The system is under high pressure; the manual reserves A/C service to qualified personnel. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Fuel — 2025 Ford Explorer (Regular 87 Minimum / Premium 91+ Recommended — 17.9 gal 2.3L / 20.2 gal 3.0L)',
+        oemBrand: 'Ford spec', oemPart: 'Unleaded gasoline 87 (R+M)/2 minimum; 91+ recommended — tank 17.9 US gal (67.8 L) 2.3L / 20.2 US gal (76.5 L) 3.0L',
+        rows: [
+          { brand: 'Ford spec', part: 'Unleaded 87 minimum / 91+ recommended', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'Unleaded 87 minimum / 91+ recommended', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s Fuel and Refueling section states the car <b>operates on regular unleaded gasoline with a minimum pump (R+M)/2 octane rating of 87</b>, warns that sub-87 fuel sold at high altitude can cause engine damage the warranty does not cover, and adds: <b>"For best overall vehicle and engine performance, premium fuel with an octane rating of 91 or higher is recommended."</b> Ford also recommends Top Tier detergent gasoline where available. Tank capacity (Capacities section): <b>17.9 US gal (67.8 L) on the 2.3L; 20.2 US gal (76.5 L) on the 3.0L</b> — the bigger tank is an engine split, not a trim guess. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Key Fob Battery — 2025 Ford Explorer (CR2450)',
+        oemBrand: 'Lithium coin cell', oemPart: 'CR2450 (one, 3V)',
+        rows: [
+          { brand: 'CR2450', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'CR2450', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Per Ford\'s owner-manual pages for this car: <b>the remote control uses one coin-type three-volt lithium battery CR2450 or equivalent</b>, installed with the <b>+ facing upward</b>; push the release button, pull the key blade out, and twist a thin coin under the tab hidden behind the key blade head to open the cover. Replacing the battery does not erase the programmed key. Do not wipe the grease off the battery terminals or the back of the circuit board. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: '12V Battery — 2025 Ford Explorer (2.3L: BAGM-48H6-760 / 3.0L: BAGM-94RH7-800, BAGM-49H8)',
+        oemBrand: 'Motorcraft', oemPart: '2.3L: BAGM-48H6-760 / 3.0L: BAGM-94RH7-800 or BAGM-49H8',
+        rows: [
+          { brand: 'Motorcraft', part: 'BAGM-48H6-760 (2.3L)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'BAGM-94RH7-800 (3.0L)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The 2025 manual\'s Motorcraft Parts tables split the battery by engine: <b>2.3L: BAGM-48H6-760</b> (Group 48/H6 AGM family); <b>3.0L: BAGM-94RH7-800 or BAGM-49H8</b> (the larger H7/H8 family). <b>Trap:</b> do not order the 2.3L\'s H6 battery for a 3.0L car on a shared "2025 Explorer battery" listing — the V6 cars take the bigger case. Reset the battery management system after replacement, per Ford\'s service procedure. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'wiper-blades', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Wiper Blades — 2025 Ford Explorer (26 in Driver / 21 in Passenger / 11 in Rear)',
+        oemBrand: 'Motorcraft', oemPart: 'WW-2616-A (driver) / WW-2113-A (passenger) / WW-1110-A (rear)',
+        rows: [
+          { brand: 'Motorcraft', part: 'WW-2616-A (26 in driver)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-2113-A (21 in passenger)', price: '—', where: 'eBay', nolisting: true },
+          { brand: 'Motorcraft', part: 'WW-1110-A (11 in rear)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Fitment entry — the 2025 manual\'s Motorcraft Parts tables list <b>WW-2616-A driver, WW-2113-A passenger, WW-1110-A rear</b> for both engines — the same 26/21/11 in sizes as 2020–2024, with the Motorcraft numbers gaining an <b>-A suffix</b> for 2025. <b>Trap:</b> the previous-generation Explorer (2011–2019) takes a 22 in passenger blade — a generic Explorer set spanning both generations will be wrong on one side. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Wheel Lug Nuts & Torque — 2025 Ford Explorer (M14 x 1.5 — 150 lb-ft / 204 Nm)',
+        oemBrand: 'Ford spec', oemPart: 'M14 x 1.5 wheel nuts — torque 150 lb-ft (204 Nm)',
+        rows: [
+          { brand: 'Ford spec', part: 'M14 x 1.5 — 150 lb-ft (204 Nm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford spec', part: 'M14 x 1.5 — 150 lb-ft (204 Nm)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — wheel nuts are <b>M14 x 1.5</b>, torqued to <b>150 lb-ft (204 Nm)</b> per the 2025 Explorer Owner\'s Manual\'s Wheel Nuts specification, cross-checked in two independent compilations that read the figure on Ford\'s own site (torquecounts; Jim Burke Ford) — both agree, and both place 2025 in the 2020-and-up 150 lb-ft family. <b>Trap:</b> older Explorers are different cars at the wheel — 2019 takes 110 lb-ft and 2005–2018 take 100 lb-ft — so a generic all-years Explorer torque chart will under-torque this car. Torque on clean, dry threads in a star pattern and re-check after 100 miles. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'drive-belt', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
+        title: 'Drive Belt — 2025 Ford Explorer (Belt Verified, Ford Belt Number HELD)',
+        oemBrand: 'Ford (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Ford (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held on the number, verified on the belt:</b> both 2025 engines drive their accessories with a single serpentine belt and the manual prints the routing, but <b>no belt part number appears in any 2025 Motorcraft Parts table read this pass</b>, and no Gates/Continental maker-catalog number for the 2025 Explorer was verified — so none is headlined. The 2.3L and 3.0L routings differ; do not order a belt off a Ranger, Bronco or 2020–2024 Explorer listing on engine-family resemblance. <b>Confirm the belt number by VIN at a Ford parts counter.</b> Grey rows are placeholders only.'
+      },
+      // Batch 456: Jeep Grand Cherokee 2025 WL — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'Jeep', model: 'Grand Cherokee', engine: '3.6L', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Jeep Grand Cherokee (3.6L Pentastar V6 — SAE 0W-20, MS-6395, 5 qt With Filter)',
+        oemBrand: 'Mopar', oemPart: 'Mopar SAE 0W-20 Full Synthetic (MS-6395) — 5 qt (4.7 L) with filter',
+        rows: [
+          { brand: 'Mopar', part: 'SAE 0W-20 (MS-6395)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'SAE 0W-20 (MS-6395)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Grand Cherokee Owner\'s Manual (E4), read directly: Engine Fluids table (p.419) — <b>"We recommend using Mopar® SAE 0W-20 Full Synthetic Engine Oil which meets the requirements of the manufacturer Material Standard MS-6395"</b> (an equivalent full-synthetic 0W-20 with the API Starburst may be used); Fluid Capacities (p.417) — <b>5 qt (4.7 L) with filter</b>. <b>Traps:</b> the capacity DROPPED a full quart against the WK2 3.6L\'s 6 qt even though the oil filter is the same cartridge (68191349AC, see that entry) — do not pour the old figure; and web guides stating this engine takes 5W-30 are wrong — 5W-30 is the 2.0L engines\' oil (own entries). The matching filter change is part of every oil service. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Jeep', model: 'Grand Cherokee', engine: '2.0L', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Jeep Grand Cherokee (2.0L Hurricane-4 Gas — SAE 5W-30 API SP/GF-6A, MS-13340, 5 qt With Filter)',
+        oemBrand: 'Mopar', oemPart: 'Mopar API SP/GF-6A SAE 5W-30 Full Synthetic (MS-13340) — 5 qt (4.7 L) with filter',
+        rows: [
+          { brand: 'Mopar', part: 'SAE 5W-30 API SP/GF-6A (MS-13340)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'SAE 5W-30 API SP/GF-6A (MS-13340)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s Engine Fluids table (p.419) specifies the 2.0L gas engine\'s oil in full: <b>Mopar® API SP/GF-6A Certified SAE 5W-30 Full Synthetic Engine Oil meeting Material Standard MS-13340</b>, with the manual\'s caution that failing to use the recommended API SP/GF-6A or equivalent oil can cause engine damage not covered by the warranty; capacity (p.417) <b>5 qt (4.7 L) with filter</b> — the same 5 qt as the 3.6L, but a DIFFERENT grade and standard. <b>Trap:</b> do not fill this turbo four with the 3.6L\'s 0W-20, and do not import the Wrangler/JL 2.0L\'s older oil guidance — this entry is read from the Grand Cherokee\'s own book. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Jeep', model: 'Grand Cherokee', engine: '2.0L Hybrid', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Jeep Grand Cherokee 4xe (2.0L Hybrid — SAE 5W-30 API SP/GF-6A, MS-13340, 5 qt With Filter)',
+        oemBrand: 'Mopar', oemPart: 'Mopar API SP/GF-6A SAE 5W-30 Full Synthetic (MS-13340) — 5 qt (4.7 L) with filter',
+        rows: [
+          { brand: 'Mopar', part: 'SAE 5W-30 API SP/GF-6A (MS-13340)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'SAE 5W-30 API SP/GF-6A (MS-13340)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — Grand Cherokee 4xe plug-in hybrid. The 2025 manual\'s 2.0L Hybrid fluids table (p.420) gives this engine the same oil as the gas 2.0L: <b>Mopar® API SP/GF-6A Certified SAE 5W-30 Full Synthetic, Material Standard MS-13340</b>, with the same warranty caution on substitutes; the hybrid capacities table (p.418) gives <b>5 qt (4.7 L) with filter</b>. <b>Traps:</b> the hybrid\'s gasoline engine is serviced like an engine — it still needs its oil and filter changed on schedule even when most miles are electric — and its oil is NOT the 3.6L\'s 0W-20. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Jeep', model: 'Grand Cherokee', engine: '3.6L', y0: 2025, y1: 2025,
+        title: 'Coolant / Antifreeze — 2025 Jeep Grand Cherokee (3.6L V6 — Mopar OAT 10-Year/150,000-Mile MS.90032, 11 qt / 11.5 qt With Trailer Tow)',
+        oemBrand: 'Mopar', oemPart: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) — 11 qt (10.4 L); 11.5 qt (10.9 L) with Trailer Tow Package',
+        rows: [
+          { brand: 'Mopar', part: 'OAT 10-Year/150,000-Mile (MS.90032)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'OAT 10-Year/150,000-Mile (MS.90032)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s Engine Fluids table (p.418): <b>Mopar® Antifreeze/Coolant 10 year/150,000 mile (240,000 km) Formula OAT (Organic Additive Technology) meeting Material Standard MS.90032</b>. Capacities (p.417, heater and recovery bottle at MAX): <b>11 qt (10.4 L) without the Trailer Tow Package, 11.5 qt (10.9 L) with it</b> — check the tow package before ordering coolant for a full refill; a drain-and-fill takes less. <b>Traps:</b> this is OAT — never mix in the 2011–2012 car\'s HOAT or a generic green coolant, and the 2024 5.7L car\'s 15 qt figure belongs to an engine no longer offered in 2025. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Jeep', model: 'Grand Cherokee', engine: '2.0L', y0: 2025, y1: 2025,
+        title: 'Coolant / Antifreeze — 2025 Jeep Grand Cherokee (2.0L Hurricane-4 Gas — Mopar OAT MS.90032, Engine 10.4 qt + Intercooler 4.4 qt)',
+        oemBrand: 'Mopar', oemPart: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) — engine 10.4 qt (9.8 L) + intercooler 4.4 qt (4.2 L)',
+        rows: [
+          { brand: 'Mopar', part: 'OAT 10-Year/150,000-Mile (MS.90032)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'OAT 10-Year/150,000-Mile (MS.90032)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — TWO circuits, one coolant. The 2025 manual\'s capacities table (p.417) splits the turbo four\'s cooling: <b>engine cooling system 10.4 qt (9.8 L); intercooler 4.4 qt (4.2 L)</b>, and its fluids table (p.418) puts BOTH on <b>Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT meeting MS.90032</b> (the intercooler row allows an equivalent meeting the same standard). Figures are system totals; a drain-and-fill takes less. <b>Trap:</b> the intercooler circuit is easy to miss entirely — a coolant service that only touches the engine circuit leaves the charge-air cooler\'s 4.4 qt untouched. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Jeep', model: 'Grand Cherokee', engine: '2.0L Hybrid', y0: 2025, y1: 2025,
+        title: 'Coolant / Antifreeze — 2025 Jeep Grand Cherokee 4xe (2.0L Hybrid — Mopar OAT MS.90032, Engine 12.4 qt + Power Electronics 5.5 qt + Battery 5.8 qt)',
+        oemBrand: 'Mopar', oemPart: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) — engine 12.4 qt (11.7 L), intercooler/power electronics 5.5 qt (5.2 L), battery 5.8 qt (5.5 L)',
+        rows: [
+          { brand: 'Mopar', part: 'OAT 10-Year/150,000-Mile (MS.90032)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'OAT 10-Year/150,000-Mile (MS.90032)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — Grand Cherokee 4xe. THREE coolant circuits, all on the same <b>Mopar OAT 10 Year/150,000 Mile Formula meeting MS.90032</b> (the manual\'s hybrid fluids table, p.419, names engine, intercooler, power-electric and battery coolant together). Capacities (p.418): <b>engine 12.4 qt (11.7 L); intercooler/power electronics 5.5 qt (5.2 L); battery 5.8 qt (5.5 L)</b> — and the manual marks the power-electronics and battery circuits <b>"Contact an authorized dealer for service"</b>: those two are not driveway drain-and-fill work. <b>Trap:</b> none of the gas cars\' coolant figures (11 / 11.5 / 10.4 qt) describes any circuit on this car. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Transmission Fluid — 2025 Jeep Grand Cherokee (8-Speed Automatic — Mopar ZF 8 & 9 Speed ATF ONLY)',
+        oemBrand: 'Mopar', oemPart: 'Mopar ZF 8 & 9 Speed ATF Automatic Transmission Fluid or equivalent',
+        rows: [
+          { brand: 'Mopar', part: 'ZF 8 & 9 Speed ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'ZF 8 & 9 Speed ATF', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — every 2025 Grand Cherokee automatic. The manual\'s Chassis Fluids table (p.420) is absolute: <b>"Use only Mopar® ZF 8 & 9 Speed ATF Automatic Transmission Fluid or equivalent. Failure to use the correct fluid may affect the function or performance of your transmission."</b> <b>Big trap:</b> do NOT put ATF+4 in this transmission — on this car ATF+4 is the TRANSFER CASE fluid (own entry), the reverse of the habit older Jeeps teach. <b>Held honestly:</b> the owner\'s manual prints no transmission capacity, so none is stated here rather than borrowed from the WK2 or a sibling ZF application; the fill is set by the transmission\'s own level procedure. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transfer-case-fluid', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Transfer Case Fluid — 2025 Jeep Grand Cherokee 4WD (Mopar ATF+4 — 1-Speed or 2-Speed Case)',
+        oemBrand: 'Mopar', oemPart: 'Mopar ATF+4 Automatic Transmission Fluid',
+        rows: [
+          { brand: 'Mopar', part: 'ATF+4', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'ATF+4', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — 4WD models only (2WD cars have no transfer case). The 2025 manual\'s Chassis Fluids table (p.421) covers both WL cases in one line: <b>"Transfer Case — 1-Speed or 2-Speed Transfer Case: We recommend using Mopar® ATF+4 Automatic Transmission Fluid."</b> One fluid serves the single-speed and the two-speed (low-range) cases alike. <b>Traps:</b> ATF+4 belongs HERE, not in the 8-speed automatic beside it (that takes ZF 8 & 9 Speed ATF — own entry); and do not substitute gear oil — this case is an ATF fill by the book. The manual prints no transfer-case capacity, so none is stated. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'differential-fluid', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Differential (Axle) Fluid — 2025 Jeep Grand Cherokee (Mopar GL-5 Synthetic 75W-85; Rear ELSD Adds Friction Modifier)',
+        oemBrand: 'Mopar', oemPart: 'Mopar GL-5 Synthetic Axle Lubricant, SAE 75W-85 (rear ELSD: with friction modifier additive)',
+        rows: [
+          { brand: 'Mopar', part: 'GL-5 Synthetic Axle Lubricant 75W-85', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'GL-5 Synthetic Axle Lubricant 75W-85', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s Chassis Fluids table (p.421) splits the axles by equipment, read directly: <b>front and rear axles WITHOUT electronic limited slip: Mopar® GL-5 Synthetic Axle Lubricant, SAE 75W-85; the REAR axle WITH Electronic Limited Slip Differential (ELSD) takes the same 75W-85 WITH friction modifier additive</b>. <b>Traps:</b> know whether your car has ELSD before you buy — the friction modifier is part of the spec on those cars, not an optional extra — and the grade stays 75W-85 front and rear; do not flatten this into a generic 75W-90 fill. The manual prints no axle capacities, so none are stated. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Brake Fluid — 2025 Jeep Grand Cherokee (Mopar DOT 3, SAE J1703)',
+        oemBrand: 'Mopar', oemPart: 'Mopar DOT 3 Brake Fluid, SAE J1703',
+        rows: [
+          { brand: 'Mopar', part: 'DOT 3 Brake Fluid (SAE J1703)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'DOT 3 Brake Fluid (SAE J1703)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s Chassis Fluids table (p.421), read directly: <b>"Brake Master Cylinder: We recommend using Mopar® DOT 3 Brake Fluid, SAE J1703."</b> That is the whole spec — the WL book does NOT carry the DOT 4 alternative wording some other Mopar manuals print, so DOT 3 / J1703 is what is headlined here. Never use DOT 5 (silicone) in this system. Brake fluid absorbs moisture with age; a fluid change is also the moment to inspect the pads (see the held pad entries for this car). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'A/C Refrigerant — 2025 Jeep Grand Cherokee (R-1234yf; Manufacturer-Approved PAG Oil — Charge on Under-Hood Label)',
+        oemBrand: 'Jeep spec', oemPart: 'R-1234yf (HFO-1234yf); A/C system oil: manufacturer-approved PAG compressor oil — charge amount HELD, see companion',
+        rows: [
+          { brand: 'Jeep spec', part: 'R-1234yf', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jeep spec', part: 'R-1234yf', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s A/C service section (Servicing and Maintenance) states: <b>"R–1234yf Air Conditioning Refrigerant is a Hydrofluoroolefin (HFO)…"</b> and directs that only <b>manufacturer approved A/C system PAG compressor oil and refrigerants</b> be used, with service performed using recovery and recycling equipment. <b>Held honestly:</b> the manual prints NO charge weight — it lives on the car\'s under-hood A/C label — so no gram/ounce figure is printed here rather than borrowed from the WK2 or another Jeep. <b>Trap:</b> this is NOT R-134a; do not charge this system with R-134a or its oil. A/C service is qualified-personnel work. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Fuel — 2025 Jeep Grand Cherokee Gas (87 Octane Required — 23 gal Tank; 2.0L Gains From 91+ Premium, 3.6L Does Not)',
+        oemBrand: 'Jeep spec', oemPart: 'Unleaded regular 87 octane (R+M)/2, 0–15% ethanol — tank 23 gal (87 L)',
+        rows: [
+          { brand: 'Jeep spec', part: 'Unleaded 87 octane', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jeep spec', part: 'Unleaded 87 octane', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s Fuel Requirements (pp.415–416) and capacities table (p.417), read directly. BOTH gas engines run on <b>87 octane (R+M)/2, 0–15% ethanol</b>, and the tank is <b>23 gal (87 L)</b> for all gas models. The premium story SPLITS by engine: for the <b>2.0L</b>, "the use of 91 or higher octane premium gasoline will allow these engines to operate to optimal performance," most noticeably in hot weather or towing; for the <b>3.6L</b>, premium "is not required, as it will not provide any benefit over regular gasoline." <b>Hard rule for the 3.6L, in the manual\'s capitals: DO NOT use E-85 flex fuel or ethanol blends greater than 15% in this engine.</b> Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'fuel', make: 'Jeep', model: 'Grand Cherokee', engine: '2.0L Hybrid', y0: 2025, y1: 2025,
+        title: 'Fuel — 2025 Jeep Grand Cherokee 4xe (2.0L Hybrid — 87 Octane Minimum, 91+ Premium for Optimal Performance — 19 gal Tank)',
+        oemBrand: 'Jeep spec', oemPart: 'Unleaded 87 octane (R+M)/2, 0–15% ethanol (91+ premium for optimal performance) — tank 19 gal (71.9 L)',
+        rows: [
+          { brand: 'Jeep spec', part: 'Unleaded 87 octane (91+ optimal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jeep spec', part: 'Unleaded 87 octane (91+ optimal)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — Grand Cherokee 4xe. The 2025 manual\'s hybrid fluids table (p.420): <b>Fuel Selection — 2.0L Hybrid Engine: 87 Octane (R+M)/2 Method, 0–15% Ethanol</b>, with the note that <b>91 or higher octane premium "will allow these engines to operate to optimal performance,"</b> most noticeably in hot weather or under heavy load such as towing. The hybrid capacities table (p.418) gives a SMALLER tank than the gas cars: <b>19 gal (71.9 L)</b> against their 23 gal — do not plan 4xe fuel stops on the gas car\'s range. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'lug-nuts', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Lug Nuts / Wheel Nut Torque — 2025 Jeep Grand Cherokee (130 ft-lb / 176 N·m — M14 x 1.50, 22 mm Socket)',
+        oemBrand: 'Jeep spec', oemPart: 'Wheel nut torque 130 ft-lb (176 N·m) — M14 x 1.50, 22 mm socket',
+        rows: [
+          { brand: 'Jeep spec', part: 'Wheel nuts — 130 ft-lb (176 N·m), M14 x 1.50', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jeep spec', part: 'Wheel nuts — 130 ft-lb (176 N·m), M14 x 1.50', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 manual\'s WHEEL AND TIRE TORQUE SPECIFICATIONS table (p.414), read directly: <b>Torque 130 ft-lb (176 N·m); Size M14 x 1.50; Socket Size 22 mm</b> — one figure for the whole WL range, two-row and L. The manual\'s procedure matters as much as the number: do not fully tighten the nuts until the vehicle is lowered, and <b>after 25 miles (40 km), check the lug nut torque</b> to be sure all are properly tightened. <b>Note:</b> the figure matches the 2014–2020 car\'s 130 ft-lb (see that entry) but is verified here from the WL\'s own book — the 2011–2013 car\'s 110 ft-lb is the one that does NOT apply. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Key Fob Battery — 2025 Jeep Grand Cherokee (CR2450)',
+        oemBrand: 'Lithium coin cell', oemPart: 'CR2450',
+        rows: [
+          { brand: 'Lithium coin cell', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lithium coin cell', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'One cell per fob. The 2025 manual\'s KEYS section states it in one sentence, read directly: <b>"The replacement battery model is one CR2450 battery."</b> <b>Conflict, disclosed:</b> most web how-to guides say the WL fob takes a CR2032 — that is the WK2-era cell (the catalog\'s 2017 entry is CR2032 per that car\'s own manual) and it is wrong for this car against the 2025 book; when the guides and the manual disagree, the manual wins. If your fob is already open, the number printed on the fitted cell settles it in your hand. Any name-brand CR2450 is the correct cell. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'cabin-air-filter', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Cabin Air Filter — 2025 Jeep Grand Cherokee (Mopar 68608193AA — Behind the Glove Box)',
+        oemBrand: 'Mopar', oemPart: '68608193AA',
+        rows: [
+          { brand: 'Mopar', part: '68608193AA', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: '68608193AA', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Behind the glove compartment; one filter serves every 2025 powertrain and both body lengths. Mopar <b>68608193AA</b> is the WL cabin filter in dealer application data for the 2021–2026 Grand Cherokee L and 2022–2026 Grand Cherokee, and it <b>replaces (supersedes) the earlier WL number 68542125AA</b> — that supersession is what resolves the conflict that held this filter in Batch 50: both numbers are WL numbers, and 68608193AA is the current one to order. The 2025 manual\'s own procedure: the filter sits in the fresh-air inlet behind the glove box, and it installs <b>with the arrow on the filter pointing toward the floor</b>; the maintenance plan replaces it every 12,000 miles. <b>Big trap:</b> the WK2 car\'s <b>68301863AA</b> — the number most search results surface first — does NOT fit the WL. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'power-steering-fluid', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Power Steering Fluid — 2025 Jeep Grand Cherokee (NONE: Electric Power Steering)',
+        oemBrand: 'Jeep spec', oemPart: 'NONE — electric power steering, no fluid',
+        rows: [
+          { brand: 'Jeep spec', part: 'NONE', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jeep spec', part: 'NONE', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'There is <b>no power steering fluid to buy or top up</b> on this car: the 2025 manual\'s Chassis Fluids and Lubricants table (pp.420–422) — read in full — specifies the transmission, transfer case, axles and brake fluid and contains <b>no power steering fluid line at all</b>, because the WL steers electrically and has no hydraulic steering reservoir under the hood. Heavy steering or lost assist here is an electrical diagnosis, never a fluid top-up. <b>Trap:</b> the early WK2 cars (2011–2013, see that entry) genuinely had hydraulic steering with engine-split fluids — do not import that thinking across the generation line. Grey rows are placeholders only — there is nothing to buy.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: '12V Battery — 2025 Jeep Grand Cherokee (Group H7 / 94R AGM — Match the Fitted Battery; See Note)',
+        oemBrand: 'Jeep spec', oemPart: 'Group H7 (94R) AGM — Mopar battery number HELD, see companion',
+        rows: [
+          { brand: 'Jeep spec', part: 'Group H7 (94R) AGM', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jeep spec', part: 'Group H7 (94R) AGM', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'HELD-STYLE SPEC ENTRY — the owner\'s manual prints no battery part number or group size (it treats the battery as maintenance-free and dealer-serviced), so what is verified here comes from the battery maker\'s own application data: <b>OPTIMA\'s Grand Cherokee guide puts the WL (2021–present) on the same AGM choices as the late WK2 — Group H7 (94R) and Group H8 (49), AGM construction required</b> because the battery is cabin-mounted (under a front seat, with remote jump posts under the hood) and must be vented. <b>Read your fitted battery before ordering:</b> cars differ — some start-stop 3.6L cars use the smaller H6 size and carry a SEPARATE small auxiliary battery for the stop-start system, and a weak auxiliary battery causes stop-start faults even when the main battery tests fine. The 4xe still carries an ordinary serviceable 12V battery alongside its high-voltage pack — this entry is that battery, not the traction battery. No Mopar battery number is headlined because none was verified from a Mopar catalog this pass. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'wiper-blades', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Wiper Blades — 2025 Jeep Grand Cherokee (26 in Driver / 20 in Passenger — Rear HELD, See Note)',
+        oemBrand: 'Jeep spec', oemPart: 'Front 26 in (driver) / 20 in (passenger); rear — HELD, see companion',
+        rows: [
+          { brand: 'Jeep spec', part: '26 in driver + 20 in passenger (front pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Jeep spec', part: '26 in driver + 20 in passenger (front pair)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the owner\'s manual prints no blade lengths, so the front sizes come from blade-maker application data for the WL specifically, which agrees on <b>26 in driver / 20 in passenger</b>. <b>Rear blade HELD:</b> application listings conflict by body — two-row WL sets list a 12 in rear blade while Grand Cherokee L listings give 10 in — so no rear length is headlined; measure the fitted rear blade before ordering. <b>Trap:</b> the WK2 car\'s 22/21 in front pair (see the older listings) is a different windshield entirely — the WL pair is four inches longer on the driver side. Mopar\'s own blade part numbers were not verified this pass, so none is headlined. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Front Brake Pads — 2025 Jeep Grand Cherokee — HELD (No Mopar or Maker-Catalog Number Verified for 2025)',
+        oemBrand: 'Mopar', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Mopar', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Mopar front pad-kit number for the WL Grand Cherokee was verified from a Mopar catalog this pass. The closest maker-tier source — the bproauto (Stellantis\'s own aftermarket brand) Brake Pads Buyers Guide — lists its 1BP00263AA / 1BP00265AA front sets for the <b>2021–2022</b> Grand Cherokee only; that guide does not extend the application to 2025, and a 2022 application is not verification for a 2025 car, so no number is headlined. Retailer fitment data also shows the WL front brakes split by disc diameter (a 330 mm front disc appears on some trims), which is exactly why a pad shape must not be guessed. <b>Trap:</b> the WK2 car\'s pads are a different generation\'s brakes — do not carry a WK2 shape onto this car. Measure and compare against the pads coming off, and confirm the current Mopar number by VIN at a parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+        title: 'Rear Brake Pads — 2025 Jeep Grand Cherokee — HELD (No Mopar or Maker-Catalog Number Verified for 2025)',
+        oemBrand: 'Mopar', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Mopar', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> same basis as the front entry — no Mopar rear pad-kit number for the WL was verified from a Mopar catalog this pass; the bproauto (Stellantis brand) guide\'s rear application (1BP00264AA) stops at the <b>2022</b> Grand Cherokee and is not extended to 2025 here. The rear calipers work with the electric parking brake — follow the service procedure for the parking brake before compressing a rear caliper piston. <b>Trap:</b> WK2 rear pads do not carry across the generation line. Confirm by VIN at a Mopar parts counter and compare the shape against the old pads before fitting. Grey rows are placeholders only.'
+      },
+{
+        partId: 'serpentine-belt', make: 'Jeep', model: 'Grand Cherokee', engine: '3.6L', y0: 2025, y1: 2025,
+        title: 'Accessory Drive Belt — 2025 Jeep Grand Cherokee (3.6L V6 — Belt Verified, Mopar Belt Number HELD)',
+        oemBrand: 'Mopar', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Mopar', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Mopar', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held on the number, verified on the belt:</b> the 2025 manual\'s Accessory Drive Belt Inspection section (Servicing and Maintenance) verifies the belt and prints the replacement criteria — rib chunking, cracks running ALONG a rib (cracks running across the ribs are normal), rib wear, longitudinal cracking, slipping, groove jumping and glazing — but it prints <b>no belt part number, rib count or length</b>, and no Mopar or belt-maker (Gates / Dayco / Bando) catalog line naming the WL 3.6L for a belt was verified this pass. <b>Trap:</b> the WK2 3.6L\'s belts fit a different accessory drive (the WL engine bay, alternator and stop-start hardware differ) — do not order a WK2 belt on engine-name resemblance. Read the number printed on the belt coming off, or confirm by VIN at a Mopar parts counter. The manual also notes belt replacement on some models requires special tools and recommends dealer service. Grey rows are placeholders only.'
+      },
+      // Batch 457: Toyota Grand Highlander Hybrid MAX 2025 — built 2026-12-09.
+{
+        partId: 'engine-oil', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
+        title: 'Engine Oil — 2025 Toyota Grand Highlander Hybrid MAX (2.4L Turbo Hybrid — SAE 0W-20, ILSAC GF-6A, 5.6 US qt With Filter)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00279-0WQTE — SAE 0W-20 (ILSAC GF-6A), 5.6 US qt (5.3 L) with filter',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00279-0WQTE (SAE 0W-20)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00279-0WQTE (SAE 0W-20)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Grand Highlander Hybrid owner\'s manual, read directly: the Lubrication table (§8-1, p.572) gives the 2.4L T24A-FTS <b>5.6 US qt (5.3 L) with filter, 5.3 qt without</b>, and the 2.4L oil-selection section (p.573) specifies <b>ILSAC GF-6A multigrade, SAE 0W-20</b> — the same grade and capacity as the gas car, because it is the same engine. SAE 5W-20 is a one-cycle stopgap only. <b>Big trap:</b> secondary Hybrid MAX guides claim this car takes 0W-8 — that is the <b>2.5L hybrid\'s</b> grade (JASO GLV-1) bleeding across the model line; the MAX\'s own manual section says 0W-20. Toyota\'s bottled 0W-20 is 00279-0WQTE (verified across this catalog). Confirm the final level on the dipstick. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
+        title: 'Oil Filter — 2025 Toyota Grand Highlander Hybrid MAX (2.4L Turbo Hybrid — Toyota 90915-YZZN1)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '90915-YZZN1', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spin-on filter — Toyota <b>90915-YZZN1</b>, the T24A-FTS family filter: Toyota\'s own parts catalog (autoparts.toyota.com) carries YZZN1 as the Genuine canister oil filter (superseding 90915-YZZF2), and this catalog verifies the same filter by name for the Grand Highlander gas car and the Crown Hybrid MAX — the MAX\'s engine is the same T24A-FTS. WIX cross is <b>WL10332</b>. Oil: SAE 0W-20, 5.6 qt with filter (own entry). <b>Warnings:</b> the 04152-YZZA1 cartridge does NOT fit this engine, and WIX 51394 is the WRONG WIX. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'engine-air-filter', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
+        title: 'Engine Air Filter — 2025 Toyota Grand Highlander Hybrid MAX (2.4L Turbo Hybrid — Toyota 17801-F0080)',
+        oemBrand: 'Toyota (OEM)', oemPart: '17801-F0080',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '17801-F0080', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '17801-F0080', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Panel filter — Toyota <b>17801-F0080</b>, the Hybrid MAX element in Toyota\'s Fast Moving Parts chart for the Grand Highlander (the assignment this catalog already carries in the gas and Crown Hybrid MAX rows). <b>Three-way trap:</b> this car has THREE different air filters by powertrain — <b>F0080 is the MAX\'s</b>; 17801-F0050 is the GAS car\'s and 17801-F0020 is the 2.5L HYBRID\'s, and neither fits the MAX despite the shared engine family and near-identical listings. Combo listings blur all three in every direction — order by the number, not the photo. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'cabin-air-filter', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: 'Cabin Air Filter — 2025 Toyota Grand Highlander Hybrid MAX (Toyota 87139-58010)',
+        oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Behind the glove box — Toyota\'s Fast Moving Parts chart for the GRAND Highlander names charcoal <b>87139-58010</b> (pollen version 87139-0R030, same housing) across the range, Hybrid MAX included; FRAM <b>CF12157</b> names the Grand Highlander 2024–2025 in FRAM application data. <b>Warnings:</b> 87139-0E040 is the REGULAR Highlander\'s number and only circulates for this car inside aftermarket cross lists; 87139-07020 / CF10285 is the old size and does NOT fit. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spark-plugs', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
+        title: 'Spark Plugs — 2025 Toyota Grand Highlander Hybrid MAX (2.4L Turbo Hybrid — NGK DILZKAR8E7H / Toyota 90919-A1008, Gap 0.03 in / 0.7 mm)',
+        oemBrand: 'Toyota (OEM)', oemPart: '90919-A1008',
+        rows: [
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'NGK', part: 'DILZKAR8E7H', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Set of 4, iridium, gap <b>0.03 in. (0.7 mm)</b> — do NOT adjust. The 2025 Hybrid manual\'s Ignition table (§8-1, p.574) specifies <b>NGK DILZKAR8E7H</b> for the 2.4L T24A-FTS, and Toyota\'s Fast Moving Parts chart pairs it with Toyota-box <b>90919-A1008</b> for the T24A Grand Highlander (the same pairing verified for the Crown Hybrid MAX). Turbo plug interval on this engine family is short — about 40,000 miles. <b>Warnings:</b> DENSO makes no OE plug for this engine, and the 2.5L hybrid\'s DENSO FC16HR-Q8 (gap 0.8 mm) does NOT fit the MAX. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
+        title: 'Coolant / Antifreeze — 2025 Toyota Grand Highlander Hybrid MAX (Toyota SLLC 00272-SLLC2, Engine 12.3 qt + Intercooler/PCU 6.0 qt)',
+        oemBrand: 'Toyota', oemPart: '00272-SLLC2',
+        rows: [
+          { brand: 'Toyota', part: '00272-SLLC2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'TWO cooling circuits, both on <b>Toyota Super Long Life Coolant 00272-SLLC2</b> (50/50 premixed in the US — do not add water), per the 2025 Hybrid manual\'s Cooling System table (§8-1, p.574): <b>gasoline-engine circuit 12.3 US qt (11.6 L); Intercooler/Power control unit circuit 6.0 US qt (5.7 L)</b> — on the MAX the second loop cools BOTH the turbo intercooler and the hybrid power control unit, which is why it is nearly double the gas car\'s loop. <b>Traps:</b> the gas car\'s figures (12.2 + 3.3 qt) and the 2.5L hybrid\'s (10.8 + 2.1 qt) are both wrong for this car — three powertrains, three coolant totals in one manual table. Figures are system totals; a drain-and-fill takes less. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
+        title: 'Transmission Fluid (ATF WS) — 2025 Toyota Grand Highlander Hybrid MAX (6-Speed Automatic — 6.8 US qt Total)',
+        oemBrand: 'Toyota', oemPart: '00289-ATFWS',
+        rows: [
+          { brand: 'Toyota', part: '00289-ATFWS', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: '00289-ATFWS', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Hybrid manual\'s Transmission table (§8-1, p.575): the 2.4L T24A-FTS car takes <b>Toyota Genuine ATF WS, capacity 6.8 US qt (6.4 L)</b>, with Toyota\'s warning that any other fluid type may cause abnormal noise, vibration or damage. Toyota\'s bottled ATF WS is 00289-ATFWS (verified across this catalog). The MAX\'s box is a <b>6-speed</b> automatic with the front traction motor inside it — a different unit from both siblings. <b>Traps:</b> the gas car\'s 8-speed takes 7.7 qt and the 2.5L hybrid\'s eCVT takes 4.6 qt — neither figure belongs in this transmission. 6.8 qt is the total reference capacity, not a drain-and-fill amount. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'differential-fluid', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
+        title: 'Rear Transaxle Fluid (Rear Electric Motor) — 2025 Toyota Grand Highlander Hybrid MAX (Toyota e-Transaxle Fluid TE, 3.2 US qt)',
+        oemBrand: 'Toyota', oemPart: 'Toyota Genuine e-Transaxle Fluid TE — 3.2 US qt (3.0 L)',
+        rows: [
+          { brand: 'Toyota', part: 'e-Transaxle Fluid TE', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'e-Transaxle Fluid TE', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the Hybrid MAX has <b>no driveshaft, transfer case or conventional rear differential</b>: its rear axle is an electric motor with its own transaxle. The 2025 Hybrid manual\'s Rear Transaxle table (§8-1, p.576) specifies for the 2.4L car: <b>Toyota Genuine e-Transaxle Fluid TE, 3.2 US qt (3.0 L)</b>. <b>Major trap:</b> the SAME manual page gives the 2.5L hybrid\'s rear differential as <b>ATF WS, 1.8 qt</b> — the two hybrids take different rear fluids in different amounts, and the gas AWD car\'s LT 75W-85 gear oil belongs to neither. Do not let a parts counter sell you ATF WS or gear oil for this axle. Reference quantity, not a drain-and-fill amount. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: 'Brake Fluid — 2025 Toyota Grand Highlander Hybrid MAX (DOT 3 or DOT 4)',
+        oemBrand: 'Toyota (OEM)', oemPart: '00475-1BF03',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '00475-1BF03 (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '00475-1BF03 (DOT 3)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Hybrid manual\'s Brakes table (§8-1, p.576) prints <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade is factory-approved; do not use DOT 5. The same table sets the brake pad wear limit at 0.04 in. (1 mm). The genuine Toyota bottle is <b>00475-1BF03</b> (DOT 3), verified across this catalog\'s Toyota family. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: '12V Battery — 2025 Toyota Grand Highlander Hybrid MAX (LN3 / H6, 70 Ah+, 603 CCA+)',
+        oemBrand: 'Toyota (OEM)', oemPart: 'LN3 case — factory OE number HELD (see note)',
+        rows: [
+          { brand: 'Toyota (OEM)', part: 'LN3 / H6 (spec in note)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: 'LN3 / H6 (spec in note)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'This is the 12-volt auxiliary battery, not the hybrid traction battery. The 2025 Hybrid manual\'s battery-replacement section (§7-2, p.557) specifies for <b>2.4L T24A-FTS vehicles</b>: case size <b>LN3</b>, <b>70 Ah (20HR) or greater, CCA 603 A or greater</b>, Central Degassing type, with a handle — the same spec as the gas car. <b>Trap:</b> the 2.5L hybrid in the same book takes the smaller <b>LN2 / 60 Ah / 563 A</b> battery, which will not secure properly in this car. <b>Factory 28800-series number HELD</b> — no primary source found. Match your old battery\'s label. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: 'Key Fob Battery — 2025 Toyota Grand Highlander Hybrid MAX (CR2450)',
+        oemBrand: 'Toyota spec', oemPart: 'CR2450',
+        rows: [
+          { brand: 'Toyota spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The Grand Highlander electronic key takes a <b>lithium CR2450</b> — the cell specified in the Grand Highlander manuals\' electronic-key section (§6-3) for this key family, Hybrid MAX included. <b>Correction caught:</b> nearly every secondary key guide lists CR2032 for this fob — that data is copied from the regular Highlander (and the Lexus TX, whose own manual does say CR2032) and is contradicted by the Grand Highlander\'s own book. If the cell in your fob reads differently, trust the cell in your hand. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: 'Tire — 2025 Toyota Grand Highlander Hybrid MAX (255/65R18 or 255/55R20 — 35 psi)',
+        oemBrand: 'Toyota spec', oemPart: '255/65R18 111H on 18 x 7.5J or 255/55R20 107V on 20 x 8J — 35 psi front/rear',
+        rows: [
+          { brand: 'Toyota spec', part: '255/65R18 111H', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '255/55R20 107V', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Hybrid manual\'s Tires and Wheels tables (§8-1, p.577): <b>Type A is 255/65R18 111H at 35 psi cold front and rear; Type B is 255/55R20 107V</b>; compact spare T165/90D18 107M at 60 psi. The MAX grades wear the 20-inch fitment on the upper trims — confirm YOUR size and pressure on the door-jamb label before ordering, and never mix the two sizes on an AWD car. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: 'Lug Nuts / Wheel Torque — 2025 Toyota Grand Highlander Hybrid MAX (103 ft·lbf)',
+        oemBrand: 'Toyota spec', oemPart: 'Wheel nut torque 103 ft-lbf (140 N-m)',
+        rows: [
+          { brand: 'Toyota', part: 'Wheel nut — torque 103 ft-lbf', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'Wheel nut — torque 103 ft-lbf', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Hybrid manual\'s tire tables (§8-1, p.577) print <b>wheel nut torque 103 ft·lbf (140 N·m, 14.3 kgf·m)</b> for the MAX\'s wheels, the same figure as the rest of the Grand Highlander range. Torque in a star pattern and re-check after a tire change. <b>Trap:</b> lighter Toyota hybrids (Corolla Cross class) take only 76 ft·lbf — do not carry torque figures between cars. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
+        title: 'Fuel — 2025 Toyota Grand Highlander Hybrid MAX (Regular 87 AKI Minimum — 17.2 gal Tank)',
+        oemBrand: 'Toyota spec', oemPart: 'Unleaded gasoline only, 87 AKI (RON 91) or higher — tank 17.2 gal (65 L)',
+        rows: [
+          { brand: 'Toyota spec', part: 'Unleaded regular 87 AKI or higher', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Unleaded regular 87 AKI or higher', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Hybrid manual\'s T24A-FTS engine table (§8-1, p.570) and Fuel Information section (p.579), read directly: <b>unleaded gasoline only, octane rating 87 AKI (Research Octane Number 91) or higher; tank capacity 17.2 gal (65 L)</b>. Despite the 362 hp system output, Toyota does <b>not</b> require premium in this car — regular is the factory call; fuel above 15% ethanol, flex-fuel/E85 and methanol blends are prohibited, and Toyota recommends Top Tier detergent gasoline. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'front-brake-pads', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: 'Front Brake Pads — 2025 Toyota Grand Highlander Hybrid MAX (04465-48260)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04465-48260',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04465-48260', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04465-48260', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Front axle pad kit — Toyota\'s FMPC Brake Pads catalog assigns the Hybrid MAX its own pad, <b>04465-48260</b> (the assignment carried in this catalog\'s Grand Highlander brake rows). Pad wear limit per the manual: 0.04 in. (1 mm); the rear calipers on this car work with the electric parking brake — follow the EPB service procedure on rear work. <b>Trap:</b> 04465-02530 is the GAS and 2.5L-hybrid car\'s front pad — a different part that marketplace listings constantly run together with this one; do not substitute. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-brake-rotors', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: 'Front Brake Rotors — 2025 Toyota Grand Highlander Hybrid MAX (43512-0E110)',
+        oemBrand: 'Toyota (OEM)', oemPart: '43512-0E110',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '43512-0E110', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '43512-0E110', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Front disc, priced each — rotors are replaced in pairs. Toyota\'s FMPC catalog lists the Hybrid MAX front disc as <b>43512-0E110</b>, same disc both sides (the assignment carried in this catalog\'s Grand Highlander brake rows). <b>Trap:</b> 43512-0E120 is the GAS car\'s front disc — one digit apart, a different part; the numbers are close enough that order screens and marketplace titles swap them. No diameter is printed — no primary source states one in this pass. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: 'Rear Brake Pads — 2025 Toyota Grand Highlander Hybrid MAX (04466-48170)',
+        oemBrand: 'Toyota (OEM)', oemPart: '04466-48170',
+        rows: [
+          { brand: 'Toyota (OEM)', part: '04466-48170', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM)', part: '04466-48170', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Rear axle pad kit — unlike the front, the rear pad is shared: Toyota\'s FMPC Brake Pads catalog assigns <b>04466-48170</b> across the Grand Highlander range, Hybrid MAX included (fit kit 04948-12071, shim kit 04946-48140); Brembo cross data (P 83 174 family) lists the same OE number as rear. The rear calipers carry the electric parking brake — put the EPB in service mode before pushing the pistons back. Pad wear limit per the manual: 0.04 in. (1 mm). No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+        title: 'A/C Refrigerant — HELD — 2025 Toyota Grand Highlander Hybrid MAX',
+        oemBrand: 'Toyota spec', oemPart: 'HELD — not verified in a primary manual excerpt',
+        rows: [
+          { brand: 'HELD', part: 'Held — see companion note', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'HELD', part: 'Held — see companion note', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>HELD:</b> R-1234yf for this car appears only in secondary guides; the refrigerant type and charge amount are printed on the under-hood A/C specification label and were not verified from a primary source in this pass — the same hold this catalog carries on the 2.5L hybrid\'s refrigerant entry. Read the under-hood label before buying refrigerant — the MAX\'s electric A/C compressor also requires the correct (non-conductive) compressor oil, and the wrong oil can damage the hybrid system. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'serpentine-belt', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
+        title: 'Drive Belt — 2025 Toyota Grand Highlander Hybrid MAX (2.4L Turbo Hybrid — Auto-Tension Verified, Toyota Belt Number HELD)',
+        oemBrand: 'Toyota', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly, with what the manual DOES verify stated:</b> the 2025 Hybrid manual\'s T24A-FTS engine table (§8-1, p.570) lists <b>drive belt tension: automatic adjustment</b> — the MAX runs an auto-tensioned accessory drive with no manual tension setting. But neither the manual nor a Toyota catalog line retrieved this pass pins a 90916- belt number, rib count or length to the Hybrid MAX (TASH15) specifically, so no belt is headlined. <b>Trap:</b> do not assume the gas Grand Highlander\'s or another T24A car\'s belt crosses over — accessory layouts differ by application. Read the number printed on the belt coming off, or confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
+      },
+      // Batch 458: Kia Telluride 2025 — built 2026-12-09.
+{
+        partId: 'fuel', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Fuel — 2025 Kia Telluride (3.8L V6 GDI — Regular Unleaded 87 AKI / RON 91, 71 L / 18.75 US gal Tank)',
+        oemBrand: 'Kia spec', oemPart: 'Unleaded gasoline 87 AKI ((R+M)/2) / RON 91 or higher — tank 71 L (18.75 US gal)',
+        rows: [
+          { brand: 'Kia spec', part: 'Unleaded 87 AKI', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'Unleaded 87 AKI', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Telluride Owner\'s Manual\'s Fuel requirements, read directly: <b>use only unleaded fuel with a pump octane number ((R+M)/2) of 87 (Research Octane Number 91) or higher; do not use methanol-blended fuels; gasohol must not contain more than 15% ethanol, and E85 is not compatible with this vehicle</b>. Kia recommends TOP TIER detergent gasoline. Tank capacity from the same manual\'s lubricants table: <b>71 L (18.75 US gal)</b> — the EPA lists the 2025 car on Regular Gasoline with an 18.8 gal tank. <b>Trap:</b> this naturally aspirated V6 is a REGULAR-fuel car — premium buys it nothing, whatever a turbo rival needs; the hard lines are no E85, no methanol, no leaded fuel. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'lug-nuts', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Wheel Lug Nuts & Torque — 2025 Kia Telluride (Torque 107–127 N·m / 79–94 lb-ft)',
+        oemBrand: 'Kia spec', oemPart: 'Wheel nut tightening torque 107–127 N·m (79–94 lb-ft) — lug nut part number HELD, see companion',
+        rows: [
+          { brand: 'Kia spec', part: 'Wheel lug nuts — torque 79–94 lb-ft', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'Wheel lug nuts — torque 79–94 lb-ft', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — Kia\'s printed wheel-nut tightening torque for the Telluride is a RANGE, <b>107–127 N·m (79–94 lb-ft)</b> (the range carried in Kia\'s own SC355 recall documentation for this 2025 car): tighten in a star pattern in stages, then re-check after 25–50 miles, and use the same range on the temporary spare. <b>Held honestly:</b> no Kia lug-nut part number and no thread size is printed here — a secondary aggregator\'s M12×1.5 claim was not verified against a Kia source this pass, so match a replacement nut to the one that came off the car (thread, seat shape and length) rather than ordering off a thread claim. Never use an impact gun for final torque on alloy wheels. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'spare-tire-kit', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Spare Tire Assembly — 2025 Kia Telluride (T155/90R18, 60 psi — Kia 52919-L0950; RECALL SC355, Check Yours)',
+        oemBrand: 'Kia', oemPart: '52919-L0950',
+        rows: [
+          { brand: 'Kia', part: '52919-L0950', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: '52919-L0950', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The correct temporary spare for a 2025 Telluride is a <b>T155/90R18 assembly, Kia 52919-L0950, inflated to 60 psi</b>. <b>2025-specific recall — check before you ever need it:</b> under Kia campaign <b>SC355 (NHTSA 25V-745)</b>, a small run of 2025 Tellurides (24 cars built Aug 28–Sep 10, 2025) left the West Point plant with an <b>incorrect-size spare</b> that does not match the door placard and can impair ABS and traction control — an FMVSS 110 noncompliance. Kia\'s owner letter (Dec 3, 2025) says dealers replace the spare wheel and tire assembly <b>free of charge</b>, and warns not to drive on the wrong spare — call Kia Roadside Assistance instead. Read the sidewall on the spare under your cargo floor: if it does not say T155/90R18, check your VIN at nhtsa.gov/recalls. <b>Exception:</b> X-Pro cars carry a full-size spare (see the tire entry) — the placard on your car is the final authority. The assembly number and size here rest on SC355 recall coverage; the campaign itself is verified in Kia\'s NHTSA-filed owner letter. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'front-differential-fluid', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Front Differential Fluid — 2025 Kia Telluride (3.8L V6 — NONE Separate: Inside the Transaxle, Serviced as ATF)',
+        oemBrand: 'Kia spec', oemPart: 'NONE — no separate front differential fill; see the transmission-fluid entry (ATF SP4M-1)',
+        rows: [
+          { brand: 'Kia spec', part: 'NONE', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia spec', part: 'NONE', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'There is <b>no front differential oil to buy or change separately</b> on this car: the 2025 manual\'s Recommended lubricants table lists a transfer case fill and a rear differential fill for AWD cars and <b>no front differential line at all</b> — on this front-drive-based layout the front differential lives inside the 8-speed automatic transaxle and is lubricated by the transmission fluid itself (ATF SP4M-1 — see the transmission-fluid entry). The AWD hardware with its own gear oil is behind the transaxle: transfer case and rear differential, 75W-85 GL-5, in their own entries. A shop quoting a separate front-diff service on a Telluride is quoting a service this car does not have. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'timing-chain-kit', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Timing Chain — 2025 Kia Telluride (3.8L V6 Lambda II — Chain Verified, Kia Chain Number HELD)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held on the number, verified on the chain:</b> the 3.8L Lambda II V6 is a timing-CHAIN engine — the Telluride maintenance schedule contains no timing-belt replacement item because there is no belt — so there is no scheduled timing service on this car; chains are inspected on symptoms (cold-start rattle, correlation codes P0016–P0019) and live or die by clean oil at the specified grade. But no Kia catalog line pinning a chain, guide or tensioner number to the Telluride 3.8L was verified this pass, so none is headlined. <b>Trap:</b> do not order a Lambda kit on engine-family resemblance — the 3.3L and older 3.8L MPI cars use different timing hardware than this GDI engine. Confirm every number by VIN at a Kia parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'oil-drain-plug', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Oil Drain Plug — 2025 Kia Telluride (3.8L V6 — M14-1.5 Thread Verified, Kia OE Number HELD)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion (thread M14-1.5)',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Thread verified, OE number held:</b> the drain plug thread is <b>M14-1.5</b> — Dorman\'s own fitment data for its 090-033 plug family names the <b>2020–2025 Kia Telluride</b> outright. The Kia OE plug number is NOT printed: no Kia catalog page tying a 21512- number to this car was retrieved this pass, and the Hyundai/Kia drain-plug gasket family (21513-23001) that circulates for this thread was likewise not tied to the Telluride in a Kia source, so neither is headlined on family resemblance. Practical rule: fit a fresh crush washer at every oil change, start the plug by hand, and never reuse a distorted washer — a weeping plug on this car is a washer problem far more often than a plug problem. Confirm the OE number by VIN. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'sway-bar-link', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Sway Bar Links (Front) — 2025 Kia Telluride (3.8L V6 — OEM Number HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> a front stabilizer link is the classic low-speed clunk part on this platform, and a candidate family (Kia 54830-C5000, crossed to MOOG K750891) circulates in secondary chassis guides naming the Telluride — but no Kia catalog page and no MOOG catalog line tying that number to this car was verified this pass, so it is NOT headlined. <b>Trap:</b> that candidate reaches the Telluride through platform-sharing logic (Sorento / Santa Fe / Palisade) — a shared platform is not a verified number, and the Palisade twin\'s parts are never borrowed into this catalog without a Kia-source check. Links are the same left and right on most Kia SUVs, but confirm count, length and stud size against the link that comes off, and confirm the number by VIN. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tie-rod-end', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Tie Rod Ends (Outer) — 2025 Kia Telluride (3.8L V6 — OEM Numbers HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> outer tie rod ends are side-specific wear parts on this car, and an interchange chain (a chassis maker\'s cross naming MOOG ES801583 with Telluride fitment) exists in secondary data — but the side/position evidence is retailer-grade and no Kia catalog page tying a 56820- number to the 2025 Telluride was verified this pass, so no number is headlined. Count the exposed threads or mark the locknut position before removal, and budget a wheel alignment after any tie rod work — the alignment is part of the job, not an upsell. Confirm left and right numbers separately by VIN. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'control-arm', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Front Lower Control Arms — 2025 Kia Telluride (3.8L V6 — OEM Numbers HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the front lower control arms are left/right-specific assemblies carrying the lower ball joint and the compliance bushings; on a heavy three-row SUV, torn bushings and ball-joint play show up as clunks, wander and inside-edge tire wear. No Kia catalog page tying a 54500-/54501- arm number to the 2025 Telluride was verified this pass, so none is headlined — arm numbers from the Palisade or Sorento are not carried over on platform logic. Order by side, confirm by VIN, and plan on an alignment afterwards. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'wheel-hub-assembly', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Wheel Hub / Bearing Assemblies — 2025 Kia Telluride (3.8L V6 — OEM Numbers HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the Telluride runs sealed hub/bearing assemblies with the ABS tone ring built in — a failing unit hums with speed, changes note when you load it in a gentle swerve, and can set ABS faults when the encoder degrades. No Kia catalog page and no bearing-maker (SKF / Timken / MOOG) catalog line tying a hub number to the 2025 Telluride was verified this pass — the hub crosses found in search were for older, smaller Kias and are exactly the kind of look-alike number that must not be borrowed. Front and rear, and FWD vs AWD, may differ; confirm the exact corner by VIN before ordering. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'cv-axle', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'CV Axles (Front) — 2025 Kia Telluride (3.8L V6 — OEM Numbers HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> front CV axles are side-specific and can differ FWD vs AWD; a torn boot found early can be a boot-and-grease save, while clicking on turns or vibration under load means the joint itself is done. No Kia catalog page tying a 49500-/49501- axle number to the 2025 Telluride was verified this pass, so none is headlined. Have ATF on hand before pulling an axle — the transaxle seal weeps fluid when the shaft comes out (see the transmission-fluid entry) — and always fit a new axle nut and torque it to the service spec. Confirm by side and drivetrain by VIN. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'strut-assembly', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Front Strut Assemblies — 2025 Kia Telluride (3.8L V6 — OEM Numbers HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> front struts are side-specific and trim-sensitive on this car; worn units show as nose-dive, cupped front tires and a floaty ride on a tall, heavy SUV. No Kia catalog page tying a 54650-/54660- strut number to the 2025 Telluride was verified this pass, so none is headlined, and no quick-strut (loaded assembly) is recommended sight-unseen — spring rates differ by trim and drivetrain. Replace in axle pairs, transfer or renew the top mounts and bearings while they are out, and finish with an alignment. Confirm by VIN. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'shock-absorber', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Rear Shock Absorbers — 2025 Kia Telluride (3.8L V6 — OEM Numbers HELD; Trim Split, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly — and trim-split:</b> rear shocks are NOT one part across the 2025 range: tow-package / X-Line and X-Pro cars are associated with self-leveling rear suspension in Kia\'s trim literature, which takes a different (and much dearer) shock than the standard unit — ordering the standard shock for a self-leveling car, or the reverse, is the classic mistake here. No Kia catalog page tying a 55310- rear shock number to a specific 2025 trim was verified this pass, so no number is headlined for any trim. Read the part number off the shock body on the car, match the trim equipment, and confirm by VIN. Replace in pairs. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'radiator', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Radiator — 2025 Kia Telluride (3.8L V6 — OEM Number HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page tying a 25310- radiator number to the 2025 Telluride was verified this pass, so none is headlined. The job pairs with the coolant entry (phosphate-based ethylene glycol, ~12.2 L system) and is the moment to inspect both hoses, the reservoir and the cap (see the radiator-cap entry). Diagnose before condemning: on this car an overheat complaint is as often the held thermostat unit, a weak fan or a low coolant level from a weeping hose as it is the radiator core itself. Confirm core dimensions and the number by VIN. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-compressor', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'A/C Compressor — 2025 Kia Telluride (3.8L V6 — OEM Number HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page tying a 97701- compressor number to the 2025 Telluride was verified this pass, so none is headlined. The system facts ARE verified and live in the refrigerant entry: <b>R-1234yf, 950 ± 25 g charge, FD46XG compressor oil, 210 ± 10 g</b> — any compressor fitted must be filled with that oil to that system quantity, never PAG oil from an R-134a system. A compressor replaced without finding why the old one failed (debris, a blocked condenser, a dead fan) usually takes the new one with it; flush and drier replacement are part of the job. Confirm the number by VIN. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-condenser', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'A/C Condenser — 2025 Kia Telluride (3.8L V6 — OEM Number HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Kia catalog page tying a 97606- condenser number to the 2025 Telluride was verified this pass, so none is headlined. The condenser sits ahead of the radiator and is the usual leak point after stone damage; on R-1234yf systems the receiver-drier is commonly integrated with the condenser, so a condenser swap is also the drier service. System charge and oil are in the refrigerant entry (950 ± 25 g R-1234yf, FD46XG oil). Confirm by VIN, and pressure-test before charging — R-1234yf is too expensive to use as leak detector. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'fuel-pump', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Fuel Pump Module (In-Tank) — 2025 Kia Telluride (3.8L V6 GDI — OEM Number HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the low-pressure pump is an in-tank module (the GDI high-pressure pump is engine-driven, a separate part); Kia\'s own schedule treats the in-tank fuel filter as maintenance-free (see the fuel-filter entry), so fuel-delivery faults on this car are diagnosed — pressure and volume at the rail, pump current, the high-pressure pump\'s commanded vs actual pressure — before a module is ordered. No Kia catalog page tying a 31110- module number to the 2025 Telluride was verified this pass, so none is headlined. Confirm by VIN, and renew the module seal whenever the tank unit comes out. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'intake-manifold-gasket', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+        title: 'Intake Manifold (Plenum) Gaskets — 2025 Kia Telluride (3.8L V6 GDI — OEM Numbers HELD, See Note)',
+        oemBrand: 'Kia', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Kia', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the intake plenum comes off this engine for the rear-bank spark plugs and coils (see those entries), which makes its gaskets a genuine while-you\'re-in-there part — disturbed plenum gaskets on a GDI V6 are a vacuum-leak and lean-code risk if reused. But no Kia catalog page tying a 29215- gasket number/set to the 2025 Telluride 3.8L was verified this pass, so none is headlined; companion status does not verify a number. Order the gasket set with the plugs by VIN, fit new gaskets dry and clean, and torque the plenum in sequence to the service spec. No verified specific listing yet — grey rows.'
+      },
+      // Batch 459: Chevrolet Colorado 2025 — built 2026-12-09.
+{
+        partId: 'fuel', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Fuel — 2025 Chevrolet Colorado (2.7L TurboMax — Regular Unleaded 87 AKI or Greater, TOP TIER Recommended — 21.5 US gal Tank)',
+        oemBrand: 'Chevrolet spec', oemPart: 'Regular unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 87 or greater — tank 21.5 US gal (81.4 L)',
+        rows: [
+          { brand: 'Chevrolet spec', part: 'Regular unleaded 87 AKI or greater (TOP TIER recommended)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: 'Regular unleaded 87 AKI or greater (TOP TIER recommended)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Colorado Owner\'s Manual\'s Recommended Fuel section (p.225), read directly: <b>regular unleaded gasoline meeting ASTM specification D4814 with a posted octane rating (R+M)/2 of 87 or greater is recommended</b>, and GM recommends <b>TOP TIER Detergent Gasoline</b> to keep the engine clean; where TOP TIER is unavailable, add ACDelco Fuel System Treatment Plus – Gasoline at every oil change or 15,000 km (9,000 mi). Tank capacity (Capacities, p.343): <b>21.5 US gal (81.4 L)</b>. <b>Traps:</b> this turbo engine still runs on REGULAR — premium is not required — but <b>never use fuel labeled E85 or FlexFuel, and never gasoline over 15% ethanol</b>; Chevrolet Pressroom\'s spec sheet prints a 21.3-gal tank, which loses to the manual\'s 21.5-gal figure carried here. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'tire', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Tires — 2025 Chevrolet Colorado ZR2 (LT285/70R17 Mud-Terrain, 33-in — Full-Size LT285/70R17 Spare)',
+        oemBrand: 'Chevrolet spec', oemPart: 'LT285/70R17 mud-terrain (33-in OD) on 17 x 8-in wheels; spare LT285/70R17 on 17 x 8-in steel wheel — cold pressure on the door-jamb label',
+        rows: [
+          { brand: 'Chevrolet spec', part: 'LT285/70R17 mud-terrain', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: 'LT285/70R17 mud-terrain', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — ZR2 only. Chevrolet Pressroom\'s own 2025 Colorado specifications list the ZR2 on <b>285/70R17 mud/terrain tires on 17 x 8-in aluminum wheels</b>, and GM build/order data for actual 2025 ZR2s prints the fitment as <b>LT285/70R17, 33-in OD MT, with a full-size LT285/70R17 spare on a steel wheel</b> — the LT size is headlined here and the Pressroom P-print is disclosed rather than hidden. The ZR2 is the wide-track truck (66.3-in track, 3-in factory lift, Multimatic DSSV dampers) — do not fit the standard truck\'s 255/65R17 or 265/65R18 sizes to it. <b>Cold inflation pressure is NOT printed here:</b> GM leaves it to the Tire and Loading Information label on the driver door jamb — read yours. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'tire', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Tires by Trim — 2025 Chevrolet Colorado WT / LT / Trail Boss / Z71 (255/65R17 · 265/65R18 · 255/55R20)',
+        oemBrand: 'Chevrolet spec', oemPart: 'WT/LT: P255/65R17 all-season · Trail Boss & Z71: P265/65R18 all-terrain · Z71 20-in option: P255/55R20 all-season — cold pressure on the door-jamb label',
+        rows: [
+          { brand: 'Chevrolet spec', part: 'P255/65R17 (WT / LT)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: 'P265/65R18 (Trail Boss / Z71)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — Chevrolet Pressroom\'s 2025 Colorado specifications, read directly, split the standard truck\'s tires by trim and wheel: <b>WT — P255/65R17 all-season on 17 x 8-in steel; LT — 17 x 8-in aluminum (same 255/65R17 class); Trail Boss & Z71 — P265/65R18 all-terrain on 18 x 8.5-in aluminum; Z71 — P255/55R20 all-season</b> on the 20-in wheel option. The ZR2\'s LT285/70R17 is its own entry — the trims do NOT share sizes, and the wide-track Trail Boss/ZR2 chassis is not the standard track. <b>Cold pressure is not printed here</b> — it lives on your truck\'s Tire and Loading Information label, and the general 2023–2025 tire entry in this catalog stays placard-governed for the same reason. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-filter', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Transmission Filter — 2025 Chevrolet Colorado (2.7L TurboMax, 8-Speed Automatic — ACDelco TF922 / GM 24295812; Pan Gasket GM 24260071)',
+        oemBrand: 'ACDelco', oemPart: 'TF922 (GM 24295812); pan gasket GM 24260071',
+        rows: [
+          { brand: 'ACDelco', part: 'TF922 (GM 24295812)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco', part: 'TF922 (GM 24295812)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Pan-drop service filter for the 8-speed automatic. The 2025 manual\'s severe-service schedule calls for the <b>automatic transmission fluid AND filter at 45,000 mi</b>, filled with DEXRON-HP only (see the transmission-fluid entry). Service data for this truck\'s Gen-2 8L80 names the filter as <b>ACDelco TF922 / GM 24295812</b> with pan gasket <b>GM 24260071</b>, and GM\'s own bulletin N252517790 confirms the 2025–2026 Colorado runs the 8L80/8L90 family. <b>Conflict, disclosed:</b> Chevrolet Pressroom\'s 2025 spec sheet prints the transmission as "8L90" while GM bulletin/service data call the Colorado unit the 8L80 — the TF922/24295812 filter crosses both 8-speeds, but <b>confirm your transmission RPO and match the old filter\'s shape before ordering</b>. There is no dipstick — the level is set by the temperature/check-plug procedure. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'transmission-mount', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Transmission Mount — 2025 Chevrolet Colorado (2.7L TurboMax — GM 84653921 4WD / GM 84653922 2WD)',
+        oemBrand: 'GM Genuine Parts', oemPart: '84653921 (4WD) / 84653922 (2WD)',
+        rows: [
+          { brand: 'GM Genuine Parts', part: '84653921 (4WD)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: '84653922 (2WD)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'The mount SPLITS by drivetrain: GM\'s own parts list in Customer Satisfaction Program <b>N252517790</b> (October 2025, covering the 2025–2026 Colorado) names <b>MOUNT, TRANS (w/ 4WD) 84653921</b> and <b>MOUNT, TRANS (w/ 2WD) 84653922</b> for the Colorado/Canyon — order the one that matches your truck; they are not interchangeable. That bulletin exists for a reaction-carrier inspection inside the 8-speed, which is dealer-program work — the mount numbers here are for a mount you are replacing on its own merits (sagging, torn rubber, driveline clunk). <b>Trap:</b> do not carry a 2015–2022 Colorado mount number across the generation line. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'chassis-lubrication', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Chassis Lubrication — 2025 Chevrolet Colorado (Grease Meeting NLGI #2, Category LB or GC-LB)',
+        oemBrand: 'Chevrolet spec', oemPart: 'Chassis lubricant meeting requirements of NLGI #2, Category LB or GC-LB',
+        rows: [
+          { brand: 'Chevrolet spec', part: 'NLGI #2 LB / GC-LB chassis grease', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: 'NLGI #2 LB / GC-LB chassis grease', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Colorado Owner\'s Manual\'s Recommended Fluids and Lubricants table (p.339), read directly, specifies chassis lubrication (and the floor shift linkage) as <b>lubricant meeting requirements of NLGI #2, Category LB or GC-LB</b> — any name-brand chassis grease carrying that NLGI #2 GC-LB rating meets the factory spec. The manual\'s severe-commercial-use note has chassis components lubricated at every oil change on those trucks. Most fittings on a modern Colorado are sealed for life — grease only the fittings actually fitted, and do not go hunting for zerks that are not there. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'ac-desiccant', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'A/C Desiccant — 2025 Chevrolet Colorado (Replace Every 7 Years — GM Desiccant Number HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Verified on the service, held on the number:</b> the 2025 Colorado Owner\'s Manual\'s maintenance schedule states in full: <b>"Replace Air Conditioning Desiccant every seven years. The air conditioning system requires maintenance every seven years. This service requires replacement of the desiccant to help the longevity and efficient operation of the air conditioning system. This service can be complex. See your dealer."</b> No GM desiccant part number was verified from a GM catalog for the 2025 Colorado this pass, so none is headlined. A/C work on this truck is refrigerant-system work — the refrigerant type and charge live on the under-hood label (see the ac-refrigerant entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'alternator', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Alternator (Generator) — 2025 Chevrolet Colorado (2.7L TurboMax — 220-Amp Rating Verified, GM Number HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — 220-amp unit, see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD (220-amp)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD (220-amp)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held on the number, verified on the rating:</b> GM build data for the 2025 Colorado lists a <b>220-amp alternator</b> across the line (WT through ZR2 window stickers print "Alternator, 220 amp" / maximum alternator capacity 220 A) — that amperage is the shopping spec: a lower-amp unit is the wrong part even if it bolts on. But no GM generator part number was verified from a GM/ACDelco catalog line naming the 2025 Colorado 2.7L this pass, so none is headlined. <b>Trap:</b> alternator numbers for the Silverado\'s 2.7L or the old Colorado\'s engines are not verified for this truck — confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'thermostat', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Thermostat — 2025 Chevrolet Colorado (2.7L TurboMax L3B — HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no thermostat part number or opening temperature for the L3B in the 2025 Colorado was verified from a GM/ACDelco catalog this pass, and the owner\'s manual prints no thermostat data — so none is headlined. <b>Traps:</b> the old Colorado\'s ACDelco 131-family thermostats (and blog roundups naming 12632948 / 131-160 for "Colorado") belong to the older engines and are NOT verified for this one, and a Silverado 2.7L thermostat number is not carried across without a Colorado catalog tie. Confirm by VIN at a GM parts counter; the cooling system takes DEX-COOL 50/50 (see the coolant entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'water-pump', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Water Pump — 2025 Chevrolet Colorado (2.7L TurboMax L3B — HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no GM/ACDelco water pump number naming the 2025 Colorado with the 2.7L L3B was verified this pass — ACDelco lists many 127-series pumps for GM applications and none was tied to this truck by a catalog line, so none is printed rather than guessed. The L3B is a wet-belt / chain-drive-era turbo four with an engine-specific cooling layout; do not borrow a pump from the 3.6L Colorado or assume a Silverado L3B pump crosses without a GM catalog tie for the Colorado. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'starter', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Starter Motor — 2025 Chevrolet Colorado (2.7L TurboMax — HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no GM/ACDelco starter number naming the 2025 Colorado 2.7L was verified this pass, so none is headlined. This truck has Stop/Start (the L3B\'s press specifications list it), so its starter is a stop/start-duty unit — a plain starter crossed from an older Colorado or a non-stop/start application is not a verified substitute. Before condemning the starter, rule out the AGM battery (see the car-battery entry) and the remote negative grounding point the manual\'s jump-starting section describes. Confirm the number by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'shock-absorber', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Front Shock Absorbers / Dampers — 2025 Chevrolet Colorado (Twin-Tube; ZR2 Multimatic DSSV — GM Numbers HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held on the numbers, verified on the hardware:</b> Chevrolet Pressroom\'s 2025 specifications describe the front suspension as <b>independent coil-over-shock with twin-tube shocks, and Multimatic DSSV dampers on the ZR2</b> — two completely different damper families on one model line, and the ZR2 additionally rides on its 3-in factory lift and wider track. No GM damper number for either family was verified this pass, so none is headlined. <b>Trap:</b> a standard-truck twin-tube is never a ZR2 substitute and vice versa; DSSV dampers are position-specific spool-valve units. Confirm by VIN and trim at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'shock-absorber', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Rear Shock Absorbers / Dampers — 2025 Chevrolet Colorado (Twin-Tube; ZR2 Multimatic DSSV — GM Numbers HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held on the numbers, verified on the hardware:</b> Chevrolet Pressroom\'s 2025 specifications put the rear axle on <b>semi-elliptic two-stage multi-leaf springs with twin-tube shocks, and Multimatic DSSV dampers on the ZR2</b>. As at the front, no GM rear damper number for either family was verified this pass. The ZR2\'s rear DSSVs work with its lifted, wider chassis and power-locking rear differential — do not substitute standard-truck shocks. Replace dampers in axle pairs and confirm by VIN and trim at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wheel-hub-assembly', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Front Wheel Bearing & Hub Assembly — 2025 Chevrolet Colorado (2.7L TurboMax — HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> GM\'s parts site lists many 135-series front hub assemblies across the GM line, but no hub number was tied to the 2025 Colorado by a GM catalog fitment line this pass, so none is printed — hub numbers that fit a Silverado or an Equinox say nothing about this truck. The 2023+ Colorado runs a 6-lug hub on a trim-dependent track width (ZR2/Trail Boss are wider), so 2WD, standard 4WD and ZR2 fitments must each be confirmed by VIN. A hub is a safety part: buy the GM-counter-verified number, not a look-alike. Grey rows are placeholders only.'
+      },
+{
+        partId: 'belt-tensioner', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Drive Belt Tensioner — 2025 Chevrolet Colorado (2.7L TurboMax — HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the 2025 manual verifies the accessory drive only as a routing diagram (Engine Drive Belt Routing, p.344) — it prints no tensioner (or belt) number, and no GM/ACDelco catalog line naming the 2025 Colorado 2.7L tensioner was verified this pass, matching the HELD treatment of the serpentine belt itself in the existing entry. A weak tensioner kills a new belt — if the belt is being replaced for noise or wear, price the tensioner with it, by VIN, at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'pcv-valve', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'PCV Valve / Crankcase Ventilation — 2025 Chevrolet Colorado (2.7L TurboMax — HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no GM catalog line pinning a PCV / crankcase-ventilation part number to the L3B in the 2025 Colorado was verified this pass, and the owner\'s manual does not cover the valve. On a turbocharged direct-injection engine the crankcase ventilation hardware is engine-specific and often integrated rather than a standalone screw-in valve — do not borrow a PCV number from the old 3.6L Colorado or from another L3B vehicle without a Colorado catalog tie. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'timing-chain-kit', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Timing Drive — 2025 Chevrolet Colorado (2.7L TurboMax L3B — Numbers HELD)',
+        oemBrand: 'GM Genuine Parts', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM Genuine Parts', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no GM catalog line pinning a timing chain, guide or tensioner number to the L3B in the 2025 Colorado was verified this pass, so none is headlined — and there is <b>no timing-belt service</b> on this truck: the only belt in the manual is the accessory drive belt (routing diagram, p.344; see the serpentine-belt and drive-belt-tensioner entries). Timing work on this dual-overhead-cam turbo four (Tri-Power valvetrain with variable valve lift, per Chevrolet Pressroom) is specialist work with engine-specific timing tools; confirm every number by VIN at a GM parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-filter', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+        title: 'Fuel Filter — 2025 Chevrolet Colorado (2.7L TurboMax — No Serviceable Inline Filter in the Factory Schedule)',
+        oemBrand: 'Chevrolet spec', oemPart: 'NONE serviceable — see companion',
+        rows: [
+          { brand: 'Chevrolet spec', part: 'NONE serviceable', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Chevrolet spec', part: 'NONE serviceable', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'There is <b>no inline fuel filter to buy or schedule</b> on this truck: the 2025 Colorado Owner\'s Manual\'s complete maintenance schedule (pp.335–337) lists no fuel-filter replacement at any interval — filtration lives with the in-tank fuel pump module, which is replaced as an assembly only on failure or diagnosis, never as routine maintenance. <b>Trap:</b> parts sites will happily sell a "2025 Colorado fuel filter" crossed from older trucks — the 2015–2022 Colorado\'s service parts do not carry over. Fuel-system cleanliness on this truck is handled the manual\'s way: TOP TIER detergent gasoline, or ACDelco Fuel System Treatment Plus at every oil change where TOP TIER is unavailable (see the fuel entry). Grey rows are placeholders only — there is nothing to buy here.'
+      },
+      // Batch 460: Honda Pilot 2025 — built 2026-12-09.
+{
+        partId: 'fuel', make: 'Honda', model: 'Pilot', y0: 2023, y1: 2025,
+        title: 'Fuel — 2023–2025 Honda Pilot (Unleaded 87 Octane or Higher — 18.5 US gal Tank)',
+        oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane number 87 or higher — tank 18.5 US gal (70 L)',
+        rows: [
+          { brand: 'Honda spec', part: 'Unleaded gasoline 87 octane or higher', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'Unleaded gasoline 87 octane or higher', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — Honda TechInfo\'s PILOT 2025 Fuel Information page, read directly: <b>fuel recommendation: unleaded gasoline, pump octane number 87 or higher; fuel tank capacity 18.5 US gal (70 L)</b>, and the car is designed to operate on oxygenated gasoline containing <b>up to 15% ethanol</b> by volume. The same figures print in the 2025 owner\'s manual\'s Specifications (p.780). <b>Traps:</b> regular 87 is the spec — premium is NOT required on this naturally aspirated V6 (do not import Acura MDX premium guidance onto the mechanically related Pilot), E85/flex fuel is not approved, and lower-octane fuel can cause persistent heavy metallic knocking and engine damage per the manual. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'washer-fluid', make: 'Honda', model: 'Pilot', y0: 2023, y1: 2025,
+        title: 'Windshield Washer Fluid — 2023–2025 Honda Pilot (Tank 2.6 US qt / 4.8 US qt With Surround View)',
+        oemBrand: 'Honda spec', oemPart: 'Washer tank — U.S.: 2.6 US qt (2.5 L) without surround view camera / 4.8 US qt (4.5 L) with; Canada: 4.8 US qt (4.5 L)',
+        rows: [
+          { brand: 'Honda spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Pilot owner\'s manual\'s Washer Fluid specifications (p.780), read directly: <b>tank capacity U.S. 2.6 US qt (2.5 L) on models without the surround view camera system, 4.8 US qt (4.5 L) on models with it; Canada 4.8 US qt (4.5 L)</b>. The split is equipment, not trim guesswork — a surround-view car\'s tank also feeds the camera washers, which is why it is nearly twice the size. Use a commercial windshield washer fluid; never put engine coolant in the washer reservoir. No verified specific listing yet — grey rows.'
+      },
+{
+        partId: 'power-steering-fluid', make: 'Honda', model: 'Pilot', y0: 2023, y1: 2025,
+        title: 'Power Steering Fluid — 2023–2025 Honda Pilot (NONE: Electric Power Steering)',
+        oemBrand: 'Honda spec', oemPart: 'NONE — electric power steering, no fluid',
+        rows: [
+          { brand: 'Honda spec', part: 'NONE', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: 'NONE', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'There is <b>no power steering fluid to buy or top up</b> on this car: the Pilot\'s steering is electric power-assist (rack-and-pinion), and the owner\'s manual\'s Capacities / Specified Fluids table contains <b>no power steering fluid line at all</b> — there is no steering reservoir under the hood. <b>Trap:</b> the 2015-and-earlier hydraulic Pilot DID take Honda power steering fluid; do not carry that habit across to this generation. Heavy steering or lost assist here is an electrical diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy.'
+      },
+{
+        partId: 'engine-specs', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Engine Specifications — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8 — 3,471 cc, Direct Injection, VCM)',
+        oemBrand: 'Honda spec', oemPart: '3.5L DOHC V6 (J35Y8) — displacement 211.7 cu-in (3,471 cm3), gasoline direct injection, Variable Cylinder Management',
+        rows: [
+          { brand: 'Honda spec', part: '3.5L DOHC V6 (J35Y8)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda spec', part: '3.5L DOHC V6 (J35Y8)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Spec entry — the 2025 Pilot owner\'s manual\'s Engine Specifications print <b>displacement 211.7 cu-in (3,471 cm3)</b> for this engine, and Honda\'s data names it the <b>3.5L DOHC V6 J35Y8 with direct injection and VCM</b>. <b>Traps:</b> this is a NEW engine, not the old SOHC J35 — it is DOHC with dual VTC, so SOHC-era parts (valve-cover gaskets, coils, timing components from the 2016–2022 car) do NOT carry over on engine-family resemblance; and despite the DOHC redesign it still drives its cams with a <b>timing belt</b> (own entry), not a chain. Grey rows are placeholders only — there is nothing to buy here.'
+      },
+{
+        partId: 'timing-belt-kit', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Timing Belt — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8 — Belt Verified, Honda Belt Number HELD)',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held on the number, verified on the belt:</b> this DOHC J35Y8 still uses a <b>timing belt</b> — the owner\'s manual\'s Maintenance Minder table makes sub item 4 <b>\'replace spark plugs; replace timing belt and inspect water pump,\'</b> and requires the belt <b>every 60,000 mi (100,000 km)</b> if the car is regularly driven in temperatures over 110 F or under -20 F, or when towing a trailer; Honda publishes no fixed normal-service mileage (the Minder calls it, roughly 100,000 mi by dealer estimate). But no Honda catalog line pinning a belt number to the J35Y8 was verified this pass, so none is headlined. <b>Lead, NOT headlined:</b> a single secondary buying guide claims 2023+ Pilots use 14400-6FB-A01 — one non-Honda source is not verification. <b>Traps:</b> the old SOHC belts 14400-RCA-A01 / 14400-R9P-A01 belong to the earlier engines and must not be ordered for this car on J35 resemblance. Confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'timing-belt-kit', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Timing Belt Tensioner — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the timing-belt job on this engine (see the timing-belt entry — Maintenance Minder sub item 4) replaces the tensioner hardware with the belt as a matter of course, but no Honda catalog line pinning a tensioner, idler or adjuster number to the J35Y8 in this Pilot was verified this pass, so none is printed. <b>Trap:</b> the SOHC J35 tensioner family (14510 / 14520-RCA numbers) belongs to the old engine — the DOHC head and front-cover layout are new, so do not order SOHC timing hardware on family resemblance. Confirm every timing component by VIN at a Honda parts counter before the teardown. Grey rows are placeholders only.'
+      },
+{
+        partId: 'water-pump', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Water Pump — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> the owner\'s manual verifies the service context — Maintenance Minder sub item 4 says <b>\'replace timing belt and inspect water pump\'</b> — but no Honda catalog line pinning a water pump number to the J35Y8 was verified this pass, so none is headlined. <b>Trap:</b> the pump every J35 timing-kit guide names, <b>19200-RDV-J01</b>, belongs to the older SOHC engines (those guides cover 2003–2022 cars); the DOHC J35Y8 is a different front-of-engine layout and that number is NOT verified for this car. Because the pump sits behind the timing belt, plan it with the belt job and confirm the number by VIN at a Honda parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'thermostat', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Thermostat — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no thermostat part number, opening temperature or housing detail for the J35Y8 was verified from a Honda catalog or service source naming this Pilot this pass — the owner\'s manual covers the cooling system (Honda Type 2 coolant — see that entry) but prints no thermostat data. <b>Trap:</b> the thermostat assemblies every Pilot buying guide lists (19301-PAA-306 family and relatives) are older Honda V6 / four-cylinder parts; nothing ties them to this DOHC engine, so none is carried over. Modern Honda V6s frequently integrate the thermostat into a housing — confirm the assembly and its number by VIN at a Honda parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'pcv-valve', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'PCV Valve — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning a PCV valve number to the J35Y8 in this Pilot was verified this pass, and the owner\'s manual does not cover the valve, so none is headlined. A direct-injection DOHC V6\'s crankcase-ventilation hardware is engine-specific — carbon-fouled intake valves are the known DI service concern, which makes guessing the ventilation part worse, not better. <b>Trap:</b> do not borrow a SOHC J35 PCV number on family resemblance. Confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ignition-coils', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Ignition Coils — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8, Set of 6) — HELD (Lead Conflicts)',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly — the one lead found conflicts:</b> a secondary summary of a Honda parts retailer lists <b>30520-6Y0-J02</b> for 2023–2025 Pilots, but that same number is simultaneously marketed for Honda four-cylinder cars (Civic / CR-V applications), which a V6 coil cannot also be — so the lead is <b>contradictory and is NOT headlined</b>. No Honda catalog or coil-maker (NGK / Denso / Hitachi) line naming this Pilot\'s coil was verified this pass. <b>Traps:</b> the earlier Pilots\' coils are all different — 2016–2022: 30520-5G0-A01 family; 2009–2015: 30520-RN0-A01; 2003–2008: 30520-PVJ-A01 — and none carries over. One coil per cylinder, six total; read the 30520 number printed on the old coil, or confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'alternator', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Alternator — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8, Idle-Stop) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog or alternator-maker (Denso / Remy) line pinning an alternator number or an output rating to this Pilot was verified this pass, so neither is printed. <b>Context that matters:</b> this car has Idle-Stop and an AGM 12V battery (see the battery entry) — its charging system is managed for stop-start duty, so an alternator or regulator borrowed from the non-idle-stop 2016–2022 car is a real mismatch risk even where the mounting looks similar. Test the charging system and the AGM battery before condemning the alternator, and confirm the number by VIN at a Honda parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'starter', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Starter Motor — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8, Idle-Stop) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning a starter number to this Pilot was verified this pass, so none is headlined. <b>Why generation matters here:</b> this Pilot\'s starter works an Idle-Stop system — it restarts the engine at every stop, a far heavier duty cycle than a conventional starter sees — so the 2016–2022 car\'s starter is not assumed interchangeable even though both are 3.5L V6 Pilots. A no-crank complaint on this car is a battery / idle-stop-system diagnosis first (the 12V battery is AGM — see that entry), not an automatic starter order. Confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-compressor', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'A/C Compressor — 2023–2025 Honda Pilot (R-1234yf / POE Oil System) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning a compressor number to this Pilot was verified this pass, so none is headlined. <b>The system facts are verified</b> (see the A/C refrigerant entry): this car runs <b>HFO-1234yf (R-1234yf), 505–555 g charge, with RB100EV-01 (POE) compressor lubricant</b> — a compressor built or oiled for an R-134a / PAG system (every 2022-and-earlier Pilot) is the wrong part and the wrong oil for this car even if it bolts up. A/C work on a 1234yf system is qualified-personnel work with dedicated equipment. Confirm the compressor by VIN at a Honda parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'radiator', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Radiator — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog or radiator-maker (Denso / CSF / Spectra) line pinning a radiator number, core size or row count to this Pilot was verified this pass, so none is printed — a radiator is a measured, fit-critical part and a core dimension guessed from the old car would be worse than no number. <b>Trap:</b> the 2016–2022 Pilot radiator is a different generation\'s cooling package; retailer listings that run the two Pilots together are not verification. Measure the radiator coming out and confirm the current Honda number by VIN before ordering. The coolant is Honda Type 2 (see that entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'valve-cover-gasket', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Valve Cover Gaskets — 2023–2025 Honda Pilot (3.5L DOHC V6 J35Y8) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog or gasket-maker (Fel-Pro / Mahle) line pinning a valve-cover gasket set number to the J35Y8 was verified this pass, so none is headlined. <b>Why this entry exists:</b> the J35Y8 is a <b>DOHC</b> engine — its two cylinder heads, covers and gaskets are a new design, and the widely listed SOHC J35 gasket sets for the 2016–2022 Pilot (single-cam heads) physically cannot fit it, however many listings say \'3.5L V6 Pilot.\' Order by VIN at a Honda parts counter and compare the new gasket against the cover before fitting. Grey rows are placeholders only.'
+      },
+{
+        partId: 'transmission-filter', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Transmission Filter — 2023–2025 Honda Pilot (10-Speed Automatic) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning a transmission filter number to this Pilot\'s 10-speed automatic was verified this pass, and the owner\'s manual\'s transmission-fluid entry (see that entry — ATF Type 2.0, 08200-9015) names <b>dealer service</b> for the fluid change and prints no owner-serviceable filter. Do not assume a spin-on or pan-drop filter service like older automatics: Honda\'s in-house 10-speed is a sealed-service design for most owners, and the 2016–2022 cars\' 6-speed / ZF 9-speed filter hardware belongs to two completely different gearboxes. Any filter question on this car goes by VIN to a Honda parts counter. Grey rows are placeholders only.'
+      },
+{
+        partId: 'fuel-pump', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
+        title: 'Fuel Pump / Fuel Filter — 2023–2025 Honda Pilot (Direct Injection) — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog line pinning an in-tank fuel pump module or fuel filter number to this Pilot was verified this pass, and the owner\'s manual lists no owner-serviceable fuel filter, so none is headlined. <b>System context:</b> this engine is gasoline <b>direct injection</b> — it has a low-pressure in-tank pump feeding a cam-driven high-pressure pump, two different parts that parts listings routinely blur into one \'fuel pump.\' Diagnose which side has failed before ordering either, and confirm both numbers by VIN at a Honda parts counter. Fuel is regular 87 or higher (see the fuel entry). Grey rows are placeholders only.'
+      },
+{
+        partId: 'wheel-hub-assembly', make: 'Honda', model: 'Pilot', y0: 2023, y1: 2025,
+        title: 'Front Wheel Bearings / Hubs — 2023–2025 Honda Pilot — HELD',
+        oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+        rows: [
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '<b>Held honestly:</b> no Honda catalog or bearing-maker (Timken / SKF / NSK) line pinning a front hub / bearing number to this Pilot was verified this pass, so none is printed. <b>Trap:</b> hub assemblies are generation- and drivetrain-specific (knuckle, ABS tone ring and stud pattern all changed with the 2023 redesign, and AWD / 2WD listings split on other Hondas) — the 2016–2022 Pilot hub is not carried over on name resemblance. Confirm by VIN and drivetrain at a Honda parts counter, and compare the ABS connector and stud count against the old hub before pressing anything apart. Grey rows are placeholders only.'
       },
 
     ];
