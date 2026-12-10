@@ -138,6 +138,7 @@
     table.compare td.where a.order-btn.ebay { background: #0f2439; color: #fff; border: 1px solid #334155; }
     .order-hint { font-size: 13.5px; color: #92400e; font-weight: 700; margin: 10px 0 0; }
     .order-note { font-size: 12.5px; color: #64748b; margin: 8px 0 0; }
+    .affiliate-disclosure { font-size: 14px; line-height: 1.5; color: #1c2b3a; background: #f3e7cd; border: 1px solid #b48327; border-radius: 10px; padding: 10px 14px; margin: 0 0 12px; }
     .demo-badge {
       display: inline-block; background: #b48327; color: #ffffff;
       font-size: 11px; font-weight: 800; letter-spacing: 0.04em;
@@ -117313,6 +117314,1322 @@
         ],
         companion: '<b>Held-spec entry:</b> no accessible US Lexus EPC/dealer catalog naming 2023–2025 RX 350 fitment was retrieved this pass, so no number is published as US-verified. The factory lead is strong but scoped: Europe EPC catalogue 521260 (TALA, 2022-11 onward) lists engine water pump <b>16100-25030</b> for the T24A-FTS gas car, and a DENSO water-pump guide lead in this catalog research names 16100-25030 / 16100-F0010 (DENSO 064100-1301) for non-hybrid T24A cars including RX 350 — neither yet confirmed in a US Lexus catalog or the DENSO maker catalog directly. <b>Hybrid trap:</b> 16100-25040 is the RX 500h line. Also separate the engine pump from the electric auxiliary/intercooler pump, and note this engine carries BOTH a water-control valve (lead 16342-F0010) and a water-inlet-with-thermostat group (lead 16031-25050) in the Europe EPC — do not let anyone sell you a simple thermostat story for it. Coolant: SLLC both circuits, initial change 100,000 miles/120 months then every 50,000/60 per the 2025 services guide. No verified specific listing yet — grey rows.'
       },
+      // Batch 647: Volvo XC40 depth — built 2026-12-10.
+{
+        partId: 'fuel', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Fuel — 2019–2022 Volvo XC40 T4/T5 (T5 Requires 91+ AKI, T4 87 Min; 14.2 gal)',
+        oemBrand: 'Volvo spec', oemPart: 'T5: premium 91 AKI or higher required, 93 recommended / T4: 91+ recommended, 87 minimum — tank 54 L (14.2 US gal)',
+        rows: [
+          { brand: 'Volvo spec', part: 'Fuel (T5 91+ / T4 87 min)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Fuel (T5 91+ / T4 87 min)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support XC40 Octane rating page (2021 edition): <b>Volvo requires premium fuel 91 octane or higher for all T5 engines and recommends AKI 93</b>; for <b>T4, 91+ is recommended but reliability should not be affected at 87 or higher</b>. Fuel tank volume page, US 21w46 edition: <b>54 litres, 14.2 US gallons, all engines</b>. No lead or manganese knock inhibitors. <b>Trap:</b> EPA and listing pages split this car into regular FWD and premium AWD without naming the engine rule — order by the T4/T5 badge, not driven wheels. European RON 95/98 wording is a different scale, not US AKI. Grey rows only.'
+      },
+{
+        partId: 'fuel-filler-cap', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Fuel Filler Cap — 2019–2022 Volvo XC40 (None: Coverless Filler, Two Flaps, Funnel in Cargo Floor)',
+        oemBrand: 'Volvo spec', oemPart: 'No filler cap — coverless system, two flaps; funnel in foam block under cargo floor hatch',
+        rows: [
+          { brand: 'Volvo spec', part: 'No cap (coverless filler)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'No cap (coverless filler)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Refueling (21w46): <b>the fuel tank is equipped with a fuel filling system without a cover</b>; the nozzle must push <b>both of the two flaps</b> inside the filler pipe open before fuel can be added. For a fuel can, use the <b>funnel provided in a foam block under the floor hatch in the cargo compartment</b>. A screw-on replacement cap matched to this car is a catalog error, and forcing a short can spout past only one flap will not fill it. Funnel part number HELD. Grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Engine Oil — 2019–2022 Volvo XC40 T4/T5 (VCC RBS0-2AE 0W-20, 5.9 qt; Early 5W-30 Book Disclosed)',
+        oemBrand: 'Volvo spec', oemPart: 'VCC RBS0-2AE SAE 0W-20 full synthetic — 5.6 L (5.9 US qt) incl. filter',
+        rows: [
+          { brand: 'Volvo spec', part: 'VCC RBS0-2AE 0W-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'VCC RBS0-2AE 0W-20', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Engine oil specifications, 19w46 and 21w46 editions, identical: <b>engine oil of type VCC RBS0-2AE 0W-20 must be used, 5.6 litres / 5.9 US qts including filter, no oil additives</b>, factory synthetic fill. <b>Conflict disclosed:</b> an early North American 19w17 edition printed <b>ACEA A5/B5 SAE 5W-30</b> with RBS0-2AE 0W-20 only for extreme conditions — the later US editions supersede that wording to mandatory 0W-20, so do not buy 5W-30 off an old printing or a generic Drive-E chart. Generic 0W-20 without the VCC RBS0-2AE approval is not the spec. Grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Volvo', model: 'XC40', y0: 2023, y1: 2024,
+        title: 'Engine Oil — 2023–2024 Volvo XC40 B4/B5 Mild Hybrid (0W-20, 6.45 qt — Half Litre More Than T4/T5)',
+        oemBrand: 'Volvo spec', oemPart: 'Full synthetic 0W-20, Volvo recommends VCC C6SP (earlier tables VCC RBS0-2AE) — 6.1 L (6.45 US qt) incl. filter',
+        rows: [
+          { brand: 'Volvo spec', part: 'Volvo 0W-20 VCC C6SP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Volvo 0W-20 VCC C6SP', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Mild Hybrid Engine oil specifications (22w46 edition, current text): <b>fully synthetic at least 0W-20 C6 API SP, Volvo recommends VCC C6SP SAE 0W-20, approx. 6.1 litre (6.45 US qt) including filter</b>. <b>Both printings disclosed:</b> Volvo 2021 engine tables listed the B4/B5 codes B420T5/T6/T2/T10 at the same <b>6.1 L</b> but under <b>VCC RBS0-2AE 0W-20</b> — volume never changed, the named approval was updated. <b>Trap:</b> 5.6 L is the T4/T5 fill; using it here underfills by half a litre. Check the engine code label. Grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Transmission Fluid — 2019–2022 Volvo XC40 T4/T5 8-Speed (AW-1, Not AW-2)',
+        oemBrand: 'Volvo spec', oemPart: 'Prescribed automatic transmission fluid AW-1 — capacity HELD',
+        rows: [
+          { brand: 'Volvo spec', part: 'Volvo AW-1 ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Volvo AW-1 ATF', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Transmission fluid specifications (21w46): <b>prescribed transmission fluid AW-1</b>, and under normal driving it does not need changing during the transmission service life, though adverse conditions may require it. Volvo global tables tie <b>TG-81SC 8-speed to AW-1</b> while AWF8G30/AWF8G45 take AW-2. <b>Trap:</b> AW-1 and AW-2 are different fluids and XC40 listings mix them by year alone — confirm the gearbox variant with Volvo if unsure, exactly as the manual says. Dry and drain-fill capacities were not in the US pages read, HELD rather than borrowed from an XC60. Grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Volvo', model: 'XC40', y0: 2023, y1: 2024,
+        title: 'Transmission Fluid — 2023–2024 Volvo XC40 B4/B5 Mild Hybrid (AW-2, Not the T4/T5 AW-1)',
+        oemBrand: 'Volvo spec', oemPart: 'Prescribed automatic transmission fluid AW-2 — capacity HELD',
+        rows: [
+          { brand: 'Volvo spec', part: 'Volvo AW-2 ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Volvo AW-2 ATF', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Mild Hybrid Transmission fluid specifications: <b>prescribed transmission fluid AW-2</b>; normal driving needs no change during service life, adverse conditions may. This is the clean split from the T4/T5 cars AW-1 entry — same XC40 name, different gearbox family and fluid. Do not top up with AW-1, generic WS, or a dual-clutch oil from European 7-DCT XC40 tables (that gearbox was not the US mild-hybrid fitment in the pages read). Capacity and filter HELD. Grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'A/C Refrigerant — 2019–2022 Volvo XC40 (R1234yf US Cars; Charge on Hood Decal)',
+        oemBrand: 'Volvo spec', oemPart: 'R1234yf — charge amount printed on decal inside hood, not in US manual table',
+        rows: [
+          { brand: 'Volvo spec', part: 'R1234yf (charge by decal)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'R1234yf (charge by decal)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Air conditioning specifications, 19w46 and 21w46 editions: <b>the climate system uses freon-free R1234yf refrigerant; the refrigerant amount is printed on a decal on the inside/underside of the hood</b>. Trained and certified technicians only per SAE J2845, flammable refrigerant. <b>Honest hold:</b> a non-US edition prints 480 g R1234yf and 540 g R134a by market — that market table was NOT transferred to US cars; read your hood decal before charging. Never R134a in a US R1234yf system. Grey rows.'
+      },
+{
+        partId: 'ac-compressor-oil', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'A/C Compressor Oil — 2019–2022 Volvo XC40 Gas (PAG SP-A2, 130 ml Total)',
+        oemBrand: 'Volvo spec', oemPart: 'PAG SP-A2 — 130 ml (4.40 fl oz)',
+        rows: [
+          { brand: 'Volvo spec', part: 'PAG SP-A2 130 ml', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'PAG SP-A2 130 ml', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Same Volvo Support US XC40 air conditioning tables (19w46, 21w46): <b>compressor oil 130 ml (4.40 fl. oz.), prescribed grade PAG SP-A2</b>. <b>Trap:</b> the XC40 plug-in hybrid/Twin Engine tables print <b>100 ml</b> of the same PAG SP-A2 — do not use the hybrid quantity on a gas T4/T5. That 130 ml is the system table figure; component-replacement add amounts are workshop data and HELD, never dump a full charge on top of oil still in the system. Evaporator must never be a used unit, SAE J2842. Grey rows.'
+      },
+{
+        partId: 'washer-fluid', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Washer Fluid — 2019–2022 Volvo XC40 (3.5 L, or 5.5 L With Headlight Washing)',
+        oemBrand: 'Volvo spec', oemPart: 'Washer fluid with antifreeze below freezing — reservoir 3.5 L (3.7 qt) / 5.5 L (5.8 qt) with headlight washing',
+        rows: [
+          { brand: 'Volvo spec', part: 'Washer fluid (antifreeze type)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Washer fluid (antifreeze type)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Filling/Refilling washer fluid (19w46 and 20w46): one blue-cover reservoir serves windshield, tailgate and optional headlight washers; <b>5.5 liters with headlight washing, 3.5 liters without</b>, low message at about 1 litre remaining. Both designs presented — how to tell: look for headlight washer covers/jets in the front bumper. Use antifreeze washer fluid below freezing so pump, reservoir and hoses do not freeze. Volvo bottle part number HELD. Grey rows.'
+      },
+{
+        partId: 'key-fob-battery', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Key Battery — 2019–2022 Volvo XC40 (CR2032 3V; Key Tag Battery NOT Replaceable)',
+        oemBrand: 'Volvo spec', oemPart: 'CR2032 3 V coin cell, positive side up — buttonless Key Tag has no replaceable battery',
+        rows: [
+          { brand: 'Volvo spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Replacing the key battery (19w46 and 21w46): <b>use batteries with the designation CR2032, 3 V</b>, positive side upward, do not touch contact surfaces. <b>Trap:</b> the smaller buttonless <b>Key Tag battery cannot be replaced</b> — a discharged tag is ordered new from a Volvo workshop and the old one deleted from the car, because it can still backup-start it. Do not pry a Key Tag open looking for a CR2032. Grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Wheel Bolts — 2019–2022 Volvo XC40 (Bolts, Not Nuts: 140 Nm / 103 ft-lb, No Lubricant)',
+        oemBrand: 'Volvo spec', oemPart: 'Wheel bolts — torque 140 Nm (103 ft-lb), crosswise, dry threads; bolt part number HELD',
+        rows: [
+          { brand: 'Volvo spec', part: 'Wheel bolt (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Wheel bolt (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support XC40 Wheel bolts and Changing wheel pages: <b>wheel bolts must be tightened to 140 Nm (103 foot-pound)</b>, crosswise, checked with a torque wrench, <b>do not use lubricant on the threads</b>, and re-tighten several days after a wheel change. <b>Traps:</b> this car uses bolts into the hub, so lug-nut listings are wrong hardware; anti-seize changes clamp load against Volvo instruction; locking bolts need their code wrench fully engaged. Thread size and bolt number were not in the owner pages read, HELD rather than copied from a retailer. Grey rows.'
+      },
+{
+        partId: 'headlight-bulb', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Headlight Bulbs — 2019–2022 Volvo XC40 (All LED: Low, High, DRL, Fog — No Bulbs)',
+        oemBrand: 'Volvo spec', oemPart: 'LED low beam, LED high beam, LED DRL/position/indicators, LED front fog where fitted — lamp units by VIN',
+        rows: [
+          { brand: 'Volvo spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Location of exterior lights (21w46): front lights are <b>daytime running/position/direction indicators LED, high beam LED, low beam LED, front fog/cornering LED</b>; LED lamps must be replaced by a workshop and Replacing bulbs adds the entire lamp unit will normally need replacement. Any halogen or HID bulb matched to a US XC40 headlight is a catalog error. Standard versus bending/pixel equipment varies, so order assemblies by VIN; assembly numbers HELD. Grey rows.'
+      },
+{
+        partId: 'turn-signal-bulb', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Rear Turn Signal Bulb — 2019–2022 Volvo XC40 (PY24W 24W; Front Is LED)',
+        oemBrand: 'Volvo spec', oemPart: 'Rear turn signals PY24W, 24 W — front indicators LED, no bulb',
+        rows: [
+          { brand: 'Volvo spec', part: 'PY24W', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'PY24W', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo XC40 Bulb specifications table (18w17 through 21w46 editions, identical): the only replaceable exterior bulbs listed are <b>rear turn signals 24 W PY24W, brake lights 21 W H21W LL, rear fog 21 W H21W LL</b>. Front direction indicators are LED in the lamp unit. <b>Trap:</b> PY24W is not a 7440, 3157 or WY21W wedge — match the PY24W designation and amber function. Bulbs sit behind the cargo side panel/support bridge; do not touch bulb glass bare-handed. Grey rows.'
+      },
+{
+        partId: 'brake-light-bulb', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Brake Light Bulb — 2019–2022 Volvo XC40 (H21W LL 21W; High-Mount Is LED)',
+        oemBrand: 'Volvo spec', oemPart: 'Brake lights H21W LL, 21 W — central high-mounted brake light LED',
+        rows: [
+          { brand: 'Volvo spec', part: 'H21W LL', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'H21W LL', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo XC40 Bulb specifications, multiple editions: <b>brake lights 21 W, type H21W LL</b> (LL long-life designation as printed). Location of exterior lights separates them from the <b>central high-mounted LED brake light</b>, LED parking and LED backup lights. A red 7443/3157 dual-filament listing does not match Volvo table. Replace in the correct holder only — the rear fog uses the same H21W LL in its own position, which does not make the lamp functions interchangeable. Grey rows.'
+      },
+{
+        partId: 'exterior-light-bulbs', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Rear Fog Light Bulb — 2019–2022 Volvo XC40 (H21W LL 21W, One of Only Three Bulbs)',
+        oemBrand: 'Volvo spec', oemPart: 'Rear fog light H21W LL, 21 W',
+        rows: [
+          { brand: 'Volvo spec', part: 'H21W LL rear fog', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'H21W LL rear fog', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo XC40 Bulb specifications: <b>rear fog light 21 W H21W LL</b>, alongside PY24W rear turns and H21W LL brake lights — everything else exterior in the US location chart is LED. If a bulb kit for this car contains a dozen wedge and festoon bulbs, it was not built from Volvo table. Contact a workshop for faults in LED lamps; the entire unit usually must be replaced. License and interior lamp types were not printed in the tables read, HELD. Grey rows.'
+      },
+{
+        partId: 'tire', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Tires — 2019–2022 Volvo XC40 (235/55R18 to 245/40R21; 33 psi, 21-Inch Conflict Disclosed)',
+        oemBrand: 'Volvo spec', oemPart: '235/60 R17, 235/55 R18, 235/50 R19, 245/45 R20 at 33 psi (230 kPa); 245/40 R21 see conflict',
+        rows: [
+          { brand: 'Volvo spec', part: 'Tire by placard size', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Tire by placard size', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Approved tire pressure (19w46): <b>235/60 R17, 235/55 R18, 235/50 R19, 245/45 R20 and 245/40 R21 all 33 psi (230 kPa) cold, up to five persons</b>, refer to the factory placard. <b>Conflict disclosed:</b> a 20w17 North American edition splits <b>245/40 R21 to 35 psi (240 kPa)</b> while keeping the rest at 33 — on 21-inch cars the door placard on YOUR car governs, do not pick a table by year alone. Not all sizes were US factory fitments every year. Load/speed ratings HELD. Grey rows.'
+      },
+{
+        partId: 'spare-tire', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Temporary Spare — 2019–2022 Volvo XC40 (T125/80R18 or T125/70R18, 60 psi; Verify on Car)',
+        oemBrand: 'Volvo spec', oemPart: 'Temporary spare T125/80 R18 (US 19w46) / T125/70 R18 also listed 20w17 — 60 psi (420 kPa)',
+        rows: [
+          { brand: 'Volvo spec', part: 'Temporary spare (verify size)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Temporary spare (verify size)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Both designs, because Volvo editions differ. US 19w46 approved-pressure table: <b>temporary spare T125/80 R18, 60 psi</b>. A 20w17 North American table lists <b>T125/70 R18 and T125/80 R18</b>, both 60 psi. How to tell: read the sidewall in the cargo floor before ordering a replacement — do not assume. <b>Trap:</b> T125/70 R19 at 60 psi is the XC40 Recharge Pure Electric spare, a different car with staggered tires. Some cars may carry a repair kit instead; equipment by VIN. Grey rows.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2024,
+        title: 'TPMS Sensors — 2019–2024 Volvo XC40 (None: Indirect iTPMS, Calibrate in Display)',
+        oemBrand: 'Volvo spec', oemPart: 'Indirect TPMS (iTPMS) — no wheel-mounted pressure sensors',
+        rows: [
+          { brand: 'Volvo spec', part: 'No TPMS sensors (iTPMS)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'No TPMS sensors (iTPMS)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo XC40 tire pressure monitoring pages name the system <b>Indirect Tyre Pressure Monitoring System (iTPMS)</b>, calibrated through the center display Car Status TPMS screen after every pressure or wheel change, active after driving above 35 km/h (22 mph); Volvo mild-hybrid text states plainly you <b>do not need wheels mounted with TPMS sensors</b>. A 315/433 MHz sensor set sold for this XC40 is money wasted, and winter wheels need no sensors — but they DO need recalibration at correct cold pressures, or the system may not warn correctly. Grey rows are placeholders only.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Support Battery — 2019–2022 Volvo XC40 T4/T5 (Small AGM 10 Ah 170 CCA, Not the Starter Battery)',
+        oemBrand: 'Volvo spec', oemPart: 'AGM 12 V, 10 Ah, 170 CCA, 150x90x130 mm — lower engine compartment',
+        rows: [
+          { brand: 'Volvo spec', part: 'Support battery AGM 10 Ah', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Support battery AGM 10 Ah', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo XC40 Support battery specifications (2020-2022 editions, identical): <b>AGM, 12 V, 170 A cold start, 10 Ah, 150x90x130 mm (5.9x3.5x5.1 in)</b>, in the lower engine compartment, helping Start/Stop. Replace with same size, cold-start capacity and type per the decal. <b>Traps:</b> this is NOT the H6 starter battery catalogued separately, and <b>mild hybrids instead carry a 48 V lithium-ion battery</b> that is workshop-only and never for jump-starting. Volvo part number HELD. Grey rows.'
+      },
+{
+        partId: 'engine-specs', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Engine Specs — 2019–2022 Volvo XC40 T4 (B4204T47, 187 hp, 221 ft-lb)',
+        oemBrand: 'Volvo spec', oemPart: 'B4204T47 4-cyl — 140 kW / 187 hp at 4700 rpm, 300 Nm / 221 ft-lb at 1400-4000 rpm',
+        rows: [
+          { brand: 'Volvo spec', part: 'Engine specs T4 (reference)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Engine specs T4 (reference)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Engine specifications (21w46): <b>T4/T4 AWD B4204T47, 187 hp at 4700, 221 ft-lb at 1400-4000, 4 cylinders</b>. <b>Market trap disclosed:</b> global tables print the same code as 190 hp and list other T4 codes B4204T31/B4204T51 not in the US table — use the US rating and the code on your engine label for parts. Displacement, compression and firing order were not in the US table read and are not headlined. Grey rows, reference entry.'
+      },
+{
+        partId: 'engine-specs', make: 'Volvo', model: 'XC40', y0: 2019, y1: 2022,
+        title: 'Engine Specs — 2019–2022 Volvo XC40 T5 AWD (B4204T18, 248 hp, 258 ft-lb)',
+        oemBrand: 'Volvo spec', oemPart: 'B4204T18 4-cyl — 185 kW / 248 hp at 5500 rpm, 350 Nm / 258 ft-lb at 1800-4800 rpm',
+        rows: [
+          { brand: 'Volvo spec', part: 'Engine specs T5 (reference)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Engine specs T5 (reference)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Support US XC40 Engine specifications (21w46): <b>T5 AWD B4204T18, 248 hp at 5500, 258 ft-lb at 1800-4800, 4 cylinders</b>. Global editions print 252 hp for B4204T18 plus B4204T14/B4204T36 variants — market ratings and codes, not US cars. T5 requires 91+ AKI premium where T4 tolerates 87, and both take 5.6 L of RBS0-2AE 0W-20, unlike the 6.1 L mild hybrids. Grey rows, reference entry.'
+      },
+{
+        partId: 'timing-belt-kit', make: 'Volvo', model: 'XC40', y0: 2020, y1: 2021,
+        title: 'Timing Belt Kit — 2020–2021 Volvo XC40 (150,000 mi / 10 Years With Tensioner + Idler; Nos. Held)',
+        oemBrand: 'Volvo spec', oemPart: 'Timing belt, tensioner and idler pulley — replace 150,000 miles or 10 years, whichever first; part numbers HELD',
+        rows: [
+          { brand: 'Volvo spec', part: 'Timing belt kit (numbers held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volvo spec', part: 'Timing belt kit (numbers held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volvo Car USA Schedule of Factory Maintenance Service Operations 2020/2021 ICE and PHEV models, XC40 named: at <b>150,000 miles, timing belt, tensioner and idler pulley replace at 150,000 miles or 10 years whichever comes first</b>, and the accessory drive belt, its tensioner and idler on the same limit. It is a belt engine, not a chain — chain-kit listings are wrong. Complete job means belt plus tensioner plus idler, seals and water pump decisions by inspection; verified Volvo/maker kit numbers by engine code were not read this pass, HELD. Scoped to the schedule years read. Grey rows.'
+      },
+      // Batch 648: Tesla Model 3 depth — built 2026-12-10.
+{
+        partId: 'lug-nuts', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2022, y1: 2023,
+        title: 'Lug Nuts — 2022–2023 Tesla Model 3 (129 lb-ft / 175 Nm, 21 mm Socket)',
+        oemBrand: 'Tesla spec', oemPart: 'Lug nut torque 129 lb-ft (175 Nm), 21 mm socket — thread and nut number HELD',
+        rows: [
+          { brand: 'Tesla spec', part: 'Lug nuts (129 lb-ft)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Lug nuts (129 lb-ft)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla Model 3 owner books, Wheel Specifications (Factory): 2022 p.188 and 2023 p.215 agree exactly, <b>129 lb-ft (175 Nm), 21 mm socket</b>. That is well above the 80-100 lb-ft generic charts print for a sedan this size — under-torquing a heavy EV on 235-section tires is the trap. Thread size and the Tesla nut and lug-cover numbers were not read in a Tesla primary table this pass, so they are HELD rather than copied from wheel retailers. Lift only at the four jack points per the manual, never on the battery pack. Grey rows.'
+      },
+{
+        partId: 'tire', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2022, y1: 2023,
+        title: 'Tires — 2022–2023 Tesla Model 3 (235/45R18, 235/40R19, 235/35R20 Factory)',
+        oemBrand: 'Tesla spec', oemPart: 'P235/45R18 / P235/40R19 / P235/35R20, front and rear alike — pressure by door-pillar label',
+        rows: [
+          { brand: 'Tesla spec', part: 'Factory tire sizes', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Factory tire sizes', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2022 owner book p.188 and 2023 p.215, Tire Specifications (Factory): <b>18 in P235/45R18, 19 in P235/40R19, 20 in P235/35R20, same size front and rear</b> on factory fitments. Tesla accessory tables in the same books list 42 psi (290 kPa) for the named Michelin, Continental, Hankook and Pirelli accessory fitments, with a rise to 44 psi before very high speed on some 20 in sets, but the factory table itself sends you to the <b>Tire and Loading Information label on the center door pillar</b> — that label governs your car. Track Package 245/35ZR20 Cup 2 is an accessory, not the factory size. Rotate every 6,250 miles or at 2/32 in tread difference. Grey rows.'
+      },
+{
+        partId: 'wheel-rim', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2022, y1: 2023,
+        title: 'Wheels — 2022–2023 Tesla Model 3 (18x8.5 ET40, 19x8.5 ET40, 20x9.0 ET34)',
+        oemBrand: 'Tesla spec', oemPart: '18 and 19 in: 8.5 in wide, 40 mm offset; 20 in: 9.0 in wide, 34 mm offset — wheel numbers HELD',
+        rows: [
+          { brand: 'Tesla spec', part: 'Factory wheels (by diameter)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Factory wheels (by diameter)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2022 p.188 and 2023 p.215 Wheel Specifications (Factory): <b>18x8.5 ET40, 19x8.5 ET40, 20x9.0 ET34</b>, front and rear alike. <b>Traps in the same books:</b> accessory wheels differ — 20 in Sport is 8.5 in ET40, Zero-G Performance is 9 in ET34, and one accessory 19 in set is ET35 — so diameter alone does not identify offset; read the casting. Bolt pattern, center bore and Tesla wheel part numbers were not in the primary pages read and are HELD. Performance brake clearance (355 mm front rotor) must be checked before downsizing wheels. Grey rows.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2021, y1: 2023,
+        title: 'TPMS Sensor — 2021–2023 Tesla Model 3 Refresh (Bluetooth BLE, Chrome-Delete Cars)',
+        oemBrand: 'Tesla spec', oemPart: 'BLE tire pressure sensor, sold individually, 4 per set — Tesla sensor number HELD',
+        rows: [
+          { brand: 'Tesla spec', part: 'BLE TPMS sensor (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'BLE TPMS sensor (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla Shop Model 3/Y Tire Pressure Monitoring System page: compatible with <b>refresh and upgraded Model 3 vehicles with chrome-delete door handles and window trim</b>, sold individually, four needed for a set, silver or black. Tesla 2017-2023 Service Manual, Sensor - TPMS procedure: sensor nut <b>8 Nm (5.9 lb-ft), 11 mm deep socket</b>, and only NON-BLE sensors need the separate sensor ID learn. <b>Trap:</b> pre-refresh Continental radio sensors do not talk to a BLE car, and aftermarket listings print several different Tesla numbers for this sensor, so no number is published until a Tesla catalog page ties one to this car. Verify chrome-delete refresh and direct TPMS before ordering. Grey rows.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2020,
+        title: 'TPMS Sensor — 2017–2020 Tesla Model 3 Pre-Refresh (Continental Radio, Not BLE)',
+        oemBrand: 'Tesla spec', oemPart: 'Continental-system TPMS sensor with ID drive learn — frequency and Tesla number HELD',
+        rows: [
+          { brand: 'Tesla spec', part: 'Continental TPMS sensor (held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Continental TPMS sensor (held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla 2017-2023 Service Manual distinguishes the two designs by name: the TPMS sensor procedure requires a <b>sensor ID learn after replacement for a non-BLE sensor</b>, and the TPMS Sensor ID Drive Learn procedure is headed <b>for Continental systems only</b> — auto-learn starts only after the drive rail has been off more than 20 minutes, then drive at least 15 mph (24 kph) for 1-3 minutes and confirm all four readings. Sensor nut 8 Nm. <b>Honest hold:</b> Tesla pages read do not print the radio frequency or sensor number, and retailer 315 versus 433 MHz claims conflict, so neither is published. A BLE refresh sensor will not work here. Grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'A/C Refrigerant — 2017–2023 Tesla Model 3 Without Heat Pump (660 g; Type by Label)',
+        oemBrand: 'Tesla (OEM)', oemPart: '660 g (640-680 g) — R134a 1012403-00-B or R1234yf 2006643-00-A by sales region',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'Refrigerant 660 g (by label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'Refrigerant 660 g (by label)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla 2017-2023 Model 3 Service Manual, Fluids and Capacities: <b>without heat pump 660 g, 640 g minimum, 680 g maximum</b>; depending on intended sales region the system is filled with <b>R134a (1012403-00-B) or R1234yf (2006643-00-A)</b> — both designs listed, read the underhood information label, which Tesla recovery procedure says always governs capacity. <b>Trap:</b> secondary guides printing 730 g or 770 g for all Model 3s conflict with Tesla own table and are rejected. Never recharge a known leak; certified refrigerant handling only. Grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'A/C Refrigerant — 2017–2023 Tesla Model 3 With Heat Pump (1020 g; Type by Label)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1020 g (1000-1040 g) — R134a 1012403-00-B or R1234yf 2006643-00-A by sales region',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'Refrigerant 1020 g (by label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'Refrigerant 1020 g (by label)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Same Tesla Fluids and Capacities table: <b>with heat pump 1020 g, 1000 g minimum, 1040 g maximum</b> — over half again the non-heat-pump charge, because the heat pump circuit is far larger. Charging a heat pump car to the 660 g figure, or the reverse, is the expensive trap; identify the thermal system first, then read the label for R134a versus R1234yf. Tesla procedure also requires the thermal fill/drain and heat pump commissioning routines, not a simple gauge-and-can top-up. Scoped to the service manual years, heat pump cars only. Grey rows.'
+      },
+{
+        partId: 'ac-compressor-oil', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'A/C Compressor Oil — 2017–2023 Tesla Model 3 (ND-11 Denso vs RB100EV Hanon/Sanden)',
+        oemBrand: 'Tesla (OEM)', oemPart: 'Denso: ND-11 1031093-00-A / 1108849-00-A; Hanon or Sanden: RB100EV 1994534-00-A / 1031093-01-A',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'A/C oil (by compressor maker)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'A/C oil (by compressor maker)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla Fluids and Capacities, with an explicit caution not to mix oil types: <b>Denso compressor takes ND-11 (1031093-00-A or 1108849-00-A); Hanon or Sanden takes RB100EV (1994534-00-A or 1031093-01-A)</b> — both designs, tell them apart by the compressor maker label. Total oil: <b>without heat pump 140-160 g; with heat pump 256 g (250-262 g)</b>; both oils density 0.98 g/ml at 15 C for gram-to-ml conversion. Tesla procedure: replace only the exact amount removed, measured — never dump in a full total on top of what remains, and never PAG on assumption. Grey rows.'
+      },
+{
+        partId: 'ac-desiccant', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'A/C Desiccant Bag — 2017–2023 Tesla Model 3 (Heat Pump 4 Years, Non-Heat-Pump 6)',
+        oemBrand: 'Tesla spec', oemPart: 'Desiccant bag, interval by thermal system — bag part number HELD',
+        rows: [
+          { brand: 'Tesla spec', part: 'Desiccant bag (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Desiccant bag (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla A/C Refrigerant Recovery and Recharge procedure plus owner-book service intervals agree: replace the desiccant bag when refrigerant is extracted if it has not been done within <b>4 years on heat pump vehicles, 6 years on 2017-2021 non-heat-pump Model 3</b>, and also if the system was left open to the environment for an extended time. Heat pump and non-heat-pump use different procedures (desiccant in the accumulator versus receiver dryer and desiccant), so order by thermal system and VIN. Bag number was not in the Tesla pages read, HELD. Weigh the old bag per Tesla procedure to account for trapped oil. Grey rows.'
+      },
+{
+        partId: 'reduction-gear-fluid', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Front Drive Unit Fluid — 2017–2023 Tesla Model 3 AWD 3DU (1300 ml Refill)',
+        oemBrand: 'Tesla (OEM)', oemPart: 'ATF-9 1135241-00-A or EDF2 1616951-00-A, ultimately KAF1 V1.2 1646886-02-B / -04-B — 1300 ml',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'Tesla gearbox fluid, front 3DU', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'Tesla gearbox fluid, front 3DU', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla Fluids and Capacities: <b>front drive unit (3DU) gearbox 1300 ml refill</b>, AWD cars only. For all 3DU up to and including model year 2023 Tesla lists <b>ATF-9 1135241-00-A or EDF2 1616951-00-A, ultimately KAF1 (V1.2) 1646886-02-B or 1646886-04-B</b>. Colors matter: ATF-9 and EDF2 are dark purple, KAF1 amber, SK 212-B reddish; <b>do not mix SK 212, ATF-9 or EDF2 with each other</b>, and if you cannot tell what is in it, Tesla says refill only with KAF1 or KAF1 (V1.2). No owner-book change interval is published — do not invent one. Grey rows.'
+      },
+{
+        partId: 'reduction-gear-fluid', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Rear Drive Unit Fluid — 2017–2023 Tesla Model 3 3DU (2100 ml Refill)',
+        oemBrand: 'Tesla (OEM)', oemPart: 'ATF-9 1135241-00-A or EDF2 1616951-00-A, ultimately KAF1 V1.2 1646886-02-B / -04-B — 2100 ml',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'Tesla gearbox fluid, rear 3DU', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'Tesla gearbox fluid, rear 3DU', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla Fluids and Capacities: <b>rear drive unit (3DU) 2100 ml refill</b>, and the 2017-2023 rear gearbox drain-and-refill procedure confirms a 2.1 liter minimum refill, new oil filter, fill plug 15 Nm, oil pump bolts 5 Nm plus 20 degrees. Same fluid family and no-mix caution as the front unit. <b>Trap:</b> an older procedure version circulating online says fill 2.75 liters of ATF-9 — that conflicts with Tesla current capacities table and current procedure, so the current Tesla figures govern and the conflict is disclosed. Single-speed fixed gear, 9:1 in the 2020 owner book — no ATF service like a stepped automatic. Grey rows.'
+      },
+{
+        partId: 'reduction-gear-fluid', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Rear Drive Unit Fluid — Tesla Model 3 4DU Cars (2300 ml, KAF1 V1.2 Only)',
+        oemBrand: 'Tesla (OEM)', oemPart: 'KAF1 (V1.2) 1646886-02-B / 1646886-04-B — 2300 ml refill, 4DU only',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'Tesla KAF1 V1.2, rear 4DU', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'Tesla KAF1 V1.2, rear 4DU', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla 2017-2023 Fluids and Capacities lists a separate line: <b>rear drive unit (4DU) 2300 ml refill, and for all 4DU use KAF1 (V1.2) 1646886-02-B or 1646886-04-B</b> — not ATF-9, not EDF2. Which drive unit a given car carries must be verified on the car or by VIN before ordering; 3DU rear is 2100 ml in its own entry. Model year 2024 and later 3DU fluid (KAF1 1646886-02-A / -04-A) is a different suffix and was not transferred into these years. Grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Drive Unit Oil Filter — 2017–2023 Tesla Model 3 Rear 3DU (Spin-On, Number Held)',
+        oemBrand: 'Tesla spec', oemPart: 'Rear drive unit spin-on oil filter, 63.5 mm x 14 socket — filter number HELD',
+        rows: [
+          { brand: 'Tesla spec', part: 'Rear drive unit oil filter', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Rear drive unit oil filter', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'An EV with a real spin-on oil filter: Tesla rear 3DU gearbox procedure removes it with <b>oil filter socket 1130484-00-A, 63.5 mm x 14</b>, recommends a new filter on every removal (any corrosion or leaks means replace), light coat of new gearbox fluid on the seal, torque <b>3 Nm plus 135 degrees</b>. <b>Honest hold:</b> a filter number appears in 2024 Model 3 and Model Y torque tables, but no 2017-2023 Model 3 Tesla page read ties it to this car, so it is not published here. This is gearbox fluid filtration, not an engine oil filter — there is no engine. Grey rows.'
+      },
+{
+        partId: 'washer-fluid', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Washer Fluid — 2017–2023 Tesla Model 3 (Ethanol 1973926-00-A, 3.2 L Reservoir)',
+        oemBrand: 'Tesla (OEM)', oemPart: '1973926-00-A Tesla windshield washer solvent ethanol, 1 gallon — reservoir 3.2 L',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'Tesla 1973926-00-A', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'Tesla 1973926-00-A', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla Fluids table, North America: <b>any Tesla approved ethanol-based washer fluid, including 1973926-00-A 1 gallon</b> (1973925-00-A is the 55 gallon drum). Owner book fluid reservoirs section: the washer reservoir behind the front trunk is <b>the only reservoir owners add fluid to, capacity 3.2 liters</b>, fill until visible just below the filler neck. Ethanol-based automotive fluid, winter-rated in cold weather; do not use the coolant or brake reservoirs as owner top-up points — Tesla says contact service for those. Grey rows.'
+      },
+{
+        partId: 'ev-system-coolant', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Cooling System Capacity — 2017–2023 Tesla Model 3 (14.6 to 18.4 L Dry by Pack)',
+        oemBrand: 'Tesla (OEM)', oemPart: 'Dry fill: 14.6 L RWD SR LFP60 / 16.3 L RWD 2170 E1 / 16.7 L AWD E1 / 18.4 L AWD E3',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'Coolant capacity (reference)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'Coolant capacity (reference)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla Fluids and Capacities, cooling system filled from dry: <b>14.6 L RWD SR LFP60, 16.3 L RWD 2170 E1, 16.7 L AWD 2170 E1, 18.4 L AWD 2170 E3</b> — nearly four liters spread by pack and drive, so one jug count for all Model 3s is wrong. Fluid itself is catalogued separately (G-48 1029320-00-A gallon, 1061466-00-A drum; 50-60 percent ethylene glycol, do not add water). Tesla notes some fluid remains during service and owner books say battery coolant normally lasts the life of the vehicle and not to open the reservoir — this is a repair capacity reference, not a flush invitation. Grey rows.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2020, y1: 2023,
+        title: 'Rear Brake Pads, Base — 2020–2023 Tesla Model 3 (9 mm New, 2 mm Limit; No. Held)',
+        oemBrand: 'Tesla spec', oemPart: 'Base rear pad kit, 335 mm rotor — Tesla kit number HELD, verify by VIN',
+        rows: [
+          { brand: 'Tesla spec', part: 'Base rear pads (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Base rear pads (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla owner books 2020 p.188, 2022 and 2023 subsystems agree: <b>non-Performance rear pad 9 mm new, 2 mm service limit</b> excluding back plate, 335 mm ventilated rotor 20 mm new / 18 mm limit, electrically actuated parking brake integrated into the rear caliper. Service Manual base rear pad procedure: caliper to bracket <b>26.5 Nm, 14 mm socket</b>, EPB service mode required. <b>Conflict disclosed:</b> Tesla 2024 service table prints a 2.1 mm rear limit — use your year book. Maker cross data lumps several Tesla kit numbers across Model 3 and Y and base and sport, so the kit number is HELD rather than guessed. Grey rows.'
+      },
+{
+        partId: 'rear-brake-pads', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2020, y1: 2023,
+        title: 'Rear Brake Pads, Performance — 2020–2023 Tesla Model 3 (10 mm New, 1.8 mm Limit)',
+        oemBrand: 'Tesla spec', oemPart: 'Sport rear pad kit, 335 mm two-piece rotor cars — Tesla kit number HELD',
+        rows: [
+          { brand: 'Tesla spec', part: 'Sport rear pads (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Sport rear pads (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Same Tesla subsystems tables: <b>Performance rear pad 10 mm new, 1.8 mm service limit</b> — thicker pad and lower limit than base, on a rear rotor that is also 335 mm, so diameter does not identify the brake. Service Manual sport rear procedure torques differ completely from base: <b>lower caliper bolt 71 Nm, upper 34 Nm</b> versus 26.5 Nm base — applying base torques to a Performance car is the trap. Tell them apart by the 355 mm front rotor and Performance calipers, then order by VIN; kit number HELD pending a Tesla catalog read. Grey rows.'
+      },
+{
+        partId: 'brake-caliper', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Brake Caliper Hardware — 2017–2023 Tesla Model 3 (Front Bolts Replace, 1088969-00-B)',
+        oemBrand: 'Tesla (OEM)', oemPart: 'Front caliper bolts 1088969-00-B, replace — 94 Nm E18; caliper numbers HELD',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'Tesla 1088969-00-B bolts', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'Tesla 1088969-00-B bolts', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla Service Manual Torque Specifications - Brakes: <b>front caliper to knuckle 94 Nm (69.3 lb-ft), external Torx E18, bolts REPLACE, 1088969-00-B</b>; rear caliper to knuckle 83 Nm E18 replace; rotor to hub only 5 Nm; front hose bracket 5 Nm. One-time-use hardware is a line item, not a reuse. Owner-book interval: <b>clean and lubricate calipers every year or 12,500 miles where roads are salted</b> — regen means these brakes corrode from disuse. Caliper, bracket and EPB motor numbers were not catalog-verified this pass, HELD. Brake fluid capacity 750 ml non-Performance, 770 ml Performance. Grey rows.'
+      },
+{
+        partId: 'power-steering-fluid', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Power Steering Fluid — 2017–2023 Tesla Model 3 (None: Electric Rack and Pinion)',
+        oemBrand: 'Tesla spec', oemPart: 'Rack and pinion with electronic power steering, speed sensitive — no fluid',
+        rows: [
+          { brand: 'Tesla spec', part: 'No power steering fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'No power steering fluid', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla 2017-2023 owner manual subsystems: <b>rack and pinion with electronic power steering, speed sensitive</b>; suspension independent double wishbone front, multi-link rear. There is no pump, reservoir or hydraulic fluid to buy — any power steering fluid or pump listing matched to a Model 3 is a catalog error. Heavy steering diagnosis goes to low-voltage supply, connectors and the steering gear itself, whose generation split is its own entry. Grey rows are placeholders only.'
+      },
+{
+        partId: 'steering-rack', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Steering Rack — 2017–2023 Tesla Model 3 (Subframe Generation Split 25-Mar-2019)',
+        oemBrand: 'Tesla spec', oemPart: '1st vs 2nd generation rack and subframe — rack number HELD, by VIN and build date',
+        rows: [
+          { brand: 'Tesla spec', part: 'Steering rack (by build date)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla spec', part: 'Steering rack (by build date)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla Service Manual steering rack procedure, both designs: <b>cars built before 25 March 2019 have 1st generation front subframes; 25 March 2019 and after, 2nd generation</b>. A 1st generation subframe needs special M8 bolts (27 Nm) to install a 2nd generation rack, and a 2nd generation subframe cannot take a discontinued 1st generation rack at all. Outer bolt torque follows the bolt: <b>13 mm bolts 27 Nm, 15 mm bolts 47 Nm</b>; inner bolts 75 Nm, tie rod end nut 180 Nm replace, jam nut 80 Nm. RWD and dual motor procedures differ. Rack number HELD pending EPC by VIN; alignment and firmware redeploy follow the job. Grey rows.'
+      },
+{
+        partId: 'key-fob', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Key Cards — 2017–2023 Tesla Model 3 (Two Cards + Wallet; Fob Is Accessory)',
+        oemBrand: 'Tesla (OEM)', oemPart: 'Key card pair with bifold wallet, all Model 3 — card number HELD',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'Tesla key cards (pair)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'Tesla key cards (pair)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla Shop key card page: Model 3 comes with <b>two key cards and one bifold wallet</b>, replacement set is 2 cards plus wallet, compatible with all Model 3, and <b>access cannot be granted from the passenger side</b> — tap the driver-side pillar, then behind the cup holders to drive. Cards have no battery. The separate Model 3/Y key fob is an accessory, battery not included, one CR2032 (catalogued separately). New keys must be paired to the car; a loose card from another Tesla does nothing until added. Card part number not printed on the shop page read, HELD. Grey rows.'
+      },
+{
+        partId: 'tire-repair-kit', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2023,
+        title: 'Tire Repair Kit — 2017–2023 Tesla Model 3 (No Spare; Compressor + Sealant, 6 mm Max)',
+        oemBrand: 'Tesla (OEM)', oemPart: 'Air compressor plus tire repair kit, sealant canister — kit number HELD',
+        rows: [
+          { brand: 'Tesla (OEM)', part: 'Tesla tire repair kit', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Tesla (OEM)', part: 'Tesla tire repair kit', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Tesla owner manual: small punctures under 6 mm can be temporarily repaired with the optional Tesla tire repair kit; there is no factory spare in the normal US fitment described. Tesla Shop Air Compressor + Tire Repair Kit 3.0: compressor, storage bag and sealant, <b>holes no greater than 6 mm in the tread only, never sidewall, temporary fix, see a tire specialist as soon as possible and before 62 miles (100 km)</b>, compressor 30 minutes maximum then 60 minutes rest. <b>Hidden cost Tesla states plainly:</b> the damaged tire should be replaced along with the TPMS sensor after sealant use. Kit number HELD. Grey rows.'
+      },
+      // Batch 649: VW Golf GTI depth — built 2026-12-10.
+{
+        partId: 'fuel', make: 'Volkswagen', model: 'Golf GTI', y0: 2021, y1: 2021,
+        title: 'Fuel — 2021 Volkswagen Golf GTI (91 Premium Recommended, 87 Floor, E15 Max, 13.2 gal)',
+        oemBrand: 'Volkswagen spec', oemPart: 'Premium 91 (R+M)/2 recommended for rated power; never below 87 AKI; max 15% ethanol — tank about 13.2 gal (50 L)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'Fuel (91 recommended)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'Fuel (91 recommended)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'US 2021 Golf/Golf GTI owner manual 5GM012723ST pp.222-224 and 325: <b>GTI premium 91 octane recommended to achieve rated horsepower and torque, never below 87 AKI/91 RON, ethanol blends no more than 15%</b>, methanol no more than 3%, Top Tier recommended; tank <b>about 13.2 gal (50 L), about 1.3 gal reserve</b>. <b>Trap:</b> rated 228 hp data on p.326 is explicitly on premium — an 87-only car is not making the book number. Grey rows.'
+      },
+{
+        partId: 'fuel', make: 'Volkswagen', model: 'Golf GTI', y0: 2022, y1: 2022,
+        title: 'Fuel — 2022 Volkswagen Golf GTI Mk8 (Filler-Flap Label Governs, E10 Max — Not Mk7 E15)',
+        oemBrand: 'Volkswagen spec', oemPart: 'Gasoline per filler-flap label (highlighted RON preferred); metal-free, maximum 10% ethanol (E10); 180 kW GTI tank about 13.2 gal (50 L)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'Fuel (label grade, E10 max)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'Fuel (label grade, E10 max)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'US 2022 Golf GTI/Golf R manual 5H0012723SE, Gasoline section p.237-era and Tank capacities p.335: the highlighted octane on the filler-flap label is the preferred grade the car is optimized for, the alternative only if preferred is unavailable; <b>metal-free gasoline, maximum 10% ethanol (E10)</b>; engines from 140 kW about <b>50 L / 13.2 gal</b> (GTI is 180 kW DRNA, p.336). <b>Generation trap:</b> the 2021 Mk7.5 book allowed 15% ethanol — do not carry E15 into the Mk8. US AKI number is label data, not printed in the pages read, so none is guessed. Grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2018,
+        title: 'Engine Oil — 2015–2018 Volkswagen Golf GTI CXCA/CXCB (VW 502 00 5W-40/5W-30, 6.0 qt)',
+        oemBrand: 'Volkswagen spec', oemPart: 'VW 502 00 synthetic SAE 5W-40 or 5W-30 — 5.7 L (6.0 qt) with filter',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'VW 502 00 5W-40/5W-30', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'VW 502 00 5W-40/5W-30', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Volkswagen of America 2015 GTI Fluid Capacity Chart (21-Aug-2014, 2.0L CNTA/CXCA) and 2018 Golf/GTI service chart (revised 2-Oct-2019, 2.0L GTI CXCB) agree at both ends of this scope: <b>VW 502 00 synthetic 5W-40 or 5W-30, 5.7 L (6.0 qt)</b>. <b>Trap:</b> the 2019 DKFA car switched to VW 508 00 0W-20 — same body, different approval; order by engine code/year, never by GTI alone. 2015 chart notes TSB 2012855 for approved oils. Grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Golf GTI', y0: 2019, y1: 2021,
+        title: 'Engine Oil — 2019–2021 Volkswagen Golf GTI DKFA (VW 508 00 0W-20, 6.0 qt — Not 502)',
+        oemBrand: 'Volkswagen spec', oemPart: 'VW 508 00 synthetic SAE 0W-20 — 5.7 L (6.0 qt) with filter',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'VW 508 00 0W-20', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'VW 508 00 0W-20', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2019 Golf/GTI service chart, 2.0L Turbo GTI DKFA line, and US 2021 manual p.247 approved-oil table agree: <b>VW 508 00, SAE 0W-20, 5.7 L (6.0 qt)</b>. Emergency wording in the 2021 book is narrow: at most 0.5 L of 502 00/504 00 0W-30, 5W-30 or 5W-40 only if no 0W-20 is available — that is a top-up exception, not an oil-change approval. The CXCB line on the same 2019 chart still prints 502/504-era oil, proving the split is by engine code. Grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Volkswagen', model: 'Golf GTI', y0: 2022, y1: 2022,
+        title: 'Engine Oil — 2022 Volkswagen Golf GTI Mk8 DRNA (6.0 qt; Standard Is on the Hood Label)',
+        oemBrand: 'Volkswagen spec', oemPart: 'Prescribed standard/viscosity on engine-compartment label by hood release — approx 6.0 qt; emergency max 0.5 L VW 504 00 0W-30 once',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'Engine oil (read hood label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'Engine oil (read hood label)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'US 2022 manual 5H0012723SE pp.266-267 deliberately prints <b>no GTI oil standard in the book</b>: use the standard and viscosity on the label at the front of the engine compartment next to the hood release; without a label, a VW dealer supplies it. Emergency only: <b>no more than 0.5 L, no more than once, VW 504 00 / ACEA C3 or API SP 0W-30</b> for gasoline engines. VWGoA Engine Oil Capacities job aid revised for 2022 lists GTI/Golf R (CD1) 2.0L at <b>6.0 qt</b>. <b>Conflict rejected:</b> manual-summary sites claiming the 2022 GTI simply takes 502 00 or 504 00 contradict the book method — the prescribed standard is HELD pending a label or VWGoA chart read, never guessed from the Mk7.5. Grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2015,
+        title: 'Coolant — 2015 Volkswagen Golf GTI (G13 TL-VW 774 J Pink, 10.0 L System)',
+        oemBrand: 'Volkswagen (OEM spec)', oemPart: 'G13 (TL-VW 774 J) G 013A8J, pink, dilute with distilled water — cooling system 10.0 L (10.5 qt)',
+        rows: [
+          { brand: 'Volkswagen (OEM spec)', part: 'Volkswagen G13 G 013A8J', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM spec)', part: 'Volkswagen G13 G 013A8J', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2015 GTI Fluid Capacity Chart footnote: <b>G13 (TL-VW 774 J) G 013A8J, color pink, dilute with distilled water; cooling system 10.0 L (10.5 qt)</b>. Scoped to 2015, the chart directly read — later GTI coolant naming (the catalog already carries verified G12evo for 2022-2024 Mk8) was not back-applied, and the 2021 manual pages read describe purple additive at 40-60% without a legible standard name in extraction, so 2016-2021 coolant standard is HELD rather than assumed G13 or G12evo. Never orange Dex-Cool or green universal. Grey rows.'
+      },
+{
+        partId: 'brake-fluid', make: 'Volkswagen', model: 'Golf GTI', y0: 2021, y1: 2021,
+        title: 'Brake Fluid — 2021 Volkswagen Golf GTI (VW 501 14; Fallback DOT 4 Class 6 Only)',
+        oemBrand: 'Volkswagen spec', oemPart: 'VW Standard 501 14; if unavailable FMVSS 116 DOT 4 Class 6 — change 3 years after registration, then every 2 years',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'VW 501 14 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'VW 501 14 brake fluid', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'US 2021 manual p.255: <b>only brake fluid expressly conforming to VW Standard 501 14</b>; if unavailable, only high-quality <b>FMVSS 116 DOT 4 Class 6</b>. VWGoA 2021 maintenance schedule (9-Jul-2020): change <b>3 years after registration then every 2 years regardless of mileage</b>. <b>Year trap:</b> the 2015 GTI chart fallback read plain FMVSS 116 DOT 4 (B 000 750, system about 1.2 L) — the 2021 Class 6 wording is tighter, so plain non-LV DOT 4 is not published for this year. Grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2015,
+        title: 'DSG Fluid — 2015 Volkswagen Golf GTI 6-Speed DSG 0D9 (G 052 182 A2, Change 5.2 L)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'G 052 182 A2 — new fill 6.9-7.2 L, change 5.2 L (5.5 qt), mechatronic only 3-4 L',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Volkswagen G 052 182 A2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Volkswagen G 052 182 A2', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2015 GTI Fluid Capacity Chart, FWD Auto 6-speed DSG (0D9): <b>oil PN G 052 182 A2, new fill 6.9-7.2 L (7.3-7.6 qt), change 5.2 L (5.5 qt), mechatronic only 3-4 L</b>; level/filling per Repair Manual in Elsa. <b>Traps:</b> retailer guides lumping 2015-2021 GTI DSGs under one later fluid number ignore that the late Mk7.5 car is a 7-speed DSG (2021 schedule) — this entry is the 2015 6-speed only. Filter number and interval for 2015 HELD. Grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2015,
+        title: 'Manual Gearbox Oil — 2015 Volkswagen Golf GTI 6-Speed 02Q (G 052 527 A2, 2.3 L)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'G 052 527 A2 — 2.3 L (2.4 qt)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Volkswagen G 052 527 A2', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Volkswagen G 052 527 A2', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2015 GTI Fluid Capacity Chart, FWD Manual 6-speed (02Q): <b>2.3 L (2.4 qt), oil PN G 052 527 A2</b>. Cross-check: FUCHS lubricant data identifies G 052 527 A2 as VW TL 525 27 low-viscosity manual-transmission gear oil — not DSG fluid and not generic 75W-90. Final drive is integral in the chart (no separate fill printed). Later manual-gearbox codes/capacities were not read in a VW primary chart, HELD. Grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Volkswagen', model: 'Golf GTI', y0: 2021, y1: 2021,
+        title: 'DSG Fluid Service — 2021 Volkswagen Golf GTI 7-Speed DSG (Every 80,000 mi; Fluid PN Held)',
+        oemBrand: 'Volkswagen spec', oemPart: '7-speed DSG fluid change every 80,000 miles (GTI named) — fluid part number and capacity HELD',
+        rows: [
+          { brand: 'Volkswagen spec', part: '7-speed DSG fluid (PN held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: '7-speed DSG fluid (PN held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2021 maintenance schedule, Additional Maintenance Items: <b>Transmission, 7-Speed DSG: change fluid every 80,000 miles — only Golf GTI, Jetta GLI, Golf R</b>. That kills two common errors: this is not the 2015 6-speed 0D9, and the generic 40,000-mile DSG interval printed by DIY guides is not the 2021 US schedule. <b>Honest hold:</b> no VW primary chart read this pass names the 7-speed fluid PN, filter or capacity, so G 052 182 A2 from 2015 is NOT carried forward. Confirm by gearbox code/VIN before buying. Grey rows.'
+      },
+{
+        partId: 'front-differential-fluid', make: 'Volkswagen', model: 'Golf GTI', y0: 2021, y1: 2021,
+        title: 'Front Differential Lock Fluid — 2021 Volkswagen Golf GTI (If Equipped, Every 3 Years; PN Held)',
+        oemBrand: 'Volkswagen spec', oemPart: 'Front axle differential lock fluid change every 3 years if equipped — fluid PN/capacity HELD',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'Front diff lock fluid (PN held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'Front diff lock fluid (PN held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2021 maintenance schedule: <b>front axle differential lock: change fluid (if equipped) every 3 years</b> — a time interval, not mileage, and separate from the 80,000-mile 7-speed DSG service on the same page. Equipment-dependent: confirm the car actually has the front differential lock before ordering anything. Fluid part number, capacity and whether a filter/screen is serviced were not in the primary pages read, HELD — Haldex/AWD clutch fluid from the Golf R line is not assumed to be the same product. Grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2015,
+        title: 'A/C Refrigerant — 2015 Volkswagen Golf GTI (R134a Only, 500 g)',
+        oemBrand: 'Volkswagen spec', oemPart: 'R134a only — 500 ± 15 g (17.6 ± 0.5 oz)',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'R134a 500 g', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'R134a 500 g', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2015 GTI Fluid Capacity Chart A/C column: <b>use only R134a, capacity 500 ± 15 grams (17.6 ± 0.5 oz)</b>. Scoped 2015 only: later GTI refrigerant type/charge was not read in a VW primary chart this pass (the 2022 manual sends you to the underhood label), so R134a is not stretched across Mk7.5/Mk8 and no R-1234yf claim is made either way. Read the label on any other year. Grey rows.'
+      },
+{
+        partId: 'ac-compressor-oil', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2015,
+        title: 'A/C Compressor Oil — 2015 Volkswagen Golf GTI (BOTH: Delphi/Denso 110 cc vs Sanden 75 cc)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'Delphi/Denso: G 052 300 A2, 110 ± 10 cc / Sanden: G 052 154 A2, 75 ± 10 cc (PAG with R134a)',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'A/C PAG oil (by compressor make)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'A/C PAG oil (by compressor make)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Both designs, per VWGoA 2015 GTI chart: <b>Delphi/Denso compressors take G 052 300 A2, 110 ± 10 cc (3.7 ± 0.3 fl oz); Sanden takes G 052 154 A2, 75 ± 10 cc (2.5 ± 0.3 fl oz)</b>, PAG oil with R134a. How to tell: read the compressor maker label before ordering — the two oils and amounts are not interchangeable on this chart, and these are system/compressor figures, not an automatic add-on-top amount at component replacement. Grey rows.'
+      },
+{
+        partId: 'spark-plugs', make: 'Volkswagen', model: 'Golf GTI', y0: 2021, y1: 2021,
+        title: 'Spark Plugs — 2021 Volkswagen Golf GTI DKFA (80,000 mi / 6 yr; Plug Number Held)',
+        oemBrand: 'Volkswagen spec', oemPart: 'Replace every 80,000 miles or 6 years (GTI named), set of 4 — plug part number HELD',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'Spark plugs (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'Spark plugs (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2021 maintenance schedule as revised: <b>GTI plugs every 80,000 miles or 6 years</b>, while the 40,000-mile/4-year line was explicitly changed to <b>only Arteon, Passat, Golf R</b> — do not sell the R interval to a GTI. <b>Honest hold:</b> no VW/NGK primary source read this pass pins the DKFA plug number (catalog CXCA/CXCB plugs stop at 2018, and Mk8 plugs were already held on conflicting candidates), so no number, gap or torque is guessed. Confirm by VIN. Grey rows.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Volkswagen', model: 'Golf GTI', y0: 2021, y1: 2022,
+        title: 'TPMS Sensors — 2021–2022 Volkswagen Golf GTI (None in Wheels: Indirect ABS System)',
+        oemBrand: 'Volkswagen spec', oemPart: 'No in-wheel TPMS sensors — indirect system using ABS wheel-speed sensors',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'No TPMS sensor (indirect)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'No TPMS sensor (indirect)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'US 2021 manual TPMS section and US 2022 manual TPMS section agree: the system <b>indirectly checks all four tires using the ABS sensors</b>, comparing rolling circumference/RPM while driving. There is no valve-stem sensor to buy, clone or relearn on these years as read — a TPMS sensor listing matched by year alone is a catalog error; diagnose tire pressures, calibration/store procedure and ABS wheel-speed sensors instead. Earlier Mk7 years not directly read here. Grey rows are placeholders only.'
+      },
+{
+        partId: 'wiper-blades-front', make: 'Volkswagen', model: 'Golf GTI', y0: 2018, y1: 2019,
+        title: 'Front Wiper Set — 2018–2019 Volkswagen Golf GTI (VW 5GM 998 002 Set)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '5GM 998 002 front set wipers, quantity 1 set',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Volkswagen 5GM 998 002', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Volkswagen 5GM 998 002', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2018 Golf/GTI service chart (revised 2-Oct-2019) and 2019 Golf/GTI chart both print <b>Front Set Wipers 5GM 998 002, quantity 1</b> — a set, not two singles. Inch lengths are not printed in either chart and are HELD rather than copied from retailer 26/18 claims. Mk8 wiper numbers were not read in a VW chart, so this set is not stretched to 2022+. Grey rows.'
+      },
+{
+        partId: 'wiper-blades-rear', make: 'Volkswagen', model: 'Golf GTI', y0: 2018, y1: 2019,
+        title: 'Rear Wiper Blade — 2018–2019 Volkswagen Golf GTI (CONFLICT: 5GM 955 427 vs 427 A)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '2018 chart GTI: 5GM 955 427 / 2019 chart GTI: 5GM 955 427 A — verify by VIN',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Rear wiper (verify suffix)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Rear wiper (verify suffix)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Both designs because VWGoA charts swap the suffix. 2018 chart: <b>rear GTI 5GM 955 427, Golf 427 A, Golf R 5G6 955 427 A</b>. 2019 chart: <b>rear GTI 5GM 955 427 A, Golf 427, SportWagen 427 B</b>. That may be a real year change or a chart transposition — the pages read cannot settle it, so order by VIN and compare the old blade/arm connector and length before fitting. Do not order on GTI name alone. Grey rows.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Volkswagen', model: 'Golf GTI', y0: 2018, y1: 2019,
+        title: '12V Battery — 2018–2019 Volkswagen Golf GTI (Amp Requirements Vary, VIN Required)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: 'Battery families 000/5K0/5GM 915 105 (2018) and 000/5K0/6R0/5TA/1S0 915 105 (2019 chart) — VIN required',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'VW battery (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'VW battery (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA charts refuse a single battery: 2018 lists <b>000 915 105, 5K0 915 105 and 5GM 915 105, amp requirements vary, VIN required</b>; the 2019 Golf/GTI/SportWagen/Alltrack chart lists five 915 105 families including 6R0, 5TA and 1S0, also VIN required. Suffix, Ah/CCA, AGM/EFB chemistry and coding/adaptation needs are therefore HELD — a group-size-only listing is not verification for a start-stop-era GTI. Match the full number on the old battery or by VIN. Grey rows.'
+      },
+{
+        partId: 'oil-drain-plug', make: 'Volkswagen', model: 'Golf GTI', y0: 2018, y1: 2018,
+        title: 'Oil Drain Plug — 2018 Volkswagen Golf GTI CXCB (06L 103 801 With Gasket, 30 Nm)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '06L 103 801 drain plug with gasket — torque 30 Nm',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Volkswagen 06L 103 801', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Volkswagen 06L 103 801', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2018 service chart, 2.0L Turbo GTI CXCB: <b>drain plug with gasket 06L 103 801</b>; same document torque table: <b>oil drain plug 30 Nm</b> for CXCB. Integrated gasket — no separate crush washer is listed on this chart, unlike the 1.4L Golf N 90288901 plus N 0138157 pair. <b>Trap:</b> 2019 DKFA prints the D suffix (next entry). Grey rows.'
+      },
+{
+        partId: 'oil-drain-plug', make: 'Volkswagen', model: 'Golf GTI', y0: 2019, y1: 2019,
+        title: 'Oil Drain Plug — 2019 Volkswagen Golf GTI DKFA (06L 103 801 D With Gasket)',
+        oemBrand: 'Volkswagen (OEM)', oemPart: '06L 103 801 D drain plug with gasket',
+        rows: [
+          { brand: 'Volkswagen (OEM)', part: 'Volkswagen 06L 103 801 D', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen (OEM)', part: 'Volkswagen 06L 103 801 D', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2019 chart, 2.0L Turbo GTI DKFA line: <b>drain plug with gasket 06L 103 801 D</b> — the CXCB and 1.8L lines on the same chart print plain 06L 103 801, so the D suffix tracks the engine change and is not dropped as a typo. Torque was not printed in the 2019 pages read (30 Nm is verified for 2018 CXCB only), so DKFA torque is HELD rather than borrowed. Grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Volkswagen', model: 'Golf GTI', y0: 2018, y1: 2021,
+        title: 'Wheel Bolts — 2018–2021 Volkswagen Golf GTI Mk7/Mk7.5 (120 Nm / 88 ft-lb)',
+        oemBrand: 'Volkswagen spec', oemPart: 'Wheel bolt tightening torque 120 Nm (88 ft-lb), steel and alloy — bolt part number HELD',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'Wheel bolts (120 Nm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'Wheel bolts (120 Nm)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'VWGoA 2018 chart torque table (CXCB wheel hub bolt <b>120 Nm</b>) and US 2021 manual wheel-change section (<b>88 ft-lbs / 120 Nm for steel and alloy rims</b>, check right away with an accurate torque wrench) agree. These are bolts into the hub, not lug nuts on studs. Thread size, seat and bolt PN were not in the primary pages read, HELD. <b>Generation trap:</b> Mk8 went UP to 140 Nm — see the 2022 entry. Grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Volkswagen', model: 'Golf GTI', y0: 2022, y1: 2022,
+        title: 'Wheel Bolts — 2022 Volkswagen Golf GTI Mk8 (140 Nm / 103 ft-lb — Not Mk7 120)',
+        oemBrand: 'Volkswagen spec', oemPart: 'Wheel bolt tightening specification 140 Nm (103 ft-lb), steel and aluminum alloy — bolt PN HELD',
+        rows: [
+          { brand: 'Volkswagen spec', part: 'Wheel bolts (140 Nm)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Volkswagen spec', part: 'Wheel bolts (140 Nm)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'US 2022 manual 5H0012723SE p.301, Wheel bolt tightening specification: <b>103 ft-lbs (140 Nm) for steel and aluminum alloy rims</b>; never grease or oil bolts or hub threads, replace corroded bolts, check immediately after a wheel change. <b>Dangerous trap:</b> carrying the Mk7/Mk7.5 120 Nm figure into a Mk8 under-torques every wheel by 20 Nm. Bolt part number/thread HELD. Grey rows.'
+      },
+      // Batch 650: Lexus NX 350 depth — built 2026-12-10.
+{
+        partId: 'fuel', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2023, y1: 2025,
+        title: 'Fuel — 2023–2025 Lexus NX 350 (Premium 91 Required, E15 Max, 14.5 gal)',
+        oemBrand: 'Lexus spec', oemPart: 'Premium unleaded 91 octane (RON 96) or higher required — tank 14.5 gal (55.0 L) reference',
+        rows: [
+          { brand: 'Lexus spec', part: 'Fuel (premium 91 required)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Fuel (premium 91 required)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2023 NX350/NX250 manual OMF6013U p.676 and 2025 manual OMF6037U p.718 agree, NX350 line specifically: <b>91 octane (RON 96) or higher, unleaded only, 14.5 gal reference tank</b>; 2025 Fuel information p.726: premium required, below 91 may damage engine and may void warranty, up to 15% ethanol only, no E30/E50/E85, methanol not recommended, no MMT, Top Tier strongly recommended. <b>Trap:</b> the NX250 in the same table is 87 — do not apply its fuel to the turbo car. Grey rows.'
+      },
+{
+        partId: 'engine-specs', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2023, y1: 2025,
+        title: 'Engine Specs — 2023–2025 Lexus NX 350 (T24A-FTS, 2393 cc, 87.5 x 99.5 mm)',
+        oemBrand: 'Lexus spec', oemPart: 'T24A-FTS 2.4L inline-4 turbo, 146.0 cu in (2393 cm3), bore x stroke 87.5 x 99.5 mm',
+        rows: [
+          { brand: 'Lexus spec', part: 'Engine specs T24A-FTS (reference)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Engine specs T24A-FTS (reference)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2023 OMF6013U p.676 and 2025 OMF6037U p.718, NX350 engine table identical: <b>T24A-FTS, 4-cylinder in line, 4-cycle gasoline with turbocharger, 2393 cm3, 3.44 x 3.91 in, valve clearance and drive belt tension both automatic adjustment</b>. NX250 A25A-FKS (2487 cm3, longer stroke) is a different engine in the adjacent table — no internals transfer. Compression, firing order and boost were not in these owner-book tables and are HELD. Grey reference rows.'
+      },
+{
+        partId: 'rear-differential-fluid', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2023, y1: 2025,
+        title: 'Rear Differential Fluid (AWD) — 2023–2025 Lexus NX 350 (LT 75W-85, 0.53 qt)',
+        oemBrand: 'Toyota Genuine (OEM spec)', oemPart: 'Toyota Genuine Differential gear oil LT 75W-85 or equivalent — 0.53 qt (0.50 L) reference',
+        rows: [
+          { brand: 'Toyota Genuine (OEM spec)', part: 'Toyota LT 75W-85 gear oil', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota Genuine (OEM spec)', part: 'Toyota LT 75W-85 gear oil', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2023 OMF6013U p.681 and 2025 OMF6037U p.723, Rear differential (AWD) identical: <b>LT 75W-85, 0.53 qt reference</b>. <b>Traps:</b> transfer is a separate 0.48 qt fill of the same oil (catalogued separately); the NX 350h rear electric motor takes ATF WS in its own book — never put ATF WS in this gas AWD differential, and never gear oil in the hybrid. Bottle part number, drain/fill plug gaskets and torque HELD. Grey rows.'
+      },
+{
+        partId: 'intercooler-coolant', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2023, y1: 2025,
+        title: 'Intercooler Coolant — 2023–2025 Lexus NX 350 (Separate Loop, 2.9 qt SLLC)',
+        oemBrand: 'Toyota Genuine (OEM spec)', oemPart: 'Toyota Super Long Life Coolant — intercooler loop 2.9 qt (2.7 L) reference',
+        rows: [
+          { brand: 'Toyota Genuine (OEM spec)', part: 'Toyota Super Long Life Coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota Genuine (OEM spec)', part: 'Toyota Super Long Life Coolant', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Both books read directly give the NX350 intercooler loop as <b>2.9 qt (2.7 L)</b>: 2023 OMF6013U cooling table and 2025 OMF6037U p.721, Toyota Super Long Life Coolant or similar non-silicate/non-amine/non-nitrite/non-borate long-life hybrid OAT, never plain water alone. <b>Year trap on the ENGINE loop, disclosed exactly:</b> the 2023 book prints gasoline engine 9.1 qt (8.6 L) with no towing split; the 2025 book prints 9.2 qt (8.7 L) with towing package and 8.3 qt (7.9 L) without — use your year and equipment, do not carry one book over the other. Separate intercooler reservoir, NX350 only (2025 p.556). Grey rows.'
+      },
+{
+        partId: 'turn-signal-bulb', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2023, y1: 2025,
+        title: 'Front Turn Signal — 2023–2025 Lexus NX 350 (BOTH: WY21W Bulb Type or LED Type)',
+        oemBrand: 'Lexus spec', oemPart: 'Bulb type: WY21W 21W amber wedge / LED type: LED assembly, dealer replacement',
+        rows: [
+          { brand: 'Lexus spec', part: 'Turn signal (verify WY21W vs LED)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Turn signal (verify WY21W vs LED)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Both designs. 2023 OMF6013U p.683 and 2025 OMF6037U p.725 bulb tables list ONE exterior bulb: <b>front turn signal WY21W, 21W, wedge base amber (bulb type)</b>. But 2025 p.712 also lists <b>front turn signal lights (LED type)</b> among dealer-replaced LED lights, and states lights other than front turn signal (bulb type) are LED. How to tell: a twist-out bulb base behind the lamp means WY21W (2025 p.714 procedure); no bulb base means LED assembly by VIN. Rear turn is LED. Do not order by year alone. Grey rows.'
+      },
+{
+        partId: 'headlight-bulb', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'Headlight Bulbs — 2025 Lexus NX 350 (LED, No Replaceable Bulb)',
+        oemBrand: 'Lexus spec', oemPart: 'LED headlight assembly — no bulb number in manual table; assembly number HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U pp.712-713: headlight, front position/daytime running, side turn, front side marker and cornering (if equipped) are dealer-replaced, and <b>lights other than front turn signal (bulb type) each consist of a number of LEDs</b>. The p.725 bulb table contains no headlight bulb. Any halogen or HID bulb listing for this car is a catalog error. Temporary lens condensation is not by itself a malfunction. Assembly numbers by trim/VIN HELD. Grey rows.'
+      },
+{
+        partId: 'exterior-light-bulbs', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'Exterior Lights — 2025 Lexus NX 350 (All LED Except Bulb-Type Front Turn)',
+        oemBrand: 'Lexus spec', oemPart: 'LED exterior lamps; only bulb-table entry is front turn WY21W (bulb type)',
+        rows: [
+          { brand: 'Lexus spec', part: 'LED lamp assemblies (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'LED lamp assemblies (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U pp.712-713 and p.725 read together: the complete bulb table is one line (WY21W bulb-type front turn), everything else LED — headlight, DRL/position, side turn, markers, fog, cornering if equipped, stop/tail, backup, rear turn, high-mount stop, license. Lexus warns certain bulbs sit on overload-prevention circuits and non-genuine or wrong parts may be unusable. A full bulb kit sold for this NX is wrong. Grey rows.'
+      },
+{
+        partId: 'license-plate-bulb', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'License Plate Lights — 2025 Lexus NX 350 (LED, Not W5W)',
+        oemBrand: 'Lexus spec', oemPart: 'LED license plate lights — assembly number HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'LED license lamp (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'LED license lamp (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U p.713 lists license plate lights among dealer-replaced LED lights; no W5W/194 wedge appears in the p.725 bulb table. Do not transfer older NX or RAV4 wedge bulbs. Check fuse and connector before condemning the assembly. Number HELD pending a Lexus catalog read by VIN. Grey rows.'
+      },
+{
+        partId: 'brake-light-bulb', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'Stop / Tail Lights — 2025 Lexus NX 350 (LED Assemblies)',
+        oemBrand: 'Lexus spec', oemPart: 'LED stop/tail, rear turn, backup and high-mount stoplight — numbers HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'LED tail lamp assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'LED tail lamp assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U pp.712-713: stop/tail, rear side marker, backup, rear turn signal and high mounted stoplight are all LED dealer-replacement items, with no bulb numbers in the p.725 table. Full-width blade lamp equipment varies — order by VIN and side, never a generic bulb. Grey rows.'
+      },
+{
+        partId: 'fog-light', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'Front Fog Lights — 2025 Lexus NX 350 (LED, If Equipped)',
+        oemBrand: 'Lexus spec', oemPart: 'LED front fog lights — no bulb number; assembly HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'LED fog lamp (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'LED fog lamp (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U p.712 lists front fog lights (and cornering lights if equipped) in the LED dealer-replacement list. No H11/H16 bulb is printed for this car. Confirm the car actually has fog/cornering equipment before ordering anything. Grey rows.'
+      },
+{
+        partId: 'spare-tire', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2023, y1: 2025,
+        title: 'Compact Spare Tire — 2023–2025 Lexus NX 350 Type A (T165/90D18 107M, 60 psi)',
+        oemBrand: 'Lexus spec', oemPart: 'T165/90D18 107M on 18 x 4T spare wheel, 60 psi — Type A equipment only',
+        rows: [
+          { brand: 'Lexus spec', part: 'Compact spare T165/90D18 107M', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Compact spare T165/90D18 107M', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2023 OMF6013U p.682 and 2025 OMF6037U p.724, Type A only: <b>T165/90D18 107M, 60 psi (420 kPa), 18 x 4T wheel</b>, alongside 235/60R18 103H road tires. <b>Equipment trap:</b> Type B (18 in) and Type C (20 in) tables print no spare — those cars may carry the emergency puncture kit instead; look under the floor before ordering. 2025 book: spare has no TPMS transmitter, 50 mph maximum, no chains, no towing with it fitted. Grey rows.'
+      },
+{
+        partId: 'tire-repair-kit', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'Emergency Tire Puncture Kit — 2025 Lexus NX 350 (Kit-Equipped Cars, Sealant One Use)',
+        oemBrand: 'Lexus spec', oemPart: 'Vehicle-specific emergency puncture kit with 12V compressor and one-use sealant — number HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'Emergency puncture kit (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Emergency puncture kit (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U p.638 onward: kit is made exclusively for this vehicle, tread nail/screw punctures only, do not remove the object first, compressor is 12V DC vehicle use, <b>sealant can be used only once and not past its expiry date</b>. After sealant use Lexus directs replacing the TPMS valve/transmitter when the tire is repaired or replaced, and no towing on a kit-repaired tire. Not every NX 350 has this kit — Type A cars have a compact spare. Kit/sealant numbers HELD. Grey rows.'
+      },
+{
+        partId: 'wheel-rim', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2023, y1: 2025,
+        title: 'Wheels — 2023–2025 Lexus NX 350 (18 x 7.5J or 20 x 7.5J, Bolt-On)',
+        oemBrand: 'Lexus spec', oemPart: '18 x 7 1/2 J (235/60R18 103H) or 20 x 7 1/2 J (235/50R20 100V); spare 18 x 4T Type A',
+        rows: [
+          { brand: 'Lexus spec', part: 'Wheel 18x7.5J / 20x7.5J (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Wheel 18x7.5J / 20x7.5J (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2023 OMF6013U pp.682-683 and 2025 OMF6037U pp.724-725 agree: Types A/B <b>18 x 7.5J, 235/60R18 103H</b>; Type C <b>20 x 7.5J, 235/50R20 100V</b>; all 33 psi cold, wheel bolt torque 103 ft-lbf (140 Nm) every type. High-speed add differs: plus 3 psi on 18 in, plus 6 psi on 20 in above 100 mph where legal, never over sidewall max. Offset, bolt pattern and wheel part numbers were not in these tables and are HELD — do not guess RAV4 fitment, this car uses wheel bolts. Grey rows.'
+      },
+{
+        partId: 'washer-fluid', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'Washer Fluid — 2025 Lexus NX 350 (Washer Fluid Only, No Antifreeze or Soapy Water)',
+        oemBrand: 'Lexus spec', oemPart: 'Windshield washer fluid, diluted per bottle freezing label — capacity HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U p.564: add washer fluid when Windshield Washer Fluid Low displays; <b>do not use soapy water or engine antifreeze</b> (streaking and pump damage), dilute per the freezing temperatures on the bottle label, do not add with engine hot or running because the alcohol can catch fire if spilled. Front and rear washers share the tank shown in the NX350 engine compartment diagram p.551-era section. Reservoir capacity not printed in pages read, HELD. Grey rows.'
+      },
+{
+        partId: 'fuses-relays', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'Fuses — 2025 Lexus NX 350 (Three Boxes; Amperage on Lid, Genuine or Equivalent)',
+        oemBrand: 'Lexus spec', oemPart: 'Engine compartment Type A/B plus left instrument panel — ratings on fuse box lid',
+        rows: [
+          { brand: 'Lexus spec', part: 'Fuses (match lid amperage)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Fuses (match lid amperage)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U pp.709-711: engine compartment fuse box in Type A and Type B forms plus left-side instrument panel box; only some fuses come out with the pull-out tool, <b>amperage is on the fuse box lid</b>, never higher amperage, never wire, genuine Lexus fuse or equivalent, do not modify boxes. If a replaced fuse blows again, find the overload. Fuse physical format and a circuit-by-circuit chart were not printed in the pages read — HELD rather than calling it Micro2 or mini on assumption; match the removed fuse in hand. Grey rows.'
+      },
+{
+        partId: 'fuel-filler-cap', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'Fuel Tank Cap — 2025 Lexus NX 350 (Screw Cap, Genuine Only; Number Held)',
+        oemBrand: 'Lexus spec', oemPart: 'Genuine Lexus fuel tank cap designed for this vehicle — part number HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'Fuel cap (genuine, number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Fuel cap (genuine, number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U refueling pp.180-183: this car HAS a turn-off fuel tank cap (not capless), turn slowly, wait for the whoosh to stop, tighten until it clicks per procedure; <b>if replacing, do not use anything but a genuine Lexus cap designed for your vehicle</b>. A loose cap triggers Check Fuel Cap and can light the malfunction lamp and fail I/M. Cap number not in owner book, HELD pending Lexus catalog by VIN. Grey rows.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'TPMS Valves / Transmitters — 2025 Lexus NX 350 (Unique ID, Registration Required; No. Held)',
+        oemBrand: 'Lexus spec', oemPart: 'Tire pressure warning valve and transmitter, unique ID code each — part number HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'TPMS transmitter (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'TPMS transmitter (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U tire pressure section: direct system with a valve/transmitter per road wheel, <b>each with a unique ID code that must be registered</b> or the system will not work; keep other TPMS wheels away during registration, always fit valve caps (water corrodes the valve), replace the transmitter after liquid sealant use, and the compact spare has none. Lexus warns non-genuine wheels may not work properly with the transmitters. Sensor number and frequency rested only on retailer listings this pass, so both are HELD — no 42607 number published. Grey rows.'
+      },
+{
+        partId: 'drive-belt', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2023, y1: 2025,
+        title: 'Drive Belt — 2023–2025 Lexus NX 350 (Automatic Tension; Belt Number Held)',
+        oemBrand: 'Lexus spec', oemPart: 'Accessory drive belt, automatic tension adjustment — belt/tensioner numbers HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'Drive belt (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Drive belt (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2023 OMF6013U p.676 and 2025 OMF6037U p.718 NX350 engine tables: <b>drive belt tension, automatic adjustment</b> — there is a belt and an automatic tensioner, no manual tension spec to set. <b>Traps:</b> hybrid NX 350h accessory layout differs and generic NX belt lists mix 2.0/2.5/V6-era cars; no Lexus or belt-maker catalog page naming the T24A-FTS NX 350 was read this pass, so length, rib count and numbers are HELD rather than copied from a listing. Inspect tensioner and pulleys with the belt. Grey rows.'
+      },
+{
+        partId: 'battery-charger', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2023, y1: 2025,
+        title: 'Battery Charging — 2023–2025 Lexus NX 350 (15A Quick / 5A Slow Max, 12.3V Open)',
+        oemBrand: 'Lexus spec', oemPart: 'Quick charge 15 A max, slow charge 5 A max; open voltage 12.3 V or higher at 68 F',
+        rows: [
+          { brand: 'Lexus spec', part: 'Battery charger (15A/5A limits)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Battery charger (15A/5A limits)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2023 OMF6013U p.680 and 2025 OMF6037U p.722 electrical tables identical: <b>open voltage 12.3 V or higher at 68 F after 30 seconds of high beams, specific gravity 1.25 or more, quick 15 A max, slow 5 A max</b>. 2025 p.560 onward: charge in an open area, disconnect the ground cable if charging installed, never use a battery with insufficient fluid. This is the 12V battery only — no hybrid traction battery on the gas NX 350. Grey rows.'
+      },
+{
+        partId: 'key-fob', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'Keys — 2025 Lexus NX 350 (Electronic + Mechanical, Card Key If Equipped; Nos. Held)',
+        oemBrand: 'Lexus spec', oemPart: 'Electronic key with mechanical key inside; card key equipment-dependent — numbers HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'Electronic key (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Electronic key (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U key types p.42 and pp.673-676: mechanical key stores inside the electronic key (and inside the card key if equipped, for problems only), inserts one way, new genuine mechanical keys are made by the dealer from another mechanical key and the key number plate. Unlocking with the mechanical key while armed sounds a 10-second pre-alarm. Fob, card key and blank numbers and frequencies HELD by VIN; fob battery is catalogued separately. Grey rows.'
+      },
+{
+        partId: 'coolant-reservoir', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2025, y1: 2025,
+        title: 'Coolant Reservoirs — 2025 Lexus NX 350 (TWO: Engine + Intercooler, NX350 Only)',
+        oemBrand: 'Lexus spec', oemPart: 'Separate engine and intercooler coolant reservoirs with FULL/LOW lines — numbers HELD',
+        rows: [
+          { brand: 'Lexus spec', part: 'Coolant reservoirs, pair (held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Lexus spec', part: 'Coolant reservoirs, pair (held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2025 OMF6037U pp.551-558: NX350 engine compartment labels <b>K intercooler coolant reservoir and L engine coolant reservoir</b>, plus radiator, condenser and a separate intercooler radiator; intercooler reservoir is marked NX350 only. Check both cold between FULL and LOW, never open either cap hot, US Toyota SLLC is 50 percent coolant / 50 percent deionized water (Canada 55/45). Ordering one generic NX reservoir risks the NX250 single-loop part. Reservoir and cap numbers HELD. Grey rows.'
+      },
+      // Batch 651: Toyota Grand Highlander gas depth — built 2026-12-10.
+{
+        partId: 'fuel', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Fuel — 2024 Toyota Grand Highlander Gas (87 AKI Minimum, E15 Max, No E85)',
+        oemBrand: 'Toyota spec', oemPart: 'Unleaded gasoline only, 87 AKI (RON 91) or higher, up to 15% ethanol',
+        rows: [
+          { brand: 'Toyota spec', part: 'Fuel (87 AKI min, E15 max)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Fuel (87 AKI min, E15 max)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Toyota 2024 Grand Highlander gasoline manual OM0E126U pp.519-520 and Fuel information pp.526-527: <b>unleaded only, 87 AKI (Research Octane Number 91) or higher</b>, ASTM D4814 in the U.S.A., Top Tier detergent gasoline strongly recommended. <b>Up to 15% ethanol only</b> — no E30, E50, E85 or flex-fuel, methanol not recommended, MMT not recommended, no leaded gasoline. This is the GAS book read directly; no Hybrid or Hybrid MAX fuel figure was transferred. Grey rows only.'
+      },
+{
+        partId: 'fuel-tank', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Fuel Tank — 2024 Toyota Grand Highlander Gas (17.8 gal Reference; Tank Number Held)',
+        oemBrand: 'Toyota spec', oemPart: '17.8 gal (67.5 L, 14.8 Imp. gal.) reference capacity — tank part number HELD',
+        rows: [
+          { brand: 'Toyota spec', part: 'Fuel tank 17.8 gal (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Fuel tank 17.8 gal (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.520 and the quick-reference page agree: <b>17.8 gal (67.5 L, 14.8 Imp. gal.) reference</b>. <b>Powertrain trap:</b> 17.2 gal (65 L) is the figure printed in the Grand Highlander HYBRID manual pages found this run — do not use the hybrid tank size or a hybrid tank for the gas car. Tank, pump and sender numbers were not verified in a Toyota EPC page this pass and are HELD. Do not top off the tank (p.232). Grey rows.'
+      },
+{
+        partId: 'fuel-filler-cap', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Fuel Filler Cap — 2024 Toyota Grand Highlander Gas (Screw-On Click Cap, Genuine Only; Number Held)',
+        oemBrand: 'Toyota spec', oemPart: 'Genuine Toyota screw-on fuel tank cap, click to close — part number HELD',
+        rows: [
+          { brand: 'Toyota spec', part: 'Fuel tank cap (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Fuel tank cap (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.232: this car HAS a removable cap — press the switch to open the filler door, turn the cap slowly, park it in the door holder, and on closing <b>turn until you hear a click</b>. A loose cap triggers the Check Fuel Cap message. Toyota warns to use <b>nothing but a genuine Toyota cap designed for this vehicle</b>. Not capless, whatever a generic catalog says. Cap number HELD pending EPC verification by VIN. Grey rows.'
+      },
+{
+        partId: 'engine-specs', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Engine Specs — 2024 Toyota Grand Highlander Gas (T24A-FTS 2.4L Turbo, 146.0 cu in)',
+        oemBrand: 'Toyota spec', oemPart: 'T24A-FTS, 87.5 x 99.5 mm, 2393 cm3, automatic valve clearance',
+        rows: [
+          { brand: 'Toyota spec', part: 'Engine specs T24A-FTS (reference)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Engine specs T24A-FTS (reference)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.519 Engine table, gas car only: <b>model T24A-FTS, 4-cylinder in line gasoline with turbocharger, bore and stroke 3.44 x 3.92 in (87.5 x 99.5 mm), displacement 146.0 cu in (2393 cm3), valve clearance automatic adjustment, drive belt tension automatic adjustment</b>. Engine number is stamped on the block and on the Certification Label. Same engine code as the Hybrid MAX does NOT make hybrid parts interchangeable — air filter and other numbers split by powertrain in this catalog. Grey rows, reference entry.'
+      },
+{
+        partId: 'drive-belt', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Drive Belt — 2024 Toyota Grand Highlander Gas (Automatic Tension; Belt Number Held)',
+        oemBrand: 'Toyota spec', oemPart: 'Drive belt tension: automatic adjustment — belt and tensioner numbers HELD',
+        rows: [
+          { brand: 'Toyota spec', part: 'Drive belt (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Drive belt (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.519 prints exactly one belt fact for the T24A-FTS gas car: <b>drive belt tension, automatic adjustment</b> — no manual tension spec to set. The owner book gives no belt length, rib count or part number, and no Toyota EPC or belt-maker page naming the gas Grand Highlander was verified this pass, so belt, tensioner and idler numbers are HELD rather than copied from a Highlander, Crown or Hybrid MAX listing. Inspect the auto-tensioner whenever the belt is off. Grey rows.'
+      },
+{
+        partId: 'intercooler-coolant', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Intercooler Coolant — 2024 Toyota Grand Highlander Gas (Separate Circuit, 3.3 qt Toyota SLLC)',
+        oemBrand: 'Toyota (OEM spec)', oemPart: 'Toyota Super Long Life Coolant — intercooler circuit 3.3 qt (3.1 L)',
+        rows: [
+          { brand: 'Toyota (OEM spec)', part: 'Toyota Super Long Life Coolant (intercooler)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota (OEM spec)', part: 'Toyota Super Long Life Coolant (intercooler)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.521 Cooling system: TWO capacities — gasoline engine <b>12.2 qt (11.5 L)</b> and <b>intercooler 3.3 qt (3.1 L, 2.7 Imp. qt.)</b>, both Toyota Super Long Life Coolant or similar non-silicate, non-amine, non-nitrite, non-borate long-life hybrid organic acid coolant; never plain water alone. P.438: the intercooler reservoir reads FULL/LOW cold, U.S. SLLC is 50% coolant / 50% deionized water. A coolant service that only does the engine circuit leaves this circuit untouched. Grey rows.'
+      },
+{
+        partId: 'coolant-reservoir', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Coolant Reservoirs — 2024 Toyota Grand Highlander Gas (TWO Tanks: MAX/MIN Engine, FULL/LOW Intercooler)',
+        oemBrand: 'Toyota spec', oemPart: 'Engine coolant reservoir + intercooler coolant reservoir, separate caps — numbers HELD',
+        rows: [
+          { brand: 'Toyota spec', part: 'Coolant reservoirs, pair (numbers held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Coolant reservoirs, pair (numbers held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.438 Checking the coolant shows both tanks: <b>engine coolant reservoir between MAX and MIN cold</b>, and <b>intercooler coolant reservoir between FULL and LOW cold</b>, each with its own reservoir cap, plus a separate radiator cap — none of the three comes off hot. How to tell them apart on the car: read the molded lines, MAX/MIN is engine, FULL/LOW is intercooler. If level drops soon after topping up, Toyota directs checking radiator, hoses, reservoir caps, drain cock and water pump. Tank and cap numbers HELD. Grey rows.'
+      },
+{
+        partId: 'lug-nuts', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Lug Nuts — 2024 Toyota Grand Highlander Gas (103 ft-lbf / 140 Nm; Nut Number Held)',
+        oemBrand: 'Toyota spec', oemPart: 'Wheel nut torque 103 ft-lbf (140 Nm, 14.3 kgf-m) — nut part number HELD',
+        rows: [
+          { brand: 'Toyota spec', part: 'Lug nut (number held, 103 ft-lbf)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Lug nut (number held, 103 ft-lbf)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.524, printed identically for Type A 18-inch and Type B 20-inch wheels, and repeated in the flat-tire section: <b>wheel nut torque 103 ft-lbf (140 Nm, 14.3 kgf-m)</b>. One torque for both wheel sizes on the gas car. Thread size, seat style and nut number are not in the owner book and were not EPC-verified this pass — HELD, do not order nuts by a regular Highlander listing on assumption. Check torque as soon as possible after a tire change. Grey rows.'
+      },
+{
+        partId: 'tire', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Tires — 2024 Toyota Grand Highlander Gas (255/65R18 111H or 255/55R20 107V, 35 psi)',
+        oemBrand: 'Toyota spec', oemPart: 'Type A 255/65R18 111H / Type B 255/55R20 107V — 35 psi front and rear',
+        rows: [
+          { brand: 'Toyota spec', part: '255/65R18 111H or 255/55R20 107V', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '255/65R18 111H or 255/55R20 107V', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.524 Tires and wheels, gas car: <b>Type A 255/65R18 111H</b> and <b>Type B 255/55R20 107V</b>, both <b>35 psi (240 kPa) front and rear cold</b>. The Type B table alone adds: above 100 mph where legal, add 1 psi front and rear, never over the sidewall maximum. Load indexes differ (111H vs 107V) — order by the size on your door label, not by trim guess. P.444: do not mix makes, models, tread patterns or constructions; any tire over 6 years old gets a qualified check. Grey rows.'
+      },
+{
+        partId: 'spare-tire', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Spare Tire — 2024 Toyota Grand Highlander Gas (Compact T165/90D18 107M, 60 psi)',
+        oemBrand: 'Toyota spec', oemPart: 'T165/90D18 107M compact spare, 60 psi (420 kPa), 18 x 4T wheel',
+        rows: [
+          { brand: 'Toyota spec', part: 'T165/90D18 107M spare', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'T165/90D18 107M spare', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.524: both Type A and Type B gas cars carry the same <b>T165/90D18 107M spare at 60 psi (420 kPa)</b> on an <b>18 x 4T</b> wheel — a real compact spare, not a sealant kit, and 25 psi higher than the road tires. P.529: TEMPORARY USE ONLY, temporary emergency use. P.444: <b>do not tow with the spare installed</b>, and check spare condition and pressure if it is not rotated. Tire and wheel numbers HELD. Grey rows.'
+      },
+{
+        partId: 'wheel-rim', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Wheels — 2024 Toyota Grand Highlander Gas (18 x 7.5J or 20 x 8J; Offset and Numbers Held)',
+        oemBrand: 'Toyota spec', oemPart: '18 x 7.5J (Type A) / 20 x 8J (Type B), spare 18 x 4T',
+        rows: [
+          { brand: 'Toyota spec', part: 'Wheel 18x7.5J or 20x8J (numbers held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Wheel 18x7.5J or 20x8J (numbers held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.524: <b>Type A wheel 18 x 7.5J, Type B wheel 20 x 8J, spare 18 x 4T either way</b>, wheel nut torque 103 ft-lbf for both. P.518 tread also splits by wheel: 18-inch cars 67.5 in front / 67.9 in rear, 20-inch cars 67.1 / 67.5 in — proof the two fitments are not a simple swap on paper. Bolt pattern, offset, center bore and wheel numbers are not in the owner book and are HELD rather than copied from Highlander fitment charts. P.446: non-genuine wheels can upset the tire pressure warning system. Grey rows.'
+      },
+{
+        partId: 'tpms-sensor', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'TPMS Sensors — 2024 Toyota Grand Highlander Gas (Valve Transmitters, ID Registration; Number Held)',
+        oemBrand: 'Toyota spec', oemPart: 'Tire pressure warning valves and transmitters, 2-type warning — sensor number HELD',
+        rows: [
+          { brand: 'Toyota spec', part: 'TPMS valve transmitter (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'TPMS valve transmitter (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U pp.445-446: direct system using <b>tire pressure warning valves and transmitters</b>, a 2-type warning (Adjust Pressure normal warning vs Immediately Check tire when Safe emergency warning), pressures displayable on the multi-information display. It will not work right if a transmitter ID code is not registered in the warning computer, and wheel position registration is required after rotation (p.448, referenced p.444). <b>Number HELD on purpose:</b> searches returned only multi-number aftermarket sensor listings claiming many Toyota OE numbers at once — none was a Toyota EPC page for this gas car, so no 42607 number or frequency is published here. Grey rows.'
+      },
+{
+        partId: 'turn-signal-bulb', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Front Turn Signal / Parking — 2024 Toyota Grand Highlander Gas (7444NA Bulb Type OR LED Type)',
+        oemBrand: 'Toyota spec', oemPart: 'Bulb type: 7444NA 28/8 W amber wedge / LED type: dealer assembly',
+        rows: [
+          { brand: 'Toyota spec', part: '7444NA (bulb type only)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: '7444NA (bulb type only)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Both designs, per OM0E126U. P.525 Light bulbs chart lists exactly ONE replaceable bulb for the whole car: <b>front turn signal/parking lights (bulb type) 7444NA, 28/8 W, wedge base amber</b>, changed by twisting the bulb base counterclockwise (p.466). The same p.466 list names <b>front turn signal lights/parking lights (LED type)</b> as dealer-replaced LED. How to tell: if there is a twist-out bulb base behind the lamp it takes the 7444NA; if not, it is the LED unit and no bulb will fix it. Check before ordering. Grey rows.'
+      },
+{
+        partId: 'headlight-bulb', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Headlights — 2024 Toyota Grand Highlander Gas (LED, No Replaceable Bulb; Assembly Numbers Held)',
+        oemBrand: 'Toyota spec', oemPart: 'LED headlights and daytime running lights — no bulb number, assembly by VIN',
+        rows: [
+          { brand: 'Toyota spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.466: headlights and daytime running lights are on the have-it-replaced-by-your-Toyota-dealer list, and <b>the lights other than the front turn signal/parking lights (bulb type) each consist of a number of LEDs</b>. The p.525 bulb chart prints no headlight bulb at all. Any halogen or HID bulb matched to this car by year is a catalog error. Aim is by vertical bolts A and B turned equally with a Phillips screwdriver (pp.465-466), full tank and correct tire pressure first. Assembly numbers HELD, order by VIN and equipment. Grey rows.'
+      },
+{
+        partId: 'fog-light', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Front Fog Lights — 2024 Toyota Grand Highlander Gas (LED If Equipped, No Bulb)',
+        oemBrand: 'Toyota spec', oemPart: 'LED front fog lights if equipped — assembly numbers HELD',
+        rows: [
+          { brand: 'Toyota spec', part: 'LED fog lamp (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'LED fog lamp (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.466 dealer-replaced LED list includes <b>front fog lights (if equipped)</b> and front side marker lights; the p.525 chart gives no fog bulb. Equipment split matters: confirm the car actually has fog lamps and the switch (fog light switch, p.223 in the contents) before ordering anything, and never order a halogen fog bulb from a regular Highlander listing. Lamp, bezel and harness numbers HELD pending EPC by VIN. Grey rows.'
+      },
+{
+        partId: 'brake-light-bulb', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Stop Lights — 2024 Toyota Grand Highlander Gas (LED Stop / Rear Turn + High-Mount, No Bulbs)',
+        oemBrand: 'Toyota spec', oemPart: 'LED stop lights, rear turn signals and high mounted stoplight',
+        rows: [
+          { brand: 'Toyota spec', part: 'LED stop lamp (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'LED stop lamp (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.466: <b>stop lights/rear turn signal lights</b> and the <b>high mounted stoplight</b> are dealer-replaced, and every light except the bulb-type front turn/parking lamp consists of a number of LEDs. No stop or rear turn bulb appears in the p.525 chart — the 7444NA is FRONT bulb-type only, never a rear fix. If some LEDs in a unit are out, Toyota directs replacing the light, not opening it. Assembly numbers HELD. Grey rows.'
+      },
+{
+        partId: 'license-plate-bulb', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'License Plate Lights — 2024 Toyota Grand Highlander Gas (LED, No W5W Bulb)',
+        oemBrand: 'Toyota spec', oemPart: 'LED license plate lights — no replaceable bulb number',
+        rows: [
+          { brand: 'Toyota spec', part: 'LED license lamp (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'LED license lamp (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.466 puts <b>license plate lights</b> (and outer foot lights if equipped) on the dealer-replaced LED list; p.525 prints no license bulb. <b>Trap:</b> generic bulb charts hand this car a W5W/194-style wedge bulb by habit — the gas Grand Highlander own manual contradicts that. A dead license light is a unit, wiring or fuse diagnosis, not a bulb swap. Unit number HELD. Grey rows.'
+      },
+{
+        partId: 'tail-light-assembly', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Tail / Back-Up Lights — 2024 Toyota Grand Highlander Gas (All LED Assemblies; Numbers Held)',
+        oemBrand: 'Toyota spec', oemPart: 'LED tail lights, back-up lights, rear side markers — by VIN',
+        rows: [
+          { brand: 'Toyota spec', part: 'LED tail lamp assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'LED tail lamp assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.466 dealer-replaced list: <b>tail lights, back-up lights, rear side marker lights</b>, plus side turn signal lights — all LED per the same page, none in the p.525 bulb chart. Temporary condensation inside a lens is not a malfunction; large drops or standing water inside is the dealer-visit line (p.466). Left/right, body vs back-door and trim splits were not EPC-verified this pass, so assembly numbers are HELD rather than guessed from Highlander or Hybrid listings. Grey rows.'
+      },
+{
+        partId: 'power-steering-fluid', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Power Steering Fluid — 2024 Toyota Grand Highlander Gas (None: EPS Electric Motor)',
+        oemBrand: 'Toyota spec', oemPart: 'EPS electric power steering — no hydraulic fluid service in the manual',
+        rows: [
+          { brand: 'Toyota spec', part: 'No power steering fluid (EPS)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'No power steering fluid (EPS)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U driving assist section pp.354-355: <b>EPS (Electric Power Steering) employs an electric motor</b> to reduce steering effort, with thermal protection that can make the wheel feel heavy after frequent input and recovers within about 10 minutes. P.523 steering spec is free play only: <b>less than 1.2 in (30 mm)</b> — no fluid type, capacity or reservoir appears anywhere in the specifications. Power steering fluid, pump or hose listings for this car are catalog errors; diagnose power, grounds and the EPS unit. Grey rows are placeholders only.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'A/C Refrigerant — 2024 Toyota Grand Highlander Gas (Flammable Refrigerant Label; Type and Charge Held)',
+        oemBrand: 'Toyota spec', oemPart: 'Refrigerant and lubricant type on the underhood label — type/charge HELD',
+        rows: [
+          { brand: 'Toyota spec', part: 'Refrigerant (read label, type held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Refrigerant (read label, type held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.372: a label regarding the air conditioning refrigerant is attached in the engine compartment, and its symbols mean caution, air conditioning system, <b>lubricant type</b>, <b>requires registered technician</b>, and <b>flammable refrigerant</b>. Honest hold: the owner book never names the refrigerant, the oil or the charge weight in the pages read, so none is published here and no Hybrid or Highlander charge was transferred. Read the label on the car before connecting equipment; Toyota also directs that a replaced evaporator must be new (p.372). Grey rows.'
+      },
+{
+        partId: 'fuses-relays', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Fuses — 2024 Toyota Grand Highlander Gas (Many Types, Amperage on Box Lid; Kit Number Held)',
+        oemBrand: 'Toyota spec', oemPart: 'Genuine Toyota fuse or equivalent, rating from the fuse box lid',
+        rows: [
+          { brand: 'Toyota spec', part: 'Fuses (match type and rating)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Fuses (match type and rating)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U pp.463-464 Checking and replacing fuses: <b>many types of fuse are used on this vehicle</b> (the book illustrates Types A through D), replace a blown fuse with the appropriate amperage rating found on the fuse box lid, always a genuine Toyota fuse or equivalent, never a higher rating, never wire. If the new fuse blows again, have the overload cause found. Because the book shows multiple fuse body types, a single-type assortment may not cover this car — match the pulled fuse body and rating. No fuse part numbers are printed; HELD. Grey rows.'
+      },
+{
+        partId: 'washer-fluid', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2024,
+        title: 'Washer Fluid — 2024 Toyota Grand Highlander Gas (Washer Fluid Only, Dilute Per Bottle Label)',
+        oemBrand: 'Toyota spec', oemPart: 'Windshield washer fluid — never soapy water or engine antifreeze',
+        rows: [
+          { brand: 'Toyota spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'Toyota spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'OM0E126U p.442 Washer fluid: if a washer does not work or the warning message appears the tank may be empty; <b>do not use soapy water or engine antifreeze</b> (streaking and pump damage), dilute with water as necessary per the freezing temperatures on the bottle label, and do not add it with the engine hot or running because washer fluid contains alcohol. Tank capacity and a Toyota fluid part number are not printed in the pages read and are HELD. Front and rear washers are covered at pp.224 and 229. Grey rows.'
+      },
+      // Batch 652: Chevrolet Corvette C8 depth — built 2026-12-10.
+{
+        partId: 'fuel', make: 'Chevrolet', model: 'Corvette', y0: 2022, y1: 2024,
+        title: 'Fuel — 2022–2024 Chevrolet Corvette C8 (91 Octane REQUIRED, E15 Max; 93+ on Track)',
+        oemBrand: 'GM spec', oemPart: 'Premium unleaded ASTM D4814, 91 (R+M)/2 or greater required — tank 18.5 gal (70.0 L)',
+        rows: [
+          { brand: 'GM spec', part: 'Fuel (91 min, 93+ track)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Fuel (91 min, 93+ track)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2022 manual (84570408 A) and 2024 manual (84948178 A) p.227 agree: <b>premium unleaded, 91 or greater, is required</b> — a warranty condition, not a recommendation; no E85/FlexFuel, nothing over 15% ethanol, no methanol or MMT. Tank <b>18.5 gal (70.0 L)</b> both books (2022 p.304, 2024 p.326), one figure for Stingray, Z06 and E-Ray. <b>Track trap:</b> 2024 p.161 requires <b>93 octane or higher</b> for track events, and warns some high-octane race fuels carry damaging additives — 91 street fuel is not track fuel. TOP TIER recommended. Grey rows only.'
+      },
+{
+        partId: 'engine-oil', make: 'Chevrolet', model: 'Corvette', engine: '6.2L LT2 V8', y0: 2022, y1: 2022,
+        title: 'Engine Oil — 2022 Chevrolet Corvette LT2 (0W-40 dexos2, 7.5 qt Dry Sump)',
+        oemBrand: 'GM spec (Mobil 1 recommended)', oemPart: 'SAE 0W-40 meeting dexos2 — 7.5 qt (7.1 L) with filter',
+        rows: [
+          { brand: 'GM spec (Mobil 1 recommended)', part: '0W-40 dexos2 full synthetic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec (Mobil 1 recommended)', part: '0W-40 dexos2 full synthetic', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2022 manual Engine Oil section and p.300 fluids table: <b>SAE 0W-40, dexos2 specification, Mobil 1 dexos2 full synthetic recommended; 7.5 qt with filter</b> (p.304). <b>Spec-name trap:</b> the 2024 book rewords this engine to dexosR (its own entry) — same viscosity and capacity, different GM spec name by year, so buy to your year book. The manual names no retail product line (ESP, Supercar or otherwise), so none is headlined here. Dry sump: check warm, engine idling, never cold. PF64 filter catalogued separately. Grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Chevrolet', model: 'Corvette', engine: '6.2L LT2 V8', y0: 2024, y1: 2024,
+        title: 'Engine Oil — 2024 Chevrolet Corvette LT2 Stingray/E-Ray (0W-40 dexosR, 7.5 qt)',
+        oemBrand: 'GM spec (Mobil 1 recommended)', oemPart: 'SAE 0W-40 meeting dexosR — 7.5 qt (7.1 L) with filter, dry sump',
+        rows: [
+          { brand: 'GM spec (Mobil 1 recommended)', part: '0W-40 dexosR full synthetic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec (Mobil 1 recommended)', part: '0W-40 dexosR full synthetic', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual pp.249-252 and p.320: <b>SAE 0W-40 dexosR, Mobil 1 dexosR full synthetic recommended, 7.5 qt with filter</b> (p.326), Stingray and E-Ray alike — the hybrid takes no special engine oil. Dry-sump procedure is the trap: warm to at least 175 F (80 C), check <b>while running at idle</b>; a cold dipstick can read empty on a full engine because oil seeps back to the pan, and GM says never add oil on a cold reading. One drain plug, O-ring seal, <b>18 lb-ft (25 Nm)</b>; filter 3/4 to 1 turn after gasket contact. Oil life system, at least yearly. Grey rows.'
+      },
+{
+        partId: 'engine-oil', make: 'Chevrolet', model: 'Corvette', engine: '5.5L LT6 V8 (Z06)', y0: 2024, y1: 2024,
+        title: 'Engine Oil — 2024 Chevrolet Corvette Z06 LT6 (5W-50 dexosR, 8.0 qt — Not LT2 0W-40)',
+        oemBrand: 'GM spec (Mobil 1 recommended)', oemPart: 'SAE 5W-50 meeting dexosR — 8.0 qt (7.6 L) with filter, dry sump',
+        rows: [
+          { brand: 'GM spec (Mobil 1 recommended)', part: '5W-50 dexosR full synthetic', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec (Mobil 1 recommended)', part: '5W-50 dexosR full synthetic', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual pp.246-248: <b>SAE 5W-50 dexosR</b>, Mobil 1 dexosR recommended, <b>8.0 qt with filter</b> (p.326) — thicker oil and half a quart more than the LT2. <b>Dangerous traps:</b> at least one manual-summary site prints 0W-30 for the Z06, and generic C8 guides print the LT2 0W-40 for every car; both are wrong against GM. The LT6 also services differently: <b>TWO drain plugs</b> (oil tank plus crankcase, each with an O-ring, crankcase plug 18 lb-ft) and a <b>cartridge filter element under a cap</b> torqued 18 lb-ft with a new seal ring, not the LT2 spin-on. Check warm at idle only. Scoped 2024, the LT6 year directly read; 2023 Z06 not stretched in. Grey rows.'
+      },
+{
+        partId: 'oil-filter', make: 'Chevrolet', model: 'Corvette', engine: '5.5L LT6 V8 (Z06)', y0: 2024, y1: 2024,
+        title: 'Oil Filter — 2024 Chevrolet Corvette Z06 LT6 (ACDelco PF2269G Cartridge, GM 12730579)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'PF2269G (GM 12730579) cartridge element',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'ACDelco PF2269G', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'ACDelco PF2269G', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual Maintenance Replacement Parts p.321, engine-labeled: <b>LT6 Z06 12730579 / PF2269G</b> versus LT2 12706595 / PF64. The p.248 procedure shows why they cannot swap: the LT6 is a <b>filter element under a removable cap</b>, new cap seal ring every time, cap torqued <b>18 lb-ft (25 Nm)</b>; the LT2 PF64 is a spin-on. A PF64 sold for a Z06 by year alone is a catalog error. Seal ring and cap numbers HELD. Grey rows.'
+      },
+{
+        partId: 'spark-plugs', make: 'Chevrolet', model: 'Corvette', engine: '5.5L LT6 V8 (Z06)', y0: 2024, y1: 2024,
+        title: 'Spark Plugs — 2024 Chevrolet Corvette Z06 LT6 (ACDelco 41-155-IP, Gap 0.65-0.75 mm)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '41-155-IP (GM 12672174) — set of 8, gap 0.65-0.75 mm (0.026-0.030 in)',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'ACDelco 41-155-IP (x8)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'ACDelco 41-155-IP (x8)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual p.321: <b>LT6 spark plug 12672174 / 41-155-IP</b>; p.327 gap <b>0.65-0.75 mm</b>, far tighter than the LT2 0.95-1.10 mm, and GM says gaps are preset and re-gapping is not recommended. Schedule p.317: plugs every 97,500 mi, inspect wires/boots. <b>Trap:</b> the LT2 41-149 already in this catalog is a different plug at a different gap — flat-plane LT6 parts never come off a Stingray listing. Torque HELD (service-manual data). Grey rows.'
+      },
+{
+        partId: 'engine-air-filter', make: 'Chevrolet', model: 'Corvette', engine: '5.5L LT6 V8 (Z06)', y0: 2024, y1: 2024,
+        title: 'Engine Air Filters — 2024 Chevrolet Corvette Z06 LT6 (TWO ACDelco A3249C, GM 84378662)',
+        oemBrand: 'ACDelco (OEM)', oemPart: 'A3249C (GM 84378662) — quantity of two required per vehicle',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'ACDelco A3249C (x2)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'ACDelco A3249C (x2)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual p.321 with its footnote: <b>LT6 Z06 84378662 / A3249C, quantity of two required per vehicle</b>; LT2 Stingray/E-Ray is 84321605 / A3239C. <b>Conflict carried honestly:</b> the 2022 LT2-only book (p.300) and the 2020 book print 84378662 / A3249C for the LT2 — the existing LT2 entry already presents both figures, and this Z06 entry does not settle that LT2 question. Seasonal note p.318: inspect and clear the Z06/E-Ray airbox of leaves and debris. Order a pair, not one. Grey rows.'
+      },
+{
+        partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Corvette', engine: '5.5L LT6 V8 (Z06)', y0: 2024, y1: 2024,
+        title: 'Engine Coolant — 2024 Chevrolet Corvette Z06 LT6 (DEX-COOL 40/60, 24.8 qt System)',
+        oemBrand: 'GM spec', oemPart: 'DEX-COOL 40/60 coolant/water — whole system 24.8 qt (23.5 L)',
+        rows: [
+          { brand: 'GM spec', part: 'DEX-COOL coolant', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'DEX-COOL coolant', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual p.320 fluids table (40/60 DEX-COOL, all engines) and p.325 capacities: <b>LT6 Z06 cooling system 23.5 L (24.8 qt)</b> — over two quarts more than an LT2 with the Performance Package (22.7 qt) and three more than without (21.7 qt), so the existing LT2 coolant entry must not size a Z06 order. Track section p.161: hold the 40% DEX-COOL / 60% water mix to optimize performance; it is not 50/50. Schedule: drain and fill every 150,000 mi or six years. Whole-system figure, not a drain-and-fill amount. Grey rows.'
+      },
+{
+        partId: 'transmission-filter', make: 'Chevrolet', model: 'Corvette', y0: 2022, y1: 2024,
+        title: 'DCT External Canister Filter Kit — 2022–2024 Chevrolet Corvette C8 (GM 24045729; First at 7,500 mi)',
+        oemBrand: 'GM (OEM)', oemPart: 'External Transmission Filter Kit 24045729 (no ACDelco number printed)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'GM 24045729 DCT filter kit', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'GM 24045729 DCT filter kit', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Identical in the 2022 book p.301 and 2024 book p.321: <b>External Transmission Filter Kit 24045729</b>, one kit for Stingray, Z06 and E-Ray. 2024 schedule pp.316-317 is strict: <b>the initial canister filter change must be at 7,500 mi</b> — GM warns failure can damage the transmission and potentially void warranty — then every 22,500 mi, with the filter-life monitor and a REPLACE TRANSMISSION OIL FILTER SOON message. Track use: fluid and canister filter after every 24 hours (p.161). <b>Number trap:</b> GM bulletin PIP5709L lists early filter kit 24299326 for 2020-2021 cars; confirm supersession by VIN instead of assuming the numbers interchange. Grey rows.'
+      },
+{
+        partId: 'transmission-fluid', make: 'Chevrolet', model: 'Corvette', y0: 2020, y1: 2021,
+        title: 'DCT Fluid — 2020–2021 Chevrolet Corvette C8 M1L (ACDelco 10-4130, GM 19418016)',
+        oemBrand: 'ACDelco (OEM)', oemPart: '19418016 (ACDelco 10-4130) DCT fluid, US — capacity HELD',
+        rows: [
+          { brand: 'ACDelco (OEM)', part: 'ACDelco 10-4130 / 19418016', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM)', part: 'ACDelco 10-4130 / 19418016', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'GM bulletin PIP5709L via NHTSA (2020-2021 Corvette, M1L DCT) lists the serviceable fluid as <b>19418016, ACDelco 10-4130</b> (Canada 19418017 in earlier PIP5709 revisions). <b>Honest limits:</b> both owner books read (2022 p.300, 2024 p.320) refuse to name the DCT fluid at all — the table literally says see your dealer — and publish no DCT capacity, so the FFL-4 product name, bottle size and fill quantity circulating in secondary sources are HELD, and this entry is scoped to the bulletin years. No dipstick; 2024 schedule: fluid plus canister filter every 45,000 mi and at least every three years. Never DEXRON ATF in this dual-clutch box. Grey rows.'
+      },
+{
+        partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Corvette', y0: 2022, y1: 2024,
+        title: 'Front Wiper Blades — 2022–2024 Chevrolet Corvette C8 (GM 84566977 23.6 in / 84566978 20.7 in)',
+        oemBrand: 'GM (OEM)', oemPart: '84566977 driver 600 mm (23.6 in) / 84566978 passenger 525 mm (20.7 in)',
+        rows: [
+          { brand: 'GM (OEM)', part: 'GM 84566977 + 84566978', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM (OEM)', part: 'GM 84566977 + 84566978', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2022 manual p.301 and 2024 manual p.322, identical: <b>driver 84566977, 600 mm (23.6 in); passenger 84566978, 525 mm (20.7 in)</b>, no ACDelco numbers printed, same pair every variant. <b>Trap:</b> these are not clean 24/21-inch blades — a generic inch-rounded listing can be long enough to matter on this windshield, so match the GM numbers or the millimeter lengths. No rear wiper on a C8. Grey rows.'
+      },
+{
+        partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Corvette', y0: 2024, y1: 2024,
+        title: 'Power Steering Fluid — 2024 Chevrolet Corvette C8 (None: Electric Steering)',
+        oemBrand: 'GM spec', oemPart: 'Electric power steering — no fluid, no regular maintenance',
+        rows: [
+          { brand: 'GM spec', part: 'No power steering fluid (EPS)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'No power steering fluid (EPS)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual p.158, Electric Power Steering: <b>it does not have power steering fluid; regular maintenance is not required</b>. Assist can reduce if the wheel is held hard at full lock, and a malfunction means heavier effort, not a low reservoir. Any power steering fluid, pump or hose matched to a C8 is a catalog error — diagnose power, grounds and the rack. Grey rows are placeholders only.'
+      },
+{
+        partId: 'headlight-bulb', make: 'Chevrolet', model: 'Corvette', y0: 2022, y1: 2024,
+        title: 'Headlight and Exterior Bulbs — 2022–2024 Chevrolet Corvette C8 (ALL LED, No Bulbs)',
+        oemBrand: 'GM spec', oemPart: 'All LED lamps — assemblies only, by VIN',
+        rows: [
+          { brand: 'GM spec', part: 'LED lamp assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'LED lamp assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2022 manual Bulb Replacement section and 2024 manual p.271, same sentence: <b>this vehicle has all LED lamps; for replacement of any LED lighting assembly, contact your dealer</b>. Headlamp aim is preset (2024 p.271) and only crash damage should disturb it. There is no halogen, HID or turn-signal bulb to buy for this car — bulb-number listings matched by year are wrong. Assembly numbers by side and option HELD. Grey rows.'
+      },
+{
+        partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Corvette', y0: 2022, y1: 2024,
+        title: 'A/C Refrigerant — 2022–2024 Chevrolet Corvette C8 (Type and Charge on Underhood Label Only)',
+        oemBrand: 'GM spec', oemPart: 'Refrigerant type and amount HELD — read the underhood refrigerant label',
+        rows: [
+          { brand: 'GM spec', part: 'Refrigerant (by label)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'Refrigerant (by label)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: 'Both books deliberately withhold the figures: 2022 p.304 and 2024 p.325 say <b>for the air conditioning system refrigerant charge type and amount, see the refrigerant label under the hood</b>. So no R-1234yf/R-134a call and no ounce charge is published here from secondary guides — read the label on the car, which is the primary source GM points to. Related verified service: A/C desiccant every seven years (2024 p.318), its part number HELD. Grey rows.'
+      },
+{
+        partId: 'spare-tire', make: 'Chevrolet', model: 'Corvette', y0: 2024, y1: 2024,
+        title: 'Spare Tire — 2024 Chevrolet Corvette C8 (None: Run-Flats, 50 mi at Under 50 mph)',
+        oemBrand: 'GM spec', oemPart: 'No spare tire, no tire changing equipment — run-flat tires',
+        rows: [
+          { brand: 'GM spec', part: 'No spare (run-flat car)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'No spare (run-flat car)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual p.280: <b>there is no spare tire, no tire changing equipment, and no place to store a tire</b>. A deflated run-flat can be driven <b>up to 50 mi (80 km) at under 50 mph (80 km/h)</b>, then needs a run-flat servicing facility; to keep the feature, every replacement tire must also be a run-flat. <b>Trap:</b> donut spares and jack kits sold for a C8 have nowhere to live, and non-run-flat replacements silently delete your only flat-tire plan. TPMS sensor number HELD. Grey rows.'
+      },
+{
+        partId: 'tire', make: 'Chevrolet', model: 'Corvette', y0: 2024, y1: 2024,
+        title: 'Tires — 2024 Chevrolet Corvette Z06/E-Ray Widebody (275/30ZR20 Front / 345/25ZR21 Rear)',
+        oemBrand: 'GM spec', oemPart: '275/30ZR20 front / 345/25ZR21 rear — Pilot Sport 4 S ZP, Cup 2 R ZP (Z06) or All Season 4+ ZP (E-Ray)',
+        rows: [
+          { brand: 'GM spec', part: '275/30ZR20 + 345/25ZR21 ZP', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: '275/30ZR20 + 345/25ZR21 ZP', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual pp.281-282 and the p.288 high-speed table: the widebody fitment is <b>275/30ZR20 / 345/25ZR21</b> in three distinct tires — Pilot Sport 4 S ZP summer, <b>Cup 2 R ZP competition</b> (not for snow, ice or roads below 50 F; compounds can crack below 20 F), and All Season 4+ ZP. High-speed (140 mph+) cold pressures split by car, not just size: 4 S ZP is <b>38/42 psi on Z06 but 32/35 psi on E-Ray</b>; Cup 2 R 38/42; All Season 4+ 32/36. Normal pressure stays on the door placard. The existing 245/305 entry is Stingray only — sizes never cross. Grey rows.'
+      },
+{
+        partId: 'engine-specs', make: 'Chevrolet', model: 'Corvette', engine: '6.2L LT2 V8', y0: 2022, y1: 2024,
+        title: 'Engine Specs — 2022–2024 Chevrolet Corvette LT2 (11.5:1, VIN 4, Firing 1-8-7-2-6-5-4-3)',
+        oemBrand: 'GM spec', oemPart: '6.2L LT2, VIN code 4, 490 hp standard / 495 hp performance exhaust, 11.5:1',
+        rows: [
+          { brand: 'GM spec', part: 'LT2 specs (reference)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'LT2 specs (reference)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2022 manual p.305 and 2024 manual p.327 agree: <b>VIN code 4 (eighth character), dual clutch transmission, firing order 1-8-7-2-6-5-4-3, plug gap 0.95-1.10 mm, 11.5:1; 490 hp / 465 lb-ft standard exhaust, 495 hp / 470 lb-ft with performance exhaust</b>. The 5-hp split is exhaust equipment, not a different engine or tune to order parts by. E-Ray combined hybrid output is not in this engine table and is not headlined. Grey rows, reference entry.'
+      },
+{
+        partId: 'engine-specs', make: 'Chevrolet', model: 'Corvette', engine: '5.5L LT6 V8 (Z06)', y0: 2024, y1: 2024,
+        title: 'Engine Specs — 2024 Chevrolet Corvette Z06 LT6 (670 hp, 12.5:1, VIN 3, Firing 1-4-3-8-7-6-5-2)',
+        oemBrand: 'GM spec', oemPart: '5.5L LT6, VIN code 3, 670 hp, 460 lb-ft, 12.5:1',
+        rows: [
+          { brand: 'GM spec', part: 'LT6 specs (reference)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'LT6 specs (reference)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual p.327: <b>VIN code 3, 670 hp, 460 lb-ft, 5.5 L, 12.5:1, firing order 1-4-3-8-7-6-5-2, plug gap 0.65-0.75 mm</b>. That firing order is the flat-plane fingerprint — it shares nothing with the LT2 1-8-7-2-6-5-4-3, so coils, plugs and diagnostics never borrow Stingray data. Bore, stroke and redline were only in non-US GM spec sheets this pass and are not headlined. Grey rows, reference entry.'
+      },
+{
+        partId: 'front-axle-fluid', make: 'Chevrolet', model: 'Corvette', engine: '6.2L LT2 V8', y0: 2024, y1: 2024,
+        title: 'Front Hybrid Drive Unit Fluid — 2024 Chevrolet Corvette E-Ray ONLY (DEXRON ULV, 3.2 qt)',
+        oemBrand: 'GM spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid — 3.2 qt (3.0 L) after draining',
+        rows: [
+          { brand: 'GM spec', part: 'DEXRON ULV ATF', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'DEXRON ULV ATF', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual p.320: <b>front hybrid drive unit fluid (E-Ray) is DEXRON ULV ATF</b>; p.326 capacity <b>3.0 L (3.2 qt), footnoted after draining</b> — a service fill, not necessarily a dry fill. Severe schedule p.318: change every 45,000 mi; track section p.161: after every 15 hours of track use. <b>Critical trap:</b> this ULV belongs ONLY in the E-Ray front electric drive unit — the rear dual-clutch transmission takes its own dealer-specified DCT fluid, and swapping the two fluids is exactly the mistake this entry exists to prevent. Stingray and Z06 have no front drive unit. Grey rows.'
+      },
+{
+        partId: 'ev-system-coolant', make: 'Chevrolet', model: 'Corvette', engine: '6.2L LT2 V8', y0: 2024, y1: 2024,
+        title: 'Hybrid Coolants — 2024 Chevrolet Corvette E-Ray ONLY (ACDelco Premix 50/50, Two Loops)',
+        oemBrand: 'ACDelco (OEM spec)', oemPart: 'ACDelco Premix 50/50 de-ionized water/DEX-COOL — power electronics 1.5 qt, battery 2.1 qt',
+        rows: [
+          { brand: 'ACDelco (OEM spec)', part: 'ACDelco Premix 50/50', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'ACDelco (OEM spec)', part: 'ACDelco Premix 50/50', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual p.320: power electronic and rechargeable energy storage cooling use <b>only ACDelco Premix, 50/50 de-ionized water and DEX-COOL</b>; p.325 capacities <b>power electronics 1.4 L (1.5 qt), energy storage 2.0 L (2.1 qt)</b>. <b>Trap:</b> the engine loop on the same car is 40/60 DEX-COOL mixed with drinkable water — two different mixes in one car, and the hybrid loops get premix only, never tap-water dilution. Schedule p.317: hybrid coolants every 150,000 mi or five years (engine coolant is six years). Grey rows.'
+      },
+{
+        partId: 'car-battery-12v', make: 'Chevrolet', model: 'Corvette', engine: '6.2L LT2 V8', y0: 2024, y1: 2024,
+        title: '12V Battery — 2024 Chevrolet Corvette E-Ray (Lithium-Ion, GM-Approved Charger Only; No. Held)',
+        oemBrand: 'GM spec', oemPart: '12-volt lithium-ion battery (E-Ray) — part number, group and CCA HELD',
+        rows: [
+          { brand: 'GM spec', part: '12V lithium-ion (number held)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: '12V lithium-ion (number held)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual pp.266-267 separates the cars: a standard 12-volt lead acid battery, or the <b>E-Ray 12-volt lithium-ion battery</b>, which may be charged only with a <b>GM approved charger designed for lithium-ion batteries</b> — unapproved jump boxes, loose batteries or chargers carry an injury and vehicle-damage warning. <b>Trap:</b> do not drop a lead-acid/AGM Stingray battery or a generic tender into an E-Ray on a year-only listing. No battery number, group size or CCA is printed in the owner book for any variant, so all are HELD rather than copied from retailers. Grey rows.'
+      },
+{
+        partId: 'hybrid-battery-pack', make: 'Chevrolet', model: 'Corvette', engine: '6.2L LT2 V8', y0: 2024, y1: 2024,
+        title: 'High-Voltage Battery — 2024 Chevrolet Corvette E-Ray (Trained Technician Only; Specs Held)',
+        oemBrand: 'GM spec', oemPart: 'High voltage battery (E-Ray) — capacity and part number HELD',
+        rows: [
+          { brand: 'GM spec', part: 'HV battery (dealer service)', price: '—', where: 'Amazon', nolisting: true },
+          { brand: 'GM spec', part: 'HV battery (dealer service)', price: '—', where: 'eBay', nolisting: true },
+        ],
+        companion: '2024 manual pp.267-268: <b>only a trained service technician should inspect, test, or replace the high voltage battery</b>; a crash can shut the high-voltage system down (SERVICE VEHICLE SOON, dealer service before it operates again), and a moderately-to-severely crashed, flooded or burned car is stored outside at least 50 ft from anything combustible until inspected. Propulsion power may reduce in extreme cold. kWh, chemistry and pack number were not in the US owner book read and are HELD — no salvage-pack guidance is published here. Grey rows.'
+      },
     ];
     var PARTS = {};
     var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
@@ -118259,6 +119576,9 @@
       var h = '';
       if (anyListing) {
         h += '<p class="order-hint">🛒 Tap a button to open that part\'s listing and order it — the store ships it to you. Prices are live at the store.</p>';
+      }
+      if (anyListing) {
+        h += '<p class="affiliate-disclosure"><strong>Affiliate disclosure:</strong> The order buttons below are affiliate links to Amazon and eBay. If you buy through one, Redemption Mobile Service may earn a commission on the qualifying purchase — at no extra cost to you.</p>';
       }
       h += '<table class="compare"><thead><tr><th>Brand</th><th>Part #</th><th>Order</th></tr></thead><tbody>';
       for (var i = 0; i < rows.length; i++) {
