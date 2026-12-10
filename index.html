@@ -112,6 +112,18 @@
     table.compare tr.nolisting td.where span { font-weight: 700; }
     table.compare tr.gold-pick td { background: #fff6d5; border-bottom: 2px solid #d4af37; }
     .gold-badge { display: inline-block; margin-top: 5px; padding: 2px 9px; border-radius: 999px; background: #d4af37; color: #33270a; font-size: 11.5px; font-weight: 900; }
+    /* PICK PAGE BOX (De, 2026-12-09): the purple box directly under a part's
+       name on results whose part has a De's Pick SEO page — purple is the
+       color code for pick/SEO pages. The whole box is one tap target to the
+       pick page. See PICK_PAGES + pickBoxHtml() below and the PURPLE PICK
+       BOX standard in project.md. */
+    .pick-box {
+      display: block; margin-top: 10px; border-radius: 10px; padding: 10px 14px;
+      background: #5b21b6; color: #ffffff; text-decoration: none;
+    }
+    .pick-box:hover { background: #6d28d9; }
+    .pick-box .pick-box-t1 { display: block; font-size: 14.5px; font-weight: 900; letter-spacing: 0.03em; }
+    .pick-box .pick-box-t2 { display: block; font-size: 12.5px; font-weight: 600; opacity: 0.92; margin-top: 2px; }
     .pn-headline { background: #0f2439; color: #ffffff; border-radius: 10px; padding: 10px 14px; margin: 10px 0 0; border-left: 4px solid #b48327; }
     .pn-headline .pn-oem-label { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #fbbf24; }
     .pn-headline .pn-oem-num { font-size: 21px; font-weight: 900; line-height: 1.25; }
@@ -94665,9 +94677,60 @@
         '<span>\u{1F6E1} 12-month / 12,000-mile warranty on our labor &amp; workmanship (labor only \u2014 the part itself carries its maker\'s warranty)</span>' +
         '</div>';
     }
+    // PICK PAGE LINK (De, 2026-12-09 — the PURPLE PICK BOX standard, see
+    // project.md): when a result's part has a live De's Pick SEO page, a
+    // purple box renders directly under the part name and the whole box is
+    // one tap target to that page. Matching is by the part's identifiers —
+    // the Amazon ASIN of the pick's listing, the pick's part number in a
+    // buy row, or the entry's OEM number — the same render-time approach as
+    // GOLD_PICKS, so a future catalog entry for a wired part gets its box
+    // automatically with no per-entry edit. When a NEW pick page goes live,
+    // add its rule here (and only then — never wire a draft page). Copy
+    // rule: line 2 promises only what the page actually has — trim
+    // "video & " for a page with no video.
+    var PICK_PAGES = [
+      { url: 'toyota-prius-2010-2015-aisin-wpt-190-water-pump.html',
+        asin: 'B00DUR65LI', part: 'WPT-190',
+        line2: 'See the full story, video & install notes \u2192' },
+      { url: 'castrol-edge-extended-performance-5w-30.html',
+        asin: 'B00IPS3GMI', part: 'EDGE Extended Performance 5W-30',
+        line2: 'See the full story, video & install notes \u2192' },
+      { url: 'honda-k24-aluminum-valve-cover-12310-rdf-a01.html',
+        oem: '12310-RDF-A01', part: '12310-RDF-A01',
+        line2: 'See the full story, video & install notes \u2192' }
+    ];
+    function pickPageFor(e) {
+      var sets = [{ oemPart: e.oemPart, rows: e.rows || [] }];
+      if (e.qualifier && e.qualifier.options) {
+        for (var q = 0; q < e.qualifier.options.length; q++) {
+          sets.push({ oemPart: e.qualifier.options[q].oemPart, rows: e.qualifier.options[q].rows || [] });
+        }
+      }
+      for (var p = 0; p < PICK_PAGES.length; p++) {
+        var rule = PICK_PAGES[p];
+        for (var t = 0; t < sets.length; t++) {
+          var set = sets[t];
+          if (rule.oem && set.oemPart && String(set.oemPart).replace(/\s/g, '') === rule.oem.replace(/\s/g, '')) return rule;
+          var rows = set.rows;
+          for (var i = 0; i < rows.length; i++) {
+            var r = rows[i];
+            if (rule.asin && r.url && r.url.indexOf('/dp/' + rule.asin) !== -1) return rule;
+            if (rule.part && r.part && String(r.part).toUpperCase().indexOf(rule.part.toUpperCase()) !== -1) return rule;
+          }
+        }
+      }
+      return null;
+    }
+    function pickBoxHtml(e) {
+      var p = pickPageFor(e);
+      if (!p) return '';
+      return '<a class="pick-box" href="' + p.url + '"><span class="pick-box-t1">\u2605 DE\'S PICK</span>' +
+             '<span class="pick-box-t2">' + p.line2 + '</span></a>';
+    }
     function renderVerified(e) {
       var h = e.demo ? '<p style="margin:12px 0 0;"><span class="demo-badge">Demo entry — the finished format</span></p>' : '';
       h += '<div style="font-size:14.5px; font-weight:800; color:#0f2439; margin-top:8px;">' + esc(e.title) + '</div>';
+      h += pickBoxHtml(e);
       h += fitVerdictHtml(e);
       h += verifyLineHtml(e);
       if (!e.qualifier) {
