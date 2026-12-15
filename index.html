@@ -166,6 +166,7 @@ background: #5b21b6; color: #ffffff; text-decoration: none;
 table.compare td.where a.order-btn { display: inline-block; font-weight: 900; padding: 8px 14px; border-radius: 9px; text-decoration: none; font-size: 13.5px; white-space: nowrap; }
 table.compare td.where a.order-btn.amz { background: #e0a966; color: #1a1206; }
 table.compare td.where a.order-btn.ebay { background: #0f2439; color: #fff; border: 1px solid #334155; }
+table.compare td.where a.order-btn.best-price { outline:3px solid #5b21b6; outline-offset:2px; box-shadow:0 0 12px 2px rgba(139,92,246,.65), 0 0 3px 1px rgba(196,181,253,.9); background-image:linear-gradient(135deg, rgba(255,255,255,.28), rgba(255,255,255,0) 45%); }
 .order-hint { font-size: 13.5px; color: #92400e; font-weight: 700; margin: 10px 0 0; }
 .order-note { font-size: 12.5px; color: #64748b; margin: 8px 0 0; }
 .affiliate-disclosure { font-size: 14px; line-height: 1.5; color: #1c2b3a; background: #f3e7cd; border: 1px solid #b48327; border-radius: 10px; padding: 10px 14px; margin: 0 0 12px; }
@@ -3330,7 +3331,7 @@ url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/880170988880?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1', bestPrice: true },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/287761097715?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
@@ -23820,7 +23821,7 @@ rows: [
 { brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 { brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1', bestPrice: true },
 { brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/287761097715?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Motorcraft (OEM)', part: 'FL-2127', price: '—', where: 'eBay', nolisting: true }
@@ -254637,6 +254638,309 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this catalog\'s live 2022-2024 Golf R spark-plug entry is itself HELD for US cars, and no 2026 primary source read this run pins a plug number to the US 2026 car either, so there is nothing honest to carry as settled and no number is headlined rather than guessed. The live entry\'s record, stated as a candidate only: <b>VW 06Q 905 601 E = NGK SILFER8D7ES (stock 90781)</b> is cross-verified there for the EU R\'s DNFG engine, but the US cars\' engines are coded DSFE/DSFF in the US manual and <b>no NGK Part Finder or VW primary confirmation for the US codes was retrieved</b> — confirm by VIN at the dealer counter. Plug gap and tightening torque are likewise held (sources conflict). What the live entry verifies from VW\'s US schedule: the R\'s plug change interval is <b>40,000 miles / 4 years</b>, and the job quantity is a <b>set of 4</b>. <b>Traps:</b> the gen3 plug 06K905601D (NGK PLFER7A8EG) does NOT carry into the evo4, and 06Q905601<b>A</b> (SILFER8C7ES) is a different plug for the GTI-side codes — one letter changes the plug. Buy genuine — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 },
+// Batch 1105: Dodge Charger Daytona 2026 first layer — built 2026-12-15.
+{
+partId: 'engine-specs', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Electric Powertrain Specifications — 2026 Dodge Charger Daytona Scat Pack (400-Volt Dual-Motor AWD, 670 hp / 627 lb-ft, Front/Rear EDM — Verified For 2026)',
+oemBrand: 'Dodge spec', oemPart: '400-volt dual-motor AWD, front/rear Electric Drive Modules, 670 hp / 627 lb-ft, Scat Pack only, two-door coupe + four-door sedan (Stellantis Media 2026 releases + EPA FuelEconomy.gov 2026)',
+rows: [
+{ brand: 'Dodge spec', part: '400-volt dual-motor AWD, front/rear Electric Drive Modules, 670 hp / 627 lb-ft, Scat Pack only, two-door coupe + four-door sedan (Stellantis Media 2026 releases + EPA FuelEconomy.gov 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge spec', part: '400-volt dual-motor AWD, front/rear Electric Drive Modules, 670 hp / 627 lb-ft, Scat Pack only, two-door coupe + four-door sedan (Stellantis Media 2026 releases + EPA FuelEconomy.gov 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2026 from primary sources read first-hand this run. Stellantis Media, May 21, 2025 (the 2026 Daytona sedan debut release): the <b>2026 Dodge Charger Daytona Scat Pack is offered in both four-door sedan (new for 2026) and two-door coupe</b> with virtually all content the same, <b>\'all Charger Daytona models — both four-door and two-door — will be delivered from the factory with full horsepower unlocked. The 670-horsepower, 627 lb.-ft. of torque Dodge Charger Daytona Scat Pack ... reaching 0-60 mph in just 3.3 seconds\'</b>, built on the <b>STLA Large</b> platform with <b>\'an all-electric 400-volt dual motor system\'</b>, standard AWD, a standard mechanical limited-slip differential, and <b>standard PowerShot delivering an incremental 40 horsepower for 10 seconds</b>. Stellantis Media, March 9, 2026: <b>\'With front and rear electric drive modules (EDMs), the Charger Daytona Scat Pack\'s powertrain control module continuously manages the torque output at each axle. The rear EDM is fitted with a mechanical limited slip differential\'</b>, and its 2026 US lineup list prices exactly two Daytonas — <b>$59,995 two-door and $61,995 four-door, both 670-horsepower Scat Pack</b>. The EPA\'s 2026 detail page for the Scat Pack lists the motors as <b>250 and 250 kW DCPM</b>, drive All-Wheel Drive. <b>Trim fact, verified, not assumed: there is NO Daytona R/T in the 2026 US lineup</b> — the EPA page certifies R/T configurations (see the fuel entry), but no Stellantis 2026 US lineup source read this run offers one for sale; the 2026 R/T nameplate is the SIXPACK gas car, a different picker model. <b>Fences:</b> the gas SIXPACK figures (420/550 hp) are not this car\'s; battery capacity in kWh is HELD — no primary source read this run prints one for the 2026 car, so none is headlined. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Fuel / Energy — 2026 Dodge Charger Daytona Scat Pack (Electricity: EPA 86 MPGe / 267 mi On 305 Tires, 78 MPGe / 241 mi On 325 A/S, 72 MPGe / 223 mi On 325 Summer — Verified For 2026 On EPA)',
+oemBrand: 'Dodge spec', oemPart: 'Electricity — EPA 2026 Scat Pack: 305/35ZR20 86 MPGe combined (93 city / 79 hwy), 39 kWh/100 mi, 267 mi range; 325/35ZR20 Rear A/S 78 MPGe (82/73), 43 kWh/100 mi, 241 mi; 325/35ZR20 Rear 72 MPGe (77/68), 47 kWh/100 mi, 223 mi; charge time 10 hrs at 240V',
+rows: [
+{ brand: 'Dodge spec', part: 'Electricity — EPA 2026 Scat Pack: 305/35ZR20 86 MPGe combined (93 city / 79 hwy), 39 kWh/100 mi, 267 mi range; 325/35ZR20 Rear A/S 78 MPGe (82/73), 43 kWh/100 mi, 241 mi; 325/35ZR20 Rear 72 MPGe (77/68), 47 kWh/100 mi, 223 mi; charge time 10 hrs at 240V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge spec', part: 'Electricity — EPA 2026 Scat Pack: 305/35ZR20 86 MPGe combined (93 city / 79 hwy), 39 kWh/100 mi, 267 mi range; 325/35ZR20 Rear A/S 78 MPGe (82/73), 43 kWh/100 mi, 241 mi; 325/35ZR20 Rear 72 MPGe (77/68), 47 kWh/100 mi, 223 mi; charge time 10 hrs at 240V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2026 from a primary source read first-hand this run. EPA FuelEconomy.gov, 2026 Dodge Charger page: this car burns no fuel — its \'fuel\' is electricity, and the EPA rates the three <b>Charger Daytona Scat Pack AWD</b> configurations by tire: <b>305/35ZR20 — 86 MPGe combined / 93 city / 79 highway, 39 kWh/100 mi, 267 miles total range, $900 annual fuel cost; 325/35ZR20 Rear A/S — 78 MPGe / 82 / 73, 43 kWh/100 mi, 241 miles, $1,000; 325/35ZR20 Rear (summer) — 72 MPGe / 77 / 68, 47 kWh/100 mi, 223 miles, $1,050</b>. The EPA detail page adds <b>time to charge battery: 10 hrs at 240V</b>. Stellantis\'s own 2026 release headlines <b>\'Maximum range of 241 miles with ability to recharge from a 20 to 80% charge status in just 24 minutes on a Level 3 charger\'</b> — that 241-mile figure is the 325 A/S configuration\'s EPA rating; the 305-tire car is EPA-rated higher, so the configuration on YOUR car governs. <b>Disclosed, not headlined:</b> the same EPA page also certifies four Charger Daytona R/T AWD configurations (best 95 MPGe / 295 miles on 255/45R20) — but no Stellantis 2026 US lineup source read this run offers a Daytona R/T for sale (the 2026 Daytona is Scat Pack only; the R/T is the gas SIXPACK car), so the R/T figures are recorded here as an EPA certification record only, never as a buyable 2026 trim. <b>Trap:</b> the two gas Charger rows on the same EPA page (20 MPG Regular / 19 MPG Premium) belong to the SIXPACK cars — this EV takes no gasoline of any grade. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Dodge Charger Daytona (Mopar 10-Year/150,000-Mile OAT, MS.90032 — 14.5 qt / 13.9 L — CARRIED From The Live 2024–2025 Charger Daytona Layer)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion',
+rows: [
+{ brand: 'Mopar spec', part: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT (MS.90032) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026: no 2026 Charger Daytona owner\'s manual was reachable this run, so the spec and capacity are labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Charger Daytona coolant entry records, from the Charger books for both years, <b>Mopar Antifreeze/Coolant 10 Year/150,000 Mile (240,000 km) Formula OAT (Organic Additive Technology)</b>, cooling system capacity <b>14.5 qt (13.9 L)</b>, flush and replace at <b>10 years or 150,000 miles, whichever comes first</b>, conforming to <b>MS.90032</b> — with the book\'s caution that mixing in a non-OAT coolant can damage the vehicle, a non-OAT emergency fill must be drained, flushed and refilled with OAT by an authorized dealer as soon as possible, and propylene-glycol coolant is not recommended. This coolant loop also protects the high-voltage battery — the live entry records the manual\'s warning that continued coolant loss can damage it. The 2026 car is the same STLA Large EV with the same 400-volt dual-motor powertrain (verified for 2026 in the engine-specs entry). ⚠️ NEVER HOAT or \'globally compatible\' coolant in this car. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Dodge Charger Daytona (Mopar DOT 3, SAE J1703 — Replace Every 2 Years — CARRIED From The Live 2024–2025 Charger Daytona Layer)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar DOT 3, SAE J1703 — CARRIED from the live 2024–2025 Charger Daytona layer, see companion',
+rows: [
+{ brand: 'Mopar spec', part: 'Mopar DOT 3, SAE J1703 — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Mopar DOT 3, SAE J1703 — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026: no 2026 handbook brake-fluid line was read this run, so the spec and interval are labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Charger Daytona brake-fluid entry records, from the Charger book\'s Fluids and Lubricants table in both years, <b>\'Brake Fluid Master Cylinder — We recommend using Mopar® DOT 3, SAE J1703\'</b>, and the Maintenance Plan interval <b>\'Replace the brake fluid every 2 years\'</b>, time-based only, with no system capacity published — so none is printed here either. Use only new fluid or fluid from a tightly closed container. The 2026 car keeps the same brake-by-wire / regenerative-braking architecture the 2026 Stellantis release describes. <b>Traps:</b> do not upgrade this car to a DOT 4 product on generic EV advice, and do not import the Wagoneer S\'s plan — that car\'s book has NO brake-fluid replacement line; the 2-year interval is the Charger Daytona\'s own book speaking. Grey rows.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Electric Drive Module (EDM) Fluid — 2026 Dodge Charger Daytona (Mopar ATF+e, MS-A1465 — 2.75 qt Per Module — CARRIED From The Live 2024–2025 Charger Daytona Layer)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar ATF+e meeting MS-A1465 — CARRIED from the live 2024–2025 Charger Daytona layer, see companion',
+rows: [
+{ brand: 'Mopar spec', part: 'Mopar ATF+e meeting MS-A1465 — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Mopar ATF+e meeting MS-A1465 — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'This entry is the EV\'s transmission-fluid equivalent: this car has no conventional transmission — it has front and rear Electric Drive Modules, and their fill is this fluid. The modules themselves are verified for 2026 (Stellantis Media, March 9, 2026: \'With front and rear electric drive modules (EDMs), the Charger Daytona Scat Pack\'s powertrain control module continuously manages the torque output at each axle\'); the fluid is CARRIED honestly: no 2026 primary source read this run names the 2026 car\'s EDM fluid, so the fill is labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Charger Daytona EDM entry records that <b>both year books agree on the fill — Mopar ATF+e meeting Manufacturer Material Standard MS-A1465 — at 2.75 qt (2.6 L) per module</b> (plan on that much for EACH module serviced), with the Maintenance Plan calling for <b>drain and fill of the EDM at 150,000 miles (240,000 km) / 15 years</b>. <b>Trap:</b> the sibling Wagoneer S changed this spec between its own year books (ULV ATF for 2024, ATF+e for 2025) — the Charger Daytona book did not: ATF+e MS-A1465 is printed for both of its years, and neither car\'s wording is borrowed for the other. The SIXPACK gas Charger\'s 8-speed automatic fluid is a different car and never applies here. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Dodge Charger Daytona (N95+BIO HVAC Filter — Part Number HELD — CARRIED From The Live 2024–2025 Charger Daytona Layer)',
+oemBrand: 'Dodge spec', oemPart: 'N95+BIO HVAC cabin filter (part number held) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion',
+rows: [
+{ brand: 'Dodge spec', part: 'N95+BIO HVAC cabin filter (part number held) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge spec', part: 'N95+BIO HVAC cabin filter (part number held) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026, with the part number HELD exactly as the live layer holds it: no source in the live 2024-2025 research pinned a cabin filter number to this car, and no 2026 primary source read this run does either, so no number is printed rather than guessed. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Charger Daytona cabin entry records, from the Charger manuals for both years, <b>\'Your vehicle is equipped with a N95+BIO HVAC Cabin Filter\'</b>, located <b>in the fresh air inlet behind the glove compartment</b> — remove the glove compartment tension tether and travel stops, lower the door, release the filter cover\'s retaining tab, pull the filter straight out, and <b>install the new filter with the arrow pointing toward the floor</b> — with the Maintenance Plan interval <b>replace every 12,000 miles (19,000 km)</b>. There is no engine air filter on this car (no combustion engine). A plain paper filter that merely fits the hole is not the N95+BIO filter this car shipped with — match the filter type, not just the shape. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Dodge Charger Daytona (Front Only — Sizes HELD — CARRIED From The Live 2024–2025 Charger Daytona Layer)',
+oemBrand: 'Dodge spec', oemPart: 'Wiper blades (sizes + part numbers held) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion',
+rows: [
+{ brand: 'Dodge spec', part: 'Wiper blades (sizes + part numbers held) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge spec', part: 'Wiper blades (sizes + part numbers held) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026, with sizes HELD exactly as the live layer holds them: no Dodge source in the live 2024-2025 research publishes the blade lengths, and no 2026 primary source read this run does either, so fitment-site sizes are NOT printed here as fact — measure the blades coming off the car (or read the size printed on them) before ordering. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Charger Daytona wiper entry records the full front wiper blade inspection and replacement procedure from the Charger manuals for both years — lift the arm, <b>push the release button on the arm of the wiper blade</b>, push the blade up and slide it away from the arm, and push the new blade on until it snaps into place — plus the inspection points (wear or uneven edges, foreign material, hardening or cracking, deformation or fatigue) and the rule to replace a damaged blade rather than repair it. The 2026 car adds a four-door sedan to the coupe; both are liftback/hatch designs with <b>no rear wiper, so there is no rear blade to buy</b> — the live entry\'s front-only scope carries. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Dodge Charger Daytona (CR2450 — CARRIED From The Live 2024–2025 Charger Daytona Layer)',
+oemBrand: 'Dodge spec', oemPart: 'CR2450 (one battery) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion',
+rows: [
+{ brand: 'Dodge spec', part: 'CR2450 (one battery) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge spec', part: 'CR2450 (one battery) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026: no 2026 primary source read this run names the fob cell, so the cell is labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Charger Daytona fob entry records that the Charger Owner\'s Manual is explicit in both the 2024 and 2025 books: <b>\'The replacement battery model is one CR2450 battery\'</b>, with the note that <b>customers are recommended to use a battery obtained from Mopar®</b> because aftermarket coin battery dimensions may not meet the original OEM dimensions. Procedure carried with it: remove the emergency key with the release button on the side of the fob, pry the halves apart, swap the cell without touching the terminals on the back housing or the circuit board, and reassemble; do not replace the cell if the LED above the top row of buttons still blinks when a button is pressed — the coin battery should last a minimum of three years with normal use. <b>Trap:</b> the previous-generation (gas) Charger fob took a CR2032 — that cell does not belong in this car\'s fob. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2026, y1: 2026,
+title: '12V Battery — 2026 Dodge Charger Daytona (Maintenance-Free — Group Size HELD — CARRIED From The Live 2024–2025 Charger Daytona Layer)',
+oemBrand: 'Dodge spec', oemPart: '12V battery (group size + rating held) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion',
+rows: [
+{ brand: 'Dodge spec', part: '12V battery (group size + rating held) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge spec', part: '12V battery (group size + rating held) — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026, with the group size HELD exactly as the live layer holds it: <b>no group size, CCA rating or part number is printed for this car yet</b> — none was verified in the live 2024-2025 research and no 2026 primary source read this run prints one. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Charger Daytona 12V entry records what the Charger manuals verify in both years: <b>\'Your vehicle is equipped with a maintenance-free 12 Volt battery. Water will never have to be added, and periodic maintenance is not required\'</b>, and the car needs its 12 Volt battery to switch on the high-voltage battery — a flat 12V battery disables the car even with a full traction battery, which is why jump-start assistance for it is part of the roadside program. <b>Trap:</b> the \'300 CCA\' rating shown on aggregator spec pages for this car does not appear in the owner\'s manual or any OEM source naming the Charger Daytona checked in the live research, so it is not printed here as a spec. Match the label on the battery coming out of the car before ordering. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Lug Nuts / Wheel Torque — 2026 Dodge Charger Daytona (148 ft-lbs / 200 Nm — M14 x 1.50, 22 mm Socket — CARRIED From The Live 2024–2025 Charger Daytona Layer)',
+oemBrand: 'Dodge spec', oemPart: 'Wheel lug nut/bolt torque 148 ft-lb (200 N·m), M14 x 1.50, 22 mm socket — CARRIED from the live 2024–2025 Charger Daytona layer, see companion',
+rows: [
+{ brand: 'Dodge spec', part: 'Wheel lug nut/bolt torque 148 ft-lb (200 N·m), M14 x 1.50, 22 mm socket — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dodge spec', part: 'Wheel lug nut/bolt torque 148 ft-lb (200 N·m), M14 x 1.50, 22 mm socket — CARRIED from the live 2024–2025 Charger Daytona layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026: no 2026 handbook torque table was read this run, so the figure is labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024-2025 Charger Daytona lug entry records, from the Charger book\'s Wheel and Tires torque table, identical in the 2024 and 2025 manuals: <b>lug nut/bolt torque 148 ft-lb (200 N·m)</b>, <b>lug size M14 x 1.50</b>, <b>socket size 22 mm</b>, using a properly calibrated torque wrench with a six-sided (hex) deep wall socket; <b>tighten in a star pattern until each nut/bolt has been tightened twice</b>, use only authorized dealer recommended lug nuts/bolts, and <b>after 25 miles (40 km), check the lug nut/bolt torque</b>. The 2026 car runs the same STLA Large wheel hardware family, including the Track Package\'s 20x11 / 20x11.5 wheels verified for 2026 in the Stellantis release — but confirm against the placard/book for your car before torquing. <b>Trap:</b> this is NOT the Wagoneer S figure — the Jeep on the same platform takes 130 ft-lb, and torquing a Daytona wheel to the Jeep number leaves it 18 ft-lb under spec. Grey rows.'
+},
+// Batch 1106: Chevrolet Silverado EV 2026 first layer — built 2026-12-15.
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Electric Motors / Drivetrain — 2026 Chevrolet Silverado EV (Dual Motor 4WD: WT 510 hp / LT Up To 760 hp / Trail Boss Up To 725 hp, 775 lb-ft — Verified For 2026)',
+oemBrand: 'GM spec', oemPart: 'Dual Motor 4WD (1 front & 1 rear motor) — WT 510 hp / 490-580 lb-ft; LT 605-760 hp / 605-765 lb-ft; Trail Boss 625-725 hp / 775 lb-ft, by battery pack (GM pressroom 2026 Silverado EV Specifications)',
+rows: [
+{ brand: 'GM spec', part: 'Dual Motor 4WD (1 front & 1 rear motor) — WT 510 hp / 490-580 lb-ft; LT 605-760 hp / 605-765 lb-ft; Trail Boss 625-725 hp / 775 lb-ft, by battery pack (GM pressroom 2026 Silverado EV Specifications)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Dual Motor 4WD (1 front & 1 rear motor) — WT 510 hp / 490-580 lb-ft; LT 605-760 hp / 605-765 lb-ft; Trail Boss 625-725 hp / 775 lb-ft, by battery pack (GM pressroom 2026 Silverado EV Specifications)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2026 from primary sources read first-hand this run. GM pressroom (news.gm.com, May 21, 2025), 2026 Chevrolet Silverado EV Specifications: <b>Performance Torque Vectoring Dual Motor 4WD (Electronic 4WD), 2 motors (1 front & 1 rear electric drive unit)</b>. Power by trim and pack: <b>510 hp (WT — all battery packs); 605 (LT Standard), 645 (LT Extended), 760 (LT Max); 625 (Trail Boss Extended), 725 (Trail Boss Max)</b>. Torque: <b>490 lb-ft (WT Standard), 580 (WT Extended, WT Max), 605 (LT Standard), 765 (LT Extended, LT Max), 775 (Trail Boss Extended, Trail Boss Max)</b>. The 2026 lineup is <b>Work Truck, LT and Trail Boss — the launch trim RST is sunset for 2026</b>, and the starting MSRP is $54,895 including $2,095 DFC. Chassis from the same table: <b>front and rear sliding-caliper disc brakes with DURALIFE rotors and regenerative capability, rotor size F/R 355 mm (14 in) / 356.8 mm (14 in)</b>; tires <b>LT265/70R18 all-season (WT, LT), LT275/50R22 all-season available (LT), LT285/75R18 all-terrain (Trail Boss)</b>; wheelbase 145.7 in, overall length 233.1 in. EPA FuelEconomy.gov agrees on the drivetrain class: every 2026 Silverado EV configuration is <b>Automatic (A1), Electricity, Standard Pickup Trucks 4WD</b>, and its Ext Range WT vehicle page lists the motors for THAT configuration as 255 and 256 kW ACPM (not a lineup-wide rating). <b>Rotor disagreement disclosed:</b> this catalog\'s live 2024-2025 front-brake-pads entry records 368.6 mm front / 345 mm rear rotors for the earlier trucks — GM\'s 2026 table prints different sizes, so the 2026 sizes above govern 2026 and the old sizes are not carried forward. <b>Fences:</b> chevrolet.com\'s commercial page headlines WT Tow/Haul figures (up to 510 hp / 580 lb-ft) — those are the WT\'s, not the lineup maximum; the gasoline Silverado 1500 is a different vehicle and none of its figures belongs here; there is no engine of any kind on this truck. Grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'High-Voltage Battery Pack — 2026 Chevrolet Silverado EV (Standard / Extended / Maximum Packs — Range 283-493 Miles — Verified For 2026; kWh And Pack Number HELD; Storage Guidance CARRIED)',
+oemBrand: 'GM spec', oemPart: 'Standard / Extended / Maximum battery packs; range 286-493 mi WT, 283-478 mi LT, 410-478 mi Trail Boss (GM pressroom 2026 specifications); 8-year/100,000-mile battery coverage; kWh capacities and pack number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Standard / Extended / Maximum battery packs; range 286-493 mi WT, 283-478 mi LT, 410-478 mi Trail Boss (GM pressroom 2026 specifications); 8-year/100,000-mile battery coverage; kWh capacities and pack number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Standard / Extended / Maximum battery packs; range 286-493 mi WT, 283-478 mi LT, 410-478 mi Trail Boss (GM pressroom 2026 specifications); 8-year/100,000-mile battery coverage; kWh capacities and pack number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2026 from primary sources read first-hand this run. GM pressroom, 2026 Silverado EV Specifications: the battery system is a <b>rechargeable energy storage system comprising multiple linked modules</b>, offered as <b>Standard (WT, LT), Extended (WT, LT, Trail Boss) and Maximum (WT, LT, Trail Boss)</b> packs, with <b>8 years / 100,000 miles of battery and electric components coverage</b>. Range with standard content: <b>WT — 286 miles Standard, 424 Extended, 493 Max (all EPA-estimated); LT — 283 Standard, 410 Extended (EPA-estimated), 478 Max (GM-estimated); Trail Boss — 410 Extended (EPA-estimated), 478 Max (GM-estimated)</b>. EPA FuelEconomy.gov\'s own 2026 figures agree where it rates the truck: its Ext Range WT vehicle page prints <b>424 miles total range at 70 MPGe combined (78 city / 63 highway), 48 kWh/100 mi</b>, and its by-model page rates six configurations from 64 to 70 MPGe combined. (This entry uses the picker\'s hybrid-battery-pack partId for the high-voltage traction pack, exactly as the live EV layers do; the truck is a pure EV, not a hybrid.) <b>Held inside this entry:</b> every pack\'s kWh capacity — no primary source read this run prints a kWh figure for any 2026 Silverado EV pack, so none is headlined and no figure is borrowed from the Sierra EV, Hummer EV or any secondary page — and the pack part number. <b>CARRIED, labelled:</b> the storage guidance is carried from the live 2024 Silverado EV layer (2024 manual pp.333-336 as recorded there) — best storage plugged in; long-term storage at <b>30% charge, a tender on the 12V battery, the remote key more than 3 m (10 ft) away, and the 12V battery NOT disconnected</b>; only a trained technician inspects, tests or replaces the high-voltage battery. Grey rows.'
+},
+{
+partId: 'battery-charger', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Charging Specifications — 2026 Chevrolet Silverado EV (DC 220 kW Standard / 300 kW Extended / 350 kW Max; Level 2 Up To 19.2 kW — Verified For 2026; CCS1 Port Rule CARRIED)',
+oemBrand: 'GM spec', oemPart: 'DC fast charging 220 kW (Standard pack) / 300 kW (Extended) / 350 kW (Max); Level 2 240V up to 19.2 kW (GM pressroom 2026 specifications); CCS1 port rule CARRIED from the live prior-year layer; cord and adapter numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'DC fast charging 220 kW (Standard pack) / 300 kW (Extended) / 350 kW (Max); Level 2 240V up to 19.2 kW (GM pressroom 2026 specifications); CCS1 port rule CARRIED from the live prior-year layer; cord and adapter numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DC fast charging 220 kW (Standard pack) / 300 kW (Extended) / 350 kW (Max); Level 2 240V up to 19.2 kW (GM pressroom 2026 specifications); CCS1 port rule CARRIED from the live prior-year layer; cord and adapter numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2026 from a primary source read first-hand this run. GM pressroom, 2026 Silverado EV Specifications, Charging: <b>available DC fast charging up to 350 kW; charging speed 220 kW (standard battery pack), 300 kW (extended battery pack), 350 kW (max battery pack); Level 2, 240V up to 19.2 kW / 80 amps, 37 miles per hour of charging</b>. chevrolet.com\'s 2026 commercial page agrees on the 350 kW capability. The EPA\'s Ext Range WT vehicle page adds a charge-time datum for that configuration: <b>11.5 hrs at 240V</b>. <b>Disagreement disclosed, not headlined:</b> GM\'s own miles-in-10-minutes figures differ between its sources — the pressroom table prints GM-estimated 100 miles in 10 minutes while chevrolet.com\'s commercial page prints GM-estimated 124 miles in 10 minutes — so no miles-in-10-minutes figure is headlined in this layer; the kW rates, on which the sources agree by pack, are the headline. <b>CARRIED, labelled:</b> the port truth is carried from the live 2024 Silverado EV layer (2024 manual pp.277-279 as recorded there) — the truck charges on a <b>CCS1 DC connector</b>, the daily guidance is <b>charge to 80% for daily driving, avoid below 20%</b>, and the truck cannot be driven while plugged in. No native NACS port is claimed for 2026 — no primary source read this run prints one. <b>Held:</b> charge cord and adapter part numbers. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Chevrolet Silverado EV (ACDelco Premix 50/50 DEX-COOL + De-Ionized Water Only — CARRIED From The Live 2024–2025 Layer)',
+oemBrand: 'ACDelco', oemPart: 'ACDelco Premix (50/50 de-ionized water and DEX-COOL Coolant) — CARRIED from the live 2024–2025 Silverado EV layer (owner manual fluids table as recorded there); capacity HELD',
+rows: [
+{ brand: 'ACDelco', part: 'ACDelco Premix (50/50 de-ionized water and DEX-COOL Coolant) — CARRIED from the live 2024–2025 Silverado EV layer (owner manual fluids table as recorded there); capacity HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: 'ACDelco Premix (50/50 de-ionized water and DEX-COOL Coolant) — CARRIED from the live 2024–2025 Silverado EV layer (owner manual fluids table as recorded there); capacity HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No genuine 2026 Silverado EV owner manual was reachable this run, so this figure is carried from the live 2024–2025 Silverado EV layer, where it was verified from this truck\'s own owner manual: <b>\'Vehicle Coolant Circuits — Use only ACDelco Premix (50/50 mixture of de-ionized water and DEX-COOL Coolant). See your dealer\'</b>. The circuits cool the high-voltage battery and drive units — during driving AND charging the battery cooling system runs the A/C compressor to pull coolant temperature down, per the live layer\'s Cooling System record. The reservoir sits in the underhood compartment under the right-side access cover, and coolant does not need regular checking unless a leak is suspected or an unusual noise is heard. <b>Held:</b> capacity — the live layer records the total cooling system only as \'see your dealer\'. <b>Traps:</b> the gas Silverado\'s DEX-COOL concentrate-and-tap-water habit does not transfer — GM specifies this de-ionized premix by name for the EV circuits, and no generic \'EV coolant\' or color-matched orange coolant is verified for this truck. Grey rows.'
+},
+{
+partId: 'ev-system-coolant', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'EV Coolant Circuits Service — 2026 Chevrolet Silverado EV (ACDelco Premix DEX-COOL Only; Drain And Fill Every 150,000 Miles / 5 Years — CARRIED From The Live 2024 Layer; Volumes HELD)',
+oemBrand: 'GM spec', oemPart: 'ACDelco Premix 50/50 de-ionized water / DEX-COOL; drain and fill every 150,000 mi / 5 years — CARRIED from the live 2024 Silverado EV layer; circuit volumes HELD',
+rows: [
+{ brand: 'GM spec', part: 'ACDelco Premix 50/50 de-ionized water / DEX-COOL; drain and fill every 150,000 mi / 5 years — CARRIED from the live 2024 Silverado EV layer; circuit volumes HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'ACDelco Premix 50/50 de-ionized water / DEX-COOL; drain and fill every 150,000 mi / 5 years — CARRIED from the live 2024 Silverado EV layer; circuit volumes HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. This entry exists standalone in the live Silverado EV layer itself (live 2024 entry, Batch 676), and its figures are carried from there: the 2024 manual schedule (p.396, as recorded in the live entry) reads <b>every 240,000 km (150,000 mi) drain and fill vehicle coolant circuits, or every five years, whichever comes first</b>, the fluids table allows only <b>ACDelco Premix (50/50 de-ionized water and DEX-COOL)</b>, and the capacities table gives the total cooling system only as <b>see your dealer</b>. <b>Trap:</b> five years here, not a gas-truck six-year habit, and concentrate mixed with tap water is not the spec. <b>Held:</b> every circuit volume — no source read for this truck prints one, so no per-circuit or total figure and no jug count is published. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Electric Drive Unit Fluid — 2026 Chevrolet Silverado EV (DEXRON ULV — Severe Service Change Every 45,000 Miles — CARRIED From The Live 2024 Layer; Capacity HELD)',
+oemBrand: 'GM spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid — CARRIED from the live 2024 Silverado EV layer (2024 manual fluids table as recorded there); capacity, filter and fluid part number HELD',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON ULV Automatic Transmission Fluid — CARRIED from the live 2024 Silverado EV layer (2024 manual fluids table as recorded there); capacity, filter and fluid part number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON ULV Automatic Transmission Fluid — CARRIED from the live 2024 Silverado EV layer (2024 manual fluids table as recorded there); capacity, filter and fluid part number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. <b>PartId note:</b> this truck\'s drive-unit fluid is built under transmission-fluid because the LIVE Silverado EV layer headlines it there (live 2024 entry, Batch 676) — the reverse of the Blazer EV layer, which uses reduction-gear-fluid; each model follows its own live layer. Carried from the live 2024 entry: the 2024 manual (16702912C) fluids table (p.399) reads <b>\'Electric Drive Unit — DEXRON ULV Automatic Transmission Fluid\'</b>, and its schedule (p.396) lists a change under <b>Severe Service every 72,000 km (45,000 mi)</b> (heavy city traffic in hot weather, hilly/mountainous, frequent towing, high-speed, taxi/police/delivery); no normal-service interval was printed in the schedule read, so none is invented here. There is no multi-speed transmission on this truck — this fluid serves the electric drive units. <b>Traps:</b> DEXRON ULV is not generic DEXRON VI, and there is no gas-Silverado transmission, transfer-case or axle fluid set to copy. <b>Held:</b> front/rear capacities, drain/fill hardware and any filter. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Drive Unit Oil Filter — 2026 Chevrolet Silverado EV (Filter Existence And Number HELD For 2026)',
+oemBrand: 'GM spec', oemPart: 'Drive unit oil filter — existence and number HELD for 2026, see companion',
+rows: [
+{ brand: 'GM spec', part: 'Drive unit oil filter — existence and number HELD for 2026, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Drive unit oil filter — existence and number HELD for 2026, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly for 2026.</b> This entry plus the transmission-fluid entry are where the gas set\'s engine-oil slot lives in the EV layers (Batch 1094 treatment): there is no engine on this truck and no engine-oil filter exists for it. Whether the 2026 Silverado EV\'s drive units carry a serviceable oil filter at all is not stated in any primary source read this run — no 2026 owner manual was reachable, and the live Silverado EV layer likewise prints no drive-unit filter (its transmission-fluid entry holds \'any filter\' with the capacities) — so neither the part\'s existence as a service item nor any number is asserted here, and no filter is copied from another GM EV or from an aftermarket cross. If a filter is found on the unit at service time, match the number on the part removed. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Chevrolet Silverado EV (GM Approved DOT 4 — Replace Every Five Years — CARRIED From The Live 2024–2025 Layer)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 hydraulic brake fluid — CARRIED from the live 2024–2025 Silverado EV layer (owner manual fluids table as recorded there); replace every five years',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 hydraulic brake fluid — CARRIED from the live 2024–2025 Silverado EV layer (owner manual fluids table as recorded there); replace every five years', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 hydraulic brake fluid — CARRIED from the live 2024–2025 Silverado EV layer (owner manual fluids table as recorded there); replace every five years', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No genuine 2026 owner manual was reachable this run, so this spec is carried from the live 2024–2025 Silverado EV layer, where it was verified from this truck\'s own owner manual: <b>\'Hydraulic Brake System — GM approved DOT 4 Hydraulic Brake Fluid\'</b>, filled at the factory, with the maintenance schedule replacing it <b>every five years</b>. The reservoir sits under a cover in the underhood compartment; the level should sit between the minimum and maximum marks with the truck in Park on a level surface. Use only new fluid from a sealed container. Never DOT 5 (silicone). No GM bottle part number is printed in the owner\'s literature, so none is printed. This is a heavy electric truck that tows — regenerative braking can hide a fading hydraulic system until the friction brakes are suddenly needed, so the five-year clock matters. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Chevrolet Silverado EV (GM 13508023 / ACDelco CF185 — CARRIED From The Live 2024–2025 Layer)',
+oemBrand: 'GM', oemPart: '13508023 (ACDelco CF185) — CARRIED from the live 2024–2025 Silverado EV layer (owner manual Maintenance Replacement Parts table as recorded there)',
+rows: [
+{ brand: 'GM', part: '13508023 (ACDelco CF185) — CARRIED from the live 2024–2025 Silverado EV layer (owner manual Maintenance Replacement Parts table as recorded there)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM', part: '13508023 (ACDelco CF185) — CARRIED from the live 2024–2025 Silverado EV layer (owner manual Maintenance Replacement Parts table as recorded there)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No genuine 2026 owner manual was reachable this run, so this number is carried from the live 2024–2025 Silverado EV layer, where it was verified from this truck\'s own owner manual: <b>Passenger Compartment Air Filter — GM 13508023, ACDelco CF185</b>. There is NO engine air filter on this truck (no combustion engine) — this cabin filter is the only air filter it has. <b>Traps, both directions:</b> (1) this is NOT the Blazer EV\'s filter — the other Ultium Chevrolet takes 13540923 / CF206C, a different filter verified from its own manual; do not swap the two EVs\' numbers. (2) The same 13508023 number also appears in gas-truck manuals — it is carried here ONLY because the Silverado EV\'s own manual prints it for this truck, not because the ICE truck uses it. Replace it on the manual\'s maintenance schedule, and sooner in dusty or high-allergen use or when airflow drops. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: '12V Battery — 2026 Chevrolet Silverado EV (Part Number And Group Size HELD For 2026, Match The Label)',
+oemBrand: 'GM spec', oemPart: '12V battery — part number and group size HELD for 2026 (held in the live prior-year layer too), see companion',
+rows: [
+{ brand: 'GM spec', part: '12V battery — part number and group size HELD for 2026 (held in the live prior-year layer too), see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '12V battery — part number and group size HELD for 2026 (held in the live prior-year layer too), see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly for 2026</b> — the headline itself is held, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2024–2025 entry records that the Silverado EV carries a conventional 12V battery <b>under a cover in the underhood compartment, on the passenger side</b> (per the manual\'s jump-starting section), running the locks, lights and controls, jump-startable from another 12-volt negative-ground vehicle — but no GM source retrieved for the live layer publishes the battery\'s group size or part number for the Silverado EV, and no 2026 primary source read this run publishes one either, so none is stated. <b>Trap:</b> the gas Silverado 1500\'s battery is a common, well-documented part — it is still NOT verified for this EV by any source naming the EV, and it is not printed here on platform or name logic. The label on YOUR old battery is the fitment authority until a GM catalog number verifies. A dead 12V battery disables this truck even with a fully charged traction battery — test it before condemning anything else. Grey rows are placeholders only.'
+},
+// Batch 1107: Jeep Wagoneer S 2026 first layer — built 2026-12-15.
+{
+partId: 'engine-specs', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Motor Specifications — 2026 Jeep Wagoneer S (Dual-Motor AWD, Automatic A1 — EPA 2026: Falken 93 MPGe / 294 mi; Pirelli 86 MPGe / 268 mi — Verified For 2026 On EPA; Maker Conflict Disclosed)',
+oemBrand: 'Jeep spec', oemPart: 'Dual-motor AWD, Automatic (A1), Electricity — EPA 2026: Falken-tire 93 MPGe combined (100 city / 85 hwy), 36 kWh/100 mi, 294 mi range, MSRP $66,000; Pirelli-tire 86 MPGe (90/82), 39 kWh/100 mi, 268 mi range, MSRP $65,200–$70,200 (EPA FuelEconomy.gov 2026)',
+rows: [
+{ brand: 'Jeep spec', part: 'Dual-motor AWD, Automatic (A1), Electricity — EPA 2026: Falken-tire 93 MPGe combined (100 city / 85 hwy), 36 kWh/100 mi, 294 mi range, MSRP $66,000; Pirelli-tire 86 MPGe (90/82), 39 kWh/100 mi, 268 mi range, MSRP $65,200–$70,200 (EPA FuelEconomy.gov 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep spec', part: 'Dual-motor AWD, Automatic (A1), Electricity — EPA 2026: Falken-tire 93 MPGe combined (100 city / 85 hwy), 36 kWh/100 mi, 294 mi range, MSRP $66,000; Pirelli-tire 86 MPGe (90/82), 39 kWh/100 mi, 268 mi range, MSRP $65,200–$70,200 (EPA FuelEconomy.gov 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2026 from a primary source read first-hand this run — <b>with a maker conflict disclosed in full below</b>. EPA FuelEconomy.gov\'s 2026 list carries exactly TWO Wagoneer S configurations, both <b>AWD, Automatic (A1), Electricity</b>: <b>(Falken tire) 93 MPGe combined / 100 city / 85 highway, 36 kWh/100 mi, 294 miles total range, $800 annual fuel cost, MSRP $66,000</b>; <b>(Pirelli tire) 86 MPGe / 90 / 82, 39 kWh/100 mi, 268 miles, $900, MSRP $65,200–$70,200</b>; both 0 grams/mile tailpipe. The 2026 Pirelli rating is NEW — the 2025 Pirelli car on the same EPA list is rated 83 MPGe / 262 miles — so the 2026 list is a fresh certification, not a copy-forward. <b>Output figures, labelled as jeep.com context, NOT 2026-verified:</b> jeep.com\'s Wagoneer S pages print <b>Limited 500 hp, 0–60 in 4.0 s; Launch Edition available 600 hp, 0–60 in 3.4 s; maximum available 617 lb-ft</b> — but those pages as read this run are headed <b>2025</b>, and no 2026 primary source read this run prints a horsepower figure, so none is headlined as a 2026 fact. Also held inside this entry: battery capacity (kWh) and charging rates/times for 2026 — jeep.com\'s 2025-headed FAQ prints 5–80% DC fast charge in 28 minutes and approx. 6.8 hours on Level 2, neither re-verified for 2026 here. <b>THE CONFLICT:</b> secondary reporting (Electrek, April 2026) quotes a Stellantis spokesperson telling Automotive News that the Jeep brand would <b>forgo a 2026 model-year designation in North America</b> and return as a 2027 model with a native NACS port; that statement was not read in a Stellantis primary publication this run, jeep.com still presents the car as a 2025 model, and no Stellantis North America newsroom 2026 Wagoneer S release was found — yet the EPA certifies and lists the 2026 car above. This entry is scoped 2026 <b>on the EPA listing basis only</b> (the Batch 1069 precedent); the conflict is disclosed, not resolved. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Jeep Wagoneer S (CR2450 — CARRIED From The Live 2024–2025 Wagoneer S Layer)',
+oemBrand: 'Jeep spec', oemPart: 'CR2450 (one battery) — CARRIED from the live 2024–2025 Wagoneer S layer, see companion',
+rows: [
+{ brand: 'Jeep spec', part: 'CR2450 (one battery) — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep spec', part: 'CR2450 (one battery) — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026: no 2026 Wagoneer S owner\'s manual was reachable this run, so the cell is labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024–2025 Wagoneer S key-fob entry records that the Wagoneer S Owner\'s Manual is explicit in BOTH the 2024 and 2025 books: \' <b>The replacement battery model is one CR2450 battery</b> \', with the note that \' <b>Customers are recommended to use a battery obtained from Mopar®</b> \' because aftermarket coin battery dimensions may not meet the original OEM dimensions; procedure and the three-year minimum life note are in the live entry. The spec was stable across both prior year books, which is why it carries. <b>Trap:</b> the gas Wagoneer\'s fob guides do not govern this car. <b>2026 basis note:</b> this entry is scoped 2026 on the EPA FuelEconomy.gov 2026 listing basis only — jeep.com\'s Wagoneer S pages as read this run are headed 2025 and secondary reports quote Stellantis saying the 2026 designation was forgone in North America; see the engine-specs entry for the full conflict record. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Jeep Wagoneer S (Mopar DOT 3, SAE J1703 — Replacement Interval Held — CARRIED From The Live 2024–2025 Wagoneer S Layer)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar DOT 3, SAE J1703 — CARRIED from the live 2024–2025 Wagoneer S layer, see companion',
+rows: [
+{ brand: 'Mopar spec', part: 'Mopar DOT 3, SAE J1703 — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Mopar DOT 3, SAE J1703 — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026: no 2026 Wagoneer S owner\'s manual was reachable this run, so the spec is labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024–2025 Wagoneer S brake-fluid entry records that the book\'s Fluids and Lubricants table states in BOTH years: \' <b>Brake Fluid Master Cylinder — We recommend using Mopar® DOT 3, SAE J1703</b> \', and that this car\'s Maintenance Plan contains NO brake-fluid replacement line and no capacity is published — <b>no interval or volume is carried or printed here either</b>. The spec was stable across both prior year books, which is why it carries. <b>Trap:</b> do not upgrade this car to a DOT-4 product on generic EV advice, and do not import the Charger Daytona\'s 2-year replacement line — that is the Dodge book speaking, not this Jeep\'s. Use only new fluid or fluid from a tightly closed container. <b>2026 basis note:</b> scoped 2026 on the EPA FuelEconomy.gov 2026 listing basis only; see the engine-specs entry for the full model-year conflict record. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Coolant — 2026 Jeep Wagoneer S (Mopar 10-Year/150,000-Mile OAT — 14.5 qt / 13.9 L — CARRIED From The Live 2024–2025 Wagoneer S Layer)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT — CARRIED from the live 2024–2025 Wagoneer S layer, see companion',
+rows: [
+{ brand: 'Mopar spec', part: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026: no 2026 Wagoneer S owner\'s manual was reachable this run, so the spec and capacity are labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024–2025 Wagoneer S coolant entry records that the book recommends \' <b>Mopar® Antifreeze/Coolant 10 Year/150,000 Mile (240,000 km) Formula OAT (Organic Additive Technology)</b> \', its Fluid Capacities table gives the cooling system at <b>14.5 qt (13.9 L)</b> in both years, the Maintenance Plan interval is <b>10 years or 150,000 miles, whichever comes first</b>, and a non-OAT emergency fill must be drained, flushed and refilled with OAT conforming to <b>MS.90032</b> as soon as possible. The spec, capacity and interval were stable across both prior year books, which is why they carry. ⚠️ Never mix OAT with HOAT or any \'globally compatible\' coolant, and propylene glycol-based coolant is not recommended for this vehicle; the manual also warns that continued coolant loss can damage the high-voltage battery — a dropping level is a stop-and-check item. <b>2026 basis note:</b> scoped 2026 on the EPA FuelEconomy.gov 2026 listing basis only; see the engine-specs entry for the full model-year conflict record. Grey rows.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Electric Drive Module (EDM) Fluid — 2026 Jeep Wagoneer S — HELD (Fluid Spec Changed Between The 2024 And 2025 Books; No 2026 Book Read)',
+oemBrand: 'Mopar spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Mopar spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the one fluid on this car that must NOT be carried forward as settled, because it changed between this car\'s own year books. This catalog\'s live 2024–2025 Wagoneer S EDM entry records: <b>2024 book — Ultra Low Viscosity (ULV) Automatic Transmission Fluid</b>, no Mopar material standard named; <b>2025 book — Mopar® ATF+e meeting Manufacturer Material Standard MS-A1465</b>. No 2026 Wagoneer S owner\'s manual was reachable this run, so which fluid the 2026 car takes is NOT verified, and neither year\'s fluid is headlined for 2026 — read the 2026 book (or the fill label) before buying. What WAS stable across both prior books, stated as labelled context only: capacity <b>2.75 qt (2.6 L) per module</b> (front and rear EDMs) and the plan interval \' <b>Drain and replace the Electric Drive Module (EDM) oil</b> \' at <b>150,000 miles (240,000 km) / 15 years</b>. <b>Trap:</b> \'all STLA Large EVs take ATF+e\' is wrong for a 2024 Wagoneer S — its own book says ULV ATF — and assuming the 2025 ATF+e wording silently governs 2026 is the same mistake in the other direction. <b>2026 basis note:</b> scoped 2026 on the EPA FuelEconomy.gov 2026 listing basis only (the EPA\'s \'Automatic (A1)\' is a transmission assignment, not a fluid); see the engine-specs entry for the full model-year conflict record. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2026, y1: 2026,
+title: '12V Battery — 2026 Jeep Wagoneer S — HELD (Maintenance-Free; Group Size, Rating And Part Number Held)',
+oemBrand: 'Jeep spec', oemPart: '12V battery (group size + rating held)',
+rows: [
+{ brand: 'Jeep spec', part: '12V battery (group size + rating held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep spec', part: '12V battery (group size + rating held)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry was held in the live 2024–2025 Wagoneer S layer and no 2026 primary source read this run lifts the hold — <b>no group size, CCA rating or part number is printed for this car</b>. CARRIED CONTEXT (labelled): the live entry records that the Wagoneer S manuals verify in both prior years: \' <b>Your vehicle is equipped with a maintenance-free battery. Water will never have to be added, and periodic maintenance is not required</b> \', the monthly owner checks include the 12V battery terminals, cables and connections, and a flat 12V battery disables the car even with a full traction battery. <b>Trap:</b> the \'300 CCA\' rating shown on aggregator spec pages for this car does not appear in the owner\'s manual or any OEM source naming the Wagoneer S, and nothing was imported from the gas Wagoneer\'s battery specs. Match the label on the battery coming out of the car before ordering. <b>2026 basis note:</b> scoped 2026 on the EPA FuelEconomy.gov 2026 listing basis only; see the engine-specs entry for the full model-year conflict record. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Jeep Wagoneer S — HELD (Behind Glove Box; Part Number Held; 12,000-Mile Interval Carried)',
+oemBrand: 'Jeep spec', oemPart: 'Cabin air filter (part number held)',
+rows: [
+{ brand: 'Jeep spec', part: 'Cabin air filter (part number held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep spec', part: 'Cabin air filter (part number held)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry was held in the live 2024–2025 Wagoneer S layer and no 2026 primary source read this run pins a filter number to this car — <b>no cabin filter part number is printed here</b>. CARRIED CONTEXT (labelled): the live entry records that the Wagoneer S manuals verify the service in both prior years: \' <b>The cabin air filter is located in the fresh air inlet behind the glove compartment</b> \', \' <b>Install the cabin air filter with the arrow on the filter pointing toward the floor</b> \', and the Maintenance Plan: \' <b>Replace the cabin air filter. To be replaced every 12,000 miles (19,000 km)</b> \'. There is no engine air filter on this car (no combustion engine). <b>Traps:</b> this book does NOT call its filter \'N95+BIO\' — that wording belongs to the Charger Daytona\'s manual — and the cabin-filter part number circulating for the GAS Wagoneer was not used for the S. <b>2026 basis note:</b> scoped 2026 on the EPA FuelEconomy.gov 2026 listing basis only; see the engine-specs entry for the full model-year conflict record. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Jeep Wagoneer S — HELD (Front + Rear; Sizes And Part Numbers Held)',
+oemBrand: 'Jeep spec', oemPart: 'Wiper blades (sizes + part numbers held)',
+rows: [
+{ brand: 'Jeep spec', part: 'Wiper blades (sizes + part numbers held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep spec', part: 'Wiper blades (sizes + part numbers held)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry was held in the live 2024–2025 Wagoneer S layer and no 2026 primary source read this run lifts the hold — <b>neither blade lengths nor part numbers are printed for this car</b>. CARRIED CONTEXT (labelled): the live entry records that the Wagoneer S manuals verify in both prior years the front wiper blade inspection and replacement procedure — lift the arm, \' <b>Push the release button on the arm of the wiper blade</b> \', push the blade up and remove it, push the new blade on until it snaps into place — plus the rule to replace a damaged blade or arm rather than repair it. No Jeep source retrieved publishes the blade lengths for the Wagoneer S, so fitment-site sizes are NOT printed here as fact, and gas Wagoneer or Grand Cherokee sizes were not imported — measure the blades coming off the car (or read the size printed on them) before ordering. <b>2026 basis note:</b> scoped 2026 on the EPA FuelEconomy.gov 2026 listing basis only; see the engine-specs entry for the full model-year conflict record. Grey rows.'
+},
+{
+partId: 'tire', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Jeep Wagoneer S (235/50R20XL On 20 x 8.5 — Pressure Held, Placard Governs — CARRIED From The Live 2024–2025 Wagoneer S Layer)',
+oemBrand: 'Jeep spec', oemPart: '235/50R20XL on 20 x 8.5 (pressure held) — CARRIED from the live 2024–2025 Wagoneer S layer, see companion',
+rows: [
+{ brand: 'Jeep spec', part: '235/50R20XL on 20 x 8.5 (pressure held) — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep spec', part: '235/50R20XL on 20 x 8.5 (pressure held) — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026: no 2026 primary source read this run re-verifies a tire size for this car, so the size is labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024–2025 Wagoneer S tire entry records the factory fitment verified on Stellantis build/window-sticker data (Launch Edition and Limited): <b>235/50R20XL all-season low-rolling-resistance tires</b> on <b>20 x 8.5</b> aluminum wheels, front and rear; rotate every <b>10,000 miles</b> or at <b>2/32 in (1.5 mm)</b> tread-depth difference, whichever comes first; no spare — the car carries a tire mobility kit. <b>2026 note:</b> the EPA\'s 2026 configurations are named by tire BRAND — \'Falken tire\' and \'Pirelli tire\' — which is consistent with this fitment family but is not a size verification, and the Pirelli car\'s changed 2026 rating (86 MPGe / 268 mi vs 83 / 262 for 2025) is one more reason to confirm the size against the placard on YOUR car before ordering. <b>Held honestly:</b> no numeric inflation pressure is printed here — the owner\'s manual publishes none and defers to the Tire and Loading Information Placard, which is the spec to use. <b>Trap:</b> the gas Wagoneer\'s 275/55R20, 275/65R18 and 285/45R22 fitments belong to a different, much larger truck and do NOT fit this car. <b>2026 basis note:</b> scoped 2026 on the EPA FuelEconomy.gov 2026 listing basis only; see the engine-specs entry for the full model-year conflict record. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Lug Nuts / Wheel Torque — 2026 Jeep Wagoneer S (130 ft-lbs / 176 Nm — M14 x 1.50, 22 mm Socket — CARRIED From The Live 2024–2025 Wagoneer S Layer)',
+oemBrand: 'Jeep spec', oemPart: 'Wheel lug nut/bolt torque 130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket — CARRIED from the live 2024–2025 Wagoneer S layer, see companion',
+rows: [
+{ brand: 'Jeep spec', part: 'Wheel lug nut/bolt torque 130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep spec', part: 'Wheel lug nut/bolt torque 130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket — CARRIED from the live 2024–2025 Wagoneer S layer, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED honestly for 2026: no 2026 Wagoneer S owner\'s manual was reachable this run, so the figures are labelled carried, never 2026-verified. CARRIED CONTEXT (labelled): this catalog\'s live 2024–2025 Wagoneer S lug entry records, from the book\'s Wheel and Tires torque specifications, identical in the 2024 and 2025 manuals: <b>lug nut/bolt torque 130 ft-lb (176 N·m)</b>, <b>lug size M14 x 1.50</b>, <b>socket size 22 mm</b>, tightened in a star pattern until each nut/bolt has been tightened twice with a properly calibrated torque wrench and a six-sided (hex) deep wall socket, rechecked <b>after 25 miles (40 km)</b>. The figures were stable across both prior year books, which is why they carry. <b>Trap:</b> they are NOT the Charger Daytona\'s figure — the Dodge on the same EV platform takes 148 ft-lb, so do not swap the two. <b>2026 basis note:</b> scoped 2026 on the EPA FuelEconomy.gov 2026 listing basis only; see the engine-specs entry for the full model-year conflict record. Grey rows.'
+},
 ];
 var PARTS = {};
 var vehicle = { year: '', make: '', model: '', submodel: '', motor: '', trim: '', engine: '', label: '' };
@@ -255595,8 +255899,11 @@ return false;
 // future batches need no reordering. No public wording explains it.
 var STORE_RANK = { 'Amazon': 0, 'CarParts.com': 1, 'CarParts': 1, 'ECS Tuning': 2, 'ECS': 2, 'eBay': 4 };
 rows = rows.map(function (r, ix) { return { r: r, ix: ix }; }).sort(function (a, b) {
-var ga = a.r.nolisting ? 1 : 0, gb = b.r.nolisting ? 1 : 0;
-if (ga !== gb) return ga - gb;
+// BEST-PRICE ORDER (De, 2026-12-15): purple best-price first, then
+// gold, then other live rows, then grey - store order within a tier.
+function tier(r) { if (r.bestPrice) return 0; if (isGoldPick(r)) return 1; if (r.nolisting) return 3; return 2; }
+var ta = tier(a.r), tb = tier(b.r);
+if (ta !== tb) return ta - tb;
 var ra = STORE_RANK[a.r.where]; if (ra === undefined) ra = 3;
 var rb = STORE_RANK[b.r.where]; if (rb === undefined) rb = 3;
 if (ra !== rb) return ra - rb;
@@ -255624,6 +255931,7 @@ h += '<tr class="nolisting"><td>' + esc(r.brand) +
 } else {
 var gold = isGoldPick(r);
 var cls = (r.where === 'Amazon') ? 'order-btn amz' : 'order-btn ebay';
+if (r.bestPrice) cls += ' best-price';
 h += '<tr' + (gold ? ' class="gold-pick"' : '') + '><td>' + esc(r.brand) +
 (gold ? '<br><span class="gold-badge">★ De\'s Personal Pick — I buy this one myself</span>' : '') +
 (r.dePick ? '<br><span class="pick-badge">\u2605 De\'s Pick</span>' : '') +
@@ -255633,6 +255941,11 @@ h += '<tr' + (gold ? ' class="gold-pick"' : '') + '><td>' + esc(r.brand) +
 }
 }
 h += '</tbody></table>';
+var anyBest = false;
+for (var k = 0; k < rows.length; k++) { if (rows[k].bestPrice) anyBest = true; }
+if (anyBest) {
+h += '<p class="order-note">\u{1F49C} <strong>Purple outline + glow</strong> = the best verified price we found across these stores \u2014 price first, best shipping breaks a tie.</p>';
+}
 if (anyListing) {
 h += '<p class="order-note">Ordering through these links may earn Redemption a small commission — at no extra cost to you. Thank you for supporting Redemption Mobile Service. 🙏</p>';
 }
