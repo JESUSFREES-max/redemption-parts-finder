@@ -1,0 +1,42 @@
+# eBay Browse API "from" prices for the Parts Finder.
+# Design: ~/workspace/parts-finder/live-pricing-plan.md §3/§4a.
+# Requires three repo secrets under Settings -> Secrets and variables ->
+# Actions: EBAY_CLIENT_ID (App ID), EBAY_DEV_ID, EBAY_CERT_ID (secret).
+# It commits ONLY the eBay prices/queries JSON files — never index.html —
+# so it can never collide with the hourly growth job.
+# Cron minute is offset from amazon-prices (:17) so the two price jobs
+# don't push to main at the same moment.
+name: ebay-prices
+
+on:
+  schedule:
+    - cron: "47 */4 * * *" # every 4 hours (eBay license: displayed data <= 6h old)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Refresh query coverage from the live catalog
+        run: python3 live-pricing/extract-ebay-queries.py --index index.html --out live-pricing/ebay-queries.json
+      - name: Fetch prices from the Browse API
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_DEV_ID: ${{ secrets.EBAY_DEV_ID }}
+          EBAY_CERT_ID: ${{ secrets.EBAY_CERT_ID }}
+          EBAY_CAMPAIGN_ID: "5339257663"
+        run: node live-pricing/fetch-ebay-prices.mjs
+      - name: Publish prices next to the page
+        run: |
+          git config user.name "redemption-pricing-bot"
+          git config user.email "pricing@redemption.invalid"
+          git add live-pricing/ebay-prices.json live-pricing/ebay-queries.json
+          git commit -m "eBay prices refresh $(date -u +%FT%TZ)" || echo "no changes"
+          git push
