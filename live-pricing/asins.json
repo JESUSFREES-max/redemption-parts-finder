@@ -1,0 +1,856 @@
+{
+ "generatedAt": "2026-12-16T17:49:12.994191+00:00",
+ "source": "site/index.html amazon.com/dp/ URLs",
+ "uniqueAsins": 212,
+ "totalAmazonRowOccurrences": 1249,
+ "asins": [
+  {
+   "asin": "B00TL5Y8YE",
+   "rows": 60
+  },
+  {
+   "asin": "B0D6SQ1M2T",
+   "rows": 46
+  },
+  {
+   "asin": "B00KUL71CE",
+   "rows": 41
+  },
+  {
+   "asin": "B004A2BCWY",
+   "rows": 35
+  },
+  {
+   "asin": "B00BFDFJA2",
+   "rows": 34
+  },
+  {
+   "asin": "B00AKYP15A",
+   "rows": 33
+  },
+  {
+   "asin": "B0071N5DM4",
+   "rows": 32
+  },
+  {
+   "asin": "B00DU255AU",
+   "rows": 30
+  },
+  {
+   "asin": "B0GZ4XNX32",
+   "rows": 30
+  },
+  {
+   "asin": "B07B155581",
+   "rows": 28
+  },
+  {
+   "asin": "B00C5SZN9S",
+   "rows": 23
+  },
+  {
+   "asin": "B094YWQCNT",
+   "rows": 23
+  },
+  {
+   "asin": "B07P9DZS9K",
+   "rows": 21
+  },
+  {
+   "asin": "B07J5LR4XV",
+   "rows": 21
+  },
+  {
+   "asin": "B001KR1BQE",
+   "rows": 20
+  },
+  {
+   "asin": "B00ED2I8KK",
+   "rows": 18
+  },
+  {
+   "asin": "B00HKSM1A2",
+   "rows": 18
+  },
+  {
+   "asin": "B07Q635G7Q",
+   "rows": 17
+  },
+  {
+   "asin": "B09X37ZCDQ",
+   "rows": 17
+  },
+  {
+   "asin": "B0CBQ4GR6T",
+   "rows": 16
+  },
+  {
+   "asin": "B000V53VR8",
+   "rows": 15
+  },
+  {
+   "asin": "B001CEG90I",
+   "rows": 15
+  },
+  {
+   "asin": "B0BQX1RDFK",
+   "rows": 15
+  },
+  {
+   "asin": "B0BXSQDNVZ",
+   "rows": 15
+  },
+  {
+   "asin": "B08XPWBJYZ",
+   "rows": 15
+  },
+  {
+   "asin": "B084T7SFG3",
+   "rows": 15
+  },
+  {
+   "asin": "B0F4WSV2J1",
+   "rows": 15
+  },
+  {
+   "asin": "B00EAOIRI4",
+   "rows": 14
+  },
+  {
+   "asin": "B00I8IU150",
+   "rows": 14
+  },
+  {
+   "asin": "B077W4K176",
+   "rows": 14
+  },
+  {
+   "asin": "B0DY8RVBT9",
+   "rows": 12
+  },
+  {
+   "asin": "B072YV45X1",
+   "rows": 12
+  },
+  {
+   "asin": "B07FBVHG3Z",
+   "rows": 12
+  },
+  {
+   "asin": "B07TZTW6DW",
+   "rows": 11
+  },
+  {
+   "asin": "B0BXSPTMX2",
+   "rows": 11
+  },
+  {
+   "asin": "B074BHR574",
+   "rows": 10
+  },
+  {
+   "asin": "B07BCFMXFN",
+   "rows": 10
+  },
+  {
+   "asin": "B0044AZ426",
+   "rows": 9
+  },
+  {
+   "asin": "B08K3VZLW5",
+   "rows": 9
+  },
+  {
+   "asin": "B09F6YNL4K",
+   "rows": 9
+  },
+  {
+   "asin": "B00NPZS6RQ",
+   "rows": 8
+  },
+  {
+   "asin": "B010QU2D9O",
+   "rows": 8
+  },
+  {
+   "asin": "B014TZAUU6",
+   "rows": 7
+  },
+  {
+   "asin": "B00PM374FO",
+   "rows": 7
+  },
+  {
+   "asin": "B002QCT4AC",
+   "rows": 7
+  },
+  {
+   "asin": "B07QRB9FQR",
+   "rows": 7
+  },
+  {
+   "asin": "B00A1X8J6S",
+   "rows": 7
+  },
+  {
+   "asin": "B01G5VF9J4",
+   "rows": 7
+  },
+  {
+   "asin": "B017DP43ZC",
+   "rows": 7
+  },
+  {
+   "asin": "B07JBBDFSV",
+   "rows": 7
+  },
+  {
+   "asin": "B07VG3FDPH",
+   "rows": 7
+  },
+  {
+   "asin": "B00IPS3GMI",
+   "rows": 7
+  },
+  {
+   "asin": "B0DGVBJFDW",
+   "rows": 7
+  },
+  {
+   "asin": "B0C5ZQVHJV",
+   "rows": 6
+  },
+  {
+   "asin": "B017DP433O",
+   "rows": 6
+  },
+  {
+   "asin": "B002FOO8JS",
+   "rows": 5
+  },
+  {
+   "asin": "B07Y5MZKTT",
+   "rows": 5
+  },
+  {
+   "asin": "B071J2GZYN",
+   "rows": 5
+  },
+  {
+   "asin": "B009TKP5AW",
+   "rows": 5
+  },
+  {
+   "asin": "B01LWM3AMJ",
+   "rows": 5
+  },
+  {
+   "asin": "B0D6Y7KQYN",
+   "rows": 5
+  },
+  {
+   "asin": "B07ZQ1T427",
+   "rows": 5
+  },
+  {
+   "asin": "B000RDLBFS",
+   "rows": 5
+  },
+  {
+   "asin": "B000IY60VQ",
+   "rows": 5
+  },
+  {
+   "asin": "B00496LZIW",
+   "rows": 5
+  },
+  {
+   "asin": "B00KWELWOW",
+   "rows": 5
+  },
+  {
+   "asin": "B00ESTFM8Y",
+   "rows": 5
+  },
+  {
+   "asin": "B00DUR65LI",
+   "rows": 5
+  },
+  {
+   "asin": "B09T4QG64B",
+   "rows": 5
+  },
+  {
+   "asin": "B08LH4ZL1Z",
+   "rows": 5
+  },
+  {
+   "asin": "B07FFW7B5V",
+   "rows": 5
+  },
+  {
+   "asin": "B0007D5DZC",
+   "rows": 5
+  },
+  {
+   "asin": "B01MTYKPJF",
+   "rows": 5
+  },
+  {
+   "asin": "B00JGQM1WO",
+   "rows": 5
+  },
+  {
+   "asin": "B00JH5GLTS",
+   "rows": 4
+  },
+  {
+   "asin": "B0DT9TKFZ4",
+   "rows": 4
+  },
+  {
+   "asin": "B002FOO884",
+   "rows": 4
+  },
+  {
+   "asin": "B00J5ZL42O",
+   "rows": 4
+  },
+  {
+   "asin": "B00S0A6FRE",
+   "rows": 4
+  },
+  {
+   "asin": "B01KHL0LU0",
+   "rows": 4
+  },
+  {
+   "asin": "B01D0JZBSS",
+   "rows": 4
+  },
+  {
+   "asin": "B08RGF1H7D",
+   "rows": 4
+  },
+  {
+   "asin": "B0DVV74BZR",
+   "rows": 4
+  },
+  {
+   "asin": "B07RCNV9J7",
+   "rows": 4
+  },
+  {
+   "asin": "B01MFAJYXY",
+   "rows": 3
+  },
+  {
+   "asin": "B01KW1ZL2S",
+   "rows": 3
+  },
+  {
+   "asin": "B002FOF1HG",
+   "rows": 3
+  },
+  {
+   "asin": "B07MBR7G7R",
+   "rows": 3
+  },
+  {
+   "asin": "B076PQ3DZD",
+   "rows": 3
+  },
+  {
+   "asin": "B0D6YS7396",
+   "rows": 3
+  },
+  {
+   "asin": "B07MLHNLZ5",
+   "rows": 3
+  },
+  {
+   "asin": "B01GIK5924",
+   "rows": 3
+  },
+  {
+   "asin": "B002FOF1QW",
+   "rows": 3
+  },
+  {
+   "asin": "B00K3KTMRO",
+   "rows": 3
+  },
+  {
+   "asin": "B01MU394WL",
+   "rows": 3
+  },
+  {
+   "asin": "B0009H51MG",
+   "rows": 3
+  },
+  {
+   "asin": "B01AXAB7YE",
+   "rows": 3
+  },
+  {
+   "asin": "B001DRNNKI",
+   "rows": 3
+  },
+  {
+   "asin": "B002E51W06",
+   "rows": 3
+  },
+  {
+   "asin": "B01FRF81G2",
+   "rows": 3
+  },
+  {
+   "asin": "B00MYO7HE2",
+   "rows": 2
+  },
+  {
+   "asin": "B0BLGYXR39",
+   "rows": 2
+  },
+  {
+   "asin": "B06XD6VRLM",
+   "rows": 2
+  },
+  {
+   "asin": "B0010E00T6",
+   "rows": 2
+  },
+  {
+   "asin": "B007RW2XYA",
+   "rows": 2
+  },
+  {
+   "asin": "B001C6Q34S",
+   "rows": 2
+  },
+  {
+   "asin": "B071R3R5MJ",
+   "rows": 2
+  },
+  {
+   "asin": "B0DZY385G8",
+   "rows": 2
+  },
+  {
+   "asin": "B0D8JLT2YP",
+   "rows": 2
+  },
+  {
+   "asin": "B006G4HU1Q",
+   "rows": 2
+  },
+  {
+   "asin": "B0BQVVBPS3",
+   "rows": 2
+  },
+  {
+   "asin": "B007OW6LGO",
+   "rows": 2
+  },
+  {
+   "asin": "B007OW62J0",
+   "rows": 2
+  },
+  {
+   "asin": "B007RW2WWS",
+   "rows": 2
+  },
+  {
+   "asin": "B00KTHKHCA",
+   "rows": 2
+  },
+  {
+   "asin": "B01N7K57CS",
+   "rows": 2
+  },
+  {
+   "asin": "B0009H52BG",
+   "rows": 2
+  },
+  {
+   "asin": "B003E26GOK",
+   "rows": 2
+  },
+  {
+   "asin": "B01HU1MUNG",
+   "rows": 2
+  },
+  {
+   "asin": "B0BLYNVGYT",
+   "rows": 2
+  },
+  {
+   "asin": "B0115MT8A4",
+   "rows": 2
+  },
+  {
+   "asin": "B09Y2LQWQK",
+   "rows": 2
+  },
+  {
+   "asin": "B012730PP2",
+   "rows": 2
+  },
+  {
+   "asin": "B00C5T79PS",
+   "rows": 2
+  },
+  {
+   "asin": "B072FRWWLH",
+   "rows": 2
+  },
+  {
+   "asin": "B0DH32KFYG",
+   "rows": 2
+  },
+  {
+   "asin": "B0BLGQHF22",
+   "rows": 2
+  },
+  {
+   "asin": "B00C5TCEMG",
+   "rows": 2
+  },
+  {
+   "asin": "B0D14WV533",
+   "rows": 2
+  },
+  {
+   "asin": "B00B0ZZ3Q0",
+   "rows": 2
+  },
+  {
+   "asin": "B0CX1ZRMT7",
+   "rows": 2
+  },
+  {
+   "asin": "B0DFSQ7SBV",
+   "rows": 2
+  },
+  {
+   "asin": "B0B5FKKQML",
+   "rows": 2
+  },
+  {
+   "asin": "B08CMP45H2",
+   "rows": 2
+  },
+  {
+   "asin": "B0044B0Y9S",
+   "rows": 1
+  },
+  {
+   "asin": "B0044B0ZEW",
+   "rows": 1
+  },
+  {
+   "asin": "B0BLYQMN5Z",
+   "rows": 1
+  },
+  {
+   "asin": "B0CSK2SKH8",
+   "rows": 1
+  },
+  {
+   "asin": "B005NBD8V4",
+   "rows": 1
+  },
+  {
+   "asin": "B0FN72CFTX",
+   "rows": 1
+  },
+  {
+   "asin": "B083NJKY3Z",
+   "rows": 1
+  },
+  {
+   "asin": "B01LBBJVEM",
+   "rows": 1
+  },
+  {
+   "asin": "B0DHDHB2J5",
+   "rows": 1
+  },
+  {
+   "asin": "B0876XW82W",
+   "rows": 1
+  },
+  {
+   "asin": "B06VVNVDXH",
+   "rows": 1
+  },
+  {
+   "asin": "B07MFB28F6",
+   "rows": 1
+  },
+  {
+   "asin": "B09KP9XWJ3",
+   "rows": 1
+  },
+  {
+   "asin": "B09JNWLD1X",
+   "rows": 1
+  },
+  {
+   "asin": "B07663VCT3",
+   "rows": 1
+  },
+  {
+   "asin": "B00LVJ0VM6",
+   "rows": 1
+  },
+  {
+   "asin": "B07FNW214T",
+   "rows": 1
+  },
+  {
+   "asin": "B0010DXYHW",
+   "rows": 1
+  },
+  {
+   "asin": "B000IZ3OH8",
+   "rows": 1
+  },
+  {
+   "asin": "B00AKF1OE6",
+   "rows": 1
+  },
+  {
+   "asin": "B0BLYQH3PH",
+   "rows": 1
+  },
+  {
+   "asin": "B013FSHDBW",
+   "rows": 1
+  },
+  {
+   "asin": "B00496LM4E",
+   "rows": 1
+  },
+  {
+   "asin": "B0016HNOFY",
+   "rows": 1
+  },
+  {
+   "asin": "B008PJDOSS",
+   "rows": 1
+  },
+  {
+   "asin": "B00I8IKH0E",
+   "rows": 1
+  },
+  {
+   "asin": "B0DK4NKYXG",
+   "rows": 1
+  },
+  {
+   "asin": "B0CSS5RC1W",
+   "rows": 1
+  },
+  {
+   "asin": "B09DRPP667",
+   "rows": 1
+  },
+  {
+   "asin": "B01HU1MU68",
+   "rows": 1
+  },
+  {
+   "asin": "B0CYTG21J4",
+   "rows": 1
+  },
+  {
+   "asin": "B003B3ECB6",
+   "rows": 1
+  },
+  {
+   "asin": "B09LC7CD3W",
+   "rows": 1
+  },
+  {
+   "asin": "B0861W3P2X",
+   "rows": 1
+  },
+  {
+   "asin": "B0G3C8KL1J",
+   "rows": 1
+  },
+  {
+   "asin": "B014TYRQUY",
+   "rows": 1
+  },
+  {
+   "asin": "B01M1HYDSB",
+   "rows": 1
+  },
+  {
+   "asin": "B00I0O5LM0",
+   "rows": 1
+  },
+  {
+   "asin": "B000C9WL6A",
+   "rows": 1
+  },
+  {
+   "asin": "B09Y2GG6TP",
+   "rows": 1
+  },
+  {
+   "asin": "B00QXXOUS6",
+   "rows": 1
+  },
+  {
+   "asin": "B075TKKCTM",
+   "rows": 1
+  },
+  {
+   "asin": "B097YBJLN7",
+   "rows": 1
+  },
+  {
+   "asin": "B079DYMS8Z",
+   "rows": 1
+  },
+  {
+   "asin": "B0DT2WJ4J9",
+   "rows": 1
+  },
+  {
+   "asin": "B08H8G5NR1",
+   "rows": 1
+  },
+  {
+   "asin": "B001RLXDYQ",
+   "rows": 1
+  },
+  {
+   "asin": "B00BNX89QA",
+   "rows": 1
+  },
+  {
+   "asin": "B00A0GIJHA",
+   "rows": 1
+  },
+  {
+   "asin": "B01LYK3YNA",
+   "rows": 1
+  },
+  {
+   "asin": "B00252GGM2",
+   "rows": 1
+  },
+  {
+   "asin": "B00KUL790S",
+   "rows": 1
+  },
+  {
+   "asin": "B007OW6LSC",
+   "rows": 1
+  },
+  {
+   "asin": "B0BZSZWPDF",
+   "rows": 1
+  },
+  {
+   "asin": "B0DFS18F84",
+   "rows": 1
+  },
+  {
+   "asin": "B0DJSL9DJS",
+   "rows": 1
+  },
+  {
+   "asin": "B0C4SXTNF1",
+   "rows": 1
+  },
+  {
+   "asin": "B00BQS8AE8",
+   "rows": 1
+  },
+  {
+   "asin": "B07Z8C1MS4",
+   "rows": 1
+  },
+  {
+   "asin": "B09GW8TTJL",
+   "rows": 1
+  },
+  {
+   "asin": "B010GP21I2",
+   "rows": 1
+  },
+  {
+   "asin": "B000C9B562",
+   "rows": 1
+  },
+  {
+   "asin": "B006777GSO",
+   "rows": 1
+  },
+  {
+   "asin": "B000CIR1QG",
+   "rows": 1
+  },
+  {
+   "asin": "B002M1OTZC",
+   "rows": 1
+  },
+  {
+   "asin": "B002H8CQF0",
+   "rows": 1
+  },
+  {
+   "asin": "B001KSGJBU",
+   "rows": 1
+  },
+  {
+   "asin": "B000C2ANCQ",
+   "rows": 1
+  },
+  {
+   "asin": "B000C2E9SA",
+   "rows": 1
+  },
+  {
+   "asin": "B000CSC5MG",
+   "rows": 1
+  },
+  {
+   "asin": "B000C9WL4W",
+   "rows": 1
+  },
+  {
+   "asin": "B0F252881B",
+   "rows": 1
+  },
+  {
+   "asin": "B000C6IXFG",
+   "rows": 1
+  },
+  {
+   "asin": "B075M6C94R",
+   "rows": 1
+  },
+  {
+   "asin": "B017J19PCQ",
+   "rows": 1
+  },
+  {
+   "asin": "B08JJ9YR8N",
+   "rows": 1
+  },
+  {
+   "asin": "B07BZ2HZ6W",
+   "rows": 1
+  },
+  {
+   "asin": "B0D5HB924Q",
+   "rows": 1
+  }
+ ]
+}

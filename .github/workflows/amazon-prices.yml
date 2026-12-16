@@ -1,0 +1,41 @@
+# Installed 2026-12-16 from the live-pricing scaffold
+# (~/workspace/parts-finder/live-pricing/github-actions-amazon-prices.yml).
+# Requires the two repo secrets under Settings -> Secrets and variables ->
+# Actions: CREATORS_API_CREDENTIAL_ID and CREATORS_API_CREDENTIAL_SECRET.
+# It commits ONLY the prices JSON files — never index.html — so it can
+# never collide with the hourly growth job.
+name: amazon-prices
+
+on:
+  schedule:
+    - cron: "17 */4 * * *" # every 4 hours (Amazon requires refresh < 24h)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Refresh ASIN coverage from the live catalog
+        run: python3 live-pricing/extract-asins.py --index index.html --out live-pricing/asins.json
+      - name: Fetch prices from the Creators API
+        env:
+          CREATORS_API_CREDENTIAL_ID: ${{ secrets.CREATORS_API_CREDENTIAL_ID }}
+          CREATORS_API_CREDENTIAL_SECRET: ${{ secrets.CREATORS_API_CREDENTIAL_SECRET }}
+          # CREATORS_API_CREDENTIAL_VERSION: "3.1"  # default; set if the issued credential says otherwise
+          AMAZON_PARTNER_TAG: redemptionm06-20
+        run: node live-pricing/fetch-amazon-prices.mjs
+      - name: Publish prices next to the page
+        run: |
+          cp live-pricing/amazon-prices.json amazon-prices.json
+          git config user.name "redemption-pricing-bot"
+          git config user.email "pricing@redemption.invalid"
+          git add amazon-prices.json live-pricing/amazon-prices.json live-pricing/asins.json
+          git commit -m "Amazon prices refresh $(date -u +%FT%TZ)" || echo "no changes"
+          git push
