@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="My Parts List — the parts you save from Redemption Parts Finder pages, collected on one card per vehicle. Tap any part to buy it at its store through our link, now or later." />
+<link rel="icon" href="data:," />
+<title>My Parts List — Redemption Parts Finder</title>
+<style>
+:root{--navy:#0f2439;--navy-deep:#0b1a2b;--gold:#b48327;--gold-dark:#966c1f;--gold-soft:#f3e7cd;--bg:#f1f5f9;--card:#ffffff;--border:#d3dce4;--border-soft:#e2e8f0;--text:#1c2b3a;--muted:#4b5d6e;--faint:#64748b;--sky:#0277bd;--pill-bg:#e8edf2;--pill-text:#526272;--radius:10px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--navy)}.site-header{background:var(--navy);border-bottom:4px solid var(--gold);padding:20px}.site-header-inner{max-width:880px;margin:0 auto}.brand{margin:0;color:#fff;font-weight:800;font-size:clamp(1.3rem,5.2vw,1.75rem);letter-spacing:.04em;line-height:1.2}.brand-sub{margin:5px 0 0;color:#d9a94a;font-weight:700;font-size:clamp(.92rem,3.6vw,1.02rem)}
+.scripture{background:var(--card);border-bottom:1px solid var(--border);padding:13px 20px}.scripture p{max-width:880px;margin:0 auto;font-size:.98rem;line-height:1.55}.scripture .name{color:var(--sky);font-weight:800}.scripture .ref{white-space:nowrap;font-weight:600}
+main{max-width:880px;margin:0 auto;padding:22px 16px 8px}.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px 22px;margin-bottom:18px}
+h1{margin:0 0 14px;font-size:clamp(1.45rem,5.6vw,2rem);line-height:1.25;color:var(--navy);font-weight:800}h2{margin:0 0 6px;font-size:1.28rem;line-height:1.3;color:var(--navy);font-weight:800}.h2-rule{width:52px;height:3px;background:var(--gold);border-radius:2px;margin:0 0 16px}
+p{margin:0 0 12px}p:last-child{margin-bottom:0}.intro{font-size:1.03rem}.note{margin-top:14px;font-size:.95rem;color:var(--muted)}.note strong{color:var(--text)}
+.buy-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;background:#2e7d32;color:#fff;font-weight:700;font-size:.97rem;text-decoration:none;padding:10px 18px;border-radius:7px;border:1px solid #1b5e20;line-height:1.3;text-align:center}.buy-btn:hover{background:#1b5e20}
+.finder-line{padding:2px 4px 20px;font-size:1.02rem}.finder-line a{display:inline-flex;align-items:center;min-height:40px;font-weight:700;color:var(--navy);text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
+.install{background:var(--navy);border-radius:var(--radius);padding:24px 22px;margin-bottom:18px;color:#fff}.install p{margin:0;font-size:1.05rem}.install .lead{font-weight:800}.install a{color:#e9bc5f;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+footer{max-width:880px;margin:0 auto;padding:4px 20px 34px}.disclosure{font-size:.85rem;line-height:1.55;color:var(--faint);margin:0}
+.saved-item{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:13px 14px;border:1px solid var(--border-soft);border-radius:7px;background:#f8fafc;margin-bottom:10px}
+.saved-item .info{flex:1;min-width:200px}.saved-item .pname{font-weight:700;color:var(--navy)}.saved-item .store-line{font-size:.9rem;color:var(--muted)}
+.remove-btn{background:#fff;color:#b91c1c;border:1.5px solid #b91c1c;border-radius:7px;padding:9px 14px;font-weight:700;cursor:pointer;min-height:42px;font-family:inherit;font-size:.92rem;line-height:1.3}.remove-btn:hover{background:#fef2f2}
+.clear-btn{background:#fff;color:var(--navy);border:2px solid var(--navy);border-radius:7px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:46px;font-family:inherit;font-size:.95rem;line-height:1.3}.clear-btn:hover{background:var(--pill-bg)}
+.veh-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.vin-line{font-size:.92rem;color:var(--muted);margin:-6px 0 12px}
+.edit-veh-btn{background:#fff;color:var(--navy);border:1.5px solid var(--navy);border-radius:7px;padding:8px 13px;font-weight:700;cursor:pointer;min-height:40px;font-family:inherit;font-size:.9rem;line-height:1.3;flex:none}.edit-veh-btn:hover{background:var(--pill-bg)}
+.veh-edit{background:#f8fafc;border:1px solid var(--border-soft);border-radius:7px;padding:14px;margin:0 0 14px}
+.veh-edit label{display:block;font-size:.88rem;font-weight:700;color:var(--navy);margin:0 0 10px}
+.veh-edit input{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid var(--border);border-radius:7px;font:inherit;font-size:.98rem;background:#fff;color:var(--text)}
+.veh-edit .row-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.save-veh-btn{background:var(--navy);color:#fff;border:2px solid var(--navy);border-radius:7px;padding:9px 15px;font-weight:700;cursor:pointer;min-height:42px;font-family:inherit;font-size:.92rem;line-height:1.3}
+.cancel-veh-btn{background:#fff;color:var(--navy);border:1.5px solid var(--border);border-radius:7px;padding:9px 15px;font-weight:700;cursor:pointer;min-height:42px;font-family:inherit;font-size:.92rem;line-height:1.3}
+.form-msg{font-size:.92rem;color:var(--muted);margin:10px 0 0}.form-msg:empty{margin:0}
+@media(max-width:640px){body{font-size:16.5px}.card{padding:20px 16px}.buy-btn{width:100%}.saved-item .buy-btn{width:auto;flex:1}.remove-btn{flex:none}}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9Z3N8G4D63"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9Z3N8G4D63');
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px;">
+    <a href="https://jesusfrees-max.github.io/"><img src="assets/acts-4-12-artwork.jpg" alt="Acts 4:12 artwork" style="width:72px;height:72px;object-fit:cover;border-radius:6px;"></a>
+    <a href="https://jesusfrees-max.github.io/"><img src="assets/crest.jpg" alt="Redemption Mobile Service crest" style="width:72px;height:72px;object-fit:contain;"></a>
+    <a href="https://jesusfrees-max.github.io/"><img src="assets/qr.png" alt="QR code to the Redemption website" style="width:72px;height:72px;background:#fff;border-radius:6px;padding:3px;"></a>
+  </div>
+  <div class="site-header-inner"><p class="brand">REDEMPTION MOBILE SERVICE</p><p class="brand-sub">Parts Finder · 360-772-8205 · We come to you</p><p style="margin:10px 0 0;font-size:.95rem;"><a href="my-parts-list.html" style="color:#d9a94a;font-weight:700;">My Parts List</a></p></div>
+</header>
+<div class="scripture"><p><span class="name">Jesus Christ</span> "Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved." <span class="ref">— Acts 4:12 (KJV)</span></p></div>
+<main>
+<section class="card"><h1>My Parts List</h1><p class="intro">This is your saved list — one card per vehicle. When you find a part on one of our Parts Finder pages and tap <strong>Save to My Parts List</strong>, it files itself under that vehicle's card, so every part for the job sits together until you're ready for it.</p><p>When you're ready, tap <strong>Buy</strong> on a part and you'll check out at that part's store, through our link. Each store runs its own checkout, so there is no single cart across stores — these vehicle cards are the cart that holds them all together. Prices aren't shown here because they move; the store shows today's price when you tap through.</p><p>You can also add a vehicle card yourself with the <strong>+ Add a vehicle</strong> card below, and fix a card's name or VIN any time with its <strong>Edit vehicle</strong> button. Adding a VIN is always optional — it just helps you tell two similar vehicles apart, and you never need one to save a part.</p><p class="note"><strong>Where the list lives:</strong> your list is saved on this device, in this browser, so it's here when you come back on the same phone or computer. It doesn't follow you to a different device yet.</p></section>
+<div id="savedGroups"></div>
+<section class="card" id="emptyState" hidden><h2>Nothing saved yet</h2><div class="h2-rule" aria-hidden="true"></div><p>Your list is empty for now. Browse the Parts Finder, and when a part is right for your job, tap <strong>Save to My Parts List</strong> on its page — it will be waiting for you here, on its vehicle's card, ready to buy whenever you are. Or add a vehicle card below and start from there.</p></section>
+<section class="card" id="addVehicleCard"><h2>+ Add a vehicle</h2><div class="h2-rule" aria-hidden="true"></div><p>Start a card for another vehicle — you can save parts to it from any Parts Finder page, or just keep it here ready.</p><div class="veh-edit" style="margin-bottom:0;"><label>Year, make and model<input id="newVehicle" type="text" placeholder="e.g. 2019 Infiniti Q50 3.0L VR30" autocomplete="off" /></label><label>VIN (optional)<input id="newVin" type="text" placeholder="Optional — leave blank if you like" autocomplete="off" /></label><div class="row-btns"><button type="button" class="save-veh-btn" id="addVehicleBtn">Add vehicle</button></div><p class="form-msg" id="addVehicleMsg"></p></div></section>
+<div id="clearWrap" style="padding:0 4px 20px;" hidden><button type="button" class="clear-btn" id="clearAll">Clear the whole list</button></div>
+<p class="finder-line">Looking for a part?<br /><a href="https://jesusfrees-max.github.io/redemption-parts-finder/">Search the full Redemption Parts Finder →</a></p>
+<section class="install"><p><span class="lead">Rather have a mechanic handle the job?</span> Redemption Mobile Service — we come to you in Clackamas, Beaverton, Gresham, Vancouver and about 30 miles around. Call or text <a href="tel:+13607728205">360-772-8205</a>, or book on our main site: <a href="https://jesusfrees-max.github.io/">Redemption Mobile Service — mobile mechanic, we come to you</a></p></section>
+</main>
+<footer><div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;margin-bottom:14px;"><a href="https://jesusfrees-max.github.io/" aria-label="Redemption Mobile Service LLC — home"><img src="assets/crest.jpg" alt="Redemption Mobile Service crest" style="width:96px;height:96px;object-fit:contain;"></a><div style="flex:1;min-width:240px;"><p style="margin:0 0 4px;font-weight:800;color:var(--navy);">Built on the Name Above Every Name</p><p style="margin:0 0 6px;"><span style="color:var(--sky);font-weight:800;">Jesus Christ</span></p><p style="margin:0 0 8px;font-size:.95rem;">"Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved." — Acts 4:12 (KJV)</p><a href="https://jesusfrees-max.github.io/" style="font-weight:700;">&#8592; Back to Home</a></div><a href="https://jesusfrees-max.github.io/" aria-label="Redemption Mobile Service LLC — home"><img src="assets/acts-4-12-artwork.jpg" alt="Acts 4:12 artwork" style="width:96px;height:96px;object-fit:cover;border-radius:6px;"></a></div><p class="disclosure">Disclosure: Some links in our posts are affiliate links. If you buy through one, Redemption Mobile Service may earn a small commission — at no extra cost to you. It helps keep Redemption Mobile Service on the road. Thank you for the support! 🙏</p></footer>
+<script>
+(function(){
+  var KEY = 'rms_parts_list';
+  var VKEY = 'rms_vehicles';
+  var groupsEl = document.getElementById('savedGroups');
+  var emptyEl = document.getElementById('emptyState');
+  var clearWrap = document.getElementById('clearWrap');
+  var groups = []; // groups built by the latest render: [{vehicle, vin, entries:[{item, index}]}]
+
+  function loadJSON(key){
+    try {
+      var v = JSON.parse(localStorage.getItem(key) || '[]');
+      return Array.isArray(v) ? v : [];
+    } catch(e){ return []; }
+  }
+  function storeJSON(key, val){
+    try { localStorage.setItem(key, JSON.stringify(val)); } catch(e){}
+  }
+  function loadItems(){ return loadJSON(KEY); }
+  function loadVehicles(){ return loadJSON(VKEY); }
+
+  function buildGroups(){
+    var items = loadItems();
+    var vehicles = loadVehicles();
+    var order = [];
+    var byVehicle = {};
+    function ensure(label){
+      if (!byVehicle[label]){ byVehicle[label] = { vehicle: label, vin: '', entries: [] }; order.push(label); }
+      return byVehicle[label];
+    }
+    vehicles.forEach(function(v){
+      if (v && v.vehicle){ var g = ensure(v.vehicle); if (v.vin) g.vin = v.vin; }
+    });
+    items.forEach(function(it, idx){
+      var g = ensure(it.vehicle || 'Saved parts');
+      if (!g.vin && it.vin) g.vin = it.vin;
+      g.entries.push({ item: it, index: idx });
+    });
+    return order.map(function(label){ return byVehicle[label]; });
+  }
+
+  function render(){
+    groups = buildGroups();
+    groupsEl.innerHTML = '';
+    var hasContent = groups.length > 0;
+    emptyEl.hidden = hasContent;
+    clearWrap.hidden = !hasContent;
+
+    groups.forEach(function(g, gidx){
+      var card = document.createElement('section');
+      card.className = 'card vehicle-card';
+
+      var head = document.createElement('div');
+      head.className = 'veh-head';
+      var headText = document.createElement('div');
+      var h = document.createElement('h2');
+      h.textContent = g.vehicle;
+      headText.appendChild(h);
+      var rule = document.createElement('div');
+      rule.className = 'h2-rule';
+      rule.setAttribute('aria-hidden','true');
+      headText.appendChild(rule);
+      head.appendChild(headText);
+      var editBtn = document.createElement('button');
+      editBtn.type = 'button';
+      editBtn.className = 'edit-veh-btn';
+      editBtn.textContent = 'Edit vehicle';
+      editBtn.setAttribute('data-edit', String(gidx));
+      head.appendChild(editBtn);
+      card.appendChild(head);
+
+      if (g.vin){
+        var vinLine = document.createElement('p');
+        vinLine.className = 'vin-line';
+        vinLine.textContent = 'VIN: ' + g.vin;
+        card.appendChild(vinLine);
+      }
+
+      var form = document.createElement('div');
+      form.className = 'veh-edit';
+      form.hidden = true;
+      form.setAttribute('data-edit-form', String(gidx));
+      var lab1 = document.createElement('label');
+      lab1.textContent = 'Year, make and model';
+      var inVehicle = document.createElement('input');
+      inVehicle.type = 'text';
+      inVehicle.value = g.vehicle;
+      inVehicle.setAttribute('data-edit-vehicle', String(gidx));
+      inVehicle.setAttribute('autocomplete','off');
+      lab1.appendChild(inVehicle);
+      form.appendChild(lab1);
+      var lab2 = document.createElement('label');
+      lab2.textContent = 'VIN (optional)';
+      var inVin = document.createElement('input');
+      inVin.type = 'text';
+      inVin.value = g.vin || '';
+      inVin.setAttribute('data-edit-vin', String(gidx));
+      inVin.setAttribute('autocomplete','off');
+      lab2.appendChild(inVin);
+      form.appendChild(lab2);
+      var btnRow = document.createElement('div');
+      btnRow.className = 'row-btns';
+      var saveBtn = document.createElement('button');
+      saveBtn.type = 'button';
+      saveBtn.className = 'save-veh-btn';
+      saveBtn.textContent = 'Save changes';
+      saveBtn.setAttribute('data-save-edit', String(gidx));
+      btnRow.appendChild(saveBtn);
+      var cancelBtn = document.createElement('button');
+      cancelBtn.type = 'button';
+      cancelBtn.className = 'cancel-veh-btn';
+      cancelBtn.textContent = 'Cancel';
+      cancelBtn.setAttribute('data-cancel-edit', String(gidx));
+      btnRow.appendChild(cancelBtn);
+      form.appendChild(btnRow);
+      card.appendChild(form);
+
+      if (!g.entries.length){
+        var none = document.createElement('p');
+        none.className = 'note';
+        none.style.marginTop = '0';
+        none.textContent = 'No parts saved for this vehicle yet — find its parts in the Parts Finder and tap Save to My Parts List on the part\u2019s page, and they will file under this card.';
+        card.appendChild(none);
+      }
+
+      g.entries.forEach(function(entry){
+        var it = entry.item;
+        var row = document.createElement('div');
+        row.className = 'saved-item';
+
+        var info = document.createElement('div');
+        info.className = 'info';
+        var name = document.createElement('div');
+        name.className = 'pname';
+        name.textContent = it.name || 'Saved part';
+        info.appendChild(name);
+        var storeLine = document.createElement('div');
+        storeLine.className = 'store-line';
+        storeLine.textContent = 'Sold at ' + (it.store || 'the store') + ' — check out there when you buy';
+        info.appendChild(storeLine);
+        row.appendChild(info);
+
+        var buy = document.createElement('a');
+        buy.className = 'buy-btn';
+        buy.href = it.url || '#';
+        buy.target = '_blank';
+        buy.rel = 'noopener';
+        buy.textContent = 'Buy at ' + (it.store || 'the store') + ' →';
+        row.appendChild(buy);
+
+        var rm = document.createElement('button');
+        rm.type = 'button';
+        rm.className = 'remove-btn';
+        rm.textContent = 'Remove';
+        rm.setAttribute('data-remove', String(entry.index));
+        row.appendChild(rm);
+
+        card.appendChild(row);
+      });
+
+      groupsEl.appendChild(card);
+    });
+  }
+
+  function applyGroupEdit(gidx){
+    var g = groups[gidx];
+    if (!g) return;
+    var inVehicle = groupsEl.querySelector('[data-edit-vehicle="' + gidx + '"]');
+    var inVin = groupsEl.querySelector('[data-edit-vin="' + gidx + '"]');
+    var newLabel = (inVehicle && inVehicle.value || '').trim();
+    var newVin = (inVin && inVin.value || '').trim();
+    if (!newLabel) newLabel = g.vehicle;
+    var oldLabel = g.vehicle;
+
+    var items = loadItems();
+    items.forEach(function(it){
+      if ((it.vehicle || 'Saved parts') === oldLabel){
+        it.vehicle = newLabel;
+        it.vin = newVin;
+      }
+    });
+    storeJSON(KEY, items);
+
+    var vehicles = loadVehicles();
+    var foundOld = false, foundNew = false;
+    vehicles.forEach(function(v){
+      if (v.vehicle === oldLabel){ v.vehicle = newLabel; v.vin = newVin; foundOld = true; }
+      if (v.vehicle === newLabel) foundNew = true;
+    });
+    if (!foundOld && !foundNew) vehicles.push({ vehicle: newLabel, vin: newVin });
+    if (foundOld && newLabel !== oldLabel){
+      // De-duplicate if the rename landed on another existing card.
+      var seen = {};
+      vehicles = vehicles.filter(function(v){
+        if (seen[v.vehicle]) return false;
+        seen[v.vehicle] = true;
+        return true;
+      });
+    }
+    storeJSON(VKEY, vehicles);
+    render();
+  }
+
+  groupsEl.addEventListener('click', function(e){
+    var t = e.target;
+    function closest(sel){ return t.closest ? t.closest(sel) : null; }
+    var rmBtn = closest('[data-remove]');
+    if (rmBtn){
+      var idx = parseInt(rmBtn.getAttribute('data-remove'), 10);
+      var items = loadItems();
+      if (idx >= 0 && idx < items.length){
+        items.splice(idx, 1);
+        storeJSON(KEY, items);
+        render();
+      }
+      return;
+    }
+    var editBtn = closest('[data-edit]');
+    if (editBtn){
+      var form = groupsEl.querySelector('[data-edit-form="' + editBtn.getAttribute('data-edit') + '"]');
+      if (form) form.hidden = !form.hidden;
+      return;
+    }
+    var cancelBtn = closest('[data-cancel-edit]');
+    if (cancelBtn){
+      var cform = groupsEl.querySelector('[data-edit-form="' + cancelBtn.getAttribute('data-cancel-edit') + '"]');
+      if (cform) cform.hidden = true;
+      return;
+    }
+    var saveBtn = closest('[data-save-edit]');
+    if (saveBtn){
+      applyGroupEdit(parseInt(saveBtn.getAttribute('data-save-edit'), 10));
+    }
+  });
+
+  document.getElementById('addVehicleBtn').addEventListener('click', function(){
+    var msg = document.getElementById('addVehicleMsg');
+    var label = document.getElementById('newVehicle').value.trim();
+    var vin = document.getElementById('newVin').value.trim();
+    if (!label){
+      msg.textContent = 'Type the year, make and model first — for example, 2019 Infiniti Q50 3.0L VR30.';
+      return;
+    }
+    var vehicles = loadVehicles();
+    var items = loadItems();
+    var exists = vehicles.some(function(v){ return v.vehicle === label; }) ||
+                 items.some(function(it){ return (it.vehicle || 'Saved parts') === label; });
+    if (exists){
+      msg.textContent = 'That vehicle already has a card on your list.';
+      return;
+    }
+    vehicles.push({ vehicle: label, vin: vin });
+    storeJSON(VKEY, vehicles);
+    document.getElementById('newVehicle').value = '';
+    document.getElementById('newVin').value = '';
+    msg.textContent = '';
+    render();
+  });
+
+  document.getElementById('clearAll').addEventListener('click', function(){
+    if (window.confirm('Remove every vehicle card and every saved part from your list?')){
+      storeJSON(KEY, []);
+      storeJSON(VKEY, []);
+      render();
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

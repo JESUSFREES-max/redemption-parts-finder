@@ -283,6 +283,10 @@
     gtag('js', new Date());
     gtag('config', 'G-9Z3N8G4D63');
   </script>
+<style>
+.save-btn{display:flex;align-items:center;justify-content:center;min-height:46px;background:#fff;color:var(--navy,#0f2439);font-weight:700;font-size:.95rem;padding:10px 16px;border-radius:7px;border:2px solid var(--gold,#b48327);cursor:pointer;line-height:1.3;text-align:center;margin-top:8px;font-family:inherit;width:100%}
+.save-btn:hover{background:var(--gold-soft,#f3e7cd)}
+</style>
 </head>
   <body>
     <header class="site-header">
@@ -293,7 +297,7 @@
       </div>
       <div class="site-header-inner">
         <p class="brand">REDEMPTION MOBILE SERVICE</p>
-        <p class="brand-sub">Parts Finder · 360-772-8205 · We come to you</p>
+        <p class="brand-sub">Parts Finder · 360-772-8205 · We come to you</p><p style="margin:10px 0 0;font-size:.95rem;"><a href="my-parts-list.html" style="color:#d9a94a;font-weight:700;">My Parts List</a></p>
       </div>
     </header>
 
@@ -403,7 +407,7 @@
             <tbody>
               <tr class="gold-pick">
                 <td data-label="Tool"><span class="part-num">XTOOL D7 Bidirectional Scan Tool</span><span class="badge">FIRST PICK</span><br /><span class="gold-badge">★ De's Personal Pick — I buy this one myself</span></td>
-                <td data-label="Amazon"><a class="buy-btn" href="https://www.amazon.com/dp/B098LF38DS?tag=redemptionm06-20">See today's price on Amazon →</a></td>
+                <td data-label="Amazon"><a class="buy-btn" href="https://www.amazon.com/dp/B098LF38DS?tag=redemptionm06-20">See today's price on Amazon →</a><button type="button" class="save-btn" onclick="rmsSavePart('XTOOL D7 Bidirectional Scan Tool','Diagnostic tools','Amazon','https://www.amazon.com/dp/B098LF38DS?tag=redemptionm06-20',this)">Save to My Parts List</button></td>
                 <td data-label="eBay"><a class="buy-btn" href="https://www.ebay.com/itm/800729609914?mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1">See today's price on eBay →</a></td>
               </tr>
             </tbody>
@@ -451,7 +455,21 @@
     </main>
 
     <footer>
-      <p class="disclosure">Disclosure: Some links in our posts are affiliate links. If you buy through one, Redemption Mobile Service may earn a small commission — at no extra cost to you. It helps keep a small local business on the road. Thank you for the support! 🙏</p>
+      <p class="disclosure">Disclosure: Some links in our posts are affiliate links. If you buy through one, Redemption Mobile Service may earn a small commission — at no extra cost to you. It helps keep Redemption Mobile Service on the road. Thank you for the support! 🙏</p>
     </footer>
-  </body>
+  <script>
+function rmsSavePart(name, vehicle, store, url, btn){
+  var KEY='rms_parts_list', VKEY='rms_vehicles', items=[], vehicles=[];
+  try { items = JSON.parse(localStorage.getItem(KEY) || '[]'); if(!Array.isArray(items)) items=[]; } catch(e){ items=[]; }
+  try { vehicles = JSON.parse(localStorage.getItem(VKEY) || '[]'); if(!Array.isArray(vehicles)) vehicles=[]; } catch(e){ vehicles=[]; }
+  var registered=false;
+  for (var v=0;v<vehicles.length;v++){ if (vehicles[v].vehicle === vehicle){ registered=true; break; } }
+  if (!registered){ vehicles.push({vehicle:vehicle, vin:''}); try { localStorage.setItem(VKEY, JSON.stringify(vehicles)); } catch(e){} }
+  for (var i=0;i<items.length;i++){ if (items[i].url === url){ if(btn){ btn.textContent='Already in My Parts List \u2713'; } return; } }
+  items.push({name:name, vehicle:vehicle, vin:'', store:store, url:url, savedAt:Date.now()});
+  try { localStorage.setItem(KEY, JSON.stringify(items)); } catch(e){ if(btn){ btn.textContent='Could not save in this browser'; } return; }
+  if (btn){ btn.textContent='Saved \u2713 \u2014 see My Parts List'; }
+}
+</script>
+</body>
 </html>
