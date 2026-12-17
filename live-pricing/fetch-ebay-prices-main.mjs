@@ -52,7 +52,7 @@ const DEV_ID_PRESENT = Boolean(process.env.EBAY_DEV_ID);
 
 const TOKEN_URL = "https://api.ebay.com/identity/v1/oauth2/token";
 const SEARCH_URL = "https://api.ebay.com/buy/browse/v1/item_summary/search";
-const GET_ITEM_URL = "https://api.ebay.com/buy/browse/v1/item/getItem";
+const ITEM_URL = "https://api.ebay.com/buy/browse/v1/item"; // getItem = GET /item/{item_id}
 const SCOPE = "https://api.ebay.com/oauth/api_scope";
 const RESULT_WINDOW = 50; // same window as the Finder feed
 const MIN_CALL_GAP_MS = 150;
@@ -154,7 +154,7 @@ function lowestTotal(resp) {
 
 async function getItem(token, legacyId) {
   const itemId = `v1|${legacyId}|0`;
-  const res = await fetch(`${GET_ITEM_URL}?item_id=${encodeURIComponent(itemId)}`, {
+  const res = await fetch(`${ITEM_URL}/${encodeURIComponent(itemId)}`, {
     headers: apiHeaders(token),
   });
   const text = await res.text();
