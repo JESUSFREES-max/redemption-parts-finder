@@ -166,6 +166,7 @@ background: #5b21b6; color: #ffffff; text-decoration: none;
 table.compare td.where a.order-btn { display: inline-block; font-weight: 900; padding: 8px 14px; border-radius: 9px; text-decoration: none; font-size: 13.5px; white-space: nowrap; }
 table.compare td.where a.order-btn.amz { background: #e0a966; color: #1a1206; }
 table.compare td.where a.order-btn.ebay { background: #0f2439; color: #fff; border: 1px solid #334155; }
+table.compare td.where .ebay-price { display: block; margin-top: 6px; font-size: 12.5px; font-weight: 700; color: #9fd3a8; }
 table.compare td.where a.order-btn.best-price { outline:3px solid #5b21b6; outline-offset:2px; box-shadow:0 0 12px 2px rgba(139,92,246,.65), 0 0 3px 1px rgba(196,181,253,.9); background-image:linear-gradient(135deg, rgba(255,255,255,.28), rgba(255,255,255,0) 45%); }
 .order-hint { font-size: 13.5px; color: #92400e; font-weight: 700; margin: 10px 0 0; }
 .order-note { font-size: 12.5px; color: #64748b; margin: 8px 0 0; }
@@ -269356,6 +269357,24 @@ if (t.length) all = t;
 }
 return all;
 }
+// EBAY LIVE PRICE SPAN (De, 2026-12-16: "Show eBay now — why wait?"):
+// for a live eBay SEARCH row, emit the hidden span the eBay price
+// loader (trailing script block) fills from
+// live-pricing/ebay-prices.json, keyed by the row's own _nkw query
+// decoded exactly as extract-ebay-queries.py decodes it (unquote_plus
+// + strip). /itm/ rows, grey rows and non-eBay rows get no span —
+// no matching priced query, no printed price.
+function ebayPriceSpan(r) {
+if (r.where !== 'eBay' || !r.url) return '';
+if (r.url.indexOf('/sch/i.html') === -1) return '';
+var m = r.url.match(/[?&]_nkw=([^&]*)/);
+if (!m) return '';
+var q = '';
+try { q = decodeURIComponent(m[1].replace(/\+/g, ' ')); } catch (e) { return ''; }
+q = q.replace(/^\s+|\s+$/g, '');
+if (!q) return '';
+return '<span class="ebay-price" data-q="' + encodeURIComponent(q) + '" hidden></span>';
+}
 function rowsTableHtml(rows) {
 // GOLD PICK (De, 2026-12-07): a row whose Amazon listing is a part De
 // has personally bought, installed and proven gets a gold highlight +
@@ -269427,7 +269446,7 @@ h += '<tr' + (gold ? ' class="gold-pick"' : '') + '><td>' + esc(r.brand) +
 (r.dePick ? '<br><span class="pick-badge">\u2605 De\'s Pick</span>' : '') +
 '</td><td>' + esc(r.part) +
 '</td><td class="where"><a class="' + cls + '" href="' + r.url + '" target="_blank" rel="noopener sponsored">' +
-'Order on ' + esc(r.where) + ' →</a></td></tr>';
+'Order on ' + esc(r.where) + ' →</a>' + ebayPriceSpan(r) + '</td></tr>';
 }
 }
 h += '</tbody></table>';
@@ -269757,6 +269776,7 @@ h += fitNoteHtml();
 h += diagramPanelHtml();
 h += ctaHtml();
 document.getElementById('resultBody').innerHTML = h;
+if (window.rpfApplyEbayPrices) window.rpfApplyEbayPrices(document.getElementById('resultBody'));
 if (scroll) document.getElementById('resultCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 function pickVariant(i) {
@@ -270018,6 +270038,7 @@ h += renderVerified(e);
 ixSuppress = false;
 h += ctaHtml();
 document.getElementById('resultBody').innerHTML = h;
+if (window.rpfApplyEbayPrices) window.rpfApplyEbayPrices(document.getElementById('resultBody'));
 if (scroll) document.getElementById('resultCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
@@ -270199,5 +270220,61 @@ else window.addEventListener('load', function () { setTimeout(rfPlaceRestore, 35
 </script>
 
 <div style="text-align:center;padding:28px 16px 36px;"><a href="https://jesusfrees-max.github.io/" style="font-weight:700;font-size:1.05em;">Redemption Mobile Service LLC</a><div style="margin-top:8px;"><a href="https://jesusfrees-max.github.io/" style="font-weight:600;">&#8592; Back to Homepage</a></div></div>
+
+<script>
+// EBAY LIVE PRICES (De, 2026-12-16: "Show eBay now — why wait?").
+// Fills .ebay-price spans from live-pricing/ebay-prices.json, baked
+// every 4 hours by the ebay-prices GitHub Actions workflow (Browse
+// API: lowest total = item + shipping, new + Buy It Now only, EPN
+// campaign 5339257663). eBay license: displayed data must be <= 6
+// hours old — any price older than 6 hours (per-entry fetchedAt)
+// stays hidden, and a stale, missing or failed feed leaves every
+// row exactly as it renders without this script.
+(function () {
+var RPF_EBAY_PRICES = null;
+var RPF_EBAY_MAX_AGE = 6 * 60 * 60 * 1000;
+function rpfFmtEbayTime(iso) {
+try {
+return new Date(iso).toLocaleString('en-US', { timeZone: 'America/Los_Angeles', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' PT';
+} catch (e) { return ''; }
+}
+window.rpfApplyEbayPrices = function (root) {
+if (!RPF_EBAY_PRICES || !root || !root.querySelectorAll) return;
+var spans = root.querySelectorAll('.ebay-price');
+for (var i = 0; i < spans.length; i++) {
+var span = spans[i];
+if (!span.hidden) continue;
+var q = '';
+try { q = decodeURIComponent(span.getAttribute('data-q') || ''); } catch (e) { continue; }
+var p = RPF_EBAY_PRICES.prices ? RPF_EBAY_PRICES.prices[q] : null;
+if (!p || typeof p.fromPrice !== 'number') continue;
+var t = Date.parse(p.fetchedAt || RPF_EBAY_PRICES.generatedAt || '');
+if (!t || (Date.now() - t) > RPF_EBAY_MAX_AGE) continue;
+span.textContent = 'from $' + p.fromPrice.toFixed(2) + ' \u00b7 checked ' + rpfFmtEbayTime(p.fetchedAt);
+span.hidden = false;
+var tbl = span.closest ? span.closest('table.compare') : null;
+if (tbl && tbl.parentNode && !root.querySelector('.ebay-price-note')) {
+var note = document.createElement('p');
+note.className = 'order-note ebay-price-note';
+note.textContent = 'eBay prices above are the lowest total price (item + shipping) for a new Buy It Now listing, checked at the time shown \u2014 tap through for today\'s price.';
+tbl.parentNode.insertBefore(note, tbl.nextSibling);
+}
+}
+};
+function rpfLoadEbayPrices() {
+if (!window.fetch) return;
+fetch('live-pricing/ebay-prices.json', { cache: 'no-cache' })
+.then(function (r) { return r.ok ? r.json() : null; })
+.then(function (j) {
+if (!j) return;
+RPF_EBAY_PRICES = j;
+window.rpfApplyEbayPrices(document);
+})
+.catch(function () {});
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', rpfLoadEbayPrices);
+else rpfLoadEbayPrices();
+})();
+</script>
 </body>
 </html>
