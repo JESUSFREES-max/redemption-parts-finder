@@ -89,23 +89,26 @@ QUERY_SPECS = {
     "XTOOL D7 bidirectional scan tool OBD2 scanner": {
         "search": "XTOOL D7 bidirectional scan tool",
         "must": [["xtool"], ["d7"]],
-        "exclude": ["screen protector", "replacement screen", "stylus pen"],
+        "exclude": ["screen protector", "replacement screen", "stylus pen",
+                    "cable", "charger", "cord", "adapter", "compatible"],
     },
     "TOPDON BT200 battery tester alternator": {
         "search": "TOPDON BT200 battery tester",
         "must": [["topdon"], ["bt200"]],
-        "exclude": [],
+        "exclude": ["case only", "case for", "carrying", "storage case", "compatible"],
     },
     "Fluke 87V industrial multimeter": {
         "search": "Fluke 87V multimeter",
         "must": [["fluke"], ["87v"]],
         "exclude": ["strap", "hanging", "magnet", "tpaak", "holster",
-                    "test leads", "lead set", "thermocouple"],
+                    "test leads", "lead set", "thermocouple", "carrying",
+                    "soft case", "case only", "case for", "compatible"],
     },
     "NOCO Boost X GBX155 4250A jump starter": {
         "search": "NOCO Boost X GBX155 jump starter",
         "must": [["noco"], ["gbx155"]],
-        "exclude": ["adapter", "cable", "charger", "usb"],
+        "exclude": ["adapter", "cable", "charger", "usb", "holder",
+                    "wall mount", "mount", "compatible", "case only", "case for"],
     },
     "Hercules 20V cordless inflator Harbor Freight": {
         "search": "Hercules 20V cordless inflator",
@@ -115,7 +118,8 @@ QUERY_SPECS = {
     "Hercules 20V LED work light Harbor Freight": {
         "search": "Hercules 20V LED work light",
         "must": [["hercules"], ["work light"]],
-        "exclude": ["dewalt", "bauer", "milwaukee", "ryobi", "makita", "adapter"],
+        "exclude": ["dewalt", "bauer", "milwaukee", "ryobi", "makita", "adapter",
+                    "e27", "bulb", "lamp", "compatible"],
     },
     "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": {
         "search": "Hercules 20V brushless impact wrench 1/2 inch",
@@ -135,7 +139,8 @@ QUERY_SPECS = {
     "Mityvac MV8000 vacuum brake bleeder kit": {
         "search": "Mityvac MV8000",
         "must": [["mityvac"], ["mv8000"]],
-        "exclude": ["duratech", "fits", "compatible", "replacement"],
+        "exclude": ["duratech", "fits", "compatible", "replacement",
+                    "jar", "accessory", "accessories"],
     },
     "Gloveworks HD 8 mil nitrile gloves": {
         "search": "Gloveworks HD 8 mil nitrile gloves",

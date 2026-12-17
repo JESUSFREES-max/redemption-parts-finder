@@ -1,5 +1,5 @@
 {
- "extractedAt": "2026-12-17T08:03:53.025497Z",
+ "extractedAt": "2026-12-17T08:07:27.886270Z",
  "source": "main-site index.html SHOP_ITEMS + toolbox.html /itm/ links",
  "queryCount": 12,
  "itemCount": 5,
@@ -76,7 +76,12 @@
    "exclude": [
     "screen protector",
     "replacement screen",
-    "stylus pen"
+    "stylus pen",
+    "cable",
+    "charger",
+    "cord",
+    "adapter",
+    "compatible"
    ]
   },
   "TOPDON BT200 battery tester alternator": {
@@ -89,7 +94,13 @@
      "bt200"
     ]
    ],
-   "exclude": []
+   "exclude": [
+    "case only",
+    "case for",
+    "carrying",
+    "storage case",
+    "compatible"
+   ]
   },
   "Fluke 87V industrial multimeter": {
    "search": "Fluke 87V multimeter",
@@ -109,7 +120,12 @@
     "holster",
     "test leads",
     "lead set",
-    "thermocouple"
+    "thermocouple",
+    "carrying",
+    "soft case",
+    "case only",
+    "case for",
+    "compatible"
    ]
   },
   "NOCO Boost X GBX155 4250A jump starter": {
@@ -126,7 +142,13 @@
     "adapter",
     "cable",
     "charger",
-    "usb"
+    "usb",
+    "holder",
+    "wall mount",
+    "mount",
+    "compatible",
+    "case only",
+    "case for"
    ]
   },
   "Hercules 20V cordless inflator Harbor Freight": {
@@ -160,7 +182,11 @@
     "milwaukee",
     "ryobi",
     "makita",
-    "adapter"
+    "adapter",
+    "e27",
+    "bulb",
+    "lamp",
+    "compatible"
    ]
   },
   "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": {
@@ -223,7 +249,10 @@
     "duratech",
     "fits",
     "compatible",
-    "replacement"
+    "replacement",
+    "jar",
+    "accessory",
+    "accessories"
    ]
   },
   "Gloveworks HD 8 mil nitrile gloves": {
