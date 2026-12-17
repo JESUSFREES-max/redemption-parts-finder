@@ -154,6 +154,12 @@ background: #5b21b6; color: #ffffff; text-decoration: none;
 .pick-box:hover { background: #6d28d9; }
 .pick-box .pick-box-t1 { display: block; font-size: 14.5px; font-weight: 900; letter-spacing: 0.03em; }
 .pick-box .pick-box-t2 { display: block; font-size: 12.5px; font-weight: 600; opacity: 0.92; margin-top: 2px; }
+.research-btn {
+display: block; margin-top: 10px; border-radius: 10px; padding: 11px 14px;
+background: #4169E1; color: #ffffff; text-decoration: none; text-align: center;
+font-size: 15px; font-weight: 800; letter-spacing: 0.02em;
+}
+.research-btn:hover { background: #2f55c4; }
 .pn-headline { background: #0f2439; color: #ffffff; border-radius: 10px; padding: 10px 14px; margin: 10px 0 0; border-left: 4px solid #b48327; }
 .pn-headline .pn-oem-label { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #fbbf24; }
 .pn-headline .pn-oem-num { font-size: 21px; font-weight: 900; line-height: 1.25; }
@@ -270070,6 +270076,56 @@ if (!p) return '';
 return '<a class="pick-box" href="' + p.url + '"><span class="pick-box-t1">\u2605 DE\'S PICK</span>' +
 '<span class="pick-box-t2">' + p.line2 + '</span></a>';
 }
+// FULL RESEARCH BUTTON (De, 2026-12-16 \u2014 the ROYAL BLUE standard, see
+// project.md): royal blue (#4169E1) means "there is a full research page
+// behind this listing" \u2014 a visitor learns the color once and knows on
+// sight. When a result's part has a live FULL RESEARCH page, a royal-blue
+// button renders right after the entry's store rows, one tap to that
+// page. Matching is by the part's identifiers \u2014 the entry's OEM number
+// or a buy row's part number \u2014 the same render-time approach as
+// PICK_PAGES, so a future catalog entry for a wired part gets its button
+// automatically with no per-entry edit. When a NEW research page goes
+// live, add its rule here (and only then \u2014 never wire a draft page).
+var RESEARCH_PAGES = [
+{ url: 'https://jesusfrees-max.github.io/redemption-parts-finder/toyota-prius-2010-2015-aisin-wpt-190-water-pump.html',
+part: 'WPT-190' },
+{ url: 'https://jesusfrees-max.github.io/redemption-parts-finder/audi-a4-2012-water-pump-06h121026ed.html',
+oem: '06H121026ED', part: '06H121026ED' },
+{ url: 'https://jesusfrees-max.github.io/redemption-parts-finder/honda-k24-aluminum-valve-cover-12310-rdf-a01.html',
+oem: '12310-RDF-A01', part: '12310-RDF-A01' },
+{ url: 'https://jesusfrees-max.github.io/redemption-parts-finder/infiniti-q50-vr30-timing-cover-bolts-081b06161a.html',
+part: '081B0-6201A' },
+{ url: 'https://jesusfrees-max.github.io/redemption-parts-finder/infiniti-q50-vr30-timing-cover-bolts-081b06161a.html',
+part: '081B0-6161A' },
+{ url: 'https://jesusfrees-max.github.io/redemption-parts-finder/castrol-edge-extended-performance-5w-30.html',
+part: 'EDGE Extended Performance 5W-30' }
+];
+function researchPageFor(e) {
+var sets = [{ oemPart: e.oemPart, rows: e.rows || [] }];
+if (e.qualifier && e.qualifier.options) {
+for (var q = 0; q < e.qualifier.options.length; q++) {
+sets.push({ oemPart: e.qualifier.options[q].oemPart, rows: e.qualifier.options[q].rows || [] });
+}
+}
+for (var p = 0; p < RESEARCH_PAGES.length; p++) {
+var rule = RESEARCH_PAGES[p];
+for (var t = 0; t < sets.length; t++) {
+var set = sets[t];
+if (rule.oem && set.oemPart && String(set.oemPart).replace(/\s/g, '') === rule.oem.replace(/\s/g, '')) return rule;
+var rows = set.rows;
+for (var i = 0; i < rows.length; i++) {
+var r = rows[i];
+if (rule.part && r.part && String(r.part).toUpperCase().indexOf(rule.part.toUpperCase()) !== -1) return rule;
+}
+}
+}
+return null;
+}
+function researchBtnHtml(e) {
+var p = researchPageFor(e);
+if (!p) return '';
+return '<a class="research-btn" href="' + p.url + '">\u{1F4D6} FULL RESEARCH \u2192</a>';
+}
 function renderVerified(e) {
 var h = e.demo ? '<p style="margin:12px 0 0;"><span class="demo-badge">Demo entry — the finished format</span></p>' : '';
 h += '<div style="font-size:14.5px; font-weight:800; color:#0f2439; margin-top:8px;">' + esc(e.title) + '</div>';
@@ -270096,6 +270152,7 @@ h += '<div class="fits-banner">✓ <b>Fits your selection:</b> ' + esc(chosen.la
 h += variantHtml(e, chosen);
 }
 }
+h += researchBtnHtml(e);
 h += dontforgetHtml(e);
 if (e.sizeNote) h += '<div class="size-note">📐 ' + e.sizeNote + '</div>';
 h += diagramHtml(e);
