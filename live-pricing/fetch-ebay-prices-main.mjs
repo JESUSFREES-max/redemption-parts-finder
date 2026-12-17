@@ -284,6 +284,20 @@ async function main() {
   const prices = {};
   const missing = {};
 
+  // Carry-forward guard: a transient API failure (429 rate limit,
+  // 5xx, network) must never erase a previously verified price —
+  // a failed call is not evidence of "no listing". Carried entries
+  // keep their ORIGINAL fetchedAt, so the pages' 6-hour staleness
+  // rule still retires them on schedule. (2026-12-16: a 429-wiped
+  // bake overwrote a good 12-price bake with 0 prices.)
+  let prevPrices = {};
+  if (!DRY_RUN) {
+    try {
+      const prev = JSON.parse(readFileSync(join(HERE, "ebay-prices-main.json"), "utf8"));
+      if (prev && prev.prices) prevPrices = prev.prices;
+    } catch { /* no previous bake yet */ }
+  }
+
   let token = null;
   if (!DRY_RUN) {
     if (!process.env.EBAY_CLIENT_ID || !process.env.EBAY_CERT_ID) {
@@ -306,7 +320,12 @@ async function main() {
   for (let i = 0; i < keys.length; i++) {
     const key = keys[i];
     if (aborted) {
-      missing[key] = `not attempted — run aborted after global API error: ${aborted}`;
+      if (prevPrices[key]) {
+        prices[key] = prevPrices[key];
+        console.log("CARRIED", key, "->", prevPrices[key].fromPrice, "(run aborted)");
+      } else {
+        missing[key] = `not attempted — run aborted after global API error: ${aborted}`;
+      }
       continue;
     }
     if (i > 0 && !DRY_RUN) await sleep(MIN_CALL_GAP_MS);
@@ -330,6 +349,9 @@ async function main() {
         console.error(`Global API refusal on key "${key}": ${err.message}`);
       } else if (key.startsWith("itm:") && err.status === 404) {
         missing[key] = "Browse API returns 404 at both getItem and getItemByLegacyId — API cannot see this listing, so no price is shown";
+      } else if ((err.status === 429 || err.status >= 500 || err.status == null) && prevPrices[key]) {
+        prices[key] = prevPrices[key];
+        console.log("CARRIED", key, "->", prevPrices[key].fromPrice, "(API error:", err.status || "network", ")");
       } else {
         missing[key] = `API failed: ${err.message}`;
       }
