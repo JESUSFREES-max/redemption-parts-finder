@@ -96,6 +96,26 @@ function apiHeaders(token) {
   };
 }
 
+/** One backoff retry on 429/5xx. (2026-12-16: one bake run priced
+ *  0/17 in 5 seconds — every call failed fast and the reasons died
+ *  with the runner; per-key outcomes are also logged to stdout now
+ *  so the workflow log carries them even if the publish commit is
+ *  lost to a push race.) */
+async function fetchTextRetry(url, headers) {
+  let last = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const res = await fetch(url, { headers });
+    const text = await res.text();
+    if (res.ok) return text;
+    last = { status: res.status, text };
+    if (res.status !== 429 && res.status < 500) break;
+    if (attempt === 0) await sleep(2000);
+  }
+  const err = new Error(`HTTP ${last.status} ${last.text}`);
+  err.status = last.status;
+  throw err;
+}
+
 /* ---------------- search pricing (Shop query keys) ---------------------- */
 
 async function search(token, query) {
@@ -105,13 +125,7 @@ async function search(token, query) {
     sort: "price", // lowest total (item + shipping) first
     filter: "buyingOptions:{FIXED_PRICE},conditionIds:{1000}", // BIN, new
   });
-  const res = await fetch(`${SEARCH_URL}?${params}`, { headers: apiHeaders(token) });
-  const text = await res.text();
-  if (!res.ok) {
-    const err = new Error(`HTTP ${res.status} ${text}`);
-    err.status = res.status;
-    throw err;
-  }
+  const text = await fetchTextRetry(`${SEARCH_URL}?${params}`, apiHeaders(token));
   return JSON.parse(text);
 }
 
@@ -154,15 +168,7 @@ function lowestTotal(resp) {
 
 async function getItem(token, legacyId) {
   const itemId = `v1|${legacyId}|0`;
-  const res = await fetch(`${ITEM_URL}/${encodeURIComponent(itemId)}`, {
-    headers: apiHeaders(token),
-  });
-  const text = await res.text();
-  if (!res.ok) {
-    const err = new Error(`HTTP ${res.status} ${text}`);
-    err.status = res.status;
-    throw err;
-  }
+  const text = await fetchTextRetry(`${ITEM_URL}/${encodeURIComponent(itemId)}`, apiHeaders(token));
   return JSON.parse(text);
 }
 
@@ -172,16 +178,10 @@ async function getItem(token, legacyId) {
  *  product-based listing the RESTful-id route misses). The legacy-id
  *  endpoint resolves the same item through the legacy mapping. */
 async function getItemByLegacyId(token, legacyId) {
-  const res = await fetch(
+  const text = await fetchTextRetry(
     `${ITEM_URL}/get_item_by_legacy_id?legacy_item_id=${encodeURIComponent(legacyId)}`,
-    { headers: apiHeaders(token) }
+    apiHeaders(token)
   );
-  const text = await res.text();
-  if (!res.ok) {
-    const err = new Error(`HTTP ${res.status} ${text}`);
-    err.status = res.status;
-    throw err;
-  }
   return JSON.parse(text);
 }
 
@@ -334,6 +334,8 @@ async function main() {
         missing[key] = `API failed: ${err.message}`;
       }
     }
+    if (prices[key]) console.log("PRICED", key, "->", prices[key].fromPrice);
+    else if (missing[key]) console.log("MISSING", key, "->", missing[key]);
   }
 
   const payload = {

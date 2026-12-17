@@ -62,4 +62,7 @@ jobs:
           git config user.email "pricing@redemption.invalid"
           git add live-pricing/ebay-prices.json live-pricing/ebay-queries.json live-pricing/ebay-prices-main.json live-pricing/ebay-keys-main.json
           git commit -m "eBay prices refresh $(date -u +%FT%TZ)" || echo "no changes"
-          git push
+          # Push race: Parts Finder growth runs push to main during this
+          # ~7-minute bake, and a bare push lost two finished bakes on
+          # 2026-12-16. Rebase the prices-only commit and retry.
+          git push || { git pull --rebase origin main && git push; } || { sleep 30; git pull --rebase origin main && git push; }
