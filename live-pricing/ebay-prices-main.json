@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-17T08:14:07.042Z",
+ "generatedAt": "2026-12-17T08:25:33.852Z",
  "source": "ebay-browse-api",
  "dryRun": false,
  "marketplace": "EBAY_US",
  "campaignId": "5339257663",
- "pricedCount": 10,
- "missingCount": 7,
+ "pricedCount": 8,
+ "missingCount": 9,
  "prices": {
   "XTOOL D7 bidirectional scan tool OBD2 scanner": {
    "fromPrice": 319.01,
@@ -17,55 +17,31 @@
    "itemUrl": "https://www.ebay.com/itm/206756614481?_skw=XTOOL+D7+bidirectional+scan+tool&hash=item3023a79151%3Ag%3A5oQAAeSwkrhrGK9E&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
    "listingsConsidered": 10,
    "listingsRejectedByGuard": 40,
-   "fetchedAt": "2026-12-17T08:14:07.042Z"
+   "fetchedAt": "2026-12-17T08:25:33.852Z"
   },
   "Fluke 87V industrial multimeter": {
-   "fromPrice": 9.99,
+   "fromPrice": 15.95,
    "currency": "USD",
-   "itemPrice": 9.99,
+   "itemPrice": 15.95,
    "shipping": 0,
-   "itemId": "v1|198858769956|497724240211",
-   "title": "1PC New Battery Door Screw For Fluke 83 85 87 88 187 189 87V 725 789 Multimeter",
-   "itemUrl": "https://www.ebay.com/itm/198858769956?_skw=Fluke+87V+multimeter&hash=item2e4ce80624%3Ag%3AZlgAAeSwZqpqzhC5&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
-   "listingsConsidered": 18,
-   "listingsRejectedByGuard": 32,
-   "fetchedAt": "2026-12-17T08:14:07.042Z"
-  },
-  "NOCO Boost X GBX155 4250A jump starter": {
-   "fromPrice": 58.78,
-   "currency": "USD",
-   "itemPrice": 58.78,
-   "shipping": 0,
-   "itemId": "v1|227599645971|0",
-   "title": "Hard Carrying Case Fit For NOCO Boost X GBX155 Jump Starter, Portable",
-   "itemUrl": "https://www.ebay.com/itm/227599645971?_skw=NOCO+Boost+X+GBX155+jump+starter&hash=item34fdfefd13%3Ag%3A7cIAAeSwGENq6Zb9&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
-   "listingsConsidered": 1,
-   "listingsRejectedByGuard": 49,
-   "fetchedAt": "2026-12-17T08:14:07.042Z"
-  },
-  "Hercules 20V LED work light Harbor Freight": {
-   "fromPrice": 38.99,
-   "currency": "USD",
-   "itemPrice": 38.99,
-   "shipping": 0,
-   "itemId": "v1|335270697970|0",
-   "title": "Outdoor LED Work Light for Hercules 20V Lithium Battery with USB Portable QC3.0",
-   "itemUrl": "https://www.ebay.com/itm/335270697970?_skw=Hercules+20V+LED+work+light&hash=item4e0fb0dbf2%3Ag%3AxEsAAOSwtmFl1%7EZK&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
-   "listingsConsidered": 1,
-   "listingsRejectedByGuard": 20,
-   "fetchedAt": "2026-12-17T08:14:07.042Z"
+   "itemId": "v1|226336529613|0",
+   "title": "Replacement Kick Stand for Fluke 87v Digital Multi Meter",
+   "itemUrl": "https://www.ebay.com/itm/226336529613?_skw=Fluke+87V+multimeter&hash=item34b2b55ccd%3Ag%3AedYAAOSwpDdm2woc&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 4,
+   "listingsRejectedByGuard": 46,
+   "fetchedAt": "2026-12-17T08:25:33.852Z"
   },
   "Mityvac MV8000 vacuum brake bleeder kit": {
-   "fromPrice": 38.53,
+   "fromPrice": 56.55,
    "currency": "USD",
-   "itemPrice": 38.53,
-   "shipping": 0,
-   "itemId": "v1|237179633489|0",
-   "title": "Mityvac VACUUM GAUGE FOR MV8000 MVA6178",
-   "itemUrl": "https://www.ebay.com/itm/237179633489?_skw=Mityvac+MV8000&hash=item373901ff51%3Ag%3ALZ0AAeSwJUFq9iSQ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
-   "listingsConsidered": 33,
-   "listingsRejectedByGuard": 16,
-   "fetchedAt": "2026-12-17T08:14:07.042Z"
+   "itemPrice": 48.55,
+   "shipping": 8,
+   "itemId": "v1|880209644259|0",
+   "title": "Mityvac MV8000 Automotive Test & Bleed Kit Vacuum Pump Brake Bleeder NEW SEALED",
+   "itemUrl": "https://www.ebay.com/itm/880209644259?_skw=Mityvac+MV8000&hash=itemccf0954ae3%3Ag%3AbXIAAeSwozxrIajy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 31,
+   "listingsRejectedByGuard": 18,
+   "fetchedAt": "2026-12-17T08:25:33.852Z"
   },
   "Gloveworks HD 8 mil nitrile gloves": {
    "fromPrice": 21.99,
@@ -77,7 +53,7 @@
    "itemUrl": "https://www.ebay.com/itm/176936659689?_skw=Gloveworks+HD+8+mil+nitrile+gloves&hash=item29323f2ae9%3Ag%3AvuAAAeSwTTNpCPKC&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
    "listingsConsidered": 29,
    "listingsRejectedByGuard": 13,
-   "fetchedAt": "2026-12-17T08:14:07.042Z"
+   "fetchedAt": "2026-12-17T08:25:33.852Z"
   },
   "itm:406791747456": {
    "fromPrice": 149.99,
@@ -88,7 +64,7 @@
    "title": "HERCULES 20V Brushless 1/2\" Impact Wrench 1200 FT LBS (Tool Only) HCB86B2 New!!",
    "itemUrl": "https://www.ebay.com/itm/406791747456?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050",
    "condition": "New",
-   "fetchedAt": "2026-12-17T08:14:07.042Z"
+   "fetchedAt": "2026-12-17T08:25:33.852Z"
   },
   "itm:197038409385": {
    "fromPrice": 197.99,
@@ -99,7 +75,7 @@
    "title": "US Seller - More savings inside Thermal Master P2 Thermal Imaging Camera",
    "itemUrl": "https://www.ebay.com/itm/197038409385?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050",
    "condition": "New",
-   "fetchedAt": "2026-12-17T08:14:07.042Z"
+   "fetchedAt": "2026-12-17T08:25:33.852Z"
   },
   "itm:266563967601": {
    "fromPrice": 69.99,
@@ -110,7 +86,7 @@
    "title": "TOMLOV DM9 7\" LCD Digital Coin Microscope 1200X 12MP Soldering Microscope Camera",
    "itemUrl": "https://www.ebay.com/itm/266563967601?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050",
    "condition": "New",
-   "fetchedAt": "2026-12-17T08:14:07.042Z"
+   "fetchedAt": "2026-12-17T08:25:33.852Z"
   },
   "itm:285197283354": {
    "fromPrice": 389.9,
@@ -119,15 +95,17 @@
    "shipping": 0,
    "itemId": "v1|285197283354|0",
    "title": "VEVOR Portable 3/4 HP Refrigerant Recovery Machine for Vapor Liquid Refrigerant",
-   "itemUrl": "https://www.ebay.com/itm/285197283354?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8vfxvE%2FUVHSaadTmplIRtkyMqpuvhYAX9q%2B%2B5h62lqhJftAj6uVFOX%2F2dxYXkBc3ckM7UutScEyrz9oF5FFa057idSBWw1%2FOr%2FrowphkNAmDbQ6AwxcdVVMsu2x15mqXtXvK5%2FiLoMr33Ji%2Bm9cs1xK5FT732YzemDTw3vhlpdjF%2FuZzJ8qDRzu5y6NmTe6PU%3D",
+   "itemUrl": "https://www.ebay.com/itm/285197283354?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8vfxvE%2FUVHSaadTmplIRtkyMqpuvhYAX9q%2B%2B5h62lqhClGqL1J5nxu%2Fab0LyFrtx49queCwM9INF%2B0Ix460UWd%2BunJ7KiZAofmaJXzpWd8g4RZY7YYFmE8Wyt0wphuyG8Gxfkuh72uLKNAx7Rq%2BZOJRbAoXBHD5qPxTp6SuSy2wuUklu2nu0EdGWcY7%2F859C4%3D",
    "condition": "New",
-   "fetchedAt": "2026-12-17T08:14:07.042Z"
+   "fetchedAt": "2026-12-17T08:25:33.852Z"
   }
  },
  "missing": {
   "16pt business cards 200 full color both sides": "no new Buy-It-Now listing with known shipping returned",
   "TOPDON BT200 battery tester alternator": "search returned 50 listing(s) but none passed the product-title guard — no product-true price",
+  "NOCO Boost X GBX155 4250A jump starter": "search returned 50 listing(s) but none passed the product-title guard — no product-true price",
   "Hercules 20V cordless inflator Harbor Freight": "no new Buy-It-Now listing with known shipping returned",
+  "Hercules 20V LED work light Harbor Freight": "search returned 21 listing(s) but none passed the product-title guard — no product-true price",
   "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": "no new Buy-It-Now listing with known shipping returned",
   "Daytona 3 ton low profile super duty floor jack": "search returned 3 listing(s) but none passed the product-title guard — no product-true price",
   "GearWrench 80944 master mechanics tool set": "search returned 2 listing(s) but none passed the product-title guard — no product-true price",
