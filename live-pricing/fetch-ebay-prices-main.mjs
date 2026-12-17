@@ -11,6 +11,21 @@
  *     /sch/i.html?_nkw=<query>): price = the lowest TOTAL (item +
  *     shipping) among new, Buy-It-Now listings with known shipping —
  *     the exact Finder standard (fetch-ebay-prices.mjs).
+ *     TITLE GUARD (2026-12-16 fix): a Shop card's price must be for
+ *     the card's OWN product — loose queries priced accessories
+ *     (Fluke 87V card showed $12.29, a hanging strap; NOCO GBX155
+ *     showed $12.20, an AC adapter). Each query key therefore has a
+ *     spec in ebay-keys-main.json (emitted by the extractor): the
+ *     API is called with the spec's tightened "search" query (the
+ *     card's own query stays the feed key), and a listing's price
+ *     may attach to the card ONLY if its title passes the guard —
+ *     every "must" group (brand, model identifier, product noun)
+ *     present, no "exclude" term (accessory / compatibility /
+ *     sibling-product markers) present. A listing that fails prices
+ *     NOTHING for the card. Queries without a spec get a derived
+ *     guard (first token + every model-like token must appear).
+ *     Carry-forward obeys the same guard: a previously baked price
+ *     whose stored title fails is dropped, never carried.
  *   * "itm:<legacyItemId>" keys are specific listings (the Toolbox
  *     cards link to /itm/<id>): price = that listing's own total
  *     (item price + its known shipping), read via getItem. The item
@@ -61,7 +76,60 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function loadKeys() {
   const raw = JSON.parse(readFileSync(join(HERE, "ebay-keys-main.json"), "utf8"));
-  return raw.keys;
+  return { keys: raw.keys, querySpecs: raw.querySpecs || {} };
+}
+
+/* ---------------- product-title guard (Shop query keys) ----------------- */
+
+function escapeRegExp(s) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+/** Does `term` appear in the (lowercased) title as a real token —
+ *  not as a substring of a longer word ("d7" must not match inside
+ *  "d70")? Multi-word terms match as phrases. */
+function termInTitle(title, term) {
+  const t = String(term || "").toLowerCase().trim();
+  if (!t) return false;
+  const re = new RegExp(`(^|[^a-z0-9])${escapeRegExp(t)}([^a-z0-9]|$)`);
+  return re.test(title);
+}
+
+/** The guard every Shop search listing must pass before its price
+ *  may attach to the card. Returns true/false; `why` names the
+ *  failure for logs. Global rules on top of the per-query spec:
+ *  a title that OPENS with "For …" is a compatibility listing
+ *  (an accessory for the product), never the product itself. */
+function titlePasses(title, spec) {
+  const t = String(title || "").toLowerCase();
+  if (!t) return { ok: false, why: "no title" };
+  if (/^\s*for\s/.test(t)) return { ok: false, why: "title opens with 'For' (compatibility listing)" };
+  for (const term of spec?.exclude || []) {
+    if (termInTitle(t, term)) return { ok: false, why: `excluded term "${term}"` };
+  }
+  for (const group of spec?.must || []) {
+    if (!group.some((term) => termInTitle(t, term))) {
+      return { ok: false, why: `missing required term group [${group.join(" | ")}]` };
+    }
+  }
+  return { ok: true, why: null };
+}
+
+/** The spec for a query key: the extractor's explicit spec when one
+ *  exists, else a derived guard — the query's first token (brand)
+ *  plus every model-like token (letters+digits, or 4+ digits) each
+ *  become a required group. The derived guard alone would have
+ *  rejected the XTOOL IP616 (no "d7") and TOPDON AB101 (no "bt200")
+ *  listings that loose pricing attached to those cards. */
+function specFor(key, querySpecs) {
+  if (querySpecs && querySpecs[key]) return querySpecs[key];
+  const tokens = String(key).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  const must = [];
+  if (tokens.length) must.push([tokens[0]]);
+  for (const tok of tokens.slice(1)) {
+    if ((/[a-z]/.test(tok) && /\d/.test(tok)) || /^\d{4,}$/.test(tok)) must.push([tok]);
+  }
+  return { search: key, must, exclude: [], derived: true };
 }
 
 /* ---------------- app token (client_credentials) ----------------------- */
@@ -129,13 +197,18 @@ async function search(token, query) {
   return JSON.parse(text);
 }
 
-/** Lowest total (item + known shipping) among returned listings.
- *  Identical rule to fetch-ebay-prices.mjs: USD only; listings with
- *  calculated/unknown shipping are skipped rather than guessed at. */
-function lowestTotal(resp) {
+/** Lowest total (item + known shipping) among returned listings
+ *  whose titles pass the product-title guard. Identical pricing
+ *  rule to fetch-ebay-prices.mjs: USD only; listings with
+ *  calculated/unknown shipping are skipped rather than guessed at.
+ *  Listings rejected by the guard are counted, so the bake log
+ *  shows when a query returned only accessories/compat listings. */
+function lowestTotal(resp, spec) {
   let best = null;
   let considered = 0;
+  let rejected = 0;
   for (const item of resp?.itemSummaries || []) {
+    if (spec && !titlePasses(item?.title, spec).ok) { rejected++; continue; }
     const price = Number(item?.price?.value);
     if (!Number.isFinite(price)) continue;
     if ((item?.price?.currency || "USD") !== "USD") continue;
@@ -161,6 +234,8 @@ function lowestTotal(resp) {
     }
   }
   if (best) best.listingsConsidered = considered;
+  if (rejected) (best || {}).listingsRejectedByGuard = rejected;
+  if (!best && rejected) return { guardRejectedOnly: rejected };
   return best;
 }
 
@@ -279,7 +354,7 @@ function fakeItem(legacyId) {
 /* ---------------- main ---------------------------------------------------- */
 
 async function main() {
-  const keys = loadKeys();
+  const { keys, querySpecs } = loadKeys();
   const fetchedAt = new Date().toISOString();
   const prices = {};
   const missing = {};
@@ -316,12 +391,28 @@ async function main() {
       `(Dev ID ${DEV_ID_PRESENT ? "present" : "absent"} — not used by this grant)`
   );
 
+  // A carried price must pass the same title guard as a fresh one:
+  // a previously baked accessory price (the Fluke strap, the NOCO
+  // adapter) is dropped here, never carried into the new bake.
+  function carryForward(key) {
+    const prev = prevPrices[key];
+    if (!prev) return false;
+    if (!key.startsWith("itm:")) {
+      const check = titlePasses(prev.title, specFor(key, querySpecs));
+      if (!check.ok) {
+        console.log("DROPPED carried price for", key, "->", prev.fromPrice, `(${check.why})`);
+        return false;
+      }
+    }
+    prices[key] = prev;
+    return true;
+  }
+
   let aborted = null;
   for (let i = 0; i < keys.length; i++) {
     const key = keys[i];
     if (aborted) {
-      if (prevPrices[key]) {
-        prices[key] = prevPrices[key];
+      if (carryForward(key)) {
         console.log("CARRIED", key, "->", prevPrices[key].fromPrice, "(run aborted)");
       } else {
         missing[key] = `not attempted — run aborted after global API error: ${aborted}`;
@@ -337,10 +428,15 @@ async function main() {
         if (best) prices[key] = { ...best, fetchedAt };
         else missing[key] = reason;
       } else {
-        const resp = DRY_RUN ? fakeSearchResponse() : await search(token, key);
-        const best = lowestTotal(resp);
-        if (best) prices[key] = { ...best, fetchedAt };
-        else missing[key] = "no new Buy-It-Now listing with known shipping returned";
+        const spec = specFor(key, querySpecs);
+        const resp = DRY_RUN ? fakeSearchResponse() : await search(token, spec.search || key);
+        // Dry-run sample titles are placeholders, not real listings —
+        // the guard is exercised against real titles only.
+        const best = lowestTotal(resp, DRY_RUN ? null : spec);
+        if (best && !best.guardRejectedOnly) prices[key] = { ...best, fetchedAt };
+        else if (best && best.guardRejectedOnly) {
+          missing[key] = `search returned ${best.guardRejectedOnly} listing(s) but none passed the product-title guard — no product-true price`;
+        } else missing[key] = "no new Buy-It-Now listing with known shipping returned";
       }
     } catch (err) {
       if (err.status === 401 || err.status === 403) {
@@ -349,8 +445,7 @@ async function main() {
         console.error(`Global API refusal on key "${key}": ${err.message}`);
       } else if (key.startsWith("itm:") && err.status === 404) {
         missing[key] = "Browse API returns 404 at both getItem and getItemByLegacyId — API cannot see this listing, so no price is shown";
-      } else if ((err.status === 429 || err.status >= 500 || err.status == null) && prevPrices[key]) {
-        prices[key] = prevPrices[key];
+      } else if ((err.status === 429 || err.status >= 500 || err.status == null) && carryForward(key)) {
         console.log("CARRIED", key, "->", prevPrices[key].fromPrice, "(API error:", err.status || "network", ")");
       } else {
         missing[key] = `API failed: ${err.message}`;
@@ -392,7 +487,12 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(err.message || err);
-  process.exit(1);
-});
+const IS_MAIN = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
+if (IS_MAIN) {
+  main().catch((err) => {
+    console.error(err.message || err);
+    process.exit(1);
+  });
+}
+
+export { titlePasses, specFor, lowestTotal, termInTitle };

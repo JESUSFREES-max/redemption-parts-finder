@@ -13,8 +13,26 @@ Two key kinds, matching how the cards link:
   * Toolbox cards (toolbox.html, static) link to specific listings
     (ebay.com/itm/<id>?...campid=5339257663...). Key = "itm:<id>".
 
-Output JSON: { extractedAt, queries: [...], items: [...], keys: [...] }
+Output JSON: { extractedAt, queries: [...], items: [...], keys: [...],
+               querySpecs: { <query>: {...} } }
 where keys = queries + ["itm:<id>", ...] in stable order.
+
+querySpecs (2026-12-16 fix): a Shop card's price must be for the card's
+OWN product. Loose search queries priced accessories instead — the
+Fluke 87V card showed $12.29 (a hanging strap) and the NOCO GBX155
+card $12.20 (an AC adapter). Each known query therefore carries a
+spec, emitted here so the workflow's per-run regeneration keeps it:
+  * "search"  — the tightened query actually sent to the Browse API
+    (the card's own `q` stays the feed KEY, so the pages' loader,
+    which looks prices up by the card's query, is unchanged);
+  * "must"    — groups of alternative terms; a listing's title must
+    contain at least one term from EVERY group (the model identifier
+    is always its own group) before its price may attach to the card;
+  * "exclude" — terms that mark the listing as an accessory, a
+    compatibility/"fits" listing, or a sibling product; any hit
+    rejects the listing.
+A query with no spec gets a derived guard in the fetch script
+(first token + every model-like token must appear in the title).
 
 Usage:
   python3 extract-ebay-keys-main.py --index index.html \
@@ -62,6 +80,71 @@ def shop_queries(index_html: str):
     return queries
 
 
+QUERY_SPECS = {
+    "16pt business cards 200 full color both sides": {
+        "search": "16pt business cards 200 full color both sides",
+        "must": [["business card", "business cards"], ["16pt", "16 pt"]],
+        "exclude": ["template", "logo design", "design service", "digital file"],
+    },
+    "XTOOL D7 bidirectional scan tool OBD2 scanner": {
+        "search": "XTOOL D7 bidirectional scan tool",
+        "must": [["xtool"], ["d7"]],
+        "exclude": ["screen protector", "replacement screen", "stylus pen"],
+    },
+    "TOPDON BT200 battery tester alternator": {
+        "search": "TOPDON BT200 battery tester",
+        "must": [["topdon"], ["bt200"]],
+        "exclude": [],
+    },
+    "Fluke 87V industrial multimeter": {
+        "search": "Fluke 87V multimeter",
+        "must": [["fluke"], ["87v"]],
+        "exclude": ["strap", "hanging", "magnet", "tpaak", "holster",
+                    "test leads", "lead set", "thermocouple"],
+    },
+    "NOCO Boost X GBX155 4250A jump starter": {
+        "search": "NOCO Boost X GBX155 jump starter",
+        "must": [["noco"], ["gbx155"]],
+        "exclude": ["adapter", "cable", "charger", "usb"],
+    },
+    "Hercules 20V cordless inflator Harbor Freight": {
+        "search": "Hercules 20V cordless inflator",
+        "must": [["hercules"], ["inflator"]],
+        "exclude": ["adapter", "nozzle"],
+    },
+    "Hercules 20V LED work light Harbor Freight": {
+        "search": "Hercules 20V LED work light",
+        "must": [["hercules"], ["work light"]],
+        "exclude": ["dewalt", "bauer", "milwaukee", "ryobi", "makita", "adapter"],
+    },
+    "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": {
+        "search": "Hercules 20V brushless impact wrench 1/2 inch",
+        "must": [["hercules"], ["impact wrench"]],
+        "exclude": ["socket", "adapter"],
+    },
+    "Daytona 3 ton low profile super duty floor jack": {
+        "search": "Daytona 3 ton low profile super duty floor jack",
+        "must": [["daytona"], ["floor jack"]],
+        "exclude": ["jack stand", "seal kit", "caster", "saddle", "handle"],
+    },
+    "GearWrench 80944 master mechanics tool set": {
+        "search": "GearWrench 80944 tool set",
+        "must": [["gearwrench", "gear wrench"], ["80944"]],
+        "exclude": [],
+    },
+    "Mityvac MV8000 vacuum brake bleeder kit": {
+        "search": "Mityvac MV8000",
+        "must": [["mityvac"], ["mv8000"]],
+        "exclude": ["duratech", "fits", "compatible", "replacement"],
+    },
+    "Gloveworks HD 8 mil nitrile gloves": {
+        "search": "Gloveworks HD 8 mil nitrile gloves",
+        "must": [["gloveworks"], ["nitrile"], ["8 mil", "8mil"]],
+        "exclude": ["vinyl", "latex"],
+    },
+}
+
+
 def toolbox_items(toolbox_html: str):
     ids = []
     for m in re.finditer(r"ebay\.com/itm/(\d+)", toolbox_html):
@@ -86,6 +169,18 @@ def main():
     items = toolbox_items(toolbox_html)
     keys = queries + [f"itm:{i}" for i in items]
 
+    query_specs = {}
+    for q in queries:
+        if q in QUERY_SPECS:
+            query_specs[q] = QUERY_SPECS[q]
+        else:
+            print(f"WARNING: no title-guard spec for query {q!r} — "
+                  "fetch script will apply its derived guard", file=sys.stderr)
+    for q in QUERY_SPECS:
+        if q not in queries:
+            print(f"WARNING: spec for {q!r} matches no extracted query "
+                  "(card changed or removed?)", file=sys.stderr)
+
     payload = {
         "extractedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         "source": "main-site index.html SHOP_ITEMS + toolbox.html /itm/ links",
@@ -94,6 +189,7 @@ def main():
         "queries": queries,
         "items": items,
         "keys": keys,
+        "querySpecs": query_specs,
     }
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=1)

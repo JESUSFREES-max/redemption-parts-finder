@@ -1,5 +1,5 @@
 {
- "extractedAt": "2026-12-17T07:24:59.619292Z",
+ "extractedAt": "2026-12-17T07:36:39.949306Z",
  "source": "main-site index.html SHOP_ITEMS + toolbox.html /itm/ links",
  "queryCount": 12,
  "itemCount": 5,
@@ -42,5 +42,208 @@
   "itm:197038409385",
   "itm:266563967601",
   "itm:285197283354"
- ]
+ ],
+ "querySpecs": {
+  "16pt business cards 200 full color both sides": {
+   "search": "16pt business cards 200 full color both sides",
+   "must": [
+    [
+     "business card",
+     "business cards"
+    ],
+    [
+     "16pt",
+     "16 pt"
+    ]
+   ],
+   "exclude": [
+    "template",
+    "logo design",
+    "design service",
+    "digital file"
+   ]
+  },
+  "XTOOL D7 bidirectional scan tool OBD2 scanner": {
+   "search": "XTOOL D7 bidirectional scan tool",
+   "must": [
+    [
+     "xtool"
+    ],
+    [
+     "d7"
+    ]
+   ],
+   "exclude": [
+    "screen protector",
+    "replacement screen",
+    "stylus pen"
+   ]
+  },
+  "TOPDON BT200 battery tester alternator": {
+   "search": "TOPDON BT200 battery tester",
+   "must": [
+    [
+     "topdon"
+    ],
+    [
+     "bt200"
+    ]
+   ],
+   "exclude": []
+  },
+  "Fluke 87V industrial multimeter": {
+   "search": "Fluke 87V multimeter",
+   "must": [
+    [
+     "fluke"
+    ],
+    [
+     "87v"
+    ]
+   ],
+   "exclude": [
+    "strap",
+    "hanging",
+    "magnet",
+    "tpaak",
+    "holster",
+    "test leads",
+    "lead set",
+    "thermocouple"
+   ]
+  },
+  "NOCO Boost X GBX155 4250A jump starter": {
+   "search": "NOCO Boost X GBX155 jump starter",
+   "must": [
+    [
+     "noco"
+    ],
+    [
+     "gbx155"
+    ]
+   ],
+   "exclude": [
+    "adapter",
+    "cable",
+    "charger",
+    "usb"
+   ]
+  },
+  "Hercules 20V cordless inflator Harbor Freight": {
+   "search": "Hercules 20V cordless inflator",
+   "must": [
+    [
+     "hercules"
+    ],
+    [
+     "inflator"
+    ]
+   ],
+   "exclude": [
+    "adapter",
+    "nozzle"
+   ]
+  },
+  "Hercules 20V LED work light Harbor Freight": {
+   "search": "Hercules 20V LED work light",
+   "must": [
+    [
+     "hercules"
+    ],
+    [
+     "work light"
+    ]
+   ],
+   "exclude": [
+    "dewalt",
+    "bauer",
+    "milwaukee",
+    "ryobi",
+    "makita",
+    "adapter"
+   ]
+  },
+  "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": {
+   "search": "Hercules 20V brushless impact wrench 1/2 inch",
+   "must": [
+    [
+     "hercules"
+    ],
+    [
+     "impact wrench"
+    ]
+   ],
+   "exclude": [
+    "socket",
+    "adapter"
+   ]
+  },
+  "Daytona 3 ton low profile super duty floor jack": {
+   "search": "Daytona 3 ton low profile super duty floor jack",
+   "must": [
+    [
+     "daytona"
+    ],
+    [
+     "floor jack"
+    ]
+   ],
+   "exclude": [
+    "jack stand",
+    "seal kit",
+    "caster",
+    "saddle",
+    "handle"
+   ]
+  },
+  "GearWrench 80944 master mechanics tool set": {
+   "search": "GearWrench 80944 tool set",
+   "must": [
+    [
+     "gearwrench",
+     "gear wrench"
+    ],
+    [
+     "80944"
+    ]
+   ],
+   "exclude": []
+  },
+  "Mityvac MV8000 vacuum brake bleeder kit": {
+   "search": "Mityvac MV8000",
+   "must": [
+    [
+     "mityvac"
+    ],
+    [
+     "mv8000"
+    ]
+   ],
+   "exclude": [
+    "duratech",
+    "fits",
+    "compatible",
+    "replacement"
+   ]
+  },
+  "Gloveworks HD 8 mil nitrile gloves": {
+   "search": "Gloveworks HD 8 mil nitrile gloves",
+   "must": [
+    [
+     "gloveworks"
+    ],
+    [
+     "nitrile"
+    ],
+    [
+     "8 mil",
+     "8mil"
+    ]
+   ],
+   "exclude": [
+    "vinyl",
+    "latex"
+   ]
+  }
+ }
 }
