@@ -1,0 +1,110 @@
+{
+ "generatedAt": "2026-12-17T05:57:15.010Z",
+ "source": "ebay-browse-api",
+ "dryRun": false,
+ "marketplace": "EBAY_US",
+ "campaignId": "5339257663",
+ "pricedCount": 8,
+ "missingCount": 9,
+ "prices": {
+  "XTOOL D7 bidirectional scan tool OBD2 scanner": {
+   "fromPrice": 319,
+   "currency": "USD",
+   "itemPrice": 319,
+   "shipping": 0,
+   "itemId": "v1|394708908246|0",
+   "title": "2026 XTOOL IP616 V2.0 Bidirectional OBD2 Scanner Key Programmer Diagnostic Tool",
+   "itemUrl": "https://www.ebay.com/itm/394708908246?_skw=XTOOL+D7+bidirectional+scan+tool+OBD2+scanner&hash=item5be67bf8d6%3Ag%3AdtoAAeSwZtNq0Z6h&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 32,
+   "fetchedAt": "2026-12-17T05:57:15.010Z"
+  },
+  "TOPDON BT200 battery tester alternator": {
+   "fromPrice": 24.99,
+   "currency": "USD",
+   "itemPrice": 24.99,
+   "shipping": 0,
+   "itemId": "v1|237080199103|0",
+   "title": "TOPDON AB101 Car Battery Tester 100-2000CCA Automotive Alternator Analyzer US",
+   "itemUrl": "https://www.ebay.com/itm/237080199103?_skw=TOPDON+BT200+battery+tester+alternator&hash=item373314bfbf%3Ag%3A54UAAeSwJ55rH7z9&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 50,
+   "fetchedAt": "2026-12-17T05:57:15.010Z"
+  },
+  "Fluke 87V industrial multimeter": {
+   "fromPrice": 12.29,
+   "currency": "USD",
+   "itemPrice": 12.29,
+   "shipping": 0,
+   "itemId": "v1|860204324038|0",
+   "title": "Magnetic Multimeter Hanging Strap for Fluke 115 116 117 175 177 179 87V Black",
+   "itemUrl": "https://www.ebay.com/itm/860204324038?_skw=Fluke+87V+industrial+multimeter&hash=itemc8482c54c6%3Ag%3Ac%7EcAAeSwRudrExcA&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 50,
+   "fetchedAt": "2026-12-17T05:57:15.010Z"
+  },
+  "NOCO Boost X GBX155 4250A jump starter": {
+   "fromPrice": 12.2,
+   "currency": "USD",
+   "itemPrice": 6.21,
+   "shipping": 5.99,
+   "itemId": "v1|274864713695|575122723776",
+   "title": "AC Adapter or USB Cable or For NOCO Boost X 12V UltraSafe Portable Jump Starter",
+   "itemUrl": "https://www.ebay.com/itm/274864713695?_skw=NOCO+Boost+X+GBX155+4250A+jump+starter&hash=item3fff36afdf%3Ag%3AlR4AAOSwyW1jJ8aS&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 9,
+   "fetchedAt": "2026-12-17T05:57:15.010Z"
+  },
+  "Hercules 20V LED work light Harbor Freight": {
+   "fromPrice": 38.94,
+   "currency": "USD",
+   "itemPrice": 32.95,
+   "shipping": 5.99,
+   "itemId": "v1|203760353176|0",
+   "title": "For Dewalt Bauer Hercules 20V Battery LED Work Light Bauer Tool Harbor Freight",
+   "itemUrl": "https://www.ebay.com/itm/203760353176?_skw=Hercules+20V+LED+work+light+Harbor+Freight&hash=item2f71103f98%3Ag%3AshEAAOSwWGZkazUg&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 1,
+   "fetchedAt": "2026-12-17T05:57:15.010Z"
+  },
+  "Daytona 3 ton low profile super duty floor jack": {
+   "fromPrice": 419.98,
+   "currency": "USD",
+   "itemPrice": 399.99,
+   "shipping": 19.99,
+   "itemId": "v1|166864849014|0",
+   "title": "3 Ton Low Profile Floor Jack Super Duty with RAPID PUMP Yellow Car Garage Auto",
+   "itemUrl": "https://www.ebay.com/itm/166864849014?_skw=Daytona+3+ton+low+profile+super+duty+floor+jack&hash=item26d9eb8876%3Ag%3AXuIAAOSwW5RmkNHz&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 3,
+   "fetchedAt": "2026-12-17T05:57:15.010Z"
+  },
+  "Mityvac MV8000 vacuum brake bleeder kit": {
+   "fromPrice": 41.99,
+   "currency": "USD",
+   "itemPrice": 41.99,
+   "shipping": 0,
+   "itemId": "v1|227271597132|0",
+   "title": "DURATECH Brake Clutch Fluid Bleeder Kit Brake Handheld Vacuum SA Mityvac MV8000",
+   "itemUrl": "https://www.ebay.com/itm/227271597132?_skw=Mityvac+MV8000+vacuum+brake+bleeder+kit&hash=item34ea715c4c%3Ag%3A53cAAeSwgHhpwvis&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 10,
+   "fetchedAt": "2026-12-17T05:57:15.010Z"
+  },
+  "Gloveworks HD 8 mil nitrile gloves": {
+   "fromPrice": 21.99,
+   "currency": "USD",
+   "itemPrice": 21.99,
+   "shipping": 0,
+   "itemId": "v1|176936659689|0",
+   "title": "Gloveworks 8 mil Disposable HD Nitrile Gloves, Pack of 100, XLarge, Green",
+   "itemUrl": "https://www.ebay.com/itm/176936659689?_skw=Gloveworks+HD+8+mil+nitrile+gloves&hash=item29323f2ae9%3Ag%3AvuAAAeSwTTNpCPKC&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339257663&customid=&toolid=10049",
+   "listingsConsidered": 41,
+   "fetchedAt": "2026-12-17T05:57:15.010Z"
+  }
+ },
+ "missing": {
+  "16pt business cards 200 full color both sides": "no new Buy-It-Now listing with known shipping returned",
+  "Hercules 20V cordless inflator Harbor Freight": "no new Buy-It-Now listing with known shipping returned",
+  "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": "no new Buy-It-Now listing with known shipping returned",
+  "GearWrench 80944 master mechanics tool set": "no new Buy-It-Now listing with known shipping returned",
+  "itm:406791747456": "listing not found via getItem (ended or unavailable)",
+  "itm:176617318970": "listing not found via getItem (ended or unavailable)",
+  "itm:197038409385": "listing not found via getItem (ended or unavailable)",
+  "itm:266563967601": "listing not found via getItem (ended or unavailable)",
+  "itm:285197283354": "listing not found via getItem (ended or unavailable)"
+ }
+}
