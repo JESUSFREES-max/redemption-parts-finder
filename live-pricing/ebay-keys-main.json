@@ -1,5 +1,5 @@
 {
- "extractedAt": "2026-12-17T08:25:33.812906Z",
+ "extractedAt": "2026-12-17T08:28:56.689109Z",
  "source": "main-site index.html SHOP_ITEMS + toolbox.html /itm/ links",
  "queryCount": 12,
  "itemCount": 5,
@@ -131,7 +131,14 @@
     "compatible",
     "screw",
     "door",
-    "knob"
+    "knob",
+    "replacement",
+    "kickstand",
+    "kick stand",
+    "tilt bail",
+    "fuse",
+    "probe",
+    "lcd"
    ]
   },
   "NOCO Boost X GBX155 4250A jump starter": {

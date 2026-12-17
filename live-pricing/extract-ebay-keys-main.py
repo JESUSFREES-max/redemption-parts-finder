@@ -104,7 +104,8 @@ QUERY_SPECS = {
         "exclude": ["strap", "hanging", "magnet", "tpaak", "holster",
                     "test leads", "lead set", "thermocouple", "carrying",
                     "soft case", "case only", "case for", "compatible",
-                    "screw", "door", "knob"],
+                    "screw", "door", "knob", "replacement", "kickstand",
+                    "kick stand", "tilt bail", "fuse", "probe", "lcd"],
     },
     "NOCO Boost X GBX155 4250A jump starter": {
         "search": "NOCO Boost X GBX155 jump starter",
