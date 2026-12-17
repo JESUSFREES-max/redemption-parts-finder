@@ -1,4 +1,10 @@
-# eBay Browse API "from" prices for the Parts Finder.
+# eBay Browse API "from" prices for the Parts Finder, plus (since
+# 2026-12-16) the main site's card prices: the same run also bakes
+# live-pricing/ebay-prices-main.json for the Shop cards on
+# jesusfrees-max.github.io/index.html and the static cards on
+# toolbox.html. Both sites are served from the same origin
+# (jesusfrees-max.github.io), so the main-site pages read the bake at
+# /redemption-parts-finder/live-pricing/ebay-prices-main.json.
 # Design: ~/workspace/parts-finder/live-pricing-plan.md §3/§4a.
 # Requires three repo secrets under Settings -> Secrets and variables ->
 # Actions: EBAY_CLIENT_ID (App ID), EBAY_DEV_ID, EBAY_CERT_ID (secret).
@@ -6,6 +12,9 @@
 # so it can never collide with the hourly growth job.
 # Cron minute is offset from amazon-prices (:17) so the two price jobs
 # don't push to main at the same moment.
+# The main-site steps are continue-on-error: a main-site extraction or
+# fetch failure must never block the Finder bake — the main prices
+# simply self-hide after 6 hours until a clean run lands.
 name: ebay-prices
 
 on:
@@ -33,10 +42,24 @@ jobs:
           EBAY_CERT_ID: ${{ secrets.EBAY_CERT_ID }}
           EBAY_CAMPAIGN_ID: "5339257663"
         run: node live-pricing/fetch-ebay-prices.mjs
+      - name: Refresh main-site key coverage from the live pages
+        continue-on-error: true
+        run: |
+          curl -fsSL https://jesusfrees-max.github.io/index.html -o /tmp/rms-index.html
+          curl -fsSL https://jesusfrees-max.github.io/toolbox.html -o /tmp/rms-toolbox.html
+          python3 live-pricing/extract-ebay-keys-main.py --index /tmp/rms-index.html --toolbox /tmp/rms-toolbox.html --out live-pricing/ebay-keys-main.json
+      - name: Fetch main-site prices from the Browse API
+        continue-on-error: true
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_DEV_ID: ${{ secrets.EBAY_DEV_ID }}
+          EBAY_CERT_ID: ${{ secrets.EBAY_CERT_ID }}
+          EBAY_CAMPAIGN_ID: "5339257663"
+        run: node live-pricing/fetch-ebay-prices-main.mjs
       - name: Publish prices next to the page
         run: |
           git config user.name "redemption-pricing-bot"
           git config user.email "pricing@redemption.invalid"
-          git add live-pricing/ebay-prices.json live-pricing/ebay-queries.json
+          git add live-pricing/ebay-prices.json live-pricing/ebay-queries.json live-pricing/ebay-prices-main.json live-pricing/ebay-keys-main.json
           git commit -m "eBay prices refresh $(date -u +%FT%TZ)" || echo "no changes"
           git push
