@@ -224,6 +224,7 @@ function lowestTotal(resp, spec) {
     if (shipping == null || !Number.isFinite(shipping)) continue;
     considered++;
     const total = price + shipping;
+    if (spec?.minTotal != null && total < spec.minTotal) { rejected++; continue; }
     if (!best || total < best.fromPrice) {
       best = {
         fromPrice: Number(total.toFixed(2)),

@@ -1,5 +1,5 @@
 {
- "extractedAt": "2026-12-17T08:35:41.478226Z",
+ "extractedAt": "2026-12-17T08:39:13.511116Z",
  "source": "main-site index.html SHOP_ITEMS + toolbox.html /itm/ links",
  "queryCount": 12,
  "itemCount": 5,
@@ -65,6 +65,7 @@
   },
   "XTOOL D7 bidirectional scan tool OBD2 scanner": {
    "search": "XTOOL D7 bidirectional scan tool",
+   "minTotal": 150,
    "must": [
     [
      "xtool"
@@ -86,6 +87,7 @@
   },
   "TOPDON BT200 battery tester alternator": {
    "search": "TOPDON BT200 battery tester",
+   "minTotal": 40,
    "must": [
     [
      "topdon"
@@ -104,6 +106,7 @@
   },
   "Fluke 87V industrial multimeter": {
    "search": "Fluke 87V multimeter",
+   "minTotal": 150,
    "must": [
     [
      "fluke"
@@ -138,11 +141,14 @@
     "tilt bail",
     "fuse",
     "probe",
-    "lcd"
+    "lcd",
+    "display",
+    "repair"
    ]
   },
   "NOCO Boost X GBX155 4250A jump starter": {
    "search": "NOCO Boost X GBX155 jump starter",
+   "minTotal": 100,
    "must": [
     [
      "noco"
@@ -225,6 +231,7 @@
   },
   "Daytona 3 ton low profile super duty floor jack": {
    "search": "Daytona 3 ton low profile super duty floor jack",
+   "minTotal": 150,
    "must": [
     [
      "daytona"
@@ -243,6 +250,7 @@
   },
   "GearWrench 80944 master mechanics tool set": {
    "search": "GearWrench 80944 tool set",
+   "minTotal": 200,
    "must": [
     [
      "gearwrench",
@@ -256,6 +264,7 @@
   },
   "Mityvac MV8000 vacuum brake bleeder kit": {
    "search": "Mityvac MV8000",
+   "minTotal": 40,
    "must": [
     [
      "mityvac"
