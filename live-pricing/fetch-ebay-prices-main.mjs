@@ -166,6 +166,34 @@ async function getItem(token, legacyId) {
   return JSON.parse(text);
 }
 
+/** Fallback for listings getItem cannot see (observed 2026-12-16:
+ *  the UT210E listing 176617318970 is live on ebay.com at $48.99 +
+ *  free shipping, yet getItem returns 404 for it — an international /
+ *  product-based listing the RESTful-id route misses). The legacy-id
+ *  endpoint resolves the same item through the legacy mapping. */
+async function getItemByLegacyId(token, legacyId) {
+  const res = await fetch(
+    `${ITEM_URL}/get_item_by_legacy_id?legacy_item_id=${encodeURIComponent(legacyId)}`,
+    { headers: apiHeaders(token) }
+  );
+  const text = await res.text();
+  if (!res.ok) {
+    const err = new Error(`HTTP ${res.status} ${text}`);
+    err.status = res.status;
+    throw err;
+  }
+  return JSON.parse(text);
+}
+
+async function getItemWithFallback(token, legacyId) {
+  try {
+    return await getItem(token, legacyId);
+  } catch (err) {
+    if (err.status !== 404) throw err;
+    return await getItemByLegacyId(token, legacyId); // throws 404 too if truly invisible
+  }
+}
+
 /** The linked listing's own total, or null with a reason when the
  *  listing cannot carry an honest price. */
 function itemTotal(item, legacyId) {
@@ -285,7 +313,7 @@ async function main() {
     try {
       if (key.startsWith("itm:")) {
         const legacyId = key.slice(4);
-        const item = DRY_RUN ? fakeItem(legacyId) : await getItem(token, legacyId);
+        const item = DRY_RUN ? fakeItem(legacyId) : await getItemWithFallback(token, legacyId);
         const { best, reason } = itemTotal(item, legacyId);
         if (best) prices[key] = { ...best, fetchedAt };
         else missing[key] = reason;
@@ -301,7 +329,7 @@ async function main() {
         aborted = err.message;
         console.error(`Global API refusal on key "${key}": ${err.message}`);
       } else if (key.startsWith("itm:") && err.status === 404) {
-        missing[key] = "listing not found via getItem (ended or unavailable)";
+        missing[key] = "Browse API returns 404 at both getItem and getItemByLegacyId — API cannot see this listing, so no price is shown";
       } else {
         missing[key] = `API failed: ${err.message}`;
       }
