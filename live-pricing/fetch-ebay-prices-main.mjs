@@ -107,6 +107,9 @@ function titlePasses(title, spec) {
   for (const term of spec?.exclude || []) {
     if (termInTitle(t, term)) return { ok: false, why: `excluded term "${term}"` };
   }
+  for (const phrase of spec?.mustPhrase || []) {
+    if (!termInTitle(t, phrase)) return { ok: false, why: `missing required phrase "${phrase}"` };
+  }
   for (const group of spec?.must || []) {
     if (!group.some((term) => termInTitle(t, term))) {
       return { ok: false, why: `missing required term group [${group.join(" | ")}]` };

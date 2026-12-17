@@ -1,5 +1,5 @@
 {
- "extractedAt": "2026-12-17T08:14:06.986642Z",
+ "extractedAt": "2026-12-17T08:18:30.704829Z",
  "source": "main-site index.html SHOP_ITEMS + toolbox.html /itm/ links",
  "queryCount": 12,
  "itemCount": 5,
@@ -112,6 +112,9 @@
      "87v"
     ]
    ],
+   "mustPhrase": [
+    "fluke 87v"
+   ],
    "exclude": [
     "strap",
     "hanging",
@@ -125,7 +128,10 @@
     "soft case",
     "case only",
     "case for",
-    "compatible"
+    "compatible",
+    "screw",
+    "door",
+    "knob"
    ]
   },
   "NOCO Boost X GBX155 4250A jump starter": {
@@ -148,7 +154,11 @@
     "mount",
     "compatible",
     "case only",
-    "case for"
+    "case for",
+    "carrying",
+    "hard case",
+    "case",
+    "fit for"
    ]
   },
   "Hercules 20V cordless inflator Harbor Freight": {
@@ -186,7 +196,9 @@
     "e27",
     "bulb",
     "lamp",
-    "compatible"
+    "compatible",
+    "for hercules",
+    "with usb"
    ]
   },
   "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": {
@@ -252,7 +264,9 @@
     "replacement",
     "jar",
     "accessory",
-    "accessories"
+    "accessories",
+    "gauge",
+    "for mv8000"
    ]
   },
   "Gloveworks HD 8 mil nitrile gloves": {

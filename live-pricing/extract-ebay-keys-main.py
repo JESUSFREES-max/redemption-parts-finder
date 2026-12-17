@@ -100,15 +100,18 @@ QUERY_SPECS = {
     "Fluke 87V industrial multimeter": {
         "search": "Fluke 87V multimeter",
         "must": [["fluke"], ["87v"]],
+        "mustPhrase": ["fluke 87v"],
         "exclude": ["strap", "hanging", "magnet", "tpaak", "holster",
                     "test leads", "lead set", "thermocouple", "carrying",
-                    "soft case", "case only", "case for", "compatible"],
+                    "soft case", "case only", "case for", "compatible",
+                    "screw", "door", "knob"],
     },
     "NOCO Boost X GBX155 4250A jump starter": {
         "search": "NOCO Boost X GBX155 jump starter",
         "must": [["noco"], ["gbx155"]],
         "exclude": ["adapter", "cable", "charger", "usb", "holder",
-                    "wall mount", "mount", "compatible", "case only", "case for"],
+                    "wall mount", "mount", "compatible", "case only", "case for",
+                    "carrying", "hard case", "case", "fit for"],
     },
     "Hercules 20V cordless inflator Harbor Freight": {
         "search": "Hercules 20V cordless inflator",
@@ -119,7 +122,7 @@ QUERY_SPECS = {
         "search": "Hercules 20V LED work light",
         "must": [["hercules"], ["work light"]],
         "exclude": ["dewalt", "bauer", "milwaukee", "ryobi", "makita", "adapter",
-                    "e27", "bulb", "lamp", "compatible"],
+                    "e27", "bulb", "lamp", "compatible", "for hercules", "with usb"],
     },
     "Hercules 20V brushless high torque impact wrench 1/2 inch Harbor Freight": {
         "search": "Hercules 20V brushless impact wrench 1/2 inch",
@@ -140,7 +143,7 @@ QUERY_SPECS = {
         "search": "Mityvac MV8000",
         "must": [["mityvac"], ["mv8000"]],
         "exclude": ["duratech", "fits", "compatible", "replacement",
-                    "jar", "accessory", "accessories"],
+                    "jar", "accessory", "accessories", "gauge", "for mv8000"],
     },
     "Gloveworks HD 8 mil nitrile gloves": {
         "search": "Gloveworks HD 8 mil nitrile gloves",
