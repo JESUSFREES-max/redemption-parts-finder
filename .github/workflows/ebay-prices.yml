@@ -15,6 +15,10 @@
 # The main-site steps are continue-on-error: a main-site extraction or
 # fetch failure must never block the Finder bake — the main prices
 # simply self-hide after 6 hours until a clean run lands.
+# Since the 2026-12-17 page-weight split, extract-ebay-queries.py scans
+# the index.html shell PLUS data/*.js (the catalog's new home) — the
+# Finder coverage step below needs no path changes. (The main-site step
+# is unaffected: it curls the main site's own pages.)
 name: ebay-prices
 
 on:

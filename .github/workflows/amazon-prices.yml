@@ -4,6 +4,9 @@
 # Actions: CREATORS_API_CREDENTIAL_ID and CREATORS_API_CREDENTIAL_SECRET.
 # It commits ONLY the prices JSON files — never index.html — so it can
 # never collide with the hourly growth job.
+# Since the 2026-12-17 page-weight split, extract-asins.py scans the
+# index.html shell PLUS data/*.js (the catalog's new home) — the step
+# below needs no path changes.
 name: amazon-prices
 
 on:
