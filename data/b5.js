@@ -944,5 +944,15 @@ rows: [
 { brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant pipe / crossover plumbing IS fitted between the engine and radiator/heater circuits; its form and number were not verified in this build - a pipe leak is located by pressure test, then the exact section is ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Coolant Pipe - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipe(s) / crossover ARE fitted; their numbers were not verified in this build - a pipe leak is proven by pressure testing and clean-and-retest before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25998,26110,26379,26571,26741]);
+], [25998,26110,26379,26571,26741,26970]);

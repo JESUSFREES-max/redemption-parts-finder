@@ -793,8 +793,18 @@ rows: [
 { brand: 'Subaru', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the AWD propeller shaft IS fitted; whether its universal joints service separately or only as a complete shaft on this car, and any joint number, were not verified in this build - a joint is condemned on play/rust evidence at the shaft before anything is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Universal Joint (U-Joint) - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> propeller-shaft joint(s) ARE fitted on this AWD car; whether they service separately vs with the shaft was not verified in this build - confirm the service form before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26426,26829]);
+], [26426,26829,26983]);
 RPF_REGISTER("g|2113", [
 {
 partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

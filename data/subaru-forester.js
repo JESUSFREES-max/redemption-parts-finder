@@ -4043,5 +4043,505 @@ rows: [
 { brand: 'Subaru', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Not equipped:</b> there is no turbo oil return on this naturally aspirated 2.5i - see the turbocharger entry in batch 1435. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Turbo Outlet Pipe O-Ring - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbo outlet pipe on this naturally aspirated 2.5i - see the turbocharger entry in batch 1435. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Breather Tube Flange Gasket - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a breather tube flange gasket IS fitted; its number was not verified in this build - a leak is proven by clean-and-retest at the flange before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Radiator - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted; its number was not verified in this build - a radiator is condemned on leak or proven internal restriction (temperature split) evidence, not on age alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Hybrid Inverter Radiator - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline non-hybrid car - there is no hybrid inverter and no inverter radiator. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Water Pump - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted (belt-driven); its number was not verified in this build - a pump is condemned on bearing, weep-hole or circulation evidence before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Auxiliary Water Pump - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Auxiliary Water Pump - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no auxiliary electric water pump on this gasoline non-hybrid car - coolant circulation is by the belt-driven pump. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Intercooler Water Pump - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Intercooler Water Pump - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no intercooler on this naturally aspirated car - see the turbocharger entry in batch 1435. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Intercooler Coolant - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Intercooler Coolant - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Intercooler Coolant - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Intercooler Coolant - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate intercooler coolant circuit on this naturally aspirated car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Inverter Water Pump - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Inverter Water Pump - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Inverter Water Pump - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Inverter Water Pump - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline non-hybrid car - there is no inverter water pump. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Thermostat - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number and opening temperature were not verified in this build - a thermostat fault is proven by warm-up / temperature behaviour testing before ordering; do not guess a temperature rating. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Upper Radiator Hose - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - hoses are matched by shape off the removed hose and renewed on swelling, cracking or softness evidence. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Radiator Hoses - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses ARE fitted as a set (upper and lower, see their own entries); no separate set number was verified in this build - count the individual hoses before ordering so none is double-bought. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Lower Radiator Hose - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted; its number was not verified in this build - hoses are matched by shape off the removed hose. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Cooling Fan - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric cooling fan(s) ARE fitted; their numbers by position were not verified in this build - a fan fault is proven by command/power testing before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Inverter Coolant Hoses - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline non-hybrid car - there are no inverter coolant hoses. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Radiator Core Support - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - a support is replaced on damage evidence and is matched by VIN/body configuration. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Radiator Cap - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a pressure cap IS fitted (on the reservoir/radiator as catalogued for this car); its pressure rating was not verified in this build - never guess a cap rating; match it off the cap on the car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Coolant Reservoir - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir IS fitted; its number was not verified in this build - a reservoir is replaced on cracking/leak evidence at the tank or its hose connections. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Coolant Flange - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a separate coolant flange is fitted in the form this part type assumes was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Coolant Flange O-Ring - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant flange / outlet seals service with their housings on this engine; whether a separate O-ring in this form was not verified in this build - confirm the hardware before ordering and renew seals whenever a housing is opened. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Coolant Pipe - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipe(s) / crossover ARE fitted; their numbers were not verified in this build - a pipe leak is proven by pressure testing and clean-and-retest before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Coolant Temp Sensor Seal & Clip - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the coolant temperature sensor seals with a seal/clip arrangement; its size/number was not verified in this build - renew the seal whenever the sensor is removed; see the sensor entry in batch 1434. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Thermostat O-Ring - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat seal/O-ring IS fitted; its number was not verified in this build - the seal is renewed whenever the thermostat housing is opened; see the thermostat entry in batch 1438. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Water Pump Union O-Ring - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> water pump union O-ring(s) service at the pump joints; their size/number was not verified in this build - renew them whenever the pump is removed; see the water pump entry in batch 1438. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Water Pump Mounting Gasket - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the water pump mounting seal/gasket form for this engine was not verified in this build - confirm gasket vs sealant form before ordering so a gasket is not bought for a sealant joint. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Radiator Hose O-Ring - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses on this car are clamped hose joints in the form catalogued here; whether any hose O-ring in this form is fitted was not verified in this build - confirm the joint type on the car before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Heater Hose Connector & Clip - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose connector(s)/clip(s) ARE fitted at the heater core pipes; their numbers were not verified in this build - connectors are matched off the removed pieces and renewed when brittle. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'CV Axle - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted front and rear on this AWD car; their numbers by position were not verified in this build - an axle is condemned on boot/joint evidence and ordered by position and side. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Half Shaft / Drive Axle - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the drivetrain-section listing overlapping the CV axle entry above; no separate number is printed here, so the same shaft is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Clutch Kit - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a clutch kit applies depends on the transmission fitted to the specific car (manual vs CVT automatic, which has no service clutch kit in this form); the transmission on the serviced car was not recorded for this part type - confirm the transmission before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Transmission Filter - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission filter/strainer IS fitted inside the transmission on the CVT form catalogued here; its number was not verified in this build - filter service follows the transmission service data, not a guess. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Torque Converter - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted on the CVT form catalogued here; its number was not verified in this build - a converter is condemned only on proven converter fault evidence after fluid and control causes are ruled out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Complete Transmission - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a complete transmission assembly IS fitted (CVT form as catalogued); its assembly number was not verified in this build - confirm the exact assembly by VIN before ordering, and a complete unit is condemned only after internal-fault evidence rules out external/control causes. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Universal Joint (U-Joint) - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> propeller-shaft joint(s) ARE fitted on this AWD car; whether they service separately vs with the shaft was not verified in this build - confirm the service form before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Differential Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a differential fluid specification entry: the specified grade/weight for this car was not verified in this build - no fluid spec is printed here; fill with the fluid the service data specifies for the front/rear differentials (see their own entries below). Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Front Differential Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front differential fluid specification entry: the specified grade/weight was not verified in this build - no spec is printed here; use the service-data fluid for the front differential. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Differential Fluid - LSD - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> the rear differential on this car is an open differential in the form catalogued here - there is no limited-slip differential and no LSD-specific fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Transaxle / e-Motor Fluid - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a mechanical AWD gasoline car - there is no rear e-motor transaxle and no e-motor fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Front Axle Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this overlaps the front differential fluid entry above on this car; no separate spec is printed here, so the same fluid is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Axle Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this overlaps the rear differential fluid entry in batch 1442 on this car; no separate spec is printed here, so the same fluid is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Differential Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear differential fluid specification entry: the specified grade/weight was not verified in this build - no spec is printed here; use the service-data fluid for the (open) rear differential. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Transfer Case Fluid - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Transfer Case Fluid - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this AWD car has no separate transfer case in the form this part type assumes - the center differential is integrated with the transmission - so there is no separate transfer-case fluid service. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'e-LSD Fluid - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'e-LSD Fluid - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'e-LSD Fluid - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'e-LSD Fluid - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no electronic limited-slip differential on this car - see the rear LSD entry in batch 1441. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Transmission Mount - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted; its number was not verified in this build - a mount is condemned on collapse/tear and vibration evidence. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Shift Cable - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable/linkage IS fitted on the automatic form catalogued here; its number was not verified in this build - a cable fault is proven by adjustment and movement checks before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Transmission Axle Seal (Front Diff) - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front differential / axle seals ARE fitted where the front axles enter; their numbers by side were not verified in this build - a seal leak is proven by clean-and-retest before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Transmission Output Shaft Seal - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission output seal IS fitted; its number was not verified in this build - a leak is proven by clean-and-retest before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Transmission Front Pump Seal - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the automatic form catalogued here; its number was not verified in this build - a pump-seal leak is proven by clean-and-retest, and replacement needs the transmission out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Oil Drain Plug Gasket - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the filters-section listing of the drain plug gasket covered by the oil drain plug & washer entry in batch 1437; no separate number is printed here, so the same washer is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Cabin Air Filter - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a separate rear cabin air filter is fitted in the form this part type assumes was not verified in this build - this car has a (front) cabin filter in the catalog; confirm the hardware on the car before ordering a rear filter. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [94,95,96,97,156,459,460,461,462,4395,4396,4397,4398,4399,4400,4401,4402,4403,4404,4405,4406,4407,4408,4409,4410,4411,4412,4413,4414,7152,7153,7154,7155,7156,7157,7158,7159,7160,7161,7162,7163,7164,7165,7166,7167,7168,7169,7170,7171,8187,8188,8189,8190,8191,8192,8193,8194,8195,8196,8197,8198,8199,8200,8201,8202,8203,8204,8205,8206,8207,12075,12076,12077,12078,12079,12080,12081,12082,12083,12084,12085,12086,12087,12088,12089,12090,12091,12092,12093,12094,12095,12096,12097,12098,16376,16377,16378,16379,16380,16381,16382,16383,17385,17386,17387,17388,17389,17390,17391,17392,17393,17394,17395,17396,17397,17398,17399,17400,17401,17402,17403,17404,17405,17406,17407,17408,17409,17410,17411,17412,17413,17414,17415,17416,17417,17418,17419,17420,17421,17422,17423,17424,17425,26693,26694,26695,26696,26697,26698,26699,26700,26701,26702,26703,26704,26705,26706,26707,26708,26709,26710,26711,26712,26713,26714,26715,26716,26717,26718,26719,26720,26721,26722,26723,26724,26725,26726,26727,26728,26729,26730,26731,26732,26733,26734,26735,26736,26737,26738,26739,26740,26741,26742,26743,26744,26745,26746,26747,26748,26749,26750,26751,26752,26753,26754,26755,26756,26757,26758,26759,26760,26761,26762,26763,26764,26765,26766,26767,26768,26769,26770,26771,26772,26773,26774,26775,26776,26777,26778,26779,26780,26781,26782,26783,26784,26785,26786,26787,26788,26789,26790,26791,26792,26793,26794,26795,26796,26797,26798,26799,26800,26801,26802,26803,26804,26805,26806,26807,26808,26809,26810,26811,26812,26813,26814,26815,26816,26817,26818,26819,26820,26821,26822,26823,26824,26825,26826,26827,26828,26829,26830,26831,26832,26833,26834,26835,26836,26837,26838,26839,26840,26841,26842,26843,26844,26845,26846,26847,26848,26849,26850,26851,26852,26853,26854,26855,26856,26857,26858,26859,26860,26861,26862,26863,26864,26865,26866,26867,26868,26869,26870,26871,26872,26873,26874,26875,26876,26877,26878,26879,26880,26881,26882,26883,26884,26885,26886,26887,26888,26889,26890,26891,26892,26893,26894,26895,26896,26897,26898,26899,26900,26901,26902,26903,26904,26905,26906,26907,26908,26909,26910,26911,26912,26913,26914,26915,26916,26917,26918,26919,26920,26921,26922,26923,26924,26925,26926,26927,26928,26929,26930,26931,26932,26933,26934,26935,26936,26937,26938,26939,26940,26941,26942,26943,26944,26945,26946,26947,26948,26949]);
+], [94,95,96,97,156,459,460,461,462,4395,4396,4397,4398,4399,4400,4401,4402,4403,4404,4405,4406,4407,4408,4409,4410,4411,4412,4413,4414,7152,7153,7154,7155,7156,7157,7158,7159,7160,7161,7162,7163,7164,7165,7166,7167,7168,7169,7170,7171,8187,8188,8189,8190,8191,8192,8193,8194,8195,8196,8197,8198,8199,8200,8201,8202,8203,8204,8205,8206,8207,12075,12076,12077,12078,12079,12080,12081,12082,12083,12084,12085,12086,12087,12088,12089,12090,12091,12092,12093,12094,12095,12096,12097,12098,16376,16377,16378,16379,16380,16381,16382,16383,17385,17386,17387,17388,17389,17390,17391,17392,17393,17394,17395,17396,17397,17398,17399,17400,17401,17402,17403,17404,17405,17406,17407,17408,17409,17410,17411,17412,17413,17414,17415,17416,17417,17418,17419,17420,17421,17422,17423,17424,17425,26693,26694,26695,26696,26697,26698,26699,26700,26701,26702,26703,26704,26705,26706,26707,26708,26709,26710,26711,26712,26713,26714,26715,26716,26717,26718,26719,26720,26721,26722,26723,26724,26725,26726,26727,26728,26729,26730,26731,26732,26733,26734,26735,26736,26737,26738,26739,26740,26741,26742,26743,26744,26745,26746,26747,26748,26749,26750,26751,26752,26753,26754,26755,26756,26757,26758,26759,26760,26761,26762,26763,26764,26765,26766,26767,26768,26769,26770,26771,26772,26773,26774,26775,26776,26777,26778,26779,26780,26781,26782,26783,26784,26785,26786,26787,26788,26789,26790,26791,26792,26793,26794,26795,26796,26797,26798,26799,26800,26801,26802,26803,26804,26805,26806,26807,26808,26809,26810,26811,26812,26813,26814,26815,26816,26817,26818,26819,26820,26821,26822,26823,26824,26825,26826,26827,26828,26829,26830,26831,26832,26833,26834,26835,26836,26837,26838,26839,26840,26841,26842,26843,26844,26845,26846,26847,26848,26849,26850,26851,26852,26853,26854,26855,26856,26857,26858,26859,26860,26861,26862,26863,26864,26865,26866,26867,26868,26869,26870,26871,26872,26873,26874,26875,26876,26877,26878,26879,26880,26881,26882,26883,26884,26885,26886,26887,26888,26889,26890,26891,26892,26893,26894,26895,26896,26897,26898,26899,26900,26901,26902,26903,26904,26905,26906,26907,26908,26909,26910,26911,26912,26913,26914,26915,26916,26917,26918,26919,26920,26921,26922,26923,26924,26925,26926,26927,26928,26929,26930,26931,26932,26933,26934,26935,26936,26937,26938,26939,26940,26941,26942,26943,26944,26945,26946,26947,26948,26949,26950,26951,26952,26953,26954,26955,26956,26957,26958,26959,26960,26961,26962,26963,26964,26965,26966,26967,26968,26969,26970,26971,26972,26973,26974,26975,26976,26977,26978,26979,26980,26981,26982,26983,26984,26985,26986,26987,26988,26989,26990,26991,26992,26993,26994,26995,26996,26997,26998,26999]);
