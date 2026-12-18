@@ -4543,5 +4543,505 @@ rows: [
 { brand: 'Subaru', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether a separate rear cabin air filter is fitted in the form this part type assumes was not verified in this build - this car has a (front) cabin filter in the catalog; confirm the hardware on the car before ordering a rear filter. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Engine Oil - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine oil specification entry: the specified grade/viscosity for this car was not verified in this build - no oil spec is printed here; use the grade the service data specifies for the FB25 and confirm quantity at the drain/fill. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Engine Specifications - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine specifications entry: headline specifications for this car were not verified from a primary Subaru source in this build - no rating or capacity is printed here; use the service-data figures for the FB25 in this car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Coolant / Antifreeze - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant / Antifreeze - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant/antifreeze specification entry: the specified coolant type for this car was not verified in this build - no coolant spec is printed here; use the coolant the service data specifies for this car and never mix types on a guess. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'EV System Coolant - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'EV System Coolant - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'EV System Coolant - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'EV System Coolant - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline non-hybrid car - there is no EV drive system and no separate EV system coolant circuit. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Transmission Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission fluid specification entry: the specified fluid for the transmission form fitted to the specific car (CVT vs manual) was not verified in this build - no fluid spec is printed here; confirm the transmission first, then use its service-data fluid. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Manual Transmission Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a manual transmission fluid specification entry: this applies only where a manual transmission is fitted; the specified grade was not verified in this build - no spec is printed here; confirm the transmission on the specific car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Reduction Gear Fluid - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline mechanical-AWD car with no EV reduction gearbox - there is no reduction gear fluid service of the form this part type assumes; driveline fluids are covered by the differential/axle fluid entries in batches 1441-1442. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Brake Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake fluid specification entry: the specified fluid grade for this car was not verified in this build - no grade is printed here; use the grade marked on the reservoir cap / service data for this car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Clutch Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Clutch Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a clutch fluid entry: this applies only where a manual transmission with a hydraulic clutch is fitted; the fluid spec was not verified in this build - no spec is printed here; on the CVT form there is no clutch pedal circuit in this form. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Chassis Lubrication (Spec) - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a chassis lubrication specification entry: the lubrication points/spec for this car were not verified in this build - no spec is printed here; sealed joints on this platform are not greased on a guess. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Power Steering Fluid - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Power Steering Fluid - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Power Steering Fluid - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Power Steering Fluid - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has electric power steering - there is no hydraulic power steering pump circuit and no power steering fluid service; see the power steering pump entry in batch 1445. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'washer-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Windshield Washer Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer fluid entry: any standard washer fluid serves; no Subaru number applies to this consumable in the form catalogued here - fill to the reservoir mark and do not use plain water where freezing is possible. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Washer Reservoir - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a washer reservoir IS fitted; its number was not verified in this build - a reservoir is replaced on cracking/leak evidence and matched by VIN; see also the washer pump entry owed in the Wipers & Glass section. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel Filler Cap - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filler cap IS fitted; its number was not verified in this build - a cap fault is proven by EVAP leak testing / cap seal inspection before ordering, and the cap is matched by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Liftgate Support Strut - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> liftgate support struts ARE fitted (sold by side/pair as catalogued); their numbers were not verified in this build - struts are condemned on sag/failure evidence and renewed in pairs so lift force stays even. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Shock Absorber - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shock absorber / strut units ARE fitted; their numbers by position were not verified in this build - a unit is condemned on leak, damage or proven damping-loss evidence and ordered by position; see the position-specific entries below. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Strut Assembly - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> strut assemblies ARE fitted front (and rear strut-type units, see their entries); their numbers by position were not verified in this build - confirm loaded-assembly vs bare-strut form before ordering so springs/mounts are not double-bought. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Control Arm - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted; their numbers by position/side were not verified in this build - an arm is condemned on bushing/ball-joint or damage evidence and ordered by position and side; see the front control arm entry in batch 1445. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Ball Joint - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted; whether they service separately vs with the control arm on this car was not verified in this build - confirm the service form before ordering so a joint is not bought for an arm-integral design. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Tie Rod End - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers by side were not verified in this build - a tie rod end is condemned on play evidence and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Inner Tie Rod - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rods ARE fitted; their numbers by side were not verified in this build - an inner tie rod is condemned on play evidence proven with the outer end disconnected, and an alignment follows replacement. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Sway Bar Link - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar links ARE fitted front and rear; their numbers by position were not verified in this build - a link is condemned on play/noise evidence over bumps and ordered by position. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Sway Bar Bushing - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted; their numbers/sizes by position were not verified in this build - bushings are matched by bar diameter measured on the car, never guessed. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Wheel Bearing & Hub Assembly - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel bearing & hub assemblies ARE fitted; their numbers by position were not verified in this build - a bearing is condemned on noise/play evidence proven by road test and lift check, ordered by position. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Strut / Shock Mount - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> strut/shock mounts ARE fitted; their numbers by position were not verified in this build - a mount is condemned on cracking, bearing-noise or collapse evidence and is renewed when the strut is out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Front Control Arm - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the front-position listing of the control arm entry in batch 1444; no separate number is printed here, so the same arm is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Front Suspension Strut - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the front-position listing overlapping the strut assembly entry in batch 1444; no separate number is printed here, so the same strut is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Shock Absorber - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the rear-position listing overlapping the shock absorber entry in batch 1444; no separate number is printed here, so the same unit is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Shock Mount - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted; their numbers were not verified in this build - a mount is condemned on cracking/collapse evidence and renewed when the rear unit is out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Power Steering Pump - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Power Steering Pump - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Power Steering Pump - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Power Steering Pump - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has electric power steering - there is no hydraulic power steering pump; steering assist is by the electric rack, see the steering rack entry in batch 1446. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rack & Pinion Steering Gear - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric rack & pinion steering gear IS fitted; its number was not verified in this build - a rack is condemned only on proven play, leak (boot fluid) or assist-fault evidence after tie rods and alignment causes are ruled out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel (Spec) - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel specification entry: the specified fuel grade for this car was not verified in this build - no fuel grade is printed here; use the grade the filler-door / service data specifies for the FB25 in this car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel Pump - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an in-tank fuel pump IS fitted; its number was not verified in this build - a pump is condemned only on proven pressure/volume failure after power, ground and filter causes are ruled out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel Filter - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filter IS fitted (in-tank form as catalogued for this platform); its number and service form were not verified in this build - confirm in-tank vs inline form on the specific car before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel Injector - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> port fuel injectors ARE fitted (one per cylinder); their number was not verified in this build - an injector is condemned on proven flow/electrical fault evidence for that cylinder, and seals are renewed whenever an injector is removed (see batch 1447). Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel Pressure Regulator - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pressure regulator function IS fitted (in-tank / rail form as catalogued); its number and exact form were not verified in this build - a regulator fault is proven by pressure testing (key-on, idle, and leak-down) before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Throttle Body - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted; its number was not verified in this build - a throttle body is condemned only on proven actuator/response fault after cleaning and relearn, wiring and PCM causes are ruled out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Mass Air Flow (MAF) Sensor - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted; its number was not verified in this build - a MAF fault is proven by live-data comparison against calculated load/speed-density expectations before ordering; see also the engine-section MAF entry in batch 1435 cross-reference. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel Level Sending Unit - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sending unit IS fitted in the tank; its number was not verified in this build - a sender fault is proven by resistance-sweep testing across the float travel before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel Tank - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted; its number/capacity was not verified in this build - no capacity is printed here; a tank is replaced on damage/leak evidence only and matched by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'High-Pressure Fuel Pump - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'High-Pressure Fuel Pump - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'High-Pressure Fuel Pump - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'High-Pressure Fuel Pump - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this FB25 is port-injected - fuel pressure is supplied by the in-tank pump (see batch 1446); there is no engine-driven high-pressure fuel pump of the gasoline-direct-injection form. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'cam-follower', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'HPFP Cam Follower - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'HPFP Cam Follower - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'HPFP Cam Follower - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'HPFP Cam Follower - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no high-pressure fuel pump on this port-injected car (see the entry above), so there is no HPFP cam follower. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'injector-seal-kit', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel Injector Seal Kit - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injector seals/O-rings ARE fitted and are renewed whenever an injector is removed; their number/kit form was not verified in this build - never reuse a disturbed injector seal; see the injector entry in batch 1446. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'HPFP Mounting Seal - 2015 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'HPFP Mounting Seal - NOT EQUIPPED on the 2015 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'HPFP Mounting Seal - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'HPFP Mounting Seal - NOT EQUIPPED on the 2015 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no high-pressure fuel pump on this port-injected car (see the entry above in this batch), so there is no HPFP mounting seal. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel Pump Flange Seal - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump flange / tank-unit seal IS fitted at the tank access; its number was not verified in this build - the seal is renewed whenever the tank unit is removed; a leak is proven by clean-and-retest at the flange. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Front Brake Pads - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake pads ARE fitted; their number/shape was not verified in this build - pads are condemned on measured remaining thickness and ordered by exact shape; measure before ordering, never by year alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Brake Pads - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake pads ARE fitted (rear disc); their number/shape was not verified in this build - pads are condemned on measured remaining thickness and ordered by exact shape. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Brake Shoes - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear Brake Shoes - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Brake Shoes - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> parking-brake shoes ARE fitted inside the rear rotor hat on this rear-disc car (service shoes in the drum-in-hat form); their number was not verified in this build - shoes are inspected when the rear rotors are off and condemned on lining/damage evidence. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-rotors', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Front Brake Rotors - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Front Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake rotors ARE fitted; their number/dimensions were not verified in this build - a rotor is condemned on measured thickness/runout or damage evidence, never on appearance alone; rotors service by axle pair. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Brake Rotors - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number/dimensions were not verified in this build - a rotor is condemned on measured thickness/runout or damage evidence; rotors service by axle pair. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [94,95,96,97,156,459,460,461,462,4395,4396,4397,4398,4399,4400,4401,4402,4403,4404,4405,4406,4407,4408,4409,4410,4411,4412,4413,4414,7152,7153,7154,7155,7156,7157,7158,7159,7160,7161,7162,7163,7164,7165,7166,7167,7168,7169,7170,7171,8187,8188,8189,8190,8191,8192,8193,8194,8195,8196,8197,8198,8199,8200,8201,8202,8203,8204,8205,8206,8207,12075,12076,12077,12078,12079,12080,12081,12082,12083,12084,12085,12086,12087,12088,12089,12090,12091,12092,12093,12094,12095,12096,12097,12098,16376,16377,16378,16379,16380,16381,16382,16383,17385,17386,17387,17388,17389,17390,17391,17392,17393,17394,17395,17396,17397,17398,17399,17400,17401,17402,17403,17404,17405,17406,17407,17408,17409,17410,17411,17412,17413,17414,17415,17416,17417,17418,17419,17420,17421,17422,17423,17424,17425,26693,26694,26695,26696,26697,26698,26699,26700,26701,26702,26703,26704,26705,26706,26707,26708,26709,26710,26711,26712,26713,26714,26715,26716,26717,26718,26719,26720,26721,26722,26723,26724,26725,26726,26727,26728,26729,26730,26731,26732,26733,26734,26735,26736,26737,26738,26739,26740,26741,26742,26743,26744,26745,26746,26747,26748,26749,26750,26751,26752,26753,26754,26755,26756,26757,26758,26759,26760,26761,26762,26763,26764,26765,26766,26767,26768,26769,26770,26771,26772,26773,26774,26775,26776,26777,26778,26779,26780,26781,26782,26783,26784,26785,26786,26787,26788,26789,26790,26791,26792,26793,26794,26795,26796,26797,26798,26799,26800,26801,26802,26803,26804,26805,26806,26807,26808,26809,26810,26811,26812,26813,26814,26815,26816,26817,26818,26819,26820,26821,26822,26823,26824,26825,26826,26827,26828,26829,26830,26831,26832,26833,26834,26835,26836,26837,26838,26839,26840,26841,26842,26843,26844,26845,26846,26847,26848,26849,26850,26851,26852,26853,26854,26855,26856,26857,26858,26859,26860,26861,26862,26863,26864,26865,26866,26867,26868,26869,26870,26871,26872,26873,26874,26875,26876,26877,26878,26879,26880,26881,26882,26883,26884,26885,26886,26887,26888,26889,26890,26891,26892,26893,26894,26895,26896,26897,26898,26899,26900,26901,26902,26903,26904,26905,26906,26907,26908,26909,26910,26911,26912,26913,26914,26915,26916,26917,26918,26919,26920,26921,26922,26923,26924,26925,26926,26927,26928,26929,26930,26931,26932,26933,26934,26935,26936,26937,26938,26939,26940,26941,26942,26943,26944,26945,26946,26947,26948,26949,26950,26951,26952,26953,26954,26955,26956,26957,26958,26959,26960,26961,26962,26963,26964,26965,26966,26967,26968,26969,26970,26971,26972,26973,26974,26975,26976,26977,26978,26979,26980,26981,26982,26983,26984,26985,26986,26987,26988,26989,26990,26991,26992,26993,26994,26995,26996,26997,26998,26999]);
+], [94,95,96,97,156,459,460,461,462,4395,4396,4397,4398,4399,4400,4401,4402,4403,4404,4405,4406,4407,4408,4409,4410,4411,4412,4413,4414,7152,7153,7154,7155,7156,7157,7158,7159,7160,7161,7162,7163,7164,7165,7166,7167,7168,7169,7170,7171,8187,8188,8189,8190,8191,8192,8193,8194,8195,8196,8197,8198,8199,8200,8201,8202,8203,8204,8205,8206,8207,12075,12076,12077,12078,12079,12080,12081,12082,12083,12084,12085,12086,12087,12088,12089,12090,12091,12092,12093,12094,12095,12096,12097,12098,16376,16377,16378,16379,16380,16381,16382,16383,17385,17386,17387,17388,17389,17390,17391,17392,17393,17394,17395,17396,17397,17398,17399,17400,17401,17402,17403,17404,17405,17406,17407,17408,17409,17410,17411,17412,17413,17414,17415,17416,17417,17418,17419,17420,17421,17422,17423,17424,17425,26693,26694,26695,26696,26697,26698,26699,26700,26701,26702,26703,26704,26705,26706,26707,26708,26709,26710,26711,26712,26713,26714,26715,26716,26717,26718,26719,26720,26721,26722,26723,26724,26725,26726,26727,26728,26729,26730,26731,26732,26733,26734,26735,26736,26737,26738,26739,26740,26741,26742,26743,26744,26745,26746,26747,26748,26749,26750,26751,26752,26753,26754,26755,26756,26757,26758,26759,26760,26761,26762,26763,26764,26765,26766,26767,26768,26769,26770,26771,26772,26773,26774,26775,26776,26777,26778,26779,26780,26781,26782,26783,26784,26785,26786,26787,26788,26789,26790,26791,26792,26793,26794,26795,26796,26797,26798,26799,26800,26801,26802,26803,26804,26805,26806,26807,26808,26809,26810,26811,26812,26813,26814,26815,26816,26817,26818,26819,26820,26821,26822,26823,26824,26825,26826,26827,26828,26829,26830,26831,26832,26833,26834,26835,26836,26837,26838,26839,26840,26841,26842,26843,26844,26845,26846,26847,26848,26849,26850,26851,26852,26853,26854,26855,26856,26857,26858,26859,26860,26861,26862,26863,26864,26865,26866,26867,26868,26869,26870,26871,26872,26873,26874,26875,26876,26877,26878,26879,26880,26881,26882,26883,26884,26885,26886,26887,26888,26889,26890,26891,26892,26893,26894,26895,26896,26897,26898,26899,26900,26901,26902,26903,26904,26905,26906,26907,26908,26909,26910,26911,26912,26913,26914,26915,26916,26917,26918,26919,26920,26921,26922,26923,26924,26925,26926,26927,26928,26929,26930,26931,26932,26933,26934,26935,26936,26937,26938,26939,26940,26941,26942,26943,26944,26945,26946,26947,26948,26949,26950,26951,26952,26953,26954,26955,26956,26957,26958,26959,26960,26961,26962,26963,26964,26965,26966,26967,26968,26969,26970,26971,26972,26973,26974,26975,26976,26977,26978,26979,26980,26981,26982,26983,26984,26985,26986,26987,26988,26989,26990,26991,26992,26993,26994,26995,26996,26997,26998,26999,27000,27001,27002,27003,27004,27005,27006,27007,27008,27009,27010,27011,27012,27013,27014,27015,27016,27017,27018,27019,27020,27021,27022,27023,27024,27025,27026,27027,27028,27029,27030,27031,27032,27033,27034,27035,27036,27037,27038,27039,27040,27041,27042,27043,27044,27045,27046,27047,27048,27049]);

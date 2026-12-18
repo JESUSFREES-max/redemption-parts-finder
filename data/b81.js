@@ -1259,8 +1259,18 @@ rows: [
 { brand: 'Subaru', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether the fuel filter on this car services separately or is integral to the in-tank pump module in the form this part type assumes, and its number, were not verified in this build - confirm the service form on the car before ordering a filter alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Fuel Filter - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filter IS fitted (in-tank form as catalogued for this platform); its number and service form were not verified in this build - confirm in-tank vs inline form on the specific car before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18317,26157,26801]);
+], [18317,26157,26801,27033]);
 RPF_REGISTER("g|1985", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

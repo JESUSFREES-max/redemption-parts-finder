@@ -1001,8 +1001,18 @@ rows: [
 { brand: 'Subaru', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted (rear disc brakes); their shape number was not verified in this build - order by VIN as an axle set and check the rear rotors and parking-brake function at the same time. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Rear Brake Pads - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake pads ARE fitted (rear disc); their number/shape was not verified in this build - pads are condemned on measured remaining thickness and ordered by exact shape. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26068,26761]);
+], [26068,26761,27046]);
 RPF_REGISTER("g|2073", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

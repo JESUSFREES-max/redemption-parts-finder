@@ -842,5 +842,15 @@ rows: [
 { brand: 'Subaru', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> verified specifications from Subaru\'s 2017 Forester media/owner\'s-manual data: FB25 2,498 cc flat-4, chain-driven DOHC, 170 hp, multi-point port injection, 87 AKI fuel, 0W-20 synthetic oil - a specification entry, no part number applies. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Engine Specifications - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine specifications entry: headline specifications for this car were not verified from a primary Subaru source in this build - no rating or capacity is printed here; use the service-data figures for the FB25 in this car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847]);
+], [26644,26847,27001]);
