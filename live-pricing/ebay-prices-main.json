@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T01:47:02.470Z",
+ "generatedAt": "2026-12-18T05:40:35.604Z",
  "source": "ebay-browse-api",
  "dryRun": false,
  "marketplace": "EBAY_US",
@@ -89,9 +89,9 @@
   }
  },
  "missing": {
-  "16pt business cards 200 full color both sides": "no new Buy-It-Now listing with known shipping returned",
-  "TOPDON BT200 battery tester alternator": "search returned 50 listing(s) but none passed the product-title guard — no product-true price",
-  "Fluke 87V industrial multimeter": "search returned 50 listing(s) but none passed the product-title guard — no product-true price",
+  "16pt business cards 200 full color both sides": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "TOPDON BT200 battery tester alternator": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
+  "Fluke 87V industrial multimeter": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "NOCO Boost X GBX155 4250A jump starter": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "Hercules 20V cordless inflator Harbor Freight": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
   "Hercules 20V LED work light Harbor Freight": "API failed: HTTP 429 { \"errors\": [ { \"errorId\": 2001, \"domain\": \"ACCESS\", \"category\": \"REQUEST\", \"message\": \"Too many requests.\", \"longMessage\": \"The request limit has been reached for the resource.\" } ] }",
