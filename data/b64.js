@@ -756,5 +756,15 @@ rows: [
 { brand: 'Hyundai', part: 'Complete Transmission — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the complete transmission on this car is one of two 6-speed transaxles — the automatic is the A6GF1 6-speed (MD service manual Automatic Transaxle specifications: transmission type A6GF1, torque converter 3-element 1-stage 2-phase Ø225 mm, oil filter 1EA, ATF SK/MICHANG/NOCA/Hyundai Genuine ATF SP-IV) and the manual is the M6CF3-1 6-speed (Hyundai\'s 2013 Elantra releases); the car is front-wheel drive. The sources read in this build print no part number for a complete unit, and automatic vs manual, and the car\'s exact identification code, must be confirmed by VIN before ordering any complete transaxle — ordering by model year alone is how the wrong unit arrives. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Complete Transmission - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission IS fitted - exactly one type on every 2016 trim: a Continuously Variable Transmission (CVT) with Sport Mode (Honda Newsroom 2016 CR-V Specifications & Features; gear ratios 2.645~0.405, final drive 5.048), running Honda HCF-2 fluid per the Owners Manual. Honda services this CVT as an assembly, but no Honda dealer catalog page tying a complete transmission assembly number to the 2016 CR-V 2.4L was read in this build, and FWD and AWD CVT assemblies are not assumed to be the same part - so no assembly number is printed. Confirm FWD vs AWD and VIN before ordering anything; a used/reman unit must be matched to this exact CVT, never to the 2012-2014 5-speed automatic. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25899,26184]);
+], [25899,26184,26425]);

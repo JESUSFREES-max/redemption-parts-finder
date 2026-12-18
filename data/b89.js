@@ -618,5 +618,15 @@ rows: [
 { brand: 'Hyundai', part: 'Heater Hose — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hoses ARE fitted, carrying coolant between the engine and the heater core (the core is covered in batch 1367). The Cooling-category entries in the earlier whole-car batches covered the radiator hoses; the sources read in this build print no separate part numbers for the heater hose pair (inlet/outlet are different hoses — do not assume they interchange), so none is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Heater Hose - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted - coolant flows from the engine to the cabin heater core and back (every 2016 CR-V trim has air conditioning / climate control with rear-seat heater ducts, per Honda Newsroom 2016 CR-V Specifications & Features, and the heater system is covered in the 2016 CR-V Owners Manual). The hoses are molded, position-specific parts (inlet vs outlet), but no Honda source read in this build names a heater hose number for this car, and no Honda dealer catalog page tying one to the 2016 CR-V was read - hose numbers in aftermarket catalogs mix the 2012-2014 cars with the 2015-2016 DI cars and are not printed. Confirm inlet vs outlet and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25875,26218]);
+], [25875,26218,26457]);

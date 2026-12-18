@@ -3573,5 +3573,406 @@ rows: [
 { brand: 'Honda', part: 'Exhaust Manifold - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Not equipped:</b> there is no separate exhaust manifold on this car, and no manifold gasket either. Honda Newsroom 2015 CR-V Powertrain (Cylinder Head and Valvetrain section) states it directly: the cylinder head uses front-located exhaust ports and, with exhaust passages cast directly into the cylinder head, the need for a traditional separate exhaust manifold is eliminated; the close-coupled catalytic converter mounts directly to the cylinder head and is integrated into the exhaust pipe. Aftermarket listings titled exhaust manifold with integrated catalytic converter for this car are selling that head-mounted converter assembly, not a manifold - it is covered under catalytic-converter in this batch. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+// Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
+{
+partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Exhaust Pipe - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Exhaust Pipe - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust pipe system IS fitted - in Honda terminology the exhaust runs from the close-coupled catalytic converter mounted directly to the front of the cylinder head (Honda Newsroom 2015 CR-V Powertrain), through the underfloor second converter, resonator and rear muffler/silencer (the muffler itself is covered under muffler, batch 1384). Pipe sections split by position and by FWD vs AWD routing, aftermarket interchange lists mix the 2012-2014 port-injection cars with the 2015-2016 DI cars, and no Honda dealer catalog page confirming one pipe number for the 2016 car was read in this build - confirm section, drivetrain and VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Exhaust Manifold Gasket - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Exhaust Manifold Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Manifold Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Manifold Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no exhaust manifold gasket on this car because there is no separate exhaust manifold to seal. Honda Newsroom 2015 CR-V Powertrain (Cylinder Head and Valvetrain section) states it directly: the cylinder head uses front-located exhaust ports and, with exhaust passages cast directly into the cylinder head, the need for a traditional separate exhaust manifold is eliminated; the close-coupled catalytic converter mounts directly to the cylinder head (see exhaust-manifold, batch 1384, also NOT EQUIPPED). The seal at the head-to-converter joint belongs to that converter assembly, not to a manifold gasket, and aftermarket listings titled exhaust manifold gasket for this car are selling gaskets for other K24 applications or for that converter joint under the wrong name. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Turbo Outlet Gasket - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Outlet Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Outlet Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Outlet Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on this car, so there is no turbo outlet and no turbo outlet gasket. Honda Newsroom 2016 CR-V Specifications & Features lists the only engine fitted to every 2016 trim: a naturally aspirated 2,356 cc in-line 4-cylinder with direct fuel injection (185 hp @ 6,400 rpm), and Honda Newsroom 2015 CR-V Powertrain describes the same DI powertrain with no forced induction. A turbocharged CR-V did not exist until the 2017 1.5L car - nothing from that engine carries back to this one. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Half Shaft / Drive Axle - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front half-shafts (CV drive axles) ARE fitted on every 2016 CR-V - they carry drive from the CVT final drive to the front wheels - and AWD cars add rear half-shafts from the rear differential to the rear wheels (drivetrain per Honda Newsroom 2016 CR-V Specifications & Features: CVT on every trim, Real Time AWD available). Front-left, front-right and the AWD rear shafts are different parts, secondary sources mix the 2012-2014 cars and FWD/AWD applications, and no Honda dealer catalog page confirming one shaft number for the 2016 car was read in this build - confirm side, position and FWD vs AWD by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Complete Transmission - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission IS fitted - exactly one type on every 2016 trim: a Continuously Variable Transmission (CVT) with Sport Mode (Honda Newsroom 2016 CR-V Specifications & Features; gear ratios 2.645~0.405, final drive 5.048), running Honda HCF-2 fluid per the Owners Manual. Honda services this CVT as an assembly, but no Honda dealer catalog page tying a complete transmission assembly number to the 2016 CR-V 2.4L was read in this build, and FWD and AWD CVT assemblies are not assumed to be the same part - so no assembly number is printed. Confirm FWD vs AWD and VIN before ordering anything; a used/reman unit must be matched to this exact CVT, never to the 2012-2014 5-speed automatic. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> stated carefully: the front drive axles on this car use constant-velocity (CV) joints, NOT U-joints, on every trim. On AWD cars a propeller shaft runs from the transfer assembly at the CVT to the rear differential (Real Time AWD, Honda Newsroom 2016 CR-V Specifications & Features), and universal joints live inside that propeller shaft - but no primary Honda source read in this build settles whether Honda catalogues a U-joint separately for this car or services it only as part of the complete propeller shaft assembly, and no Honda dealer catalog page tying a U-joint number to the 2016 CR-V was read. FWD cars have no propeller shaft at all. So no separate U-joint is claimed and no number is printed - if a prop-shaft joint is worn, expect to price the complete propeller shaft by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Differential Fluid - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Honda Dual Pump Fluid II',
+rows: [
+{ brand: 'Honda', part: 'Honda Dual Pump Fluid II', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Honda Dual Pump Fluid II', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual specifications:</b> the only differential on this car with its own fluid is the AWD REAR differential, and Honda specifies <b>Honda Dual Pump Fluid II</b> for it - change capacity 1.32 US qt (1.247 L), total 1.57 US qt (1.488 L), AWD models only. There is no separate front differential fluid: the front differential is inside the CVT and is lubricated by the CVT fluid (Honda HCF-2, covered under the transmission fluid entries). Do not substitute DPSF-II labelling or a generic gear oil on the strength of a later-model manual - the 2016 manual names Dual Pump Fluid II. FWD cars have no rear differential and take none. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Differential Fluid - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Front Differential Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Front Differential Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Differential Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate front differential fluid on this car. The front differential is built into the CVT transaxle and is lubricated by the transmission fluid itself - the 2016 CR-V Owners Manual specifications list exactly one transmission fluid, Honda HCF-2 (change 3.9 US qt 2WD / 4.5 US qt AWD), and no front differential fluid beside it. A parts counter selling a separate front diff fluid for this car is working from a generic transaxle chart, not from Honda\'s specification for the 2016 CR-V. Service the front differential by servicing the CVT fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Differential Fluid (LSD) - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no limited-slip differential on this car, so there is no LSD fluid. AWD 2016 CR-Vs use Honda Real Time AWD with Intelligent Control System (Honda Newsroom 2016 CR-V Specifications &amp; Features) - an electronically controlled clutch pack in a conventional rear differential unit, not a limited-slip differential - and the 2016 CR-V Owners Manual specifies that rear unit\'s fluid as Honda Dual Pump Fluid II (change 1.32 US qt), covered under differential-fluid in this batch. LSD additives and LSD gear oils are the wrong product for the Dual Pump unit. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Hybrid Battery Cooling Fan - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid battery on this car, and so no hybrid battery cooling fan. Honda Newsroom 2016 CR-V Specifications &amp; Features lists one powertrain only for every 2016 trim (LX/SE/EX/EX-L/Touring): the gasoline 2.4L direct-injection i-VTEC 4-cylinder (K24W9) with a CVT - no hybrid or plug-in variant of the CR-V was offered for 2016, and the car runs on regular unleaded gasoline with a conventional 12V battery. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Transaxle Fluid - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Transaxle Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Transaxle Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Transaxle Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear transaxle on this car. This CR-V is a front-engine, front-drive-based vehicle: the only transaxle is at the front (the CVT), and on AWD cars a propeller shaft feeds a rear DIFFERENTIAL unit - a differential, not a transaxle, with no gear selection or e-motor at the rear (Honda Newsroom 2016 CR-V Specifications & Features: CVT on every trim, Real Time AWD available; there is no hybrid or electric CR-V in the 2016 US lineup). That rear unit\'s fluid is Honda Dual Pump Fluid II per the Owners Manual, covered under differential-fluid in batch 1385. Nothing at the rear of this car takes a transaxle fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Axle Fluid - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Front Axle Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Front Axle Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Axle Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate front axle fluid on this car. The front axles are CV half-shafts driven out of the CVT transaxle, and the final drive they connect to is lubricated by the transmission fluid itself - the 2016 CR-V Owners Manual specifications list exactly one front-driveline fluid, Honda HCF-2 for the CVT (change 3.9 US qt 2WD / 4.5 US qt AWD), and no front axle fluid beside it. The CV joints themselves are sealed and grease-packed, not oil-filled. Service the front axle lubrication by servicing the CVT fluid. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Axle Fluid - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Honda Dual Pump Fluid II',
+rows: [
+{ brand: 'Honda', part: 'Honda Dual Pump Fluid II', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Honda Dual Pump Fluid II', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual specifications:</b> on AWD cars the rear axle is the rear differential unit, and Honda specifies <b>Honda Dual Pump Fluid II</b> for it - change capacity 1.32 US qt (1.247 L), total 1.57 US qt (1.488 L). This is the same unit and the same fluid covered under differential-fluid and rear-differential-fluid in batch 1385 - there is one rear fluid on this car, not two. It is a Dual Pump unit, not a limited-slip differential, so LSD gear oils and additives do not apply. FWD cars have no driven rear axle and take none. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'E-LSD Fluid - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'there is no electronic limited-slip differential on this car, so there is no e-LSD fluid. AWD 2016 CR-Vs use Honda Real Time AWD with Intelligent Control System (Honda Newsroom 2016 CR-V Specifications & Features) - an electronically controlled wet clutch ahead of a conventional rear differential, not an e-LSD - and there is no hybrid or e-motor CR-V in the 2016 US lineup. The rear unit\'s only specified fluid is Honda Dual Pump Fluid II per the 2016 CR-V Owners Manual, covered under differential-fluid in batch 1385. - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'there is no electronic limited-slip differential on this car, so there is no e-LSD fluid. AWD 2016 CR-Vs use Honda Real Time AWD with Intelligent Control System (Honda Newsroom 2016 CR-V Specifications & Features) - an electronically controlled wet clutch ahead of a conventional rear differential, not an e-LSD - and there is no hybrid or e-motor CR-V in the 2016 US lineup. The rear unit\'s only specified fluid is Honda Dual Pump Fluid II per the 2016 CR-V Owners Manual, covered under differential-fluid in batch 1385. - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'there is no electronic limited-slip differential on this car, so there is no e-LSD fluid. AWD 2016 CR-Vs use Honda Real Time AWD with Intelligent Control System (Honda Newsroom 2016 CR-V Specifications & Features) - an electronically controlled wet clutch ahead of a conventional rear differential, not an e-LSD - and there is no hybrid or e-motor CR-V in the 2016 US lineup. The rear unit\'s only specified fluid is Honda Dual Pump Fluid II per the 2016 CR-V Owners Manual, covered under differential-fluid in batch 1385. - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> E-LSD Fluid Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transmission Mount - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted - the CVT is supported by the mount set on the left side of the engine bay (engine and transmission mounts together locate the powertrain; Honda Newsroom 2016 CR-V Specifications & Features confirms the single CVT powertrain on every trim). Mount applications split by position and can differ FWD vs AWD, secondary sources mix this mount with the engine-side mounts and with the 2012-2014 5-speed-automatic cars, and no Honda dealer catalog page confirming one transmission mount number for the 2016 car was read in this build - confirm position and VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Shift Cable - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable IS fitted - Honda Newsroom 2016 CR-V Specifications & Features lists an instrument panel-mounted shifter on every 2016 trim, and that shifter works the CVT through a selector cable. No Honda dealer catalog page confirming the cable number for the 2016 CR-V was read in this build, and the cable for this CVT car is not assumed to carry over from the 2012-2014 5-speed-automatic cars, so no number is printed - confirm by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Axle Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Axle Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Axle Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> axle (drive shaft) seals ARE fitted - one where each front half-shaft enters the CVT case, sealing HCF-2 fluid in around the shafts. Left and right seals are not assumed to be the same part, secondary sources mix this CVT\'s seals with the 2012-2014 5-speed automatic\'s, and no Honda dealer catalog page confirming an axle seal number for the 2016 car was read in this build - confirm side and VIN before ordering anything, and renew the seal whenever a half-shaft comes out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transmission Output Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Output Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Output Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Output Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> output sealing IS fitted on this CVT - on AWD cars the case also seals at the transfer/propeller-shaft output that feeds the rear differential (Real Time AWD, Honda Newsroom 2016 CR-V Specifications & Features), in addition to the axle outputs covered under transmission-axle-seal in this batch. Which output a given seal listing means (axle output vs AWD transfer output) is exactly where secondary sources blur this CVT with other Honda transmissions, and no Honda dealer catalog page confirming an output seal number for the 2016 car was read in this build - identify the leaking output first, then confirm by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transmission Pump Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Pump Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an internal pump seal IS fitted inside this CVT - the transmission oil pump that pressurises the HCF-2 fluid circuit is sealed within the case, and its seals are internal service parts rather than an external bolt-on item. No primary Honda source read in this build settles whether Honda catalogues a separate pump seal for this CVT or supplies it only within a pump/overhaul set, and no Honda dealer catalog page tying a pump seal number to the 2016 CR-V was read - so no number is printed. This is a transmission-out, case-open part: confirm the exact seal set by VIN with a Honda parts counter before any CVT teardown is quoted. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Drain Plug Gasket - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine oil drain plug gasket IS fitted - a one-time-use crush washer under the oil pan drain bolt, renewed at every oil change (the Owners Manual specifies the oil change itself: 4.4 US qt, 4.6 US qt including filter, Honda Genuine Motor Oil 0W-20 recommended). This is the same washer covered under drain-plug-gasket in batch 1385: the 14 mm number that circulates for it (94109-14000) was searched for in this build but was NOT read on a Honda dealer catalog page tying it to the 2016 CR-V 2.4L - it appeared only in secondary/aftermarket sources, which are discovery only here - so it is not printed under this name either. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Cabin Air Filter - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no second, rear cabin air filter on this car. Honda Newsroom 2016 CR-V Specifications & Features lists ONE Air Conditioning with Air-Filtration System for the cabin - the single front dust and pollen filter serviced from behind the glove box - and no rear-seat or rear-cargo filtration unit appears anywhere in the Honda specifications or in the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build. The one cabin filter this car does have is covered under its own front cabin-air-filter entry in this whole-car build; do not order a rear filter for this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'EV System Coolant - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'EV System Coolant - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'EV System Coolant - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'EV System Coolant - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this is a gasoline-only car with no EV or hybrid system to cool. Honda Newsroom 2016 CR-V Specifications & Features lists a single powertrain for every trim - the 2.4-liter direct-injected gasoline in-line 4-cylinder on Regular Unleaded fuel, mated to a CVT - with no traction motor, no traction battery, no inverter and no separate EV cooling loop anywhere in the specifications, and the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build covers only the engine cooling system. The engine coolant this car does use is covered under its own engine-coolant entry in this whole-car build. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Manual Transmission Fluid - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Manual Transmission Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Manual Transmission Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no manual transmission was offered on the US 2016 CR-V, so there is no manual-gearbox fluid to buy. Honda Newsroom 2016 CR-V Specifications & Features lists, under TRANSMISSION, only the Continuously Variable Transmission (CVT) with Sport Mode for every trim - LX, SE, EX, EX-L and Touring - with gear ratios 2.645~0.405 and final drive 5.048, and no manual gearbox appears anywhere in the table; the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 likewise covers only the continuously variable transmission shift lever. The fluid the fitted CVT uses is covered under its own transmission-fluid entry in this whole-car build. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Reduction Gear Fluid - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no EV reduction gear on this car. A reduction-gear unit belongs to an electric drive motor, and this CR-V has none: Honda Newsroom 2016 CR-V Specifications & Features lists only the gasoline 2.4-liter direct-injected engine driving through a CVT (final drive 5.048, inside the CVT case and serviced with the CVT fluid, not with a separate reduction-gear oil), in front-wheel drive or Real Time AWD form. No separate reduction gearbox, and no reduction-gear fluid, appears in the Honda specifications or in the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Clutch Fluid - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Clutch Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Clutch Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Clutch Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no clutch pedal, no clutch master cylinder and no clutch hydraulic fluid on this car, because there is no manual transmission to operate - Honda Newsroom 2016 CR-V Specifications & Features lists only the Continuously Variable Transmission (CVT) with Sport Mode for every 2016 trim. Consistent with that, the Under the Hood checklist in the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build covers engine oil, engine coolant, windshield washer fluid and brake fluid, and lists no clutch fluid check. The brake fluid this car does use (a separate system, not a clutch system) is covered under its own brake-fluid entry in this whole-car build. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'chassis-lubrication', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Chassis Lubrication - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Chassis Lubrication - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Chassis Lubrication - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Chassis Lubrication - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no chassis grease specification for this car was read in a primary Honda source in this build, and none is printed here rather than guessed. The Honda sources read - Honda Newsroom 2016 CR-V Specifications & Features and the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 - give no chassis-lubrication grease type, no grease-fitting service interval and no Honda grease part number for the 2016 CR-V; the manual maintenance material read covers fluid checks and inspections, not a chassis greasing procedure. That absence is stated honestly as it stands: this build does NOT claim a verified sealed-for-life finding from a Honda source, and it does NOT invent a grease spec - if a joint or linkage on a specific car needs attention, confirm the requirement against Honda service information for that VIN before buying any grease. Held honestly: no number or spec for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda source tying a chassis-lubrication spec or number to the 2016 CR-V 2.4L was read, so no spec is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Power Steering Fluid - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Power Steering Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Power Steering Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Power Steering Fluid - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hydraulic power steering system and no power steering fluid on this car - the steering is fully electric. Honda Newsroom 2016 CR-V Specifications & Features lists, for every trim, Motion-Adaptive Electric Power-Assisted Rack-and-Pinion Steering (EPS), and the instrumentation list includes an Electric Power Steering (EPS) Indicator; an EPS rack is assisted by an electric motor and has no pump, no reservoir and no fluid. Consistent with that, the Under the Hood checklist in the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build covers engine oil, engine coolant, windshield washer fluid and brake fluid, and lists no power steering fluid check. Do not add Honda power steering fluid anywhere on this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> windshield washer fluid IS used on this car - the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build has the owner check windshield washer fluid under the hood and add when necessary, carries a Washer Level indicator that comes on when the washer fluid gets low with the instruction to refill washer fluid, and gives a Refilling Window Washer Fluid procedure (P. 461); Honda Newsroom 2016 CR-V Specifications & Features also lists the Reverse-Linked Intermittent Rear Window Wiper/Washer fed from the same system. What no primary Honda source read in this build gives is a Honda part number or a Honda-branded washer-fluid specification for this car - the manual treats washer fluid as a refill item, not a numbered Honda part - so no number is printed rather than attaching one from a secondary listing. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Windshield Washer Reservoir - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Windshield Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Windshield Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Windshield Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted - it is the tank the washer fluid above is checked and refilled into, feeding both the windshield washers and the reverse-linked rear window washer (Honda Newsroom 2016 CR-V Specifications & Features; Refilling Window Washer Fluid, P. 461, in the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build). But no reservoir part number for this car was read on a Honda dealer catalog page in this build: AutoNation Parts was searched for this part in this build and the reservoir and reservoir-cap pages surfaced tied their numbers to other Honda models and years, not to the 2016 CR-V, and reservoir numbers in aftermarket interchange lists are discovery only - so no number is printed rather than guessed. Confirm the reservoir (and whether the filler neck and cap are serviced with it) by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Filler Cap - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filler cap IS fitted, and it is a conventional removable cap - NOT the capless filler that arrived on the next-generation 2017 CR-V. The 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build gives the refueling sequence directly: pull the fuel fill door release handle, turn the fuel fill cap slowly to remove the cap, place the cap in the holder on the fuel fill door, and after refueling screw the cap back on until it clicks at least once; the manual also warns on a loose or missing fuel fill cap message. Honda Newsroom 2016 CR-V Specifications & Features lists the Remote Fuel Filler Door Release and the 15.3-gallon fuel tank behind that door. What was NOT read in this build is a Honda dealer catalog page tying a specific cap part number to the 2016 CR-V - AutoNation Parts was searched and the fuel-cap pages surfaced tied their numbers to other Honda applications - so no cap number is printed rather than guessed; confirm by VIN, and a replacement must be the clicking screw-on type for this car, never a capless insert. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> liftgate support struts ARE fitted on the manual-liftgate cars - Honda Newsroom 2016 CR-V Specifications & Features lists a Power Tailgate on the Touring trim only, so LX/SE/EX/EX-L cars hold the tailgate up on gas support struts, left and right, and the struts are side-specific. The only genuine-Honda strut pair surfaced in this build is a UK dealers listing for non-US cars, which does not verify a US-market 2016 CR-V number, and no Honda dealer catalog page tying a strut number to the US 2016 CR-V was read - so no number is printed. Confirm trim (Touring power tailgate hardware differs) and side by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Drive Belt - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '31110-5LA-A02',
+rows: [
+{ brand: 'Honda', part: '31110-5LA-A02', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '31110-5LA-A02', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from American Honda Service Bulletin 17-063:</b> Drive Belt (2015-16 CR-V) - <b>31110-5LA-A02</b>. Bulletin 17-063 (September 15, 2017, Water Pump Seizes or the Drive Belt Is Shredded) covers the 2013-16 CR-V, all trims, and its Parts Information table separates the years: 31110-R5A-A01 is the 2013-14 CR-V belt and 31110-5LA-A02 is the 2015-16 CR-V belt - do not carry the earlier number over to this car. This is the ONE single serpentine/accessory drive belt on this engine: Honda Newsroom 2015 CR-V Powertrain describes the high-efficiency accessory belt design (hydraulic auto tensioner, resin tensioner pulley, decreased belt length, idler pulley eliminated), and the same bulletin replaces this one belt when the water pump is replaced - the belt drives the accessories including the belt-driven water pump (press-fit water pump pulley, same Newsroom release). Same belt on every 2016 CR-V trim, FWD and AWD. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Water Pump Drive Belt - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Water Pump Drive Belt - NOT EQUIPPED as a separate belt on the 2016 CR-V 2.4L (covered by Drive Belt 31110-5LA-A02)',
+rows: [
+{ brand: 'Honda', part: 'Water Pump Drive Belt - NOT EQUIPPED as a separate belt on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Water Pump Drive Belt - NOT EQUIPPED as a separate belt on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped as a separate belt:</b> there is no separate water pump drive belt on this car, stated plainly so nobody orders two belts. This engine runs ONE single serpentine drive belt for all the accessories, and the belt-driven water pump (press-fit water pump pulley - Honda Newsroom 2015 CR-V Powertrain) is driven by that same belt. American Honda TSB 17-063 proves the layout in service: when the 2015-16 CR-V water pump (19200-5A2-A01) is replaced, the one part replaced with it is the single Drive Belt (2015-16 CR-V) 31110-5LA-A02 - the bulletin lists no second, water-pump-only belt for this car. That belt is covered in full under drive-belt in this batch. Verified negative - counts as covered: this part type is not fitted to this car as a separate part, so there is nothing separate to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'belt-tensioner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Belt Tensioner - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a belt tensioner IS fitted - exactly one, and in Honda terminology it is the DRIVE BELT AUTO TENSIONER: Honda Newsroom 2015 CR-V Powertrain states the high-efficiency accessory belt design adopts a hydraulic auto tensioner with a resin tensioner pulley, and American Honda TSB 17-063s 2015-16 CR-V repair procedure removes the drive belt and then the drive belt auto tensioner for water pump work. The bulletin gives part numbers for the pump and the belt but names no tensioner number, and no Honda dealer catalog page tying a tensioner number to the 2016 CR-V was read in this build - tensioner numbers circulating in secondary sources are not printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Drive Belt Tensioner - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the same single tensioner as the belt-tensioner entry in this batch, stated plainly so nobody orders two: belt-tensioner and drive-belt-tensioner are duplicate-named part types in the catalog tree, not two different tensioners on the car. The car takes ONE hydraulic drive belt auto tensioner (Honda Newsroom 2015 CR-V Powertrain; removed as the drive belt auto tensioner in American Honda TSB 17-063s 2015-16 CR-V procedure). See the belt-tensioner entry - no tensioner part number was verified in a primary Honda source read in this build, so none is printed here either. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Idler Pulley - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Idler Pulley - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Idler Pulley - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Idler Pulley - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no idler pulley on this car. Honda Newsroom 2015 CR-V Powertrain (Weight Savings section) states it directly: the high-efficiency accessory belt design saves weight with the elimination of the idler pulley, alongside decreased diameter of the other pulleys, the adoption of a hydraulic auto tensioner, a resin tensioner pulley and decreased belt length. Trap, stated so it is not misread: American Honda TSB 17-063 does mention removing an idler pulley base, but only inside its separate REPAIR PROCEDURE 2013-14 CR-V section for the earlier port-injection cars - the 2015-16 CR-V procedure in the same bulletin removes the drive belt and the drive belt auto tensioner and names no idler. Aftermarket listings showing an idler pulley for a 2016 CR-V are carrying the earlier cars layout forward in error. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'heater-hose', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Heater Hose - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted - coolant flows from the engine to the cabin heater core and back (every 2016 CR-V trim has air conditioning / climate control with rear-seat heater ducts, per Honda Newsroom 2016 CR-V Specifications & Features, and the heater system is covered in the 2016 CR-V Owners Manual). The hoses are molded, position-specific parts (inlet vs outlet), but no Honda source read in this build names a heater hose number for this car, and no Honda dealer catalog page tying one to the 2016 CR-V was read - hose numbers in aftermarket catalogs mix the 2012-2014 cars with the 2015-2016 DI cars and are not printed. Confirm inlet vs outlet and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Vacuum Hose - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses exist on this car in the generic sense (brake booster and evaporative-emissions vacuum runs), but Honda does not catalogue one generic vacuum hose for the 2016 CR-V - each run is its own molded/position-specific part, and this engine is drive-by-wire with electronic throttle control (Honda Newsroom 2015 CR-V Powertrain, Drive-by-Wire Throttle Control section), so there is no throttle-cable-era vacuum hose set to name. No Honda source read in this build names a vacuum hose number for this car and no Honda dealer catalog page tying one to the 2016 CR-V was read, so no number is printed rather than assigning a bulk-hose or another systems number to this entry. Order the specific run (booster, EVAP/purge) by position and VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Headlight Assembly - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted, left and right, but there is no one headlight number for a 2016 CR-V - the assemblies split by SIDE, by TRIM and by BUILD PLANT. Honda Newsroom 2016 CR-V Specifications & Features proves the trim split on its face: Multi-Reflector Halogen Headlights on LX/SE/EX/EX-L, Projector-Beam Halogen Headlights on Touring only. Honda dealer catalog pages via AutoNation Parts read in this build confirm the split in the catalog itself - the 2015-16 EX/EX-L US/Mexico-built assembly and the 2015-16 Touring US-built assembly are different catalog items, before the left/right and Japan-built variants are even counted. Because this generic entry cannot settle on one of those variant numbers without knowing the cars trim, side and build plant, no number is printed here - confirm all three by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - the catalog pages read split the part by trim, side and build plant, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Tail Light Assembly - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tail light assemblies ARE fitted, left and right, in a two-piece design for the 2015-2016 cars (an upper section on the body and the main lower assembly on the rear quarter), so this part type splits by SIDE and by SECTION before any number can be named. Tail light numbers circulating in secondary sources for the 2015-2016 lower assemblies were not read on a Honda dealer catalog page tying them to the 2016 CR-V in this build - the AutoNation Parts pages surfaced for tail light assemblies in this build were for other Honda models/generations, not this car - so no number is printed. Confirm side and section (upper vs lower) by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29,30,44,46,141,423,424,425,426,4113,4114,4115,4116,4117,4118,4119,4120,4121,4122,4334,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,5501,5502,5503,5504,5505,5506,5507,5508,5509,5510,6811,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,7430,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7900,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,13518,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,17053,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,26261,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420]);
+], [29,30,44,46,141,423,424,425,426,4113,4114,4115,4116,4117,4118,4119,4120,4121,4122,4334,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,5501,5502,5503,5504,5505,5506,5507,5508,5509,5510,6811,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,7430,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7900,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,13518,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,17053,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,26261,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420,26421,26422,26423,26424,26425,26426,26427,26428,26429,26430,26431,26432,26433,26434,26435,26436,26437,26438,26439,26440,26441,26442,26443,26444,26445,26446,26447,26448,26449,26450,26451,26452,26453,26454,26455,26456,26457,26458,26459,26460]);

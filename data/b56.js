@@ -634,8 +634,18 @@ rows: [
 { brand: 'Hyundai', part: 'Oil Drain Plug Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an oil drain plug gasket/washer IS fitted at the sump drain plug and is a replace-at-each-oil-change item (the drain plug itself was covered as oil-drain-plug in the Engine batches; oil spec/capacity in batch 1351: 5W-20, 4.23 US qt). The sources read in this build print no part number for the gasket and do not settle its material (aluminium crush vs rubber-sealed), so none is printed rather than guessed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Drain Plug Gasket - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine oil drain plug gasket IS fitted - a one-time-use crush washer under the oil pan drain bolt, renewed at every oil change (the Owners Manual specifies the oil change itself: 4.4 US qt, 4.6 US qt including filter, Honda Genuine Motor Oil 0W-20 recommended). This is the same washer covered under drain-plug-gasket in batch 1385: the 14 mm number that circulates for it (94109-14000) was searched for in this build but was NOT read on a Honda dealer catalog page tying it to the 2016 CR-V 2.4L - it appeared only in secondary/aftermarket sources, which are discovery only here - so it is not printed under this name either. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20685,26017,26119,26259]);
+], [20685,26017,26119,26259,26440]);
 RPF_REGISTER("g|1732", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,

@@ -356,5 +356,15 @@ rows: [
 { brand: 'Hyundai', part: 'Headlight Assembly — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted (left and right are different parts — confirm the side). The bulbs they take are verified from the Owner’s Manual Bulb Wattage table (p.366): <b>low beam H11 55W, high beam H1 55W</b> — the H1 high beam matters: the Elantra GT hatchback takes a different high beam (H7L) and its lamps do not interchange with the sedan’s. The sources read in this build print no assembly part number, so none is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Headlight Assembly - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headlight assemblies ARE fitted, left and right, but there is no one headlight number for a 2016 CR-V - the assemblies split by SIDE, by TRIM and by BUILD PLANT. Honda Newsroom 2016 CR-V Specifications & Features proves the trim split on its face: Multi-Reflector Halogen Headlights on LX/SE/EX/EX-L, Projector-Beam Halogen Headlights on Touring only. Honda dealer catalog pages via AutoNation Parts read in this build confirm the split in the catalog itself - the 2015-16 EX/EX-L US/Mexico-built assembly and the 2015-16 Touring US-built assembly are different catalog items, before the left/right and Japan-built variants are even counted. Because this generic entry cannot settle on one of those variant numbers without knowing the cars trim, side and build plant, no number is printed here - confirm all three by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - the catalog pages read split the part by trim, side and build plant, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25932,26220]);
+], [25932,26220,26459]);

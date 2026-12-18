@@ -737,5 +737,15 @@ rows: [
 { brand: 'Hyundai', part: 'Transmission Mount — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission (transaxle) mount IS fitted — the MD service manual\'s Automatic Transaxle tightening torques cover the transaxle mounting hardware directly (\"Automatic transaxle support bracket bolt 88.3 ~ 107.9 N·m\"; transaxle upper mounting bolts in the same table). The sources read in this build print no part number for the mount, and the mount splits by transmission (A6GF1 automatic vs M6CF3-1 manual) — confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-mount', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transmission Mount - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted - the CVT is supported by the mount set on the left side of the engine bay (engine and transmission mounts together locate the powertrain; Honda Newsroom 2016 CR-V Specifications & Features confirms the single CVT powertrain on every trim). Mount applications split by position and can differ FWD vs AWD, secondary sources mix this mount with the engine-side mounts and with the 2012-2014 5-speed-automatic cars, and no Honda dealer catalog page confirming one transmission mount number for the 2016 car was read in this build - confirm position and VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25901,26195]);
+], [25901,26195,26435]);

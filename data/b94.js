@@ -662,8 +662,18 @@ rows: [
 { brand: 'Hyundai', part: 'Shift Cable — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a shift cable IS fitted — the floor shifter drives the transaxle by cable on this car (the A6GF1\'s shift lever positions are the 4 ranges P, R, N, D per the MD service manual\'s Automatic Transaxle specifications, with SHIFTRONIC manual control per Hyundai\'s releases; manual cars likewise use shift cables to the M6CF3-1). The sources read in this build print no part number, and the cable splits by transmission type — confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Shift Cable - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable IS fitted - Honda Newsroom 2016 CR-V Specifications & Features lists an instrument panel-mounted shifter on every 2016 trim, and that shifter works the CVT through a selector cable. No Honda dealer catalog page confirming the cable number for the 2016 CR-V was read in this build, and the cable for this CVT car is not assumed to carry over from the 2012-2014 5-speed-automatic cars, so no number is printed - confirm by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25906,26196]);
+], [25906,26196,26436]);
 RPF_REGISTER("g|2042", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

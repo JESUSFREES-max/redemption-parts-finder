@@ -843,5 +843,15 @@ rows: [
 { brand: 'Hyundai', part: 'Drive Belt Tensioner — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is the same tensioning question as the belt-tensioner part type in this batch, stated plainly: the two part types are duplicates in the catalog taxonomy, not two different tensioners on the car. See the belt-tensioner entry — no tensioner part number was verified in a primary Hyundai source read in this build (secondary sources describe manual alternator-bracket adjustment), so none is printed here either. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Drive Belt Tensioner - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the same single tensioner as the belt-tensioner entry in this batch, stated plainly so nobody orders two: belt-tensioner and drive-belt-tensioner are duplicate-named part types in the catalog tree, not two different tensioners on the car. The car takes ONE hydraulic drive belt auto tensioner (Honda Newsroom 2015 CR-V Powertrain; removed as the drive belt auto tensioner in American Honda TSB 17-063s 2015-16 CR-V procedure). See the belt-tensioner entry - no tensioner part number was verified in a primary Honda source read in this build, so none is printed here either. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26023,26216]);
+], [26023,26216,26455]);

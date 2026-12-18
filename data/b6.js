@@ -208,8 +208,18 @@ rows: [
 { brand: 'Honda', part: '31110-5LA-A02', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified from American Honda Service Bulletin 17-063</b> (parts table, hosted on NHTSA): drive belt for the 2015-16 CR-V is <b>31110-5LA-A02</b>. Trap in the same table: 31110-5A2-A01 is the Accord CVT belt — not this car, despite secondary sites attaching 5A2 numbers to the CR-V. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Drive Belt - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '31110-5LA-A02',
+rows: [
+{ brand: 'Honda', part: '31110-5LA-A02', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '31110-5LA-A02', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from American Honda Service Bulletin 17-063:</b> Drive Belt (2015-16 CR-V) - <b>31110-5LA-A02</b>. Bulletin 17-063 (September 15, 2017, Water Pump Seizes or the Drive Belt Is Shredded) covers the 2013-16 CR-V, all trims, and its Parts Information table separates the years: 31110-R5A-A01 is the 2013-14 CR-V belt and 31110-5LA-A02 is the 2015-16 CR-V belt - do not carry the earlier number over to this car. This is the ONE single serpentine/accessory drive belt on this engine: Honda Newsroom 2015 CR-V Powertrain describes the high-efficiency accessory belt design (hydraulic auto tensioner, resin tensioner pulley, decreased belt length, idler pulley eliminated), and the same bulletin replaces this one belt when the water pump is replaced - the belt drives the accessories including the belt-driven water pump (press-fit water pump pulley, same Newsroom release). Same belt on every 2016 CR-V trim, FWD and AWD. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [4177,26291]);
+], [4177,26291,26452]);
 RPF_REGISTER("g|882", [
 {
 partId: 'tire-repair-kit', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2023, y1: 2025,

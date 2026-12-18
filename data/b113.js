@@ -1354,5 +1354,15 @@ rows: [
 { brand: 'Hyundai', part: 'Vacuum Hose — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> vacuum hoses ARE fitted (brake booster supply and EVAP/purge plumbing among them — the purge control valve and EVAP parts were covered in the Engine batches). Vacuum hose on this car is serviced by size/length off the car rather than as one numbered moulded set in the sources read in this build, which print no part number — so none is printed. Match the inside diameter off the old hose and use emissions/fuel-rated hose on the EVAP runs. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Vacuum Hose - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> vacuum hoses exist on this car in the generic sense (brake booster and evaporative-emissions vacuum runs), but Honda does not catalogue one generic vacuum hose for the 2016 CR-V - each run is its own molded/position-specific part, and this engine is drive-by-wire with electronic throttle control (Honda Newsroom 2015 CR-V Powertrain, Drive-by-Wire Throttle Control section), so there is no throttle-cable-era vacuum hose set to name. No Honda source read in this build names a vacuum hose number for this car and no Honda dealer catalog page tying one to the 2016 CR-V was read, so no number is printed rather than assigning a bulk-hose or another systems number to this entry. Order the specific run (booster, EVAP/purge) by position and VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26024,26219]);
+], [26024,26219,26458]);

@@ -460,8 +460,18 @@ rows: [
 { brand: 'Hyundai', part: 'Fuel Filler Cap — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel filler cap IS fitted — the Owner’s Manual’s fuel requirements and refuelling sections describe the tethered cap (turn until it clicks, one click, or the check-engine light may come on — a loose cap sets an EVAP leak code on this car). The sources read in this build print no part number for the cap, so none is printed; a cap that no longer clicks/seals is the first suspect for a small EVAP leak code before any parts are thrown at the system. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Filler Cap - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Filler Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel filler cap IS fitted, and it is a conventional removable cap - NOT the capless filler that arrived on the next-generation 2017 CR-V. The 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 read in this build gives the refueling sequence directly: pull the fuel fill door release handle, turn the fuel fill cap slowly to remove the cap, place the cap in the holder on the fuel fill door, and after refueling screw the cap back on until it clicks at least once; the manual also warns on a loose or missing fuel fill cap message. Honda Newsroom 2016 CR-V Specifications & Features lists the Remote Fuel Filler Door Release and the 15.3-gallon fuel tank behind that door. What was NOT read in this build is a Honda dealer catalog page tying a specific cap part number to the 2016 CR-V - AutoNation Parts was searched and the fuel-cap pages surfaced tied their numbers to other Honda applications - so no cap number is printed rather than guessed; confirm by VIN, and a replacement must be the clicking screw-on type for this car, never a capless insert. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12080,12287,25408,26210]);
+], [12080,12287,25408,26210,26450]);
 RPF_REGISTER("g|1130", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,

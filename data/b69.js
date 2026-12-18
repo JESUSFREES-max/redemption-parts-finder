@@ -458,5 +458,15 @@ rows: [
 { brand: 'Hyundai', part: 'Tail Light Assembly — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tail light assemblies ARE fitted (body-side outer and trunk-lid inner sections). Bulbs verified from the Owner’s Manual Bulb Wattage table (p.366): <b>stop/tail (outer) 2357 28/8W, tail (inner and outer) W5W 5W, rear turn 1156NA 27W, back-up W16W 16W, high-mounted stop P21W 21W</b>. The sources read in this build print no assembly part number, so none is printed; confirm section (outer vs inner) and side by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Tail Light Assembly - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> tail light assemblies ARE fitted, left and right, in a two-piece design for the 2015-2016 cars (an upper section on the body and the main lower assembly on the rear quarter), so this part type splits by SIDE and by SECTION before any number can be named. Tail light numbers circulating in secondary sources for the 2015-2016 lower assemblies were not read on a Honda dealer catalog page tying them to the 2016 CR-V in this build - the AutoNation Parts pages surfaced for tail light assemblies in this build were for other Honda models/generations, not this car - so no number is printed. Confirm side and section (upper vs lower) by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25933,26221]);
+], [25933,26221,26460]);
