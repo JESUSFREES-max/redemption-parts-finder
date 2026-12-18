@@ -576,8 +576,18 @@ rows: [
 { brand: 'Hyundai', part: 'Sway Bar Link — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a front stabilizer (sway) bar link IS fitted, left and right — the MD service manual\'s front tightening-torque list names it twice: "Stabilizer bar to stabilizer link" 98.1 ~ 117.7 Nm (72.3 ~ 86.8 lb-ft) and "Stabilizer bar to front strut assembly" 98.1 ~ 117.7 Nm (72.3 ~ 86.8 lb-ft), which is how this link runs on the MD — from the front stabilizer bar up to the front strut assembly, not down to the control arm — but that manual prints no part number for the link. Secondary sources read in this build disagreed with each other about the front link number for this car (more than one different number was offered for MD/2013 Elantra fitment), which is exactly why none of them is printed: a disagreement between secondary sources is shown, not silently resolved. This entry is the FRONT link; any rear link question belongs to the torsion-beam rear suspension and a later batch. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Sway Bar Link - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar (stabilizer) links ARE fitted, front and rear - Honda Newsroom 2016 CR-V Specifications & Features lists stabilizer bars of 20 mm front / 18 mm rear on every trim, and in Honda terminology the link is the LINK COMP., STABILIZER, front and rear links being different parts. Honda parts catalog diagrams read in this build show the front link for CR-V, but only on non-US model types, and front/rear and market numbers in retailer listings conflict, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25880,26133]);
+], [25880,26133,26392]);
 RPF_REGISTER("g|1966", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

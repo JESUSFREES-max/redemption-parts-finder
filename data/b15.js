@@ -907,3 +907,25 @@ rows: [
 companion: '<b>Held honestly:</b> no engine mount part number, durometer or torque naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Mounts carry very different loads by engine — the <b>gas 6.6L and the Duramax 6.6L mounts are not assumed interchangeable</b> — hold by VIN, engine and position. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 manuals contain no mount specification — carried as corroboration only, never as a 2025 source. Grey rows are placeholders only.'
 }
 ], [25756,25775]);
+RPF_REGISTER("g|2036", [
+{
+partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Strut Assembly — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Strut Assembly — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Strut Assembly — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut assemblies ARE fitted — the 2013 Elantra (MD) Hyundai service manual\'s Suspension System specifications, read directly in this build, list the front suspension type as "MacPherson Strut" with a gas-type shock absorber and I.D.-color-coded coil springs, and its torque table carries the assembly\'s own joints: "Stabilizer bar to front strut assembly 98.1 ~ 117.7 N.m" and "Front strut assembly to front axle 137.3 ~ 156.9 N.m," with special service tool 09546-26000 (strut spring compressor) listed for strut work. The manual prints specifications, spring color codes and torques but no part number, and no Hyundai catalog number for the front strut was verified for the 2013 sedan in this build. Also unverified, and not asserted: whether Hyundai sells this strut only as separate components (damper, spring, mount) rather than as one complete loaded assembly for this car — the aftermarket "complete strut assembly" format is not assumed to be the OE format. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications, read directly, plus Brake System specifications and Cooling System inspection text — and the 2013 Elantra sedan Owner\'s Manual (US edition) ENGINE COOLANT and maintenance sections) — so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Strut Assembly - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut assemblies ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension on every 2016 trim (LX/SE/EX/EX-L/Touring). Front struts are left- and right-specific and also split by trim/drivetrain, secondary sources mix bare-strut and complete-assembly numbers across CR-V generations, and no Honda dealer catalog page confirming one strut assembly number for the 2016 car was read in this build, so no number is printed - confirm side, trim and FWD vs AWD by VIN, and whether you need the bare strut or the complete assembly, before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26128,26389]);

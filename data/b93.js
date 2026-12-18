@@ -1196,5 +1196,15 @@ rows: [
 { brand: 'Hyundai', part: 'Brake Hose — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> flexible brake hoses are fitted at each wheel, but front/rear and left/right hoses differ in length and fittings, and no Hyundai catalog page read in this build pinned any of them for the 2013 sedan 1.8L. Confirm position and side by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Brake Hose - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted at all four corners - Honda Newsroom 2016 CR-V Specifications & Features lists power-assisted ventilated front disc / solid rear disc brakes (11.7 in / 12.0 in 2WD, 11.8 in / 12.0 in AWD) with ABS, EBD and Brake Assist on every trim, and each caliper is fed by a flexible hose. Front-left, front-right and rear hoses are different parts, and no Honda dealer catalog page confirming one hose number for the 2016 car was read in this build (the AutoNation Parts hose page read in this build was for the Honda Fit, not this CR-V), so no number is printed - confirm corner and side by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25884,26115]);
+], [25884,26115,26386]);

@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25780,25798]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'transmission-pump-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Front Pump Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -460,3 +460,25 @@ rows: [
 companion: '<b>Held honestly:</b> a front pump seal IS fitted on the A6GF1 automatic (the seal behind the torque converter, batch 1362) — automatic-transaxle cars only; the M6CF3-1 manual has no front pump. The sources read in this build print no part number for the seal, so none is printed. ATF at the bellhousing weep hole with a confirmed converter-seal leak is the failure this seal answers; it is a transaxle-out job, so the leak source is confirmed before teardown. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [26016,26260]);
+RPF_REGISTER("g|2034", [
+{
+partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
+oemBrand: 'Hyundai', oemPart: 'Radiator Hose Seal — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Radiator Hose Seal — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Radiator Hose Seal — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses ARE fitted — the 2013 Owner\'s Manual\'s ENGINE COOLANT section directs the owner to "Check the condition and connections of all cooling system hoses and heater hoses. Replace any swollen or deteriorated hoses" — but no primary source read in this build shows a separate replaceable SEAL at a radiator hose connection on this car, distinct from the hose itself and its clamp, and none prints a number for one. Hose connections on this platform are ordinarily clamp-on joints that seal by the hose itself, which points toward no separate seal existing — but that is stated only as far as the evidence goes: manual silence alone does not prove a negative (the same discipline applied to the oil cooler in batch 1352), so this entry is HELD, not called NOT EQUIPPED, and it gets a number or a verified negative when a Hyundai cooling-system component list for this car settles it. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Brake System and Suspension System specifications and Cooling System inspection text — and the 2013 Elantra sedan Owner\'s Manual (US edition) ENGINE COOLANT and maintenance sections) — so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Radiator Hose Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Hose Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses ARE fitted (upper and lower, verified as part types in batch 1374) and in Honda practice they seal on the radiator and engine outlet/inlet necks with clamps - no separate radiator hose seal for this car was read in a primary Honda source in this build, and a separate seal is not assumed to be a Honda part for this car. No seal number is printed rather than inventing one for a clamped hose joint. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26124,26384]);

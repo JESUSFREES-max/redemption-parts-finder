@@ -880,5 +880,15 @@ rows: [
 { brand: 'Hyundai', part: 'Sway Bar Bushing — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front stabilizer (sway) bar IS mounted to the sub frame on this car — the MD service manual\'s front tightening-torque list covers "Stabilizer bar to sub frame" 44.1 ~ 53.9 Nm (32.5 ~ 39.8 lb-ft) — and a bar mounted that way is carried in rubber mounting bushings under its brackets, which is the part this entry covers. Stated as far as the evidence goes and no further: the manual pages read in this build give that mounting torque but do not name the bushing as a separate service part and print no part number for it, and the bar diameter a bushing is sized by was not primary-verified for the 2013 sedan in this build, so no bushing number and no bar diameter is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Sway Bar Bushing - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted - the Honda Newsroom 2016 CR-V Specifications & Features lists a 20 mm front and 18 mm rear stabilizer bar on every trim, and each bar rides in rubber holder bushings (Honda: RUBBER, STABILIZER) clamped to the subframe/body, front and rear bushings sized to their bar and not interchangeable. Bushing numbers circulating in retailer listings conflict between markets and bar diameters, and no US Honda dealer catalog page tying one number to the 2016 US CR-V was read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25881,26134]);
+], [25881,26134,26393]);

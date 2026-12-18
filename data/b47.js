@@ -697,3 +697,25 @@ rows: [
 companion: '<b>Held honestly:</b> a torque converter IS fitted - Honda service information describes this CVT as an electronically controlled automatic transmission with a torque converter, drive and driven pulleys and a steel belt. The converter is normally serviced with the transaxle, not as a first-line separate part. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25898,26183,26335]);
+RPF_REGISTER("g|2044", [
+{
+partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Throttle Body — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Throttle Body — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Throttle Body — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Throttle Body — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted — there is no throttle cable on this car. Hyundai\'s own 2013 Elantra material lists Electronic Throttle Control among the Nu 1.8 engine\'s key components (\"The electronic throttle control replaces the conventional cable and mechanical linkage\"), and Hyundai TSB 13-FL-002 covers cleaning the ETC throttle body on 2011-2013 Elantras for deposits at the valve-to-bore interface. The throttle-body gasket was covered in batch 1352/1355 research. Specs and service notes are printed as such only; the manual sections read in this build print no part number for the throttle body itself. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Throttle Body - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body IS fitted - an electronic one. Honda Newsroom lists a Drive-by-Wire Throttle System for every 2016 CR-V trim, Honda service information describes the electronic throttle control system (ETCS) with the throttle electronically controlled by the PCM, and the 2016 Owners Manual emissions parts list covers the Throttle Body, Throttle Position Sensor and Throttle Actuator for this car. There is no throttle cable. The candidate numbers in circulation (the 16400-5A2-A01 / A02 family) were read in this build only on an Acura ILX/TLX dealer catalog page and in aftermarket listings - no Honda catalog page tying one number to the 2016 CR-V 2.4L was read, so no number is printed. Its gasket is covered separately under throttle-body-gasket. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26160,26406]);

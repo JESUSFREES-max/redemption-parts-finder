@@ -377,5 +377,16 @@ rows: [
 { brand: 'Hyundai', part: 'Thermostat O-Ring — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat IS fitted — the MD service manual\'s Cooling System inspection procedure submerges "the coolant temperature control assembly with the thermostat" in heated antifreeze to check its opening, and the thermostat itself was covered in an earlier batch of this whole-car build — but the sealing question this partId asks is narrower: whether the thermostat carries its own separate replaceable O-ring, as distinct from the coolant temperature control assembly gasket the manual names alongside the outlet fitting, sensor and bracket. No source read in this build separates a thermostat O-ring from that assembly gasket or prints a number for one on the 2013 sedan 1.8L, and a secondary guide\'s thermostat-gasket number for this engine range was not primary-verified and is not printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Brake System and Suspension System specifications and Cooling System inspection text — and the 2013 Elantra sedan Owner\'s Manual (US edition) ENGINE COOLANT and maintenance sections) — so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+// Batches 1381-1384: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 — built 2026-12-17.
+{
+partId: 'thermostat-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Thermostat O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat seal/O-ring IS fitted - the thermostat sits in the water inlet / thermostat housing at the lower radiator hose connection on this K24W9, and the seal is renewed when the housing is opened. Secondary sources conflict on whether the seal for this engine is a separate Honda seal or rides with the thermostat assembly, and no Honda dealer catalog page confirming one seal number for the 2016 car was read in this build, so no number is printed - confirm by VIN whether the seal is separate or supplied with the thermostat before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26000,26121]);
+], [26000,26121,26381]);

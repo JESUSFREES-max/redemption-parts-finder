@@ -922,7 +922,7 @@ rows: [
 companion: '<b>Held honestly:</b> belt tensioning hardware IS fitted, but its exact form was NOT settled by a primary Hyundai source read in this build: the sources read print no tensioner part number, and non-Hyundai (secondary) sources describe the 2011-2013 1.8L belt as tensioned by a manual adjustment at the alternator bracket rather than a spring-loaded automatic tensioner. That secondary description is disclosed here as unverified against Hyundai primary data — do not order an \"automatic tensioner\" for this car on the strength of a catalog listing alone; inspect what is on the engine first. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26215]);
-RPF_REGISTER("g|2032", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Front Suspension Strut — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

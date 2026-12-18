@@ -609,7 +609,7 @@ rows: [
 companion: '<b>Held honestly:</b> a crankshaft position sensor is fitted (this car was booked for a crank/no-start diagnostic — this sensor is on the suspect list), but no number for it was verified in a primary Hyundai source read in this build; secondary cross-references alone do not settle it. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25862,26047]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2023", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Blend Door Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -631,7 +631,7 @@ rows: [
 companion: '<b>Held honestly:</b> blend/mode door actuators ARE fitted in the HVAC case (temperature blend and mode doors; manual vs automatic climate control cars differ in count and part). The sources read in this build print no part number and do not separate the manual/automatic climate variants, so none is printed; confirm which door and which climate system by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

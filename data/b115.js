@@ -523,5 +523,15 @@ rows: [
 { brand: 'Hyundai', part: 'Fuel Level Sending Unit — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel level sender IS fitted — it is the float/sender side of the in-tank fuel pump module in the 48-litre (12.6 U.S. gal.) tank (MD service manual Fuel System specifications, batch 1359), and it is what drives the fuel gauge the Owner\'s Manual describes. The sources read in this build print no part number for the sender and do not settle whether it is serviced separately or only with the pump module, so no number is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Level Sending Unit - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sender IS fitted - in Honda terminology the FUEL GAUGE SENDING UNIT, and it lives inside the fuel tank as part of the in-tank fuel tank unit alongside the fuel pump module (the module set verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073). It is reached through the tank unit, not from under the car. Whether the sender on this car is serviced separately from the module, and under what number, was not read on a primary Honda page in this build, so no number is printed - confirm at VIN level before ordering a sender or a module for a fuel-gauge fault. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25928,26162]);
+], [25928,26162,26408]);

@@ -712,3 +712,25 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23099,23100,23242]);
+RPF_REGISTER("g|2043", [
+{
+partId: 'fuel-injector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Fuel Injector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Fuel Injector — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Fuel Injector — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Fuel Injector — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted — FOUR of them, one per cylinder, port injectors on the delivery pipe (this is an MPI engine, not direct injection): the MD service manual\'s Injector description states the injector is a solenoid-operated valve, the fuel amount is controlled by the length of injection time, and "The ECM controls each injector by grounding the control circuit"; its Fuel System specifications give injector coil resistance as 13.8 ~ 15.2 ohms at 20°C (68°F), its tightening torques give the delivery pipe installation bolt at 18.6 ~ 23.5 N·m (13.7 ~ 17.4 lb-ft), and the 2013 Owner\'s Manual\'s fuse list carries "INJECTOR 10A — Injector #1 / #2 / #3 / #4." Specs are printed as specs only; no source read in this build prints a part number for the injector, and whether all four positions share one number was not primary-verified. Quantity for a full set: 4. This car was booked for a crank/no-start diagnostic — the injectors are a check item, not a confirmed fault. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Fuel Requirements and fuse/relay sections, the 2013 Elantra (MD) Hyundai service manual — Fuel System specifications and tightening torques, Engine Control System and Injector descriptions — as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Injector - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted - four of them, and they are DIRECT injectors: Honda Newsroom lists Fuel Injection: Direct for every 2016 CR-V trim, and the 2016 Owners Manual emissions parts list covers Fuel injectors and the Fuel Rail & Fuel Lines for this car. These are high-pressure injectors that spray straight into the combustion chambers, fed by the cam-driven high-pressure pump - they are NOT the port injectors of the 2012-2014 CR-V. Trap: the Honda dealer catalog page read in this build for 16450-R5A-A01 calls it a CR-V Type 1 injector but does not tie it to the 2016 direct-injection car, and the direct-injection set numbers in circulation come from non-Honda sources only, so no injector number is printed - buy the quantity the job needs (a full set is four) only after a VIN-level catalog confirmation. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26158,26404]);

@@ -398,3 +398,25 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator. The sources read in this build print no part number for it, so none is printed. Bent fins and road-stone leaks at the lower condenser are the common failure; confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25893,26243]);
+RPF_REGISTER("g|2037", [
+{
+partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Strut Mount — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Strut Mount — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Strut Mount — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front strut mount IS fitted at the top of each front strut — the MD service manual specifies the front suspension as MacPherson Strut type with a gas shock absorber and gives the coil spring free heights (309.0 / 318.5 / 298.5 / 306.6 mm by ID color), lists the strut spring compressor SST 09546-26000 for servicing that assembly, and covers the assembly\'s lower attachment ("Front strut assembly to front axle" 137.3 ~ 156.9 Nm, 101.3 ~ 115.7 lb-ft); the mount is the part that carries the top of that assembly at the body and lets it pivot with the steering. But the manual pages read in this build do not name the mount (insulator) as a separate service part and print no part number for it, and whether the mount and its bearing are serviced together or separately on the 2013 sedan was not primary-verified. This entry is the mount at the top of the strut; the strut itself is covered separately under front-suspension-strut in this same batch — related parts of one assembly, not duplicates. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Strut Mount - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Strut Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Strut Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Strut Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut mounts ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension on every trim. In Honda terminology the mount is the RUBBER COMP., FR. SHOCK ABSORBER MOUNTING at the top of each strut, with the strut bearing (BEARING, FR. SHOCK ABSORBER MOUNTING) catalogued as a separate part - a mount and a bearing are not the same Honda part. Numbers in retailer listings for this generation conflict between markets, and no US Honda dealer catalog page tying a mount or bearing number to the 2016 US CR-V was read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26136,26395]);

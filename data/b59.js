@@ -972,3 +972,25 @@ rows: [
 companion: 'Verified for 2026: the gearbox assignment — EPA FuelEconomy.gov lists every 2026 Cooper Hardtop configuration read this run as <b>Automatic (AM-S7)</b>; there is no manual 2026 car in the EPA list, and the live manual-transmission entry ends at 2022, so no manual entry is built for 2026. HELD honestly: the fluid itself — no 2026 primary source read this run prints a fluid name, number or capacity, and the live Cooper Hardtop layer already HELD the dedicated dual-clutch fluid number for its 2019-on DCT cars. <b>Critical trap carried from the live layer:</b> the F56 Aisin Steptronic ATF 6 bottle (83222355599) in the live automatic entry is for those Aisin cars only and must never be poured into a dual-clutch car on a shared listing — resolve by the transmission code on the car, never by model name. Identify by VIN/unit at a MINI counter. Grey rows are placeholders only.'
 }
 ], [23601,24300]);
+RPF_REGISTER("g|2033", [
+{
+partId: 'pump-union-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Pump Union O-Ring — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — pump pipe-union sealing not proven either way)',
+oemBrand: 'Hyundai', oemPart: 'Pump Union O-Ring — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Pump Union O-Ring — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Pump Union O-Ring — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly — the pump-union question is NOT settled either way:</b> a belt-driven water (coolant) pump IS fitted on this engine, but no MD-generation primary source read in this build shows how its pipe unions (water inlet / heater pipe joints at the pump housing) are sealed — whether by a replaceable O-ring on a push-in pipe, by hose-and-clamp joints, or by the pump mounting gasket alone. An O-ring caution for a heater pipe entering a water pump housing was seen during this hunt in service-manual text for a DIFFERENT Elantra generation, and another generation\'s arrangement is never presented as this car\'s own, so it proves nothing here. With the union sealing itself unproven for the MD 1.8L, no O-ring number can be printed, and the entry is HELD rather than called a verified negative. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Brake System and Suspension System specifications and Cooling System inspection text — and the 2013 Elantra sedan Owner\'s Manual (US edition) ENGINE COOLANT and maintenance sections) — so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Pump Union O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump O-ring IS fitted on this car - American Honda TSB 17-063 for the 2013-16 CR-V directs installing the water pump (verified 19200-5A2-A01 for 2015-16, batch 1369) with a new O-ring and torquing the bolts to 12 N·m (9 lb-ft). The TSB names the pump and the drive belt but gives NO O-ring part number, and no Honda dealer catalog page confirming a separate pump union O-ring number for the 2016 car was read in this build, so no number is printed - the O-ring may be supplied with the pump or as the verified mounting gasket in this batch (19222-5LA-A01); confirm by VIN before ordering a separate O-ring. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26122,26382]);

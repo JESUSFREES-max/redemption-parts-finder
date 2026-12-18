@@ -997,9 +997,19 @@ rows: [
 { brand: 'Hyundai', part: 'Shock Absorber — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted — the 2013 Elantra (MD) Hyundai service manual\'s Suspension System specifications, read directly in this build, list the rear suspension as a torsion beam axle with "Shock absorber — Type: Mono tube," give the rear coil spring free heights separately (the shock is a standalone damper, not part of a strut at the rear), and torque-table both of its mounts: "Shock absorber to body 98.1 ~ 117.7 N.m" and "Shock absorber to torsion beam axle 98.1 ~ 117.7 N.m." The front suspension\'s damping is handled by the MacPherson strut assembly (covered separately under strut-assembly in this same batch), so this entry is the rear shock absorber. The manual prints specifications and torques but no part number, and no Hyundai catalog number for the rear shock was verified for the 2013 sedan in this build — left and right fitment and any trim split likewise unverified, so nothing is asserted about them. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications, read directly, plus Brake System specifications and Cooling System inspection text — and the 2013 Elantra sedan Owner\'s Manual (US edition) ENGINE COOLANT and maintenance sections) — so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Shock Absorber - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shock absorbers ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension and Reactive Link Double Wishbone rear suspension with 20 mm / 18 mm stabilizer bars on every trim; the rear units are the standalone shock absorbers in Honda terminology. Rear shocks split by side/drivetrain application, secondary cross sources mix earlier-generation (2007-2011) rear shock numbers with this car, and no Honda dealer catalog page confirming a rear shock number for the 2016 car was read in this build (the AutoNation Parts shock/strut pages read in this build were for other Honda models), so no number is printed - confirm FWD vs AWD and side by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25877,26127]);
-RPF_REGISTER("g|2030", [
+], [25877,26127,26388]);
+RPF_REGISTER("g|2031", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Hose — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

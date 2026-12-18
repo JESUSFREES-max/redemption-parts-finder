@@ -324,8 +324,18 @@ rows: [
 { brand: 'Hyundai', part: 'Door Lock Actuator — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> power door lock actuators ARE fitted, one in each door — the 2013 Owner\'s Manual covers power door locks, remote keyless entry and the auto door lock/unlock features, and its instrument-panel fuse table protects the system with the DR LOCK fuse at 20A for the "Door Lock Relay, Door Unlock Relay, ICM Relay Box (Two Turn Relay)," so the locks are electrically driven, not manual-only. Front-left, front-right, rear-left and rear-right actuators are position-specific parts on a sedan, and no source read in this build prints a part number for any of them or verifies whether any positions share a number, so no number is printed and no position is guessed rather than verified. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Electric Power Steering / MDPS, Ignition Switch, Battery and Fuses sections including both fuse-panel tables — the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and tightening torques, Electric Power Steering (EPS) Description and Operation, and Engine Electrical System general information — and Hyundai TSB 19-ST-001H on column-mounted MDPS, cited on the face of each entry where it applies) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Door Lock Actuator - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power door lock actuators ARE fitted - but on this car Honda does not sell a standalone actuator motor: the actuator is built into the door latch, catalogued as the LATCH ASSY., DOOR POWER, a different part for each door (front right, front left, rear right, rear left, plus the tailgate latch). Honda parts catalog diagrams read in this build show those power latch assemblies for CR-V, but only on non-US model types, and the latch numbers in retailer guides are for the Accord application, so no number is printed - order by the specific door, confirmed by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25924,26147]);
+], [25924,26147,26400]);
 RPF_REGISTER("g|1989", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

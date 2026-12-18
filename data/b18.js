@@ -534,5 +534,15 @@ rows: [
 { brand: 'Hyundai', part: 'Ground Strap — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ground cables/straps ARE fitted — the battery negative cable grounds to the body and the engine/transaxle is grounded to the chassis, and the MD service manual\'s procedures repeatedly begin with disconnecting the battery negative terminal — but the sources read in this build print no part number for a ground strap or negative cable on this car, and there is more than one ground path (battery-to-body and engine-to-chassis), which are different cables that must not be confused with each other. Secondary sources read in this build discuss corroded/loose Elantra ground straps as a known diagnostic check but offer no Hyundai catalog number verified for the 2013 sedan 1.8L, and secondary numbers alone do not settle an OE number. Confirm which ground cable (battery negative vs engine ground) and confirm by VIN in the Hyundai catalog before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Fuel Requirements and fuse/relay sections, the 2013 Elantra (MD) Hyundai service manual — Fuel System specifications, Engine Control System and Injector descriptions — as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Ground Strap - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ground cables/straps ARE fitted - the battery ground cable and the engine/body ground cables that tie the K24W9, the CVT case and the body together. In Honda terminology these are catalogued as CABLE, GROUND / sub-harness cables by position, and there are several different ones on this car; no Honda dealer catalog page confirming one ground-strap number for the 2016 car was read in this build, so none is printed - identify which ground (battery, engine-to-body, transmission) before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25925,26150]);
+], [25925,26150,26402]);

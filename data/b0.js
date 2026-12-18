@@ -916,7 +916,7 @@ rows: [
 companion: '<b>Held honestly:</b> an intake manifold gasket set IS fitted (four runner seals on this engine family). Trap stated: 17105-5AA-004 is listed in American Honda Bulletin 26-016 for the 2017-22 CR-V 1.5T - a different engine - and is NOT carried to this 2.4L car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25911,26054,26347]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'wiper-blades-front', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Wiper Blades — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

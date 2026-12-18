@@ -635,3 +635,25 @@ rows: [
 companion: '<b>Held honestly:</b> a valve cover gasket IS fitted on the K24W9 rocker cover and is renewed when the cover comes off (spark plug tube seals ride with it on this engine family). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25860,26044,26305]);
+RPF_REGISTER("g|2039", [
+{
+partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Steering Rack — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Steering Rack — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Steering Rack — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Steering Rack — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a steering rack-and-pinion gear box IS fitted — it is the mechanical gear the column-mounted MDPS motor assists through the column (see the power-steering-pump entry in this batch: assist is electric and column-mounted, the rack itself is a plain mechanical rack-and-pinion gear with no hydraulic ports). The MD service manual proves the gear box directly: its Suspension/Steering tightening torques list "Steering gear box to sub frame" at 58.8 ~ 78.8 Nm (6.0 ~ 8.0 kgf.m, 43.4 ~ 57.9 lb-ft) and "Bolt connecting universal joint to pinion" at 32.4 ~ 38.3 Nm (3.3 ~ 3.8 kgf.m, 23.9 ~ 27.5 lb-ft), and the Owner\'s Manual maintenance section lists "steering gear box, linkage & boots" as a scheduled inspection item. But no source read in this build prints a part number for the gear box assembly, and no Hyundai catalog number was verified for the 2013 sedan 1.8L in this build. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Electric Power Steering / MDPS, Ignition Switch, Battery and Fuses sections including both fuse-panel tables — the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and tightening torques, Electric Power Steering (EPS) Description and Operation, and Engine Electrical System general information — and Hyundai TSB 19-ST-001H on column-mounted MDPS, cited on the face of each entry where it applies) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Steering Rack - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Steering Rack - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Steering Rack - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Steering Rack - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a steering rack IS fitted, and it is the EPS gear: Honda Newsroom 2016 CR-V Specifications & Features lists Motion-Adaptive Electric Power-Assisted Rack-and-Pinion Steering (EPS) on every 2016 trim - there is no hydraulic rack, pump or fluid on this car (see the verified-negative power-steering-pump entry, batch 1371). In Honda terminology the rack is the BOX COMP., POWER STEERING GEAR, with the EPS motor/control unit on the gear. Honda parts catalog diagrams read in this build show that gear box for CR-V, but only on non-US (including right-hand-drive) model types, and remanufactured-gear listings conflict on the US gear number, so no number is printed - confirm by VIN, as EPS gears are build-specific. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26142,26397]);

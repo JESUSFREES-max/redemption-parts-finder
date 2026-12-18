@@ -647,8 +647,18 @@ rows: [
 { brand: 'Hyundai', part: 'Ball Joint — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a lower-arm ball joint IS fitted at each front corner — it is the joint that connects the front lower arm to the front axle/knuckle, the connection the MD service manual\'s front tightening-torque list covers as "Lower arm to front axle" 78.5 ~ 88.3 Nm (57.9 ~ 65.1 lb-ft), on the MacPherson Strut front suspension that same manual specifies — but the manual pages read in this build do not name the ball joint as a separate service part and print no part number for it, and whether Hyundai services this joint separately from the lower arm assembly on the 2013 sedan was not primary-verified. A secondary aftermarket catalog read in this build offered a lower ball joint number for the MD, but secondary numbers alone do not settle an OE number and it is not printed here. If a Hyundai catalog page later shows the joint is serviced only with the arm, this entry will be updated to say so and point to the control-arm entry. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Ball Joint - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front lower ball joints ARE fitted - in Honda terminology JOINT COMP., FR. LOWER BALL, one at each front knuckle/lower arm on the MacPherson strut front suspension listed in Honda Newsroom 2016 CR-V Specifications & Features. Secondary and aftermarket interchange sources conflict on the Honda number for this car (different 51220- numbers are claimed for the same application, including numbers carried over from earlier CR-V generations and non-US-market catalogues), and no Honda dealer catalog page confirming one number for the US 2016 car was read in this build, so no number is printed - confirm by VIN, and note Honda may supply the joint separately or with the knuckle/lower arm depending on application, before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25878,26130]);
+], [25878,26130,26390]);
 RPF_REGISTER("g|1983", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -669,5 +679,15 @@ rows: [
 { brand: 'Hyundai', part: 'Ignition Switch — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a key ignition switch IS fitted on cars without Smart Key — the 2013 Owner\'s Manual\'s Ignition Switch section gives its four positions (LOCK — the steering wheel locks and the key can be removed only here; ACC — steering unlocked, electrical accessories operative; ON — the normal running position; START — turn here to crank the engine), notes the illuminated ignition switch on front-door opening, and the fuse tables feed it (engine-compartment IG 2 at 40A: "W/O Smart Key: Ignition Switch, Start 1 Relay"; IG 1 at 40A: "W/O Smart Key: Ignition Switch"). Cars WITH Smart Key have no key switch at all — they use the Engine Start/Stop Button system instead (the MD service manual\'s Button Engine Start System description: terminal switching and engine start by button, "without use of mechanical ignition switch") — so which switch a given 2013 sedan takes depends on its key system, and that split must be checked on the car. No source read in this build prints a part number for the key ignition switch, so no number is printed rather than guessed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Electric Power Steering / MDPS, Ignition Switch, Battery and Fuses sections including both fuse-panel tables — the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and tightening torques, Electric Power Steering (EPS) Description and Operation, and Engine Electrical System general information — and Hyundai TSB 19-ST-001H on column-mounted MDPS, cited on the face of each entry where it applies) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Ignition Switch - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an ignition switch IS fitted, but it is not one part across this car: key-start trims carry the electrical SWITCH, STEERING (ignition switch) behind the steering lock cylinder on the column, while push-button-start trims have no key ignition switch at all - starting is by the engine start/stop switch. Switch numbers in retailer listings for CR-V are for earlier generations, and no US Honda dealer catalog page tying either switch number to the 2016 US CR-V was read in this build, so no number is printed - establish key-start vs push-button-start by trim/VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25923,26146]);
+], [25923,26146,26399]);

@@ -619,7 +619,7 @@ rows: [
 companion: 'The PCU cooling circuit rejects its heat through its own low-temperature radiator, distinct from the heater-circuit radiator — but the 2026 car sits on a <b>new platform</b> (Subaru U.S. Media Center 2026 Solterra press kit (read first-hand this run)) and no PCU radiator number was verified from a Subaru catalog line this run: HELD by VIN. Hoses and seals in the audit with any listing.'
 }
 ], [22016,22090]);
-RPF_REGISTER("g|2026", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'purge-control-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Purge Control Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

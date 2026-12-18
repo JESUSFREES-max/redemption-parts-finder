@@ -664,3 +664,25 @@ rows: [
 companion: '<b>Held honestly:</b> a shift cable IS fitted — the floor shifter drives the transaxle by cable on this car (the A6GF1\'s shift lever positions are the 4 ranges P, R, N, D per the MD service manual\'s Automatic Transaxle specifications, with SHIFTRONIC manual control per Hyundai\'s releases; manual cars likewise use shift cables to the M6CF3-1). The sources read in this build print no part number, and the cable splits by transmission type — confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196]);
+RPF_REGISTER("g|2042", [
+{
+partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Electrical Connector — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Electrical Connector — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Electrical Connector — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> there is no single "electrical connector" part on this car — connectors are specific to the component and harness they serve, and the primary sources read in this build prove how many distinct ones there are: the 2013 Owner\'s Manual\'s fuse list alone names separate circuits and connectors for Ignition Coil #1 / #2 / #3 / #4 and Injector #1 / #2 / #3 / #4, and the MD service manual\'s procedures disconnect a different connector at each component (ignition coil, injector, fuel pump module, sensors and actuators). Each connector is serviced with its harness or its component, and no Hyundai catalog page read in this build ties one connector number to the 2013 sedan 1.8L as a standalone part — printing one number for this generic part type would be guessing. Identify the exact connector (component, position and pin count) and confirm by VIN in the Hyundai catalog before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Fuel Requirements and fuse/relay sections, the 2013 Elantra (MD) Hyundai service manual — Fuel System specifications, Engine Control System and Injector descriptions — as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Electrical Connector - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Electrical Connector - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Electrical Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Electrical Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors ARE fitted all over this car, but there is no single Honda part called an \'electrical connector\' for it - in Honda terminology each connector is part of a named WIRE HARNESS (engine wire harness, floor wire harness, and so on), and a connector is serviced with its harness, not as one universal part. American Honda Service Bulletin 16-011 is the standing example on this very car: corrosion between the engine wire harness and the CKP sensor connector is corrected by replacing the engine wire harness and the sensor together. Which connector, on which harness, must be identified before anything is ordered. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26149,26401]);

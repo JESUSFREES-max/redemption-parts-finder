@@ -709,5 +709,15 @@ rows: [
 { brand: 'Hyundai', part: 'Muffler — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a muffler IS fitted, at the rear of the exhaust line behind the resonator/pipe section. The sources read in this build print no part number for it, and muffler inlet/outlet configuration follows the sedan body — confirm by VIN before ordering. A rusted-through rear muffler is the common failure on this generation; the rest of the line is covered as exhaust pipe/resonator in this batch. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Muffler - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear muffler IS fitted - in Honda terminology the SILENCER / MUFFLER & PIPE assembly at the back of the exhaust system, downstream of the underfloor second converter (layout per Honda Newsroom 2015 CR-V Powertrain). Aftermarket interchange lists give several different muffler numbers for the 2012-2016 CR-V span without separating the 2015-2016 DI cars or FWD vs AWD, and no Honda dealer catalog page confirming one number for the 2016 car was read in this build - confirm drivetrain (FWD/AWD) and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25888,26173]);
+], [25888,26173,26419]);

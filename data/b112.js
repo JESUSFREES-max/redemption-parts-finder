@@ -756,3 +756,25 @@ rows: [
 companion: '<b>Held honestly:</b> the belt run’s pulley hardware is serviceable hardware on this engine, but the sources read in this build print no idler pulley part number and do not settle the exact pulley count/positions on the 1.8L Nu belt run — so no number is printed. A noisy pulley is diagnosed by spinning each pulley with the belt off before ordering; confirm the position by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25856,26217]);
+RPF_REGISTER("g|2035", [
+{
+partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',
+oemBrand: 'Hyundai', oemPart: 'Heater Hose Connector — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Heater Hose Connector — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Heater Hose Connector — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted — the 2013 Owner\'s Manual\'s ENGINE COOLANT section names them directly: "Check the condition and connections of all cooling system hoses and heater hoses" — but whether those hoses join the engine and heater core through a separate replaceable CONNECTOR fitting (the plastic quick-connect or union piece this partId means), or simply clamp straight onto metal pipes and the coolant temperature control assembly, was not established in any primary source read in this build, and no Hyundai catalog number for such a connector on the 2013 sedan 1.8L was verified. A connector is therefore neither printed with a number nor called not equipped. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Brake System and Suspension System specifications and Cooling System inspection text — and the 2013 Elantra sedan Owner\'s Manual (US edition) ENGINE COOLANT and maintenance sections) — so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Heater Hose Connector - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Hose Connector - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Hose Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Hose Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted - coolant runs from the engine/water passage to the heater core and back, and the Owners Manual heating/ventilation system serves every 2016 trim. Honda catalogues those runs as heater hoses/pipes in Honda terminology; no separate heater hose CONNECTOR (union/fitting) number for the US 2016 K24W9 was read on a Honda dealer catalog page in this build, so none is printed under this name - confirm by VIN whether the fitting you need is part of a hose assembly before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26125,26385]);

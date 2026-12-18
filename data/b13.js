@@ -404,3 +404,25 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23018,23175]);
+RPF_REGISTER("g|2047", [
+{
+partId: 'catalytic-converter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Catalytic Converter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Catalytic Converter — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Catalytic Converter — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Catalytic Converter — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a catalytic converter IS fitted — the 2013 Owner\'s Manual carries a full \"Operating precautions for catalytic converters\" section (\"Your vehicle is equipped with a catalytic converter emission control device\"; use only unleaded fuel, do not modify the emission control system). On this engine the primary converter is the manifold-integrated (close-coupled) type with a further underfloor converter in the exhaust line. The sources read in this build print no part number, and converter numbers split by emissions certification (federal vs California/PZEV) — confirm by VIN and emissions label before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Catalytic Converter - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted - TWO of them, per Honda Newsroom 2015 CR-V Powertrain (High-Efficiency Catalytic Converters section): one converter mounts directly to the front of the cylinder head, close-coupled for fast activation after start, integrated into the exhaust pipe; a second converter sits slightly downstream beneath the passenger compartment floor. Both use a thin-wall design. Converter numbers in circulation come from aftermarket interchange lists (MagnaFlow and others) that mix Federal and California emissions variants and several supersessions, and no Honda dealer catalog page confirming one number for the US 2016 CR-V was read in this build - emissions variant (Federal vs California/PZEV) must be confirmed from the underhood emissions label before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26169,26415]);

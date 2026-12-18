@@ -1166,7 +1166,7 @@ rows: [
 companion: '<b>Held honestly:</b> a chain tensioner IS fitted on the K24W9. It is serviced with the chain (previous entries) when stretch or rattle on cold start is diagnosed - confirm the diagnosis before teardown, it is a front-of-engine job. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25945,26042,26303]);
-RPF_REGISTER("g|2012", [
+RPF_REGISTER("g|2013", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Output Shaft Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

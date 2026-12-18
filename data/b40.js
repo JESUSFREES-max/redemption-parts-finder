@@ -857,5 +857,59 @@ rows: [
 { brand: 'Hyundai', part: 'Brake Booster — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the MD service manual specifications prove the unit and pin its type — brake booster: 10 in single type, boosting ratio 8.0 : 1 (Hyundai Elantra MD service manual, Brake System Specifications, read in this build) — but the manual prints no part number, and no candidate number was verified in a primary source. Specs are printed as specs only; the part number stays held. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Brake Booster - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a vacuum power brake booster IS fitted - Honda Newsroom lists power-assisted brakes on every 2016 trim, and Honda service information for this car carries a Brake Booster Test (deplete the vacuum, hold the pedal, replace the booster if the test fails). A Honda dealer catalog page via AutoNation Parts for a Power Brake Booster described only as \'Exc, Japan Built\' was read in this build, but that page does not tie its number to the CR-V or to 2016 - US 2016 CR-Vs were not all Japan-built and booster fitment splits by build origin - so that number is NOT printed here. Confirm build origin and VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25886,26117]);
+], [25886,26117,26387]);
+RPF_REGISTER("g|2010", [
+{
+partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'High-Pressure Fuel Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'High-Pressure Fuel Pump — number HELD',
+rows: [
+{ brand: 'Ford', part: 'High-Pressure Fuel Pump — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'High-Pressure Fuel Pump — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no high-pressure fuel pump number is printed. The 7.3L uses the HEUI injection system, whose high-pressure oil pump is a different part from a gasoline direct-injection fuel pump, and no pump number for either was verified in a primary Ford source read in this build. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'High Pressure Fuel Pump - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'High Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Honda', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - it has to be: Honda Newsroom lists Fuel Injection: Direct for every 2016 CR-V trim, and direct injection only works at rail pressures no in-tank pump can make. The pump is the engine-mounted, camshaft-driven mechanical pump on the cylinder head, fed at low pressure by the in-tank module (verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073), and it is a different part from that in-tank pump - do not let a listing sell you the tank module under this name, or this pump under the fuel-pump name. The pump numbers in circulation for the 2.4L Earth Dreams family come from non-Honda sources only; as already recorded on the fuel-pump entry in batch 1374, this number was not read in a primary Honda source in this build and stays held here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26007,26410]);
+RPF_REGISTER("g|2046", [
+{
+partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Fuel Injector Seal Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Fuel Injector Seal Kit — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Fuel Injector Seal Kit — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Fuel Injector Seal Kit — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> injector seals ARE fitted — each of the four port injectors (batch 1359: solenoid-operated, 13.8 ~ 15.2 ohms, on the delivery pipe) seals to the delivery pipe and the intake manifold with O-ring seals that are disturbed whenever an injector or the delivery pipe comes off (delivery pipe bolt torque 18.6 ~ 23.5 N·m in the manual). The sources read in this build print no part number for a seal kit for this car and do not settle its contents (upper/lower O-rings, quantity 4 sets), so no number is printed. Quantity for a full reseal: 4 injectors\' worth. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Injector Seal Kit - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> direct injectors ARE fitted - Honda Newsroom 2015 CR-V Powertrain describes computer-controlled direct injection with multi-hole fuel injectors delivering fuel directly into each cylinder, and the injector bases eliminated with the components mounting directly. On a DI engine the injector tip seals are single-use service parts, but no Honda seal-kit number for this car was read in a primary Honda source in this build - injector-set numbers circulating in secondary articles were not read on a Honda dealer catalog page for the 2016 CR-V and are not carried here. Do not reuse old DI injector seals; confirm the Honda seal kit by VIN before an injector job. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26166,26412]);

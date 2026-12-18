@@ -3172,5 +3172,406 @@ rows: [
 { brand: 'Honda', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the ECT sensors themselves are covered (held) under coolant-temperature-sensor in batch 1377. No separate seal-and-clip number for those sensors on this car was read in a primary Honda source in this build - a sensor seal is not assumed to be a separate Honda part; on many Honda sensors the seal rides with the sensor. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batches 1381-1384: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 — built 2026-12-17.
+{
+partId: 'thermostat-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Thermostat O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat seal/O-ring IS fitted - the thermostat sits in the water inlet / thermostat housing at the lower radiator hose connection on this K24W9, and the seal is renewed when the housing is opened. Secondary sources conflict on whether the seal for this engine is a separate Honda seal or rides with the thermostat assembly, and no Honda dealer catalog page confirming one seal number for the 2016 car was read in this build, so no number is printed - confirm by VIN whether the seal is separate or supplied with the thermostat before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Pump Union O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump O-ring IS fitted on this car - American Honda TSB 17-063 for the 2013-16 CR-V directs installing the water pump (verified 19200-5A2-A01 for 2015-16, batch 1369) with a new O-ring and torquing the bolts to 12 N·m (9 lb-ft). The TSB names the pump and the drive belt but gives NO O-ring part number, and no Honda dealer catalog page confirming a separate pump union O-ring number for the 2016 car was read in this build, so no number is printed - the O-ring may be supplied with the pump or as the verified mounting gasket in this batch (19222-5LA-A01); confirm by VIN before ordering a separate O-ring. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Water Pump Mounting Gasket - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '19222-5LA-A01',
+rows: [
+{ brand: 'Honda', part: '19222-5LA-A01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '19222-5LA-A01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda dealer catalog via AutoNation Parts:</b> Engine Water Pump Gasket, CR-V, 2015-16 - <b>19222-5LA-A01</b>. This is the mounting gasket/packing for the mechanical, belt-driven water pump (verified 19200-5A2-A01, batch 1369; American Honda TSB 17-063 covers the 2015-16 CR-V pump). Same gasket on every 2016 CR-V trim, FWD and AWD. Trap: 19222-PR4-003 is an earlier CR-V water pump gasket listed in the same catalog - it is not the 2015-16 number and does not carry over. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Radiator Hose Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Hose Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hoses ARE fitted (upper and lower, verified as part types in batch 1374) and in Honda practice they seal on the radiator and engine outlet/inlet necks with clamps - no separate radiator hose seal for this car was read in a primary Honda source in this build, and a separate seal is not assumed to be a Honda part for this car. No seal number is printed rather than inventing one for a clamped hose joint. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Heater Hose Connector - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Hose Connector - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Hose Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Hose Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted - coolant runs from the engine/water passage to the heater core and back, and the Owners Manual heating/ventilation system serves every 2016 trim. Honda catalogues those runs as heater hoses/pipes in Honda terminology; no separate heater hose CONNECTOR (union/fitting) number for the US 2016 K24W9 was read on a Honda dealer catalog page in this build, so none is printed under this name - confirm by VIN whether the fitting you need is part of a hose assembly before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Brake Hose - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted at all four corners - Honda Newsroom 2016 CR-V Specifications & Features lists power-assisted ventilated front disc / solid rear disc brakes (11.7 in / 12.0 in 2WD, 11.8 in / 12.0 in AWD) with ABS, EBD and Brake Assist on every trim, and each caliper is fed by a flexible hose. Front-left, front-right and rear hoses are different parts, and no Honda dealer catalog page confirming one hose number for the 2016 car was read in this build (the AutoNation Parts hose page read in this build was for the Honda Fit, not this CR-V), so no number is printed - confirm corner and side by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Brake Booster - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a vacuum power brake booster IS fitted - Honda Newsroom lists power-assisted brakes on every 2016 trim, and Honda service information for this car carries a Brake Booster Test (deplete the vacuum, hold the pedal, replace the booster if the test fails). A Honda dealer catalog page via AutoNation Parts for a Power Brake Booster described only as \'Exc, Japan Built\' was read in this build, but that page does not tie its number to the CR-V or to 2016 - US 2016 CR-Vs were not all Japan-built and booster fitment splits by build origin - so that number is NOT printed here. Confirm build origin and VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Shock Absorber - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shock absorbers ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension and Reactive Link Double Wishbone rear suspension with 20 mm / 18 mm stabilizer bars on every trim; the rear units are the standalone shock absorbers in Honda terminology. Rear shocks split by side/drivetrain application, secondary cross sources mix earlier-generation (2007-2011) rear shock numbers with this car, and no Honda dealer catalog page confirming a rear shock number for the 2016 car was read in this build (the AutoNation Parts shock/strut pages read in this build were for other Honda models), so no number is printed - confirm FWD vs AWD and side by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Strut Assembly - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut assemblies ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension on every 2016 trim (LX/SE/EX/EX-L/Touring). Front struts are left- and right-specific and also split by trim/drivetrain, secondary sources mix bare-strut and complete-assembly numbers across CR-V generations, and no Honda dealer catalog page confirming one strut assembly number for the 2016 car was read in this build, so no number is printed - confirm side, trim and FWD vs AWD by VIN, and whether you need the bare strut or the complete assembly, before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Ball Joint - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front lower ball joints ARE fitted - in Honda terminology JOINT COMP., FR. LOWER BALL, one at each front knuckle/lower arm on the MacPherson strut front suspension listed in Honda Newsroom 2016 CR-V Specifications & Features. Secondary and aftermarket interchange sources conflict on the Honda number for this car (different 51220- numbers are claimed for the same application, including numbers carried over from earlier CR-V generations and non-US-market catalogues), and no Honda dealer catalog page confirming one number for the US 2016 car was read in this build, so no number is printed - confirm by VIN, and note Honda may supply the joint separately or with the knuckle/lower arm depending on application, before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> inner tie rods ARE fitted - in Honda terminology the inner tie rod is the END COMP., RACK (rack end) screwed into the EPS gear, one per side, joining the outer tie rod ends covered in batch 1376. Honda parts catalog diagrams read in this build show that rack end for CR-V, but only on non-US model types, and no US Honda dealer catalog page tying one number to the 2016 US CR-V was read, so no number is printed - an alignment follows any rack-end replacement. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Sway Bar Link - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar (stabilizer) links ARE fitted, front and rear - Honda Newsroom 2016 CR-V Specifications & Features lists stabilizer bars of 20 mm front / 18 mm rear on every trim, and in Honda terminology the link is the LINK COMP., STABILIZER, front and rear links being different parts. Honda parts catalog diagrams read in this build show the front link for CR-V, but only on non-US model types, and front/rear and market numbers in retailer listings conflict, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Sway Bar Bushing - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted - the Honda Newsroom 2016 CR-V Specifications & Features lists a 20 mm front and 18 mm rear stabilizer bar on every trim, and each bar rides in rubber holder bushings (Honda: RUBBER, STABILIZER) clamped to the subframe/body, front and rear bushings sized to their bar and not interchangeable. Bushing numbers circulating in retailer listings conflict between markets and bar diameters, and no US Honda dealer catalog page tying one number to the 2016 US CR-V was read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Wheel Hub Assembly - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Wheel Hub Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wheel Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wheel Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel hubs ARE fitted at all four corners, but Honda does not sell this car\'s front end as one hub assembly: at the front the BEARING ASSY., FR. HUB is a press-in bearing serviced separately from the HUB ASSY., FR., while the rear is a bolt-on hub/bearing unit - and the rear unit differs FWD vs AWD. The one Honda dealer catalog page read in this build (AutoNation Parts) was for a CR-V front wheel bearing listed for 4WD, which does not settle a hub-assembly number for the US 2016 car, front or rear, so no number is printed - state front vs rear and FWD vs AWD before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Strut Mount - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Strut Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Strut Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Strut Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut mounts ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension on every trim. In Honda terminology the mount is the RUBBER COMP., FR. SHOCK ABSORBER MOUNTING at the top of each strut, with the strut bearing (BEARING, FR. SHOCK ABSORBER MOUNTING) catalogued as a separate part - a mount and a bearing are not the same Honda part. Numbers in retailer listings for this generation conflict between markets, and no US Honda dealer catalog page tying a mount or bearing number to the 2016 US CR-V was read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Shock Mount - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted - the rear suspension is a Reactive Link Double Wishbone design (Honda Newsroom 2016 CR-V Specifications & Features) with separate rear shock absorbers (the shocks themselves are held in batch 1375), and each rear shock mounts at the top through mounting rubbers on a mounting base. In Honda terminology those pieces are the RUBBER, SHOCK ABSORBER MOUNTING and the BASE, RR. SHOCK ABSORBER MOUNTING - there is no single rear \'strut mount\' on this car because the rear uses shocks, not struts. Honda parts catalog diagrams read in this build show those pieces for CR-V, but only on non-US model types, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Steering Rack - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Steering Rack - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Steering Rack - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Steering Rack - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a steering rack IS fitted, and it is the EPS gear: Honda Newsroom 2016 CR-V Specifications & Features lists Motion-Adaptive Electric Power-Assisted Rack-and-Pinion Steering (EPS) on every 2016 trim - there is no hydraulic rack, pump or fluid on this car (see the verified-negative power-steering-pump entry, batch 1371). In Honda terminology the rack is the BOX COMP., POWER STEERING GEAR, with the EPS motor/control unit on the gear. Honda parts catalog diagrams read in this build show that gear box for CR-V, but only on non-US (including right-hand-drive) model types, and remanufactured-gear listings conflict on the US gear number, so no number is printed - confirm by VIN, as EPS gears are build-specific. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Battery Cable Set - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Battery Cable Set - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Battery Cable Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Battery Cable Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery cables ARE fitted, but Honda does not catalogue a battery cable \'set\' for this car: the positive side is the CABLE ASSY., STARTER (the battery-to-starter cable assembly, which also carries the battery sensor on this generation) and the negative side is the CABLE, GROUND, each sold separately. Honda dealer catalog pages read in this build (AutoNation Parts) covered battery cables for other Honda models and other CR-V generations only - none tied a starter-cable or ground-cable number to the US 2016 CR-V, so no number is printed for either cable. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Ignition Switch - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an ignition switch IS fitted, but it is not one part across this car: key-start trims carry the electrical SWITCH, STEERING (ignition switch) behind the steering lock cylinder on the column, while push-button-start trims have no key ignition switch at all - starting is by the engine start/stop switch. Switch numbers in retailer listings for CR-V are for earlier generations, and no US Honda dealer catalog page tying either switch number to the 2016 US CR-V was read in this build, so no number is printed - establish key-start vs push-button-start by trim/VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Door Lock Actuator - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power door lock actuators ARE fitted - but on this car Honda does not sell a standalone actuator motor: the actuator is built into the door latch, catalogued as the LATCH ASSY., DOOR POWER, a different part for each door (front right, front left, rear right, rear left, plus the tailgate latch). Honda parts catalog diagrams read in this build show those power latch assemblies for CR-V, but only on non-US model types, and the latch numbers in retailer guides are for the Accord application, so no number is printed - order by the specific door, confirmed by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Electrical Connector - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Electrical Connector - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Electrical Connector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Electrical Connector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electrical connectors ARE fitted all over this car, but there is no single Honda part called an \'electrical connector\' for it - in Honda terminology each connector is part of a named WIRE HARNESS (engine wire harness, floor wire harness, and so on), and a connector is serviced with its harness, not as one universal part. American Honda Service Bulletin 16-011 is the standing example on this very car: corrosion between the engine wire harness and the CKP sensor connector is corrected by replacing the engine wire harness and the sensor together. Which connector, on which harness, must be identified before anything is ordered. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Ground Strap - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ground cables/straps ARE fitted - the battery ground cable and the engine/body ground cables that tie the K24W9, the CVT case and the body together. In Honda terminology these are catalogued as CABLE, GROUND / sub-harness cables by position, and there are several different ones on this car; no Honda dealer catalog page confirming one ground-strap number for the 2016 car was read in this build, so none is printed - identify which ground (battery, engine-to-body, transmission) before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-control-module', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Ignition Control Module - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Ignition Control Module - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Ignition Control Module - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ignition Control Module - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate ignition control module (igniter) on this car. Honda Newsroom 2016 CR-V Specifications & Features lists a Direct Ignition System with Immobilizer for every 2016 trim, and Honda service information for this car states the ignition timing control lives in the PCM - the PCM contains the memory for basic ignition timing and drives the four coil-on-plug ignition coils directly (the coils themselves are covered, held, under ignition-coils in batch 1377; there is also no distributor - see distributor-cap-rotor). The module an older Honda would carry simply does not exist here; ignition control is a PCM function, not a buyable separate part. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-injector', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Injector - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuel injectors ARE fitted - four of them, and they are DIRECT injectors: Honda Newsroom lists Fuel Injection: Direct for every 2016 CR-V trim, and the 2016 Owners Manual emissions parts list covers Fuel injectors and the Fuel Rail & Fuel Lines for this car. These are high-pressure injectors that spray straight into the combustion chambers, fed by the cam-driven high-pressure pump - they are NOT the port injectors of the 2012-2014 CR-V. Trap: the Honda dealer catalog page read in this build for 16450-R5A-A01 calls it a CR-V Type 1 injector but does not tie it to the 2016 direct-injection car, and the direct-injection set numbers in circulation come from non-Honda sources only, so no injector number is printed - buy the quantity the job needs (a full set is four) only after a VIN-level catalog confirmation. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Pressure Regulator - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Fuel Pressure Regulator - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Fuel Pressure Regulator - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Pressure Regulator - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate, serviceable fuel pressure regulator on this car - no rail-mounted or vacuum-referenced regulator of the kind the older port-injection Hondas carried. This is a returnless direct-injection system: on the low-pressure side, regulation is built into the in-tank fuel pump module / fuel tank unit (the module verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073); on the high-pressure side, the PCM meters pressure through the control valve on the cam-driven high-pressure fuel pump against the fuel rail pressure sensor signal. What regulates pressure instead is therefore the in-tank regulator inside the pump module plus the PCM-controlled high-pressure pump - neither is a standalone regulator you can buy under this name. The generic Fuel Pressure Regulator line in the Owners Manual emissions parts list is a coverage list for many Honda models (the manual itself notes a vehicle may not be equipped with all parts listed), not evidence of a separate regulator on this DI car. Verified negative - counts as covered: this part type is not fitted to this car as a separate part, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'throttle-body', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Throttle Body - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body IS fitted - an electronic one. Honda Newsroom lists a Drive-by-Wire Throttle System for every 2016 CR-V trim, Honda service information describes the electronic throttle control system (ETCS) with the throttle electronically controlled by the PCM, and the 2016 Owners Manual emissions parts list covers the Throttle Body, Throttle Position Sensor and Throttle Actuator for this car. There is no throttle cable. The candidate numbers in circulation (the 16400-5A2-A01 / A02 family) were read in this build only on an Acura ILX/TLX dealer catalog page and in aftermarket listings - no Honda catalog page tying one number to the 2016 CR-V 2.4L was read, so no number is printed. Its gasket is covered separately under throttle-body-gasket. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'MAF Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'MAF Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'MAF Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'MAF Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a MAF sensor IS fitted - this is not a MAP-only speed-density car. Honda service information for this car describes the Mass Air Flow (MAF) Sensor / Intake Air Temperature (IAT) Sensor as a combined unit in the intake air passage (hot wire plus thermistor, output to the PCM), and the 2016 Owners Manual emissions parts list covers both the Mass Airflow Sensor and the MAP/MAF Sensor for this car; a MAP sensor is fitted as well, so the two are not interchangeable. This is the same part type held under mass-air-flow-sensor in batch 1377. Candidate numbers in circulation are for the earlier CR-V generation or the later 1.5T car, not this 2.4L, and no Honda catalog page tying one number to the 2016 CR-V was read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Level Sending Unit - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sender IS fitted - in Honda terminology the FUEL GAUGE SENDING UNIT, and it lives inside the fuel tank as part of the in-tank fuel tank unit alongside the fuel pump module (the module set verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073). It is reached through the tank unit, not from under the car. Whether the sender on this car is serviced separately from the module, and under what number, was not read on a primary Honda page in this build, so no number is printed - confirm at VIN level before ordering a sender or a module for a fuel-gauge fault. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Tank - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted, and its size is verified: <b>15.3 US gal (58 L)</b>, from the 2016 CR-V Owners Manual specifications and the Honda Newsroom 2016 CR-V specifications (the same figure carried on the fuel entry in batch 1369). In Honda terminology the part is the TANK SET, FUEL. The tank number read on a Honda dealer catalog page in this build (17044-SXS-A30, described for a USA/Mexico-built CR-V) belongs to the earlier CR-V generation and does not tie to the 2016 car, and no other Honda catalog page tying a tank number to the 2016 CR-V 2.4L was read, so no number is printed - a tank is a VIN-and-build-plant-confirmed part (US, Mexico and Japan-built 2016 CR-Vs exist). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'High Pressure Fuel Pump - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'High Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Honda', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - it has to be: Honda Newsroom lists Fuel Injection: Direct for every 2016 CR-V trim, and direct injection only works at rail pressures no in-tank pump can make. The pump is the engine-mounted, camshaft-driven mechanical pump on the cylinder head, fed at low pressure by the in-tank module (verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073), and it is a different part from that in-tank pump - do not let a listing sell you the tank module under this name, or this pump under the fuel-pump name. The pump numbers in circulation for the 2.4L Earth Dreams family come from non-Honda sources only; as already recorded on the fuel-pump entry in batch 1374, this number was not read in a primary Honda source in this build and stays held here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Cam Follower - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Cam Follower - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a cam-driven interface IS fitted - this direct-injection engine has a compact high-pressure fuel pump driven off the camshaft (Honda Newsroom 2015 CR-V Powertrain: the DI system features a compact high-pressure direct-injection pump; American Honda TSB 14-039 for the same K24W pump family has the technician turn the crankshaft and check the high pressure fuel pump cam for pitting or scoring when the pump comes off). What Honda service evidence read in this build does NOT settle is whether Honda catalogues a separate follower/tappet for this pump on the 2016 CR-V, or whether the follower/plunger is serviced only as part of the pump assembly - secondary sources describe a roller tappet under the pump, but no Honda catalog page for this car was read, so no separate follower is claimed and no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Injector Seal Kit - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> direct injectors ARE fitted - Honda Newsroom 2015 CR-V Powertrain describes computer-controlled direct injection with multi-hole fuel injectors delivering fuel directly into each cylinder, and the injector bases eliminated with the components mounting directly. On a DI engine the injector tip seals are single-use service parts, but no Honda seal-kit number for this car was read in a primary Honda source in this build - injector-set numbers circulating in secondary articles were not read on a Honda dealer catalog page for the 2016 CR-V and are not carried here. Do not reuse old DI injector seals; confirm the Honda seal kit by VIN before an injector job. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'High-Pressure Fuel Pump Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'High-Pressure Fuel Pump Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'High-Pressure Fuel Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'High-Pressure Fuel Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the high-pressure fuel pump itself IS fitted - a compact cam-driven pump on the cylinder head (Honda Newsroom 2015 CR-V Powertrain, Direct Injection System section). American Honda TSB 14-039, for the same K24W pump family on the 2013-14 Accord, lists the pump as a Pump Assembly and the one-time-use Fuel Joint Pipe Set beside it, but it names no separate pump mounting seal/O-ring, and it is an Accord bulletin, not a CR-V catalog page. Whether Honda sells a separate HPFP seal for this CR-V, or the seal rides with the pump assembly, was not settled by any primary Honda source read in this build - so no seal number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Pump Flange Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Pump Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> stated in Honda terminology: the low-pressure pump is the in-tank FUEL TANK UNIT / fuel pump module - Honda Newsroom 2015 CR-V Powertrain (Fuel System section) confirms a fuel pump housed inside the 15.3-gallon tank with a returnless fuel supply system and a lifetime fuel filter. That module seals to the top of the tank at its flange, but no flange-seal / lock-ring gasket number for the 2016 CR-V was read on a Honda dealer catalog page in this build, so none is printed under this name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Catalytic Converter - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted - TWO of them, per Honda Newsroom 2015 CR-V Powertrain (High-Efficiency Catalytic Converters section): one converter mounts directly to the front of the cylinder head, close-coupled for fast activation after start, integrated into the exhaust pipe; a second converter sits slightly downstream beneath the passenger compartment floor. Both use a thin-wall design. Converter numbers in circulation come from aftermarket interchange lists (MagnaFlow and others) that mix Federal and California emissions variants and several supersessions, and no Honda dealer catalog page confirming one number for the US 2016 CR-V was read in this build - emissions variant (Federal vs California/PZEV) must be confirmed from the underhood emissions label before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Oxygen Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oxygen Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oxygen Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust gas sensors ARE fitted - in Honda terminology this car runs TWO different sensors, not one generic oxygen sensor: an upstream AIR/FUEL RATIO (A/F) sensor before the close-coupled converter and a downstream OXYGEN (O2) sensor after it; they are covered separately in the oxygen-sensor-upstream and oxygen-sensor-downstream entries in this batch. Honda Newsroom 2015 CR-V Powertrain confirms the engine management reads exhaust air-fuel ratio input. Sensor numbers circulating in secondary sources conflict on suffixes and were not read on a Honda dealer catalog page for the 2016 CR-V in this build, so this generic entry prints no number - order by position (upstream A/F vs downstream O2), never by this generic name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oxygen Sensor (Upstream) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Oxygen Sensor (Upstream) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oxygen Sensor (Upstream) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oxygen Sensor (Upstream) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the upstream sensor IS fitted and in Honda terminology it is the AIR/FUEL RATIO (A/F) SENSOR (Bank 1 Sensor 1), mounted ahead of the close-coupled catalytic converter at the front of the cylinder head; Honda Newsroom 2015 CR-V Powertrain lists exhaust air-fuel ratio among the inputs the i-VTEC/VTC system reads. It is a wideband A/F sensor, not a plain switching O2 sensor, and it is NOT interchangeable with the 2012-2014 port-injection sensor. A candidate number for the 2015-2016 sensor circulates widely in secondary repair sources, but it was not read on a Honda dealer catalog page tying it to the 2016 CR-V in this build, so it is not printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oxygen Sensor (Downstream) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Oxygen Sensor (Downstream) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oxygen Sensor (Downstream) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oxygen Sensor (Downstream) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the downstream sensor IS fitted - the secondary OXYGEN (O2) SENSOR (Bank 1 Sensor 2) behind the close-coupled converter, monitoring converter efficiency; the two-converter layout it watches is confirmed by Honda Newsroom 2015 CR-V Powertrain. Secondary sources disagree on this sensor - two different suffix variants of the same base number circulate for the K24W cars, and neither was read on a Honda dealer catalog page tying it to the 2016 CR-V in this build - so no number is printed rather than picking one of the conflicting suffixes by guess. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Muffler - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear muffler IS fitted - in Honda terminology the SILENCER / MUFFLER & PIPE assembly at the back of the exhaust system, downstream of the underfloor second converter (layout per Honda Newsroom 2015 CR-V Powertrain). Aftermarket interchange lists give several different muffler numbers for the 2012-2016 CR-V span without separating the 2015-2016 DI cars or FWD vs AWD, and no Honda dealer catalog page confirming one number for the 2016 car was read in this build - confirm drivetrain (FWD/AWD) and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Exhaust Manifold - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Exhaust Manifold - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Exhaust Manifold - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exhaust Manifold - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate exhaust manifold on this car, and no manifold gasket either. Honda Newsroom 2015 CR-V Powertrain (Cylinder Head and Valvetrain section) states it directly: the cylinder head uses front-located exhaust ports and, with exhaust passages cast directly into the cylinder head, the need for a traditional separate exhaust manifold is eliminated; the close-coupled catalytic converter mounts directly to the cylinder head and is integrated into the exhaust pipe. Aftermarket listings titled exhaust manifold with integrated catalytic converter for this car are selling that head-mounted converter assembly, not a manifold - it is covered under catalytic-converter in this batch. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
 }
-], [29,30,44,46,141,423,424,425,426,4113,4114,4115,4116,4117,4118,4119,4120,4121,4122,4334,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,5501,5502,5503,5504,5505,5506,5507,5508,5509,5510,6811,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,7430,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7900,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,13518,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,17053,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,26261,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380]);
+], [29,30,44,46,141,423,424,425,426,4113,4114,4115,4116,4117,4118,4119,4120,4121,4122,4334,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,5501,5502,5503,5504,5505,5506,5507,5508,5509,5510,6811,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,7430,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7900,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,13518,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,17053,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,26261,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420]);

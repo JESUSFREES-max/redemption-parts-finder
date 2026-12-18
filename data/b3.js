@@ -477,5 +477,37 @@ rows: [
 { brand: 'Hyundai', part: 'Wheel Hub Assembly — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheel hubs ARE fitted at all four corners — the MD service manual\'s tightening-torque lists give "Hub nuts" 88.3 ~ 107.9 Nm (65.1 ~ 79.6 lb-ft) in BOTH the front suspension list and the rear suspension list, and its front list also covers the parts the front hub works with ("Lower arm to front axle" and "Front strut assembly to front axle," the front axle being the driven axle the hub and bearing sit in) — but that manual prints no part number for any hub, front or rear, and the front and rear hubs are different parts whose numbers were not primary-verified. Stated plainly: whether Hyundai services the front hub and bearing as one bolt-in assembly or as a hub with a separately pressed bearing on the 2013 sedan was not settled by a primary source read in this build, so this entry does not claim either construction — it is HELD for the number and for that service-form question together. Secondary sources read in this build offered conflicting hub numbers for Elantra fitment and none is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Wheel Hub Assembly - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Wheel Hub Assembly - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wheel Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wheel Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel hubs ARE fitted at all four corners, but Honda does not sell this car\'s front end as one hub assembly: at the front the BEARING ASSY., FR. HUB is a press-in bearing serviced separately from the HUB ASSY., FR., while the rear is a bolt-on hub/bearing unit - and the rear unit differs FWD vs AWD. The one Honda dealer catalog page read in this build (AutoNation Parts) was for a CR-V front wheel bearing listed for 4WD, which does not settle a hub-assembly number for the US 2016 car, front or rear, so no number is printed - state front vs rear and FWD vs AWD before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25882,26135]);
+], [25882,26135,26394]);
+RPF_REGISTER("g|2045", [
+{
+partId: 'fuel-tank', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Fuel Tank — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Fuel Tank — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Fuel Tank — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Fuel Tank — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel tank IS fitted and its capacity is verified — 48 litres (12.6 U.S. gal.) in the MD service manual\'s Fuel System specifications — with the in-tank electric pump module mounted in it. The manual prints no part number for the tank itself, and tank numbers vary with emissions/evap configuration (federal vs California/PZEV cars), which the sources read in this build do not separate — confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Tank - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted, and its size is verified: <b>15.3 US gal (58 L)</b>, from the 2016 CR-V Owners Manual specifications and the Honda Newsroom 2016 CR-V specifications (the same figure carried on the fuel entry in batch 1369). In Honda terminology the part is the TANK SET, FUEL. The tank number read on a Honda dealer catalog page in this build (17044-SXS-A30, described for a USA/Mexico-built CR-V) belongs to the earlier CR-V generation and does not tie to the 2016 car, and no other Honda catalog page tying a tank number to the 2016 CR-V 2.4L was read, so no number is printed - a tank is a VIN-and-build-plant-confirmed part (US, Mexico and Japan-built 2016 CR-Vs exist). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26163,26409]);
