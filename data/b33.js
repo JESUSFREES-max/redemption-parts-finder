@@ -874,7 +874,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether this car carries a separate engine-driven vacuum pump with its own gasket, versus intake-manifold vacuum for the brake booster, was not verified in a primary source read in this build, so no pump or gasket form is printed - confirm the hardware on the car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25985,26090,26610,26744]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Cap — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -916,7 +916,7 @@ rows: [
 companion: '<b>Held honestly:</b> a radiator cap IS fitted (the manual\'s engine-compartment overview names the radiator cap and the separate coolant reservoir); its pressure rating and number were not verified in a primary source read in this build, so neither is printed - match the rating on the old cap exactly. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26065,26312,26496,26737]);
-RPF_REGISTER("g|2087", [
+RPF_REGISTER("g|2089", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

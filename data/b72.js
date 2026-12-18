@@ -896,7 +896,7 @@ rows: [
 companion: '<b>Held honestly:</b> no power steering pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (system data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>Steering, Recirculating Ball with smart flow power steering system</b> for this truck — a hydraulic system, not electric-only. <b>Carried, labelled:</b> the live 2025 layer\'s power-steering-fluid entry records <b>GM Power Steering Fluid, 2.0 L / 2.1 qt system capacity</b> from the 2025 manual, and the live 2026 layer repeats that same fluid and capacity in both its books, for the diesel as well as the gas truck — both carried as system context only, never as a 2025 pump source. Pump fitment follows steering and brake-assist configuration; confirm by VIN, and do not assume an electric-steering part by car habit. Grey rows are placeholders only.'
 }
 ], [25787,25805]);
-RPF_REGISTER("g|2034", [
+RPF_REGISTER("g|2036", [
 {
 partId: 'washer-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Windshield Washer Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -926,5 +926,15 @@ rows: [
 { brand: 'Lexus', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a windshield washer pump IS fitted in the washer reservoir (see the washer reservoir entry, batch 1409), serving front and rear washers; its number was not verified in this build - a silent washer is checked for power and ground at the pump before the pump is condemned. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Windshield Washer Pump - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a washer pump IS fitted in the reservoir; its number was not verified in this build - a pump fault is proven by power/ground and a hose-off flow test before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26028,26231,26690]);
+], [26028,26231,26690,26882]);

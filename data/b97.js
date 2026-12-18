@@ -303,8 +303,18 @@ rows: [
 { brand: 'Lexus', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> license plate bulbs ARE fitted above the rear plate; their size was not verified in a primary source read in this build, so no size is printed - match the number on the removed bulb exactly. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'License Plate Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> license plate bulbs ARE fitted; their bulb type was not verified in this build - match the bulb off the removed one before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [10636,26684]);
+], [10636,26684,26875]);
 RPF_REGISTER("g|1071", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '2500', y0: 2025, y1: 2025,
@@ -575,7 +585,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Toyota primary source read this run prints a 2026 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>90915-YZZN1</b> is a SPIN-ON filter verified in this catalog for the Crown Hybrid MAX at 2023-2025 — the SAME filter as the 2.5L Hybrid, unlike the air filter and plugs, which split — with WIX WL10332 recorded there as the correct cross. It is not asserted for 2026 until a 2026 Toyota source is read. <b>Warnings carried from the live layer:</b> the 04152-YZZA1 cartridge does NOT fit this engine, and WIX 51394 is the WRONG WIX. Oil for this car is SAE 0W-20, 5.6 qt with filter (own entry, carried). Match the filter removed or confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
 }
 ], [23578,23608,24264]);
-RPF_REGISTER("g|2086", [
+RPF_REGISTER("g|2088", [
 {
 partId: 'wheel-hub-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Wheel Bearing & Hub Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

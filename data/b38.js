@@ -975,7 +975,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read this run prints a 2021 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2026 G80 layer carries for this partId (its 2025 layer records \'Filter number HELD\' too). <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24554,24574]);
-RPF_REGISTER("g|2078", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',

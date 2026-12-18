@@ -468,9 +468,19 @@ rows: [
 { brand: 'Lexus', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this hybrid transaxle carries a separately serviced front pump seal of the conventional-automatic kind, and under what number, was not verified in a primary source read in this build - the unit\'s internal oil pump arrangement is part of the hybrid transaxle, and no conventional pump-seal number is carried onto it. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Transmission Front Pump Seal - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front pump/output seal area IS fitted on the transmission; whether this seal services separately on the Lineartronic CVT in the form this part type assumes, and its number, were not verified in this build - a leak there is proven by clean-and-retest before the transmission is opened. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26016,26260,26539]);
-RPF_REGISTER("g|2050", [
+], [26016,26260,26539,26843]);
+RPF_REGISTER("g|2052", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',

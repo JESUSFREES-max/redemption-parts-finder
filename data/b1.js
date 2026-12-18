@@ -410,7 +410,7 @@ rows: [
 companion: '<b>Held honestly:</b> the thermostat seal/O-ring follows the thermostat itself (batch 1416 entry); its form and size were not verified in this build, so no size is printed - the seal is renewed with the thermostat and matched off the removed part. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26000,26121,26381,26573,26755]);
-RPF_REGISTER("g|2060", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'fuel-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Pump — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

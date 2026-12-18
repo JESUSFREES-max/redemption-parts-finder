@@ -760,9 +760,19 @@ rows: [
 { brand: 'Lexus', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the accessory drive path; their count, positions and numbers for this car were not verified in this build - an idler is confirmed by spinning it belt-off (a dry or rough bearing is felt, not guessed) and ordered by its position. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Idler Pulley - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> idler/guide pulley(s) ARE fitted in the belt drive; their numbers by position were not verified in this build - a pulley is condemned on bearing roughness/noise proven with the belt off. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25856,26217,26676]);
-RPF_REGISTER("g|2051", [
+], [25856,26217,26676,26866]);
+RPF_REGISTER("g|2053", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',

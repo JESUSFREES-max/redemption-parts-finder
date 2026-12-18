@@ -1029,7 +1029,7 @@ rows: [
 companion: '<b>Held honestly:</b> this tree\'s general shock-absorber listing maps to this car\'s strut-based suspension (MacPherson struts front, double-wishbone rear per Subaru\'s specifications); the specific front strut and rear shock entries follow in this batch group - no separate generic shock number is printed here. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25877,26127,26388,26583,26771]);
-RPF_REGISTER("g|2047", [
+RPF_REGISTER("g|2049", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Hose — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1071,7 +1071,7 @@ rows: [
 companion: '<b>Held honestly:</b> PCV / breather hoses ARE fitted; their molded forms and numbers were not verified in this build - a split hose is matched by its shape on the car, never cut from bulk hose where a molded bend is required. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26081,26350,26550,26715]);
-RPF_REGISTER("g|2094", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

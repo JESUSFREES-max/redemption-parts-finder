@@ -713,7 +713,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether the selector linkage on the CVT version services as a cable in the form this part type assumes, and its number, were not verified in this build (the 6MT uses its own linkage) - confirm the transmission and linkage form on the car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436,26531,26840]);
-RPF_REGISTER("g|2059", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

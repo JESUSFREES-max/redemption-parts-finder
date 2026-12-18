@@ -670,7 +670,7 @@ rows: [
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted; their diameter/thickness specification and number were not verified in a primary source read in this build, so neither is printed - rotors are measured (thickness and runout) before replacement is sold, then ordered by VIN as a pair. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25847,26112,26321,26763]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'wheel-rim', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel / Rim — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

@@ -432,7 +432,7 @@ rows: [
 companion: '<b>Held honestly:</b> engine mounts ARE fitted (the flat-four sits on left/right mounts plus a pitch stopper); their numbers and forms were not verified in this build - a failed mount is confirmed by movement / torn rubber inspection, then ordered by position and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25859,26043,26304,26486,26697]);
-RPF_REGISTER("g|2041", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

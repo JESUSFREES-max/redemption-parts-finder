@@ -820,7 +820,7 @@ rows: [
 companion: '<b>Held honestly:</b> heater hose connections ARE fitted between the engine and the heater core; whether they use a separate connector/clip fitting in the form this part type assumes, and its number, were not verified in this build - a connector leak is pressure-tested to the exact joint, then ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26577,26759]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -1078,7 +1078,7 @@ rows: [
 companion: '<b>Held honestly:</b> a fuel pressure regulator function IS fitted in the fuel delivery system; its service form (in-tank vs rail) and number were not verified in this build - pressure is measured against the manual specification before the regulator is condemned. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25927,26159,26594,26803]);
-RPF_REGISTER("g|2074", [
+RPF_REGISTER("g|2076", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1098,5 +1098,15 @@ rows: [
 { brand: 'Honda', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wiper blades ARE fitted - front pair plus a rear blade on the tailgate glass (Honda Newsroom 2016 CR-V Specifications & Features lists windshield wipers on every trim and a Reverse-Linked Intermittent Rear Window Wiper/Washer on every trim). The 2016 CR-V Owners Manual Ver.3 covers Checking and Maintaining Wiper Blades with separate procedures for Changing the Front Wiper Blade Rubber and Changing the Rear Wiper Blade Rubber - Honda services the RUBBER insert on the original blade holder - but the manual names no blade length and no part number for any of the three positions, and the front blades are position-specific (driver vs passenger are different lengths). Aftermarket size charts disagree with each other on the passenger and rear lengths for this car, so no length or number from a secondary chart is printed here. Confirm driver, passenger and rear lengths off the blades on the car, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Wiper Blades - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wiper blades ARE fitted front and rear; their lengths by position were not verified in this build - measure the blades on the car before ordering, because front driver/passenger lengths differ. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26227,26462]);
+], [26227,26462,26877]);
