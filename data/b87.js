@@ -456,3 +456,25 @@ rows: [
 companion: '<b>Held honestly:</b> an oil drain plug IS fitted in the oil pan, but no Hyundai source read in this build states its part number or its thread/size — the drain-plug torque figures found in this build were for the automatic transaxle or from secondary sources, not the engine oil pan plug in a primary Hyundai source — so no thread, size, or number is printed rather than guessed from retailer listings. Measure the fitted plug / confirm by VIN in the Hyundai catalog before ordering, and renew the plug washer/gasket at every oil change. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25915,26092]);
+RPF_REGISTER("g|2054", [
+{
+partId: 'mass-air-flow-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Mass Air Flow Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a MAF/MAP sensor IS fitted - the 2016 Owners Manual emissions parts list includes the Mass Airflow Sensor for this car, so this is not a speed-density-only car with nothing to buy. Candidates in circulation are for the earlier CR-V generation or the later 1.5T car, not this 2.4L. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Mass Air Flow Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted - Lexus calls it the MASS AIR FLOW METER SUB-ASSEMBLY, a hot-wire (heated platinum wire) sensor in the intake tract, and the factory service manual material read in this build (P0102/P0103, 2GR-FXE ENGINE CONTROL: SFI SYSTEM) describes it in those terms: it measures the air flowing through the throttle valve and the ECM uses it to set fuel injection time and air-fuel ratio. No Lexus dealer catalog page or Denso catalog page tying a MAF number to the US 2011 RX 450h was read in this build - the 22204-series numbers in aftermarket listings for this car disagree with each other (different listings quote different 22204 numbers for the same application), so none is printed. Try MAF cleaning and the manual\'s circuit checks before replacing, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota/Denso source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26343,26517]);

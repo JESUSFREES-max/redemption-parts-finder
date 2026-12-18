@@ -940,7 +940,7 @@ rows: [
 companion: '<b>Held honestly:</b> a belt tensioner IS fitted - exactly one, and in Honda terminology it is the DRIVE BELT AUTO TENSIONER: Honda Newsroom 2015 CR-V Powertrain states the high-efficiency accessory belt design adopts a hydraulic auto tensioner with a resin tensioner pulley, and American Honda TSB 17-063s 2015-16 CR-V repair procedure removes the drive belt and then the drive belt auto tensioner for water pump work. The bulletin gives part numbers for the pump and the belt but names no tensioner number, and no Honda dealer catalog page tying a tensioner number to the 2016 CR-V was read in this build - tensioner numbers circulating in secondary sources are not printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26215,26454]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Front Suspension Strut — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

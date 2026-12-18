@@ -866,8 +866,18 @@ rows: [
 { brand: 'Honda', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a vacuum power brake booster IS fitted - Honda Newsroom lists power-assisted brakes on every 2016 trim, and Honda service information for this car carries a Brake Booster Test (deplete the vacuum, hold the pedal, replace the booster if the test fails). A Honda dealer catalog page via AutoNation Parts for a Power Brake Booster described only as \'Exc, Japan Built\' was read in this build, but that page does not tie its number to the CR-V or to 2016 - US 2016 CR-Vs were not all Japan-built and booster fitment splits by build origin - so that number is NOT printed here. Confirm build origin and VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Brake Booster - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power brake assist IS fitted, but it is the hybrid electronically controlled assist, not a plain engine-vacuum booster of the non-hybrid type: the Lexus Pressroom 2011 RX 450h release says brake feel on the RX 450h is enhanced by optimizing booster output characteristics alongside ECB2, the Lexus Canada release describes an electronically controlled hydraulic braking system with integrated regenerative braking, and the Owners Manual warns specifically about the power brake assist function not operating. Assist hardware on this car is therefore catalogued as part of the ECB brake system and splits by component, so no single conventional booster number is asserted here. The official parts.lexus.com Brake Booster & Vacuum Tube category page surfaced in this build returned no number tied to the US 2011 RX 450h, and no Lexus dealer catalog page tying a booster or assist-unit number to this car was read, so no number is printed. Confirm which assist component has failed and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25886,26117,26387]);
+], [25886,26117,26387,26507]);
 RPF_REGISTER("g|2011", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -890,7 +900,7 @@ rows: [
 companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - it has to be: Honda Newsroom lists Fuel Injection: Direct for every 2016 CR-V trim, and direct injection only works at rail pressures no in-tank pump can make. The pump is the engine-mounted, camshaft-driven mechanical pump on the cylinder head, fed at low pressure by the in-tank module (verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073), and it is a different part from that in-tank pump - do not let a listing sell you the tank module under this name, or this pump under the fuel-pump name. The pump numbers in circulation for the 2.4L Earth Dreams family come from non-Honda sources only; as already recorded on the fuel-pump entry in batch 1374, this number was not read in a primary Honda source in this build and stays held here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26007,26410]);
-RPF_REGISTER("g|2047", [
+RPF_REGISTER("g|2048", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector Seal Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

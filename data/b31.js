@@ -764,7 +764,7 @@ rows: [
 companion: '<b>Held honestly:</b> a radiator core support IS fitted - in Honda terminology it is the FRONT BULKHEAD structure at the front of the car. Guessed bulkhead numbers in circulation were for the HR-V, not this CR-V, and no primary Honda confirmation for this car was read - none is printed. This is a body-structure part: confirm by VIN after any front-end damage. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25995,26107,26376]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2050", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Downstream — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -633,9 +633,19 @@ rows: [
 { brand: 'Honda', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a valve cover gasket IS fitted on the K24W9 rocker cover and is renewed when the cover comes off (spark plug tube seals ride with it on this engine family). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Valve Cover Gasket - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve cover gaskets ARE fitted - one per cylinder-head cover - but the V6 has TWO banks and the bank 1 and bank 2 cover gaskets are different parts, and the job also involves the spark-plug tube seals, which Lexus catalogue separately. The only application list read in this build that names the 2010-2015 RX 450h for a valve cover gasket set is an aftermarket maker\'s (Fel-Pro) list for its own set - that verifies an aftermarket set exists, not a Lexus part number - and no Lexus dealer catalog page tying a Lexus gasket number for either bank to the US 2011 RX 450h was read, so no number is printed rather than guessed. Confirm bank (front vs rear cover) and whether tube seals are included, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25860,26044,26305]);
-RPF_REGISTER("g|2040", [
+], [25860,26044,26305,26487]);
+RPF_REGISTER("g|2041", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Steering Rack — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

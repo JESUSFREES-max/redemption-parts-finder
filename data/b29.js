@@ -592,5 +592,15 @@ rows: [
 { brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> cooling fans ARE fitted - TWO electric fans (radiator fan and A/C condenser fan), each a motor + shroud assembly, per Honda service information for this car (fan motor test / fan, motor and shroud removal procedures). Secondary cross sources conflict and mix the two sides assemblies, and no Honda dealer catalog page confirming one number for the 2016 car was read in this build, so no fan number is printed - confirm which fan (radiator vs condenser) before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Cooling Fan - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric cooling fans ARE fitted - there is no engine-driven fan clutch on this car. The Lexus RX 450h Owners Manual engine-compartment list names Electric cooling fans, and the 2011 RX 450h Service Manual (Operation CHARM, DTC P0A93-346) names the cooling fan as one of the monitored components of the independent inverter cooling system as well as serving the engine radiator/condenser stack. Lexus catalogues the fan blade, the fan motor and the shroud/assembly as separate parts, and secondary sources split this generation further by towing equipment, so there is no one cooling-fan number for this entry. Fan, motor and shroud numbers circulating in secondary/aftermarket sources were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm whether the blade, the motor or the complete shroud assembly is being replaced, and confirm by VIN, before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25871,26064,26375]);
+], [25871,26064,26375,26498]);

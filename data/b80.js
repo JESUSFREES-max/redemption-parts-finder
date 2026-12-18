@@ -827,5 +827,15 @@ rows: [
 { brand: 'Honda', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this engine is chain-timed - the K24W9 runs a timing chain, not a belt (the timing-belt-kit part type was recorded NOT EQUIPPED in batch 1371). A chain IS fitted and is normally a life-of-engine part, replaced for stretch/noise with its tensioner and guides, not on a mileage interval. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Timing Chain - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted - the 2GR-FXE in this car is chain-driven (a primary No. 1 chain plus secondary chains to the camshafts on each bank), NOT belt-driven; do not carry timing parts over from the earlier RX 400h hybrid, whose 3MZ-FE used a timing belt - that is a different engine and a different car. Toyota\'s own catalog page for a 2GR-family No. 1 chain sub-assembly was read in full in this build, but the page text read ties no chain number to the US 2011 RX 450h, and no Lexus dealer catalog page tying a chain number to this car was read, so no number is printed rather than guessed. The No. 1 chain and the per-bank secondary chains are different parts - confirm which chain is being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25943,26040,26301]);
+], [25943,26040,26301,26483]);

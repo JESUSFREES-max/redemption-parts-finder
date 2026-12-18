@@ -901,5 +901,15 @@ rows: [
 { brand: 'Honda', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a brake master cylinder IS fitted. Brake fluid for the system is verified in batch 1369: Honda Heavy Duty Brake Fluid DOT 3, 08798-9008. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Brake Master Cylinder - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted, but on this hybrid it is part of the Electronically Controlled Braking system, not a conventional standalone master cylinder of the non-hybrid type: the Lexus Pressroom 2011 RX 450h release states ECB2 translates brake pedal stroke speed and pressure to generate the precise amount of hydraulic pressure needed, and the Owners Manual describes a brake system of 3 individual hydraulic systems with a power brake assist function. Do not order an RX 350 master cylinder for this car on the assumption the two interchange - the hybrid unit works with the ECB stroke sensor and assist hardware. The official parts.lexus.com Brake Master Cylinder category page opened in this build returned only a dealer/vehicle selector and no number tied to this car, and no Lexus dealer catalog page tying a master cylinder number to the US 2011 RX 450h was read, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25885,26116,26324]);
+], [25885,26116,26324,26506]);

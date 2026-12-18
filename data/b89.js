@@ -596,8 +596,18 @@ rows: [
 { brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake rotors ARE fitted - solid discs, 12.0 in (batch 1371 rear-pads entry, pads 43022-T0G-A01). The parking brake is a drum-in-hat inside these rotors (see the rear-brake-shoes entry, batch 1371). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Brake Rotors - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake rotors (discs) ARE fitted - the 2011 Lexus RX brochure specifications list four-wheel power-assisted discs with 12.2-in solid rear discs, and the Lexus Canada 2011 RX 450h release confirms rear disc brakes with ABS, Brake Assist and EBD. Trap, stated so it is not misread: two different rear-disc numbers circulate for this generation in secondary and marketplace sources, and the earlier whole-car research for this same car already logged that exact OEM conflict and held this part - the conflicting candidates were NOT read on a parts.lexus.com or Lexus dealer catalog page tying either one to the US 2011 RX 450h in this build, so neither number is printed here as this car number. The rear disc also carries the parking-brake drum surface for the pedal parking brake, so a front disc or a disc without the correct drum hat does not substitute. Confirm by VIN before ordering, and replace rear rotors as an axle pair. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25848,26113,26322]);
+], [25848,26113,26322,26503]);
 RPF_REGISTER("g|1955", [
 {
 partId: 'heater-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

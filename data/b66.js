@@ -743,3 +743,25 @@ rows: [
 companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
 }
 ], [22046,22097,22130,22209,22292,22409,22495,22535,25704,25746,25766]);
+RPF_REGISTER("g|2038", [
+{
+partId: 'control-arm', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Control Arm — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Control Arm — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Control Arm — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Control Arm — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front lower control arm IS fitted, left and right — the 2013 Elantra (MD) service manual\'s Suspension System specifications give the front suspension as MacPherson Strut type and its front tightening-torque list names this arm three ways: "Lower arm to sub frame (Front)" 98.1 ~ 117.7 Nm (72.3 ~ 86.8 lb-ft), "Lower arm to sub frame (Rear)" 156.9 ~ 176.5 Nm (115.7 ~ 130.2 lb-ft), and "Lower arm to front axle" 78.5 ~ 88.3 Nm (57.9 ~ 65.1 lb-ft) — but that manual prints no part number for the arm, and the left and right arms are different parts whose separate numbers were not primary-verified. Secondary aftermarket catalogs read in this build offered arm numbers for the MD, but secondary/retailer numbers alone do not settle an OE number and none is printed here. This entry is the front lower arm; this car\'s rear suspension is a torsion beam axle (same manual, rear specifications), not a control-arm design, so there is no rear control arm to confuse it with. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted front and rear, but there is no one control-arm number for this car - the layout splits by axle and by arm: the front MacPherson suspension uses a lower control arm on each side, while the rear double-wishbone suspension (2011 Lexus RX brochure specifications; Lexus Canada 2011 release) uses multiple links/arms per side, and front and rear arms do not interchange; the optional air suspension also affects fitment on this generation. Control-arm numbers circulating in secondary/aftermarket sources and kit listings were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm axle, position (lower vs the specific rear arm), side, and by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26129,26511]);

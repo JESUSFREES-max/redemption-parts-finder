@@ -489,7 +489,7 @@ rows: [
 companion: '<b>Held honestly:</b> wheel hubs ARE fitted at all four corners, but Honda does not sell this car\'s front end as one hub assembly: at the front the BEARING ASSY., FR. HUB is a press-in bearing serviced separately from the HUB ASSY., FR., while the rear is a bolt-on hub/bearing unit - and the rear unit differs FWD vs AWD. The one Honda dealer catalog page read in this build (AutoNation Parts) was for a CR-V front wheel bearing listed for 4WD, which does not settle a hub-assembly number for the US 2016 car, front or rear, so no number is printed - state front vs rear and FWD vs AWD before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25882,26135,26394]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2047", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Tank — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

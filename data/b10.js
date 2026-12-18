@@ -582,8 +582,18 @@ rows: [
 { brand: 'Honda', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar (stabilizer) links ARE fitted, front and rear - Honda Newsroom 2016 CR-V Specifications & Features lists stabilizer bars of 20 mm front / 18 mm rear on every trim, and in Honda terminology the link is the LINK COMP., STABILIZER, front and rear links being different parts. Honda parts catalog diagrams read in this build show the front link for CR-V, but only on non-US model types, and front/rear and market numbers in retailer listings conflict, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Sway Bar Link - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar (stabilizer bar) links ARE fitted front and rear - the 2011 Lexus RX brochure specifications list a stabilizer bar in both the front MacPherson strut suspension and the rear double-wishbone suspension, and each bar connects to the suspension through link rods. Front and rear links are different lengths and different parts, so there is no one link number for this car. Link numbers in aftermarket cross-reference charts for this generation point at shared Toyota/Lexus applications and were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm front vs rear and confirm by VIN before ordering; links are normally replaced as an axle pair. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25880,26133,26392]);
+], [25880,26133,26392,26512]);
 RPF_REGISTER("g|1967", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

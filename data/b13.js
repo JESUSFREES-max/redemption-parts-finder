@@ -404,7 +404,7 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23018,23175]);
-RPF_REGISTER("g|2048", [
+RPF_REGISTER("g|2049", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Catalytic Converter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -424,5 +424,15 @@ rows: [
 { brand: 'Honda', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> catalytic converters ARE fitted - TWO of them, per Honda Newsroom 2015 CR-V Powertrain (High-Efficiency Catalytic Converters section): one converter mounts directly to the front of the cylinder head, close-coupled for fast activation after start, integrated into the exhaust pipe; a second converter sits slightly downstream beneath the passenger compartment floor. Both use a thin-wall design. Converter numbers in circulation come from aftermarket interchange lists (MagnaFlow and others) that mix Federal and California emissions variants and several supersessions, and no Honda dealer catalog page confirming one number for the US 2016 CR-V was read in this build - emissions variant (Federal vs California/PZEV) must be confirmed from the underhood emissions label before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Catalytic Converter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted, and there is no one converter number for this car - the exhaust carries THREE-WAY catalytic converters in more than one position: the factory service manual material read in this build works with an EXHAUST MANIFOLD CONVERTER on the engine (the P0401 procedure inspects the pipes between the exhaust manifold converter and the EGR valve assembly) and the three-way catalytic converter ahead of the downstream oxygen sensors, the two banks are separate manifold/converter assemblies, and Lexus USA Newsroom\'s 2011 release adds that the exhaust heat-recovery unit sits in the exhaust pipe behind the catalytic converter. Bank 1 vs Bank 2 (radiator side vs firewall side), manifold-converter vs underfloor converter, and the car\'s emissions certification (this car is SULEV in California, Tier 2 Bin 3 elsewhere, per the same Lexus release) all change the correct part, and no Lexus dealer catalog page tying a converter number to the US 2011 RX 450h, by bank and position, was read in this build - converter numbers in aftermarket catalogues are not printed. A P0420/P0430 code alone does not prove a converter is bad - diagnose the sensors and for misfire/fuel causes first. Confirm bank, position and emissions certification by VIN before ordering. Held honestly: no single number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM) - the sources read split the part by bank and position, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26169,26415]);
+], [26169,26415,26520]);

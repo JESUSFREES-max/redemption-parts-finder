@@ -639,8 +639,18 @@ rows: [
 { brand: 'Honda', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted, engine to radiator. Inlet and outlet hoses are different moulded hoses - do not assume they interchange. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Upper Radiator Hose - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted in the ENGINE cooling loop - in Toyota/Lexus catalogue language this is Radiator Hose No. 1, the moulded hose carrying hot coolant from the engine water outlet to the top of the engine radiator, within the Toyota EPC Radiator & Water Outlet group (1603) for this car; the Lexus RX 450h Owners Manual coolant-check text directs visually checking the radiators and hoses. It is an engine-loop hose only - the inverter loop uses its own separate, smaller cooling hoses, which are different parts and are not this hose. Upper-hose numbers circulating in secondary/aftermarket sources, including hose numbers for other Lexus V6 models that share the hose-number family, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm by VIN before ordering, and replace the hose clamps if they are deformed or corroded. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25869,26062,26314]);
+], [25869,26062,26314,26499]);
 RPF_REGISTER("g|1973", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -673,7 +683,7 @@ rows: [
 companion: '<b>Held honestly:</b> a shift cable IS fitted - Honda Newsroom 2016 CR-V Specifications & Features lists an instrument panel-mounted shifter on every 2016 trim, and that shifter works the CVT through a selector cable. No Honda dealer catalog page confirming the cable number for the 2016 CR-V was read in this build, and the cable for this CVT car is not assumed to carry over from the 2012-2014 5-speed-automatic cars, so no number is printed - confirm by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

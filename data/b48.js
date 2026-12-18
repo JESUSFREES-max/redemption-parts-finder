@@ -410,8 +410,18 @@ rows: [
 { brand: 'Honda', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine mounts ARE fitted - and this part type is plural in reality: this car has several distinct mounts (right hydraulic side mount, front mount, and transmission/rear mounts), each a different Honda part. No single mount number was verified in a primary source read in this build, and printing one number for all mounts would be wrong - confirm which mount by position and VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Engine Mount - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted, but there is no one engine-mount number for a 2011 RX 450h - the powertrain sits on multiple mounts that split by POSITION (front, rear and side engine mounts plus the transaxle-side mounting), and the hybrid powertrain mounting differs from the gasoline RX 350 even in the same model year, so RX 350 mount numbers must not be carried over to this hybrid. No Lexus dealer catalog page tying a mount number for any position to the US 2011 RX 450h 2GR-FXE was read in this build, so no number is printed rather than guessed. Confirm the exact mount position and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26043,26304]);
+], [25859,26043,26304,26486]);
 RPF_REGISTER("g|2027", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -432,5 +442,15 @@ rows: [
 { brand: 'Honda', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a PCV valve IS fitted - the Owners Manual crankcase-control (emissions) list includes it for this car. It is a cheap, often-overlooked service part on the K24; oil consumption and idle complaints are checked here early. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'PCV Valve - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV (ventilation) valve IS fitted on the 2GR-FXE - it threads into a cylinder head cover and meters crankcase vapour into the intake; a stuck valve is a known vacuum-leak / crankcase-pressure suspect on this engine family, and Lexus repair guidance for cold-start misfire complaints on the 2011-2015 RX 450h treats PCV condition as part of the diagnosis. A specific PCV number for this car circulates in repair-blog part callouts, and several different 12204-family ventilation-valve numbers circulate for Toyota/Lexus V6s generally - all of those are secondary sources, they were not read on a Lexus dealer catalog page tying a number to the US 2011 RX 450h in this build, so no number is printed rather than guessed. Match the number off the valve being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26057,26309]);
+], [26057,26309,26492]);

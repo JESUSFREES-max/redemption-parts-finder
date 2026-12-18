@@ -525,8 +525,18 @@ rows: [
 { brand: 'Honda', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a radiator IS fitted. Non-US Honda catalog numbers for the 2.0L CR-V sold elsewhere do NOT apply to this US K24W9 car and were deliberately not carried over; confirm by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine radiator IS fitted - it is the heat exchanger for the ENGINE cooling loop only. The Lexus RX 450h Owners Manual engine-compartment list names the Radiator as its own item, separate from the Power control unit coolant radiator, and the Toyota EPC for this car (US catalogue 521430, GYL1#) carries a Radiator & Water Outlet group (1603). Do not confuse it with the smaller inverter radiator in the separate power control unit loop - the two radiators are different parts and do not interchange. Radiator numbers circulating in secondary/aftermarket sources for the 2010-2015 RX 450h were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, and radiator fitment on this generation also splits by build/towing equipment in secondary sources, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11086,12146,12180,25853,26059,26311]);
+], [11086,12146,12180,25853,26059,26311,26493]);
 RPF_REGISTER("g|1185", [
 {
 partId: 'transmission-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,

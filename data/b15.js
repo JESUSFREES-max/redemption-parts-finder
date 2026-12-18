@@ -927,5 +927,15 @@ rows: [
 { brand: 'Honda', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front strut assemblies ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension on every 2016 trim (LX/SE/EX/EX-L/Touring). Front struts are left- and right-specific and also split by trim/drivetrain, secondary sources mix bare-strut and complete-assembly numbers across CR-V generations, and no Honda dealer catalog page confirming one strut assembly number for the 2016 car was read in this build, so no number is printed - confirm side, trim and FWD vs AWD by VIN, and whether you need the bare strut or the complete assembly, before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Strut Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut assemblies ARE fitted - the 2011 Lexus RX brochure specifications list the front suspension as Independent MacPherson struts with inversely wound coil springs and gas-pressurized shock absorbers, so the front of this car is a strut design (the rear is a double-wishbone layout with separate shock absorbers, not struts - do not order a rear strut for this car). Front struts split by side, and this generation was also offered with an optional electronically controlled air suspension on higher grades, whose front units are entirely different parts from the standard coil-spring struts - so there is no one strut number for a 2011 RX 450h without knowing side and suspension type. Strut numbers circulating in secondary/aftermarket sources were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm side, standard vs air suspension, and by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26128,26389]);
+], [26128,26389,26510]);

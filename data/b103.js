@@ -838,8 +838,18 @@ rows: [
 { brand: 'Honda', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a knock sensor IS fitted, block-mounted, and appears in the Owners Manual emissions parts list for this car. Aftermarket cross-references for it conflict between K24 families, which is exactly why no number is printed from them. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Knock Sensor - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> knock (knock control) sensors ARE fitted - one per bank on the V6, mounted on the cylinder block under the intake manifold, so bank 1 vs bank 2 access and the sub-harness matter to the job even where the sensors themselves match. Knock-sensor numbers circulating for Lexus V6s in aftermarket cross-references and marketplace listings span several different 89615-family numbers for different engines and generations, they do not agree on one number for the 2011 RX 450h, and no Lexus dealer catalog page tying a knock sensor number to this car was read in this build, so no number is printed rather than guessed. Confirm bank, check the sensor sub-harness before condemning a sensor, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25907,26049,26310]);
+], [25907,26049,26310,26491]);
 RPF_REGISTER("g|1975", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

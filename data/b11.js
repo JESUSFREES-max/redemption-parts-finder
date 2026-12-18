@@ -1164,8 +1164,18 @@ rows: [
 { brand: 'Honda', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a chain tensioner IS fitted on the K24W9. It is serviced with the chain (previous entries) when stretch or rattle on cold start is diagnosed - confirm the diagnosis before teardown, it is a front-of-engine job. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Timing Chain Tensioner - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted, plural - the 2GR-FXE uses a No. 1 tensioner for the primary chain and separate tensioners for the secondary (per-bank) chains, and they are not interchangeable. Toyota\'s own catalog pages for No. 1 and No. 3 chain tensioner assemblies were read in full in this build, but the page text read ties none of those tensioner numbers to the US 2011 RX 450h, and no Lexus dealer catalog page tying a tensioner number to this car was read, so no number is printed rather than guessed. Confirm which tensioner (primary vs bank secondary) is being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25945,26042,26303]);
+], [25945,26042,26303,26485]);
 RPF_REGISTER("g|2014", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

@@ -246,5 +246,405 @@ rows: [
 { brand: 'Toyota (OEM)', part: '16271-31030 (pump gasket)', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'A documented weak point on the 2GR-FXE — engine profiles and owner-service reports both name the water pump among this engine\'s known wear items, so inspect around the pump shaft for coolant leakage at the belt service (the 7PK810 belt in the Drive Belt entry drives this pump). PartSouq\'s genuine Lexus catalog for this chassis lists pump assembly <b>16100-39456</b> for <b>03.2014-and-later production only</b>, with gasket <b>16271-31030</b> and pulley 16173-31010. <b>Scope honesty:</b> this entry covers 2014–2015 cars only — the 2010–2013 pump number could not be verified from the catalog page obtained, so it is held rather than guessed; do NOT order 16100-39456 for an earlier car without a VIN check. Diagnose-first notes: a cold-start VVT-i cam-phaser rattle is a documented 2GR-family complaint (diagnose before buying parts), and the inverter coolant pump is a separate high-mileage wear item — its number is held entirely. All rows grey for now — verified listings are the follow-up hunt.'
+},
+{
+partId: 'timing-chain', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Timing Chain - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted - the 2GR-FXE in this car is chain-driven (a primary No. 1 chain plus secondary chains to the camshafts on each bank), NOT belt-driven; do not carry timing parts over from the earlier RX 400h hybrid, whose 3MZ-FE used a timing belt - that is a different engine and a different car. Toyota\'s own catalog page for a 2GR-family No. 1 chain sub-assembly was read in full in this build, but the page text read ties no chain number to the US 2011 RX 450h, and no Lexus dealer catalog page tying a chain number to this car was read, so no number is printed rather than guessed. The No. 1 chain and the per-bank secondary chains are different parts - confirm which chain is being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Timing Chain Kit - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the timing components themselves ARE fitted (chains, tensioners, guides and sprockets - see the timing-chain and timing-chain-tensioner entries), but Lexus/Toyota catalogue those components INDIVIDUALLY, and no Lexus dealer catalog page offering a single Lexus timing-chain-kit part number for the US 2011 RX 450h was read in this build. Complete kits sold for this engine are aftermarket assemblies whose contents differ from kit to kit (some include VVT sprockets, some do not; some include the oil-pump drive chain, some do not), and aftermarket kit guides disagree with each other about what the correct kit contains - so no kit number from a secondary source is printed. Build the parts list component by component from the Lexus catalog by VIN, or compare any aftermarket kit\'s contents line by line against that list before ordering. Held honestly: no kit number for this car was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Timing Chain Tensioner - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted, plural - the 2GR-FXE uses a No. 1 tensioner for the primary chain and separate tensioners for the secondary (per-bank) chains, and they are not interchangeable. Toyota\'s own catalog pages for No. 1 and No. 3 chain tensioner assemblies were read in full in this build, but the page text read ties none of those tensioner numbers to the US 2011 RX 450h, and no Lexus dealer catalog page tying a tensioner number to this car was read, so no number is printed rather than guessed. Confirm which tensioner (primary vs bank secondary) is being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Engine Mount - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted, but there is no one engine-mount number for a 2011 RX 450h - the powertrain sits on multiple mounts that split by POSITION (front, rear and side engine mounts plus the transaxle-side mounting), and the hybrid powertrain mounting differs from the gasoline RX 350 even in the same model year, so RX 350 mount numbers must not be carried over to this hybrid. No Lexus dealer catalog page tying a mount number for any position to the US 2011 RX 450h 2GR-FXE was read in this build, so no number is printed rather than guessed. Confirm the exact mount position and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Valve Cover Gasket - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve cover gaskets ARE fitted - one per cylinder-head cover - but the V6 has TWO banks and the bank 1 and bank 2 cover gaskets are different parts, and the job also involves the spark-plug tube seals, which Lexus catalogue separately. The only application list read in this build that names the 2010-2015 RX 450h for a valve cover gasket set is an aftermarket maker\'s (Fel-Pro) list for its own set - that verifies an aftermarket set exists, not a Lexus part number - and no Lexus dealer catalog page tying a Lexus gasket number for either bank to the US 2011 RX 450h was read, so no number is printed rather than guessed. Confirm bank (front vs rear cover) and whether tube seals are included, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Camshaft Position Sensor - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted - the Dual VVT-i 2GR-FXE reads camshaft position on both banks (intake and exhaust camshafts), so more than one sensor is fitted and the fault code (for example a bank/intake vs bank/exhaust code) decides which one is being replaced. Camshaft-sensor numbers circulating for 2GR engines in aftermarket cross-reference listings (Denso and other makers\' interchange lists, marketplace listings) are secondary sources, they span several different Lexus sensor numbers for different engines, and no Lexus dealer catalog page tying one of them to the US 2011 RX 450h was read in this build, so no number is printed rather than guessed. Match the number off the sensor being replaced, confirm bank and intake vs exhaust position, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Crankshaft Position Sensor - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted - it is the engine-speed/position input the hybrid system also relies on to restart the gasoline engine. Trap, stated so it is not misread: Toyota\'s own catalog page for a crank position sensor was read in full in this build, but the page text read ties that sensor to other Toyota applications and NOT to the US 2011 RX 450h, and aftermarket crank-sensor guides list several different Lexus sensor numbers for different engines and years - none of that verifies a number for this car, so no number is printed. Match the number off the sensor being replaced and confirm by VIN before ordering; on a no-start complaint, note Lexus\'s own tech tip that low 12-volt battery voltage can set crank/cam sensor circuit codes (P0335/P0340) without a failed sensor. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Coolant Temperature Sensor - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine coolant temperature sensor IS fitted - it is the 89422-family water temperature sender the ECM uses for fueling and thermal management of the gasoline engine (separate from the hybrid inverter coolant circuit, which has its own temperature monitoring - do not confuse the two systems when diagnosing). Aftermarket listings for this car\'s coolant sensor replace SEVERAL different Lexus numbers at once, which means the secondary sources do not agree on one number for the 2011 RX 450h, and no Lexus dealer catalog page tying one coolant-temperature-sensor number to this car was read in this build, so no number is printed rather than guessed. Match the number and connector off the sensor being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Knock Sensor - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> knock (knock control) sensors ARE fitted - one per bank on the V6, mounted on the cylinder block under the intake manifold, so bank 1 vs bank 2 access and the sub-harness matter to the job even where the sensors themselves match. Knock-sensor numbers circulating for Lexus V6s in aftermarket cross-references and marketplace listings span several different 89615-family numbers for different engines and generations, they do not agree on one number for the 2011 RX 450h, and no Lexus dealer catalog page tying a knock sensor number to this car was read in this build, so no number is printed rather than guessed. Confirm bank, check the sensor sub-harness before condemning a sensor, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'PCV Valve - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV (ventilation) valve IS fitted on the 2GR-FXE - it threads into a cylinder head cover and meters crankcase vapour into the intake; a stuck valve is a known vacuum-leak / crankcase-pressure suspect on this engine family, and Lexus repair guidance for cold-start misfire complaints on the 2011-2015 RX 450h treats PCV condition as part of the diagnosis. A specific PCV number for this car circulates in repair-blog part callouts, and several different 12204-family ventilation-valve numbers circulate for Toyota/Lexus V6s generally - all of those are secondary sources, they were not read on a Lexus dealer catalog page tying a number to the US 2011 RX 450h in this build, so no number is printed rather than guessed. Match the number off the valve being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine radiator IS fitted - it is the heat exchanger for the ENGINE cooling loop only. The Lexus RX 450h Owners Manual engine-compartment list names the Radiator as its own item, separate from the Power control unit coolant radiator, and the Toyota EPC for this car (US catalogue 521430, GYL1#) carries a Radiator & Water Outlet group (1603). Do not confuse it with the smaller inverter radiator in the separate power control unit loop - the two radiators are different parts and do not interchange. Radiator numbers circulating in secondary/aftermarket sources for the 2010-2015 RX 450h were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, and radiator fitment on this generation also splits by build/towing equipment in secondary sources, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Hybrid Inverter Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Hybrid Inverter Radiator - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a hybrid inverter radiator IS fitted - Lexus calls it the power control unit coolant radiator. It belongs to the INVERTER cooling loop, which is completely separate from the engine cooling loop: the 2011 RX 450h Service Manual (Operation CHARM, DTC P0A93-346, for this exact car - 2011 RX 450h AWD V6-3.5L 2GR-FXE Hybrid) states the inverter is cooled by a special cooling system consisting of an electric inverter water pump assembly, the cooling fan, and a radiator, and that this cooling system is independent of the engine cooling system; the Owners Manual engine-compartment list likewise names the Power control unit coolant radiator separately from the engine Radiator, and the Toyota EPC carries a dedicated Inverter Cooling group (8432) for this car. Trap, stated so it is not misread: the one Toyota Genuine product page read in full in this build for an inverter Radiator Assembly describes the part generically as an inverter-cooling heat exchanger but shows no fitment tying it to the 2011 RX 450h - that does NOT verify a number for this car, so its number is not printed here, and inverter-radiator numbers in aftermarket/secondary listings are not printed either. Confirm by VIN before ordering; never substitute the engine radiator for this part. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Thermostat - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted in the ENGINE cooling loop of the 2GR-FXE V6 - it is the engine coolant temperature control valve in the water inlet/outlet path covered by the Toyota EPC Radiator & Water Outlet group (1603) for this car. The inverter loop has no thermostat of its own in the sources read - do not look for a second, inverter-side thermostat. Thermostat numbers and opening-temperature cross-references circulating in aftermarket/secondary charts cover many different Toyota/Lexus engines and generations at once and were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h 2GR-FXE in this build, so no number and no opening temperature is printed. Confirm by VIN before ordering, and order the inlet gasket/seal for the joint being opened at the same time. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Radiator Cap - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a pressure cap IS fitted on this car, and the sealing arrangement needs care: the Lexus RX 450h Owners Manual coolant sections warn never to remove the coolant reservoir cap while the engine and hybrid system are hot because the cooling system may be under pressure, and the manual directs checking the engine/power control unit coolant reservoir caps when coolant drops - this car carries capped reservoirs for BOTH loops (engine and power control unit), so engine-loop and inverter-loop caps are separate service items and a cap from one loop or from another Toyota/Lexus model must not be assumed to fit the other. Cap numbers circulating in secondary/marketplace sources for this generation were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number, or a pressure rating, to the US 2011 RX 450h in this build, so no number and no pressure rating is printed. Confirm which loop the cap is for, and confirm by VIN, before ordering; never open either cap hot. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Coolant Reservoir - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant reservoirs ARE fitted - but there is no one reservoir on this car, there are TWO, one per cooling loop, and they are different parts: the Lexus RX 450h Owners Manual engine-compartment list names the Engine coolant reservoir and the Power control unit coolant reservoir as separate items, each with its own reservoir cap and its own FULL/LOW lines, and the manual checks and fills the two reservoirs separately. The engine reservoir serves the engine loop; the power control unit (inverter) reservoir serves the independent inverter loop. Reservoir numbers circulating in secondary sources, including dual-chamber tank claims for other Lexus hybrids, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed for either tank. Confirm which loop the tank is for, and confirm by VIN, before ordering - the two tanks do not interchange. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - the primary sources read split this part into two loop-specific tanks, so no single number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Cooling Fan - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric cooling fans ARE fitted - there is no engine-driven fan clutch on this car. The Lexus RX 450h Owners Manual engine-compartment list names Electric cooling fans, and the 2011 RX 450h Service Manual (Operation CHARM, DTC P0A93-346) names the cooling fan as one of the monitored components of the independent inverter cooling system as well as serving the engine radiator/condenser stack. Lexus catalogues the fan blade, the fan motor and the shroud/assembly as separate parts, and secondary sources split this generation further by towing equipment, so there is no one cooling-fan number for this entry. Fan, motor and shroud numbers circulating in secondary/aftermarket sources were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm whether the blade, the motor or the complete shroud assembly is being replaced, and confirm by VIN, before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Upper Radiator Hose - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted in the ENGINE cooling loop - in Toyota/Lexus catalogue language this is Radiator Hose No. 1, the moulded hose carrying hot coolant from the engine water outlet to the top of the engine radiator, within the Toyota EPC Radiator & Water Outlet group (1603) for this car; the Lexus RX 450h Owners Manual coolant-check text directs visually checking the radiators and hoses. It is an engine-loop hose only - the inverter loop uses its own separate, smaller cooling hoses, which are different parts and are not this hose. Upper-hose numbers circulating in secondary/aftermarket sources, including hose numbers for other Lexus V6 models that share the hose-number family, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm by VIN before ordering, and replace the hose clamps if they are deformed or corroded. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Lower Radiator Hose - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted in the ENGINE cooling loop - in Toyota/Lexus catalogue language this is Radiator Hose No. 2, the moulded hose returning cooled coolant from the bottom of the engine radiator toward the engine water inlet, within the Toyota EPC Radiator & Water Outlet group (1603) for this car; the Lexus RX 450h Owners Manual coolant-check text directs visually checking the radiators and hoses. Upper (No. 1) and lower (No. 2) hoses are different moulded shapes and do not interchange, and neither is an inverter-loop hose - the inverter loop uses its own separate, smaller cooling hoses. Lower-hose numbers circulating in secondary/aftermarket sources, including hose numbers for other Lexus V6 models that share the hose-number family, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm by VIN before ordering, and replace the hose clamps if they are deformed or corroded. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-water-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Inverter Water Pump - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Inverter Water Pump - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Inverter Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Inverter Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric inverter water pump assembly IS fitted - it circulates coolant in the INVERTER cooling loop only, which is independent of the engine cooling system. The 2011 RX 450h Service Manual (Operation CHARM, DTC P0A93-346, for this exact car - 2011 RX 450h AWD V6-3.5L 2GR-FXE Hybrid) states this directly: the inverter is cooled by a special cooling system consisting of an electric inverter water pump assembly, the cooling fan, and a radiator, independent of the engine cooling system, and the power management control ECU monitors that pump (its failure is the P0A93 inverter cooling performance fault). The Toyota EPC carries this pump in the dedicated Inverter Cooling group (8432) for this car. It is NOT the engine water pump (a separate part type, in EPC group 1601) and must never be ordered in its place. Several different pump numbers and supersessions circulate in secondary/aftermarket and used-parts sources for the 2010-2015 hybrids, and they disagree with each other; none was read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Auxiliary Water Pump - 2011 Lexus RX 450h 3.5L V6 Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Auxiliary Water Pump - NOT EQUIPPED on the 2011 RX 450h',
+rows: [
+{ brand: 'Lexus', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2011 RX 450h', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2011 RX 450h', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate auxiliary water pump on this car as a distinct fitted part. This car has exactly two coolant pumps, and each already has its own entry: the engine water pump for the engine cooling loop (Toyota EPC Water Pump group 1601) and the electric inverter water pump assembly for the independent inverter cooling loop (Toyota EPC Inverter Cooling group 8432; 2011 RX 450h Service Manual via Operation CHARM, DTC P0A93-346). The full 154-group index of the Toyota EPC United States catalogue 521430 for this car (GGL1#,GYL1#, 2008-12 to 2015-09) was read in this build and contains no auxiliary water pump group and no third coolant pump - no heater-circuit auxiliary pump is catalogued for the US 2011 RX 450h. Caution, stated so it is not misread: some aftermarket and repair-estimate catalogues loosely label the inverter water pump itself an auxiliary water pump - that is the inverter pump under another name, not a third pump, and it is covered by the inverter-water-pump entry in this batch, never by buying a second pump under this part type. Verified negative - counts as covered: this part type is not fitted to this car as a distinct part, so there is nothing separate to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Brake Rotors - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake rotors (discs) ARE fitted - the 2011 Lexus RX brochure specifications list four-wheel power-assisted discs with 12.2-in solid rear discs, and the Lexus Canada 2011 RX 450h release confirms rear disc brakes with ABS, Brake Assist and EBD. Trap, stated so it is not misread: two different rear-disc numbers circulate for this generation in secondary and marketplace sources, and the earlier whole-car research for this same car already logged that exact OEM conflict and held this part - the conflicting candidates were NOT read on a parts.lexus.com or Lexus dealer catalog page tying either one to the US 2011 RX 450h in this build, so neither number is printed here as this car number. The rear disc also carries the parking-brake drum surface for the pedal parking brake, so a front disc or a disc without the correct drum hat does not substitute. Confirm by VIN before ordering, and replace rear rotors as an axle pair. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Brake Caliper - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted at all four wheels - the Lexus Pressroom 2011 RX 450h release states the car stops with two-piston front caliper brakes, and the brochure specifications list four-wheel power-assisted discs, so front calipers are two-piston units and the rear calipers are separate, different parts; left and right can also differ. Caliper numbers circulating in secondary/aftermarket sources for the 2010-2015 RX cars were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm axle (front vs rear), side, and by VIN before ordering, and note this hybrid bleeds and actuates its brakes through the electronically controlled brake system - follow the Lexus service procedure, not a conventional-car bleed routine. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Brake Hose - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted - they carry hydraulic pressure from the body hard lines to each caliper, and the 2011 RX 450h Owners Manual states the brake system consists of 3 individual hydraulic systems, which is the electronically controlled hybrid brake layout, not the simpler two-circuit layout of the non-hybrid RX 350. Hoses split by corner (front vs rear, left vs right) and by length and fitting, so there is no one hose number for this car. Hose numbers circulating in secondary/aftermarket sources were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm corner and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Brake Master Cylinder - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted, but on this hybrid it is part of the Electronically Controlled Braking system, not a conventional standalone master cylinder of the non-hybrid type: the Lexus Pressroom 2011 RX 450h release states ECB2 translates brake pedal stroke speed and pressure to generate the precise amount of hydraulic pressure needed, and the Owners Manual describes a brake system of 3 individual hydraulic systems with a power brake assist function. Do not order an RX 350 master cylinder for this car on the assumption the two interchange - the hybrid unit works with the ECB stroke sensor and assist hardware. The official parts.lexus.com Brake Master Cylinder category page opened in this build returned only a dealer/vehicle selector and no number tied to this car, and no Lexus dealer catalog page tying a master cylinder number to the US 2011 RX 450h was read, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Brake Booster - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power brake assist IS fitted, but it is the hybrid electronically controlled assist, not a plain engine-vacuum booster of the non-hybrid type: the Lexus Pressroom 2011 RX 450h release says brake feel on the RX 450h is enhanced by optimizing booster output characteristics alongside ECB2, the Lexus Canada release describes an electronically controlled hydraulic braking system with integrated regenerative braking, and the Owners Manual warns specifically about the power brake assist function not operating. Assist hardware on this car is therefore catalogued as part of the ECB brake system and splits by component, so no single conventional booster number is asserted here. The official parts.lexus.com Brake Booster & Vacuum Tube category page surfaced in this build returned no number tied to the US 2011 RX 450h, and no Lexus dealer catalog page tying a booster or assist-unit number to this car was read, so no number is printed. Confirm which assist component has failed and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'ABS Wheel Speed Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted, one at each wheel - the 2011 Lexus RX brochure specifications describe a four-sensor, four-channel Anti-lock Braking System (ABS), and the Lexus Pressroom release states VDIM governs ABS, Brake Assist, VSC and TRAC, all of which read wheel speed. The four sensors split by corner and by harness length/routing, and on this AWD hybrid the rear sensors also serve the rear motor drive control, so front and rear sensors are not interchangeable and there is no one sensor number for this car. Sensor numbers circulating in secondary/aftermarket sources were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm corner (front/rear, left/right) and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Electric Parking Brake Actuator - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Electric Parking Brake Actuator - NOT EQUIPPED on the 2011 RX 450h',
+rows: [
+{ brand: 'Lexus', part: 'Electric Parking Brake Actuator - NOT EQUIPPED on the 2011 RX 450h', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Electric Parking Brake Actuator - NOT EQUIPPED on the 2011 RX 450h', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no electric parking brake actuator on this car, because the 2011 RX 450h does not have an electric parking brake at all. The 2011 Lexus RX 450h Owners Manual (RX450h_U) proves the fitted system on its face: its Pictorial index lists a "Parking brake pedal" (P. 183), its contents list a pedal Parking brake section in Driving procedures, and the same pedal procedure appears across this generation - to set the parking brake, fully depress the parking brake pedal with the left foot while depressing the brake pedal with the right foot, and depressing the pedal again releases it. That is a mechanical foot-operated pedal-and-cable parking brake acting on the rear brakes; there is no parking brake switch, no electric actuator motor on either rear caliper, and no electric parking brake control unit on this car. Electric parking brake actuators belong to later Lexus generations. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'strut-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Strut Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front strut assemblies ARE fitted - the 2011 Lexus RX brochure specifications list the front suspension as Independent MacPherson struts with inversely wound coil springs and gas-pressurized shock absorbers, so the front of this car is a strut design (the rear is a double-wishbone layout with separate shock absorbers, not struts - do not order a rear strut for this car). Front struts split by side, and this generation was also offered with an optional electronically controlled air suspension on higher grades, whose front units are entirely different parts from the standard coil-spring struts - so there is no one strut number for a 2011 RX 450h without knowing side and suspension type. Strut numbers circulating in secondary/aftermarket sources were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm side, standard vs air suspension, and by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> control arms ARE fitted front and rear, but there is no one control-arm number for this car - the layout splits by axle and by arm: the front MacPherson suspension uses a lower control arm on each side, while the rear double-wishbone suspension (2011 Lexus RX brochure specifications; Lexus Canada 2011 release) uses multiple links/arms per side, and front and rear arms do not interchange; the optional air suspension also affects fitment on this generation. Control-arm numbers circulating in secondary/aftermarket sources and kit listings were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm axle, position (lower vs the specific rear arm), side, and by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Sway Bar Link - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar (stabilizer bar) links ARE fitted front and rear - the 2011 Lexus RX brochure specifications list a stabilizer bar in both the front MacPherson strut suspension and the rear double-wishbone suspension, and each bar connects to the suspension through link rods. Front and rear links are different lengths and different parts, so there is no one link number for this car. Link numbers in aftermarket cross-reference charts for this generation point at shared Toyota/Lexus applications and were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm front vs rear and confirm by VIN before ordering; links are normally replaced as an axle pair. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Fuel Pump - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (VERIFIED)',
+oemBrand: 'Lexus', oemPart: 'Fuel Pump - Lexus 23221-31370',
+rows: [
+{ brand: 'Lexus', part: 'Fuel Pump - Lexus 23221-31370', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Fuel Pump - Lexus 23221-31370', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified:</b> the in-tank electric fuel pump (pump motor) for this car is Lexus <b>23221-31370</b>, read in a primary Lexus source in this build: Lexus Service Bulletin L-SB-0155-11 Rev1 (applicability 2010-2013 RX 450h, USA) lists in its Parts Information table "23221-31370, Same, Pump, Fuel, Qty 1" - previous and current number the same, so there is no supersession to chase on this line. Scope the number correctly: 23221-31370 is the PUMP itself, not the whole tank unit - the same bulletin lists the fuel suction plate sub-assembly separately as 77024-48020, the fuel pump filter separately (see the fuel-filter entry), and its repair procedure replaces the pump, the fuel pump filter, the suction plate and the fuel tank solenoid main valve assembly together, so budget those companion parts rather than expecting one box to contain them all. Trap, stated so it is not misread: a different 23220-series pump number circulates for the NON-hybrid RX 350 (2GR-FE) - the hybrid 2GR-FXE car takes the bulletin number above; do not carry a gasoline RX 350 pump number onto this car. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Fuel Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (VERIFIED - in-tank fuel pump filter, not a serviceable inline filter)',
+oemBrand: 'Lexus', oemPart: 'Fuel Filter (Fuel Pump Filter, in-tank) - Lexus 23217-31131',
+rows: [
+{ brand: 'Lexus', part: 'Fuel Filter (Fuel Pump Filter, in-tank) - Lexus 23217-31131', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Fuel Filter (Fuel Pump Filter, in-tank) - Lexus 23217-31131', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified, with the design stated plainly:</b> this car has NO external inline fuel filter to change on a schedule. Its fuel filter is the in-tank FUEL PUMP FILTER inside the fuel tank, serviced only by opening the fuel pump / fuel suction assembly. Lexus Service Bulletin L-SB-0155-11 Rev1 (applicability 2010-2013 RX 450h, USA), read in full in this build, lists it in Parts Information as "Filter, Fuel Pump" - previous part number 23217-31130, CURRENT part number <b>23217-31131</b> - and its repair notes place the filter inside the fuel filter housing assembly in the tank, with the pump pressure-port O-ring and spacer checked against the suction plate when it is opened. The same bulletin replaces this filter together with the fuel pump (23221-31370) and the suction plate when the assembly is serviced, and no scheduled fuel-filter replacement interval for this car was read in any primary source in this build - treat it as an in-tank, replace-on-service part, not a routine maintenance filter, and do not let anyone sell an inline filter change for this car. Its seal is listed in the same table as Seal, Fuel Pump Filter 23239-21010. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Fuel Injector - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> port fuel injectors ARE fitted - six, one per cylinder, on the 3.5L V6 2GR-FXE (the engine is a sequential multiport fuel-injection Atkinson-cycle V6, and the factory service manual material read in this build works the SFI system and its injectors throughout). But no Lexus dealer catalog page, Lexus bulletin or Denso catalog page tying ONE injector number to the US 2011 RX 450h was read in this build, and the numbers circulating in secondary sources for this car CONFLICT with each other - one secondary article quotes one injector number as cited by a Lexus cold-start-misfire bulletin while its own supersession note names a different injector number, and aftermarket listings quote still other 23209/23250-series numbers shared with the direct-injection 2GR-FSE cars, whose injectors are not this port-injection engine\'s part. A conflicted secondary record is exactly what the verified-only rule exists to stop, so no number is printed. Match the number off the injector being replaced and confirm by VIN before ordering; the job takes six. Held honestly: no number for this part was verified in a primary Lexus/Toyota/Denso source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM) - no primary source tying a number to the 2011 RX 450h 2GR-FXE was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Throttle Body - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted - Lexus calls it the THROTTLE WITH MOTOR BODY ASSEMBLY: there is no throttle cable, the motor drives the throttle valve, and Lexus USA Newsroom\'s 2011 RX 450h release describes the electronic throttle control system working with VDIM, while the factory service manual material read in this build (P3191 inspection procedure) directs inspection of the throttle with motor body assembly by that name. No Lexus dealer catalog page tying a throttle body number to the US 2011 RX 450h 2GR-FXE was read in this build - the Toyota catalog throttle page surfaced was for a different, later car, and the 22030-series numbers in aftermarket guides for this car are shared with the non-hybrid 2GR-FE RX 350/ES 350 applications and were not read on a primary Lexus page for the hybrid, so no number is printed. The throttle motor is not serviced separately - the assembly is replaced as a unit. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Mass Air Flow Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted - Lexus calls it the MASS AIR FLOW METER SUB-ASSEMBLY, a hot-wire (heated platinum wire) sensor in the intake tract, and the factory service manual material read in this build (P0102/P0103, 2GR-FXE ENGINE CONTROL: SFI SYSTEM) describes it in those terms: it measures the air flowing through the throttle valve and the ECM uses it to set fuel injection time and air-fuel ratio. No Lexus dealer catalog page or Denso catalog page tying a MAF number to the US 2011 RX 450h was read in this build - the 22204-series numbers in aftermarket listings for this car disagree with each other (different listings quote different 22204 numbers for the same application), so none is printed. Try MAF cleaning and the manual\'s circuit checks before replacing, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota/Denso source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Oxygen Sensor Upstream (Air/Fuel Ratio Sensor, Sensor 1) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Oxygen Sensor Upstream (Air/Fuel Ratio Sensor) - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Oxygen Sensor Upstream (Air/Fuel Ratio Sensor) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Oxygen Sensor Upstream (Air/Fuel Ratio Sensor) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the upstream sensors ARE fitted, one per bank, but on this engine the upstream position is NOT a conventional oxygen sensor - it is an AIR FUEL RATIO SENSOR (Sensor 1), a planar wideband-type sensor with an integrated heater, and the factory service manual material read in this build says so on its face (P0031/P0032/P0051/P0052/P101D/P103D, 2GR-FXE ENGINE CONTROL: SFI SYSTEM: "Although the DTC titles include oxygen sensor, these DTCs relate to the air fuel ratio sensor"). Bank 1 Sensor 1 and Bank 2 Sensor 1 are separate positions on the two exhaust manifolds and are not assumed interchangeable. No Lexus dealer catalog page or Denso catalog page tying an A/F sensor number to the US 2011 RX 450h, by bank, was read in this build - the 89467-series and Denso 234-series numbers in secondary articles and marketplace listings for this car were not read in a primary source and are not printed; an ordinary narrowband oxygen sensor in this position is the wrong part type. Confirm bank and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota/Denso source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Oxygen Sensor Downstream (Heated Oxygen Sensor, Sensor 2) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Oxygen Sensor Downstream (Heated Oxygen Sensor) - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Oxygen Sensor Downstream (Heated Oxygen Sensor) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Oxygen Sensor Downstream (Heated Oxygen Sensor) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> downstream heated oxygen sensors ARE fitted - the factory service manual material read in this build (P0037/P0038/P0057/P0058/P0141/P0161, 2GR-FXE ENGINE CONTROL: SFI SYSTEM) describes the heated oxygen sensor as located BEHIND the three-way catalytic converter, detecting exhaust oxygen concentration so the ECM can trim fuel injection after the converter, and defines Sensor 2 as the sensor mounted behind the three-way catalytic converter and located far from the engine assembly; Bank 1 Sensor 2 and Bank 2 Sensor 2 are separate positions. Do not confuse this position with the upstream one: upstream (Sensor 1) on this engine is an air fuel ratio sensor, a different part type - the two do not interchange. No Lexus dealer catalog page or Denso catalog page tying a downstream sensor number to the US 2011 RX 450h, by bank, was read in this build, so no number is printed. Confirm bank and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota/Denso source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Catalytic Converter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Catalytic Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Catalytic Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> catalytic converters ARE fitted, and there is no one converter number for this car - the exhaust carries THREE-WAY catalytic converters in more than one position: the factory service manual material read in this build works with an EXHAUST MANIFOLD CONVERTER on the engine (the P0401 procedure inspects the pipes between the exhaust manifold converter and the EGR valve assembly) and the three-way catalytic converter ahead of the downstream oxygen sensors, the two banks are separate manifold/converter assemblies, and Lexus USA Newsroom\'s 2011 release adds that the exhaust heat-recovery unit sits in the exhaust pipe behind the catalytic converter. Bank 1 vs Bank 2 (radiator side vs firewall side), manifold-converter vs underfloor converter, and the car\'s emissions certification (this car is SULEV in California, Tier 2 Bin 3 elsewhere, per the same Lexus release) all change the correct part, and no Lexus dealer catalog page tying a converter number to the US 2011 RX 450h, by bank and position, was read in this build - converter numbers in aftermarket catalogues are not printed. A P0420/P0430 code alone does not prove a converter is bad - diagnose the sensors and for misfire/fuel causes first. Confirm bank, position and emissions certification by VIN before ordering. Held honestly: no single number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM) - the sources read split the part by bank and position, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Alternator - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Alternator - NOT EQUIPPED on the 2011 RX 450h hybrid',
+rows: [
+{ brand: 'Lexus', part: 'Alternator - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Alternator - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no conventional alternator on this car. Lexus USA Newsroom\'s 2011 RX 450h release, read in full in this build, describes the Lexus Hybrid Drive charging path instead: the engine-driven motor-generator MG1 "is a starter and can charge the battery pack or power other electric motors as needed," a boost converter raises the 288V Ni-MH battery voltage to 650V DC and the inverter in the power control unit converts it for the motor-generators, and the accessories a belt-driven alternator car runs off the engine - power-steering pump, water pump and air-conditioning compressor - "are driven electrically rather than by the engine" on this car. The 12-volt system is supplied through the hybrid power control unit (its DC-DC converter function), not by a belt-driven alternator, and there is no alternator to test, rebuild or replace - a 12-volt charging complaint on this car is diagnosed in the hybrid system (inverter/power control unit, DC-DC output, 12-volt battery), not by ordering an alternator. Do not carry the non-hybrid RX 350\'s alternator onto this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Starter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (NOT EQUIPPED)',
+oemBrand: 'Lexus', oemPart: 'Starter - NOT EQUIPPED on the 2011 RX 450h hybrid',
+rows: [
+{ brand: 'Lexus', part: 'Starter - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Starter - NOT EQUIPPED on the 2011 RX 450h hybrid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no conventional starter motor on this car. Lexus USA Newsroom\'s 2011 RX 450h release, read in full in this build, states the starting arrangement in one sentence: "MG1, the engine-driven generator, is a starter" - the MG1 motor-generator inside the hybrid transaxle cranks the 2GR-FXE engine through the planetary gear set when the hybrid system calls for the engine to start, which is also why this car starts its engine silently, with no starter-motor crank sound, and why the same release notes the two-step flywheel damper absorbing "the minor vibration produced when the gasoline engine starts and stops." There is no starter motor, no starter solenoid and no ring-gear starter drive to replace - a no-start / no-crank complaint on this car is diagnosed in the hybrid system (12-volt battery and READY state, hybrid control, MG1/inverter), not by ordering a starter. Do not carry the non-hybrid RX 350\'s starter motor onto this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
 }
-], [632,633,634,1286,1287,1288,1289,1290,1291,1292,1293,1294,1295,1296,1297,1298]);
+], [632,633,634,1286,1287,1288,1289,1290,1291,1292,1293,1294,1295,1296,1297,1298,26483,26484,26485,26486,26487,26488,26489,26490,26491,26492,26493,26494,26495,26496,26497,26498,26499,26500,26501,26502,26503,26504,26505,26506,26507,26508,26509,26510,26511,26512,26513,26514,26515,26516,26517,26518,26519,26520,26521,26522]);

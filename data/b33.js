@@ -874,5 +874,15 @@ rows: [
 { brand: 'Honda', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a radiator (cooling system pressure) cap IS fitted. Candidate numbers in circulation conflict between cap generations for this car, and none was read on a US primary source in this build - the cap pressure rating is printed on the cap on the car; match it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Radiator Cap - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a pressure cap IS fitted on this car, and the sealing arrangement needs care: the Lexus RX 450h Owners Manual coolant sections warn never to remove the coolant reservoir cap while the engine and hybrid system are hot because the cooling system may be under pressure, and the manual directs checking the engine/power control unit coolant reservoir caps when coolant drops - this car carries capped reservoirs for BOTH loops (engine and power control unit), so engine-loop and inverter-loop caps are separate service items and a cap from one loop or from another Toyota/Lexus model must not be assumed to fit the other. Cap numbers circulating in secondary/marketplace sources for this generation were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number, or a pressure rating, to the US 2011 RX 450h in this build, so no number and no pressure rating is printed. Confirm which loop the cap is for, and confirm by VIN, before ordering; never open either cap hot. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26065,26312]);
+], [26065,26312,26496]);

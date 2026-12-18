@@ -701,5 +701,15 @@ rows: [
 { brand: 'Honda', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake calipers ARE fitted at all four corners, and left and right - and front and rear - are different parts. General-market catalog pages for this generation list multiple left-front options alone, with no US-market selection confirmed in this build, so no caliper number is printed; confirm corner and side by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Brake Caliper - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted at all four wheels - the Lexus Pressroom 2011 RX 450h release states the car stops with two-piston front caliper brakes, and the brochure specifications list four-wheel power-assisted discs, so front calipers are two-piston units and the rear calipers are separate, different parts; left and right can also differ. Caliper numbers circulating in secondary/aftermarket sources for the 2010-2015 RX cars were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm axle (front vs rear), side, and by VIN before ordering, and note this hybrid bleeds and actuates its brakes through the electronically controlled brake system - follow the Lexus service procedure, not a conventional-car bleed routine. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25883,26114,26323]);
+], [25883,26114,26323,26504]);

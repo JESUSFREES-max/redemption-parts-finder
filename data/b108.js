@@ -408,7 +408,7 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C condenser IS fitted at the front of the car as part of the air conditioning system fitted to every 2016 CR-V trim (Honda Newsroom 2016 CR-V Specifications & Features, as above). Condenser numbers circulating in secondary sources for the 2012-2016 cars were not read on a Honda dealer catalog page tying them to the US 2016 CR-V 2.4L in this build, and no American Honda bulletin read in this build names a condenser number for this car - the condenser warranty extensions in the sources read cover other models/years, not this car. So no number is printed. Confirm by VIN before ordering, and note the receiver/drier arrangement for this generation before ordering a condenser alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25893,26243,26478]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

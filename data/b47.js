@@ -697,7 +697,7 @@ rows: [
 companion: '<b>Held honestly:</b> a torque converter IS fitted - Honda service information describes this CVT as an electronically controlled automatic transmission with a torque converter, drive and driven pulleys and a steel belt. The converter is normally serviced with the transaxle, not as a first-line separate part. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25898,26183,26335]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Throttle Body — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -717,5 +717,15 @@ rows: [
 { brand: 'Honda', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a throttle body IS fitted - an electronic one. Honda Newsroom lists a Drive-by-Wire Throttle System for every 2016 CR-V trim, Honda service information describes the electronic throttle control system (ETCS) with the throttle electronically controlled by the PCM, and the 2016 Owners Manual emissions parts list covers the Throttle Body, Throttle Position Sensor and Throttle Actuator for this car. There is no throttle cable. The candidate numbers in circulation (the 16400-5A2-A01 / A02 family) were read in this build only on an Acura ILX/TLX dealer catalog page and in aftermarket listings - no Honda catalog page tying one number to the 2016 CR-V 2.4L was read, so no number is printed. Its gasket is covered separately under throttle-body-gasket. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Throttle Body - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Throttle Body - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Throttle Body - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electronic throttle body IS fitted - Lexus calls it the THROTTLE WITH MOTOR BODY ASSEMBLY: there is no throttle cable, the motor drives the throttle valve, and Lexus USA Newsroom\'s 2011 RX 450h release describes the electronic throttle control system working with VDIM, while the factory service manual material read in this build (P3191 inspection procedure) directs inspection of the throttle with motor body assembly by that name. No Lexus dealer catalog page tying a throttle body number to the US 2011 RX 450h 2GR-FXE was read in this build - the Toyota catalog throttle page surfaced was for a different, later car, and the 22030-series numbers in aftermarket guides for this car are shared with the non-hybrid 2GR-FE RX 350/ES 350 applications and were not read on a primary Lexus page for the hybrid, so no number is printed. The throttle motor is not serviced separately - the assembly is replaced as a unit. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26160,26406]);
+], [26160,26406,26516]);

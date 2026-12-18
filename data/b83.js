@@ -732,5 +732,15 @@ rows: [
 { brand: 'Honda', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ECT sensors ARE fitted - Honda service information for this car names ECT Sensor 1 (engine) and a radiator ECT Sensor 2. Aftermarket cross lists group three different Honda numbers as interchangeable for this sensor family, which is exactly why none is printed from them; the two positions are not assumed to share a number. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Coolant Temperature Sensor - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine coolant temperature sensor IS fitted - it is the 89422-family water temperature sender the ECM uses for fueling and thermal management of the gasoline engine (separate from the hybrid inverter coolant circuit, which has its own temperature monitoring - do not confuse the two systems when diagnosing). Aftermarket listings for this car\'s coolant sensor replace SEVERAL different Lexus numbers at once, which means the secondary sources do not agree on one number for the 2011 RX 450h, and no Lexus dealer catalog page tying one coolant-temperature-sensor number to this car was read in this build, so no number is printed rather than guessed. Match the number and connector off the sensor being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25863,26048,26342]);
+], [25863,26048,26342,26490]);

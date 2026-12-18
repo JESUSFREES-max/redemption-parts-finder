@@ -712,7 +712,7 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23099,23100,23242]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'fuel-injector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -732,5 +732,15 @@ rows: [
 { brand: 'Honda', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> fuel injectors ARE fitted - four of them, and they are DIRECT injectors: Honda Newsroom lists Fuel Injection: Direct for every 2016 CR-V trim, and the 2016 Owners Manual emissions parts list covers Fuel injectors and the Fuel Rail & Fuel Lines for this car. These are high-pressure injectors that spray straight into the combustion chambers, fed by the cam-driven high-pressure pump - they are NOT the port injectors of the 2012-2014 CR-V. Trap: the Honda dealer catalog page read in this build for 16450-R5A-A01 calls it a CR-V Type 1 injector but does not tie it to the 2016 direct-injection car, and the direct-injection set numbers in circulation come from non-Honda sources only, so no injector number is printed - buy the quantity the job needs (a full set is four) only after a VIN-level catalog confirmation. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Fuel Injector - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> port fuel injectors ARE fitted - six, one per cylinder, on the 3.5L V6 2GR-FXE (the engine is a sequential multiport fuel-injection Atkinson-cycle V6, and the factory service manual material read in this build works the SFI system and its injectors throughout). But no Lexus dealer catalog page, Lexus bulletin or Denso catalog page tying ONE injector number to the US 2011 RX 450h was read in this build, and the numbers circulating in secondary sources for this car CONFLICT with each other - one secondary article quotes one injector number as cited by a Lexus cold-start-misfire bulletin while its own supersession note names a different injector number, and aftermarket listings quote still other 23209/23250-series numbers shared with the direct-injection 2GR-FSE cars, whose injectors are not this port-injection engine\'s part. A conflicted secondary record is exactly what the verified-only rule exists to stop, so no number is printed. Match the number off the injector being replaced and confirm by VIN before ordering; the job takes six. Held honestly: no number for this part was verified in a primary Lexus/Toyota/Denso source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM) - no primary source tying a number to the 2011 RX 450h 2GR-FXE was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26404]);
+], [26158,26404,26515]);

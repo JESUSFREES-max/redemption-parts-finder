@@ -1206,5 +1206,15 @@ rows: [
 { brand: 'Honda', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted at all four corners - Honda Newsroom 2016 CR-V Specifications & Features lists power-assisted ventilated front disc / solid rear disc brakes (11.7 in / 12.0 in 2WD, 11.8 in / 12.0 in AWD) with ABS, EBD and Brake Assist on every trim, and each caliper is fed by a flexible hose. Front-left, front-right and rear hoses are different parts, and no Honda dealer catalog page confirming one hose number for the 2016 car was read in this build (the AutoNation Parts hose page read in this build was for the Honda Fit, not this CR-V), so no number is printed - confirm corner and side by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Brake Hose - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted - they carry hydraulic pressure from the body hard lines to each caliper, and the 2011 RX 450h Owners Manual states the brake system consists of 3 individual hydraulic systems, which is the electronically controlled hybrid brake layout, not the simpler two-circuit layout of the non-hybrid RX 350. Hoses split by corner (front vs rear, left vs right) and by length and fitting, so there is no one hose number for this car. Hose numbers circulating in secondary/aftermarket sources were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm corner and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25884,26115,26386]);
+], [25884,26115,26386,26505]);

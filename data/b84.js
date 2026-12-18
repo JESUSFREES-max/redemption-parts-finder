@@ -952,5 +952,15 @@ rows: [
 { brand: 'Honda', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant reserve tank IS fitted - the Owners Manual describes checking it at its MIN/MAX marks, and the coolant change capacity in batch 1369 (1.66 US gal) includes 0.16 US gal remaining in this reserve tank. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Coolant Reservoir - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant reservoirs ARE fitted - but there is no one reservoir on this car, there are TWO, one per cooling loop, and they are different parts: the Lexus RX 450h Owners Manual engine-compartment list names the Engine coolant reservoir and the Power control unit coolant reservoir as separate items, each with its own reservoir cap and its own FULL/LOW lines, and the manual checks and fills the two reservoirs separately. The engine reservoir serves the engine loop; the power control unit (inverter) reservoir serves the independent inverter loop. Reservoir numbers circulating in secondary sources, including dual-chamber tank claims for other Lexus hybrids, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed for either tank. Confirm which loop the tank is for, and confirm by VIN, before ordering - the two tanks do not interchange. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - the primary sources read split this part into two loop-specific tanks, so no single number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25868,26066,26313]);
+], [25868,26066,26313,26497]);

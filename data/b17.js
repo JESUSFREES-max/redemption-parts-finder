@@ -585,8 +585,18 @@ rows: [
 { brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted - TWO of them, Sensor A and Sensor B, per Honda service information for this engine, and both appear in the Owners Manual emissions parts list. A and B are different positions; do not order a single sensor without knowing which one the code names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Camshaft Position Sensor - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted - the Dual VVT-i 2GR-FXE reads camshaft position on both banks (intake and exhaust camshafts), so more than one sensor is fitted and the fault code (for example a bank/intake vs bank/exhaust code) decides which one is being replaced. Camshaft-sensor numbers circulating for 2GR engines in aftermarket cross-reference listings (Denso and other makers\' interchange lists, marketplace listings) are secondary sources, they span several different Lexus sensor numbers for different engines, and no Lexus dealer catalog page tying one of them to the US 2011 RX 450h was read in this build, so no number is printed rather than guessed. Match the number off the sensor being replaced, confirm bank and intake vs exhaust position, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25861,26046,26306]);
+], [25861,26046,26306,26488]);
 RPF_REGISTER("g|1948", [
 {
 partId: 'crankshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -607,8 +617,18 @@ rows: [
 { brand: 'Hyundai', part: 'Crankshaft Position Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a crankshaft position sensor is fitted (this car was booked for a crank/no-start diagnostic — this sensor is on the suspect list), but no number for it was verified in a primary Hyundai source read in this build; secondary cross-references alone do not settle it. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Crankshaft Position Sensor - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted - it is the engine-speed/position input the hybrid system also relies on to restart the gasoline engine. Trap, stated so it is not misread: Toyota\'s own catalog page for a crank position sensor was read in full in this build, but the page text read ties that sensor to other Toyota applications and NOT to the US 2011 RX 450h, and aftermarket crank-sensor guides list several different Lexus sensor numbers for different engines and years - none of that verifies a number for this car, so no number is printed. Match the number off the sensor being replaced and confirm by VIN before ordering; on a no-start complaint, note Lexus\'s own tech tip that low 12-volt battery voltage can set crank/cam sensor circuit codes (P0335/P0340) without a failed sensor. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25862,26047]);
+], [25862,26047,26489]);
 RPF_REGISTER("g|2024", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -641,7 +661,7 @@ rows: [
 companion: '<b>Held honestly:</b> blend / air-mix actuators ARE fitted - in Honda terminology these are the AIR MIX CONTROL MOTORS that move the blend doors. American Honda TSB 14-063 proves the layout on the earlier cars in this generation: its inspection procedure tests the Drivers Air Mix Control Motor and the Passengers Air Mix Motor separately. On this 2016 car the count splits by trim/climate system - Honda Newsroom 2016 CR-V Specifications & Features lists single-zone Air Conditioning with Air-Filtration on LX/SE/EX and Dual-Zone Automatic Climate Control on EX-L/Touring only, so a dual-zone car has separate driver/passenger air-mix motors and a single-zone car does not take the same set - and there is also a separate mode motor, which is a different part type. No Honda source read in this build names an air-mix motor number for the 2016 CR-V, and the AutoNation Parts blend door actuator pages surfaced were for other Honda models - so no number is printed, and no single number could settle this generic entry without trim and side. Confirm trim, side (driver vs passenger) and function (air-mix vs mode) by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247,26481]);
-RPF_REGISTER("g|2041", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

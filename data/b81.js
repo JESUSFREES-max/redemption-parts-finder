@@ -1271,5 +1271,15 @@ rows: [
 { brand: 'Hyundai', part: 'ABS Wheel Speed Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the MD service manual ESC specifications prove the sensor type — a 4-channel, 4-sensor system with ACTIVE wheel speed sensors (supply voltage DC 4.5 ~ 20 V; tone wheel front 46 teeth, rear 47 teeth; air gap 0.4 ~ 1.0 mm) (Hyundai Elantra MD service manual, Brake System Specifications (ESC), read in this build) — but the manual prints no part numbers, and front vs rear (and left vs right) sensor numbers were not verified in a primary source. Confirm position and side by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'ABS Wheel Speed Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted, one at each wheel - the 2011 Lexus RX brochure specifications describe a four-sensor, four-channel Anti-lock Braking System (ABS), and the Lexus Pressroom release states VDIM governs ABS, Brake Assist, VSC and TRAC, all of which read wheel speed. The four sensors split by corner and by harness length/routing, and on this AWD hybrid the rear sensors also serve the rear motor drive control, so front and rear sensors are not interchangeable and there is no one sensor number for this car. Sensor numbers circulating in secondary/aftermarket sources were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm corner (front/rear, left/right) and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25921,26118]);
+], [25921,26118,26508]);

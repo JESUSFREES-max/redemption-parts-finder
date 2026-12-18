@@ -699,5 +699,15 @@ rows: [
 { brand: 'Honda', part: 'Thermostat — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Fitted, number held:</b> a thermostat IS equipped — factory test data puts the start-to-open range at 169-176 F, fully open at 194 F. But no Honda catalog page read in this build pins the K24W9 CR-V thermostat number, and the candidates circulating in aftermarket sources conflict (numbers traced to older Honda engines). Held honestly: no number for this part was verified in a primary Honda source read in this build, so none is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Thermostat - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted in the ENGINE cooling loop of the 2GR-FXE V6 - it is the engine coolant temperature control valve in the water inlet/outlet path covered by the Toyota EPC Radiator & Water Outlet group (1603) for this car. The inverter loop has no thermostat of its own in the sources read - do not look for a second, inverter-side thermostat. Thermostat numbers and opening-temperature cross-references circulating in aftermarket/secondary charts cover many different Toyota/Lexus engines and generations at once and were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h 2GR-FXE in this build, so no number and no opening temperature is printed. Confirm by VIN before ordering, and order the inlet gasket/seal for the joint being opened at the same time. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20680,25852,26061,26293]);
+], [20680,25852,26061,26293,26495]);
