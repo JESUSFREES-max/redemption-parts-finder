@@ -872,9 +872,19 @@ rows: [
 { brand: 'Subaru', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether this car carries a separate engine-driven vacuum pump with its own gasket, versus intake-manifold vacuum for the brake booster, was not verified in a primary source read in this build, so no pump or gasket form is printed - confirm the hardware on the car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Vacuum Pump Gasket - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a separate vacuum pump and gasket are fitted on this car in the form this part type assumes was not verified in this build (brake vacuum on this car is engine-manifold sourced in the form catalogued here) - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25985,26090,26610,26744]);
-RPF_REGISTER("g|2045", [
+], [25985,26090,26610,26744,26941]);
+RPF_REGISTER("g|2046", [
 {
 partId: 'radiator-cap', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Cap — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -916,7 +926,7 @@ rows: [
 companion: '<b>Held honestly:</b> a radiator cap IS fitted (the manual\'s engine-compartment overview names the radiator cap and the separate coolant reservoir); its pressure rating and number were not verified in a primary source read in this build, so neither is printed - match the rating on the old cap exactly. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26065,26312,26496,26737]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

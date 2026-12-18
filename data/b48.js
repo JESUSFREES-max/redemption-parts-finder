@@ -430,9 +430,19 @@ rows: [
 { brand: 'Subaru', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine mounts ARE fitted (the flat-four sits on left/right mounts plus a pitch stopper); their numbers and forms were not verified in this build - a failed mount is confirmed by movement / torn rubber inspection, then ordered by position and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Engine Mount - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted; their numbers by position were not verified in this build - a mount is condemned on collapse/tear and vibration evidence, ordered by position. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26043,26304,26486,26697]);
-RPF_REGISTER("g|2043", [
+], [25859,26043,26304,26486,26697,26914]);
+RPF_REGISTER("g|2044", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -472,5 +482,15 @@ rows: [
 { brand: 'Subaru', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a PCV valve IS fitted and is a real oil-consumption / leak watch item on this engine; its number for the 2017 car was not verified in this build (the verified 11810AA200 record in this catalog is scoped 2019 only and is NOT extended to 2017 here), so no number is printed - order by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'PCV Valve - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted; its number was not verified in this build - a PCV fault is proven by the rattle/flow check and oil-consumption evidence before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26057,26309,26492,26711]);
+], [26057,26309,26492,26711,26928]);

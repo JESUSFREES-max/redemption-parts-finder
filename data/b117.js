@@ -822,7 +822,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
 }
 ], [22748,22797]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2104", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Specifications - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

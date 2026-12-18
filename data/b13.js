@@ -404,7 +404,7 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23018,23175]);
-RPF_REGISTER("g|2067", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Catalytic Converter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -446,7 +446,7 @@ rows: [
 companion: '<b>Held honestly:</b> catalytic converters ARE fitted in the exhaust (front converter integrated with the manifold area on this engine family); their numbers by position were not verified in this build - a converter is condemned on efficiency/backpressure evidence, never on a code alone, and ordered by position and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26169,26415,26520,26813]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2095", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -468,7 +468,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric rack & pinion steering gear IS fitted (electric power-assist per Subaru\'s specifications); its number was not verified in this build - a rack is condemned on play / assist-fault evidence proven by diagnosis, then ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26618,26786]);
-RPF_REGISTER("g|2095", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

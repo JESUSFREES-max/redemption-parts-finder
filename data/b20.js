@@ -604,7 +604,29 @@ rows: [
 companion: 'Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run): <b>GTI S models come standard with performance LED headlights, with Daytime Running Lights (DRLs) and mechanical Adaptive Front-lighting System (AFS) with dynamic cornering lights and integrated static cornering lights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level. Assembly numbers split by side and equipment and are HELD by VIN. <b>Trap:</b> a halogen or HID bulb bought for an LED car fits nothing. Grey rows.'
 }
 ], [22467,22632,22663]);
-RPF_REGISTER("g|2090", [
+RPF_REGISTER("g|2089", [
+{
+partId: 'ac-refrigerant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'A/C Refrigerant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the A/C system is charged with refrigerant of the type and weight printed on the car\'s own underhood A/C label; that label was not read in this build and no primary Lexus source read in this build states the type or charge weight for the US 2011 RX 450h, so neither is printed here rather than assumed from other Lexus models - read the underhood label on the actual car before charging. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'A/C Refrigerant - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a refrigerant specification entry: the refrigerant type and charge weight for this car are printed on the underhood A/C label, which was not read in this build - no type or weight is printed here; charge by the label on the car, by weight, after leak repair. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1437: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26559,26899]);
+RPF_REGISTER("g|2092", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuel (Spec) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

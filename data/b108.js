@@ -416,9 +416,19 @@ rows: [
 { brand: 'Lexus', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the refrigerant A/C condenser IS fitted at the front of the car. Trap, stated plainly: Lexus\'s release also uses the word \'condenser\' for a component inside the hybrid power control unit (the boost-converter/inverter enclosure) - that electrical condenser is NOT the A/C condenser and the two must never be confused when ordering. No A/C condenser number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'A/C Condenser - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted ahead of the radiator; its number was not verified in this build - a condenser is replaced on leak/restriction evidence proven by pressure and temperature testing, not on a warm-A/C complaint alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1437: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25893,26243,26478,26554]);
-RPF_REGISTER("g|2056", [
+], [25893,26243,26478,26554,26894]);
+RPF_REGISTER("g|2057", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -440,7 +450,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension on every trim. In Honda terminology the mount is the RUBBER COMP., FR. SHOCK ABSORBER MOUNTING at the top of each strut, with the strut bearing (BEARING, FR. SHOCK ABSORBER MOUNTING) catalogued as a separate part - a mount and a bearing are not the same Honda part. Numbers in retailer listings for this generation conflict between markets, and no US Honda dealer catalog page tying a mount or bearing number to the 2016 US CR-V was read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26136,26395]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2107", [
 {
 partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

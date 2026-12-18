@@ -641,7 +641,7 @@ rows: [
 companion: '<b>Held honestly:</b> washer pump(s) ARE fitted - this car washes both the windshield and the rear window (Honda Newsroom 2016 CR-V Specifications & Features lists a Reverse-Linked Intermittent Rear Window Wiper/Washer on every trim, and the 2016 CR-V Owners Manual covers refilling window washer fluid and the washer controls). Trap, stated so it is not misread: the one Honda dealer catalog washer pump page read in full in this build via AutoNation Parts catalogues its pump generically as CR-V/Civic with no model-year tie at all - that pump belongs to earlier cars and does NOT verify a 2016 CR-V number, so it is not printed here. No Honda dealer catalog page tying a washer pump number to the US 2016 CR-V was read. Confirm front vs rear feed and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25437,26465]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'purge-control-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Purge Control Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -681,5 +681,15 @@ rows: [
 { brand: 'Subaru', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted; its number was not verified in this build - an EVAP code is smoke / signal tested to purge vs vent valve before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Purge Control Valve - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted; its number was not verified in this build - a purge fault is proven by command/scan testing and vacuum checks before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26058,26348,26547,26712]);
+], [26058,26348,26547,26712,26929]);

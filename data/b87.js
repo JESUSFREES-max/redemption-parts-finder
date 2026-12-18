@@ -456,7 +456,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil drain plug IS fitted in the oil pan, but no Hyundai source read in this build states its part number or its thread/size — the drain-plug torque figures found in this build were for the automatic transaxle or from secondary sources, not the engine oil pan plug in a primary Hyundai source — so no thread, size, or number is printed rather than guessed from retailer listings. Measure the fitted plug / confirm by VIN in the Hyundai catalog before ordering, and renew the plug washer/gasket at every oil change. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25915,26092]);
-RPF_REGISTER("g|2078", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'mass-air-flow-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Mass Air Flow Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -486,5 +486,15 @@ rows: [
 { brand: 'Subaru', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted in the intake tract (this tree\'s first MAF listing; the Fuel System MAF entry is the same hardware under its second listing); its number was not verified in this build - clean and test before replacing, and check for intake leaks first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Mass Air Flow Sensor - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted; its number was not verified in this build - a MAF fault is proven by scan-data grams/second checks and a known-good comparison before ordering; cleaning is tried first on a contaminated element. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26343,26517,26704]);
+], [26343,26517,26704,26921]);
