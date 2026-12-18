@@ -793,8 +793,18 @@ rows: [
 { brand: 'Subaru', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> individual coil-on-plug ignition coils ARE fitted (one per cylinder); their number was not verified in this build - a coil fault is proven by swapping coils and watching the misfire move before a coil is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Ignition Coils - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition coils ARE fitted (coil-on-plug, one per cylinder); their number was not verified in this build - a coil fault is proven by swap-testing the misfire to another cylinder and by ruling out plug and injector causes first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [21359,26151,26320,26626,26795]);
+], [21359,26151,26320,26626,26795,27064]);
 RPF_REGISTER("g|1883", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,

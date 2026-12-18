@@ -710,8 +710,18 @@ rows: [
 { brand: 'Subaru', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a serpentine accessory drive belt IS fitted; its number/length was not verified in this build - a belt is condemned on crack/glaze/noise evidence and the tensioner is checked at the same time. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Serpentine Belt - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a serpentine accessory drive belt IS fitted; its number/length was not verified in this build - a belt is condemned on crack/glaze/noise evidence and the tensioner is checked at the same time. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25854,26212,26861]);
+], [25854,26212,26861,27078]);
 RPF_REGISTER("g|1950", [
 {
 partId: 'coolant-temperature-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -804,5 +814,15 @@ rows: [
 { brand: 'Subaru', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an exhaust manifold IS fitted (with the front converter integrated on this engine family); its number was not verified in this build - a manifold leak is proven by inspection/soot evidence before it is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Exhaust Manifold - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold IS fitted (with the catalyst integrated in the manifold assembly form as catalogued for this platform - see the catalytic converter entry in batch 1449); its number was not verified in this build - a manifold fault is proven by leak/crack inspection with the heat shields removed. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26174,26632,26818]);
+], [26174,26632,26818,27073]);

@@ -735,8 +735,18 @@ rows: [
 { brand: 'Subaru', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an ignition switch / push-start switch (by trim) IS fitted; its form by trim and number were not verified in this build - a switch fault is proven electrically before ordering, and the form on the car (key vs push-button) is confirmed first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Ignition Switch - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an ignition switch / start switch IS fitted (form by trim - key vs push-button - was not verified in this build); its number was not verified - a switch fault is proven by power-output testing across positions before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25923,26146,26399,26621,26790]);
+], [25923,26146,26399,26621,26790,27059]);
 RPF_REGISTER("g|2070", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -757,5 +767,15 @@ rows: [
 { brand: 'Subaru', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upstream air/fuel ratio sensor IS fitted; its number was not verified in this build - a sensor fault is proven by live data and heater-circuit testing before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Oxygen Sensor - Upstream (Air/Fuel) - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Oxygen Sensor - Upstream (Air/Fuel) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upstream air/fuel ratio sensor IS fitted ahead of the catalyst; its number was not verified in this build - a fault is proven by live-data response testing; this sensor is not interchangeable with the downstream sensor. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26171,26815]);
+], [26171,26815,27070]);

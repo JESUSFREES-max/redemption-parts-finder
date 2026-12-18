@@ -752,5 +752,15 @@ rows: [
 { brand: 'Subaru', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a wiper linkage/transmission IS fitted; its number was not verified in this build - linkage play/seizure is proven by inspection with the cowl open before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Wiper Linkage - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front wiper linkage/transmission IS fitted; its number was not verified in this build - a linkage fault is proven by inspection for seized pivots / stripped splines with the motor disconnected first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26027,26230,26464,26689,26881]);
+], [26027,26230,26464,26689,26881,27098]);

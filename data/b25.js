@@ -381,5 +381,15 @@ rows: [
 { brand: 'Subaru', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the water pump on this engine is driven by the accessory drive belt system covered above; whether a separate dedicated water-pump belt exists in the form this part type assumes was not verified in this build - no separate belt is printed, so a belt is not double-bought. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Water Pump Drive Belt - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the water pump on this engine is driven by the accessory drive belt system covered in batch 1450; whether a separate dedicated water-pump belt exists in the form this part type assumes was not verified in this build - no separate belt is printed, so a belt is not double-bought. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26673,26863]);
+], [26673,26863,27080]);
