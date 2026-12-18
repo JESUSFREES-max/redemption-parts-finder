@@ -101,25 +101,26 @@
       .intro { font-size: 1.03rem; }
       .note { margin-top: 14px; font-size: 0.95rem; color: var(--muted); }
       .note strong { color: var(--text); }
-      .gold-band {
-        background: #fff6d5;
-        border: 2px solid #d4af37;
+      /* ---------- De's Pick (purple — picked, not bought; gold is bought-only) ---------- */
+      .purple-band {
+        background: #efe9fb;
+        border: 2px solid #5b21b6;
         border-radius: var(--radius);
         padding: 20px 22px;
         margin-bottom: 18px;
       }
-      .gold-band p { margin: 0; }
-      .gold-badge {
+      .purple-band p { margin: 0; }
+      .purple-badge {
         display: inline-block;
         padding: 4px 12px;
         border-radius: 999px;
-        background: #d4af37;
-        color: #33270a;
+        background: #5b21b6;
+        color: #ffffff;
         font-size: 0.82rem;
         font-weight: 900;
         white-space: nowrap;
       }
-      .gold-band .gold-badge { margin-bottom: 10px; }
+      .purple-band .purple-badge { margin-bottom: 10px; }
       .table-wrap { width: 100%; }
       table { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
       thead th {
@@ -136,7 +137,7 @@
       tbody td { padding: 13px 14px; border-bottom: 1px solid var(--border-soft); vertical-align: middle; }
       tbody tr:last-child td { border-bottom: none; }
       tbody tr:nth-child(even) td { background: #f8fafc; }
-      tbody tr.gold-pick td, tbody tr.gold-pick:nth-child(even) td { background: #fff6d5; border-bottom: 2px solid #d4af37; }
+      tbody tr.purple-pick td, tbody tr.purple-pick:nth-child(even) td { background: #efe9fb; border-bottom: 2px solid #5b21b6; }
       td.part-num, td .part-num { font-weight: 700; color: var(--navy); white-space: nowrap; }
       td.brand-name { font-weight: 600; }
       .badge {
@@ -236,7 +237,7 @@
       @media (max-width: 640px) {
         body { font-size: 16.5px; }
         .card { padding: 20px 16px; }
-        .gold-band { padding: 18px 16px; }
+        .purple-band { padding: 18px 16px; }
         .install { padding: 20px 16px; }
         table, thead, tbody, tr, td { display: block; width: 100%; }
         thead { display: none; }
@@ -257,7 +258,7 @@
         td.part-num { white-space: normal; }
         .buy-btn { width: 100%; }
         .pill { white-space: normal; }
-        .gold-badge { white-space: normal; }
+        .purple-badge { white-space: normal; }
       }
       .affiliate-disclosure { font-size: 1rem; line-height: 1.55; color: var(--text); background: var(--gold-soft); border: 1px solid var(--gold); border-radius: var(--radius); padding: 0.75rem 1rem; margin: 0 0 1rem; }
     </style>
@@ -295,8 +296,8 @@
         <p class="intro">The 2.4L K24 engine in the 2013–2017 Accord and 2015–2019 CR-V came from Honda with a <strong>plastic</strong> valve cover — and plastic covers warp with heat cycles, so the oil leak comes back even after a fresh gasket. This page is about the fix De specs on his own customers' cars: a cast-<strong>aluminum</strong> cover that holds its shape. The pick is the maXpeedingrods aluminum cover (MPN 7FC3BT) — the same upgrade in our shop's CR-V quotes — and it drops straight onto Honda cover numbers 12310-RDF-A01 and 12310-5A2-A01.</p>
       </section>
 
-      <section class="gold-band" aria-label="De's Personal Pick">
-        <span class="gold-badge">★ De's Personal Pick — I buy this one myself</span>
+      <section class="purple-band" aria-label="De's Pick">
+        <span class="purple-badge">★ De's Pick</span>
         <p>Parts with this mark are the ones De chooses and stands behind on real jobs — not ads, not sponsorships. This cover earns it: when a K24 valve cover comes off in De's shop, the aluminum cover is the one he puts back on, because he doesn't want the same leak back in a year.</p>
       </section>
 
@@ -323,9 +324,9 @@
                 <td class="part-num" data-label="Part number">12310-5A2-A01</td>
                 <td data-label="Notes">Second Honda number for the same cover application — covers sold under either number fit the same engines</td>
               </tr>
-              <tr class="gold-pick">
+              <tr class="purple-pick">
                 <td class="brand-name" data-label="Brand">maXpeedingrods</td>
-                <td class="part-num" data-label="Part number">7FC3BT<br /><span class="gold-badge">★ De's Personal Pick — I buy this one myself</span></td>
+                <td class="part-num" data-label="Part number">7FC3BT<br /><span class="purple-badge">★ De's Pick</span></td>
                 <td data-label="Notes">The aluminum pick — the maker states the material plainly: Aluminum. Kit includes the cover, a gasket, a seal and an oil cap; 1-year manufacturer warranty</td>
               </tr>
               <tr>
@@ -394,8 +395,8 @@
               </tr>
             </thead>
             <tbody>
-              <tr class="gold-pick">
-                <td data-label="Part"><span class="part-num">Aluminum valve cover — maXpeedingrods 7FC3BT</span><span class="badge">FIRST PICK</span><br /><span class="gold-badge">★ De's Personal Pick — I buy this one myself</span></td>
+              <tr class="purple-pick">
+                <td data-label="Part"><span class="part-num">Aluminum valve cover — maXpeedingrods 7FC3BT</span><span class="badge">FIRST PICK</span><br /><span class="purple-badge">★ De's Pick</span></td>
                 <td data-label="Amazon"><a class="buy-btn" href="https://www.amazon.com/dp/B0DS6TTXNY?tag=redemptionm06-20">See today's price on Amazon →</a></td>
                 <td data-label="eBay"><a class="buy-btn" href="https://www.ebay.com/itm/317257954368?mkcid=1&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339257663&amp;toolid=10001&amp;mkevt=1">See today's price on eBay →</a></td>
               </tr>
