@@ -1,0 +1,1985 @@
+RPF_REGISTER("ford|f-150", [
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '5.0L V8', y0: 2015, y1: 2020,
+title: 'Oil Filter — 2015–2020 Ford F-150 (5.0L V8)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FL-500-S',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/236503345447?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '57502', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/406487077229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH10575', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified for the 5.0L V8. Trucks with a different engine can take a different filter — confirm your engine before ordering.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '5.0L V8', y0: 2015, y1: 2020,
+title: 'Engine Air Filter — 2015–2020 Ford F-150 (5.0L V8)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FA-1883',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/156503413450?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA10262', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/146248172550?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Verified for the 5.0L V8 application.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '5.0L V8', y0: 2018, y1: 2020,
+title: 'Spark Plugs — 2018–2020 Ford F-150 (5.0L V8)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'SP-551',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'SP-551 (held — fitment and 8-plug quantity recheck)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'NGK', part: '95605', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/125929605937?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8. Factory gap: 0.049–0.053 in. The 2015–2017 5.0L uses a different plug (SP-548) — do not mix them.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '5.0L V8', y0: 2015, y1: 2020,
+title: 'Cabin Air Filter — 2015–2020 Ford F-150 (5.0L V8)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-79', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/156183510200?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'COCOAUTO (Engine + Cabin Filter Kit)', part: 'FP-79', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0D8JLT2YP?tag=redemptionm06-20' }
+],
+companion: 'The filter sits behind the glove box on the passenger side. The 2015 and newer F-150 has a factory cabin filter — the 2004–2014 trucks did not come with one.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.5L EcoBoost', y0: 2015, y1: 2020,
+title: 'Oil Filter — 2015–2020 Ford F-150 (3.5L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-500-S',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-500-S', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/236503345447?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '57502', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/406487077229?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH10575', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. Ford\'s owner\'s manuals list this same <b>FL-500-S</b> for the 3.5L EcoBoost in every year 2015–2020 — it is also the 5.0L V8 filter. The 2.7L EcoBoost is the odd one out (it takes a cartridge, FL-2062).'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.5L EcoBoost', y0: 2015, y1: 2020,
+title: 'Engine Air Filter — 2015–2020 Ford F-150 (3.5L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1883',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1883', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FA-1883', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/156503413450?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA10262', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/146248172550?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'One air filter serves the whole 2015–2020 F-150 line — Ford\'s manuals list <b>FA-1883</b> for the 3.5L EcoBoost and every other engine in these trucks.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.5L EcoBoost', y0: 2015, y1: 2019,
+title: 'Spark Plugs — 2015–2019 Ford F-150 (3.5L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-534',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-534', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/900102695364?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 6. Ford\'s owner\'s manuals list <b>SP-534</b> for the 3.5L EcoBoost in 2015, 2018 and 2019 — the second-generation EcoBoost (2017+) kept the same plug. <b>2020 trucks take a different plug (SP-578)</b> — see the 2020 entry. Some websites list SP-550 for these years; that number does not appear in Ford\'s manuals for this engine.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.5L EcoBoost', y0: 2020, y1: 2020,
+title: 'Spark Plugs — 2020 Ford F-150 (3.5L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-578',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-578', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/940087215203?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Motorcraft', part: 'SP-578', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20' }
+],
+companion: 'Set of 6. New plug number for 2020 — Ford\'s 2020 owner\'s manual lists <b>SP-578</b> for the 3.5L EcoBoost, replacing the SP-534 used through 2019. Do not mix the two.'
+},
+{
+partId: 'car-battery-12v', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: '12V Battery — 2015–2020 Ford F-150',
+oemBrand: 'BCI Group', oemPart: 'H6 (48) AGM',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 48 (H6)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BXSQDNVZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft (OEM)', part: 'BAGM-48H6-760', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/117482901193?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Interstate', part: 'MTX-48/H6', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/186489583686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+qualifier: {
+question: 'What group size is printed on your truck\'s current battery?',
+helpText: 'Ford\'s own battery table for these trucks (owner\'s manual Motorcraft data) lists two batteries — the H6 (48) and the larger H7 (94R) — depending on trim and electrical equipment, and Interstate\'s data splits them the same way. The two are different lengths; the label on the battery in the truck settles it.',
+options: [
+{ label: 'H6 (48) — most trims', useEntry: true },
+{ label: 'H7 (94R) — King Ranch / Lariat / Platinum & heavy-electrical trucks', oemBrand: 'BCI Group', oemPart: 'H7 (94R) AGM',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 94R (H7)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0CBQ4GR6T?tag=redemptionm06-20' },
+{ brand: 'Motorcraft (OEM)', part: 'BAGM-94RH7-800', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/267800811782?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Interstate', part: 'MTX-94R-H7', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188138619852?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+note: 'Ford\'s listed Motorcraft battery for these trucks is the BAGM-94RH7-800 (800 CCA AGM).' }
+]
+},
+companion: 'These trucks charge an AGM battery — replace AGM with AGM. After a battery swap, the battery-monitoring system should be reset so the truck charges the new battery correctly.'
+},
+{
+partId: 'car-battery-12v', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.5L EcoBoost', y0: 2015, y1: 2020,
+title: '12V Battery — 2015–2020 Ford F-150 (3.5L EcoBoost)',
+oemBrand: 'BCI Group', oemPart: 'H6 (48) AGM',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 48 (H6)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BXSQDNVZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft (OEM)', part: 'BAGM-48H6-760', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/117482901193?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Interstate', part: 'MTX-48/H6', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/186489583686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+qualifier: {
+question: 'What group size is printed on your truck\'s current battery?',
+helpText: 'Ford\'s own battery table for these trucks (owner\'s manual Motorcraft data) lists two batteries — the H6 (48) and the larger H7 (94R) — depending on trim and electrical equipment, and Interstate\'s data splits them the same way. The two are different lengths; the label on the battery in the truck settles it.',
+options: [
+{ label: 'H6 (48) — most trims', useEntry: true },
+{ label: 'H7 (94R) — King Ranch / Lariat / Platinum & heavy-electrical trucks', oemBrand: 'BCI Group', oemPart: 'H7 (94R) AGM',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 94R (H7)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0CBQ4GR6T?tag=redemptionm06-20' },
+{ brand: 'Motorcraft (OEM)', part: 'BAGM-94RH7-800', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/267800811782?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Interstate', part: 'MTX-94R-H7', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188138619852?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+note: 'Ford\'s listed Motorcraft battery for these trucks is the BAGM-94RH7-800 (800 CCA AGM).' }
+]
+},
+companion: 'These trucks charge an AGM battery — replace AGM with AGM. After a battery swap, the battery-monitoring system should be reset so the truck charges the new battery correctly.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '2.7L EcoBoost', y0: 2015, y1: 2020,
+title: 'Oil Filter (Cartridge) — 2015–2020 Ford F-150 (2.7L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WL10050', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A (FT4Z-6731-A)', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2062-A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH11955', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'CARTRIDGE element on top of the engine (not a spin-on). Ford’s owner’s-manual Motorcraft tables list <b>FL-2062</b> for the 2.7L EcoBoost in 2015, 2018 and 2020; Ford now sells it as <b>FL-2062-A</b> (Ford FT4Z-6731-A). <b>Do NOT use FL-500-S</b> — that spin-on fits the 3.5L/5.0L/3.3L trucks, not the 2.7L.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '2.7L EcoBoost', y0: 2015, y1: 2020,
+title: 'Engine Air Filter — 2015–2020 Ford F-150 (2.7L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1883',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA10262', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '49883', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Ford’s manuals list <b>FA-1883</b> (Ford 7C3Z-9601-A) for every 2015–2020 F-150 engine, the 2.7L included — the same filter verified for the 5.0L and 3.5L trucks in this catalog.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '2.7L EcoBoost', y0: 2015, y1: 2020,
+title: 'Cabin Air Filter — 2015–2020 Ford F-150 (2.7L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-92 (KL3Z-19N619-AA)', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP10266', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12150', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. Ford’s manuals for these years list <b>FP-79</b>; Ford now services the same filter as <b>FP-92</b> (KL3Z-19N619-AA) — order FP-92. WIX WP10266 is the particulate version; WP10653 is the carbon version.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '2.7L EcoBoost', y0: 2015, y1: 2019,
+title: 'Spark Plugs — 2015–2019 Ford F-150 (2.7L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-542',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-542', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-542+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 6, gap 0.028–0.031 in. Ford’s 2015 and 2018 owner’s manuals list <b>SP-542</b> for the 2.7L EcoBoost. <b>2020 trucks take SP-578</b> — see the 2020 entry. No NGK/DENSO equivalent is published yet: none was verified in the plug makers’ own catalogs this pass.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '2.7L EcoBoost', y0: 2020, y1: 2020,
+title: 'Spark Plugs — 2020 Ford F-150 (2.7L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-578',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-578', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'SP-578', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-578+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 6, gap 0.028–0.031 in. Ford’s 2020 owner’s manual lists <b>SP-578</b> for the 2.7L EcoBoost — a new number for 2020, replacing the SP-542 used through 2019. Do not mix the two.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.3L V6', y0: 2018, y1: 2020,
+title: 'Oil Filter — 2018–2020 Ford F-150 (3.3L V6)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FL-500-S',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-500-S+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '57502', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+57502+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH10575', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. Ford’s F-150 owner manuals (2018 and 2020 Motorcraft tables) list <b>FL-500-S</b> for the 3.3L Duratec V6 — the same filter this catalog verifies for the 5.0L V8, with the same WIX 57502 / FRAM PH10575 maker crosses. The 2.7L EcoBoost takes a cartridge (FL-2062-A) — do not cross them.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.3L V6', y0: 2018, y1: 2020,
+title: 'Engine Air Filter — 2018–2020 Ford F-150 (3.3L V6)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FA-1883',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Ford’s manuals list <b>FA-1883</b> for every gasoline F-150 engine of these years, the 3.3L included — the same filter verified for the 5.0L and EcoBoost trucks.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.3L V6', y0: 2018, y1: 2020,
+title: 'Cabin Air Filter — 2018–2020 Ford F-150 (3.3L V6)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-79', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Ford’s manuals list <b>FP-79</b> as the cabin filter for these F-150 years across engines — the same filter verified for the 5.0L trucks. (2021+ trucks take FP-92 — see the 2.7L EcoBoost entry’s note.)'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.3L V6', y0: 2018, y1: 2020,
+title: 'Spark Plugs — 2018–2020 Ford F-150 (3.3L V6)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-520',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-520', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-520+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 6, platinum, factory gap 0.049–0.053 in. Ford’s 2018 and 2020 owner manuals list <b>SP-520</b> for the 3.3L Duratec V6 (Ford Parts lists the current service plug as SP-520AX, the same plug). <b>Do NOT use SP-551</b> — that is the 5.0L V8 plug — or the EcoBoost plugs (SP-534/SP-578).'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', motor: 'Diesel', engine: '3.0L Diesel', y0: 2018, y1: 2021,
+title: 'Oil Filter (Cartridge) — 2018–2021 Ford F-150 (3.0L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-2081',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2081', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2081+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Cartridge filter (Ford JL3Z-6731-A). Ford\'s owner\'s-manual Motorcraft tables list <b>FL-2081</b> for the 3.0L diesel in every year 2018–2021. Oil: SAE 5W-30 FA-4 (WSS-M2C214-B1), 6.5 qt with filter. <b>Traps:</b> FL-2051/FL-2124-S are the 6.7L Super Duty diesel filter, FL-2062 is the 2.7L EcoBoost cartridge, and FL-500-S fits the gas engines only — none of them fit this truck.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', motor: 'Diesel', engine: '3.0L Diesel', y0: 2018, y1: 2021,
+title: 'Engine Air Filter — 2018–2021 Ford F-150 (3.0L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1883',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FA-1883', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1883+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA10262', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA10262+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Ford\'s owner\'s-manual Motorcraft tables list <b>FA-1883</b> (Ford 7C3Z-9601-A) for the 3.0L diesel — the same element the gas F-150s of these years use.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', motor: 'Diesel', engine: '3.0L Diesel', y0: 2018, y1: 2021,
+title: 'Cabin Air Filter — 2018–2021 Ford F-150 (3.0L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-79',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-79', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-79+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'COCOAUTO (Engine + Cabin Filter Kit)', part: 'FP-79', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0D8JLT2YP?tag=redemptionm06-20' }
+],
+companion: 'Ford\'s owner\'s-manual Motorcraft tables list <b>FP-79</b> (Ford FL3Z-19N619-A) for the 3.0L diesel in every year 2018–2021; current Ford parts listings supersede it to FP-92, but FP-79 is the number these trucks\' manuals specify. The filter sits behind the glove box.'
+},
+{
+partId: 'fuel-filter', make: 'Ford', model: 'F-150', motor: 'Diesel', engine: '3.0L Diesel', y0: 2018, y1: 2021,
+title: 'Fuel Filter Kit — 2018–2021 Ford F-150 (3.0L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4627',
+rows: [
+{ brand: 'Motorcraft', part: 'FD-4627', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4627+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Kit (Ford JL3Z-9N184-A) — it includes <b>both</b> fuel filters: the engine-mounted primary and the frame-mounted secondary. Ford\'s owner\'s-manual Motorcraft tables list <b>FD-4627</b> for the 3.0L diesel in every year 2018–2021. <b>Traps:</b> FD-4615 and FD-4625 are 6.7L Super Duty kits, and FD-4629 is a different single-filter listing — do not substitute them.'
+},
+{
+// Batch 111 (Ford F-150 2021-24 engine-scoped x9 + Chevrolet Silverado 1500 2019-24 5.3L x5; every number read directly from the vehicles' own factory owner's-manual parts tables — see batch111-research-f150.md / batch111-research-silverado.md; eBay rows grey nolisting under the 2026-12-02 item-link rule, no item verified this run) merged 2026-12-02, DEPLOY PENDING.
+partId: 'oil-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Oil Filter — 2021–2024 Ford F-150 (3.5L EcoBoost)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FL-500-S',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — Motorcraft <b>FL-500-S</b>, printed in every 2021–2024 F-150 owner\'s-manual Motorcraft table for the 3.5L EcoBoost. <b>Not FL-2062-A</b> — that cartridge fits the 2.7L EcoBoost only.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Oil Filter — 2021–2024 Ford F-150 (5.0L V8)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FL-500-S',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — Motorcraft <b>FL-500-S</b>, printed in every 2021–2024 F-150 owner\'s-manual Motorcraft table for the 5.0L V8. <b>Not FL-2062-A</b> — that cartridge fits the 2.7L EcoBoost only.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Engine Air Filter — 2021–2024 Ford F-150 (3.5L EcoBoost)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FA-1883',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter in the engine airbox — Motorcraft <b>FA-1883</b> for the 3.5L EcoBoost, unchanged 2021–2024 in Ford\'s manual tables. <b>FA-1922 is the 5.2L Raptor R filter</b> — it does not fit this truck.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Engine Air Filter — 2021–2024 Ford F-150 (5.0L V8)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FA-1883',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter in the engine airbox — Motorcraft <b>FA-1883</b> for the 5.0L V8, unchanged 2021–2024 in Ford\'s manual tables. <b>FA-1922 is the 5.2L Raptor R filter</b> — it does not fit this truck.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2021,
+title: 'Cabin Air Filter — 2021 Ford F-150',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FP-79',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FP-79', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'FP-79', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box. The 2021 F-150 manual prints <b>FP-79</b>; Ford\'s parts system supersedes it to <b>FP-92</b> (the 2022–2024 manual number — see that entry), so either number in a genuine Motorcraft box is the same service filter. All F-150 engines share this cabin filter.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', y0: 2022, y1: 2024,
+title: 'Cabin Air Filter — 2022–2024 Ford F-150',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FP-92',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FP-92', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FP-92', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — Motorcraft <b>FP-92</b> (Ford KL3Z-19N619-AA), the number the 2022–2024 F-150 manuals print; it supersedes the 2021 truck\'s FP-79. All F-150 engines share this cabin filter. The premium FPP92 variant is a different Motorcraft line — this entry is the standard FP-92.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.5L EcoBoost', y0: 2021, y1: 2021,
+title: 'Spark Plugs — 2021 Ford F-150 (3.5L EcoBoost)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'SP-578',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'SP-578', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07TZTW6DW?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'SP-578', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 6. The 2021 manual prints <b>SP-578</b> for the 3.5L EcoBoost — one year only: the 2022–2024 trucks changed to SP-596 (see that entry). <b>SP-594 is widely listed for this engine but is printed in no 2021–2024 F-150 manual table</b> — do not substitute it on listing claims alone.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '3.5L EcoBoost', y0: 2022, y1: 2024,
+title: 'Spark Plugs — 2022–2024 Ford F-150 (3.5L EcoBoost)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'SP-596',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'SP-596', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B09GW8TTJL?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'SP-596', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 6. The 2022–2024 F-150 manuals print <b>SP-596</b> for the 3.5L EcoBoost — the 2021 truck\'s SP-578 does NOT carry forward, and <b>SP-594 is printed in no F-150 manual table for this engine</b> despite wide listing claims.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Spark Plugs — 2021–2024 Ford F-150 (5.0L V8)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'SP-588',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'SP-588', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'SP-588', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 8. <b>SP-588 is new for this generation</b> — printed in every 2021–2024 F-150 manual table for the 5.0L V8. The 2018–2020 truck\'s SP-551 does NOT carry over, and SP-589 in the 2023 manual belongs to the 3.3L V6 only.'
+},
+{
+partId: 'engine-oil', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Engine Oil — 2021–2024 Ford F-150 (3.5L EcoBoost)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C961-A1 — 6.0 qt (5.7 L) incl. filter',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Engine oil (5W-30, 6.0 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Engine oil (5W-30, 6.0 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Engine Oil Capacity and Specification – 3.5L EcoBoost (pp.596–597) verifies all three figures: <b>capacity 6.0 qt (5.7 L) including the oil filter</b>, <b>Motorcraft SAE 5W-30 Synthetic Blend, XO-5W30-Q1SP (U.S.)</b>, meeting <b>WSS-M2C961-A1</b>; if Motorcraft oil is not available, use oil of the recommended viscosity displaying the API Certification Mark. <b>Extreme cold:</b> at −22°F (−30°C) or below, the book\'s alternative is <b>SAE 0W-30 meeting WSS-M2C963-A1</b>. Pair with the oil-filter entry (spin-on FL-500-S). <b>Traps:</b> the 5.0L V8 in the same book takes 7.75 qt — not this engine; the 2.7L EcoBoost\'s cartridge filter does not apply here; and 5W-20 wording belongs to the older 3.3L / pre-2021 5.0L books, never to this EcoBoost. No verified specific listing — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Engine Coolant — 2021–2024 Ford F-150 (3.5L EcoBoost, Motorcraft Yellow)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 14.3 qt (13.5 L)',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Coolant (Yellow VC-13DL-G)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Coolant (Yellow VC-13DL-G)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Cooling System Capacity and Specification – 3.5L EcoBoost, Vehicles Without: Police Pack (p.604) verifies <b>14.3 qt (13.5 L), all variants</b>, and the material: <b>Motorcraft Yellow Prediluted Antifreeze/Coolant VC-13DL-G (U.S.)</b> meeting <b>WSS-M97B57-A2</b> — use only coolant that meets the defined specification. <b>Splits in the same book, do not merge them:</b> the <b>Raptor</b> section (p.606) prints <b>13.7 qt (13 L)</b>, and the <b>PowerBoost hybrid</b> has TWO circuits (15.3 qt high-temperature plus 6.45 / 7.2 qt low-temperature) — neither figure is this truck\'s. <b>Trap:</b> Motorcraft Orange (VC-3) is the pre-2020 truck\'s coolant — a different chemistry; do not top this system off with it. No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Transmission Fluid (10-Speed Automatic) — 2021–2024 Ford F-150 (3.5L EcoBoost, MERCON ULV)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XT-12-QULV — MERCON ULV, WSS-M2C949-A — no capacity printed in the owner manual',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Transmission fluid (MERCON ULV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Transmission fluid (MERCON ULV)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the fluid is verified, the capacity honestly is not in the book. The manuals specify <b>Motorcraft MERCON ULV Automatic Transmission Fluid, XT-12-QULV</b>, meeting <b>WSS-M2C949-A</b>, for this truck\'s 10-speed automatic, and warn that any other fluid can cause transmission damage. <b>The 2021–2024 owner manuals print NO ATF capacity</b> — the ~13 qt dry-fill figures on secondary sites are not manual figures and are never a service-fill amount; level is set by the factory level-check procedure, not a quart count. <b>The LV/ULV trap:</b> MERCON LV (XT-10-QLVC) is this truck\'s TRANSFER CASE fluid (see that entry) — putting LV in the 10-speed, or ULV in the transfer case, is the classic wrong-fluid error on this generation. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Brake Fluid — 2021–2024 Ford F-150 (3.5L EcoBoost, DOT 4 LV)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'PM-20 — DOT 4 LV High Performance, WSS-M6C65-A2 — fill as required',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'PM-20 (DOT 4 LV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'PM-20 (DOT 4 LV)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Brake Fluid Specification (p.615) verifies the fluid in the book\'s own words: <b>“We recommend you use Dot 4 Low Viscosity (LV) High Performance Brake Fluid meeting WSS-M6C65-A2 specifications or ISO 4925 Class 6 standards”</b>, the genuine bottle is <b>Motorcraft PM-20</b>, and the capacity line reads <b>“Fill as required — All”</b> (keep the level between MIN and MAX on the reservoir). The same page warns that any other fluid could cause reduced brake performance, and to keep brake fluid clean and dry. <b>Trap:</b> plain DOT 3 / generic DOT 4 wording belongs to older Ford books — this generation specifies DOT 4 <b>LV</b>; never use DOT 5 (silicone). The scheduled change interval printed for this truck is every 3 years. No verified specific listing — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Transfer Case Fluid (4WD) — 2021–2024 Ford F-150 (3.5L EcoBoost, MERCON LV)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XT-10-QLVC — MERCON LV, WSS-M2C938-A — 1.5 qt / 1.5 qt / 1.9 qt by case type',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Transfer case fluid (MERCON LV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Transfer case fluid (MERCON LV)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 4WD trucks only. The 2023 manual\'s Transfer Case Fluid page (p.616) verifies <b>Motorcraft MERCON LV Automatic Transmission Fluid, XT-10-QLVC (U.S.)</b>, meeting <b>WSS-M2C938-A</b>, with the capacity split by the case YOUR truck has: <b>1.5 qt (1.4 L)</b> Electronic Shift on the Fly, <b>1.5 qt (1.4 L)</b> Automatic 4WD (Torque on Demand), <b>1.9 qt (1.8 L)</b> Two-Speed Automatic 4WD (Mechanical Lock). <b>Trap:</b> this is MERCON <b>LV</b> — the transmission itself takes MERCON <b>ULV</b> (see the transmission-fluid entry); the two fluids are not interchangeable in either direction. The Raptor\'s two-speed four-high-lock case (1.9 qt) is a separate section of the same page. 2WD trucks have no transfer case. No verified specific listing — grey rows.'
+},
+{
+partId: 'front-axle-fluid', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Front Axle Fluid (4WD) — 2021–2024 Ford F-150 (3.5L EcoBoost, 75W-85)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XY-75W85-QL — SAE 75W-85 Premium Synthetic Hypoid, WSS-M2C942-A — 1.8 qt std / 1.6 qt Torsen',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Front axle fluid (75W-85)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Front axle fluid (75W-85)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 4WD trucks only. The 2023 manual\'s Front Axle Fluid page (p.617) verifies <b>Motorcraft SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant, XY-75W85-QL</b>, meeting <b>WSS-M2C942-A</b>, capacity <b>1.8 qt (1.7 L) with the standard front axle</b> and <b>1.6 qt (1.55 L) with the Tremor Torsen axle</b>. The same page\'s footnote covers the limited-slip rule: <b>for a complete refill of a limited-slip axle, add 4 fl oz (118 ml) of Additive Friction Modifier XL-3</b> (EST-M2C118-A), included in the total fluid capacity. <b>Trap:</b> 75W-90 and 75W-140 gear-oil listings for older F-150s are not this book\'s specification — the 2021–2024 book prints 75W-85 front and rear. No verified specific listing — grey rows.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Rear Axle Fluid — 2021–2024 Ford F-150 (3.5L EcoBoost, 75W-85)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XY-75W85-QL — SAE 75W-85 Premium Synthetic Hypoid, WSS-M2C942-A — 2.0–2.1 qt (8.8 in.) / 2.2–2.3 qt (9.75 in.)',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Rear axle fluid (75W-85)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Rear axle fluid (75W-85)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Rear Axle Fluid page (p.618) verifies the same oil as the front axle, <b>Motorcraft SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant, XY-75W85-QL</b>, meeting <b>WSS-M2C942-A</b>, with the capacity split by axle size: <b>2.0–2.1 qt (1.9–2.0 L) for the 8.8 inch axle, 2.2–2.3 qt (2.1–2.2 L) for the 9.75 inch axle</b>. <b>Split trap:</b> the Raptor section on the same page prints <b>2.5–2.6 qt</b> for its 9.75 inch axle — that figure does not apply to a standard truck. For a complete refill of a limited-slip axle, the book adds <b>4 fl oz of friction modifier XL-3</b> inside the total (see the front-axle entry). Identify your axle size before buying — the ranges do not overlap. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Fuel & Fuel Tank — 2021–2024 Ford F-150 (3.5L EcoBoost, Min 87 / 91+ Recommended)',
+oemBrand: 'Ford spec', oemPart: 'Regular unleaded min 87 (R+M)/2 — tank 23.0 gal Regular/Super Cab, 26.0 gal Crew Cab, 36.0 gal optional',
+rows: [
+{ brand: 'Ford spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals verify both halves. Engine Specifications – 3.5L EcoBoost prints <b>required fuel: minimum 87 octane</b>, and the Fuel Quality section states the truck operates on <b>regular unleaded gasoline with a minimum pump (R+M)/2 octane rating of 87</b>, with <b>premium fuel of 91 or higher recommended for best overall vehicle and engine performance</b> — 87 is the requirement, 91+ is the recommendation, and this EcoBoost is NOT a flex-fuel E85 engine. Tank (2023 manual p.607, gasoline trucks): <b>23.0 gal (87.1 L) Regular Cab and Super Cab, 26.0 gal (98.4 L) Crew Cab, 36.0 gal (136.3 L) optional</b>. <b>Trap:</b> the <b>30.6 gal</b> tank on the next page belongs to the PowerBoost HYBRID only — range math with it is wrong for this truck. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Lug Nuts / Wheel Nuts — 2021–2024 Ford F-150 (3.5L EcoBoost, 150 lb·ft, M14 x 1.5)',
+oemBrand: 'Ford spec', oemPart: 'Wheel nut torque 150 lb·ft (204 N·m) — bolt size M14 x 1.5',
+rows: [
+{ brand: 'Ford spec', part: 'Wheel nuts (torque 150 lb·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Wheel nuts (torque 150 lb·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Wheel Nuts table (Changing a Road Wheel, p.576) prints one figure for this truck: <b>150 lb·ft (204 N·m)</b> on <b>M14 x 1.5</b> wheel nuts, with the footnote that torque specifications are for nut and bolt threads free of dirt and rust and that only Ford\'s recommended replacement wheel nuts should be used. Tighten evenly in a crisscross sequence with a torque wrench after any wheel refit. <b>Traps:</b> the half-ton figure from the previous generation and the 140 lb·ft figures quoted for other trucks are not this book\'s number; and the manual warns never to use impact or power tools over 200 RPM on the spare-tire carrier winch. The wheel nut\'s own Ford part number is not published in the owner manual, so none is printed — match thread (M14 x 1.5) and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: '12V Battery — 2021–2024 Ford F-150 (3.5L EcoBoost, BAGM-48H6-760 / BAGM-94RH7-800)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'BAGM-48H6-760 (standard) / BAGM-94RH7-800 (optional)',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'BAGM-48H6-760', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'BAGM-48H6-760', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Motorcraft Parts – 3.5L EcoBoost table (p.587) prints both batteries for this engine: <b>BAGM-48H6-760, battery-standard</b>, and <b>BAGM-94RH7-800, battery-optional</b> — the AGM line, as the BAGM prefix states. Match the replacement to the battery coming out (standard vs optional fitment follows the truck\'s equipment), and after any battery swap the manual requires resetting the features it lists (including window bounce-back) and letting the battery management system relearn. <b>Trap:</b> the 2015–2020 truck\'s Motorcraft table prints BXT-prefixed flooded batteries (e.g. BXT-48H6-610 / BXT-94RH7-730) — those numbers do NOT carry forward to this generation\'s table. The existing 2015–2020 battery entry in this catalog is a different scope. No verified specific listing — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Windshield Wiper Blade — 2021–2024 Ford F-150 (3.5L EcoBoost, WW-2208)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'WW-2208',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'WW-2208', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'WW-2208', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Motorcraft Parts – 3.5L EcoBoost table (p.587) prints a single wiper number for this engine: <b>Motorcraft WW-2208, windshield wiper blade</b>. <b>Traps:</b> WW-2242 / WW-2248 belong to the 2015–2020 truck\'s manual table, and the 2021 book\'s cabin-filter split (FP-79 that year only) is a reminder that this generation\'s early book differs in places — the wiper number verified here is the 2023 book\'s, read directly this pass. Match the blade coming off before buying if your truck is a 2021, and confirm by VIN at a Ford parts counter if the box number differs. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Windshield Washer Fluid — 2021–2024 Ford F-150 (3.5L EcoBoost, ZC-32-B2)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'ZC-32-B2 — Premium Windshield Washer Concentrate with Bitterant, WSS-M14P19-A',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Washer concentrate (ZC-32-B2)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Washer concentrate (ZC-32-B2)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Washer Fluid Specification (Capacities and Specifications, p.614–615 run) verifies the material: <b>Motorcraft Premium Windshield Washer Concentrate with Bitterant, ZC-32-B2 (U.S.)</b>, meeting <b>WSS-M14P19-A</b> (Canadian listing: Premium Quality Windshield Washer Fluid, CXC-37-F/M). The book prints no reservoir capacity for this truck, so none is stated — fill the underhood reservoir to its neck and check it at every monthly owner check, as the manual\'s Scheduled Maintenance owner-check list directs. Dilute the concentrate per its label for your climate; straight water alone gives no freeze or cleaning protection. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'A/C Refrigerant — 2021–2024 Ford F-150 (3.5L EcoBoost) — HELD',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the charge for the gasoline 3.5L EcoBoost was verified in the <b>2024</b> manual only this pass — <b>R-1234yf 29 oz (0.82 kg)</b>, refrigerant <b>YN-33-A</b> (WSS-M17B21-A), <b>PAG oil YN-35</b> (WSS-M2C300-A2), <b>2.71 fl oz (80 ml)</b> (2024 book, A/C – 3.5L EcoBoost, p.604) — and the 2021–2023 non-hybrid page did not extract cleanly enough to confirm the same figure across the whole scope, so no single charge is printed for 2021–2024. <b>Verified context:</b> the refrigerant is <b>R-1234yf</b>, never R-134a; and the <b>PowerBoost hybrid\'s</b> system is a different spec again (26.5 oz with <b>POE oil YN-34</b>, 2023 book p.613) — PAG and POE oils are not interchangeable. <b>Read the underhood A/C label on YOUR truck before buying refrigerant</b>, and recover / recharge by weight with proper equipment. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Power Steering Fluid — 2021–2024 Ford F-150 (3.5L EcoBoost) — HELD (electric assist, no fluid)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no power-steering fluid, reservoir or capacity appears anywhere in this generation\'s manual Capacities and Specifications run (read directly this pass, 2023 book pp.574–618) — this truck\'s steering is <b>electric power assist</b>, so there is no fluid to buy, top up or flush, and no Motorcraft number is printed rather than borrowed from an older truck. <b>Verified context:</b> the pre-2015 hydraulic trucks in Ford\'s older books do carry a steering-fluid line (MERCON-family ATF) — that is a different vehicle; a listing selling “power steering fluid” for a 2021–2024 F-150 is selling you a fluid the truck does not use. A heavy or dead steering feel on this truck is an electrical / rack diagnosis, not a fluid level. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Drive Belt (Serpentine Belt) — 2021–2024 Ford F-150 (3.5L EcoBoost) — HELD',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the owner manuals print the 3.5L EcoBoost <b>drive belt routing diagrams</b> (the 2021 book carries separate routings for single-generator and dual-generator trucks) but <b>no belt part number or length</b> in their Motorcraft Parts or Capacities tables, so none is printed. <b>Verified context:</b> which routing your truck has follows its generator equipment — photograph YOUR truck\'s routing and match the number printed on the old belt before ordering; a belt bought from the wrong routing diagram will not fit. A chirp or belt dust is a tensioner / pulley diagnosis as well as a belt. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Water Pump — 2021–2024 Ford F-150 (3.5L EcoBoost) — HELD',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Ford manual table pinning a water pump number to the 2021–2024 3.5L EcoBoost was verified this pass (the owner manual\'s Motorcraft Parts table lists service items only, and no pump number is printed there), so none is stated. <b>Verified context:</b> the system the pump serves is <b>Motorcraft Yellow VC-13DL-G, 14.3 qt</b> on a standard truck (see the coolant entry) — refill only with coolant meeting WSS-M97B57-A2 after pump work. Diagnose a coolant loss to the pump weep hole / bearing before ordering; a pressure test of the whole system comes first. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Exterior Light Bulbs — 2021–2024 Ford F-150 (3.5L EcoBoost) — HELD',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2021–2024 F-150 owner manuals carry Exterior Bulbs replacement procedures but print <b>no bulb-number / wattage chart</b> in the sections read this pass, so no bulb numbers are stated rather than borrowed from a bulb-maker fitment chart. <b>Verified context:</b> much of this generation\'s exterior lighting is LED — a failed LED lamp is an assembly replacement, not a bulb swap — while the serviceable bulbs that do exist must be matched to the bulb coming out. Trim and lighting package change what is fitted, so check your truck\'s lamp before buying and confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'key-fob-battery', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Key Fob Battery — 2021–2024 Ford F-150 (3.5L EcoBoost) — HELD',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the manuals\' Changing the Remote Control Battery procedures (separate sections for push-button-start and flip-key fobs) were located this pass, but the cell type line did not extract cleanly enough to quote for the full 2021–2024 scope, so no cell is printed rather than assumed from another Ford model. <b>Verified context:</b> the fob opens and the cell swaps without programming — a depleted fob can still start the truck using the manual\'s backup starting procedure with the fob placed as directed. <b>Always read the old cell before buying</b> — coin cells of the same diameter differ in thickness and do not substitute for each other. Grey rows are placeholders only.'
+},
+{
+partId: 'tire', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Tires — 2021–2024 Ford F-150 (3.5L EcoBoost) — HELD (size on door-jamb label)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the owner manual prints <b>no single factory tire size or pressure for this truck</b> — fitment runs across many wheel/tire packages by trim and cab, and the manual directs you to the <b>Tire and Loading Information label on the door jamb</b> as the authority for your truck\'s size and cold pressures, so no size is stated here rather than picked from a trim chart. <b>Verified context:</b> the manual\'s tire sections cover locating that label, reading the sidewall and the uniform tire quality grades; wheel nut torque on every fitment is the book\'s single <b>150 lb·ft (M14 x 1.5)</b> figure (see the lug-nuts entry). Match size, load index and speed rating to the label and to the tire coming off. Grey rows are placeholders only.'
+},
+{
+partId: 'spare-tire-kit', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Spare Tire — 2021–2024 Ford F-150 (3.5L EcoBoost) — HELD',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the manuals print no spare-tire part number, and the spare\'s size follows the truck\'s own tire package (see the tire entry), so no size or number is stated. <b>Verified context from the manual\'s Changing a Road Wheel section (2023 book, pp.570–576):</b> the spare rides in an underbody carrier — <b>only use the carrier to stow the tire and wheel combination provided with your vehicle</b>, <b>do not use impact or power tools operating at over 200 RPM on the carrier</b> (winch malfunction risk), the jack and tool bag live behind the rear passenger seat, and wheel nuts torque to <b>150 lb·ft</b>. Check the spare\'s pressure and age whenever the road tires are serviced; an underbody spare lives in road spray. Grey rows are placeholders only.'
+},
+// Batch 529: Ford F-150 2021-2024 5.0L depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Engine Oil — 2021–2024 Ford F-150 (5.0L V8: SAE 5W-30 — 7.75 qt)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XO-5W30-Q1SP — SAE 5W-30 Synthetic Blend, WSS-M2C961-A1 — 7.75 qt (7.33 L) including the oil filter',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Engine oil (SAE 5W-30)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Engine oil (SAE 5W-30)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — read directly from the 2023 book\'s Engine Oil Capacity and Specification – 5.0L (pp.600–601): capacity <b>7.75 qt (7.33 L) including the oil filter</b>, material <b>Motorcraft SAE 5W-30 Synthetic Blend Motor Oil, XO-5W30-Q1SP</b> (Canada CXO-5W30-LSP6), meeting <b>WSS-M2C961-A1</b>; if Motorcraft oil is not available, use the same viscosity grade displaying the API Certification Mark for gasoline engines, and never use supplemental oil additives. <b>Extreme-cold alternative printed in the same section:</b> SAE 0W-30 Synthetic Blend, WSS-M2C963-A1, where ambient reaches −22°F (−30°C) or below. <b>Generation trap:</b> the 2018–2020 5.0L took SAE 5W-20 and 8.8 qt — a different grade AND a bigger fill; charts quoting 5W-20 or a WSS-M2C945 / M2C960 spec for a 2021+ 5.0L are carrying the old truck forward. Service follows the Intelligent Oil-Life Monitor (never beyond one year or 10,000 mi). The filter is its own entry (FL-500-S). No verified specific listing — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Engine Coolant — 2021–2024 Ford F-150 (5.0L V8: Motorcraft Yellow VC-13DL-G — 12.9 qt per 2023 Book)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'VC-13DL-G — Motorcraft Yellow Prediluted Antifreeze/Coolant, WSS-M97B57-A2 — 12.9 qt (12.2 L) per the 2023 manual (see companion for the 13.2 qt conflict)',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Coolant (VC-13DL-G Yellow)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Coolant (VC-13DL-G Yellow)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the material is verified in both books read: <b>Motorcraft Yellow Prediluted Antifreeze/Coolant, VC-13DL-G</b> (Canada CVC-13DL-G), meeting <b>WSS-M97B57-A2</b> (2023 book, Cooling System – 5.0L, pp.605–606; the 2021 book\'s sections print the same material). <b>Capacity conflict disclosed — Ford\'s own sources do not agree, so both figures are carried:</b> the <b>2023 book\'s 5.0L page, read directly this pass, prints 12.9 qt (12.2 L), All</b>; a capacity chart derived from the <b>2021 book</b> and Ford spec-sheet summaries print <b>13.2 qt (12.5 L)</b> for the same engine (the 2021 book\'s own 5.0L page did not extract cleanly enough to settle which figure that book prints). Treat either figure as a system total for a dry refill, fill to the reservoir marks, and never average the two. <b>Color trap:</b> this generation is YELLOW coolant — the pre-2020 Orange (VC-3) is wrong here, and colors are never mixed. First change at 200,000 miles / 10 years per the maintenance schedule, then every 100,000 miles / 5 years. No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Transmission Fluid (10-Speed Automatic) — 2021–2024 Ford F-150 (5.0L V8, MERCON ULV)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XT-12-QULV — MERCON ULV, WSS-M2C949-A — no capacity printed in the owner manual',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Transmission fluid (MERCON ULV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Transmission fluid (MERCON ULV)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the fluid is verified, the capacity honestly is not in the book. The manuals specify <b>Motorcraft MERCON ULV Automatic Transmission Fluid, XT-12-QULV</b>, meeting <b>WSS-M2C949-A</b>, for this truck\'s 10-speed automatic (the same transmission sits behind every engine in this generation, the 5.0L included), and warn that any other fluid can cause transmission damage. <b>The 2021–2024 owner manuals print NO ATF capacity</b> — the ~13 qt dry-fill figures on secondary sites are not manual figures and are never a service-fill amount; level is set by the factory level-check procedure, not a quart count. <b>The LV/ULV trap:</b> MERCON LV (XT-10-QLVC) is this truck\'s TRANSFER CASE fluid — putting LV in the 10-speed, or ULV in the transfer case, is the classic wrong-fluid error on this generation. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Brake Fluid — 2021–2024 Ford F-150 (5.0L V8, DOT 4 LV)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'PM-20 — DOT 4 LV High Performance, WSS-M6C65-A2 — fill as required',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'PM-20 (DOT 4 LV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'PM-20 (DOT 4 LV)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Brake Fluid Specification (p.615, a single model-wide section, verified for this catalog in Batch 506) verifies the fluid in the book\'s own words: <b>“We recommend you use Dot 4 Low Viscosity (LV) High Performance Brake Fluid meeting WSS-M6C65-A2 specifications or ISO 4925 Class 6 standards”</b>, the genuine bottle is <b>Motorcraft PM-20</b>, and the capacity line reads <b>“Fill as required — All”</b> (keep the level between MIN and MAX on the reservoir). The same page warns that any other fluid could cause reduced brake performance, and to keep brake fluid clean and dry. <b>Trap:</b> plain DOT 3 / generic DOT 4 wording belongs to older Ford books — this generation specifies DOT 4 <b>LV</b>; never use DOT 5 (silicone). The scheduled change interval printed for this truck is every 3 years. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'A/C Refrigerant — 2021–2024 Ford F-150 (5.0L V8) — HELD (R-1234yf Verified; 5.0L Charge Not Read)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Air Conditioning System Capacity and Specification – 5.0L page exists in both books read (2021 book p.608 / 2023 book p.614) but did not extract cleanly enough this pass to quote its charge for the full 2021–2024 scope, so no 5.0L charge is printed rather than borrowed from a sibling engine. <b>Verified context from the same books:</b> the refrigerant is <b>R-1234yf</b>, the genuine refrigerant is <b>YN-33-A</b> (WSS-M17B21-A) and the compressor oil for the gasoline trucks is <b>Motorcraft R-1234yf Refrigerant PAG Oil YN-35</b> (WSS-M2C300-A2) — the 5.2L section of the 2023 book (p.609, read this pass) prints exactly those materials with a 28.9 oz (0.82 kg) charge and 2.71 fl oz (80 ml) of oil, and the 2024 book\'s 3.5L gasoline page prints 29 oz; those are SIBLING figures, not this engine\'s verified charge. The <b>PowerBoost hybrid</b> system is different again (POE oil YN-34) — PAG and POE oils are not interchangeable. <b>Read the underhood A/C label on YOUR truck before buying refrigerant</b> — it is the authority for type and charge — and recover / recharge by weight with proper equipment. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Fuel & Fuel Tank — 2021–2024 Ford F-150 (5.0L V8, Min 87 — Tank 23.0 / 26.0 / 36.0 gal by Cab)',
+oemBrand: 'Ford spec', oemPart: 'Regular unleaded min 87 (R+M)/2 — tank 23.0 gal Regular Cab and Super Cab, 26.0 gal Crew Cab, 36.0 gal optional',
+rows: [
+{ brand: 'Ford spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals verify both halves. Engine Specifications – 5.0L (2023 book p.583) prints <b>required fuel: minimum 87 octane</b>, and the Fuel Quality section states the truck operates on <b>regular unleaded gasoline with a minimum pump (R+M)/2 octane rating of 87</b>, with <b>premium fuel of 91 or higher recommended for best overall vehicle and engine performance</b> — 87 is the requirement, 91+ is the recommendation. Tank (2021 book p.603, read directly; 2023 book p.607 consistent): <b>23.0 gal (87.1 L) Regular Cab, 23.0 gal (87.1 L) Super Cab, 26.0 gal (98.4 L) Crew Cab, 36.0 gal (136.3 L) optional</b>. <b>Trap:</b> the <b>30.6 gal</b> tank belongs to the PowerBoost HYBRID only — range math with it is wrong for this truck. If your truck\'s fuel-filler door carries a flex-fuel / E85 marking, that marking governs that truck; the manual sections read this pass print no E85 line for this engine, so none is claimed here. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Tires — 2021–2024 Ford F-150 (5.0L V8) — HELD (size on door-jamb label)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the owner manual prints <b>no single factory tire size or pressure for this truck</b> — fitment runs across many wheel/tire packages by trim and cab, and the manual directs you to the <b>Tire and Loading Information label on the door jamb</b> as the authority for your truck\'s size and cold pressures, so no size is stated here rather than picked from a trim chart. <b>Verified context:</b> the manual\'s tire sections cover locating that label, reading the sidewall and the uniform tire quality grades; wheel nut torque on every fitment is the book\'s single <b>150 lb·ft (M14 x 1.5)</b> figure (see the lug-nuts entry). Match size, load index and speed rating to the label and to the tire coming off. Grey rows are placeholders only.'
+},
+{
+partId: 'spare-tire-kit', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Spare Tire — 2021–2024 Ford F-150 (5.0L V8) — HELD',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the manuals print no spare-tire part number, and the spare\'s size follows the truck\'s own tire package (see the tire entry), so no size or number is stated. <b>Verified context from the manual\'s Changing a Road Wheel section (2023 book, pp.570–576, verified for this catalog in Batch 506):</b> the spare rides in an underbody carrier — <b>only use the carrier to stow the tire and wheel combination provided with your vehicle</b>, <b>do not use impact or power tools operating at over 200 RPM on the carrier</b> (winch malfunction risk), the jack and tool bag live behind the rear passenger seat, and wheel nuts torque to <b>150 lb·ft</b>. Check the spare\'s pressure and age whenever the road tires are serviced; an underbody spare lives in road spray. Grey rows are placeholders only.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Lug Nuts / Wheel Nuts — 2021–2024 Ford F-150 (5.0L V8, 150 lb·ft, M14 x 1.5)',
+oemBrand: 'Ford spec', oemPart: 'Wheel nut torque 150 lb·ft (204 N·m) — bolt size M14 x 1.5',
+rows: [
+{ brand: 'Ford spec', part: 'Wheel nuts (torque 150 lb·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Wheel nuts (torque 150 lb·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Wheel Nuts table (Changing a Road Wheel, p.576, verified for this catalog in Batch 506; the table is model-wide, not engine-split) prints one figure for this truck: <b>150 lb·ft (204 N·m)</b> on <b>M14 x 1.5</b> wheel nuts, with the footnote that torque specifications are for nut and bolt threads free of dirt and rust and that only Ford\'s recommended replacement wheel nuts should be used. Tighten evenly in a crisscross sequence with a torque wrench after any wheel refit. <b>Traps:</b> the half-ton figure from the previous generation and the 140 lb·ft figures quoted for other trucks are not this book\'s number; and the manual warns never to use impact or power tools over 200 RPM on the spare-tire carrier winch. The wheel nut\'s own Ford part number is not published in the owner manual, so none is printed — match thread (M14 x 1.5) and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Key Fob (Remote Control) Battery — 2021–2024 Ford F-150 (5.0L V8: CR2450 Push-Button Start / CR2032 Flip Key)',
+oemBrand: 'Ford spec', oemPart: 'CR2450 or equivalent (push-button start remote) / CR2032 or equivalent (flip key and Police Responder remotes) — one coin-type 3-volt lithium battery',
+rows: [
+{ brand: 'Ford spec', part: 'Key fob battery (match CR2450 / CR2032 to key type)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Key fob battery (match CR2450 / CR2032 to key type)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — VERIFIED this pass from the 2023 book\'s own Changing the Remote Control Battery sections, which split the cell by key type. <b>Both designs presented:</b> <b>vehicles with push button start (p.93): “The remote control uses one coin-type 3-volt lithium battery CR2450 or equivalent”</b>; <b>vehicles with flip key (p.95): CR2032 or equivalent</b>; the Police Responder remote section (p.92) also specifies <b>CR2032</b>. <b>Do not cross the types:</b> CR2450 and CR2032 share a diameter family but differ in thickness (5.0 mm vs 3.2 mm) and do not substitute for each other — read the cell coming out of YOUR fob before buying. Fitting notes from the same sections: install with the <b>+ facing up</b>, do not wipe the grease off the battery terminals or circuit board, and replacing the battery does not erase the programmed key. (This entry settles the question Batch 506 had to leave HELD for the EcoBoost scope — the cell lines extract cleanly in the 2023 book\'s Keys chapter.) No verified specific listing — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Exterior Light Bulbs — 2021–2024 Ford F-150 (5.0L V8) — HELD',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2021–2024 F-150 owner manuals carry Exterior Bulbs replacement procedures but print <b>no bulb-number / wattage chart</b> in the sections read this pass, so no bulb numbers are stated rather than borrowed from a bulb-maker fitment chart. <b>Verified context:</b> much of this generation\'s exterior lighting is LED — a failed LED lamp is an assembly replacement, not a bulb swap — while the serviceable bulbs that do exist must be matched to the bulb coming out. Trim and lighting package change what is fitted, so check your truck\'s lamp before buying and confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Engine Specifications — 2021–2024 Ford F-150 (5.0L Ti-VCT V8 — 5,038 cm³ / 12.0:1)',
+oemBrand: 'Ford spec', oemPart: '5.0L Ti-VCT V8 — displacement 307 in³ (5,038 cm³), compression ratio 12:1, firing order 1-3-7-2-6-5-4-8, ignition coil on plug / coil near plug, required fuel minimum 87 octane, spark plug gap 0.039 in (1 mm) – 0.043 in (1.1 mm)',
+rows: [
+{ brand: 'Ford spec', part: 'Engine specifications (5.0L Ti-VCT V8)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Engine specifications (5.0L Ti-VCT V8)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Engine Specifications – 5.0L table (2023 book p.583, read directly this pass) prints the whole identity of this engine: <b>compression ratio 12:1, displacement 307 in³ (5,038 cm³), firing order 1-3-7-2-6-5-4-8, ignition system coil on plug / coil near plug, required fuel minimum 87 octane, spark plug gap 0.039 in (1 mm) – 0.043 in (1.1 mm)</b>. <b>Contrasts in the same chapter:</b> the EcoBoost V6s run lower compression and a different firing order, and the 5.2L Raptor R is a supercharged engine with its own table — same displacement family name, different engines; and the firing order printed here (1-3-7-2-6-5-4-8) is this generation\'s own, not the order quoted for earlier Coyote generations. <b>Honest sourcing on output:</b> the owner manuals print no power figures — Ford\'s published rating for this engine in this truck is 400 hp @ 6,000 rpm and 410 lb-ft @ 4,250 rpm, a Ford specifications figure, not a manual table. Use this entry to confirm WHICH engine a truck has before ordering from any other entry. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Windshield Washer Fluid — 2021–2024 Ford F-150 (5.0L V8, ZC-32-B2)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'ZC-32-B2 — Premium Windshield Washer Concentrate with Bitterant, WSS-M14P19-A',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Washer concentrate (ZC-32-B2)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Washer concentrate (ZC-32-B2)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Washer Fluid Specification (Capacities and Specifications, pp.614–615 run, verified for this catalog in Batch 506; the 2021 book\'s Cleaning Products table, p.534, read directly this pass, lists the same material) verifies the product: <b>Motorcraft Premium Windshield Washer Concentrate with Bitterant, ZC-32-B2 (U.S.)</b>, meeting <b>WSS-M14P19-A</b> (Canadian listing: Premium Quality Windshield Washer Fluid, CXC-37-F/M). The book prints no reservoir capacity for this truck, so none is stated — fill the underhood reservoir to its neck and check it at every monthly owner check, as the manual\'s Scheduled Maintenance owner-check list directs. Dilute the concentrate per its label for your climate; straight water alone gives no freeze or cleaning protection. No verified specific listing — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Windshield Wiper Blade — 2021–2024 Ford F-150 (5.0L V8: WW-2248 in 2021 Book / WW-2208 in 2023 Book)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'WW-2248 (2021 owner manual, Motorcraft Parts – 5.0L) / WW-2208 (2023 owner manual, Motorcraft Parts – 5.0L) — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Wiper blade (match WW-2248 / WW-2208 to your book year)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Wiper blade (match WW-2248 / WW-2208 to your book year)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>both designs presented, because Ford\'s own books split inside this scope:</b> the <b>2021 book\'s</b> Motorcraft Parts – 5.0L table (p.586, read directly this pass) prints <b>WW-2248</b> as this truck\'s windshield wiper blade; the <b>2023 book\'s</b> same table (p.589, read directly this pass) prints <b>WW-2208</b>. Neither book is wrong about its own year — Ford changed the printed number between editions — so the entry carries both rather than settling on one. <b>How to tell which your truck takes:</b> match the number in YOUR truck\'s book year (2021 → WW-2248; 2022–2024 → WW-2208 per the 2023 book), compare against the blade coming off, and confirm by VIN at a Ford parts counter if the box number differs. <b>Trap:</b> WW-2242 belongs to the 2015–2020 truck\'s manual table and is not printed for this generation. No verified specific listing — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Spark Plugs — 2021–2024 Ford F-150 (5.0L V8: SP-588 — Gap 0.039–0.043 in)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'SP-588 — gap 0.039 in (1 mm) – 0.043 in (1.1 mm), set of 8',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'SP-588', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'SP-588', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — VERIFIED in both books read: the Motorcraft Parts – 5.0L tables print <b>SP-588</b> as this engine\'s spark plug in the <b>2021 book (p.586)</b> and the <b>2023 book (p.589)</b> alike, both read directly this pass, and the Engine Specifications – 5.0L table (2023 book p.583) sets the gap at <b>0.039 in (1 mm) – 0.043 in (1.1 mm)</b> on a coil-on-plug / coil-near-plug ignition. Set of 8. <b>Drift traps:</b> SP-578 and SP-596 are the EcoBoost plugs in the same books (and SP-578 is this catalog\'s standing F-150 regression entry at its own 3.5L scope — untouched by this entry); SP-519 and SP-548 belong to earlier 5.0L generations and are not printed for this one; secondary charts that carry a 5W-20-era plug forward with the old oil spec are mixing generations. The manuals direct plug replacement to the scheduled interval (100,000 mi in the maintenance schedule) and advise contacting an authorized dealer for plug replacement specification questions. No NGK cross is printed in the manuals, so none is stated. No verified specific listing — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Oil Filter — 2021–2024 Ford F-150 (5.0L V8: FL-500-S)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FL-500-S',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FL-500-S', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — VERIFIED in both books read: the Motorcraft Parts – 5.0L tables print <b>FL-500-S, engine oil filter</b> in the <b>2021 book (p.586)</b> and the <b>2023 book (p.589)</b> alike, both read directly this pass. The same footnote in both books: if a Motorcraft oil filter is not available, use an oil filter that aligns to <b>SAE/USCAR-36 Performance Specifications, Filter Type C</b>. Spin-on canister, changed with every oil service; the 7.75 qt capacity in the engine-oil entry is WITH this filter replaced. <b>Traps:</b> the 2.7L EcoBoost\'s cartridge filter (FL-2062 family) does not fit this engine, and the diesel\'s FL-2081 is a different part again — the FL-500-S is shared across this generation\'s gasoline V6/V8 line, which is why it also appears at other engine scopes in this catalog; this entry is the 5.0L scope of it. No verified specific listing — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Engine Air Filter — 2021–2024 Ford F-150 (5.0L V8: FA-1883)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FA-1883',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — VERIFIED in both books read: the Motorcraft Parts – 5.0L tables print <b>FA-1883, air filter element</b> in the <b>2021 book (p.586)</b> and the <b>2023 book (p.589)</b> alike, both read directly this pass. Flat panel element in the underhood airbox (item E in the 5.0L Under Hood Overview), replaced on the maintenance schedule (30,000 mi in the normal schedule) and sooner in dusty use. The FA-1883 is shared across this generation\'s engine line — it also appears at other engine scopes in this catalog — and this entry is the 5.0L scope of it; sharing the element does not make the engines\' other parts interchangeable. No verified specific listing — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Cabin Air Filter — 2021–2024 Ford F-150 (5.0L V8: FP-79 in 2021 Book / FP-92 in 2023 Book)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FP-79 (2021 owner manual, Motorcraft Parts – 5.0L) / FP-92 (2023 owner manual, Motorcraft Parts – 5.0L) — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Cabin air filter (match FP-79 / FP-92 to your book year)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Cabin air filter (match FP-79 / FP-92 to your book year)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>both designs presented, because Ford\'s own books split inside this scope:</b> the <b>2021 book\'s</b> Motorcraft Parts – 5.0L table (p.586, read directly this pass) prints <b>FP-79</b> as the cabin air filter; the <b>2023 book\'s</b> same table (p.589, read directly this pass) prints <b>FP-92</b>. This is the same split this catalog already records at model level (FP-79 for 2021, FP-92 for 2022–2024), now confirmed inside the 5.0L tables themselves. <b>How to tell which your truck takes:</b> 2021 trucks start from FP-79 and 2022–2024 trucks from FP-92, but the element coming out of YOUR truck is the decider — compare its size and frame before ordering, and confirm by VIN at a Ford parts counter if it matches neither number. The element sits behind the glove box and is a hand-tool service on the maintenance schedule (20,000 mi). No verified specific listing — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: '12V Battery — 2021–2024 Ford F-150 (5.0L V8: BAGM-48H6-760 / BAGM-94RH7-800)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'BAGM-48H6-760 (standard) / BAGM-94RH7-800 (optional)',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'BAGM-48H6-760', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'BAGM-48H6-760', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — VERIFIED in both books read: the Motorcraft Parts – 5.0L tables print both batteries for this engine in the <b>2021 book (p.586)</b> and the <b>2023 book (p.589)</b> alike — <b>BAGM-48H6-760, battery-standard</b>, and <b>BAGM-94RH7-800, battery-optional</b> — the AGM line, as the BAGM prefix states. Match the replacement to the battery coming out (standard vs optional fitment follows the truck\'s equipment), and after any battery swap the manual requires resetting the features it lists (including window bounce-back) and letting the battery management system relearn. <b>Trap:</b> the 2015–2020 truck\'s Motorcraft table prints BXT-prefixed flooded batteries (e.g. BXT-48H6-610 / BXT-94RH7-730) — those numbers do NOT carry forward to this generation\'s table. No verified specific listing — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Front Brake Pads — 2021–2024 Ford F-150 (5.0L V8) — HELD',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the F-150 owner manuals print no brake pad numbers — brakes appear in them only as the DOT 4 LV fluid specification (see the brake-fluid entry) and scheduled brake inspection items — and no Ford catalog line pinning ONE front pad number to the 2021–2024 5.0L truck was verified from a primary Ford source this pass, so none is printed in this manual-built entry. <b>Verified context:</b> front pad service on this truck is conventional hydraulic work, but pad shape and hardware vary with the truck\'s brake package — compare pad shape, wear-sensor arrangement and hardware against the pads coming off YOUR truck, measure the rotor before ordering any friction parts, and confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+// Batch 547: Ford F-150 2021-2024 2.7L EcoBoost depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Engine Oil — 2021–2024 Ford F-150 (2.7L EcoBoost: SAE 5W-30 — 6.0 qt With Filter)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C961-A1 — 6.0 qt (5.7 L) incl. filter',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Engine oil (5W-30, 6.0 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Engine oil (5W-30, 6.0 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Engine Oil Capacity and Specification – 2.7L EcoBoost (p.593) verifies all three figures: <b>capacity 6.0 qt (5.7 L) including the oil filter</b>, <b>Motorcraft SAE 5W-30 Synthetic Blend, XO-5W30-Q1SP (U.S.)</b>, meeting <b>WSS-M2C961-A1</b>; if Motorcraft oil is not available, use oil of the recommended viscosity displaying the API Certification Mark. Ford\'s own 2021 F-150 Technical Specifications agree (6 quarts with filter, 5W-30), and the 2021 book\'s oil section carries the same 6.0 qt fill. <b>Extreme cold:</b> at −22°F (−30°C) or below, the book\'s alternative is <b>SAE 0W-30 meeting WSS-M2C963-A1</b>. Pair with the oil-filter entry — this engine takes the <b>FL-2062-A cartridge</b>, not a spin-on. <b>Traps:</b> the 5.0L V8 in the same book takes 7.75 qt — not this engine; 5W-20 wording belongs to older Ford books, never to this EcoBoost. No verified specific listing — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Oil Filter (Cartridge) — 2021–2024 Ford F-150 (2.7L EcoBoost: FL-2062 in 2021 Book / FL-2062-A in 2022–2023 Books)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FL-2062-A (Ford FT4Z-6731-A) — 2021 book prints FL-2062',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FL-2062-A cartridge', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'FL-2062-A cartridge', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — CARTRIDGE element on top of the engine (not a spin-on). The Motorcraft Parts – 2.7L EcoBoost tables print it in every book read: <b>FL-2062</b> in the 2021 book (p.580) and <b>FL-2062-A</b> in the 2022 book (p.563) and the 2023 book — Ford sells the cartridge today as FL-2062-A (Ford FT4Z-6731-A), the same service number this catalog verifies for the 2015–2020 2.7L truck and the 2021–2024 Bronco 2.7L. The books add: if a Motorcraft filter is not available, use one meeting SAE/USCAR-36. <b>Do NOT use FL-500-S</b> — that spin-on fits the 3.5L / 5.0L / 3.3L trucks, not the 2.7L, and the 2.7L cartridge does not fit them. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Engine Air Filter — 2021–2024 Ford F-150 (2.7L EcoBoost: FA-1883)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FA-1883',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FA-1883', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — panel element in the engine-bay airbox: <b>Motorcraft FA-1883</b>, printed for the 2.7L EcoBoost in the Motorcraft Parts tables of the 2021 book (p.580), the 2022 book (p.563) and the 2023 book — the same element every gasoline engine in this generation takes, and the same number this catalog verifies for the 2015–2020 2.7L truck. No year split on this part. Inspect sooner on dusty roads and match the element coming out. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Cabin Air Filter — 2021–2024 Ford F-150 (2.7L EcoBoost: FP-79 in 2021 Book / FP-92 in 2022–2023 Books)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FP-79 (2021 owner manual, Motorcraft Parts – 2.7L EcoBoost) / FP-92 (2022 and 2023 owner manuals, Motorcraft Parts – 2.7L EcoBoost) — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Cabin air filter (match FP-79 / FP-92 to your book year)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Cabin air filter (match FP-79 / FP-92 to your book year)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — behind the glove box, and the number splits by BOOK YEAR, not by engine: the 2021 book\'s Motorcraft Parts – 2.7L EcoBoost table (p.580) prints <b>FP-79</b>; the 2022 book (p.563) and the 2023 book print <b>FP-92</b>. Both designs are presented because the split is real (this catalog\'s model-level entries carry the same FP-79 at 2021 / FP-92 at 2022–2024 split with no engine field). <b>How to tell which yours takes:</b> match the number on the filter coming out, or check your truck\'s own owner manual table — a 2021 truck follows the 2021 book. Ford\'s service channel supplies FP-92 (KL3Z-19N619-AA) for this filter family, as this catalog\'s 2015–2020 entry records. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Spark Plugs — 2021–2024 Ford F-150 (2.7L EcoBoost: SP-578 in 2021–2022 Books / SP-594 in 2023 Book)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'SP-578 (2021 and 2022 owner manuals, Motorcraft Parts – 2.7L EcoBoost) / SP-594 (2023 owner manual, Motorcraft Parts – 2.7L EcoBoost) — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Spark plugs (match SP-578 / SP-594 to your book year)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Spark plugs (match SP-578 / SP-594 to your book year)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — set of 6, gap <b>0.028–0.031 in (0.7–0.8 mm)</b> (Engine Specifications – 2.7L EcoBoost, 2023 book p.579). <b>Read the split before ordering — both designs are real:</b> the Motorcraft Parts – 2.7L EcoBoost tables print <b>SP-578</b> in the <b>2021 book (p.580) AND the 2022 book (p.563)</b>, and <b>SP-594</b> in the <b>2023 book</b>. So the change lands at the 2023 book, not 2022 — secondary charts that print SP-594 for every 2021–2025 2.7L contradict the 2021–2022 books, and SP-538 / SP-580 listings for this truck appear in NO F-150 book read. <b>Honest limit:</b> the 2024 book\'s Motorcraft table was not read this pass — a 2024 truck should confirm against its own book or by VIN. <b>Do not confuse engines:</b> SP-596 belongs to the 2022–2024 3.5L EcoBoost, SP-588 to the 5.0L, and the older 2.7L truck took SP-542 through 2019 and SP-578 for 2020. No NGK/DENSO row — no equivalent was verified in the plug makers\' own catalogs this pass. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Engine Coolant — 2021–2024 Ford F-150 (2.7L EcoBoost, Motorcraft Yellow — 15.1 qt)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 15.1 qt (14.3 L)',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Coolant (Yellow VC-13DL-G)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Coolant (Yellow VC-13DL-G)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Cooling System Capacity and Specification – 2.7L EcoBoost (p.603) verifies <b>15.1 qt (14.3 L), All variants</b>, and the material: <b>Motorcraft Yellow Prediluted Antifreeze/Coolant VC-13DL-G (U.S.)</b> meeting <b>WSS-M97B57-A2</b> — use only coolant that meets the defined specification. The figure is cross-confirmed in the 2021 book\'s cooling sections (read in this catalog\'s Batch 529 pass) and by Ford\'s own 2021 Technical Specifications (coolant capacity 14.3 liters for the 2.7L). <b>This is the 2.7L\'s own, larger figure:</b> the 3.5L EcoBoost in the same book is 14.3 qt and the 5.0L is 12.9 qt — do not borrow a sibling engine\'s capacity. <b>Trap:</b> Motorcraft Orange (VC-3) is the pre-2020 truck\'s coolant — a different chemistry; do not top this system off with it. No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Transmission Fluid (10-Speed Automatic) — 2021–2024 Ford F-150 (2.7L EcoBoost, MERCON ULV)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XT-12-QULV — MERCON ULV, WSS-M2C949-A — no capacity printed in the owner manual',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Transmission fluid (MERCON ULV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Transmission fluid (MERCON ULV)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the fluid is verified, the capacity honestly is not in the book. The manuals specify <b>Motorcraft MERCON ULV Automatic Transmission Fluid, XT-12-QULV</b>, meeting <b>WSS-M2C949-A</b>, for this truck\'s 10-speed automatic (the model-wide Automatic Transmission Fluid section of the Capacities run, carried from this catalog\'s Batch 506 direct read of the same 2023 book), and warn that any other fluid can cause transmission damage. <b>The 2021–2024 owner manuals print NO ATF capacity</b> — dry-fill figures on secondary sites are not manual figures and are never a service-fill amount; level is set by the factory level-check procedure, not a quart count. <b>The LV/ULV trap:</b> MERCON LV (XT-10-QLVC) is this truck\'s TRANSFER CASE fluid (see that entry) — putting LV in the 10-speed, or ULV in the transfer case, is the classic wrong-fluid error on this generation. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Brake Fluid — 2021–2024 Ford F-150 (2.7L EcoBoost, DOT 4 LV)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'PM-20 — DOT 4 LV High Performance, WSS-M6C65-A2 — fill as required',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'PM-20 (DOT 4 LV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'PM-20 (DOT 4 LV)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Brake Fluid Specification (p.615, model-wide section, carried from this catalog\'s Batch 506 direct read of the same book) verifies the fluid in the book\'s own words: <b>“We recommend you use Dot 4 Low Viscosity (LV) High Performance Brake Fluid meeting WSS-M6C65-A2 specifications or ISO 4925 Class 6 standards”</b>, the genuine bottle is <b>Motorcraft PM-20</b>, and the capacity line reads <b>“Fill as required — All”</b> (keep the level between MIN and MAX on the reservoir). The same page warns that any other fluid could cause reduced brake performance, and to keep brake fluid clean and dry. <b>Trap:</b> plain DOT 3 / generic DOT 4 wording belongs to older Ford books — this generation specifies DOT 4 <b>LV</b>; never use DOT 5 (silicone). The scheduled change interval printed for this truck is every 3 years. No verified specific listing — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Transfer Case Fluid (4WD) — 2021–2024 Ford F-150 (2.7L EcoBoost, MERCON LV)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XT-10-QLVC — MERCON LV, WSS-M2C938-A — 1.5 qt / 1.5 qt / 1.9 qt by case type',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Transfer case fluid (MERCON LV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Transfer case fluid (MERCON LV)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 4WD trucks only. The 2023 manual\'s Transfer Case Fluid page (p.616, model-wide section, carried from this catalog\'s Batch 506 direct read of the same book) verifies <b>Motorcraft MERCON LV Automatic Transmission Fluid, XT-10-QLVC (U.S.)</b>, meeting <b>WSS-M2C938-A</b>, with the capacity split by the case YOUR truck has: <b>1.5 qt (1.4 L)</b> Electronic Shift on the Fly, <b>1.5 qt (1.4 L)</b> Automatic 4WD (Torque on Demand), <b>1.9 qt (1.8 L)</b> Two-Speed Automatic 4WD (Mechanical Lock). <b>Trap:</b> this is MERCON <b>LV</b> — the transmission itself takes MERCON <b>ULV</b> (see the transmission-fluid entry); the two fluids are not interchangeable in either direction. 2WD trucks have no transfer case. No verified specific listing — grey rows.'
+},
+{
+partId: 'front-axle-fluid', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Front Axle Fluid (4WD) — 2021–2024 Ford F-150 (2.7L EcoBoost, 75W-85)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XY-75W85-QL — SAE 75W-85 Premium Synthetic Hypoid, WSS-M2C942-A — 1.8 qt std / 1.6 qt Torsen',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Front axle fluid (75W-85)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Front axle fluid (75W-85)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 4WD trucks only. The 2023 manual\'s Front Axle Fluid page (p.617, model-wide section, carried from this catalog\'s Batch 506 direct read of the same book) verifies <b>Motorcraft SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant, XY-75W85-QL</b>, meeting <b>WSS-M2C942-A</b>, capacity <b>1.8 qt (1.7 L) with the standard front axle</b> and <b>1.6 qt (1.55 L) with the Tremor Torsen axle</b>. The same page\'s footnote covers the limited-slip rule: <b>for a complete refill of a limited-slip axle, add 4 fl oz (118 ml) of Additive Friction Modifier XL-3</b> (EST-M2C118-A), included in the total fluid capacity. <b>Trap:</b> 75W-90 and 75W-140 gear-oil listings for older F-150s are not this book\'s specification — the 2021–2024 book prints 75W-85 front and rear. No verified specific listing — grey rows.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Rear Axle Fluid — 2021–2024 Ford F-150 (2.7L EcoBoost, 75W-85)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'XY-75W85-QL — SAE 75W-85 Premium Synthetic Hypoid, WSS-M2C942-A — 2.0–2.1 qt (8.8 in.) / 2.2–2.3 qt (9.75 in.)',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Rear axle fluid (75W-85)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Rear axle fluid (75W-85)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Rear Axle Fluid page (p.618, model-wide section, carried from this catalog\'s Batch 506 direct read of the same book) verifies the same oil as the front axle, <b>Motorcraft SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant, XY-75W85-QL</b>, meeting <b>WSS-M2C942-A</b>, with the capacity split by axle size: <b>2.0–2.1 qt (1.9–2.0 L) for the 8.8 inch axle, 2.2–2.3 qt (2.1–2.2 L) for the 9.75 inch axle</b>. <b>Split trap:</b> the Raptor section on the same page prints <b>2.5–2.6 qt</b> for its 9.75 inch axle — that figure does not apply to a standard truck. For a complete refill of a limited-slip axle, the book adds <b>4 fl oz of friction modifier XL-3</b> inside the total (see the front-axle entry). Identify your axle size before buying — the ranges do not overlap. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Fuel & Fuel Tank — 2021–2024 Ford F-150 (2.7L EcoBoost, Min 87 / 91+ Recommended)',
+oemBrand: 'Ford spec', oemPart: 'Regular unleaded min 87 (R+M)/2 — tank 23.0 gal Regular/Super Cab, 26.0 gal Crew Cab, 36.0 gal optional',
+rows: [
+{ brand: 'Ford spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals verify both halves. Engine Specifications – 2.7L EcoBoost (2023 book p.579, read directly this pass) prints <b>required fuel: minimum 87 octane</b>, and the Fuel Quality section states the truck operates on <b>regular unleaded gasoline with a minimum pump (R+M)/2 octane rating of 87</b>, with <b>premium fuel of 91 or higher recommended for best overall vehicle and engine performance</b> — 87 is the requirement, 91+ is the recommendation, and this EcoBoost is NOT a flex-fuel E85 engine. Tank (2023 manual p.607, gasoline trucks, carried from this catalog\'s Batch 506 direct read): <b>23.0 gal (87.1 L) Regular Cab and Super Cab, 26.0 gal (98.4 L) Crew Cab, 36.0 gal (136.3 L) optional</b>. <b>Trap:</b> the <b>30.6 gal</b> tank on the next page belongs to the PowerBoost HYBRID only — range math with it is wrong for this truck. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Lug Nuts / Wheel Nuts — 2021–2024 Ford F-150 (2.7L EcoBoost, 150 lb·ft, M14 x 1.5)',
+oemBrand: 'Ford spec', oemPart: 'Wheel nut torque 150 lb·ft (204 N·m) — bolt size M14 x 1.5',
+rows: [
+{ brand: 'Ford spec', part: 'Wheel nuts (torque 150 lb·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Wheel nuts (torque 150 lb·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Wheel Nuts table (Changing a Road Wheel, p.576, model-wide section, carried from this catalog\'s Batch 506 direct read of the same book) prints one figure for this truck: <b>150 lb·ft (204 N·m)</b> on <b>M14 x 1.5</b> wheel nuts, with the footnote that torque specifications are for nut and bolt threads free of dirt and rust and that only Ford\'s recommended replacement wheel nuts should be used. Tighten evenly in a crisscross sequence with a torque wrench after any wheel refit. <b>Traps:</b> the half-ton figure from the previous generation and the 140 lb·ft figures quoted for other trucks are not this book\'s number; and the manual warns never to use impact or power tools over 200 RPM on the spare-tire carrier winch. The wheel nut\'s own Ford part number is not published in the owner manual, so none is printed — match thread (M14 x 1.5) and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: '12V Battery — 2021–2024 Ford F-150 (2.7L EcoBoost, BAGM-48H6-760)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'BAGM-48H6-760',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'BAGM-48H6-760', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'BAGM-48H6-760', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every Motorcraft Parts – 2.7L EcoBoost table read prints ONE battery for this engine: <b>BAGM-48H6-760</b> — 2021 book (p.580), 2022 book (p.563) and 2023 book alike. The AGM line, as the BAGM prefix states. After any battery swap the manual requires resetting the features it lists (including window bounce-back) and letting the battery management system relearn. <b>Traps:</b> the <b>BAGM-94RH7-800 \'battery-optional\'</b> line printed in the 3.5L EcoBoost and 5.0L tables does <b>NOT</b> appear in this engine\'s table in any book read — do not carry it over; and the 2015–2020 truck\'s BXT-prefixed flooded batteries (e.g. BXT-48H6-610) do NOT carry forward to this generation. The existing 2015–2020 battery entry in this catalog is a different scope. No verified specific listing — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Windshield Wiper Blade — 2021–2024 Ford F-150 (2.7L EcoBoost: WW-2248 in 2021 Book / WW-2208 in 2022–2023 Books)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'WW-2248 (2021 owner manual, Motorcraft Parts – 2.7L EcoBoost) / WW-2208 (2022 and 2023 owner manuals, Motorcraft Parts – 2.7L EcoBoost) — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Wiper blade (match WW-2248 / WW-2208 to your book year)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Wiper blade (match WW-2248 / WW-2208 to your book year)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — the Motorcraft Parts – 2.7L EcoBoost tables split the wiper number by book year, line-wide on this generation: <b>WW-2248</b> in the 2021 book (p.580), <b>WW-2208</b> in the 2022 book (p.563) and the 2023 book. Both designs are presented because the split is real. <b>How to tell which yours takes:</b> match the number on the blade coming off, or your truck\'s own owner manual table — a 2021 truck follows the 2021 book. <b>Trap:</b> WW-2242 belongs to the 2015–2020 truck\'s manual table — not this generation in any book read. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Windshield Washer Fluid — 2021–2024 Ford F-150 (2.7L EcoBoost, ZC-32-B2)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'ZC-32-B2 — Premium Windshield Washer Concentrate with Bitterant, WSS-M14P19-A',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'Washer concentrate (ZC-32-B2)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'Washer concentrate (ZC-32-B2)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Washer Fluid Specification (Capacities and Specifications, pp.614–615 run, carried from this catalog\'s Batch 506 direct read of the same book) verifies the material: <b>Motorcraft Premium Windshield Washer Concentrate with Bitterant, ZC-32-B2 (U.S.)</b>, meeting <b>WSS-M14P19-A</b> (Canadian listing: Premium Quality Windshield Washer Fluid, CXC-37-F/M); the 2021 book\'s Cleaning Products table (p.534, read in this catalog\'s Batch 529 pass) corroborates ZC-32-B2 / WSS-M14P19-A. The book prints no reservoir capacity for this truck, so none is stated — fill the underhood reservoir to its neck and check it at every monthly owner check, as the manual\'s Scheduled Maintenance owner-check list directs. Dilute the concentrate per its label for your climate; straight water alone gives no freeze or cleaning protection. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Key Fob (Remote Control) Battery — 2021–2024 Ford F-150 (2.7L EcoBoost: CR2450 Push-Button Start / CR2032 Flip Key)',
+oemBrand: 'Ford spec', oemPart: 'CR2450 or equivalent (push-button start remote) / CR2032 or equivalent (flip key and Police Responder remotes) — one coin-type 3-volt lithium battery',
+rows: [
+{ brand: 'Ford spec', part: 'Key fob battery (match CR2450 / CR2032 to key type)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Key fob battery (match CR2450 / CR2032 to key type)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — from the 2023 manual\'s Changing the Remote Control Battery sections (Keys chapter, model-wide — the keys are not engine-specific; read directly in this catalog\'s Batch 529 pass, which settled the question Batch 506 had to leave HELD): <b>this truck uses two different cells depending on the key, and they are not interchangeable:</b> the <b>push-button start remote</b> takes a <b>CR2450</b> (p.93); the <b>flip key</b> takes a <b>CR2032</b> (p.95), as does the Police Responder remote (p.92) — one coin-type 3-volt lithium battery each. Same diameter family, different thickness — a CR2032 does not substitute for a CR2450. Buy the code printed on the cell you take out if yours differs. No reprogramming is needed after a battery swap, and a depleted fob can still start the truck using the manual\'s backup starting procedure. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Engine Specifications — 2021–2024 Ford F-150 (2.7L EcoBoost — 2,700 cm³ / 10.0:1)',
+oemBrand: 'Ford spec', oemPart: '2.7L EcoBoost V6 — displacement 165 in³ (2,700 cm³), compression ratio 10.0:1, firing order 1-4-2-5-3-6, ignition coil on plug, required fuel minimum 87 octane, spark plug gap 0.028 in (0.7 mm) – 0.031 in (0.8 mm)',
+rows: [
+{ brand: 'Ford spec', part: 'Engine specifications (2.7L EcoBoost)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Engine specifications (2.7L EcoBoost)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Engine Specifications – 2.7L EcoBoost table (p.579, read directly this pass) names the engine\'s hard dimensions outright: <b>compression ratio 10.0:1; displacement 165 in³ (2,700 cm³); firing order 1-4-2-5-3-6; ignition system coil on plug; required fuel minimum 87 octane; spark plug gap 0.028 in (0.7 mm) – 0.031 in (0.8 mm)</b>. The displacement is printed exactly as Ford prints it — 2,700 cm³ is the book\'s own rounded figure for the Nano V6. <b>Honest sourcing on output:</b> the owner manual prints <b>no horsepower or torque figure</b> in this table — the familiar 325 hp / 400 lb-ft are Ford marketing figures (they appear in Ford\'s media Technical Specifications), not manual specs, and are not presented as verified here. <b>Contrast:</b> the 3.5L EcoBoost in the same book runs 10.5:1 with a different plug (SP-596 for 2022–2024) — same EcoBoost name, different engine; do not borrow its specs. Use this entry to confirm WHICH EcoBoost an F-150 has before ordering from any other entry. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'A/C Refrigerant — 2021–2024 Ford F-150 (2.7L EcoBoost: R-1234yf — 29 oz)',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'YN-33-A — R-1234yf, WSS-M17B21-A — 29 oz (0.82 kg); PAG oil YN-35, WSS-M2C300-A2 — 2.71 fl oz (80 ml)',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'R-1234yf refrigerant (YN-33-A)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'R-1234yf refrigerant (YN-33-A)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — VERIFIED for this engine (an upgrade over this catalog\'s 3.5L and 5.0L depth sets, which had to hold their charges): the Air Conditioning System Capacity and Specification – 2.7L EcoBoost page prints the identical charge in <b>both books read directly — the 2022 book (p.585, edition 202109) and the 2024 book (p.603, edition 202308)</b>: <b>R-1234yf, 29 oz (0.82 kg), all variants</b>, refrigerant <b>YN-33-A</b> meeting <b>WSS-M17B21-A</b>, with <b>Motorcraft R-1234yf Refrigerant PAG Oil YN-35</b> meeting <b>WSS-M2C300-A2</b> at <b>2.71 fl oz (80 ml)</b>. <b>Traps:</b> never charge this system with R-134a; the <b>PowerBoost hybrid</b> takes <b>POE oil YN-34</b> and a smaller charge — PAG and POE oils are not interchangeable; and the same engine in the smaller Ranger takes only 20 oz — engine alone does not set the charge, the vehicle does. A/C service is certified-technician work — recover and recharge by weight, and let the underhood A/C label on YOUR truck confirm the charge before service. No verified specific listing — grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Power Steering Fluid — 2021–2024 Ford F-150 (2.7L EcoBoost) — HELD (electric assist, no fluid)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no power-steering fluid, reservoir or capacity appears anywhere in this generation\'s manual Capacities and Specifications run (read directly in this catalog\'s Batch 506 pass, 2023 book pp.574–618) — this truck\'s steering is <b>electric power assist</b>, so there is no fluid to buy, top up or flush, and no Motorcraft number is printed rather than borrowed from an older truck. <b>Verified context:</b> the pre-2015 hydraulic trucks in Ford\'s older books do carry a steering-fluid line (MERCON-family ATF) — that is a different vehicle; a listing selling “power steering fluid” for a 2021–2024 F-150 is selling you a fluid the truck does not use. A heavy or dead steering feel on this truck is an electrical / rack diagnosis, not a fluid level. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Drive Belt (Serpentine Belt) — 2021–2024 Ford F-150 (2.7L EcoBoost) — HELD',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (Motorcraft)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the owner manuals print the 2.7L EcoBoost <b>drive belt routing diagrams</b> (the books carry separate routings, including for dual-generator trucks) but <b>no belt part number or length</b> in their Motorcraft Parts or Capacities tables, so none is printed. <b>Verified context:</b> which routing your truck has follows its generator equipment — photograph YOUR truck\'s routing and match the number printed on the old belt before ordering; a belt bought from the wrong routing diagram will not fit. A chirp or belt dust is a tensioner / pulley diagnosis as well as a belt. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+// Batch 557: Ford F-150 2021-2024 5.0L depth — built 2026-12-10.
+{
+partId: 'transfer-case-fluid', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Transfer Case Fluid (4WD) — 2021–2024 Ford F-150 5.0L V8 (MERCON LV — 1.5 qt ESOF / Torque-on-Demand, 1.9 qt Two-Speed Lock)',
+oemBrand: 'Ford spec', oemPart: 'Motorcraft MERCON LV, XT-10-QLVC, WSS-M2C938-A — 1.5 qt (1.4 L) ESOF; 1.5 qt (1.4 L) automatic 4WD; 1.9 qt (1.8 L) two-speed mechanical lock',
+rows: [
+{ brand: 'Ford spec', part: 'MERCON LV ATF (XT-10-QLVC, transfer case)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'MERCON LV ATF (XT-10-QLVC, transfer case)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — four-wheel-drive trucks only (this is a model-wide chassis section, not a 5.0L engine table — the same figures stand at the 3.5L EcoBoost and 2.7L scopes). The 2023 manual\'s Transfer Case page (p.616, read directly this pass) specifies <b>Motorcraft MERCON LV, XT-10-QLVC, spec WSS-M2C938-A</b>, capacity by the case YOUR truck has: <b>1.5 qt (1.4 L)</b> Electronic Shift on the Fly, <b>1.5 qt (1.4 L)</b> Automatic 4WD (Torque on Demand), <b>1.9 qt (1.8 L)</b> Two-Speed Automatic 4WD (Mechanical Lock). <b>Traps:</b> this is MERCON <b>LV</b> — the 10-speed gearbox itself takes MERCON <b>ULV</b> (see the transmission-fluid entry), and older F-150 cases took XL-12 / MERCON-family fluids that do not carry forward; the Raptor\'s 1.9 qt four-high-lock case is a separate section of the same page. 2WD trucks have no transfer case. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-axle-fluid', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Front Axle Fluid (4WD) — 2021–2024 Ford F-150 5.0L V8 (75W-85 — 1.8 qt Standard / 1.6 qt Tremor Torsen)',
+oemBrand: 'Ford spec', oemPart: 'Motorcraft SAE 75W-85 Premium Synthetic Hypoid, XY-75W85-QL, WSS-M2C942-A — 1.8 qt (1.7 L) standard axle; 1.6 qt (1.55 L) Tremor Torsen',
+rows: [
+{ brand: 'Ford spec', part: '75W-85 synthetic hypoid gear lubricant (XY-75W85-QL)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '75W-85 synthetic hypoid gear lubricant (XY-75W85-QL)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — four-wheel-drive trucks only (model-wide chassis section; the same figures stand at the EcoBoost scopes). The 2023 manual\'s Front Axle page (p.617, read directly this pass) specifies <b>Motorcraft SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant, XY-75W85-QL, spec WSS-M2C942-A</b> at <b>1.8 qt (1.7 L) with the standard front axle and 1.6 qt (1.55 L) with the Tremor Torsen axle</b>. The page\'s footnote: for a complete refill of a limited-slip axle, add <b>4 fl oz (118 ml) of Additive Friction Modifier XL-3 (EST-M2C118-A)</b>, included in the total capacity. <b>Trap:</b> 75W-90 and 75W-140 gear oils from older F-150 books are not this generation\'s specification — the 2021–2024 book prints 75W-85 front and rear. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Rear Axle Fluid — 2021–2024 Ford F-150 5.0L V8 (75W-85 — 2.0–2.1 qt 8.8 in / 2.2–2.3 qt 9.75 in)',
+oemBrand: 'Ford spec', oemPart: 'Motorcraft SAE 75W-85 Premium Synthetic Hypoid, XY-75W85-QL, WSS-M2C942-A — 2.0–2.1 qt (1.9–2.0 L) 8.8 in; 2.2–2.3 qt (2.1–2.2 L) 9.75 in',
+rows: [
+{ brand: 'Ford spec', part: '75W-85 synthetic hypoid gear lubricant (XY-75W85-QL)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '75W-85 synthetic hypoid gear lubricant (XY-75W85-QL)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2023 manual\'s Rear Axle page (p.618, read directly this pass) specifies the same oil as the front axle, <b>Motorcraft SAE 75W-85 Premium Synthetic Hypoid, XY-75W85-QL, spec WSS-M2C942-A</b>, capacity by axle size: <b>2.0–2.1 qt (1.9–2.0 L) for the 8.8 inch axle, 2.2–2.3 qt (2.1–2.2 L) for the 9.75 inch axle</b>. <b>Split trap:</b> the Raptor section on the same page prints <b>2.5–2.6 qt</b> for its 9.75 inch axle — that figure does not apply to a standard truck (the Police Responder section matches the standard 9.75 in figure). For a complete refill of a limited-slip axle, add <b>4 fl oz of friction modifier XL-3</b> inside the total (see the front-axle entry). Identify your axle size before buying — the ranges do not overlap. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Power Steering Fluid — 2021–2024 Ford F-150 5.0L V8 — HELD (Electric Assist, No Fluid)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no power-steering fluid, reservoir or capacity appears anywhere in this generation\'s manual Capacities and Specifications run (read directly for Batch 506, 2023 book pp.574–618) — this truck\'s steering is <b>electric power assist</b>, so there is no fluid to buy, top up or flush, and no Motorcraft number is printed rather than borrowed from an older truck. <b>Verified context:</b> pre-2015 hydraulic trucks in Ford\'s older books do carry a steering-fluid line (MERCON-family ATF) — that is a different vehicle; a listing selling \'power steering fluid\' for a 2021–2024 F-150 is selling a fluid the truck does not use. A heavy or dead steering feel on this truck is an electrical / rack diagnosis, not a fluid level. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Drive Belt (Serpentine Belt) — 2021–2024 Ford F-150 5.0L V8 — HELD (Manual Prints Routing Only)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the owner manuals print the 5.0L <b>drive belt routing diagram</b> but <b>no belt part number or length</b> in their Motorcraft Parts – 5.0L tables (2021 book p.586, 2023 book p.589 — read directly for Batch 529; neither lists a belt), so none is printed. <b>Verified context:</b> the 2023 book\'s Scheduled Maintenance (read this pass) puts accessory drive belt replacement on the <b>150,000 mi</b> list — photograph YOUR truck\'s routing before the old belt comes off, match rib count and the number printed on the old belt, spin every pulley by hand while it is off, and confirm by VIN at a Ford parts counter. A chirp or belt dust is a tensioner / pulley diagnosis as well as a belt. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Water Pump — 2021–2024 Ford F-150 5.0L V8 — HELD (No Ford Number Verified for This Scope)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Ford/Motorcraft water pump number naming the 2021–2024 F-150 5.0L was verified from a primary Ford source this pass — the owner manual\'s Motorcraft Parts – 5.0L tables list service items only and print no pump number — so none is stated rather than borrowed from another engine\'s table. <b>Verified context:</b> the system this pump serves is <b>Motorcraft Yellow Prediluted VC-13DL-G, WSS-M97B57-A2, 12.9 qt (12.2 L)</b> on this engine (2023 book, read for Batch 529 — see the coolant entry); refill only with coolant meeting that spec after pump work. Diagnose a coolant loss to the pump weep hole / bearing before ordering, and pressure-test the whole system first. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Thermostat — 2021–2024 Ford F-150 5.0L V8 — HELD (Ford.com Candidates Do Not Confirm This Fitment)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no thermostat number for this exact truck was verified on a Ford primary source this pass. <b>What was checked:</b> Ford.com\'s own Motorcraft pages list <b>RT-1251 (BR3Z-8575-F)</b> and <b>RT-1255 (BL3Z-8575-B)</b> as engine coolant thermostats, and secondary roundups attach the BR3Z number to \'5.0L V8\' across a wide year range — but no Ford page read this pass confirms either number for the <b>2021–2024 F-150 5.0L</b>, and the owner manuals print no thermostat number at all, so neither candidate is headlined. Thermostat work on this engine refills with <b>VC-13DL-G Yellow Prediluted</b> only (see the coolant entry). Confirm by VIN at a Ford parts counter before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Ignition Coils — 2021–2024 Ford F-150 5.0L V8 — HELD (DG-586 Lead Is Secondary-Only)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Motorcraft coil number for this engine was verified from a primary Ford source this pass — no Motorcraft Parts table read (2021, 2023) lists a coil — so none is headlined. <b>The lead, labeled unverified:</b> repair-guide sites assign <b>DG-586</b> to the 2021+ 5.0L, but no Ford.com page read this pass names this truck for DG-586 or any other coil; the 5.0L coil pages Ford does surface (DG-542, DG-561, DG-565, DG-566) are earlier-generation parts, including the 2018–2020 split of DG-565 everywhere except cylinder 3 (DG-566). <b>Verified context:</b> this engine is coil-on-plug with <b>eight</b> coils, firing the SP-588 plugs at a preset gap of <b>0.039–0.043 in</b> (2023 manual, Engine Specifications – 5.0L, read for Batch 529). Diagnose a misfire by swapping the suspect coil to another cylinder and watching whether the code follows it before ordering. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Rear Brake Pads — 2021–2024 Ford F-150 5.0L V8 — HELD (Brake-Package Split Unresolved)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Motorcraft rear pad number for this truck was verified from a primary Ford source this pass, so none is printed. <b>Why:</b> this generation sells with more than one brake package (standard vs heavy-duty payload / max-trailer-tow hardware), and the pad set follows the package fitted — the same unresolved split that keeps this scope\'s FRONT pads held (Batch 529). The owner manuals print no pad numbers. <b>Service context:</b> the rear brakes work with the truck\'s electronic parking brake — put it in service mode before pushing the rear pistons back, and never force them. Match the pad shape and hardware to the set coming off, measure the rotors, and confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Front Brake Rotors — 2021–2024 Ford F-150 5.0L V8 — HELD (Brake-Package Split Unresolved)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Motorcraft front rotor number for this truck was verified from a primary Ford source this pass, so none is printed. <b>Why:</b> rotor diameter and thickness follow the brake package fitted (standard vs heavy-duty payload / max-trailer-tow hardware) — the same unresolved split that keeps this scope\'s brake pads held — and the owner manuals print no rotor numbers or discard thickness for ordering. Measure the rotor coming off (diameter, thickness, hat offset) and match it, replace rotors in axle pairs with new pads bedded in, torque the wheel nuts to <b>150 lb-ft (204 Nm)</b> in a star sequence (see the lug-nuts entry), and confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Rear Brake Rotors — 2021–2024 Ford F-150 5.0L V8 — HELD (Brake-Package Split Unresolved)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Motorcraft rear rotor number for this truck was verified from a primary Ford source this pass, so none is printed. <b>Why:</b> as at the front, the rear rotor follows the brake package fitted, and the owner manuals print no rotor numbers. The rear rotors also carry the electronic parking brake\'s service procedure — service mode first, before any piston work (see the rear-brake-pads entry). Measure the rotor coming off and match diameter, thickness and hat offset; replace in axle pairs, and torque the wheel nuts to <b>150 lb-ft (204 Nm)</b> in a star sequence. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'alternator', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Alternator (Generator) — 2021–2024 Ford F-150 5.0L V8 — HELD (Output Varies by Equipment)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Motorcraft generator number for this engine was verified from a primary Ford source this pass — no Motorcraft Parts table read lists one — so none is printed. <b>Verified context:</b> this generation is sold with different generator equipment by trim and options (the manuals carry separate drive-belt routings by generator equipment), so output rating and pulley configuration are NOT one-size across 2021–2024 5.0L trucks; a unit bought by year and engine alone can be the wrong output. Read the label on YOUR truck\'s unit, load-test the charging system and check for a failed diode ripple before replacing, and confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Starter Motor — 2021–2024 Ford F-150 5.0L V8 — HELD',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Motorcraft starter number for this engine was verified from a primary Ford source this pass — no Motorcraft Parts table read lists one — so none is printed. <b>Verified context:</b> this is a stop/start truck (its battery callout is an AGM, BAGM-48H6-760 standard — see the car-battery entry), and a weak battery or a corroded cable imitates a dead starter on it; load-test the battery (a 2021–2024 5.0L truck on its original battery is due) and voltage-drop the cables before condemning the motor. Match the unit coming off and confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-filter', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Fuel Filter — 2021–2024 Ford F-150 5.0L V8 (Gasoline) — HELD (No Serviceable Filter Printed)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no fuel-filter part number or replacement interval for the gasoline truck appears in the sources read — the Motorcraft Parts – 5.0L tables (2021 and 2023 books) list no fuel filter, and the 2023 book\'s Scheduled Maintenance read this pass prints no fuel-filter service for this truck — so no \'lifetime filter\' claim and no number is printed. <b>Do not confuse scopes:</b> this catalog\'s only F-150 fuel-filter entry is the <b>3.0L Diesel (2018–2021)</b>, a serviceable diesel filter that has nothing to do with this gasoline V8. A fuel-delivery problem on this truck is a pressure/volume diagnosis at the pump module, not a filter swap. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Transmission Filter (10-Speed Automatic) — 2021–2024 Ford F-150 5.0L V8 — HELD (Interval Verified, Number Not Printed)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the filter\'s Ford number is not printed in the owner manuals, so none is headlined — but its service point IS verified: the 2023 manual\'s Scheduled Maintenance (read directly this pass) lists <b>\'Change the automatic transmission fluid and filter\' at 150,000 mi (240,000 km)</b> for this truck\'s 10-speed automatic. <b>Verified context:</b> the fluid that goes back in is <b>MERCON ULV, XT-12-QULV, WSS-M2C949-A</b> (see the transmission-fluid entry) — never MERCON LV, which belongs to the transfer case. The manuals print no ATF capacity, so fill level is set by the book\'s level-check procedure, not a printed quart figure. Confirm the filter by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'throttle-body', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Throttle Body — 2021–2024 Ford F-150 5.0L V8 — HELD',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Ford throttle-body number for this engine was verified from a primary Ford source this pass — no Motorcraft Parts table read lists one, and the Engine Specifications – 5.0L page (2023 book, read for Batch 529) prints no throttle-body size for this engine (the 3.6 in figure on the 5.2L Raptor R page is a different engine and is not carried across) — so none is printed. <b>Verified context:</b> the 5.0L is an electronic-throttle engine; a dirty bore is cleaned in place with the plate handled per the service procedure, and a replacement unit needs its learned values reset. Diagnose a throttle code to the unit before replacing — wiring and pedal-sensor faults imitate it. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'PCV Valve — 2021–2024 Ford F-150 5.0L V8 — HELD',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Motorcraft PCV valve number for this engine was verified from a primary Ford source this pass — no Motorcraft Parts table read (2021, 2023) lists one — so none is printed rather than borrowed from an earlier Coyote generation, whose PCV arrangement differs. <b>Verified context:</b> on this engine family the crankcase-ventilation hardware lives at the valve covers, and an oil-consumption or rough-idle complaint is diagnosed across the whole ventilation path (valve, hoses, separators) before any single part is ordered — a rattle-test part swap is not the procedure here. Confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Oxygen Sensor — Upstream (Pre-Cat) — 2021–2024 Ford F-150 5.0L V8 — HELD',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Motorcraft upstream oxygen-sensor number for this engine was verified from a primary Ford source this pass — no Motorcraft Parts table read lists one — so none is printed. <b>Verified context:</b> the V8 carries one upstream (pre-catalyst) sensor per bank, and upstream and downstream sensors on this truck are <b>not interchangeable</b> — they differ in element and harness length, so a listing that sells one sensor \'for all positions\' is wrong for this truck. Diagnose by live data and heater-circuit checks before replacing; a lazy-sensor code can also be an exhaust leak ahead of the sensor. Confirm bank and position by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'Oxygen Sensor — Downstream (Post-Cat) — 2021–2024 Ford F-150 5.0L V8 — HELD',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Motorcraft downstream oxygen-sensor number for this engine was verified from a primary Ford source this pass — no Motorcraft Parts table read lists one — so none is printed. <b>Verified context:</b> the V8 carries one downstream (post-catalyst) sensor per bank, and its job is catalyst monitoring — a downstream code (the classic catalyst-efficiency flag) is as often a tired catalyst or an exhaust leak as a dead sensor, so read the upstream and downstream traces together before ordering either. Downstream and upstream sensors are not interchangeable on this truck (see the upstream entry). Confirm bank and position by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'tpms-sensor', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2021, y1: 2024,
+title: 'TPMS Sensor — 2021–2024 Ford F-150 5.0L V8 — HELD (Manual Prints No Sensor Number)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the owner manuals describe the tire-pressure monitoring system, its warning lamp and the reset/relearn procedure, but print <b>no TPMS sensor part number</b> — and no Ford primary page read this pass pins one to this scope — so none is printed, and no frequency or protocol figure is stated either. <b>Verified context:</b> a sensor is replaced when its sealed battery dies or it is damaged at a tire change; the valve hardware is serviced with the sensor, and every replacement must be trained to the truck with the book\'s relearn procedure before the lamp will clear. Match the sensor coming out of YOUR wheel and confirm by VIN at a Ford parts counter. Grey rows are placeholders only.'
+},
+// Batch 719: Ford F-150 2025 — built 2026-12-11.
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Ford F-150 2.7L EcoBoost V6 (325 hp, 400 lb-ft)',
+oemBrand: 'Ford spec', oemPart: '2.7L EcoBoost V6 — internal specs HELD',
+rows: [
+{ brand: 'Ford spec', part: '2.7L EcoBoost engine (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '2.7L EcoBoost engine (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford.com 2025 F-150 specs: <b>325 hp at 5,000 rpm, 400 lb-ft at 3,000 rpm</b>, max towing 8,400 lb and payload 1,775 lb properly configured. 2025 Owner Manual (F-150 TFD, edition 202407) separates this engine everywhere: under hood p.494, engine specifications p.529, Motorcraft parts p.535. <b>No 2.3L and no 3.3L in the 2025 manual lineup</b> — sections are 2.7L, 3.5L EcoBoost excluding Raptor, 3.5L Raptor, 3.5L full hybrid, 5.0L, 5.2L. Displacement detail, compression, firing order, plug gap HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Ford F-150 3.5L EcoBoost V6 Excluding Raptor (400 hp)',
+oemBrand: 'Ford spec', oemPart: '3.5L EcoBoost V6 — internal specs HELD',
+rows: [
+{ brand: 'Ford spec', part: '3.5L EcoBoost engine, excluding Raptor (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '3.5L EcoBoost engine, excluding Raptor (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford.com 2025: <b>400 hp at 6,000 rpm, 500 lb-ft at 3,100 rpm</b>, max towing 13,500 lb, payload 2,440 lb properly configured. Manual under hood p.495, specs <b>p.530 excluding Raptor</b>, Motorcraft p.536; Raptor 3.5L gets its own pp.531/537 and hybrid its own pp.532/538 — three 3.5L designs, interchange of service parts <b>NEEDS CONFIRMATION</b> by VIN. Internal specs HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Ford F-150 5.0L V8 (400 hp, 410 lb-ft)',
+oemBrand: 'Ford spec', oemPart: '5.0L V8 — internal specs HELD',
+rows: [
+{ brand: 'Ford spec', part: '5.0L V8 engine (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '5.0L V8 engine (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford.com 2025: <b>400 hp at 6,000 rpm, 410 lb-ft at 4,250 rpm</b>, max towing 12,900 lb, payload 2,225 lb properly configured; auto start-stop named. Manual under hood p.497, oil capacity/specification section begins <b>p.501</b> (page read: use defined specification and viscosity; wrong oil can cause uncovered component damage, longer cranking, higher emissions, reduced performance/economy), specs p.533, Motorcraft p.539. 5.2L Raptor pp.534/540 is a different engine. Internal specs HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', motor: 'Hybrid', engine: '3.5L PowerBoost Hybrid', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Ford F-150 3.5L PowerBoost Full Hybrid',
+oemBrand: 'Ford spec', oemPart: '3.5L full hybrid — output/internal specs HELD here',
+rows: [
+{ brand: 'Ford spec', part: '3.5L full hybrid powertrain (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '3.5L full hybrid powertrain (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford.com 2025 names <b>3.5L PowerBoost Full Hybrid V6</b>, max towing 11,200 lb and payload 1,750 lb; horsepower/torque were not on the Ford page portion read, so HELD here, not taken from reviews. Manual: hybrid information p.241, high voltage battery p.259, under hood p.496, specs p.532, Motorcraft p.538, separate fuel-tank table p.255 and belt routing p.518. Not the Lightning electric truck and not the plain 3.5L EcoBoost; service-part interchange <b>NEEDS CONFIRMATION</b>. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Ford F-150 (Per-Engine Sections pp.499-508; Viscosity/Capacity HELD)',
+oemBrand: 'Ford spec', oemPart: 'Per engine — viscosity/spec/capacity HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Engine oil (by VIN and engine)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Engine oil (by VIN and engine)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Engine Oil pp.499-508, with separate capacity/specification sections by engine (5.0L begins p.501, page read). P.501 also prints an extremely-cold alternative <b>SAE 0W-30, WSS-M2C963-A1</b> for the section ending on that page, at -22 F (-30 C) or below, and regular use above 5,000 ft under -4 F — engine assignment of that preceding section was not established, so do not apply it truck-wide. Secondary 2025 summaries conflicted on Ford WSS suffix and 5.0L quarts, exactly why nothing is borrowed. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Ford F-150 (Six Motorcraft Tables; Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'Motorcraft — number HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Engine oil filter (each, by VIN and engine)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Engine oil filter (each, by VIN and engine)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Motorcraft Parts tables are per engine: 2.7L p.535, 3.5L excluding Raptor p.536, 3.5L Raptor p.537, hybrid p.538, 5.0L p.539, 5.2L p.540. That split is the verified fact; filter numbers and cartridge-vs-spin-on assignment HELD until those primary tables are read. 2021-2024 catalog numbers NOT carried into 2025. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Ford F-150 (p.508; Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'Motorcraft — number HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Engine air filter element (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Engine air filter element (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Engine Air Filter p.508, numbers in per-engine Motorcraft tables pp.535-540. Nothing obtained proves one element fits all six engine variants — interchange <b>NEEDS CONFIRMATION</b>, Raptor and 5.2L especially. Number HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Ford F-150 (pp.187, 535-540; Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'Motorcraft — number HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Cabin air filter (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Cabin air filter (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Interior Air Quality / cabin filter p.187. Ford parts search surfaced cabin filters without a selected-vehicle fitment confirmation, and a Lightning review is not F-150 gasoline fitment, so no number is published. HELD by VIN. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Ford F-150 (V6 Set of 6 / V8 Set of 8; Numbers HELD)',
+oemBrand: 'Ford spec', oemPart: 'Motorcraft — numbers/gaps HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Spark plugs (set of 6 V6 or set of 8 V8, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Spark plugs (set of 6 V6 or set of 8 V8, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Plug lines sit in per-engine specs pp.529-534 and Motorcraft tables pp.535-540: 2.7L, both 3.5L EcoBoost designs, hybrid, 5.0L and 5.2L are separated. Price the full set, never a single headline. Secondary plug claims conflicted by engine/year, so numbers, gaps and intervals HELD; counterfeit floor on any hunt. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Coolant — 2025 Ford F-150 (pp.510-516; Type/Capacities HELD)',
+oemBrand: 'Ford spec', oemPart: 'Coolant — specification/capacities HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Engine coolant (by VIN and engine)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Engine coolant (by VIN and engine)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Coolant begins p.510, after per-engine oil/air sections and before belt routing p.517; hybrid and Raptor variants are separated elsewhere in the book, so a single truck-wide capacity is not claimed. A dealer secondary page citing the manual was not used as primary evidence. Type, concentration, circuit count and capacities HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Automatic Transmission Fluid — 2025 Ford F-150 (p.268; Fluid/Capacity HELD)',
+oemBrand: 'Ford spec', oemPart: 'ATF — specification/capacity HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Automatic transmission fluid (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Automatic transmission fluid (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Automatic Transmission pp.260-268, fluid capacity and specification <b>p.268</b>; manual shifting splits excluding Raptor p.263 vs Raptor p.264, hybrid powertrain is its own design. Do not substitute transfer-case fluid or an older F-150 ATF from memory. Fluid, dry/service capacity, filter and pan HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Transfer Case Fluid — 2025 Ford F-150 (Excluding Raptor p.275 / Raptor p.276)',
+oemBrand: 'Ford spec', oemPart: 'Transfer case fluid — HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Transfer case fluid (4x4, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Transfer case fluid (4x4, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified split: <b>excluding Raptor p.275, Raptor p.276</b>; Ford.com names two-speed automatic 4WD on Lariat and Hi-Lock transfer case on Raptor. Case type must be confirmed by VIN/build before fluid is quoted; interchange <b>NEEDS CONFIRMATION</b>. Fluid and capacities HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'front-axle-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Front Axle Fluid — 2025 Ford F-150 (p.281; Specification HELD)',
+oemBrand: 'Ford spec', oemPart: 'Front axle fluid — HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Front axle fluid (4x4, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Front axle fluid (4x4, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Front Axle and its fluid capacity/specification p.281, separate from rear axle pp.282-283. Front and rear fluids/capacities are not assumed the same. Viscosity, specification and capacity HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Rear Axle Fluid — 2025 Ford F-150 (Standard / Raptor / Police Tables)',
+oemBrand: 'Ford spec', oemPart: 'Rear axle fluid — HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Rear axle fluid (by VIN and axle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Rear axle fluid (by VIN and axle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified three-way split: <b>excluding Raptor p.282, Raptor p.282, Police p.283</b>, electronic locking differential pp.284-290 (4x4, Raptor and 4x2 procedures separated). Axle, locker and equipment decide; friction-modifier need and capacity HELD, interchange <b>NEEDS CONFIRMATION</b>. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Ford F-150 (Specification p.292; Type HELD)',
+oemBrand: 'Ford spec', oemPart: 'Brake fluid — specification HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Brake fluid (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Brake fluid (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Brakes p.291, reservoir/checking p.291, <b>brake fluid specification p.292</b>, electric parking brake pp.295-296. DOT grade was not on a primary page obtained, so no DOT 3/DOT 4 guess and nothing borrowed from Lightning. HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Power Steering — 2025 Ford F-150 (Electric Power Steering, p.319)',
+oemBrand: 'Ford spec', oemPart: 'Electric power steering — no fluid claimed',
+rows: [
+{ brand: 'Ford spec', part: 'Electric steering rack/assist (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Electric steering rack/assist (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Steering chapter is <b>Electric Power Steering p.319</b> with troubleshooting p.320 and no power-steering fluid section in the table of contents. Do not sell steering fluid for this truck on older-F-150 habit; rack, motor and module numbers HELD by VIN. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Ford F-150 (Fuel Quality p.246; Octane/Ethanol HELD)',
+oemBrand: 'Ford spec', oemPart: 'Gasoline — octane/ethanol limits HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Gasoline (per fuel door and manual p.246)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Gasoline (per fuel door and manual p.246)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Fuel and Refueling pp.246-256: precautions and <b>fuel quality p.246</b>, filler funnel p.248, refueling p.249. Six engine variants including hybrid and 5.2L mean octane is not stated truck-wide here; premium/regular and ethanol limits HELD per engine. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'fuel-tank', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Fuel Tank — 2025 Ford F-150 (Hybrid and Non-Hybrid Tables p.255)',
+oemBrand: 'Ford spec', oemPart: 'Tank — capacities HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Fuel tank (each, by VIN, cab and bed)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Fuel tank (each, by VIN, cab and bed)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified split: <b>excluding HEV p.255 and HEV p.255</b> are separate capacity tables. Ford.com XL page names an available 36-gallon tank, which proves equipment varies and is not a standard capacity. Cab, bed, engine and option decide; tank, pump, sender and standard capacities HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'drive-belt', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Drive Belts — 2025 Ford F-150 (Single vs Dual Generator Routing)',
+oemBrand: 'Ford spec', oemPart: 'Belts — numbers HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Drive belt set (by VIN, engine and generator count)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Drive belt set (by VIN, engine and generator count)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified design splits pp.517-518: 2.7L dual vs single generator, 3.5L dual vs single, hybrid, 5.0L dual vs single, 5.2L Raptor. Count generators and confirm engine before ordering; belt count, lengths, tensioners HELD, interchange <b>NEEDS CONFIRMATION</b>. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: '12V Battery — 2025 Ford F-150 (pp.519-521; Group/CCA HELD)',
+oemBrand: 'Ford spec', oemPart: '12V battery — group/CCA HELD',
+rows: [
+{ brand: 'Ford spec', part: '12V battery (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '12V battery (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual 12V Battery p.519, troubleshooting p.521; hybrid high-voltage battery pp.259 and 472 is a separate system, never the 12V part. Dual-generator equipment exists in belt sections, so battery equipment is confirmed by VIN, not assumed. Group, CCA, auxiliary battery if any, and battery-management reset HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Wiper Blades — 2025 Ford F-150 (Front Blades p.139; Sizes HELD)',
+oemBrand: 'Ford spec', oemPart: 'Wiper blades — sizes/numbers HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Front wiper blades (pair, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Front wiper blades (pair, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Wipers and Washers pp.138-141: autowipers p.138, checking and replacing front blades p.139. Price a pair and label sides if they differ. Lengths and Motorcraft numbers HELD, not borrowed from 2021-2024. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Exterior Bulbs — 2025 Ford F-150 (pp.524-528; Lamp Types HELD)',
+oemBrand: 'Ford spec', oemPart: 'Bulbs/LED assemblies — HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Exterior bulb or lamp assembly (each, by VIN and trim)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Exterior bulb or lamp assembly (each, by VIN and trim)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual headlamp adjustment p.523, <b>exterior bulbs p.524</b>, interior bulbs p.528; exterior lighting also splits Police vs excluding Police pp.142-151 in contents. Which lamps are serviceable bulbs vs LED assemblies was not obtained, so no bulb numbers are guessed. HELD by VIN/trim. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Fuses and Relays — 2025 Ford F-150 (Under Hood, Battery and Interior Boxes)',
+oemBrand: 'Ford spec', oemPart: 'Ratings per box — amperages HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Fuse assortment (set, match box label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Fuse assortment (set, match box label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified three locations: <b>under hood fuse box p.483, battery fuse box p.488, interior fuse box p.488</b>, identifying fuse types p.492. Charts/amperages not obtained; match the box label and fuse type, never uprate. HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Nuts — 2025 Ford F-150 (p.592; Torque HELD)',
+oemBrand: 'Ford spec', oemPart: 'Wheel nuts — thread/torque HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Wheel nuts (set per wheel, by VIN and wheel)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Wheel nuts (set per wheel, by VIN and wheel)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Changing a Road Wheel p.577, flat tire excluding Raptor p.577 vs Raptor p.584, <b>wheel nuts p.592</b>; Raptor bead-lock wheels p.560 are a separate design. Secondary torque charts were not used as primary evidence, so thread, seat, count and torque HELD until p.592 is read. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'tire', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Tires — 2025 Ford F-150 (Door Label p.549; Sizes/Pressures HELD)',
+oemBrand: 'Ford spec', oemPart: 'Per tire label — HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Tire (each, per door label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Tire (each, per door label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual locating the tire label p.549, replacement requirements p.556, snow chains p.558, bead-lock wheels Raptor p.560, pressures p.562. Cab, trim, payload and Raptor equipment vary too widely for a truck-wide size; <b>door label governs</b>. Sizes, load ratings and pressures HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'TPMS Sensors — 2025 Ford F-150 (pp.570-574; Sensor Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'TPMS sensor — number/frequency HELD',
+rows: [
+{ brand: 'Ford spec', part: 'TPMS sensor (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'TPMS sensor (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual TPMS pp.570-574: overview, precautions/limitations p.571, viewing pressures and resetting p.572, troubleshooting p.574; valve stems p.568. Sensor number, frequency and relearn tool need HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'Key / Remote Battery — 2025 Ford F-150 (Push Button, Flip Key, Police Splits)',
+oemBrand: 'Ford spec', oemPart: 'Remote battery — cell HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Remote control battery (each fob, match key type)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Remote control battery (each fob, match key type)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified splits: Police Responder p.91, <b>push button start p.92, flip key p.94</b>; lost key p.95, programming pp.95-96. Cell type was not on a primary page obtained and may differ by key design, so HELD — do not borrow Lightning or older F-150 cells. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 Ford F-150 (pp.182 and 186; Type/Charge HELD)',
+oemBrand: 'Ford spec', oemPart: 'Refrigerant — type/charge HELD',
+rows: [
+{ brand: 'Ford spec', part: 'A/C refrigerant (by VIN, qualified service)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'A/C refrigerant (by VIN, qualified service)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual lists air conditioning system refrigerant in two climate-control variants, <b>p.182 and p.186</b>, cabin filter p.187. Hybrid compressor design is not assumed same as gasoline. Refrigerant, oil and charge weight HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
+},
+// Batch 879: Ford F-150 2026 depth — built 2026-12-12.
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Ford F-150 2.7L EcoBoost V6 (325 hp / 400 lb-ft, 165 cu in, 10.0:1)',
+oemBrand: 'Ford spec', oemPart: '2.7L EcoBoost V6 — 165 cu in (2,700 cc), compression 10.0:1, firing order 1-4-2-5-3-6',
+rows: [
+{ brand: 'Ford spec', part: '2.7L EcoBoost V6 — 165 cu in (2,700 cc), compression 10.0:1, firing order 1-4-2-5-3-6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '2.7L EcoBoost V6 — 165 cu in (2,700 cc), compression 10.0:1, firing order 1-4-2-5-3-6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine verified for 2026 from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Vehicle Specifications): <b>displacement 165 cu in (2,700 cc), compression ratio 10.0:1, firing order 1-4-2-5-3-6, coil-on-plug ignition, required fuel minimum 87 octane, spark plug gap 0.028 in (0.7 mm) to 0.031 in (0.8 mm)</b> — identical figures to this catalog\'s live 2021-2024 entry. Output <b>325 hp / 400 lb-ft</b> is from Ford\'s official 2026 F-150 Technical Specifications (V1.1, Mar 31, 2026). Trims for 2026: XL, STX, XLT, Lariat, Tremor, King Ranch, Platinum, Raptor (Ford official). Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Ford F-150 2.7L EcoBoost (SAE 5W-30, WSS-M2C971-A1, 6.0 qt With Filter — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 6.0 qt (5.7 L) incl. filter',
+rows: [
+{ brand: 'Motorcraft', part: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 6.0 qt (5.7 L) incl. filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 6.0 qt (5.7 L) incl. filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): <b>capacity 6.0 qt (5.7 L) including the oil filter, Motorcraft SAE 5W-30 XO-5W30-Q1SP meeting WSS-M2C971-A1</b>. <b>Spec change, disclosed:</b> the 2021-2024 books in this catalog print the older specification WSS-M2C961-A1 for the same oil — the 2026 book supersedes it to <b>WSS-M2C971-A1</b>, and the extreme-cold alternative is now <b>SAE 0W-30 meeting WSS-M2C973-A1</b> at -22 F (-30 C) or below (older books: WSS-M2C963-A1). Oil service is by the Intelligent Oil-Life Monitor, never beyond one year or 10,000 mi. Confirm the final level on the dipstick. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Ford F-150 2.7L EcoBoost (Motorcraft FL-2062-A Cartridge — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Cartridge filter — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Motorcraft Parts - 2.7L table): <b>FL-2062-A</b>, the same cartridge this catalog\'s live 2021-2024 entry carries (the 2021 book printed FL-2062, superseded to FL-2062-A). <b>Trap:</b> every other 2026 F-150 engine takes the spin-on FL-500-S — the 2.7L cartridge does NOT interchange with it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Ford F-150 2.7L EcoBoost (Motorcraft SP-594, Set of 6 — Gap 0.028-0.031 in Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'SP-594',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-594 (6-pack)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'SP-594', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 6 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): Motorcraft Parts - 2.7L table prints <b>SP-594</b>, and the engine-spec table prints <b>gap 0.028 in (0.7 mm) to 0.031 in (0.8 mm)</b>. <b>History, disclosed:</b> this catalog\'s live entries show the 2021-2022 books printed SP-578 for this engine and the 2023 book already moved to SP-594 — the 2026 book keeps SP-594. Scheduled replacement at 100,000 mi per the 2026 book. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Ford F-150 2.7L EcoBoost (Motorcraft Yellow VC-13DL-G, 15.2 qt — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 15.2 qt (14.4 L)',
+rows: [
+{ brand: 'Motorcraft', part: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 15.2 qt (14.4 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 15.2 qt (14.4 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): cooling capacity <b>15.2 qt (14.4 L)</b>, material <b>Motorcraft Yellow Prediluted Antifreeze/Coolant VC-13DL-G meeting WSS-M97B57-A2</b>, prediluted, concentration 48 to 50 percent checked with a refractometer. <b>Change, disclosed:</b> this catalog\'s live 2021-2024 entry prints 15.1 qt (14.3 L) from the older books — the 2026 book prints 15.2 qt, so the 2026 figure is headlined for 2026 trucks. First coolant change at 200,000 mi or 10 years per the 2026 schedule, then every 100,000 mi or 5 years. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Ford F-150 3.5L EcoBoost V6 Excluding Raptor (400 hp / 500 lb-ft, 213.4 cu in, 10.5:1)',
+oemBrand: 'Ford spec', oemPart: '3.5L EcoBoost V6 — 213.4 cu in (3,497 cc), compression 10.5:1, firing order 1-4-2-5-3-6',
+rows: [
+{ brand: 'Ford spec', part: '3.5L EcoBoost V6 — 213.4 cu in (3,497 cc), compression 10.5:1, firing order 1-4-2-5-3-6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '3.5L EcoBoost V6 — 213.4 cu in (3,497 cc), compression 10.5:1, firing order 1-4-2-5-3-6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine verified for 2026 from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Vehicle Specifications, 3.5L EcoBoost excluding Raptor): <b>displacement 213.4 cu in (3,497 cc), compression ratio 10.5:1, firing order 1-4-2-5-3-6, coil-on-plug ignition, required fuel minimum 87 octane, spark plug gap 0.028 in (0.7 mm) to 0.031 in (0.8 mm)</b>. Output <b>400 hp / 500 lb-ft</b> is from Ford\'s official 2026 F-150 Technical Specifications (V1.1, Mar 31, 2026). The Raptor\'s High Output version (450 hp / 510 lb-ft per the same Ford sheet and the manual\'s Raptor table) is a different tune — do not order across the split. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Ford F-150 3.5L EcoBoost (SAE 5W-30, WSS-M2C971-A1, 6.0 qt With Filter — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 6.0 qt (5.7 L) incl. filter',
+rows: [
+{ brand: 'Motorcraft', part: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 6.0 qt (5.7 L) incl. filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 6.0 qt (5.7 L) incl. filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): <b>capacity 6.0 qt (5.7 L) including the oil filter, Motorcraft SAE 5W-30 XO-5W30-Q1SP meeting WSS-M2C971-A1</b>. <b>Spec change, disclosed:</b> the 2021-2024 books print WSS-M2C961-A1; the 2026 book supersedes it to <b>WSS-M2C971-A1</b>, with extreme-cold alternative <b>SAE 0W-30 to WSS-M2C973-A1</b> at -22 F (-30 C) or below. Service is by the Intelligent Oil-Life Monitor, never beyond one year or 10,000 mi. <b>Trap:</b> the 5.0L V8 in the same book takes 7.75 qt — not this engine. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Ford F-150 3.5L EcoBoost (Motorcraft FL-500-S Spin-On — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'FL-500-S',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-500-S', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spin-on filter — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Motorcraft Parts - 3.5L EcoBoost table): <b>FL-500-S</b>, unchanged from this catalog\'s live 2021-2024 entry. <b>Not FL-2062-A</b> — that cartridge fits the 2.7L EcoBoost only. If a Motorcraft filter is not available, the book directs an oil filter aligning to SAE/USCAR-36 Performance Specifications, Filter Type C. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Ford F-150 3.5L EcoBoost (Motorcraft SP-596, Set of 6 — Gap 0.028-0.031 in Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'SP-596',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-596', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-596', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-596 (each — order 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fmotorcraft%2Fmisp596' }
+],
+companion: 'Set of 6 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): Motorcraft Parts - 3.5L EcoBoost table prints <b>SP-596</b>, gap <b>0.028 in (0.7 mm) to 0.031 in (0.8 mm)</b> from the engine-spec table. <b>Regression note:</b> SP-578 belongs to the earlier trucks in this catalog (the live 2020 3.5L EcoBoost entry returns SP-578, and the 2021 book printed it for one year) — it is NOT the 2026 number; the 2022-2024 books already moved this engine to SP-596. Scheduled replacement at 100,000 mi per the 2026 book. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', engine: '3.5L EcoBoost', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Ford F-150 3.5L EcoBoost Excluding Raptor (Motorcraft Yellow VC-13DL-G, 13.8 qt — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 13.8 qt (13.1 L)',
+rows: [
+{ brand: 'Motorcraft', part: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 13.8 qt (13.1 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 13.8 qt (13.1 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): cooling capacity <b>13.8 qt (13.1 L)</b> for the standard 3.5L EcoBoost, material <b>Motorcraft Yellow Prediluted VC-13DL-G meeting WSS-M97B57-A2</b>. <b>Changes, disclosed:</b> this catalog\'s live 2021-2024 entry prints 14.3 qt from the older books — the 2026 book prints 13.8 qt, headlined here; and the same 2026 book splits the <b>Raptor at 13.4 qt (12.7 L)</b> — do not merge the two figures. First coolant change at 200,000 mi or 10 years per the 2026 schedule. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Ford F-150 5.0L V8 (400 hp / 410 lb-ft, 307 cu in, 12:1)',
+oemBrand: 'Ford spec', oemPart: '5.0L Ti-VCT V8 — 307 cu in (5,038 cc), compression 12:1, firing order 1-3-7-2-6-5-4-8',
+rows: [
+{ brand: 'Ford spec', part: '5.0L Ti-VCT V8 — 307 cu in (5,038 cc), compression 12:1, firing order 1-3-7-2-6-5-4-8', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '5.0L Ti-VCT V8 — 307 cu in (5,038 cc), compression 12:1, firing order 1-3-7-2-6-5-4-8', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine verified for 2026 from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Vehicle Specifications): <b>displacement 307 cu in (5,038 cc), compression ratio 12:1, firing order 1-3-7-2-6-5-4-8, coil-on-plug / coil-near-plug ignition, required fuel minimum 87 octane, spark plug gap 0.039 in (1 mm) to 0.043 in (1.1 mm)</b> — identical to this catalog\'s live 2021-2024 entry. Output <b>400 hp / 410 lb-ft</b> is from Ford\'s official 2026 F-150 Technical Specifications (V1.1, Mar 31, 2026). Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Ford F-150 5.0L V8 (SAE 5W-30, WSS-M2C971-A1, 7.75 qt With Filter — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 7.75 qt (7.33 L) incl. filter',
+rows: [
+{ brand: 'Motorcraft', part: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 7.75 qt (7.33 L) incl. filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 7.75 qt (7.33 L) incl. filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): <b>capacity 7.75 qt (7.33 L) including the oil filter, Motorcraft SAE 5W-30 XO-5W30-Q1SP meeting WSS-M2C971-A1</b>. <b>Conflicts rejected, disclosed:</b> secondary web pages variously print 5W-20, 8.8 qt, or the older WSS-M2C961-A1 / WSS-M2C945-A for this engine — none of those is in the 2026 Ford book; the book\'s 5W-30 / WSS-M2C971-A1 / 7.75 qt is headlined, with extreme-cold alternative SAE 0W-30 to WSS-M2C973-A1. Service is by the Intelligent Oil-Life Monitor, never beyond one year or 10,000 mi. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Ford F-150 5.0L V8 (Motorcraft FL-500-S Spin-On — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'FL-500-S',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-500-S', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spin-on filter — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Motorcraft Parts - 5.0L table): <b>FL-500-S</b>, unchanged from this catalog\'s live 2021-2024 entry. <b>Not FL-2062-A</b> (2.7L cartridge) and not the FL-2051S a secondary web page claims for this truck — no Ford primary source read this run prints that number for the 2026 F-150. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Ford F-150 5.0L V8 (Motorcraft SP-588, Set of 8 — Gap 0.039-0.043 in Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'SP-588',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-588', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-588', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 8 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): Motorcraft Parts - 5.0L table prints <b>SP-588</b>, gap <b>0.039 in (1 mm) to 0.043 in (1.1 mm)</b> from the engine-spec table — the same number this catalog\'s live 2021-2024 entry carries. The older truck\'s SP-551 does NOT carry to this generation, and secondary pages printing SP-515 for the 2026 V8 repeat an older figure. Scheduled replacement at 100,000 mi per the 2026 book. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', engine: '5.0L V8', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Ford F-150 5.0L V8 (Motorcraft Yellow VC-13DL-G, 14.3 qt — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 14.3 qt (13.5 L)',
+rows: [
+{ brand: 'Motorcraft', part: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 14.3 qt (13.5 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — 14.3 qt (13.5 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): cooling capacity <b>14.3 qt (13.5 L)</b>, material <b>Motorcraft Yellow Prediluted VC-13DL-G meeting WSS-M97B57-A2</b>. <b>Conflict resolved, disclosed:</b> this catalog\'s live 2021-2024 entry records the older books disagreeing with themselves (12.9 qt in the 2023 book against a 13.2 qt figure) — the 2026 book prints a single 14.3 qt, headlined here for 2026 trucks only; do not back-apply it to the older trucks. First coolant change at 200,000 mi or 10 years per the 2026 schedule. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Ford', model: 'F-150', engine: '3.5L PowerBoost Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Ford F-150 3.5L PowerBoost Full Hybrid (430 hp / 570 lb-ft Combined, 213.4 cu in, 10.5:1)',
+oemBrand: 'Ford spec', oemPart: '3.5L full hybrid V6 — 213.4 cu in (3,497 cc), compression 10.5:1, firing order 1-4-2-5-3-6, lithium-ion HV battery',
+rows: [
+{ brand: 'Ford spec', part: '3.5L full hybrid V6 — 213.4 cu in (3,497 cc), compression 10.5:1, firing order 1-4-2-5-3-6, lithium-ion HV battery', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '3.5L full hybrid V6 — 213.4 cu in (3,497 cc), compression 10.5:1, firing order 1-4-2-5-3-6, lithium-ion HV battery', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine verified for 2026 from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Vehicle Specifications, 3.5L Full Hybrid Electric Vehicle): <b>displacement 213.4 cu in (3,497 cc), compression ratio 10.5:1, firing order 1-4-2-5-3-6, coil-on-plug ignition, required fuel minimum 87 octane, spark plug gap 0.028 in (0.7 mm) to 0.031 in (0.8 mm)</b>; the same book\'s hybrid chapter calls the high-voltage battery a <b>lithium-ion</b> system. Combined output <b>430 hp / 570 lb-ft</b> is from Ford\'s official 2026 Technical Specifications (V1.1, Mar 31, 2026). <b>Conflict, disclosed:</b> Ford\'s consumer F-150 pages print 578 lb-ft for this powertrain — the dated technical sheet\'s 570 lb-ft is headlined and the marketing figure is not merged into it. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Ford', model: 'F-150', engine: '3.5L PowerBoost Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Ford F-150 3.5L PowerBoost Hybrid (SAE 5W-30, WSS-M2C971-A1, 6.0 qt With Filter — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 6.0 qt (5.7 L) incl. filter',
+rows: [
+{ brand: 'Motorcraft', part: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 6.0 qt (5.7 L) incl. filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XO-5W30-Q1SP — SAE 5W-30, WSS-M2C971-A1 — 6.0 qt (5.7 L) incl. filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Engine Oil Capacity and Specification - 3.5L, Hybrid Electric Vehicle): <b>capacity 6.0 qt (5.7 L) including the oil filter, Motorcraft SAE 5W-30 XO-5W30-Q1SP meeting WSS-M2C971-A1</b>, extreme-cold alternative SAE 0W-30 to WSS-M2C973-A1. The hybrid\'s oil section is its OWN section in the book — same figures as the gas 3.5L, but do not assume carry-over on any other fluid: its cooling system is split into two circuits (own entries). Service is by the Intelligent Oil-Life Monitor. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', engine: '3.5L PowerBoost Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Ford F-150 3.5L PowerBoost Hybrid (Motorcraft FL-500-S Spin-On — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'FL-500-S',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-500-S', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001KR1BQE?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-500-S', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spin-on filter — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Motorcraft Parts - 3.5L Full Hybrid Electric Vehicle table): <b>FL-500-S</b>, shared with the gas 3.5L EcoBoost and the 5.0L V8. <b>Not FL-2062-A</b> — that cartridge fits the 2.7L EcoBoost only. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-150', engine: '3.5L PowerBoost Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Ford F-150 3.5L PowerBoost Hybrid (Motorcraft SP-596, Set of 6 — Gap 0.028-0.031 in Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'SP-596',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-596', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-596', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-596 (each — order 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fmotorcraft%2Fmisp596' }
+],
+companion: 'Set of 6 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): Motorcraft Parts - 3.5L Full Hybrid table prints <b>SP-596</b>, gap <b>0.028 in (0.7 mm) to 0.031 in (0.8 mm)</b>. Scheduled replacement at 100,000 mi per the 2026 book. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', engine: '3.5L PowerBoost Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Ford F-150 PowerBoost Hybrid, High-Temperature Circuit (Motorcraft Yellow VC-13DL-G, 15.5 qt — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — high-temp circuit 15.5 qt (14.7 L)',
+rows: [
+{ brand: 'Motorcraft', part: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — high-temp circuit 15.5 qt (14.7 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — high-temp circuit 15.5 qt (14.7 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): the hybrid cooling system is TWO circuits of the same <b>Motorcraft Yellow Prediluted VC-13DL-G, WSS-M97B57-A2</b> — <b>high-temperature circuit 15.5 qt (14.7 L)</b> here, low-temperature circuit 6.66 qt in its own entry. <b>Change, disclosed:</b> secondary charts printing 15.3 qt / 6.4 qt for the hybrid repeat the older books\' figures — the 2026 book\'s 15.5 / 6.66 qt pair is headlined for 2026. Never count one circuit\'s figure as the whole system. Grey rows.'
+},
+{
+partId: 'ev-system-coolant', make: 'Ford', model: 'F-150', engine: '3.5L PowerBoost Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Coolant — 2026 Ford F-150 PowerBoost Hybrid, Low-Temperature Circuit (Motorcraft Yellow VC-13DL-G, 6.66 qt — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — low-temp circuit 6.66 qt (6.3 L)',
+rows: [
+{ brand: 'Motorcraft', part: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — low-temp circuit 6.66 qt (6.3 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'VC-13DL-G — Motorcraft Yellow Prediluted, WSS-M97B57-A2 — low-temp circuit 6.66 qt (6.3 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): the PowerBoost <b>low-temperature cooling circuit holds 6.66 qt (6.3 L)</b> of the same Motorcraft Yellow Prediluted VC-13DL-G (WSS-M97B57-A2) as the high-temperature circuit (15.5 qt, own entry) — the electronics-side circuit a cooling job can miss. Bleed procedure is Ford service data, not owner-book data. Grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Ford', model: 'F-150', engine: '3.5L PowerBoost Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Battery Pack — 2026 Ford F-150 PowerBoost (Lithium-Ion Verified for 2026 — Number HELD)',
+oemBrand: 'Ford', oemPart: 'Hybrid battery pack (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Hybrid battery pack (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Hybrid battery pack (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): the high-voltage battery is a <b>lithium-ion</b> battery system storing electrified propulsion energy, serviced only by an authorized electric vehicle technician. The pack part number, capacity and voltage are NOT printed in the owner book, so the number is HELD — no figure is carried from secondary sources. High-voltage work is trained, insulated-tool work only. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Ford', model: 'F-150', engine: '3.5L PowerBoost Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Ford F-150 PowerBoost Hybrid (Unleaded 87 Or Higher — Tank 30.6 gal Verified for 2026)',
+oemBrand: 'Ford spec', oemPart: 'Unleaded gasoline 87 or higher — tank 30.6 gal (115.8 L)',
+rows: [
+{ brand: 'Ford spec', part: 'Unleaded gasoline 87 or higher — tank 30.6 gal (115.8 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Unleaded gasoline 87 or higher — tank 30.6 gal (115.8 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): the Full Hybrid\'s <b>advertised fuel tank capacity is 30.6 gal (115.8 L)</b> for every hybrid truck, and its engine-spec table requires <b>minimum 87 octane</b>. <b>Trap:</b> the non-hybrid trucks take 23.0 / 26.0 / 36.0 gal tanks by cab (own entry) — the hybrid\'s sealed, pressurized 30.6 gal system is its own, with a depressurize-before-opening fuel door procedure in the book. Grey rows are placeholders only — there is nothing to buy here.'
+},
+{
+partId: 'fuel', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Ford F-150 Non-Hybrid (Unleaded 87 Or Higher — Tanks 23.0 / 26.0 / 36.0 gal Verified for 2026)',
+oemBrand: 'Ford spec', oemPart: 'Unleaded gasoline 87 or higher — tank 23.0 gal Regular/Super Cab, 26.0 gal Crew Cab, 36.0 gal optional',
+rows: [
+{ brand: 'Ford spec', part: 'Unleaded gasoline 87 or higher — tank 23.0 gal Regular/Super Cab, 26.0 gal Crew Cab, 36.0 gal optional', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Unleaded gasoline 87 or higher — tank 23.0 gal Regular/Super Cab, 26.0 gal Crew Cab, 36.0 gal optional', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): advertised fuel tank capacities excluding the Full Hybrid — <b>Regular cab 23.0 gal (87.1 L), Super cab 23.0 gal (87.1 L), Crew cab 26.0 gal (98.4 L), optional 36.0 gal (136.3 L)</b> — and every engine-spec table in the book requires <b>minimum 87 octane</b>. The advertised capacity is the maximum addable with the gauge on empty; an unspecified empty reserve remains in the tank. <b>Trap:</b> the PowerBoost Hybrid tank is 30.6 gal (own entry). Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Automatic Transmission Fluid — 2026 Ford F-150, All Engines (Motorcraft MERCON ULV, XT-12-QULV, WSS-M2C949-A — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'XT-12-QULV — MERCON ULV, WSS-M2C949-A — no capacity printed in the owner manual',
+rows: [
+{ brand: 'Motorcraft', part: 'XT-12-QULV — MERCON ULV, WSS-M2C949-A — no capacity printed in the owner manual', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XT-12-QULV — MERCON ULV, WSS-M2C949-A — no capacity printed in the owner manual', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Automatic Transmission Fluid Capacity and Specification): the material is <b>Motorcraft MERCON ULV Automatic Transmission Fluid, XT-12-QULV, meeting WSS-M2C949-A</b>, one specification for the whole range, and the book prints <b>no fill capacity</b> — exactly as this catalog\'s live 2021-2024 entries record. Use only fluid conforming to the defined specification (manual note). The 2026 schedule changes transmission fluid AND filter at 150,000 mi. <b>Trap:</b> MERCON LV (XT-10-QLVC) is the TRANSFER CASE fluid on this truck, not the transmission fluid — the two MERCONs do not substitute. Grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Transfer Case Fluid — 2026 Ford F-150 4WD (Motorcraft MERCON LV, XT-10-QLVC — 1.5 / 1.5 / 1.9 qt By Case — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'XT-10-QLVC — MERCON LV, WSS-M2C938-A — 1.5 qt ESOF / 1.5 qt automatic 4WD / 1.9 qt two-speed mechanical lock',
+rows: [
+{ brand: 'Motorcraft', part: 'XT-10-QLVC — MERCON LV, WSS-M2C938-A — 1.5 qt ESOF / 1.5 qt automatic 4WD / 1.9 qt two-speed mechanical lock', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XT-10-QLVC — MERCON LV, WSS-M2C938-A — 1.5 qt ESOF / 1.5 qt automatic 4WD / 1.9 qt two-speed mechanical lock', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Transfer Case Fluid Capacity and Specification, excluding Raptor): <b>Motorcraft MERCON LV, XT-10-QLVC, WSS-M2C938-A</b>; capacities <b>1.5 qt (1.4 L)</b> electronic shift-on-the-fly, <b>1.5 qt (1.4 L)</b> automatic four-wheel drive (torque on demand), <b>1.9 qt (1.8 L)</b> two-speed automatic with mechanical lock — the Raptor\'s two-high-lock case is also 1.9 qt in the same book. Identify YOUR case before buying. The 2026 schedule changes transfer case fluid at 150,000 mi (4WD). <b>Trap:</b> the transmission itself takes MERCON ULV — different fluid, own entry. Grey rows.'
+},
+{
+partId: 'front-axle-fluid', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Front Axle Fluid — 2026 Ford F-150 4WD (Motorcraft SAE 75W-85, XY-75W85-QL — 1.8 qt Standard / 1.6 qt Tremor Torsen — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'XY-75W85-QL — SAE 75W-85 Premium Synthetic Hypoid, WSS-M2C942-A — 1.8 qt (1.7 L) std / 1.6 qt (1.55 L) Torsen',
+rows: [
+{ brand: 'Motorcraft', part: 'XY-75W85-QL — SAE 75W-85 Premium Synthetic Hypoid, WSS-M2C942-A — 1.8 qt (1.7 L) std / 1.6 qt (1.55 L) Torsen', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XY-75W85-QL — SAE 75W-85 Premium Synthetic Hypoid, WSS-M2C942-A — 1.8 qt (1.7 L) std / 1.6 qt (1.55 L) Torsen', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): <b>Motorcraft SAE 75W-85 Premium Synthetic Hypoid Gear Lubricant, XY-75W85-QL, WSS-M2C942-A</b>; capacity <b>1.8 qt (1.7 L)</b> with the standard front axle, <b>1.6 qt (1.55 L)</b> with the Tremor Torsen axle. For a complete refill of a limited-slip axle the book adds <b>4 fl oz of Additive Friction Modifier XL-3 (EST-M2C118-A) inside the total</b>. Unchanged from this catalog\'s live 2021-2024 entries. The 2026 schedule changes front axle fluid at 150,000 mi (4WD). Grey rows.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Rear Axle Fluid — 2026 Ford F-150 (Motorcraft SAE 75W-85, XY-75W85-QL — 2.0-2.1 qt 8.8 in / 2.7-2.8 qt 9.75 in — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'XY-75W85-QL — SAE 75W-85 Premium Synthetic Hypoid, WSS-M2C942-A — 2.0-2.1 qt 8.8 in; 2.7-2.8 qt 9.75 in',
+rows: [
+{ brand: 'Motorcraft', part: 'XY-75W85-QL — SAE 75W-85 Premium Synthetic Hypoid, WSS-M2C942-A — 2.0-2.1 qt 8.8 in; 2.7-2.8 qt 9.75 in', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XY-75W85-QL — SAE 75W-85 Premium Synthetic Hypoid, WSS-M2C942-A — 2.0-2.1 qt 8.8 in; 2.7-2.8 qt 9.75 in', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Rear Axle, excluding Raptor/Police): same <b>SAE 75W-85 XY-75W85-QL, WSS-M2C942-A</b> oil as the front axle; capacities <b>2.0-2.1 qt (1.9-2 L) for the 8.8 inch axle and 2.7-2.8 qt (2.6-2.67 L) for the 9.75 inch axle</b> (the Raptor and Police 9.75 inch sections print the same 2.7-2.8 qt). <b>Change, disclosed:</b> this catalog\'s live 2021-2024 entries print 2.2-2.3 qt for the 9.75 inch axle from the older books — the 2026 book\'s 2.7-2.8 qt is headlined for 2026 only; identify your axle size before buying, and add 4 fl oz XL-3 friction modifier inside the total on a limited-slip complete refill. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Ford F-150, All Engines (Motorcraft DOT 4 LV, PM-20, WSS-M6C65-A2 — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'PM-20 — DOT 4 LV High Performance, WSS-M6C65-A2 — fill as required',
+rows: [
+{ brand: 'Motorcraft', part: 'PM-20 — DOT 4 LV High Performance, WSS-M6C65-A2 — fill as required', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'PM-20 — DOT 4 LV High Performance, WSS-M6C65-A2 — fill as required', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): <b>Motorcraft DOT 4 LV High Performance Motor Vehicle Brake Fluid, PM-20, meeting WSS-M6C65-A2</b> (or ISO 4925 Class 6), capacity <b>fill as required</b> — unchanged from this catalog\'s live 2021-2024 entries. The 2026 schedule changes brake fluid <b>every three years</b>, and the book notes that servicing requires special equipment at an authorized dealer. Fill from a fresh sealed bottle; keep the fluid clean and dry. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Ford F-150, All Engines (Motorcraft FA-1883 — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'FA-1883',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1883', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FA-1883', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Panel filter — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): every Motorcraft Parts table in the book (2.7L, 3.5L EcoBoost, 3.5L Full Hybrid, 5.0L) prints the same <b>FA-1883</b> air filter element — one element for the whole standard range, unchanged from this catalog\'s live 2021-2024 entries. <b>Trap:</b> FA-1922 in the same book is the 5.2L Raptor R element only. The 2026 schedule replaces the engine air filter every 30,000 mi. The book warns that failure to use the correct element could result in severe engine damage. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Ford F-150, All Engines (Motorcraft FP-92 — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'FP-92',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-92', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FP-92', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Behind the glove box. <b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): every Motorcraft Parts table in the book prints <b>FP-92</b>. <b>History, disclosed:</b> the 2021 book printed FP-79 and Ford superseded it to FP-92 (the 2022-2024 book number, per this catalog\'s live entries) — for a 2026 truck FP-92 is the book number, not a carry. The 2026 schedule replaces the cabin air filter every 20,000 mi. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: '12V Battery — 2026 Ford F-150 (Motorcraft BAGM Numbers Carried — The 2026 Book Prints No Battery Number)',
+oemBrand: 'Motorcraft', oemPart: 'BAGM-48H6-760 (standard) / BAGM-94RH7-800 (optional) — carried, see companion',
+rows: [
+{ brand: 'Motorcraft', part: 'BAGM-48H6-760 (standard) / BAGM-94RH7-800 (optional) — carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'BAGM-48H6-760 (standard) / BAGM-94RH7-800 (optional) — carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) Motorcraft tables print NO battery part number for any engine — only the note to <b>configure the battery management system to match the replacement battery</b> (the system needs eight hours of vehicle sleep to relearn state of charge after replacement). The numbers headlined, <b>BAGM-48H6-760 standard / BAGM-94RH7-800 optional, are carried</b> from this catalog\'s live 2021-2024 F-150 entries, confirm by VIN and match the battery coming out of YOUR truck. For Auto-Start-Stop trucks the book requires a replacement of exactly the same specification. This truck may have more than one battery — disconnecting one does not disconnect the system. Grey rows.'
+},
+{
+partId: 'serpentine-belt', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Drive Belts — 2026 Ford F-150 (Routing Verified for 2026, Single vs Dual Generator — Numbers HELD)',
+oemBrand: 'Motorcraft', oemPart: 'Accessory drive belts (by VIN) — numbers HELD',
+rows: [
+{ brand: 'Motorcraft', part: 'Accessory drive belts (by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'Accessory drive belts (by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) prints drive belt ROUTING overviews for every engine — including separate single-generator and dual-generator routings, with inner/outer groove notes — but <b>no belt part number or length in any Motorcraft table</b>, the same hold as this catalog\'s live entries for the older trucks. What the 2026 book does schedule: inspect the belts at 100,000 mi and replace at 200,000 mi. Photograph YOUR truck\'s routing before the old belt comes off, match the number printed on the old belt, spin every pulley by hand, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'key-fob-battery', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Ford F-150 (CR2450 Push-Button Start / CR2032 Flip Key and Police — Verified for 2026)',
+oemBrand: 'Lithium coin cell', oemPart: 'CR2450 (push-button start remote) / CR2032 (flip key and Police Responder remotes) — one coin-type 3V lithium',
+rows: [
+{ brand: 'Lithium coin cell', part: 'CR2450 (push-button start remote) / CR2032 (flip key and Police Responder remotes) — one coin-type 3V lithium', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lithium coin cell', part: 'CR2450 (push-button start remote) / CR2032 (flip key and Police Responder remotes) — one coin-type 3V lithium', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Keys and Remote Controls): the <b>push-button start remote uses one CR2450</b>; the <b>flip key remote and the Police Responder remote use one CR2032</b> — each a single coin-type 3-volt lithium battery, fitted with the + facing up on the flip key. <b>Trap:</b> the two cells do not interchange, so identify which remote YOUR truck has before buying. Replacing the battery does not erase the programmed key. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Ford F-150, All Engines (Motorcraft WW-2208 — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'WW-2208',
+rows: [
+{ brand: 'Motorcraft', part: 'WW-2208', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'WW-2208', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): every Motorcraft Parts table in the book prints <b>WW-2208</b> for the windshield wiper blade — one number across the range. <b>History, disclosed:</b> this catalog\'s live entries show the 2021 book printing WW-2248 before the number settled to WW-2208 in the 2022-2023 books; the 2026 book keeps WW-2208. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Windshield Washer Fluid — 2026 Ford F-150 (Motorcraft ZC-32-B2, WSS-M14P19-A — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'ZC-32-B2 — Premium Windshield Washer Concentrate with Bitterant, WSS-M14P19-A',
+rows: [
+{ brand: 'Motorcraft', part: 'ZC-32-B2 — Premium Windshield Washer Concentrate with Bitterant, WSS-M14P19-A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'ZC-32-B2 — Premium Windshield Washer Concentrate with Bitterant, WSS-M14P19-A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Vehicle Care cleaning products table): <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant, ZC-32-B2 (U.S.), meeting WSS-M14P19-A</b> — the same product this catalog\'s live 2021-2024 entries carry. Never put coolant in the washer reservoir (manual warning). Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Power Steering Fluid — 2026 Ford F-150 (NONE: Electric Power Steering)',
+oemBrand: 'Ford spec', oemPart: 'No power steering fluid — nothing to buy',
+rows: [
+{ brand: 'Ford spec', part: 'No power steering fluid — nothing to buy', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'No power steering fluid — nothing to buy', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — no power steering fluid, pump or reservoir appears anywhere in the 2026 book\'s capacity and specification tables read this run: the truck uses electric power steering, exactly as this catalog\'s live 2025 F-150 entry records. There is no fluid to buy or top up; a steering complaint is an EPS diagnosis, not a fluid sale. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Ford F-150 (R-1234yf Carried — Charge HELD To The Underhood Label)',
+oemBrand: 'Motorcraft', oemPart: 'YN-33-A — R-1234yf, WSS-M17B21-A — carried; charge on underhood label',
+rows: [
+{ brand: 'Motorcraft', part: 'YN-33-A — R-1234yf, WSS-M17B21-A — carried; charge on underhood label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'YN-33-A — R-1234yf, WSS-M17B21-A — carried; charge on underhood label', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the refrigerant line <b>YN-33-A, R-1234yf meeting WSS-M17B21-A, 29 oz charge with PAG oil YN-35</b> is carried from this catalog\'s live 2021-2024 F-150 2.7L EcoBoost entry — the 2026 owner\'s manual read this run prints no refrigerant type or charge in the sections searched, and this catalog\'s live 3.5L / 5.0L entries held the same line, so the <b>charge for 2026 is HELD to the underhood label on YOUR truck</b>, which is the final authority. Never charge R-134a into an R-1234yf system. A/C charging is weighed, licensed work. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Wheel Lug Nuts & Torque — 2026 Ford F-150 (M14 x 1.5, 150 lb-ft / 204 Nm — Verified for 2026)',
+oemBrand: 'Ford spec', oemPart: 'Wheel nuts M14 x 1.5 — torque 150 lb-ft (204 Nm)',
+rows: [
+{ brand: 'Ford spec', part: 'Wheel nuts M14 x 1.5 — torque 150 lb-ft (204 Nm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Wheel nuts M14 x 1.5 — torque 150 lb-ft (204 Nm)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (wheel nut table): <b>bolt size M14 x 1.5, wheel nut torque 150 lb-ft (204 Nm)</b> — unchanged from this catalog\'s live 2021-2024 entries. Torque on clean, dry threads in a star pattern and re-check after 100 miles. Grey rows.'
+},
+{
+partId: 'tire', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Ford F-150 (Sizes HELD To The Door-Jamb Label — No Size Headlined)',
+oemBrand: 'Ford spec', oemPart: 'Per tire label — sizes HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Per tire label — sizes HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Per tire label — sizes HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no single tire size covers the 2026 range (eight trims, multiple wheel and off-road packages), and the pages of the 2026 book read this run print no fitment size table — the <b>door-jamb tire label on YOUR truck is the authority</b> for size, load index and cold pressure, the same hold as this catalog\'s live 2025 entry. Fit a matched set of four in the label size and rating; on 4WD trucks a mismatched spare can limit four-wheel drive functionality (manual note). Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Ford F-150 (Axle Set — Number HELD; Brake Fluid Change Every 3 Years Verified)',
+oemBrand: 'Motorcraft', oemPart: 'Front pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Motorcraft', part: 'Front pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'Front pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no front pad shape or brake-package table for the 2026 truck was verified from a Ford primary source this run — the same hold as this catalog\'s live F-150 entries. What the 2026 book does verify around the job: brake fluid is DOT 4 LV PM-20 changed every three years (own entry), and pads are inspected at every oil-change interval. Order by VIN; audit rotors, hardware and clips as one job. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Ford F-150 (Axle Set, Electric Parking Brake — Number HELD)',
+oemBrand: 'Motorcraft', oemPart: 'Rear pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Motorcraft', part: 'Rear pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'Rear pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear pad number HELD by VIN — no Ford primary page for the 2026 rear pads was verified this run. The 2026 book verifies the system around the job: the rear calipers carry the <b>electric parking brake</b>, and the book\'s message table includes a <b>brake maintenance mode</b> state for service — follow Ford service info for EPB service mode before retracting anything. Grey rows are placeholders only.'
+},
+{
+partId: 'fuses-relays', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Fuses and Relays — 2026 Ford F-150 (Ratings HELD To The Box Covers)',
+oemBrand: 'Ford', oemPart: 'Fuses and relays (by box) — ratings HELD',
+rows: [
+{ brand: 'Ford', part: 'Fuses and relays (by box) — ratings HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Fuses and relays (by box) — ratings HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuse ratings and assignments vary by box and equipment, and no rating table from the 2026 book was verified this run — the same hold as this catalog\'s live 2025 entry. Read the rating off the fuse coming out and the chart inside YOUR truck\'s box cover; never up-rate a fuse. Grey rows are placeholders only.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Exterior Light Bulbs — 2026 Ford F-150 (LED Lamps — Bulb Numbers HELD)',
+oemBrand: 'Ford', oemPart: 'Exterior lamps — LED assemblies, bulb numbers HELD',
+rows: [
+{ brand: 'Ford', part: 'Exterior lamps — LED assemblies, bulb numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Exterior lamps — LED assemblies, bulb numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly, with what is verified:</b> the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) states the interior lamps are LED and not serviceable items, and prints no owner-serviceable exterior bulb numbers in the sections read this run — the same position as this catalog\'s live F-150 entries, which hold the exterior bulb line. Treat failed exterior lamps as assemblies diagnosed by VIN unless a Ford primary page for YOUR lamp says otherwise. Grey rows are placeholders only.'
+},
+{
+partId: 'tpms-sensor', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'TPMS Sensor — 2026 Ford F-150 (Sensor Number HELD)',
+oemBrand: 'Motorcraft', oemPart: 'TPMS sensor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Motorcraft', part: 'TPMS sensor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'TPMS sensor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no TPMS sensor part number or frequency for the 2026 truck was verified from a Ford primary source this run — the same hold as this catalog\'s live F-150 entries. Match the sensor coming out of YOUR wheel and confirm by VIN; a mismatched spare size can affect the system on 4WD trucks (manual note). Grey rows are placeholders only.'
+}
+], [13,14,15,47,70,71,72,73,144,145,267,268,269,270,271,292,293,294,295,300,301,302,303,1167,1168,1169,1170,1171,1172,1173,1174,1175,7470,7471,7472,7473,7474,7475,7476,7477,7478,7479,7480,7481,7482,7483,7484,7485,7486,7487,7488,7489,7920,7921,7922,7923,7924,7925,7926,7927,7928,7929,7930,7931,7932,7933,7934,7935,7936,7937,7938,7939,8269,8270,8271,8272,8273,8274,8275,8276,8277,8278,8279,8280,8281,8282,8283,8284,8285,8286,8287,8288,8289,8477,8478,8479,8480,8481,8482,8483,8484,8485,8486,8487,8488,8489,8490,8491,8492,8493,8494,8495,8496,12016,12017,12018,12019,12020,12021,12022,12023,12024,12025,12026,12027,12028,12029,12030,12031,12032,12033,12034,12035,12036,12037,12038,12039,12040,12041,12042,12043,17513,17514,17515,17516,17517,17518,17519,17520,17521,17522,17523,17524,17525,17526,17527,17528,17529,17530,17531,17532,17533,17534,17535,17536,17537,17538,17539,17540,17541,17542,17543,17544,17545,17546,17547,17548,17549,17550,17551,17552,17553,17554,17555,17556,17557]);

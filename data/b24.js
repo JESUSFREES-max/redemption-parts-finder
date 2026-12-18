@@ -1,0 +1,869 @@
+RPF_REGISTER("g|28", [
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Cabin Air Filter — 2017–2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: '80292-TF0-G01',
+rows: [
+{ brand: 'Honda (OEM)', part: '80292-TF0-G01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407153964672?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407153964672?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ITESIER (Engine + Cabin Filter Kit)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DZY385G8?tag=redemptionm06-20' }
+],
+companion: 'Honda has superseded this filter — the current number is <b>80291-TF3-E01</b>; either fits. The filter sits behind the glove box and swaps out in minutes with no tools.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+title: 'Cabin Air Filter — 2015–2020 Honda Fit',
+oemBrand: 'Honda (OEM)', oemPart: '80292-TF0-G01',
+rows: [
+{ brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '80292-TF0-G01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+80292-TF0-G01+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Honda (OEM)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407153964672?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '49101', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49101+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'EPAuto', part: 'CP182', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' }
+],
+companion: 'Behind the glove box. Honda <b>80292-TF0-G01</b> — Honda has superseded it with <b>80291-TF3-E01</b>; either fits (maker data names the Fit 2009–2020 for this CF11182-family element). ECOGARD Amazon row first. <b>Trap:</b> 80292-SDA-407 / FRAM CF10134 is the older, larger Honda cabin size — it does NOT fit the Fit.'
+}
+], [46,714]);
+RPF_REGISTER("g|92", [
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'Edge', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 Ford Edge (2.0L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. Ford\'s manual tables list Motorcraft <b>FP-71A</b> (Ford DG9Z-19N619-AA) for the 2019+ Edge; 2020+ cars also list the FP-80 odor-control version of the same filter. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'Fusion', engine: '1.5L EcoBoost', y0: 2019, y1: 2020,
+title: 'Cabin Air Filter — 2019–2020 Ford Fusion (1.5L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FP-71A</b> for the 1.5L EcoBoost. The 2017–2018 cars take FP-71 with no \'A\' — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'Fusion', engine: '2.5L', y0: 2019, y1: 2020,
+title: 'Cabin Air Filter — 2019–2020 Ford Fusion (2.5L)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FP-71A</b> for the 2.5L. The 2018 car takes FP-71 with no \'A\' — see that entry. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'Fusion', engine: '2.0L EcoBoost', y0: 2019, y1: 2020,
+title: 'Cabin Air Filter — 2019–2020 Ford Fusion (2.0L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-71A',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-71A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-71A+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. Ford\'s 2019 and 2020 Fusion manuals list Motorcraft <b>FP-71A</b> for the 2.0L EcoBoost. No aftermarket cabin number is verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'cabin-air-filter', make: 'Lincoln', model: 'Nautilus', y0: 2019, y1: 2023,
+title: 'Cabin Air Filter — 2019–2023 Lincoln Nautilus',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-71A',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'FP-71A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'FP-71A', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'FP-80 (odor version)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Motorcraft FP-71A</b> from the Nautilus manuals, with the <b>FP-80</b> odor-control version as the second design — both are listed per the both-designs rule. <b>Trap:</b> FP-71 (no A) is not the number. WIX WP10084 / FRAM CF11174 claims are secondary only — held, not published.'
+}
+], [232,317,323,327,1705]);
+RPF_REGISTER("g|260", [
+{
+partId: 'cabin-air-filter', make: 'BMW', model: '5 Series', y0: 2018, y1: 2023,
+title: 'Cabin Air Filter — 2018–2023 BMW 530i (2.0L Turbo, B46/B48)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges below the glove compartment (US cars may cite the predecessor number 64119366401 for the same set), verified for the G30 in maker data. Maker-verified cross: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set; FP 23 014-2 is the premium version). <b>Traps:</b> the F10 5 Series numbers and the G20/G01 set 64119382886 do NOT fit the G30.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X7', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 BMW X7 xDrive40i (G07)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges in the passenger footwell, verified FOR THE X7 BY NAME: MANN\'s official FreciousPlus overview names the X7 (G07) directly for the <b>CUK 23 014-2</b> set, and BMW ETK fitment runs a single row <b>X7 40iX (B58C/B58N) 2018–2027</b> under this set — spanning both generations, so the whole 2019–2024 scope is covered, facelift included. Maker cross: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set; FP 23 014-2 is the premium biofunctional version). Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same fitment family — same housing, check by VIN if your car lists it. <b>Traps:</b> 64119382886 is the X3/X4/3 Series set and does NOT fit the G07, and the previous F15 set 64119248294 does not fit either.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: '7 Series', y0: 2020, y1: 2022,
+title: 'Cabin Air Filter — 2020–2022 BMW 740i (G11/G12, 3.0L Turbo, B58)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges in the passenger footwell, verified for the 7 Series by name in maker data (MANN\'s own model overview lists \'7 (G11/G12) 06/15–\' for the cross; febi 49649 lists the 7 (G11) and 7 (G12) for this OE number). Maker-verified cross: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set). <b>Traps:</b> the previous F01/F02 7 Series set (MANN CUK 2533-2 family) and the E65 set do NOT fit the G11/G12.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X5', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 BMW X5 xDrive40i (G05)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges in the passenger footwell (the G05 has no separate cowl filter), verified FOR THE X5 BY NAME: MANN product data crosses this OE number for the X5 (G05), and BMW-parts specialist fitment lists this set for the <b>xDrive40i 2019–2025</b>, so the LCI car is covered. Maker cross: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set; FP 23 014-2 is the premium biofunctional version). <b>Traps:</b> 64119382886 is the X3/X4/3 Series set and does NOT fit the G05, and the previous F15 X5 set 64119248294 does not fit either.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X6', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 BMW X6 xDrive40i (G06)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges in the passenger footwell, verified FOR THE X6 BY NAME: febi 49649 product data lists the X6 (G06) for this OE number, MANN data names the G06 for the cross, and BMW ETK fitment runs the <b>X6 40iX (B58C/B58N) 2019–2028</b> under this set — including the LCI (G06N) car — so the whole 2020–2024 scope is covered, facelift included. Maker cross: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set; FP 23 014-2 is the premium biofunctional version). <b>Traps:</b> 64119382886 is the X3/X4/3 Series set and does NOT fit the G06, and the previous F16 X6 set 64119248294 does not fit either.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X7 M60i', y0: 2023, y1: 2024,
+title: 'Cabin Air Filter — 2023–2024 BMW X7 M60i (G07 LCI)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6 (Set of 2)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Activated-charcoal cabin set of 2 — BMW <b>64115A1BDB6 = MANN CUK 23 014-2</b> (FP 23 014-2 is the premium version). Verified at G07-chassis level — the cabin set is shared across the X7 range including the M60i, on the same basis as the xDrive40i entry in this catalog; no M60i-specific cabin variant exists. <b>Trap:</b> single-filter listings for older BMWs do NOT fit — this car takes the 2-piece set.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X5 M60i', y0: 2024, y1: 2025,
+title: 'Cabin Air Filter — 2024–2025 BMW X5 M60i (G05 LCI)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6 (Set of 2)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6 (Set of 2)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges in the passenger footwell (the G05 has no separate cowl filter), verified FOR THE X5 M60i BY NAME: the ETK-derived table for this number carries literal X5 M60iX rows, and the same set serves the whole G05 range in this catalog. Maker cross: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set; FP 23 014-2 is the premium biofunctional version). Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 (option-dependent). <b>Traps:</b> 64119382886 is the X3/X4/3 Series set and does NOT fit the G05, and the previous F15 X5 set 64119248294 does not fit either.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X6 M60i', y0: 2024, y1: 2025,
+title: 'Cabin Air Filter — 2024–2025 BMW X6 M60i (G06 LCI)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 23 014-2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges in the passenger footwell, verified FOR THE X6 M60i BY NAME: BMW ETK fitment for this set carries literal <b>G06N X6 M60iX</b> rows, febi 49649 product data lists the X6 (G06) for this OE number, and MANN data names the G06 for the cross. Maker cross: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set; FP 23 014-2 is the premium biofunctional version). Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same fitment family (option-dependent). <b>Traps:</b> 64119382886 is the X3/X4/3 Series set and does NOT fit the G06, and the previous F16 X6 set 64119248294 does not fit either.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X5 M60i', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 BMW X5 M60i (G05 LCI — 64115A1BDB6 CARRIED From The Live 2024–2025 Layer)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. Carried from this catalog\'s live 2024–2025 X5 M60i layer: Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges in the passenger footwell (the G05 has no separate cowl filter), verified FOR THE X5 M60i BY NAME: the ETK-derived table for this number carries literal X5 M60iX rows, and the same set serves the whole G05 range in this catalog. Maker cross carried: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set; FP 23 014-2 is the premium biofunctional version). Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 (option-dependent). <b>Traps:</b> 64119382886 is the X3/X4/3 Series set and does NOT fit the G05, and the previous F15 X5 set 64119248294 does not fit either. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X6 M60i', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 BMW X6 M60i (G06 LCI — 64115A1BDB6 CARRIED From The Live 2024–2025 Layer)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. Carried from this catalog\'s live 2024–2025 X6 M60i layer: Cabin microfilter SET — BMW <b>64115A1BDB6</b> is a set of TWO activated-charcoal cartridges in the passenger footwell, verified FOR THE X6 M60i BY NAME: BMW ETK fitment for this set carries literal <b>G06N X6 M60iX</b> rows, febi 49649 product data lists the X6 (G06) for this OE number, and MANN data names the G06 for the cross. Maker cross carried: <b>MANN CUK 23 014-2</b> (the -2 is the two-piece set; FP 23 014-2 is the premium biofunctional version). Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same fitment family (option-dependent). <b>Traps:</b> 64119382886 is the X3/X4/3 Series set and does NOT fit the G06, and the previous F16 X6 set 64119248294 does not fit either. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X7 M60i', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 BMW X7 M60i (G07 LCI — 64115A1BDB6 CARRIED From The Live 2023–2024 Layer)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification, and carried at G07-chassis level exactly as the live layer discloses. Carried from this catalog\'s live 2023–2024 X7 M60i layer: Activated-charcoal cabin SET of 2 — BMW <b>64115A1BDB6 = MANN CUK 23 014-2</b> (FP 23 014-2 is the premium biofunctional version). Verified at G07-chassis level in the live layer — the cabin set is shared across the X7 range including the M60i, on the same basis as the xDrive40i entry in this catalog; no M60i-specific cabin variant exists. Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same fitment family (option-dependent, per the live X7 records). <b>Trap:</b> single-filter listings for older BMWs do NOT fit — this car takes the 2-piece set. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X7 M60i', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 BMW X7 M60i (G07 LCI — 64115A1BDB6 CARRIED From The Live 2023–2024 Layer)',
+oemBrand: 'BMW (OEM)', oemPart: '64115A1BDB6',
+rows: [
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64115A1BDB6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2025 verification, and carried at G07-chassis level exactly as the live layer discloses. Carried from this catalog\'s live 2023–2024 X7 M60i layer: Activated-charcoal cabin SET of 2 — BMW <b>64115A1BDB6 = MANN CUK 23 014-2</b> (FP 23 014-2 is the premium biofunctional version). Verified at G07-chassis level in the live layer — the cabin set is shared across the X7 range including the M60i; no M60i-specific cabin variant exists. Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same fitment family (option-dependent, per the live X7 records). <b>Trap:</b> single-filter listings for older BMWs do NOT fit — this car takes the 2-piece set. Grey rows.'
+}
+], [1248,1264,1368,1593,1600,1618,1634,1645,24225,24245,24255,24786]);
+RPF_REGISTER("g|320", [
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Corolla', motor: 'Hybrid', engine: '1.8L Hybrid', y0: 2020, y1: 2025,
+title: 'Cabin Air Filter — 2020–2025 Toyota Corolla Hybrid (1.8L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-0R030',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — Toyota\'s parts catalog lists the standard element <b>87139-0R030</b> for the Corolla Hybrid, with build-origin deodorizing options in the same housing: <b>87139-58010</b> (Japan-built cars — the number the gas Corolla entry in this catalog headlines) and <b>87139-0E040</b> (North America-built cars). Same housing, any of the three fits; <b>FRAM CF12157</b> crosses the family (per this catalog\'s Corolla Cross cabin data). Order the number printed on your fitted filter if it differs. No verified listing yet for the 0R030 headline — grey rows.'
+},
+// Batch 196 (Toyota RAV4 Hybrid 2019-24 DEPTH x9 + RAV4 Prime 2021-24 x2 = 11 entries; research batch196-research-rav4-hybrid.md — RAV4 Hybrid/Prime owner manuals, Toyota FMPC brake chart 2024 + Wiper Blades chart 2025, PartSouq EPC AXAH54 cooler-unit diagram, Toyota TCMC Bulletin 2024-001, AISIN Aug 2022 product announcement for WPT-207. Cabin 87139-0R030/58010 EPC-verified for 2018-12 to 2020-09 production; the 2021-24 extension rests on Toyota dealer-reference summaries and is DISCLOSED in-entry. LIVE ROW REUSE ONLY: coolant pair, brake-fluid Amazon B00AKYP15A, FRAM CF12157 Amazon B07B155581, H5 battery rows — copied exactly for the same numbers/groups; pad crosses ACT2076/ACT1879 are maker-catalog numbers carried as GREY rows (no listing invented). HELD: RAV4 inverter pump (all numbers secondary), Prime rear pads 04466-F4020 (FMPC text-layer garble — needs a VIN check), water pump 2023-24 extension, wiper assembly numbers, H5 TrueStart service number, Prime water pump) built 2026-12-07.
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+title: 'Cabin Air Filter — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-0R030',
+rows: [
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your RAV4 take?',
+helpText: 'Toyota\'s EPC lists TWO filters for this housing: the standard pollen filter and the deodorant filter. Both fit the same housing — the deodorant version is the upgrade. The old filter\'s label shows which one your car came with.',
+options: [
+{ label: 'Standard pollen filter', useEntry: true },
+{ label: 'Deodorant filter (upgrade)', oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Deodorant filter <b>87139-58010</b> — the EPC\'s second listed filter for this housing (spec: DEODORANT FILTER).' }
+]
+},
+companion: 'Behind the glove box. Toyota\'s EPC (RAV4 cooler-unit diagram, AXAH54 named) lists <b>87139-0R030</b> (pollen) and <b>87139-58010</b> (deodorant) for this housing — the diagram read covers December 2018–September 2020 production; Toyota dealer references carry the same pair through 2024, disclosed here rather than hidden. FRAM <b>CF12157</b> is the aftermarket fit for this housing. <b>Trap:</b> 87139-0E040 sits in the same aftermarket interchange lists but is a Camry-family filter — it is NOT on the RAV4 EPC diagram.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2019, y1: 2025,
+title: 'Cabin Air Filter — 2019–2025 Toyota RAV4 (2.5L Gas)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-0R030',
+rows: [
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your RAV4 take?',
+helpText: 'Toyota lists TWO filters for this housing: the standard pollen filter and the deodorant filter. Both fit the same housing — the deodorant version is the upgrade. The old filter\'s label shows which one your car came with.',
+options: [
+{ label: 'Standard pollen filter', useEntry: true },
+{ label: 'Deodorant filter (upgrade)', oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Deodorant filter <b>87139-58010</b> — the second listed filter for this housing (spec: DEODORANT FILTER).' }
+]
+},
+companion: 'Behind the glove box. The gas car shares this housing with the Hybrid: Toyota\'s EPC (RAV4 cooler-unit diagram) lists <b>87139-0R030</b> (pollen) and <b>87139-58010</b> (deodorant) for it, and Toyota\'s dealer cabin reference carries the same pair for the 2019–2025 RAV4 including the gas A25A-FKS cars. FRAM <b>CF12157</b> is the aftermarket fit for this housing. <b>Trap:</b> 87139-0E040 sits in the same aftermarket interchange lists but is a Camry-family filter — it is NOT on the RAV4 EPC diagram.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'RAV4', motor: 'Plug-In Hybrid', engine: '2.5L Plug-In Hybrid', y0: 2021, y1: 2024,
+title: 'Cabin Air Filter — 2021–2024 Toyota RAV4 Prime (2.5L Plug-In Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-0R030',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — the Prime takes the SAME cabin filter as the gas and Hybrid cars, verified on the Toyota EPC cooler-unit diagram itself, which lists <b>87139-0R030</b> (pollen) and <b>87139-58010</b> (deodorant) with the chassis note <b>AXAA5#, AXAH54, AXAL54</b> — AXAL54 is the Prime. <b>Traps:</b> 87139-0E040 is a Camry-family filter that appears in the same aftermarket interchange lists — it is NOT on this car\'s diagram; the old car\'s 87139-07020 does not fit. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Corolla', engine: '1.8L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Toyota Corolla Hybrid (1.8L Hybrid: 87139-0R030 — Carried from the Live Catalog\'s 2020–2025 Entry)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-0R030',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-0R030', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> cabin (air conditioning) filter <b>87139-0R030</b>, carried from this catalog\'s live 2020–2025 Corolla Hybrid entry — labelled carried for 2026, confirm by VIN. <b>Split:</b> the gas car\'s live entries carry 87139-58010 (own entry); do not assume the two numbers interchange. Note the airflow direction on the old filter before fitting the new one. Grey rows.'
+}
+], [1880,1928,4322,5525,18007]);
+RPF_REGISTER("g|438", [
+{
+partId: 'oil-filter', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
+title: 'Oil Filter — 2018–2023 Land Rover Discovery Sport (2.0L Ingenium, cartridge)',
+oemBrand: 'Land Rover (OEM)', oemPart: 'LR073669',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CARTRIDGE element for the 2.0 Ingenium petrol (2018–2023) — <b>LR073669</b> (Jaguar form JDE37128), verified for the Ingenium Discovery Sport by name in specialist fitment data with MANN HU 6024 z / MAHLE OX 1138D maker crosses. The same cartridge also serves the Ingenium diesel — it is NOT a diesel-only part. <b>Trap:</b> 2015–2017 GTDi cars take the spin-on LR096524, not this cartridge. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+title: 'Oil Filter — 2019–2023 Land Rover Range Rover Evoque (2.0L Ingenium, cartridge)',
+oemBrand: 'Land Rover (OEM)', oemPart: 'LR073669',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CARTRIDGE <b>LR073669</b> (Jaguar form JDE37128) — maker cross fitment (Blue Print) lists the L551 Evoque 2.0 P200/P300 MHEV rows under this number, with MANN HU 6024 z / MAHLE OX 1138D crosses. Evidence note: the L551 verification is maker-cross fitment, not a JLR catalogue page for L551. <b>Trap:</b> the GTDi spin-on LR096524 was never fitted to the L551 — do not carry it across. No verified specific listing yet — grey rows.'
+},
+// Batch 258: Land Rover Defender L663 2020-24 (10) + Range Rover Sport L494 2018-22 (10) — built 2026-12-07.
+{
+partId: 'oil-filter', make: 'Land Rover', model: 'Defender', engine: '2.0L Ingenium (P300)', y0: 2020, y1: 2024,
+title: 'Oil Filter — 2020–2024 Land Rover Defender (P300, 2.0L Ingenium, cartridge)',
+oemBrand: 'Land Rover (OEM)', oemPart: 'LR073669',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CARTRIDGE element for the P300 2.0 Ingenium — <b>LR073669</b> (Jaguar form JDE37128), verified for the Defender 90/110 New Gen (L663) 2.0L by name in Atlantic British\'s oil-change kit fitment (\'2.0L Ingenium I4 Engines Only\'), with MANN HU 6024 z / MAHLE OX 1138D maker crosses. <b>Trap:</b> the P400 3.0 I6 takes a different element (next entry) — do not order this one for a six-cylinder car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Land Rover', model: 'Discovery', engine: '2.0L Ingenium', y0: 2017, y1: 2021,
+title: 'Oil Filter — 2017–2021 Land Rover Discovery (2.0L Ingenium, cartridge)',
+oemBrand: 'Land Rover (OEM)', oemPart: 'LR073669',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'OX 1138D', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CARTRIDGE <b>LR073669</b> — Land Rover\'s Trade Parts Catalogue lists it against the Discovery 5\'s \'2.0TP, 2.0TD\' engines by name (petrol AND diesel Ingenium), with MANN HU 6024 z / MAHLE OX 1138D maker crosses. Same cartridge as the Discovery Sport Ingenium — here verified for THIS car in Land Rover\'s own catalogue, not carried across on assumption. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Land Rover', model: 'Defender', engine: '2.0L Ingenium (P300)', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Land Rover Defender P300 90/110 (2.0L Ingenium Cartridge, LR073669)',
+oemBrand: 'Land Rover (OEM)', oemPart: 'LR073669',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6024 z', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARTRIDGE element — <b>LR073669</b> (Jaguar form JDE37128), verified in this catalog for the Defender 90/110 2.0L by name (Atlantic British oil-change kit fitment, MANN HU 6024 z / MAHLE OX 1138D maker crosses) through 2024; the 2025 90/110 P300 is the unchanged 2.0L Ingenium car and no source read this run shows a filter change. <b>Traps:</b> the P400 I6 takes LR133455, and the Defender 130 P300 is a SIX-cylinder car — it takes the I6 element, never this one. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Land Rover', model: 'Range Rover Velar', engine: '2.0L Ingenium (P250)', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Land Rover Range Rover Velar P250 (2.0L Ingenium — Land Rover LR073669 Cartridge — Carried From Live Ingenium Verification)',
+oemBrand: 'Land Rover (OEM)', oemPart: 'LR073669',
+rows: [
+{ brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Land Rover (OEM)', part: 'LR073669', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Disclosure: CARTRIDGE element <b>LR073669</b> is carried from this catalog live Land Rover entries, where it is verified for the same 2.0L Ingenium engine in the Discovery Sport (2018–2023), Range Rover Evoque (2019–2023), Discovery (2017–2021) and Defender P300 — from Land Rover own Trade Parts Catalogue. The Velar P250 uses that same Ingenium four, but no Velar-specific primary page pinning LR073669 to the L560 was read this run, so the carry is stated plainly — match the element removed if in doubt. <b>Trap:</b> the P400 six takes LR133455 (own entry) — the Velar engines do NOT share an oil filter. No verified specific listing yet — grey rows.'
+}
+], [2553,2573,2664,2732,15658,16486]);
+RPF_REGISTER("g|634", [
+{
+partId: 'differential-fluid', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+title: 'Differential Fluid — 2019–2025 Subaru Ascent (Extra MT / GL-5 75W-90)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU Extra MT / API GL-5 (75W-90) — front differential',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which differential are you servicing?',
+helpText: 'The Ascent manual\'s gear-oil table prints one grade row spanning both differentials — SUBARU Extra MT / API GL-5 (75W-90) — but the capacities differ: front 1.3 US qt, rear 0.8 US qt. The manual footnotes that the quantities are a guideline.',
+options: [
+{ label: 'Front differential — 1.3 US qt', useEntry: true },
+{ label: 'Rear differential — 0.8 US qt', oemBrand: 'Subaru (OEM)', oemPart: 'API GL-5 (75W-90) — rear differential',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Rear differential: <b>API GL-5 (75W-90)</b>, capacity <b>0.8 US qt (0.8 L)</b> per the Ascent manual\'s gear-oil table (the grade row is printed merged across the front and rear columns and also names SUBARU Extra MT).' }
+]
+},
+companion: 'Spec entry — all figures from the Ascent owner\'s manual\'s "Front differential and rear differential gear oil" table (2024 manual): grade <b>SUBARU Extra MT / API classification GL-5 (75W-90)</b>, front capacity <b>1.3 US qt (1.2 L)</b>, rear capacity <b>0.8 US qt (0.8 L)</b>, with Subaru\'s footnote that the indicated quantity is only a guideline — fill to the plug level. This is gear oil for the differentials only; the CVT takes High Torque CVTF-LV (see the transmission-fluid entry) — never substitute one for the other. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Front Differential Fluid — 2019–2024 Subaru Forester (Extra MT / GL-5 75W-90, 1.4 qt)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU Extra MT / API GL-5 (75W-90) — front differential',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — on CVT Foresters the front differential is its OWN fill, separate from the CVT fluid: the manuals\' gear-oil table (2019 p.491; 2022 p.515) gives the front differential <b>SUBARU Extra MT</b> (the factory fill) or <b>API GL-5 (75W-90)</b>, capacity <b>1.4 US qt (1.3 L)</b> — a guideline; fill to the plug level and check. Subaru\'s bulletin fluids table lists Extra MT as SOA748V0100 (5-gallon pail; quart SOA635300) — dealer-sold, which is why the rows are grey. Do not confuse this fill with the CVT fluid entry: different fluid, different plugs, and mixing them up is an expensive mistake. No verified specific listing yet — grey rows.'
+}
+], [3916,4399]);
+RPF_REGISTER("g|739", [
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Traverse', y0: 2018, y1: 2023,
+title: 'A/C Refrigerant — 2018–2023 Chevrolet Traverse (Type + Charge HELD, Label Governs)',
+oemBrand: 'GM spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for this car yet, on purpose:</b> every Traverse manual checked (2018, 2019, 2022, 2023) says only <b>\"For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood.\"</b> Aftermarket sources say R-1234yf for this generation, but no GM primary source naming it for the Traverse was retrieved this pass, and a wrong-refrigerant charge is an expensive mistake. <b>Read the label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Impala', y0: 2014, y1: 2020,
+title: 'A/C Refrigerant — 2014–2020 Chevrolet Impala (Type + Charge HELD, Label Governs)',
+oemBrand: 'GM spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for this car yet, on purpose:</b> both the 2014 and 2020 manuals say only <b>\"For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood.\"</b> Retail charts name a refrigerant for this generation, but no GM primary source naming it for the Impala was retrieved this pass, and a wrong-refrigerant charge is an expensive mistake. <b>Read the label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Cruze', y0: 2016, y1: 2019,
+title: 'A/C Refrigerant — 2016–2019 Chevrolet Cruze (Type + Charge HELD, Label Governs)',
+oemBrand: 'GM spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for the Gen2 car yet, on purpose:</b> the 2017, 2018 and 2019 manuals all say only <b>\"For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood.\"</b> Aftermarket sources name R-1234yf for this generation, but no GM primary source naming it for the Cruze was retrieved this pass, and the Gen1 car\'s R134a must never be assumed forward — a wrong-refrigerant charge is an expensive mistake. <b>Read the label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Malibu', y0: 2013, y1: 2020,
+title: 'A/C Refrigerant — 2013–2020 Chevrolet Malibu (Type + Charge HELD, Label Governs)',
+oemBrand: 'GM spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for ANY Malibu year here, on purpose:</b> every manual checked — 2013, 2016, 2018 and 2020 — says only <b>\"For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood.\"</b> The two generations span the industry\'s R134a-to-R-1234yf changeover, so the Gen8 car\'s refrigerant must never be assumed for the Gen9 car or the reverse — a wrong-refrigerant charge is an expensive mistake. <b>Read the label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Colorado', y0: 2015, y1: 2022,
+title: 'A/C Refrigerant — 2015–2022 Chevrolet Colorado (Type + Charge HELD, Label Governs)',
+oemBrand: 'GM spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> the capacities tables of both the 2015 and 2019 manuals say only <b>"For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood."</b> Aftermarket charts name refrigerants for this truck, but no GM primary source naming the type for the Colorado was retrieved this pass, and a wrong-refrigerant charge is an expensive mistake. <b>Read the label under YOUR truck\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Civic', engine: '1.8L', y0: 2012, y1: 2015,
+title: 'A/C Refrigerant — 2012–2015 Honda Civic (Type + Charge HELD, Label Governs)',
+oemBrand: 'Honda spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Honda spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for the 9th-gen car yet, on purpose:</b> no U.S. 2012–2015 Civic manual page retrieved this pass prints the refrigerant type or the charge amount, so nothing is claimed here. Aftermarket sources name R-134a for this generation, but that was not verified in a Honda primary source this pass, and the 10th-gen car\'s R-1234yf (see its entry) must never be assumed backward — a wrong-refrigerant charge is an expensive mistake. <b>Read the refrigerant label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Jeep', model: 'Grand Cherokee', y0: 2011, y1: 2020,
+title: 'A/C Refrigerant — 2011–2020 Jeep Grand Cherokee (Type + Charge HELD, Label Governs)',
+oemBrand: 'Mopar spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Mopar spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> the 2017 manual carries BOTH a \"Refrigerant Recovery And Recycling R134a\" section AND an \"R-1234yf\" section and assigns neither to the vehicle in the text retrieved, and no WK2 book fetched this pass prints a charge amount. WK2 production spans the industry changeover, so a single type must never be assumed across 2011–2020 — <b>read the refrigerant label under YOUR car\'s hood before any A/C service</b>; it, not a chart, governs both type and charge. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: '4Runner', engine: '4.0L', y0: 2010, y1: 2024,
+title: 'A/C Refrigerant — 2010–2024 Toyota 4Runner (Type + Charge HELD, Hood Label Governs)',
+oemBrand: 'Toyota spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> no 4Runner owner\'s manual checked for this run (2010–2024) prints a refrigerant type or charge amount in its specifications, and the 2024 book\'s air-conditioning section does no more than explain the symbols on <b>the refrigerant label attached under the hood</b>. Aftermarket charts name a refrigerant and a weight for this truck, but no Toyota owner\'s-manual figure was retrieved this pass to verify them against, and a wrong-refrigerant or wrong-weight charge is an expensive mistake. <b>Read the label under YOUR truck\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Hyundai', model: 'Veloster', y0: 2012, y1: 2017,
+title: 'A/C Refrigerant — 2012–2017 Hyundai Veloster (Type + Charge HELD, Label Governs)',
+oemBrand: 'Hyundai spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Hyundai spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for the Veloster here, on purpose:</b> none of the manuals checked this pass (2012, 2014, 2015, 2016) states the refrigerant type or charge amount in its specification tables — the books send A/C service to the vehicle\'s refrigerant label and the dealer. This run of cars sits in the industry\'s R134a era, but "era-typical" is not verification, and a wrong-refrigerant charge is an expensive mistake. <b>Read the label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
+title: 'A/C Refrigerant — 2012–2019 Toyota Yaris Liftback (Type + Charge HELD, Label Governs)',
+oemBrand: 'Toyota spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for the liftback here, on purpose:</b> the US manual\'s specification section states neither for this car, and no other primary page naming both was retrieved this pass. Cars of this era usually carry R134a, but "usual" is not verification — and the Mazda-built Yaris sedan\'s book DOES name its refrigerant (see that entry), which is exactly why the two cars are never merged here. <b>Read the label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'GR Corolla', engine: '1.6L', y0: 2023, y1: 2025,
+title: 'A/C Refrigerant — 2023–2025 Toyota GR Corolla (Type + Charge HELD, Label Governs)',
+oemBrand: 'Toyota spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> the US manual\'s air-conditioning section (§5-1) explains that a label regarding the refrigerant is attached to the hood and decodes its symbols — including <b>"Flammable refrigerant"</b> and <b>"Requires registered technician to service air conditioning system"</b> — but the manual pages read for this batch never name the refrigerant or print a charge weight, and a symbol consistent with a refrigerant is not the same as a verified name. <b>Read the label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Camaro', y0: 2016, y1: 2024,
+title: 'A/C Refrigerant — 2016–2024 Chevrolet Camaro (Type + Charge HELD, Label Governs)',
+oemBrand: 'GM spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> every Camaro book checked (2017, 2019, 2022, 2023) defers both in its capacities section — <b>"For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood"</b> — and no book read names R-134a or R-1234yf for this car, so no changeover year is claimed either way. <b>Read the label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Colorado', y0: 2023, y1: 2025,
+title: 'A/C Refrigerant — 2023–2025 Chevrolet Colorado (Type + Charge HELD, Label Governs)',
+oemBrand: 'GM spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> the 2024 Colorado book\'s capacities section defers both — <b>"For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood"</b> (p. 340) — and the book names neither R-134a nor R-1234yf for this truck, so no type is claimed either way. <b>Read the label under YOUR truck\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2025,
+title: 'A/C Refrigerant — 2024–2025 Toyota Land Cruiser (Type + Charge HELD, Underhood Label Governs)',
+oemBrand: 'Toyota spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> the specifications in the 2024 owner\'s manual read for this batch print neither an R-134a nor an R-1234yf type nor a charge weight for this truck, so no changeover or capacity is claimed either way. <b>Read the refrigerant label under YOUR truck\'s hood before any A/C service</b> — it, not a chart, governs, and the two refrigerants and their oils must never be mixed. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Mazda', model: 'CX-50', y0: 2023, y1: 2025,
+title: 'A/C Refrigerant — 2023–2025 Mazda CX-50 (Type + Charge HELD, Label Governs)',
+oemBrand: 'Mazda spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Mazda spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> no CX-50 owner manual read (2023, 2024, 2025) prints a refrigerant type or charge amount in its Specifications, so no R-134a / R-1234yf changeover is claimed either way. The two refrigerants use different fittings and service equipment and must never be mixed. <b>Read the refrigerant type and charge weight on your car\'s under-hood label before any A/C service</b> — the label, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+title: 'A/C Refrigerant — 2021–2025 Kia K5 (Type + Charge HELD, Label Governs)',
+oemBrand: 'Kia spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Kia spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> the K5 books defer both to the car itself — the A/C specifications point to the <b>air-conditioner compressor / refrigerant label under the hood</b>, and no manual read names R-134a or R-1234yf for this car, so no changeover year is claimed either way. <b>Read the label under YOUR car\'s hood before any A/C service.</b> A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Land Cruiser', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 Toyota Land Cruiser (Type + Charge HELD, Underhood Label Governs)',
+oemBrand: 'Toyota spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> the Specifications chapter of the 2025 owner manual read first-hand for this batch (pp.630-637) prints <b>neither an R-134a nor an R-1234yf type nor a charge weight</b> for this truck, so no changeover or capacity is claimed either way. <b>Read the refrigerant label under YOUR truck hood before any A/C service</b> — it, not a chart, governs, and the two refrigerants and their oils must never be mixed. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Kia', model: 'K5', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Kia K5 (Type + Charge HELD, Label Governs)',
+oemBrand: 'Kia spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Kia spec', part: 'Refrigerant type and charge HELD — see the refrigerant label under the hood', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Refrigerant type and charge HELD — see the refrigerant label under the hood', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held entry, exactly as on this catalog\'s live model-wide K5 entry: <b>no 2026 K5 source read this run prints the refrigerant type or charge</b>, so none is printed. The live catalog verified <b>R-1234yf at 520±25 g</b> for the DROPPED 1.6T scope from that engine\'s US manual — that charge is NOT transferred to the facelift 2.5 cars here, because no facelift book naming it was read. The DL3 2026 schedule does list air conditioner refrigerant as an every-service inspection item. <b>The refrigerant label under YOUR car\'s hood is the authority</b> for type and charge; charging is weighed, licensed work — never top up by pressure guesswork. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Land Cruiser', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Toyota Land Cruiser (Type and Charge HELD — Underhood Label Governs)',
+oemBrand: 'Toyota spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed here, on purpose:</b> the Specifications chapter of the genuine 2025 book read first-hand for this truck (pp.630-637) prints <b>neither an R-134a nor an R-1234yf type nor a charge weight</b>, and no 2026 book page was read this run, so no changeover or capacity is claimed either way for 2026. <b>Read the refrigerant label under YOUR truck\'s hood before any A/C service</b> — it, not a chart, governs, and the two refrigerants and their oils must never be mixed. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+}
+], [4686,4732,4810,4838,4876,4899,4915,4932,5040,5057,5072,5140,5158,5200,5228,5247,15061,18680,19210]);
+RPF_REGISTER("g|750", [
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Cruze', y0: 2011, y1: 2019,
+title: 'Wheel Nuts — 2011–2019 Chevrolet Cruze (Torque 100 lb-ft / 140 N·m)',
+oemBrand: 'GM spec', oemPart: 'Wheel nut torque 100 lb-ft (140 N·m)',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry, cross-checked across the whole run — the wheel nut torque is printed identically in the capacities tables of the <b>2011, 2014, 2017, 2018 and 2019 Cruze manuals: 100 lb-ft (140 N·m)</b>, both generations, no split. The nut\'s thread size and hex are NOT printed in any of these manuals, so they are not claimed here — match the nuts on the car before ordering replacements. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Malibu', y0: 2016, y1: 2020,
+title: 'Wheel Nuts — 2016–2020 Chevrolet Malibu (Torque 100 lb-ft / 140 N·m)',
+oemBrand: 'GM spec', oemPart: 'Wheel nut torque 100 lb-ft (140 N·m)',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry, cross-checked across the generation — the wheel nut torque is printed identically in the capacities tables of the <b>2016 (GMNA-9087641), 2018 (GMNA-11348460) and 2020 (GMNA-13555849) Malibu manuals: 100 lb-ft (140 N·m)</b>, no split. <b>Trap:</b> the Gen8 car before it takes 110 lb-ft (150 N·m) — same nameplate, different torque; do not carry either figure across the 2015/2016 body change. The nut\'s thread size and hex are NOT printed in any of these manuals, so they are not claimed here — match the nuts on the car before ordering replacements. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
+title: 'Wheel Nuts — 2012–2020 Chevrolet Sonic (Torque 100 lb-ft / 140 N·m)',
+oemBrand: 'GM spec', oemPart: 'Wheel nut torque 100 lb-ft (140 N·m)',
+rows: [
+{ brand: 'GM (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry, cross-checked across SIX manual years — the capacities tables of the <b>2012, 2013, 2014, 2015, 2017 and 2020 Sonic manuals all print wheel nut torque 140 N·m (100 lb-ft)</b>, no split anywhere in the run. The nut thread size and hex are NOT printed in these manuals, so they are not claimed here — match the nuts on the car before ordering replacements. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Wheel Lug Nuts & Torque — 2018–2024 Chevrolet Equinox — 100 lb-ft',
+oemBrand: 'GM spec', oemPart: 'Wheel nut torque 100 lb-ft (140 N·m)',
+rows: [
+{ brand: 'GM spec', part: 'Lug nut (match thread + seat)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Lug nut (match thread + seat)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the owner manuals verify this car\'s wheel torque in Capacities and Specifications (2018 and 2019 books agree): <b>wheel nut torque 100 lb-ft (140 N·m)</b>. Torque in a star pattern, recheck after the first miles on a refitted wheel, and never substitute the torque from another GM model — the Tahoe/Suburban figure (140 lb-ft) circulates in a manual mislabeled as this car\'s and is NOT this car\'s spec. No lug-nut part number is printed: thread, seat type and finish must be matched to the nut and wheel coming off YOUR car, confirmed by VIN at a GM parts counter. <b>Trap:</b> a nut with the wrong seat damages the wheel even at the correct torque. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'GMC', model: 'Terrain', y0: 2018, y1: 2024,
+title: 'Wheel Lug Nuts / Wheel Nut Torque — 2018–2024 GMC Terrain',
+oemBrand: 'GM spec', oemPart: 'Wheel nut torque 100 lb-ft (140 N·m)',
+rows: [
+{ brand: 'GM spec', part: 'Wheel nuts — torque 100 lb-ft', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wheel nuts — torque 100 lb-ft', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every Terrain manual in this run (2018–2024, Capacities and Specifications) prints the same wheel nut torque: <b>140 N·m (100 lb-ft)</b>, tightened in a crisscross / star pattern. <b>Trap:</b> the previous-generation Terrain (2011–2017) torqued to 140 lb-ft — carrying that figure forward over-torques this car\'s studs by 40%. Re-check torque after the first miles on a refitted wheel. No lug-nut part number is printed — match thread and seat off the nut coming off. No verified specific listing yet — grey rows.'
+}
+], [4808,4836,4950,7078,7094]);
+RPF_REGISTER("g|1087", [
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (6.2L V8 L87, VIN L, Premium Fuel)',
+oemBrand: 'GM spec', oemPart: '6.2L V8 (L87), VIN code L — output HELD',
+rows: [
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.436: <b>6.2L V8 (L87), VIN code L</b>, plug gap 0.95-1.10 mm; p.300, premium 91+ recommended and no E85; p.435, cooling 13.3 qt versus the 5.3L at 13.8 qt, so even capacities split inside the V8s. Stop/Start, p.359. Interchange with 5.3L L84 parts <b>NEEDS CONFIRMATION</b> by VIN in GM catalog data, not claimed from the shared belt diagram (p.437). Output HELD. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'GMC', model: 'Sierra 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 GMC Sierra 1500 (6.2L V8 (L87), VIN code L)',
+oemBrand: 'GM spec', oemPart: '6.2L V8 (L87), VIN code L — output HELD',
+rows: [
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Official GM 2025 GMC Sierra/Sierra Denali 1500 Owner Manual 87855280 B (GMNA-Localizing-U.S./Canada/Mexico-18321580), read on GM contentdelivery, p.436: <b>6.2L V8 (L87), VIN code L</b>, plug gap 0.95-1.10 mm (0.037-0.043 in); p.434, eighth VIN character is engine code; p.361 Stop/Start. Sierra book only — Silverado values not transferred. Other gas engines and Duramax are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Output HELD, not printed in pages read. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Suburban', engine: '6.2L V8', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Chevrolet Suburban 6.2L V8 (L87, VIN L)',
+oemBrand: 'GM spec', oemPart: '6.2L V8 (L87), VIN code L — output HELD',
+rows: [
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.404: <b>6.2L V8 (L87), VIN code L</b>, same printed plug gap as 5.3L but different fuel (91+ premium recommended, p.276) and coolant capacity (15.1 vs 15.6 qt, p.403) — never merge the V8s. Output/trims/speed count HELD; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'GMC', model: 'Sierra 1500', engine: '6.2L V8', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 GMC Sierra 1500 (6.2L V8 (L87), VIN code L — Output HELD)',
+oemBrand: 'GM spec', oemPart: '6.2L V8 (L87), VIN code L — output HELD',
+rows: [
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Official GM 2026 GMC Sierra/Sierra Denali 1500 Owner Manual 86595943 C (GMNA-Localizing-U.S./Canada/Mexico-19411199), read first-hand this run on GM contentdelivery, Technical Data p.406: <b>6.2L V8 (L87), VIN code L</b>, plug gap 0.95-1.10 mm (0.037-0.043 in). Output HELD — not printed in the 2026 manual. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'GMC', model: 'Sierra 1500', engine: '6.2L V8', y0: 2024, y1: 2024,
+title: 'Engine Specifications — 2024 GMC Sierra 1500 (6.2L V8 (L87), VIN code L — Output HELD)',
+oemBrand: 'GM spec', oemPart: '6.2L V8 (L87), VIN code L — output HELD',
+rows: [
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Engine Specifications table (Technical Data p.438) prints <b>6.2L V8 (L87), VIN code L</b>, spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, gaps preset — re-gapping not recommended; the eighth VIN character is the engine code. <b>Output HELD:</b> the manual prints no horsepower or torque, so none is headlined. Other engines are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
+}
+], [12046,12192,12609,18195,24974]);
+RPF_REGISTER("g|1395", [
+{
+partId: 'ac-compressor', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
+title: 'A/C Compressor — 2025 Mercedes-Benz GLC (By Variant/VIN) — HELD',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'A/C compressor (each, by variant/VIN) — number HELD',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'A/C compressor (each, by variant/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'A/C compressor (each, by variant/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 GLC Operator Manual (F254 0197 13) prints no A/C compressor part number — HELD by VIN and variant. What is verified for any compressor job on this car: refrigerant is R-1234yf only (p.842), charges split 21.2 oz vs 22.2 oz by variant and PAG oil splits 2.8 oz vs 4.9 oz (p.843, live ac-refrigerant and ac-compressor-oil entries), and the system should only be serviced by trained technicians certified to SAE Standard J2845 (p.842). Compressor, clutch and seal numbers stay HELD. Grey rows.'
+},
+{
+partId: 'ac-compressor', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
+title: 'A/C Compressor — 2025 Mercedes-Benz E-Class (By Variant/VIN) — HELD',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'A/C compressor (each, by variant/VIN) — number HELD',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'A/C compressor (each, by variant/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'A/C compressor (each, by variant/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'No compressor part number is printed in any source read this run — HELD by VIN and variant. What governs any compressor job on this car: the refrigerant type and charge on the hood label of the exact car (live ac-refrigerant entry, held), and on the AMG E 53 HYBRID the system is part of a plug-in hybrid\'s thermal management — do not price its compressor off a standard car\'s listing. Grey rows.'
+},
+{
+partId: 'ac-compressor', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
+title: 'A/C Compressor — 2026 Mercedes-Benz E-Class (By Variant/VIN) — HELD',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'A/C compressor (each, by variant/VIN) — number HELD',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'A/C compressor (each, by variant/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'A/C compressor (each, by variant/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 compressor number, so none is printed — the same hold as the 2025 layer. The AMG E 53 HYBRID\'s high-voltage system makes its A/C drive arrangement its own question — do not order a belt-driven assumption for it. Confirm by VIN and variant. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-compressor', make: 'Mercedes-Benz', model: 'GLC', y0: 2026, y1: 2026,
+title: 'A/C Compressor — 2026 Mercedes-Benz GLC (By Variant/VIN) — HELD',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'A/C compressor (each, by variant/VIN) — number HELD',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'A/C compressor (each, by variant/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'A/C compressor (each, by variant/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 compressor number, so none is printed — the same hold as the 2025 layer. What is verified for any compressor job on this car: refrigerant is R-1234yf only, charges split 21.2 oz vs 22.2 oz by variant and PAG oil splits 2.8 oz vs the AMG case (live 2026 ac-refrigerant and ac-compressor-oil entries), and the system should only be serviced by trained technicians certified to SAE Standard J2845. Compressor, clutch and seal numbers stay HELD. Grey rows are placeholders only.'
+}
+], [14696,15875,22992,23062]);
+RPF_REGISTER("g|1411", [
+{
+partId: 'radiator', make: 'Acura', model: 'RDX', engine: '2.0L Turbo (K20C4)', y0: 2025, y1: 2025,
+title: 'Radiator — 2025 Acura RDX — Number HELD; Cap/Level Procedure In Companion',
+oemBrand: 'Acura spec', oemPart: 'Radiator (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Acura spec', part: 'Radiator (each, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura spec', part: 'Radiator (each, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 RDX Owner Manual p.594, read first-hand: check coolant in the <b>reserve tank first</b>; if it is completely empty, also check the level in the radiator, with the engine and radiator cool and the engine compartment cover removed (p.586 shows the radiator cap and reserve tank among the under-hood service items). The book prints <b>no radiator or cap part number</b> — HELD by VIN for 2025. Never open the radiator cap hot. Grey rows.'
+},
+{
+partId: 'radiator', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Radiator — 2025 Toyota Camry Hybrid (Number HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Radiator (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Radiator (each, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Radiator (each, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly at the exact 2025 scope: <b>no Toyota primary source read this run pins a radiator number to the 2025 Camry Hybrid</b> (autoparts.toyota.com read this run returned only its model landing page, vehicle selects erroring, no numbers), so none is printed rather than borrowed from another year or model. CARRIED CONTEXT (labelled, inspection only, no number carried): this catalog’s live 2026 Camry Hybrid layer records the front-stack inspection — damage or <b>blockage by leaves, dirt or insects</b>, hoses checked for leaks, corrosion and installation — and flags that the engine and inverter coolant circuits are separate, so which heat exchanger serves which circuit is <b>NEEDS CONFIRMATION</b> by VIN/diagram before ordering; the same flag applies here. Grey rows are placeholders only.',
+},
+{
+partId: 'radiator', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Radiator — 2025 Toyota Highlander Hybrid (Number HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Radiator (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Radiator (each, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Radiator (each, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly: <b>no Toyota primary source read this run pins a radiator number to the 2025 Hybrid</b>, so none is printed rather than borrowed. The live 2025 Gas layer holds its radiator number the same way, and the only other Highlander radiator entry is a held 2020-2022 gas record — neither scopes onto the Hybrid. <b>Trap:</b> the Hybrid’s cooling system has two circuits (engine circuit 10.5 US qt and power control unit circuit 2.0 US qt, both verified live at this scope) — confirm the radiator’s circuit and its fan/shroud fitment by VIN before ordering, and never substitute the gas car’s radiator on a part-number guess. Grey rows are placeholders only.'
+}
+], [14952,25237,25248]);
+RPF_REGISTER("g|1486", [
+{
+partId: 'key-fob-battery', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
+title: 'Key Fob (Smart Key) Battery — 2025 Land Rover Defender (CR2032, Positive Side UP)',
+oemBrand: 'Land Rover spec', oemPart: 'CR2032, positive (+) side upward',
+rows: [
+{ brand: 'Land Rover spec', part: 'CR2032 smart key battery', price: '—', where: 'Amazon', nolisting: true },
+],
+companion: 'Owner Handbook, Smart Key Battery Replacement, read first-hand this run: fit a <b>new and unused CR2032 battery with the positive (+) side upward</b>; use the emergency key blade to separate the smart key body, avoid touching the new battery (finger moisture and oil reduce life and corrode contacts), and if the low-battery warning does not clear, the replacement battery was not new. Replace the batteries in ALL smart keys when the warning appears. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Land Rover', model: 'Range Rover Velar', y0: 2025, y1: 2025,
+title: 'Key Fob (Smart Key) Battery — 2025 Land Rover Range Rover Velar (CR2032, Positive Side UP — JLR Handbook Verified)',
+oemBrand: 'Land Rover spec', oemPart: 'CR2032, positive (+) side upward',
+rows: [
+{ brand: 'Land Rover spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Land Rover spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified in Land Rover own handbook text (JLR Topix, read first-hand this run — the same smart-key battery procedure carried in the live 2025 Defender entry from its handbook): when the <b>SMART KEY BATTERY LOW</b> message shows, fit a <b>new and unused CR2032 battery with the positive (+) side upward</b>; use the emergency key blade to separate the smart key body, avoid touching the new battery (finger moisture and oil reduce life and corrode contacts), and if the low-battery warning does not clear, the replacement battery was not new. No verified specific listing yet — grey rows.'
+}
+], [15675,16508]);
+RPF_REGISTER("g|1608", [
+{
+partId: 'engine-specs', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Ram 2500 (6.7L Cummins High-Output Turbo Diesel — 430 hp / 1,075 lb-ft, TorqueFlite HD 8-Speed, Verified for 2026 in Ram Primary Sources)',
+oemBrand: 'Ram spec', oemPart: '6.7L Cummins High-Output turbo diesel I6 — 430 hp, 1,075 lb-ft, TorqueFlite HD 8-speed automatic (the ONLY diesel for 2026)',
+rows: [
+{ brand: 'Ram spec', part: '6.7L Cummins High-Output turbo diesel I6 — 430 hp, 1,075 lb-ft, TorqueFlite HD 8-speed automatic (the ONLY diesel for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ram spec', part: '6.7L Cummins High-Output turbo diesel I6 — 430 hp, 1,075 lb-ft, TorqueFlite HD 8-speed automatic (the ONLY diesel for 2026)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 2500 material (ramtrucks.com, read first-hand this run) rates the <b>available High-Output 6.7L Cummins Turbo Diesel at 430 maximum diesel horsepower</b> with <b>maximum diesel towing of 20,000 lb, properly equipped</b>; the 1,075 lb-ft figure is Ram\'s published rating for this HO engine. The genuine 2026 Owner\'s Manual (E5) carries full 6.7L diesel sections — fuel and biodiesel rules (pp.347-348), fluids (pp.350-351), capacities (p.354) and its own diesel Maintenance Plan (pp.291-293) — <b>the HD book integrates the diesel; no separate Cummins supplement was needed or used</b>. Note the HO is the only diesel offered in the 2026 2500 material read — do not apply 3500 standard-output figures here. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Ram', model: '3500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Ram 3500 (6.7L Cummins High-Output Turbo Diesel — 430 hp / 1,075 lb-ft, TorqueFlite HD 8-Speed, Max Towing 36,610 lb, Verified for 2026 in Ram Primary Sources)',
+oemBrand: 'Ram spec', oemPart: '6.7L Cummins High-Output turbo diesel I6 — 430 hp, 1,075 lb-ft, TorqueFlite HD 8-speed automatic (the ONLY diesel for 2026)',
+rows: [
+{ brand: 'Ram spec', part: '6.7L Cummins High-Output turbo diesel I6 — 430 hp, 1,075 lb-ft, TorqueFlite HD 8-speed automatic (the ONLY diesel for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ram spec', part: '6.7L Cummins High-Output turbo diesel I6 — 430 hp, 1,075 lb-ft, TorqueFlite HD 8-speed automatic (the ONLY diesel for 2026)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>available High-Output 6.7L Cummins Turbo Diesel at 430 maximum horsepower and 1,075 lb-ft</b>, with <b>maximum diesel towing 36,610 lb and maximum diesel payload 6,050 lb, properly equipped</b> — the towing figure no other Ram reaches. The genuine 2026 Owner\'s Manual (E5) carries full 6.7L diesel sections — fuel and biodiesel rules (pp.347-348), fluids (pp.350-351), capacities (p.354) and its own diesel Maintenance Plan (pp.291-293) — <b>the HD book integrates the diesel; no separate Cummins supplement was needed or used</b>. The HO is the only diesel in the 2026 3500 material read — the lower-output chassis-cab diesel tune is a different truck and is never scoped here. Grey rows.'
+}
+], [19514,19556]);
+RPF_REGISTER("g|1919", [
+{
+partId: 'rear-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Volkswagen Golf R (Axle Set — Number HELD, Confirm By VIN)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Rear brake pads (axle set, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Rear brake pads (axle set, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Rear brake pads (axle set, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly — first brake coverage for the Golf R in this catalog (no Golf R brake-pad entry exists at any year): <b>no VW primary source read this run pins a rear pad number to the 2025 car</b> (parts.vw.com fitment pages were not retrievable as readable text; the US 2025 owner\'s manual was not read), so none is printed rather than borrowed. <b>Traps:</b> do not borrow Mk7 Golf R or Mk8 GTI pad numbers; the rear calipers carry the electronic parking brake, so the caliper pistons are wound back with diagnostics, never forced — confirm the actuator design on YOUR car before service. Order by VIN and match the pads removed. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
+},
+{
+partId: 'rear-brake-pads', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Toyota Highlander Hybrid (Axle Set, Electric Parking Brake — Number HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Rear brake pads (axle set, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Rear brake pads (axle set, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Rear brake pads (axle set, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its rear pad number the same way and records that the 2025 car’s parking brake is <b>electric</b> — the caliper service mode must come from Toyota service information before rear calipers are touched, never forced. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records rear pad kit 04466-02430 on the same FMPC joint row (shim kit 04946-02160, fit kit 04948-02180); its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only.'
+}
+], [25205,25243]);
+RPF_REGISTER("g|1980", [
+{
+partId: 'tie-rod-inner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Tie Rod Inner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Tie Rod Inner — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Tie Rod Inner — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Tie Rod Inner — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no inner tie rod number was verified in a primary Ford source read this run. Design caution that decides this part: this truck steers through a steering GEAR (Ford XR-50) with a pitman arm, sector shaft and drag-link/tie-rod linkage — not a steering rack — so rack-style inner tie rods sold for passenger cars do not apply, and listings use inner/outer tie-rod-end naming inconsistently for this linkage. The correct piece also splits by side (left vs right), drive (2WD vs 4WD) and thread/length, so a single unqualified number would be wrong. Identify the exact linkage piece on the truck and confirm by VIN in the Ford catalog. Grey rows are placeholders only.'
+},
+{
+partId: 'tie-rod-inner', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Tie Rod Inner — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Tie Rod Inner — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Tie Rod Inner — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Tie Rod Inner — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an inner tie rod (rack end) IS fitted, left and right — this car steers through a rack-and-pinion steering gear box, which the MD service manual\'s front tightening-torque list covers directly ("Steering gear box to sub frame" 58.8 ~ 78.8 Nm, 43.4 ~ 57.9 lb-ft, alongside the "Tie rod end castle nut"), and the inner tie rod is the rod that runs from that rack, under the steering bellows, out to the outer tie rod end; a secondary repair video read in this build shows that inner rod, its jam nut and its bellows on a 2013 Elantra specifically. But the manual pages read in this build do not name the inner tie rod as its own line item and print no part number for it. A secondary aftermarket catalog offered a rack-end number for the MD, but secondary numbers alone do not settle an OE number and it is not printed here. This entry is the INNER tie rod; the outer end at the knuckle is covered separately under tie-rod-end in this same batch — two different parts, not duplicates. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+}
+], [25918,26132]);

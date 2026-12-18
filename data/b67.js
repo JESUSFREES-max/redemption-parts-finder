@@ -1,0 +1,462 @@
+RPF_REGISTER("g|16", [
+{
+partId: 'engine-air-filter', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Engine Air Filter — 2016–2023 Toyota Tacoma (3.5L V6)',
+oemBrand: 'Toyota (OEM)', oemPart: '17801-0P100',
+rows: [
+{ brand: 'Toyota (OEM)', part: '17801-0P100', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/123021319165?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'KAX', part: '17801-0P100', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B09KP9XWJ3?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CA11895', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CA11895', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01KW1ZL2S?tag=redemptionm06-20' }
+]
+},
+{
+partId: 'engine-air-filter', make: 'Toyota', model: 'Tundra', y0: 2014, y1: 2021,
+title: 'Engine Air Filter — 2014–2021 Toyota Tundra (5.7L V8)',
+oemBrand: 'Toyota (OEM)', oemPart: '17801-0P100',
+rows: [
+{ brand: 'FRAM', part: 'CA11895', price: "See today's price", where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01KW1ZL2S?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '17801-0P100', price: "See today's price", where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WA10085', price: "See today's price", where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10085+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'FLEXIBLE panel filter in the engine airbox. The 2014–2021 Tundra 5.7L takes <b>17801-0P100</b> (also coded 17801-0S020) — WIX lists its WA10085 for the Tundra 5.7L 2014–21 against this number, FRAM crosses it to CA11895, and Toyota\'s own FMPC lists 0P100 for the same-platform Sequoia. <b>CORRECTED 2026-12-01:</b> this entry previously headlined 17801-0S010 — that rigid-panel filter is the 2007–2013 truck (production split September 2013) and does NOT fit 2014+. Match your old filter: flexible panel = this entry.'
+},
+{
+partId: 'engine-air-filter', make: 'Toyota', model: 'Sequoia', y0: 2014, y1: 2022,
+title: 'Engine Air Filter — 2014–2022 Toyota Sequoia (5.7L V8)',
+oemBrand: 'Toyota (OEM)', oemPart: '17801-0P100',
+rows: [
+{ brand: "FRAM", part: "CA11895", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B01KW1ZL2S?tag=redemptionm06-20" },
+{ brand: "Toyota (OEM)", part: "17801-0P100", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+17801-0P100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WA10085", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10085+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter. Toyota\'s Fast Moving Parts Catalog lists <b>17801-0P100</b> for the 2014–2022 Sequoia — FRAM CA11895 (Amazon row first) and WIX WA10085 are the maker crosses naming the Sequoia. <b>Trap:</b> 2013 and earlier Sequoias take 17801-0S010, a different filter.'
+}
+], [32,273,894]);
+RPF_REGISTER("g|112", [
+{
+partId: 'oil-filter', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2024,
+title: 'Oil Filter — 2017–2024 Nissan Titan (5.6L V8)',
+oemBrand: 'Nissan (OEM)', oemPart: '15208-9E01A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00ESTFM8Y?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '57356XP', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'PH7317', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. The Titan 5.6L takes <b>15208-9E01A</b> (replacing 15208-9E000). FRAM’s own catalog lists its 7317 family for the 2017–2024 Titan; WIX’s application data gives 57356/57356XP for this truck (its generic PH7317 interchange points to a different-height filter — the application number is the one to order). <b>Do NOT use 15208-65F0E</b> — that smaller filter fits Nissan’s 4-cylinder/V6 cars, not this V8.'
+},
+{
+partId: 'oil-filter', make: 'Nissan', model: 'Armada', y0: 2017, y1: 2024,
+title: 'Oil Filter — 2017–2024 Nissan Armada (5.6L V8)',
+oemBrand: 'Nissan (OEM)', oemPart: '15208-9E01A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00ESTFM8Y?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — Nissan <b>15208-9E01A</b> (supersedes 15208-9E000). ECOGARD\'s own catalog names the 2017–2024 Armada 5.6L for this filter and interchanges FRAM PH7317 / WIX 57356 against it; FRAM\'s own page lists the Armada 2017–24. OEM Amazon row first. <b>Warnings:</b> 15208-65F0E and the 65F1A/65F1B family are Nissan\'s smaller car filters with a different bypass spec (Nissan bulletin NPSB/24-808) — they do NOT fit this V8, and the short-can PH6607/WIX 51358 family is a wrong cross.'
+},
+{
+partId: 'oil-filter', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2025,
+title: 'Oil Filter — 2022–2025 Nissan Frontier (3.8L V6)',
+oemBrand: 'Nissan (OEM)', oemPart: '15208-9E01A',
+rows: [
+{ brand: "Nissan (OEM)", part: "15208-9E01A", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B00ESTFM8Y?tag=redemptionm06-20" },
+{ brand: "WIX", part: "57356XP", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20" },
+{ brand: "FRAM", part: "PH7317", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "Nissan (OEM)", part: "15208-9E01A", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-9E01A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. The 3.8L VQ38DD takes Nissan <b>15208-9E01A</b> (superseding 15208-9E000): WIX application data names its 57356 for this exact truck and engine, and maker fit lists name the Frontier 3.8L for this filter. <b>Traps:</b> the smaller car filter 15208-65F0E does NOT fit this truck despite generic listings lumping the Frontier in, and 15208-65F1A/65F1B are not substitutes (Nissan bulletin NPSB/24-808). The Frontier engine air filter is not published yet — its candidate number could not be verified in a Nissan or maker catalog, so it is held rather than guessed.'
+},
+{
+partId: 'oil-filter', make: 'Infiniti', model: 'QX80', y0: 2018, y1: 2024,
+title: 'Oil Filter — 2018–2024 Infiniti QX80 (5.6L V8)',
+oemBrand: 'Nissan (OEM)', oemPart: '15208-9E01A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00ESTFM8Y?tag=redemptionm06-20' },
+{ brand: 'Nissan (OEM)', part: '15208-9E01A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — Nissan <b>15208-9E01A</b> (supersedes 15208-9E000). FRAM\'s own catalog lists its 7317 filter family for the <b>QX80 2014–24</b> by name, and this catalog verified 15208-9E01A as the OE filter behind that family on the same VK56VD engine in the Armada/Titan. <b>Warnings:</b> 15208-65F0E and the 65F1 family are Nissan\'s smaller car filters with a different bypass spec (Nissan bulletin NPSB/24-808) — they do NOT fit this V8. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Nissan Frontier (3.8L V6, Nissan 15208-9E01A — Carried from the Live Catalog Frontier Entry)',
+oemBrand: 'Nissan (OEM)', oemPart: '15208-9E01A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '15208-9E01A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00ESTFM8Y?tag=redemptionm06-20' },
+{ brand: 'Nissan (OEM)', part: '15208-9E01A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried, stated plainly:</b> Nissan <b>15208-9E01A</b> (superseding 15208-9E000), carried from this catalog\'s live 2022-2025 Frontier entry, where WIX application data names its 57356 for this exact truck and engine and maker fit lists name the Frontier 3.8L for this filter — the 2026 book read this run prints no filter number (it directs using a Genuine NISSAN oil filter and prints the 11-15 ft-lb filter torque, see the drain-plug entry), so the number is labelled carried for 2026, confirm by VIN. <b>Traps:</b> the smaller car filter 15208-65F0E does NOT fit this truck despite generic listings lumping the Frontier in, and 15208-65F1A/65F1B are not substitutes (Nissan bulletin NPSB/24-808). Changed with the oil (0W-20 SP, 5-1/4 qt with filter — own entry). Grey rows.'
+}
+], [281,620,882,2695,18832]);
+RPF_REGISTER("g|316", [
+{
+partId: 'wiper-blades', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2024, y1: 2026,
+title: 'Wiper Blades — 2024–2026 GMC Acadia (2.5L Turbo)',
+oemBrand: 'GM (size spec)', oemPart: '24 in (driver) / 20 in (passenger)',
+rows: [
+{ brand: 'Bosch', part: 'ICON 24A (driver, 24 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'ICON 24A (driver, 24 in)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'ICON 20A (passenger, 20 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'ICON 20A (passenger, 20 in)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: '24A ICON (driver side blade only, 24 in — not a pair)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fwiper-blade%2Fbosch%2Fbs24a' }
+],
+companion: 'Front pair — <b>driver 24 in, passenger 20 in</b>. Bosch application data (ICON fitment tables) names the Acadia 2017–2026 for the <b>ICON 24A</b> driver blade and <b>ICON 20A</b> passenger blade, so the sizes carry into this generation unchanged. The owner manual prints no blade sizes (it refers you to the dealer). No verified ICON listing exists in this catalog yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2026,
+title: 'Wiper Blades — 2024–2026 Chevrolet Traverse (2.5L Turbo, New Generation)',
+oemBrand: 'GM (size spec)', oemPart: '24 in (driver) / 20 in (passenger)',
+rows: [
+{ brand: 'Bosch', part: 'ICON 24A (driver, 24 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'ICON 24A (driver, 24 in)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'ICON 20A (passenger, 20 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'ICON 20A (passenger, 20 in)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: '24A ICON (driver side blade only, 24 in — not a pair)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fwiper-blade%2Fbosch%2Fbs24a' }
+],
+companion: 'Front pair — <b>driver 24 in, passenger 20 in</b>. Bosch application data (ICON fitment tables) names the Traverse 2018–2026 for the <b>ICON 24A</b> driver blade and <b>ICON 20A</b> passenger blade, so the sizes carry into this generation unchanged. <b>Traps:</b> some size charts still print a 26 in / 18 in pair for the Traverse name — that conflicts with Bosch application data for 2018–2026; and the 2024 Traverse Limited is the OLD car, not this entry. The owner manual prints no blade sizes (it refers you to the dealer). No verified ICON listing exists in this catalog yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2026,
+title: 'Wiper Blades — 2025–2026 Buick Enclave (2.5L Turbo)',
+oemBrand: 'GM (size spec)', oemPart: '24 in (driver) / 20 in (passenger)',
+rows: [
+{ brand: 'Bosch', part: 'ICON 24A (driver, 24 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'ICON 24A (driver, 24 in)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'ICON 20A (passenger, 20 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'ICON 20A (passenger, 20 in)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: '24A ICON (driver side blade only, 24 in — not a pair)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fwiper-blade%2Fbosch%2Fbs24a' }
+],
+companion: 'Front pair — <b>driver 24 in, passenger 20 in</b>. Bosch application data (ICON fitment tables) names the Enclave 2018–2026 for the <b>ICON 24A</b> driver blade and <b>ICON 20A</b> passenger blade, so the sizes carry into this generation unchanged. The owner manual prints no blade sizes (it refers you to the dealer). No verified ICON listing exists in this catalog yet — grey rows.'
+}
+], [1800,1805,1810]);
+RPF_REGISTER("g|937", [
+{
+partId: 'spare-tire', make: 'Cadillac', model: 'XT6', y0: 2020, y1: 2024,
+title: 'Compact Spare Tire — 2020–2024 Cadillac XT6 If Equipped (60 psi; Size Held)',
+oemBrand: 'GM spec', oemPart: 'Compact spare if equipped, 420 kPa (60 psi) — size HELD',
+rows: [
+{ brand: 'GM spec', part: 'Compact spare (size held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Compact spare (size held)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2024 GMNA 17373255 Compact Spare p.335 area: <b>420 kPa (60 psi)</b>, temporary only, one at a time, speed limited 80 km/h (50 mph), chains will not fit, do not include in rotation. Manuals use if-equipped language and MPVI checks sealant expiration or spare if equipped (p.353), so <b>check cargo floor first</b>. Spare size not printed in books read, held. Grey rows are placeholders only.'
+},
+{
+partId: 'spare-tire', make: 'Cadillac', model: 'XT4', y0: 2025, y1: 2025,
+title: 'Compact Spare Tire — 2025 Cadillac XT4 If Equipped (60 psi — Carried; Size HELD)',
+oemBrand: 'GM spec', oemPart: 'Compact spare if equipped, 420 kPa (60 psi) — size HELD',
+rows: [
+{ brand: 'GM spec', part: 'Compact spare (size held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Compact spare (size held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Disclosure: the equipment split and pressure are carried from this catalog live 2019-2024 XT4 spare entry — the car may come with jack and spare OR with the sealant and compressor kit; the manuals recorded there give the compact spare at <b>420 kPa (60 psi)</b>, temporary use only, one at a time, no TPMS sensor, do not include in rotation. The 2025 spare pages were not independently extracted this run. <b>Size HELD, as in the live entry:</b> owner books read do not print the spare size, and dealer order-guide reproductions were not GM-primary verified — check what is under the load floor of the actual car before ordering anything. Grey rows are placeholders only.'
+}
+], [10120,16202]);
+RPF_REGISTER("g|979", [
+{
+partId: 'coolant-reservoir', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
+title: 'Coolant Reservoir — 2024–2025 Tesla Cybertruck (Do Not Open Casually; Lifetime Coolant)',
+oemBrand: 'Tesla spec', oemPart: 'Coolant reservoir/cap — numbers HELD',
+rows: [
+{ brand: 'Tesla spec', part: 'Coolant reservoir (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla spec', part: 'Coolant reservoir (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Tesla: Battery coolant <b>does not need replacement for life under most circumstances</b>; levels only Tesla/professional shop; <b>damage from opening reservoir excluded from warranty</b>. Coolant color/spec is in existing coolant entry — early/late trap there governs. Bottle/cap/level sensor numbers HELD. Grey rows.'
+},
+{
+partId: 'coolant-reservoir', make: 'Tesla', model: 'Model Y', y0: 2025, y1: 2025, motor: 'Electric',
+title: 'Coolant Reservoir — 2025 Tesla Model Y (Do Not Open Casually; Lifetime Coolant — Numbers HELD)',
+oemBrand: 'Tesla spec', oemPart: 'Coolant reservoir/cap — numbers HELD',
+rows: [
+{ brand: 'Tesla spec', part: 'Coolant reservoir/cap — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla spec', part: 'Coolant reservoir/cap — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly: no Tesla catalog line pinning a reservoir or cap number to the 2025 Model Y was verified this run. <b>Verified owner-book context (2025 Model Y Owner\'s Manual, read first-hand):</b> battery coolant <b>does not need to be replaced for the life of the vehicle under most circumstances</b>, levels should only be checked by Tesla or a professional shop, and <b>any damage caused by opening the battery coolant reservoir is excluded from the warranty</b> — do not remove the filler cap and do not add fluid; a low-level touchscreen warning means stop and contact Tesla. The coolant spec itself (G-48 vs Texas-built HTF-LS) is in the coolant-antifreeze entry and governs here. Grey rows.'
+}
+], [11087,25481]);
+RPF_REGISTER("g|1009", [
+{
+partId: 'turbocharger', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Turbocharger — 2025 Honda Civic Si (Oil Lubricated/Cooled, Over 100,000 rpm; Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'Turbocharger — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Turbocharger (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Turbocharger (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual, Turbo Engine Vehicle / Handling Precautions: the turbine is exhaust driven, rotates <b>over 100,000 rpm</b>, reaches <b>over 1,292 F (700 C)</b>, and is <b>lubricated and cooled by engine oil</b>; replace oil and filter per Maintenance Minder or deteriorated oil may cause turbine bearing sticking and abnormal noise. Cold engine: avoid revving or sudden acceleration. A hot-restart temperature message after high load can be normal and clear after about one minute idling/driving. Turbo, gaskets, lines, boost figure and wastegate details HELD — no Type R turbo by platform logic. Grey rows.'
+},
+{
+partId: 'turbocharger', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Turbocharger — 2025 GMC Acadia 2.5L LK0 (Turbo Named in Book; Number HELD)',
+oemBrand: 'GM spec', oemPart: 'Turbocharger — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Turbocharger (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Turbocharger (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.342 names the engine <b>2.5L L4 Turbo (LK0)</b> and p.342 prints drive-belt routing, but no turbo number, boost, actuator, oil/coolant line or seal data. Do not borrow 2.0L LSY or platform-mate turbo numbers; lines, gaskets, intercooler and calibration <b>NEEDS CONFIRMATION</b> by VIN in GM catalog. Grey rows.'
+},
+{
+partId: 'turbocharger', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2024, y1: 2024,
+title: 'Turbocharger — 2024 GMC Acadia 2.5L LK0 (Turbo VERIFIED For 2024 — 328 hp / 326 lb-ft; Number HELD)',
+oemBrand: 'GM spec', oemPart: 'Turbocharger — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Turbocharger — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Turbocharger — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Turbo fitment VERIFIED for 2024:</b> the 2024 Acadia\'s only engine is the turbocharged 2.5L LK0 — GM Newsroom (2023-09-13, the 2024 Acadia reveal) states all trims are powered by a new 2.5L turbocharged engine producing <b>328 horsepower and 326 lb-ft of torque</b>, and EPA FuelEconomy.gov lists both 2024 configurations as Turbo (ids 48466/48468); GM Service Bulletin 24-NA-243 (October 2024) scopes the 2024 Acadia to engine LK0. <b>Part number HELD:</b> no turbocharger part number, boost figure, actuator, oil/coolant line or seal data for the LK0 was verified from a primary GM source naming the 2024 Acadia in this run — web hunts returned diagnostic bulletins and secondary coverage, no catalog number — so none is printed. <b>Carried, labelled:</b> the live 2025 layer records the 2025 book naming the engine 2.5L L4 Turbo (LK0) at p.342 with no turbo data; carried as corroboration only. Do not borrow 2.0L LSY or platform-mate (Traverse/Enclave) turbo numbers; lines, gaskets, intercooler and calibration NEED CONFIRMATION by VIN in a GM catalog. Grey rows are placeholders only.'
+},
+{
+partId: 'turbocharger', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Turbocharger — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Turbocharger — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Turbocharger — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Turbocharger — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Diesel Supplement verifies the engine is turbocharged (7.3L DIT) but prints no turbocharger part number. Garrett and Ford/Motorcraft numbers in the research file are retailer crosses only and are not printed as verified. Grey rows are placeholders only.'
+}
+], [11475,12131,25513,25850]);
+RPF_REGISTER("g|1158", [
+{
+partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Cadillac CT5 3.0L LGY (91+ Premium REQUIRED)',
+oemBrand: 'GM spec', oemPart: 'Premium unleaded 91+ required (ASTM D4814)',
+rows: [
+{ brand: 'GM spec', part: 'Premium unleaded 91+ required (ASTM D4814)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Premium unleaded 91+ required (ASTM D4814)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.274, LGY and LT4 together: <b>premium unleaded, ASTM D4814, posted octane 91 or greater is required</b> — a condition of the warranty in the book wording, with no 87 fallback like the LSY page. Heavy knocking on 91+ means the engine needs service. <b>No E85/FlexFuel, nothing over 15% ethanol</b>; prohibited fuels include methanol, methylal, ferrocene, aniline and MMT (p.274). Grey rows.'
+},
+{
+partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '6.2L V8 LT4 (V-Series Blackwing)', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Cadillac CT5-V Blackwing LT4 (91+ Premium REQUIRED)',
+oemBrand: 'GM spec', oemPart: 'Premium unleaded 91+ required (ASTM D4814)',
+rows: [
+{ brand: 'GM spec', part: 'Premium unleaded 91+ required (ASTM D4814)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Premium unleaded 91+ required (ASTM D4814)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.274: the LT4 shares the LGY requirement — <b>91 or greater premium required</b>, no regular fallback printed, no E85/FlexFuel and nothing over 15% ethanol, so an E85 conversion is not a book-supported claim. Any higher track/competition octane instruction was not in pages read and is HELD rather than borrowed from another GM performance book. TOP TIER / ACDelco treatment p.274. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Cadillac', model: 'CT4', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Cadillac CT4 2.7L L3B (91+ Premium REQUIRED)',
+oemBrand: 'GM spec', oemPart: 'Premium unleaded 91+ required (ASTM D4814)',
+rows: [
+{ brand: 'GM spec', part: 'Premium unleaded 91+ required (ASTM D4814)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Premium unleaded 91+ required (ASTM D4814)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.279-280 L3B+LF4: <b>premium ASTM D4814, 91+ required</b>, condition of warranty, no 87 fallback. Heavy knocking on 91+ = service. <b>No E85/FlexFuel, over 15% ethanol banned</b>; prohibited fuels p.280. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Cadillac', model: 'CT4', engine: '3.6L V6 LF4 (V-Series Blackwing)', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Cadillac CT4-V Blackwing LF4 (91+ Premium REQUIRED)',
+oemBrand: 'GM spec', oemPart: 'Premium unleaded 91+ required (ASTM D4814)',
+rows: [
+{ brand: 'GM spec', part: 'Premium unleaded 91+ required (ASTM D4814)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Premium unleaded 91+ required (ASTM D4814)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.279-280: LF4 shares L3B requirement — <b>91+ premium required</b>, no regular fallback, no E85/over 15% ethanol. Track octane not in pages read, HELD not borrowed. Grey rows.'
+}
+], [12438,12439,12588,12589]);
+RPF_REGISTER("g|1220", [
+{
+partId: 'hybrid-battery-pack', make: 'Toyota', model: '4Runner', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
+title: 'Hybrid Battery Pack — 2025 Toyota 4Runner i-FORCE MAX (288 V NiMH)',
+oemBrand: 'Toyota spec', oemPart: 'NiMH traction battery (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'NiMH traction battery (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'NiMH traction battery (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual OM35B86U section 8-1: <b>288 V nominal NiMH, 40 modules of 7.2 V, 6.5 Ah</b>; pp.73-76 high-voltage DC/AC warnings, limited service life, extreme-cold starting below about -31 F (-35 C), and no large water containers in the vehicle. This is not a lithium pack and not the 12V LN3 battery. Pack/module/fan numbers HELD; qualified high-voltage work only. Grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'Hybrid Battery (Traction Battery) — 2025 Toyota Sienna (Nickel-Metal Hydride, 288 V, 40 Modules)',
+oemBrand: 'Toyota spec', oemPart: 'NiMH traction battery (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Traction battery (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Traction battery (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sienna Owner Manual p.689, read first-hand: the traction battery is <b>nickel-metal hydride, 7.2 V per module, 6.5 Ah (3HR), 40 modules, 288 V nominal voltage</b> — the book assigns ONE chemistry to the 2025 car, so no by-VIN chemistry split is needed on this entry the way some other Toyota hybrid books require. It works with permanent-magnet synchronous traction motors of 134 kW front and, on AWD models, 40 kW rear. Pack and module part numbers are not printed — HELD by VIN. High-voltage work is qualified-workshop work. Grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Battery (Traction Battery) — 2026 Toyota Sienna (Nickel-Metal Hydride — Carried Module Figures)',
+oemBrand: 'Toyota spec', oemPart: 'NiMH traction battery (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Traction battery (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Traction battery (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified in part, carried in part:</b> that the 2026 car stores energy in a <b>sealed nickel-metal hydride (NiMH) traction battery</b> is verified for 2026 in Toyota\'s 2026 Sienna specification material read this run — there is no lithium version and no plug. <b>Carried in-field:</b> the module figures — <b>7.2 V per module, 6.5 Ah (3HR), 40 modules, 288 V nominal</b> — are carried from the 2025 book (p.689) on the unchanged hybrid system; the 2026 book\'s hybrid battery section sits at the same place in its specifications (contents read this run) but its table was not read line by line this run. Pack and module part numbers are not printed — HELD by VIN. High-voltage work is qualified-workshop work. Grey rows.'
+}
+], [13125,14971,18994]);
+RPF_REGISTER("g|1372", [
+{
+partId: 'spark-plugs', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Ford Maverick 2.5L Hybrid (SP-530-X, Set of 4)',
+oemBrand: 'Motorcraft', oemPart: 'SP-530-X (set of 4)',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-530-X (set of 4)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-530-X (set of 4)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Ford Maverick Owner Manual (Ford, Edition date: 202410) Motorcraft Parts table p.370: <b>2025 Hybrid spark plug is SP-530-X</b> (the 2022-2024 hybrid entries carry SP-530). Gap p.369: <b>1.25-1.35 mm (0.049-0.053 in)</b> — the wide hybrid gap, roughly double the EcoBoost gap; never gap hybrid plugs to the EcoBoost figure. Schedule p.452: replace at 100,000 mi, or 60,000 mi in severe service. Set of 4. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Lincoln', model: 'Corsair', motor: 'Plug-In Hybrid', engine: '2.5L Hybrid (Grand Touring)', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Lincoln Corsair (2.5L PHEV, Grand Touring, SP-530-X, Set Of 4)',
+oemBrand: 'Motorcraft', oemPart: 'SP-530-X (set of 4)',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-530-X (set of 4)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-530-X (set of 4)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — 2025 Corsair Owner Manual (CTF, Edition 202407) p.437 prints <b>SP-530-X Spark plug</b> for the 2.5L and p.435 gives the wide hybrid gap <b>0.049-0.053 in (1.25-1.35 mm)</b>, coil-on-plug, firing order 1-3-4-2, compression 13.0:1. Scheduled replacement <b>every 100,000 mi (160,000 km)</b>, p.533. EcoBoost plugs and gaps do not interchange — <b>NEEDS CONFIRMATION</b> is not needed, the book splits them outright. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'Maverick', engine: '2.5L Hybrid', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Ford Maverick (2.5L Hybrid: SP-530-X, Set of 4 — Carried from the Live Catalog 2025 Entry)',
+oemBrand: 'Motorcraft', oemPart: 'SP-530-X — set of 4',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-530-X — set of 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-530-X — set of 4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> Motorcraft <b>SP-530-X</b> and the gap <b>1.25-1.35 mm (0.049-0.053 in)</b> are carried from this catalog\'s live 2025 Maverick hybrid entry (2025 manual pp.369-370) and labelled carried for 2026, confirm by VIN. The hybrid gap is roughly DOUBLE the EcoBoost gap — never gap hybrid plugs to the EcoBoost figure, or the reverse. Job quantity is a <b>set of 4</b>. Grey rows.'
+}
+], [14408,14718,18251]);
+RPF_REGISTER("g|1438", [
+{
+partId: 'ev-system-coolant', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
+title: 'Traction Battery Coolant — 2025 Volvo XC90 T8 Plug-in Hybrid (Separate Container, Workshop Only — Fluid HELD)',
+oemBrand: 'Volvo spec', oemPart: 'Separate traction-battery cooling circuit — fluid type and capacity HELD',
+rows: [
+{ brand: 'Volvo spec', part: 'Traction battery coolant (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo spec', part: 'Traction battery coolant (by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2025 XC90 Plug-in Hybrid User Manual, section 13.6.1, read first-hand this run: <b>there is a separate container in the engine compartment for the traction battery cooling system, and refilling the traction battery cooling fluid should only be done by authorised technicians</b>; section 13.6.1.2 describes the system actively regulating battery temperature while parked, charging or driving. <b>Held honestly:</b> the book prints no fluid type or capacity for this circuit, so neither is guessed and it is NOT assumed to be the engine coolant — workshop service only. T8 cars only; the mild cars have no such circuit. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Volvo', model: 'XC60', y0: 2025, y1: 2025,
+title: 'Traction Battery Coolant — 2025 Volvo XC60 T8 Plug-in Hybrid (Separate Container, Workshop Only — Fluid HELD)',
+oemBrand: 'Volvo spec', oemPart: 'Separate traction-battery cooling circuit — fluid type and capacity HELD',
+rows: [
+{ brand: 'Volvo spec', part: 'Traction battery coolant (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo spec', part: 'Traction battery coolant (by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2025 XC60 Plug-in Hybrid User Manual, printed p.369, read first-hand this run: <b>there is a separate container in the engine compartment for the traction battery cooling system, and refilling the traction battery cooling fluid should only be done by authorised technicians</b>; section 13.6.1.2 describes the system actively regulating battery temperature while parked, charging or driving. <b>Held honestly:</b> the book prints no fluid type or capacity for this circuit, so neither is guessed and it is NOT assumed to be the engine coolant — workshop service only. T8 cars only; the mild cars have no such circuit. Grey rows are placeholders only.'
+}
+], [15361,15542]);
+RPF_REGISTER("g|1735", [
+{
+partId: 'oxygen-sensor', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
+title: 'Oxygen Sensors — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
+oemBrand: 'Toyota Genuine Parts', oemPart: 'Oxygen / air-fuel sensors (each, by position/VIN) — numbers HELD',
+rows: [
+{ brand: 'Toyota Genuine Parts', part: 'Oxygen / air-fuel sensors (each, by position/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota Genuine Parts', part: 'Oxygen / air-fuel sensors (each, by position/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no sensor number for any position on the 2026 Sequoia was verified this run. Upstream air-fuel and downstream oxygen sensors are different parts — order by bank and position, confirmed by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor', make: 'Ford', model: 'Expedition', y0: 2026, y1: 2026,
+title: 'Oxygen Sensors — 2026 Ford Expedition — HELD (No Numbers Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'Oxygen / air-fuel sensors (each, by position/VIN) — numbers HELD',
+rows: [
+{ brand: 'Motorcraft', part: 'Oxygen / air-fuel sensors (each, by position/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'Oxygen / air-fuel sensors (each, by position/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no sensor number for any position on the 2026 Expedition was verified this run. Upstream air-fuel and downstream oxygen sensors are different parts — order by bank and position, confirmed by VIN. Grey rows are placeholders only.'
+}
+], [20882,20921]);
+RPF_REGISTER("g|1778", [
+{
+partId: 'brake-booster', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Booster — 2026 Hyundai Ioniq 5 (Number HELD)',
+oemBrand: 'Hyundai spec', oemPart: 'Brake booster / brake actuator unit (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Brake booster / brake actuator unit (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Brake booster / brake actuator unit (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a booster type or number for the 2026 Ioniq 5. On an EV the brake actuation unit is integrated with the regenerative/ABS system Hyundai USA lists (<b>Regenerative Braking System with ABS, ESC with Traction Control and Brake Assist, standard</b>) — diagnose the integrated unit with Hyundai service data before ordering anything, and never fit a vacuum booster borrowed from a gas Hyundai. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-booster', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Booster — 2026 Cadillac Vistiq',
+oemBrand: 'GM spec', oemPart: 'Brake booster / brake actuator unit (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Brake booster / brake actuator unit (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Brake booster / brake actuator unit (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no GM source read this run prints a booster type or number. Brake actuation on this dual-motor EV is integrated with the regenerative/ABS system — never substitute a vacuum booster from a gas Cadillac. HELD by VIN. Grey rows.'
+}
+], [22047,22322]);
+RPF_REGISTER("g|1931", [
+{
+partId: 'fuel-injector', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Fuel Injector — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Fuel injector (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Fuel injector (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Fuel injector (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no fuel injector part number for either engine naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns that poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system, with gas direct-injection and Duramax diesel injectors as entirely different parts; the live 2025 layer\'s diesel fuel-filter entry likewise warns that <b>driving on WATER IN FUEL can damage the injection system</b> — carried as corroboration only, never as a 2025 source. Confirm by VIN and engine (L8T gas vs L5P diesel) and by cylinder position; never cross gas and diesel injectors. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-injector', make: 'GMC', model: 'Sierra 3500HD', y0: 2025, y1: 2025,
+title: 'Fuel Injectors — 2025 GMC Sierra 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'GMC', oemPart: 'Fuel injector (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'GMC', part: 'Fuel injector (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC', part: 'Fuel injector (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
+}
+], [25780,25798]);
+RPF_REGISTER("g|2013", [
+{
+partId: 'transmission-pump-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Transmission Front Pump Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Transmission Front Pump Seal — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Transmission Front Pump Seal — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Transmission Front Pump Seal — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no front pump seal number was verified in a primary Ford source read in this build, so none is printed. This applies to the automatic application only and must be confirmed by transmission model in the Ford catalog. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Transmission Front Pump Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Transmission Front Pump Seal — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Transmission Front Pump Seal — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Transmission Front Pump Seal — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front pump seal IS fitted on the A6GF1 automatic (the seal behind the torque converter, batch 1362) — automatic-transaxle cars only; the M6CF3-1 manual has no front pump. The sources read in this build print no part number for the seal, so none is printed. ATF at the bellhousing weep hole with a confirmed converter-seal leak is the failure this seal answers; it is a transaxle-out job, so the leak source is confirmed before teardown. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+}
+], [26016,26260]);

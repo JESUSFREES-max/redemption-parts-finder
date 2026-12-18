@@ -1,0 +1,849 @@
+RPF_REGISTER("g|57", [
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Cabin Air Filter — 2010–2024 Toyota 4Runner (4.0L V6)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-50100',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-50100', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00KTHKHCA?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-50100', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/365215003854?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '24483', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/168044034239?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Charcoal element behind the glove box — the same <b>87139-50100</b> size this site lists for the Corolla. Toyota\'s service/value equivalent is 87139-YZZ20.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+title: 'Cabin Air Filter — 2013–2018 Toyota Avalon',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-50100',
+rows: [
+{ brand: 'EPAuto', part: 'CP285 (CF10285)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01AXAB7YE?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-50100', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-50100+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '24511', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24511+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. This generation\'s own Toyota number is <b>87139-50100</b> (service replacements 87139-YZZ20 standard / 87139-YZZ10 charcoal) per the Fast Moving Parts Catalog — most listings lump it with the older cars\' 87139-07010, which is NOT this car\'s number. The EPAuto CP285 row names this OEM number and leads as the cheaper, faster verified option; WIX 24511\'s own interchange names 87139-50100 directly.'
+},
+{
+partId: 'cabin-air-filter', make: 'Lexus', model: 'GX 460', y0: 2014, y1: 2023,
+title: 'Cabin Air Filter — 2014–2023 Lexus GX 460 (4.6L V8)',
+oemBrand: 'Lexus (OEM)', oemPart: '87139-50100',
+rows: [
+{ brand: "EPAuto", part: "CP285", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B01AXAB7YE?tag=redemptionm06-20" },
+{ brand: "Lexus (OEM)", part: "87139-50100", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B00KTHKHCA?tag=redemptionm06-20" },
+{ brand: "FRAM", part: "CF10285", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20" },
+{ brand: "WIX", part: "24511", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24511+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The GX 460 takes <b>87139-50100</b> — WIX\'s own interchange lists that number for 24511, and EPAuto\'s CP285 listing names the GX 460 2010–2023 for it (Amazon row first). <b>Trap:</b> the GX 550\'s 87139-60030 does NOT fit this truck.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
+title: 'Cabin Air Filter — 2012–2017 Toyota Prius v (1.8L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-50100',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-50100', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/365215003854?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/277787237133?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' }
+],
+qualifier: {
+question: 'Which cabin filter type does your Prius v have — deodorant (charcoal) or pollen?',
+helpText: 'Toyota\'s EPC lists <b>two</b> cabin filters for the Prius v in parallel: a charcoal <b>deodorant</b> filter and a plain <b>pollen</b> filter. They swap into the same slot — pick the type you want; the part numbers differ.',
+options: [
+{ label: 'Deodorant (charcoal)', useEntry: true },
+{ label: 'Pollen (plain)', oemBrand: 'Toyota (OEM)', oemPart: '87139-52040',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-52040', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-52040', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The plain pollen filter is <b>87139-52040</b> for the full run. No verified listing yet — grey rows.' }
+]
+},
+companion: 'Deodorant cars built before May 2012 take <b>87139-50060</b>, which interchanges to the 87139-50100 above. <b>Trap:</b> retail listings claim 87139-07020 fits the Prius v — Toyota\'s EPC for this car lists no 070xx cabin filter, so it is not sold here for the Prius v.'
+},
+{
+partId: 'cabin-air-filter', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Cabin Air Filter — 2011–2017 Lexus CT 200h (1.8L Hybrid)',
+oemBrand: 'Lexus (OEM)', oemPart: '87139-50100',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-50100', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/365215003854?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' }
+],
+companion: 'HKS\'s manufacturer fitment for the CT 200h lists <b>87139-50100</b> with the 87139-52040 / 87139-52020 variants for the same slot. <b>Note:</b> the CT\'s factory cabin number differs from the Gen3 Prius number even though the FRAM CF10285-size filter crosses both.'
+}
+], [119,697,899,1818,1835]);
+RPF_REGISTER("g|58", [
+{
+partId: 'spark-plugs', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2013,
+title: 'Spark Plugs — 2010–2013 Toyota 4Runner (4.0L V6)',
+oemBrand: 'Toyota (OEM)', oemPart: '90919-01191',
+rows: [
+{ brand: 'DENSO', part: 'SK20HR11', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20' },
+{ brand: 'DENSO', part: 'SK20HR11', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/127834928578?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Toyota (OEM)', part: '90919-01191', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/307285530684?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 6. Per Toyota\'s own Fast Moving Parts Catalog, the 2010–2013 4.0L takes <b>90919-01191</b> (DENSO SK20HR11) — the 2014 and newer 4Runner takes a different plug (see the 2014–2024 entry). Factory gap: 0.043 in.'
+},
+{
+partId: 'spark-plugs', make: 'Toyota', model: 'Tundra', y0: 2014, y1: 2021,
+title: 'Spark Plugs — 2014–2021 Toyota Tundra (5.7L V8)',
+oemBrand: 'Toyota (OEM)', oemPart: '90919-01191',
+rows: [
+{ brand: 'DENSO', part: '3421 (SK20HR11)', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20' },
+{ brand: 'NGK', part: '4904 (ILFR6T11)', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+4904+ILFR6T11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Toyota (OEM)', part: '90919-01191', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8, gap 0.044 in (1.1 mm). Toyota specifies DENSO <b>SK20HR11</b> for the 5.7L — the plug sold by Toyota as <b>90919-01191</b>, the same number this catalog verifies for the 2010–2013 4Runner. <b>Do NOT use 90919-01249 / FK20HBR11</b> — that is a direct-injection plug for other Toyota/Lexus engines.'
+},
+{
+partId: 'spark-plugs', make: 'Toyota', model: 'Sequoia', y0: 2014, y1: 2022,
+title: 'Spark Plugs — 2014–2022 Toyota Sequoia (5.7L V8)',
+oemBrand: 'Toyota (OEM)', oemPart: '90919-01191',
+rows: [
+{ brand: "DENSO", part: "3421 (SK20HR11)", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20" },
+{ brand: "NGK", part: "4904 (ILFR6T11)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+4904+ILFR6T11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "Toyota (OEM)", part: "90919-01191", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8, gap 0.043 in. (1.1 mm). Toyota specifies DENSO <b>SK20HR11</b> for the Sequoia 5.7L — sold by Toyota as <b>90919-01191</b>. <b>Do NOT use 90919-01247 / FK20HR11</b> — that is a V6 plug.'
+},
+{
+partId: 'spark-plugs', make: 'Lexus', model: 'GX 460', y0: 2014, y1: 2023,
+title: 'Spark Plugs — 2014–2023 Lexus GX 460 (4.6L V8)',
+oemBrand: 'Lexus (OEM)', oemPart: '90919-01191',
+rows: [
+{ brand: "DENSO", part: "3421 (SK20HR11)", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B002FOO884?tag=redemptionm06-20" },
+{ brand: "NGK", part: "6619 (LFR6AIX-11)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+6619+LFR6AIX-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "Lexus (OEM)", part: "90919-01191", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Lexus+90919-01191+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8, gap 0.043–0.044 in. Lexus\'s own spark-plug chart keeps the GX 460 on <b>90919-01191 = DENSO SK20HR11</b> for the whole run. <b>Do NOT copy the 4Runner split</b> — 90919-01233 / SK16HR11 does NOT fit the GX, and 90919-01237 is the older GX 470 plug.'
+}
+], [120,275,896,900]);
+RPF_REGISTER("g|220", [
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2020, y1: 2022,
+title: 'Engine Air Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3L V8 Gas)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
+rows: [
+{ brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) is listed first in every 2020–2022 Super Duty gas-engine manual table. <b>Traps:</b> FA-1927 is the 2017–2019 truck, FA-1923 is the F-650/F-750 medium-duty airbox, and FA-2042 belongs to a different Ford table — none fit this pickup. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Ford F-250/F-350 Super Duty (Gas V8)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
+rows: [
+{ brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) in the 2023, 2024 and 2025 gas-engine tables — unchanged. The 6.7L diesel takes FA-2031 plus a foam pre-filter — see the diesel entry. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Ford F-350 Super Duty (Gas V8)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
+rows: [
+{ brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) in the 2023, 2024 and 2025 gas-engine tables — unchanged. The 6.7L diesel takes FA-2031 plus a foam pre-filter — see the diesel entry. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2020, y1: 2022,
+title: 'Engine Air Filter — 2020–2022 Ford F-250/F-350 Super Duty (6.2L & 7.3L V8 Gas)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
+rows: [
+{ brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter. Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) is listed first in every 2020–2022 Super Duty gas-engine manual table. <b>Traps:</b> FA-1927 is the 2017–2019 truck, FA-1923 is the F-650/F-750 medium-duty airbox, and FA-2042 belongs to a different Ford table — none fit this pickup. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-450 Super Duty', motor: 'Gas', engine: '7.3L V8', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Ford F-450 Super Duty (7.3L V8 Gas, Chassis Cab)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
+rows: [
+{ brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter, Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) in all three manuals\' (2023, 2024, 2025) gas tables. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-450 in its own pages and its Motorcraft tables are keyed by engine with no F-450 exception, so these are the F-450\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. Chassis cab only — the F-450 pickup is diesel-only. The diesel takes FA-2031 plus a foam pre-filter. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-550 Super Duty', motor: 'Gas', engine: '7.3L V8', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Ford F-550 Super Duty (7.3L V8 Gas, Chassis Cab)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1950',
+rows: [
+{ brand: "Motorcraft", part: "FA-1950", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1950+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter, Motorcraft <b>FA-1950</b> (Ford LC3Z-9601-A) in all three manuals\' (2023, 2024, 2025) gas tables. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. Every F-550 is a chassis cab — there is no F-550 pickup. The diesel takes FA-2031 plus a foam pre-filter. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Ford F-250 Super Duty Gas V8 (Motorcraft FA-1950, Verified for 2026 in the 2026 Owner\'s Manual Motorcraft Tables)',
+oemBrand: 'Motorcraft', oemPart: 'FA-1950',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1950', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'FA-1950', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Number <b>verified for 2026</b>: <b>Motorcraft FA-1950</b> is printed in BOTH gasoline Motorcraft Parts tables of the genuine 2026 owner\'s manual (6.8L p.492 and 7.3L p.493) — one element for both gas V8s. The diesel takes FA-2031 plus its foam pre-filter instead (own entry). Unscoped following the live catalog\'s 2023-2025 gas convention. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Ford F-350 Super Duty Gas V8 (Motorcraft FA-1950, Verified for 2026 in the 2026 Owner\'s Manual Motorcraft Tables)',
+oemBrand: 'Motorcraft', oemPart: 'FA-1950',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1950', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'FA-1950', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Number <b>verified for 2026</b>: <b>Motorcraft FA-1950</b> is printed in BOTH gasoline Motorcraft Parts tables of the genuine 2026 owner\'s manual (6.8L p.492 and 7.3L p.493) — one element for both gas V8s. The diesel takes FA-2031 plus its foam pre-filter instead (own entry). Unscoped following the live catalog\'s 2023-2025 gas convention. Grey rows.'
+}
+], [908,947,988,1002,1011,1020,19706,19748]);
+RPF_REGISTER("g|333", [
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
+title: 'Brake Fluid (DOT 3 or DOT 4) — 2019–2025 Subaru Ascent',
+oemBrand: 'Subaru (OEM spec)', oemPart: 'DOT 3 or DOT 4 (FMVSS No. 116)',
+rows: [
+{ brand: 'Subaru (OEM spec)', part: 'DOT 3 or DOT 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM spec)', part: 'DOT 3 or DOT 4', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Ascent owner\'s manual fluids table calls for <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid. Subaru\'s own cautions in the same manual: <b>never mix DOT 3 and DOT 4</b>, never mix different brands, and use only fluid from a sealed container. The reservoir cap is the final check. Replace per Subaru\'s schedule (30,000 miles / 30 months in the maintenance booklet); never DOT 5 silicone. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+title: 'Brake Fluid (DOT 3 or DOT 4) — 2022–2024 Subaru WRX',
+oemBrand: 'Subaru (OEM spec)', oemPart: 'DOT 3 or DOT 4 (FMVSS No. 116)',
+rows: [
+{ brand: 'Subaru (OEM spec)', part: 'DOT 3 or DOT 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM spec)', part: 'DOT 3 or DOT 4', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the WRX owner\'s manual fluids table calls for <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid. On <b>manual-transmission cars the clutch fluid is the same DOT 3 or DOT 4 spec</b> (shared reservoir family — the manual lists clutch fluid with the identical specification). Never mix DOT 3 and DOT 4 or different brands, use only a sealed container, and let the reservoir cap be the final check. Replace per Subaru\'s schedule (30,000 miles in the maintenance booklet); never DOT 5 silicone. No verified specific listing yet — grey rows.'
+}
+], [1978,1983]);
+RPF_REGISTER("g|345", [
+{
+partId: 'rear-brake-pads', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+title: 'Rear Brake Pads — 2018–2026 Volvo XC60',
+oemBrand: 'Volvo (OEM)', oemPart: '31471265 (family — FMSI D1821)',
+rows: [
+{ brand: 'Brembo', part: 'P 86 029', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: 'P 86 029', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Volvo (OEM)', part: '32287447 (Comfort pad, RC02)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Brembo', part: 'P86029 (rear axle set)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fbrembo%2Fbrp86029' }
+],
+companion: 'One rear pad serves the XC60 II rear brake in both disc sizes: shape <b>FMSI D1821</b>, OE family <b>31471265 / 31471266</b> (later numbers 32233035 / 32287446 sit in the same cross list) — Brembo\'s own catalog ties them to its <b>P 86 029</b>. <b>Volvo\'s own fix for noisy rear pads:</b> Technical Journal TJ 36169 (Volvo Car USA) replaces squealing rear pads with the <b>comfort pad 32287447</b> (variant RC02) — if your rears sing, that is the set to ask for. <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+title: 'Rear Brake Pads — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6)',
+oemBrand: 'Volvo (OEM)', oemPart: '31471265 (family — FMSI D1821)',
+rows: [
+{ brand: 'Brembo', part: 'P 86 029', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: 'P 86 029', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Volvo (OEM)', part: '31471265', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Brembo', part: 'P86029 (rear axle set)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fbrembo%2Fbrp86029' }
+],
+companion: 'One rear pad serves the in-scope XC90 rear brake: shape <b>FMSI D1821</b>, OE family <b>31471265 / 31471266</b> (31400432, 31445621 / 31445622, 32233035 and 32287446 sit in the same cross list) — Brembo\'s own catalog ties them to its <b>P 86 029</b> and fits it to the XC90 II by name. <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. <b>Scope:</b> the 340 mm rear brake fitted with engine B4204T35 is not covered here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Volvo XC90 B5/B6 (Volvo 31471265 Family)',
+oemBrand: 'Volvo (OEM)', oemPart: '31471265 (family — FMSI D1821)',
+rows: [
+{ brand: 'Volvo (OEM)', part: '31471265', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM)', part: '31471265', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Volvo <b>31471265</b> family (pad shape FMSI D1821) — already verified for the XC90 by name in this catalog (live 2016-2024 entry, Brembo catalog data for the XC90 II rear brake). Disclosure: the 2025 books print no pad number, so the number stands on the catalog\'s earlier XC90-by-name verification. <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. The 340 mm rear brake variant stays outside this entry, as in the live entry. Grey rows.'
+}
+], [2024,2062,15367]);
+RPF_REGISTER("g|406", [
+{
+partId: 'transmission-fluid', make: 'Subaru', model: 'Legacy', engine: '2.5L', y0: 2020, y1: 2024,
+title: 'Transmission Fluid (CVT) — 2020–2024 Subaru Legacy (2.5L — CVTF-III, TR580)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SOA427V2600 (CVTF-III)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'SOA427V2600', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'SOA427V2600', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>2.5L only.</b> Subaru Bulletin 01-167-08R lists <b>Subaru CVTF-III — SOA427V2600</b> (5 gal; per-quart warranty number SOA635319) as the CVT fluid for the <b>2020 Legacy / Outback (TR580) 2.5L</b>. The owner manual does not name the fluid (capacity 11.9 US qt; "consult your SUBARU dealer"), so the bulletin is the naming source. <b>Traps:</b> CVTF-II (SOA427V1660) is the earlier TR580 fluid for pre-2020 cars — NOT this Legacy — and the 2.4L Turbo takes CVTF-LV (separate entry). A 1-qt bottle number (SOA427V2610) circulates at retailers but was not found in a Subaru bulletin, so it is not headlined. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2020, y1: 2024,
+title: 'Transmission Fluid (CVT) — 2020–2024 Subaru Outback (2.5L — CVTF-III, TR580)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SOA427V2600 (CVTF-III)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'SOA427V2600', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'SOA427V2600', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>2.5L only.</b> Subaru Bulletin 01-167-08R lists <b>Subaru CVTF-III — SOA427V2600</b> (5 gal; per-quart warranty number SOA635319) as the CVT fluid for the <b>2020 Legacy / Outback (TR580) 2.5L</b> — the bulletin names the Outback itself. The owner manual does not name the fluid (capacity 12.4 US qt (CORRECTED 2026-12-10 — 11.9 qt is the Legacy 2.5L line in the shared manual; Outback 2.5L is 12.4 qt); \"consult your SUBARU dealer\"), so the bulletin is the naming source. <b>Traps:</b> CVTF-II (SOA427V1660) is the earlier TR580 fluid for pre-2020 cars — NOT this Outback — and the 2.4L Turbo takes CVTF-LV (separate entry). <b>Scope note:</b> 2025 fluid naming was not re-verified in a primary source this pass, so this entry stops at 2024. No verified specific listing yet — grey rows.'
+}
+], [2314,4640]);
+RPF_REGISTER("g|600", [
+// Batch 315: Mazda CX-30 depth (10) + Subaru Crosstrek depth (10) — built 2026-12-08.
+{
+partId: 'engine-oil', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2025,
+title: 'Engine Oil — 2020–2025 Mazda CX-30 (2.5L 0W-20 / 2.5T 5W-30)',
+oemBrand: 'Mazda spec', oemPart: 'SAE 0W-20 (2.5L non-turbo)',
+rows: [
+{ brand: 'Mazda spec', part: '0W-20 full synthetic (API / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: '0W-20 full synthetic (API / ILSAC)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine does your CX-30 have?',
+helpText: 'The two 2.5L engines take DIFFERENT oil grades — this is not a preference. Non-turbo cars take SAE 0W-20; the 2.5 Turbo (2021+) takes SAE 5W-30. Turbo cars say TURBO on the hatch badge and on the engine cover. Picking the wrong grade is the trap on this car.',
+options: [
+{ label: '2.5L non-turbo — 0W-20', useEntry: true },
+{ label: '2.5L Turbo (2021+) — 5W-30', oemBrand: 'Mazda spec', oemPart: 'SAE 5W-30 (2.5T)',
+rows: [
+{ brand: 'Mazda spec', part: '5W-30 (API / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: '5W-30 (API / ILSAC)', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Turbo cars: <b>SAE 5W-30</b>, capacity <b>5.1 US qt (4.8 L) with filter</b> / 4.9 US qt without — Mazda USA\'s CX-30 manuals specify 5W-30 for the SKYACTIV-G 2.5T, NOT the 0W-20 the non-turbo takes. Do not put 0W-20 in the turbo on the strength of a generic Mazda chart.' }
+]
+},
+companion: 'Spec entry — non-turbo cars: <b>SAE 0W-20</b> certified for gasoline engines by the API / meeting ILSAC, capacity <b>4.8 US qt (4.5 L) with filter</b> / 4.5 US qt without, per Mazda USA\'s CX-30 owner\'s manuals. <b>Outside-USA tables differ</b> (some list 5W-30 for the non-turbo) — this entry is the US/Canada spec only. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2021,
+title: 'Engine Oil — 2014–2021 Mazda Mazda6 (2.5L 0W-20 / 2.5T 5W-30)',
+oemBrand: 'Mazda spec', oemPart: 'SAE 0W-20 (2.5L non-turbo)',
+rows: [
+{ brand: 'Mazda spec', part: '0W-20 full synthetic (API / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: '0W-20 full synthetic (API / ILSAC)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine does your Mazda6 have?',
+helpText: 'Non-turbo cars take SAE 0W-20; the 2.5 Turbo (2018–2021, Grand Touring Reserve / Signature and later turbo trims) takes SAE 5W-30 — different grade AND capacity.',
+options: [
+{ label: '2.5L non-turbo — 0W-20', useEntry: true },
+{ label: '2.5L Turbo (2018–2021) — 5W-30', oemBrand: 'Mazda spec', oemPart: 'SAE 5W-30 (2.5T)',
+rows: [
+{ brand: 'Mazda spec', part: '5W-30 (API / ILSAC)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: '5W-30 (API / ILSAC)', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Turbo cars: <b>SAE 5W-30</b>, capacity <b>5.1 US qt (4.8 L) with filter</b> per Mazda USA\'s Mazda6 manuals.' }
+]
+},
+companion: 'Spec entry — non-turbo capacity with filter: <b>4.8 US qt (4.5 L)</b>, verified in the 2019 and 2020 Mazda6 manual spec tables; the grade split (0W-20 non-turbo / 5W-30 turbo) is identical across the 2018, 2020 and 2021 Mazda sources checked. <b>Trap:</b> the same manuals print Mexico/other-market rows listing 5W-30 for the non-turbo — this entry is the US/Canada spec only. No verified specific listing yet — grey rows.'
+}
+], [3658,3690]);
+RPF_REGISTER("g|606", [
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
+title: 'Brake Fluid — 2018–2023 Subaru Crosstrek (DOT 3 or DOT 4)',
+oemBrand: 'Subaru spec', oemPart: 'FMVSS No. 116 DOT 3 or DOT 4',
+rows: [
+{ brand: 'Subaru spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS No. 116)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS No. 116)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2018 and 2023 Crosstrek manuals\' Specifications both print <b>"FMVSS No. 116, DOT 3 or DOT 4 brake fluid"</b> (the same spec covers clutch fluid on manual cars). Subaru Genuine Brake Fluid is SOA868V9221 per Bulletin 01-167-08R. Dealer pages that say "DOT 3 only" understate the manual — DOT 4 is factory-acceptable per the manual wording. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Toyota', model: 'Corolla Cross', y0: 2022, y1: 2025,
+title: 'Brake Fluid — 2022–2025 Toyota Corolla Cross (DOT 3 or DOT 4)',
+oemBrand: 'Toyota spec', oemPart: 'FMVSS No.116 DOT 3 or DOT 4',
+rows: [
+{ brand: 'Toyota spec', part: 'DOT 3 / DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'DOT 3 / DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the manual\'s Specifications (Brakes) print the fluid type as <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade is factory-approved on this car, from a sealed container. The same page gives pad wear limits of <b>1.5 mm front / 2.0 mm rear</b>. Brake fluid absorbs moisture from the air; a falling reservoir level with worn pads is normal, a sudden drop is a leak — inspect before topping up. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+title: 'Brake Fluid — 2022–2024 Subaru BRZ (DOT 3 or DOT 4, per Subaru manual)',
+oemBrand: 'Subaru spec', oemPart: 'FMVSS No.116 DOT 3 or DOT 4',
+rows: [
+{ brand: 'Subaru spec', part: 'DOT 3 or DOT 4 brake fluid (FMVSS No.116)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'DOT 3 or DOT 4 brake fluid (FMVSS No.116)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the BRZ manual\'s Fluids table lists brake fluid AND clutch fluid (MT models) as <b>FMVSS No.116, DOT 3 or DOT 4 brake fluid</b>. <b>Carried conflict:</b> Toyota\'s GR86 manual for the same hardware prints DOT 3 only — Subaru\'s book is the wider one, and this entry follows Subaru\'s for the BRZ. Use only freshly opened fluid. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'FMVSS No. 116, DOT 3 or DOT 4',
+rows: [
+{ brand: 'Subaru spec', part: 'FMVSS No. 116, DOT 3 or DOT 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'FMVSS No. 116, DOT 3 or DOT 4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual Fluids table (p.535) verifies: FMVSS No. 116, DOT 3 or DOT 4 brake fluid</b> (no separate capacity printed). Use one of the indicated types only, from a sealed container. Subaru\'s maintenance chart (read with the 2025 book) replaces brake fluid every 30,000 miles. <b>Trap:</b> DOT 5 silicone is not an indicated type and must never be used. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'WRX', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Subaru WRX (DOT 3 or DOT 4; MT Shared Reservoir Chambers)',
+oemBrand: 'Subaru spec', oemPart: 'FMVSS No.116 DOT 3 or DOT 4',
+rows: [
+{ brand: 'Subaru spec', part: 'DOT 3 or DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'DOT 3 or DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.465: <b>FMVSS No. 116, DOT 3 or DOT 4</b>. Pp.430-431: sealed container only, never different brands together, <b>avoid mixing DOT 3 and DOT 4 even same brand</b>; <b>MT reservoir serves brake and clutch with separate chambers</b> — brake level at the front part; CVT reservoir shown separately. Vacuum booster section p.433 is headed models with the vacuum brake booster (vacuum pump) — booster equipment per car NEEDS CONFIRMATION, do not assume MT and CVT share a booster/master cylinder. Capacity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Toyota', model: 'Corolla Cross', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Toyota Corolla Cross (DOT 3 or DOT 4, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Toyota spec', oemPart: 'FMVSS No.116 DOT 3 or DOT 4',
+rows: [
+{ brand: 'Toyota spec', part: 'DOT 3 / DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'DOT 3 / DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual (OM0A034U, Brakes p.445, read first-hand this run) prints the fluid type as <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade is factory-approved on this car, from a sealed container. The same page gives pad wear limits of <b>1.5 mm front / 2.0 mm rear</b>. Brake fluid absorbs moisture from the air; a falling reservoir level with worn pads is normal, a sudden drop is a leak — inspect before topping up. Never DOT 5 silicone. Grey rows.'
+}
+], [3671,3957,3988,7157,11958,18575]);
+RPF_REGISTER("g|681", [
+{
+partId: 'rear-brake-rotors', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
+title: 'Rear Brake Rotor — 2021–2024 Ford Bronco (OEM rotor number HELD — see note)',
+oemBrand: 'Ford (OEM)', oemPart: 'OEM rear rotor number HELD (see note)',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Rear rotor (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Rear rotor (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no rear rotor number is printed yet, on purpose:</b> the same primary-source gap as the front rotor (no Ford/Brembo/Akebono catalog page retrieved for the full-size Bronco rear rotor this pass). The rear PAD is now resolved (Brembo P24254N, 2021–2023 — see its entry); the rotor is not, and a verified pad does not verify a rotor. <b>Confirm by VIN and measure your old rotor before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Rear Brake Rotor — 2023–2025 Honda CR-V (OEM rotor number HELD — see note)',
+oemBrand: 'Honda (OEM)', oemPart: 'OEM rear rotor number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear rotor (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear rotor (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no rear rotor number is printed yet, on purpose:</b> the same primary-source gap as the front rotor (no Honda catalog page retrieved for the 2023–2025 CR-V rear rotor this pass). The rear PAD shape is now resolved (D2037 — see its entry); a verified pad does not verify a rotor. The rear rotor also carries the electric-parking-brake caliper — service the EPB correctly when the rotor comes off. <b>Confirm by VIN and measure your old rotor before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Rear Brake Rotor — 2019–2024 Subaru Forester (OEM Rotor Number HELD — See Note)',
+oemBrand: 'Subaru (OEM)', oemPart: 'OEM rear rotor number HELD (see note)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Rear rotor (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Rear rotor (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no rear rotor number is printed yet, on purpose:</b> the same primary-source gap as the front rotor. The rear rotor also carries the electronic-parking-brake hardware — confirm the exact rotor (including whether your car\'s parking-brake drum/shoe arrangement applies) by VIN before ordering. <b>Confirm by VIN and measure your old rotor before ordering.</b> No verified specific listing yet — grey rows.'
+}
+], [4312,4344,4412]);
+RPF_REGISTER("g|883", [
+{
+partId: 'transmission-fluid-manual', make: 'Jeep', model: 'Wrangler', engine: '2.0L Turbo', y0: 2021, y1: 2024,
+title: 'Manual Transmission Fluid — 2021–2024 Jeep Wrangler JL (2.0L Turbo, 6-Speed Manual: Mopar ATF+4)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Mopar ATF+4 Automatic Transmission Fluid (manual gearbox fill)',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'ATF+4 (manual transmission fill)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'ATF+4 (manual transmission fill)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — counter-intuitive and verified: the JL\'s manual gearbox does NOT take a conventional gear oil. The 2024 manual\'s Chassis Fluids table (p.360) states for <b>Manual Transmission — If Equipped: \"We recommend using Mopar ATF+4 Automatic Transmission Fluid.\"</b> That is the factory fill for the 6-speed manual offered with this engine in this window. Do not fill it with 75W-90 gear oil because it is a manual, and do not confuse this fill with the automatic\'s ZF 8 & 9 Speed ATF (see the transmission-fluid entry) — the two gearboxes in the same car take two different fluids. No capacity is printed in the owner manual, so none is stated here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Jeep', model: 'Gladiator', engine: '3.6L', y0: 2020, y1: 2024,
+title: 'Manual Transmission Fluid — 2020–2024 Jeep Gladiator JT 3.6L V6 (6-Speed Manual — Mopar ATF+4)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Mopar ATF+4 Automatic Transmission Fluid (manual gearbox fill)',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Mopar ATF+4 (manual transmission)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Mopar ATF+4 (manual transmission)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — for the 6-speed manual cars only. The Chassis Fluids tables (2020 book; 2023 book p.427; 2024 book, identical wording) state: <b>Manual Transmission — We recommend using Mopar ATF+4 Automatic Transmission Fluid</b>. Yes, the manual gearbox on this truck is filled with ATF+4, not a conventional gear oil or a dedicated MT fluid — do not improvise a substitute. <b>Honest limit:</b> no manual read this pass prints a fill quantity for this gearbox, so none is headlined; fill to the level the service procedure specifies and confirm by VIN. Automatic cars take a completely different fluid (see the transmission-fluid entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Jeep', model: 'Wrangler', engine: '3.6L V6', y0: 2026, y1: 2026,
+title: 'Manual Transmission Fluid — 2026 Jeep Wrangler (3.6L V6 6-Speed Manual: Mopar ATF+4, Verified in the 2026 Owner Manual)',
+oemBrand: 'Mopar', oemPart: 'Mopar ATF+4 Automatic Transmission Fluid (manual gearbox fill)',
+rows: [
+{ brand: 'Mopar', part: 'Mopar ATF+4 Automatic Transmission Fluid (manual gearbox fill)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar', part: 'Mopar ATF+4 Automatic Transmission Fluid (manual gearbox fill)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 manual\'s Chassis Fluids table (p.351): the <b>manual transmission takes Mopar ATF+4</b>. Level sits between the bottom of the fill hole and no more than 3/16 in below it. The 2026 Maintenance Plan changes manual fluid on the severe-service schedule (towing, off-road, heavy loading and similar). The manual gearbox is a 3.6L-only fitment for 2026. Grey rows.'
+}
+], [8294,8623,18078]);
+RPF_REGISTER("g|908", [
+{
+partId: 'strut-assembly', make: 'Dodge', model: 'Charger', engine: '3.6L V6', y0: 2015, y1: 2023,
+title: 'Front Strut and Coil Spring Assembly — 2015–2023 Dodge Charger 3.6L V6 RWD',
+oemBrand: 'Monroe', oemPart: '172665 — complete assembly, gas charged, passive',
+rows: [
+{ brand: 'Monroe', part: '172665', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Monroe', part: '172665', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Monroe', part: '172665 (sold individually, not a pair)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fshock-absorber-and-strut-assembly%2Fmonroe%2Fts172665' }
+],
+companion: 'DRiV/Monroe lists <b>172665, Charger 2012–2023 RWD 3.6L V6 front, qty 2</b>, scoped to 2015–2023: coil spring, mount, insulators, bump stop and hardware included, gas charged, passive, <b>25.5 in extended / 20.36 in compressed / 5.14 in travel</b>. <b>Not AWD, not V8, and not an adaptive/performance or police suspension claim</b> — confirm your suspension sales code and ride height before ordering. Replace in pairs, alignment after. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'strut-assembly', make: 'Dodge', model: 'Challenger', engine: '3.6L V6', y0: 2015, y1: 2023,
+title: 'Front Strut and Coil Spring Assembly — 2015–2023 Dodge Challenger 3.6L V6 RWD',
+oemBrand: 'Monroe', oemPart: '172665 — complete assembly, gas charged, passive',
+rows: [
+{ brand: 'Monroe', part: '172665', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Monroe', part: '172665', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Monroe', part: '172665 (sold individually, not a pair)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fshock-absorber-and-strut-assembly%2Fmonroe%2Fts172665' }
+],
+companion: 'DRiV/Monroe lists <b>172665 Challenger front qty 2, 3.6L 2012–2016 then 2017–2023 RWD</b>, scoped 2015–2023: spring, mount, insulators, bump stop and hardware included, passive, <b>25.5 in extended / 20.36 in compressed / 5.14 in travel</b>. <b>No V8 or AWD lines</b>, and the indexed table showed no standard-vs-sport suspension footnote — confirm your suspension code and ride height before ordering. Replace in pairs, alignment after. No verified specific listing yet — grey rows.'
+}
+], [9318,9478]);
+RPF_REGISTER("g|1056", [
+{
+partId: 'oil-filter', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Lexus LC 500 (Number HELD; 9.1 qt With Filter)',
+oemBrand: 'Lexus spec', oemPart: 'Oil filter — number HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'Oil filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'Oil filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.441 gives the V8 fill with and without filter (<b>9.1 / 8.4 qt.</b>) but prints <b>no filter part number</b>, and the catalog entry on file ends at 2024 with its number also held — so no 2025 number is carried over or borrowed from the IS 500 or the hybrid. Match by VIN / the element coming out. Drain plug gasket and housing seals HELD. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Toyota Tundra Gas (Number HELD; 7.7 qt With Filter)',
+oemBrand: 'Toyota spec', oemPart: 'Oil filter — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Oil filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Oil filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.560 gives fill with and without filter (<b>7.7 / 7.4 qt.</b>) but prints <b>no filter part number</b>, and the catalog entry on file ends at 2024 — so no 2025 number is carried over from 2022-2024 or borrowed from the hybrid/Sequoia. Match by VIN / the filter coming off. Drain plug gasket HELD. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Lincoln Navigator (Motorcraft Number HELD; 6.0 qt With Filter)',
+oemBrand: 'Lincoln spec', oemPart: 'Oil filter — number HELD',
+rows: [
+{ brand: 'Lincoln spec', part: 'Oil filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lincoln spec', part: 'Oil filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.430 gives <b>6.0 qt including filter</b> and Motorcraft Parts is p.449, but that table page was <b>not directly read this pass</b>, so no number is published. <b>Trap:</b> FL-500-S is the 2018-2024 file number — it is NOT carried into the redesigned 2025 on assumption. Match by VIN / the filter coming out until p.449 is read. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Subaru', model: 'WRX', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Subaru WRX (Number HELD; 4.8 qt With Filter)',
+oemBrand: 'Subaru spec', oemPart: 'Oil filter — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Oil filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Oil filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.424-425, 463 shows the filter in the engine compartment and the 4.8 qt with-filter fill, but prints <b>no filter part number</b>; catalog WRX entry on file ends 2024, so no number is carried into 2025 or borrowed from Outback/Ascent FA24 cars. Hot filter burn warning p.425. Crush washer/drain plug HELD. Confirm by VIN. Grey rows.'
+},
+// Batch 718: Honda Ridgeline 2025 — built 2026-12-11.
+{
+partId: 'oil-filter', make: 'Honda', model: 'Ridgeline', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Honda Ridgeline (Number HELD; Oil Pan Guard on Some Models)',
+oemBrand: 'Honda spec', oemPart: 'Oil filter — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Oil filter (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Oil filter (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.479: change oil and filter per the maintenance message; warm engine, remove fill cap, <b>models with oil pan guard: unscrew bolt A then bolt B and remove the guard</b>, then drain bolt and washer. Pages read print <b>no filter part number</b>, and the catalog entry on file ends at 2023 — no number carried over or borrowed from Pilot/Passport. Drain washer is a job item, number HELD. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Subaru Forester 2.5L (Number HELD; 2019-2024 Number Not Carried Over)',
+oemBrand: 'Subaru spec', oemPart: 'Oil filter — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Oil filter (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Oil filter (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual engine compartment p.495 locates <b>engine oil filter p.497</b>. No Subaru filter number in pages read, and the catalog 2019-2024 entry is <b>not carried into the redesign</b> — bypass/thread claims HELD until Subaru catalog by VIN. Drain gasket is a job item, held with it. Grey rows.'
+}
+], [11840,11864,11892,11950,12002,12076]);
+RPF_REGISTER("g|1209", [
+{
+partId: 'liftgate-support-strut', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Gas Struts — 2025 Buick Enclave (100,000 mi Or 10 Years)',
+oemBrand: 'GM spec', oemPart: 'Hood/body lift support gas struts (each, by position) — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Hood/body lift support gas struts (each, by position) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Hood/body lift support gas struts (each, by position) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.275 gas struts may assist hood/liftgate; p.326: <b>replace hood and/or body lift support gas struts every 100,000 mi or 10 years, whichever first</b>. Inspect for wear/cracks; failing struts are a serious-injury warning. Positions, count and numbers HELD by VIN. Grey rows.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
+title: 'Gas Struts — 2025 Cadillac Escalade (100,000 mi Or 10 Years)',
+oemBrand: 'GM spec', oemPart: 'Hood/body lift support gas struts (each, by position) — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Hood/body lift support gas struts (each, by position) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Hood/body lift support gas struts (each, by position) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.348 gas struts may assist hood/liftgate; p.412 <b>replace hood and/or body lift support gas struts every 100,000 mi or 10 years</b>. Hood gas strut lifts and holds it p.328. Inspect wear/cracks; failing struts are a serious-injury warning. Positions and numbers HELD. Grey rows.'
+},
+{
+partId: 'liftgate-support-strut', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
+title: 'Gas Struts — 2025 GMC Yukon (100,000 mi Or 10 Years)',
+oemBrand: 'GM spec', oemPart: 'Hood/body lift support gas struts (each, by position) — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Hood/body lift support gas struts (each, by position) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Hood/body lift support gas struts (each, by position) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.341 gas struts may assist the hood and/or liftgate; p.404 schedule: <b>replace hood and/or body lift support gas struts every 100,000 mi or 10 years</b>. Inspect periodically for wear, cracks or damage and for weak hold-open force; a failing strut is a serious-injury warning p.341. Positions and numbers HELD. Grey rows.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Cadillac', model: 'Escalade', y0: 2026, y1: 2026,
+title: 'Gas Struts — 2026 Cadillac Escalade (100,000 mi Or 10 Years — Verified for 2026; Numbers HELD)',
+oemBrand: 'GM spec', oemPart: 'Hood/body lift support gas struts (each, by position) — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Hood/body lift support gas struts (each, by position) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Hood/body lift support gas struts (each, by position) — numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the 2026 schedule (p.391) prints <b>replace hood and/or body lift support gas struts every 100,000 mi or 10 years</b>, and the Vehicle Care section covers the hood/liftgate gas struts that lift and hold those panels open. Inspect for wear/cracks; a failing strut is a serious-injury warning. Positions and numbers HELD. Grey rows.'
+}
+], [12986,13317,14321,19428]);
+RPF_REGISTER("g|1565", [
+{
+partId: 'ac-compressor-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'A/C Compressor Oil — 2026 Honda Accord Hybrid (ND-OIL 11 POE, 7.32–8.24 cu-in — Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity',
+rows: [
+{ brand: 'Honda spec', part: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): the hybrid\'s A/C compressor lubricant is <b>ND-OIL 11 (POE)</b>, total quantity <b>7.32–8.24 cu-in (120–135 cm3)</b> — the same figures this catalog\'s live 2025 Accord Hybrid entry carries, here confirmed in the 2026 book. The quantity is the TOTAL system charge, not a top-up amount; how much goes back in depends on which component was replaced. The gas car\'s oil is RB100EV-01 — a different oil for a belt-driven compressor. Grey rows.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'A/C Compressor Oil — 2026 Honda Civic Hybrid (ND-OIL 11 POE, 7.32–8.24 cu-in — Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity',
+rows: [
+{ brand: 'Honda spec', part: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): the hybrid\'s A/C compressor lubricant is <b>ND-OIL 11 (POE)</b>, total quantity <b>7.32–8.24 cu-in (120–135 cm3)</b>. The quantity is the TOTAL system charge, not a top-up amount; how much goes back in depends on which component was replaced. The gas car\'s oil is ND-OIL 14 — a different oil for its compressor. Grey rows.'
+}
+], [17783,17951]);
+RPF_REGISTER("g|1587", [
+{
+partId: 'engine-oil', make: 'Ram', model: '1500', engine: '5.7L Hemi V8', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Ram 1500 5.7L HEMI V8 (SAE 0W-20 MS-6395 Full Synthetic, 7 qt With Filter, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar SAE 0W-20 full synthetic MS-6395 — 7 qt (6.6 L) with filter',
+rows: [
+{ brand: 'Mopar spec', part: 'Mopar SAE 0W-20 full synthetic MS-6395 — 7 qt (6.6 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Mopar SAE 0W-20 full synthetic MS-6395 — 7 qt (6.6 L) with filter', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual\'s Fluids table (p.369) groups <b>Engine Oil — 3.6L and 5.7L</b> on <b>Mopar SAE 0W-20 Full Synthetic meeting MS-6395, API Starburst</b>, and Capacities (p.372) prints <b>5.7L engine oil with filter 7 qt (6.6 L)</b> — a NEW line that did not exist in the 2025 book. This engine HAS a dipstick (pp.313, 315-316). <b>Carry note:</b> the viscosity and capacity match the 2019-2024 HEMI figures in this catalog, but they are headlined here because the 2026 book itself prints them, not because they were carried. <b>Trap:</b> older HEMI 5W-20 advice belongs to pre-2019 trucks. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Dodge', model: 'Durango', engine: '5.7L V8', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Dodge Durango 5.7L HEMI V8 (0W-20 MS-6395, 7 qt With Filter)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar SAE 0W-20 full synthetic MS-6395 — 7 qt (6.6 L) with filter',
+rows: [
+{ brand: 'Mopar spec', part: 'Mopar SAE 0W-20 full synthetic MS-6395 — 7 qt (6.6 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Mopar SAE 0W-20 full synthetic MS-6395 — 7 qt (6.6 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2026 Dodge Durango Owner\'s Manual 26_WD_OM_EN_USC (First Edition, © FCA US LLC; official book read via disclosed mirror at manua.ls — Mopar\'s own manual access is a sign-in selector) p.279: <b>5.7L engine oil with filter 7 qt (6.6 L)</b>; oil selection grouped with the 3.6L at p.234 → p.276 (0W-20 MS-6395, API Starburst — see the 3.6L entry for the mirror-page disclosure). <b>Trap:</b> older 5.7L habit was 5W-20 — the current Durango books print 0W-20. Cap 10,000 mi / 12 months / 350 hours. Grey rows.'
+}
+], [19059,21963]);
+RPF_REGISTER("g|1606", [
+{
+partId: 'front-brake-rotors', make: 'Ford', model: 'Mustang', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Ford Mustang (Rotor Dimensions Verified for 2026 in Ford Media Specifications; Number HELD)',
+oemBrand: 'Motorcraft / Brembo', oemPart: 'HELD — see companion (dimensions verified for 2026)',
+rows: [
+{ brand: 'Motorcraft / Brembo', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft / Brembo', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications print front rotors at <b>320 x 30 mm (EcoBoost, dual-piston floating caliper), 352 x 32 mm (GT, 4-piston fixed), 390 x 36 mm (GT Performance Package and Dark Horse, Brembo 6-piston fixed)</b> — all vented discs. <b>Held honestly:</b> no Ford or Brembo catalog line read this run pinned a rotor part number to a named 2026 package, so no number is printed. Measure the fitted rotor and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Ford', model: 'Mustang', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Ford Mustang (Rotor Dimensions Verified for 2026 in Ford Media Specifications; Number HELD)',
+oemBrand: 'Motorcraft / Brembo', oemPart: 'HELD — see companion (dimensions verified for 2026)',
+rows: [
+{ brand: 'Motorcraft / Brembo', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft / Brembo', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications print rear rotors at <b>320 x 12 mm (EcoBoost), 350 x 26 mm (GT), 355 x 28 mm (GT Performance Package and Dark Horse)</b> — vented discs. <b>Held honestly:</b> no primary source read this run pinned a rear rotor part number to a named 2026 package, so no number is printed. Measure the fitted rotor and confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Ford F-250 Super Duty (363 x 38 mm Verified for 2026 in Ford Media Specifications; Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion (dimensions verified for 2026)',
+rows: [
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications print the F-250/F-350 front brakes as <b>363 x 38 mm vented rotors, sliding dual-piston calipers, 60 mm pistons</b>, electronically controlled 4-wheel discs with ABS. The F-450\'s larger 391 x 39 mm rotor in the same table is a different truck and is NOT claimed here. <b>Held honestly:</b> no primary source read this run pinned a front rotor part number to the 2026 F-250, so none is printed — measure the fitted rotor and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Ford F-250 Super Duty (363 x 20 mm Verified for 2026 in Ford Media Specifications; Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion (dimensions verified for 2026)',
+rows: [
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications print the F-250/F-350 rear brakes as <b>363 x 20 mm vented rotors, sliding dual-piston calipers, 51 mm pistons</b>. The F-450\'s 400 x 20 mm rear rotor in the same table is NOT claimed here. <b>Held honestly:</b> no primary source read this run pinned a rear rotor part number to the 2026 F-250, so none is printed — measure and confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Ford', model: 'F-350 Super Duty', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Ford F-350 Super Duty (363 x 38 mm Verified for 2026 in Ford Media Specifications; Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion (dimensions verified for 2026)',
+rows: [
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications head their brake column <b>\'F-250 and F-350\' jointly</b> and print the front brakes as <b>363 x 38 mm vented rotors, sliding dual-piston calipers, 60 mm pistons</b>, electronically controlled 4-wheel discs with ABS — so this dimension is verified for the F-350 in its own column, not borrowed from an F-250-only figure. The F-450\'s larger 391 x 39 mm rotor in the next column is a different truck and is NOT claimed here. <b>Held honestly:</b> no primary source read this run pinned a front rotor part number to the 2026 F-350, so none is printed — measure the fitted rotor and confirm by VIN, SRW or DRW. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Ford', model: 'F-350 Super Duty', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Ford F-350 Super Duty (363 x 20 mm Verified for 2026 in Ford Media Specifications; Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion (dimensions verified for 2026)',
+rows: [
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications head their brake column <b>\'F-250 and F-350\' jointly</b> and print the rear brakes as <b>363 x 20 mm vented rotors, sliding dual-piston calipers, 51 mm pistons</b> — verified for the F-350 in its own column. The F-450\'s 400 x 20 mm rear rotor in the next column is NOT claimed here. <b>Held honestly:</b> no primary source read this run pinned a rear rotor part number to the 2026 F-350, so none is printed — measure and confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Ford', model: 'F-450 Super Duty', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Ford F-450 Super Duty (391 x 39 mm Verified for 2026 in the F-450 Column of Ford Media Specifications; Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion (dimensions verified for 2026)',
+rows: [
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications give the F-450 its OWN brake column: front brakes <b>391 x 39 mm vented rotors, sliding dual-piston calipers, 61 mm pistons</b>, electronically controlled 4-wheel discs with ABS. <b>The F-250/F-350 column\'s 363 x 38 mm rotor is a smaller truck\'s brake and is NOT claimed here — an F-350 rotor does not fit this truck.</b> <b>Held honestly:</b> no primary source read this run pinned a front rotor part number to the 2026 F-450, so none is printed — measure the fitted rotor and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Ford', model: 'F-450 Super Duty', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Ford F-450 Super Duty (400 x 20 mm Verified for 2026 in the F-450 Column of Ford Media Specifications; Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'HELD — see companion (dimensions verified for 2026)',
+rows: [
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'HELD — see companion (dimensions verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications\' F-450 column prints the rear brakes as <b>400 x 20 mm vented rotors, sliding dual-piston calipers, 64 mm pistons</b> — the largest rear brake in the Super Duty pickup line. <b>The F-250/F-350 column\'s 363 x 20 mm rear rotor is NOT claimed here.</b> <b>Held honestly:</b> no primary source read this run pinned a rear rotor part number to the 2026 F-450, so none is printed — measure and confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [19438,19439,19693,19694,19735,19736,19903,19904]);
+RPF_REGISTER("g|1776", [
+{
+partId: 'tire-mobility-kit', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Tire Mobility Kit — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
+oemBrand: 'Hyundai spec', oemPart: 'Tire Mobility Kit (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Tire Mobility Kit (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Tire Mobility Kit (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Hyundai USA 2026 IONIQ 5 Specifications page (hyundaiusa.com compare-specs, read first-hand this run): <b>Tire Mobility Kit (replaces spare tire), standard on every 2026 trim</b> — this car carries a mobility kit, not a spare. Kit, sealant bottle and compressor numbers are not printed on the specs page: HELD by VIN. Sealant has a shelf life — check the bottle date before relying on the kit. Grey rows.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Tire Mobility Kit — 2026 Cadillac Vistiq',
+oemBrand: 'GM spec', oemPart: 'Tire mobility kit (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Tire mobility kit (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Tire mobility kit (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Live spare-tire entry verifies plainly: <b>no spare, no tire-changing equipment, no place to store a tire; self-sealing tires are the factory answer</b>, and TPMS context requires <b>GM approved sealant only</b>. Whether a given car carries a separate inflator/sealant kit, and any kit number, is HELD by VIN — do not sell a generic kit as the factory kit. Grey rows.'
+}
+], [22042,22350]);
+RPF_REGISTER("g|1790", [
+{
+partId: 'wiper-blades-rear', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Rear Wiper Blade — 2026 Toyota bZ4X (Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Rear wiper blade (each, by VIN) — size HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Rear wiper blade (each, by VIN) — size HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Rear wiper blade (each, by VIN) — size HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Toyota primary source read this run confirms a rear wiper or prints a rear blade size for the 2026 car, so neither is claimed — confirm the rear wiper\'s presence and blade size on the actual car before ordering. Never borrow a size from a Solterra or an earlier bZ4X listing. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Rear Wiper Blade — 2026 Cadillac Vistiq',
+oemBrand: 'GM spec', oemPart: 'Rear wiper blade (each, by VIN) — size HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear wiper blade (each, by VIN) — size HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear wiper blade (each, by VIN) — size HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Live wiper-blades entry verifies a <b>rear intermittent wiper</b> on this car; the manual prints no rear blade length and defers to the dealer, so the size is HELD — measure the blade coming off. Never borrow a Lyriq rear blade length on Cadillac-EV logic. Grey rows.'
+}
+], [22227,22345]);
+RPF_REGISTER("g|1791", [
+{
+partId: 'washer-reservoir', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Washer Reservoir — 2026 Toyota bZ4X (Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Washer reservoir (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Washer reservoir (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Washer reservoir (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Toyota primary source read this run prints a washer-reservoir number or capacity for the 2026 car. Reservoir, cap and level-sensor splits are by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'washer-reservoir', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Washer Reservoir — 2026 Toyota Crown Signia (2.5L Hybrid)',
+oemBrand: 'Toyota spec', oemPart: 'Washer reservoir (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Washer reservoir (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Washer reservoir (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Toyota primary source read this run prints a reservoir number or capacity for the 2026 Crown Signia. Reservoir, cap, level sensor and pump are often separate pieces — confirm which piece is needed on the actual car before ordering by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'washer-reservoir', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Washer Reservoir — 2026 Cadillac Vistiq',
+oemBrand: 'GM spec', oemPart: 'Washer reservoir (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Washer reservoir (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Washer reservoir (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Live washer-fluid entry verifies the fluid rules (freeze-rated automotive fluid, no water-repellent coating, fill 3/4 in deep cold; capacity HELD). Reservoir and cap numbers are likewise HELD by VIN — no GM source read this run prints them. Grey rows.'
+},
+{
+partId: 'washer-reservoir', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Washer Reservoir — 2025 Toyota bZ4X (Number HELD)',
+oemBrand: 'Toyota', oemPart: 'Washer reservoir (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Washer reservoir (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Washer reservoir (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no washer reservoir part number or capacity naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so neither is printed. <b>Context:</b> reservoir, cap and any level-sensor splits are by VIN — match the reservoir removed. <b>Carried, labelled:</b> the live 2026 bZ4X washer-reservoir entry holds this same part on this same basis, and the live 2024 washer-fluid entry carries the fluid rule for the system this reservoir serves (washer fluid only); carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
+}
+], [22230,22310,22349,25731]);
+RPF_REGISTER("g|1822", [
+{
+partId: 'wiper-blades-front', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
+title: 'Front Wiper Blades — 2026 Volkswagen Golf GTI (Rain-Sensing Wipers Verified; Sizes HELD)',
+oemBrand: 'Volkswagen spec', oemPart: 'Wiper blades (front pair, by VIN) — 2026 sizes HELD',
+rows: [
+{ brand: 'Volkswagen spec', part: 'Wiper blades (front pair, by VIN) — 2026 sizes HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'Wiper blades (front pair, by VIN) — 2026 sizes HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run): <b>automatic rain-sensing windshield wipers are standard on every 2026 trim</b> — the system exists, but no source read this run prints 2026 blade sizes or numbers, so both are HELD. The only GTI wiper numbers in this catalog cover 2018-2019 Mk7 cars and no Mk7 blade number or size is carried across generations. Match the blades coming off the car or confirm by VIN before ordering. Grey rows.'
+},
+{
+partId: 'wiper-blades-front', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
+title: 'Front Wiper Blades — 2026 Subaru BRZ (2026 Sizes HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Wiper blades (front pair, by VIN) — 2026 sizes HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Wiper blades (front pair, by VIN) — 2026 sizes HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Wiper blades (front pair, by VIN) — 2026 sizes HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
+}
+], [22661,22774]);

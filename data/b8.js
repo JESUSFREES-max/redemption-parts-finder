@@ -1,0 +1,735 @@
+RPF_REGISTER("g|54", [
+{
+partId: 'cabin-air-filter', make: 'Jeep', model: 'Wrangler', engine: '3.6L V6', y0: 2019, y1: 2023,
+title: 'Cabin Air Filter — 2019–2023 Jeep Wrangler JL (3.6L V6)',
+oemBrand: 'Mopar (OEM)', oemPart: '68301863AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68301863AA', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/315007528774?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12450', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/800915622655?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP10371', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/394665520590?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The JL cabin filter is NOT the same as the older JK Wrangler\'s — order by the JL number <b>68301863AA</b>.'
+},
+{
+partId: 'cabin-air-filter', make: 'Jeep', model: 'Wrangler', engine: '2.0L Turbo', y0: 2019, y1: 2023,
+title: 'Cabin Air Filter — 2019–2023 Jeep Wrangler JL (2.0L Turbo)',
+oemBrand: 'Mopar (OEM)', oemPart: '68301863AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68301863AA', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/315007528774?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12450', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/800915622655?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP10371', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/394665520590?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The JL cabin element is not engine-specific — Baldwin\'s catalog names the Wrangler 2.0L for Mopar <b>68301863AA</b>. It is NOT the older JK Wrangler\'s filter.'
+},
+{
+partId: 'cabin-air-filter', make: 'Jeep', model: 'Gladiator', y0: 2020, y1: 2022,
+title: 'Cabin Air Filter — 2020–2022 Jeep Gladiator JT (3.6L V6)',
+oemBrand: 'Mopar (OEM)', oemPart: '68301863AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68301863AA', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/315007528774?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12450', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/800915622655?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP10371', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/394665520590?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Mopar <b>68301863AA</b> — Baldwin and WIX catalog data name the Gladiator 3.6L for this number in 2020–2022. <b>Scope warning:</b> this entry stops at 2022 — the Gladiator\'s Mopar cabin number was superseded (68535621AA, then 68565698AA) and the changeover year is not pinned by a primary source, so 2023+ is held rather than guessed.'
+},
+{
+partId: 'cabin-air-filter', make: 'Jeep', model: 'Wrangler', engine: '2.0L Turbo', y0: 2021, y1: 2024,
+title: 'Cabin Air Filter — 2021–2024 Jeep Wrangler JL (2.0L Turbo: Mopar 68301863AA)',
+oemBrand: 'Mopar (OEM)', oemPart: '68301863AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68301863AA', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: '68301863AA', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — carried from this catalog\'s Batch 15 verification: the JL cabin element is not engine-specific, and Baldwin\'s catalog names the Wrangler 2.0L for <b>Mopar 68301863AA</b>; the element sits behind the glove box. <b>It is NOT the older JK Wrangler\'s filter</b> — the JK element is a different part and does not fit the JL housing. A clogged cabin element cuts HVAC airflow before it smells — replace on the maintenance schedule and sooner in dusty or smoky use. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Jeep', model: 'Wrangler', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Jeep Wrangler (Mopar 68301863AA — Carried from the Live Catalog\'s JL Entry)',
+oemBrand: 'Mopar', oemPart: '68301863AA',
+rows: [
+{ brand: 'Mopar', part: '68301863AA', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar', part: '68301863AA', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> cabin filter <b>68301863AA</b>, carried from this catalog\'s live JL entries — labelled carried for 2026, confirm by VIN. <b>Open point kept from the live 2025 entry:</b> one-piece vs two-piece fitment was not settled there, so check what comes out before ordering a second piece. The JK Wrangler\'s cabin filter is a different part. Grey rows.'
+}
+], [111,496,500,8307,18092]);
+RPF_REGISTER("g|109", [
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '2.7L EcoBoost', y0: 2015, y1: 2020,
+title: 'Cabin Air Filter — 2015–2020 Ford F-150 (2.7L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-92 (KL3Z-19N619-AA)', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP10266', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12150', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. Ford’s manuals for these years list <b>FP-79</b>; Ford now services the same filter as <b>FP-92</b> (KL3Z-19N619-AA) — order FP-92. WIX WP10266 is the particulate version; WP10653 is the carbon version.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'Expedition', y0: 2022, y1: 2024,
+title: 'Cabin Air Filter — 2022–2024 Ford Expedition (3.5L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: "Motorcraft", part: "FP-92 (KL3Z-19N619-AA)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The 2022–2024 Expedition manuals list Motorcraft <b>FP-92</b> — a CHANGE from the 2018–2021 trucks\' FP-79 (Ford services the FP-79 filter as FP-92, KL3Z-19N619-AA). <b>Trap:</b> a dealer page listing FP-130 for this generation contradicts the manuals read directly — do not use it.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2023, y1: 2023,
+title: 'Cabin Air Filter — 2023 Ford F-250/F-350 Super Duty',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The 2023 Super Duty manual lists Motorcraft <b>FP-92</b> in its 7.3L and 6.7L diesel tables — a CHANGE from the 2020–2022 trucks\' FP-79. (The 2023 manual\'s 6.8L table omits the cabin row; the cab and filter housing are shared across the line.) <b>Trap:</b> 2024 trucks already moved on to FP-119 — see that entry.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Ford F-250/F-350 Super Duty',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The 2025 Super Duty manual (Edition 202409) lists Motorcraft <b>FP-92</b> for every engine — Ford went BACK to FP-92 for 2025 after a single year of FP-119 on the 2024 trucks (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024, FP-92 again for 2025). Do not order FP-119 for a 2025 truck. WIX WP10266 and FRAM CF12150 are the maker crosses carried from the verified 2023 FP-92 entry.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2023, y1: 2023,
+title: 'Cabin Air Filter — 2023 Ford F-350 Super Duty',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The 2023 Super Duty manual lists Motorcraft <b>FP-92</b> in its 7.3L and 6.7L diesel tables — a CHANGE from the 2020–2022 trucks\' FP-79. (The 2023 manual\'s 6.8L table omits the cabin row; the cab and filter housing are shared across the line.) <b>Trap:</b> 2024 trucks already moved on to FP-119 — see that entry.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Ford F-350 Super Duty',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The 2025 Super Duty manual (Edition 202409) lists Motorcraft <b>FP-92</b> for every engine — Ford went BACK to FP-92 for 2025 after a single year of FP-119 on the 2024 trucks (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024, FP-92 again for 2025). Do not order FP-119 for a 2025 truck. WIX WP10266 and FRAM CF12150 are the maker crosses carried from the verified 2023 FP-92 entry.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-450 Super Duty', y0: 2023, y1: 2023,
+title: 'Cabin Air Filter — 2023 Ford F-450 Super Duty',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The 2023 Super Duty manual lists Motorcraft <b>FP-92</b> in its 7.3L and 6.7L diesel tables, and the manual covers the F-450 by name with no model exception. <b>Trap:</b> 2024 trucks moved to FP-119 — see that entry.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-450 Super Duty', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Ford F-450 Super Duty',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The 2025 Super Duty manual (Edition 202409) lists Motorcraft <b>FP-92</b> for every engine, and the manual covers the F-450 by name with no model exception — Ford went BACK to FP-92 for 2025 after a single year of FP-119 on the 2024 trucks (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024, FP-92 again for 2025). Do not order FP-119 for a 2025 truck. WIX WP10266 and FRAM CF12150 are the maker crosses carried from the verified 2023 FP-92 entry.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-550 Super Duty', y0: 2023, y1: 2023,
+title: 'Cabin Air Filter — 2023 Ford F-550 Super Duty',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The 2023 Super Duty manual lists Motorcraft <b>FP-92</b> in its 7.3L and 6.7L diesel tables, and the manual covers the F-550 by name with no model exception. <b>Trap:</b> 2024 trucks moved to FP-119 — see that entry.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-550 Super Duty', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Ford F-550 Super Duty',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: "Motorcraft", part: "FP-92", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FP-92+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WP10266", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10266+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12150", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12150+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The 2025 Super Duty manual (Edition 202409) lists Motorcraft <b>FP-92</b> for every engine, and the manual covers the F-550 by name with no model exception — Ford went BACK to FP-92 for 2025 after a single year of FP-119 on the 2024 trucks (FP-79 to 2022, FP-92 for 2023, FP-119 for 2024, FP-92 again for 2025). Do not order FP-119 for a 2025 truck. WIX WP10266 and FRAM CF12150 are the maker crosses carried from the verified 2023 FP-92 entry.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', y0: 2022, y1: 2024,
+title: 'Cabin Air Filter — 2022–2024 Ford F-150',
+oemBrand: 'Ford (Motorcraft)', oemPart: 'FP-92',
+rows: [
+{ brand: 'Ford (Motorcraft)', part: 'FP-92', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' },
+{ brand: 'Ford (Motorcraft)', part: 'FP-92', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — Motorcraft <b>FP-92</b> (Ford KL3Z-19N619-AA), the number the 2022–2024 F-150 manuals print; it supersedes the 2021 truck\'s FP-79. All F-150 engines share this cabin filter. The premium FPP92 variant is a different Motorcraft line — this entry is the standard FP-92.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2022, y1: 2024,
+title: 'Cabin Air Filter — 2022–2024 Ford F-150 Lightning (Motorcraft FP-92)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'FP-92', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'FP-92', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' }
+],
+companion: 'The Motorcraft Parts table in the F-150 Lightning Owner\'s Manual lists the cabin air filter as <b>FP-92</b> (Ford engineering number KL3Z-19N619-AA) — the electric truck shares its cab and HVAC box with the gas F-150, and this is the same filter. It sits behind the glove compartment, and Ford\'s schedule replaces it <b>every 20,000 miles</b>, sooner in dust — a work truck on gravel and job sites plugs it early. <b>Trap:</b> do not let the shared cab talk you into gas-truck engine parts — this filter is one of the few things that genuinely carries over; the Lightning has no engine air filter at all. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Ford F-150 Lightning (Motorcraft FP-92)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'FP-92',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'Motorcraft FP-92', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'Motorcraft FP-92', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 manual p.433 Motorcraft Parts - Battery Electric Vehicle: <b>cabin air filter FP-92</b>, read in the 2025 book itself, not carried from the 2022-2024 entry. Replace every 20,000 mi, sooner in dust (p.559). No engine air filter exists. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Ford F-150, All Engines (Motorcraft FP-92 — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'FP-92',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-92', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FP-92', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Behind the glove box. <b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): every Motorcraft Parts table in the book prints <b>FP-92</b>. <b>History, disclosed:</b> the 2021 book printed FP-79 and Ford superseded it to FP-92 (the 2022-2024 book number, per this catalog\'s live entries) — for a 2026 truck FP-92 is the book number, not a carry. The 2026 schedule replaces the cabin air filter every 20,000 mi. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Ford F-250 Super Duty (Motorcraft FP-92 in All Three Engine Tables, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Motorcraft', oemPart: 'FP-92',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-92', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FP-92', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Number <b>verified for 2026</b>: <b>Motorcraft FP-92</b> is printed in ALL THREE Motorcraft Parts tables of the genuine 2026 owner\'s manual (6.7L diesel p.491, 6.8L gasoline p.492, 7.3L gasoline p.493) — one cabin filter for every 2026 F-250 engine. History on this generation, stated so the trap is visible: FP-92 (2023), FP-119 (2024 only), FP-92 again (2025 and now 2026) — do not extend the 2024 FP-119 into 2026. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Ford F-350 Super Duty (Motorcraft FP-92 in All Three Engine Tables, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Motorcraft', oemPart: 'FP-92',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-92', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FP-92', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Number <b>verified for 2026</b>: <b>Motorcraft FP-92</b> is printed in ALL THREE Motorcraft Parts tables of the genuine 2026 owner\'s manual (6.7L diesel p.491, 6.8L gasoline p.492, 7.3L gasoline p.493) — one cabin filter for every 2026 F-350 engine. History on this generation, stated so the trap is visible: FP-92 (2023), FP-119 (2024 only), FP-92 again (2025 and now 2026) — do not extend the 2024 FP-119 into 2026. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-450 Super Duty', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Ford F-450 Super Duty (Motorcraft FP-92 in the 2026 Diesel Table, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Motorcraft', oemPart: 'FP-92',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-92', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FP-92', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Number <b>verified for 2026</b>: <b>Motorcraft FP-92</b> is printed in the 6.7L Diesel Motorcraft Parts table of the genuine 2026 owner\'s manual — the only engine table an F-450 pickup uses. History on this generation, stated so the trap is visible: FP-92 (2023), FP-119 (2024 only), FP-92 again (2025 and now 2026) — do not extend the 2024 FP-119 into 2026. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ford', model: 'F-550 Super Duty', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Ford F-550 Super Duty (Motorcraft FP-92, Verified for 2026 in Ford\'s Maintenance Schedule)',
+oemBrand: 'Motorcraft', oemPart: 'FP-92',
+rows: [
+{ brand: 'Motorcraft', part: 'FP-92', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FP-92', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Filter number <b>verified for 2026</b> in Ford\'s 2026 Super Duty maintenance schedule as published by Ford dealers (read first-hand this run): <b>Motorcraft FP-92, replaced every 20,000 miles</b>. The genuine 2026 manual covers the job itself — What Is the Cabin Air Filter / Replacing the Cabin Air Filter, p.156 — the same cab serves the chassis cab, so the pickup-cab filter carries to the F-550. Grey rows.'
+}
+], [269,932,948,950,989,991,1016,1018,1025,1027,1172,3028,10665,17543,19703,19745,19913,20063]);
+RPF_REGISTER("g|119", [
+{
+partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Tiguan', y0: 2021, y1: 2021,
+title: 'Cabin Air Filter — 2021 Volkswagen Tiguan (2.0L TSI)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0-819-669',
+rows: [
+{ brand: 'Volkswagen (OEM)', part: '5Q0-819-669', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5Q0-819-669+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. Volkswagen of America\'s own fluid/capacity chart for the 2021 Tiguan lists a single cabin filter: <b>5Q0-819-669</b> (the number the 2019 chart calls the odor & allergen filter). Scoped to 2021 only — 2020 and 2022 are held until their own VW charts are verified.'
+},
+{
+partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2022,
+title: 'Cabin Air Filter — 2022 Volkswagen Taos',
+oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0 819 669',
+rows: [
+{ brand: 'Volkswagen (OEM)', part: '5Q0 819 669', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM)', part: '5Q0 819 669', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 26 009', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Charcoal cabin element — <b>VW 5Q0 819 669</b>, the "Dust and Pollen Filter" on Volkswagen Group of America\'s chart for the 2022 Taos (the plain particulate sibling is 5Q0 819 653). Maker cross: <b>MANN CUK 26 009</b> (charcoal; CU 26 009 plain) — MANN\'s product data lists both VW numbers for it. MAHLE cabin cross held (conflicting LAK numbers). Scoped to 2022, the year VW\'s chart names.'
+},
+{
+partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.5T', y0: 2022, y1: 2024,
+title: 'Cabin Air Filter — 2022–2024 Volkswagen Jetta (1.5T)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '5Q0 819 669',
+rows: [
+{ brand: 'Volkswagen (OEM)', part: '5Q0 819 669', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM)', part: '5Q0 819 669', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — VW <b>5Q0 819 669</b>, the charcoal / electronic-regulation element: the only cabin filter in the VWGoA Taos document, listed for the A7 Jetta, and the MANN CUK 26 009 cross is listed for the 2024 Jetta. <b>Note:</b> carryover of the 1.4T car\'s 5Q0 819 644 A to 2022–24 is unverified, so it is not presented as this car\'s standard filter. No verified specific listing yet — grey rows.'
+}
+], [312,1665,2360]);
+RPF_REGISTER("g|175", [
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2021,
+title: 'Engine Air Filter — 2015–2021 Volkswagen Golf GTI (2.0L Turbo)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '5QM-129-620',
+rows: [
+{ brand: 'MANN-FILTER', part: 'C 30 005', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+30+005+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '5QM-129-620', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+5QM-129-620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA11499', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11499+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Mahle', part: '5Q0129620B / LX 3502 (1 engine air filter)', price: 'See today\'s price', where: 'ECS Tuning',
+url: 'https://enthusiastautoholdingseah.onepath.io/KBQWox' }
+],
+companion: 'Panel filter — Volkswagen <b>5QM 129 620</b> (no suffix), the line VW\'s charts print for the GTI in every year read; the 2020/2021 charts ALSO print 5Q0 129 620 B for the same car, and maker crosses treat the two as the same physical element — one filter, no choice to make. MANN <b>C 30 005</b> names the GTI in MANN\'s own guide — first pick. <b>Warnings:</b> 5QM 129 620 <b>B</b> is the base Golf 1.4T / Jetta filter — the suffix matters; the WIX number for this element is still unverified, so no WIX row is published.'
+},
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Golf', engine: '1.8L Turbo', y0: 2015, y1: 2018,
+title: 'Engine Air Filter — 2015–2018 Volkswagen Golf (1.8T)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '5QM-129-620',
+rows: [
+{ brand: 'MANN-FILTER', part: 'C 30 005', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+30+005+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '5QM-129-620', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=VW+5QM-129-620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA11499', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA11499+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Mahle', part: '5Q0129620B / LX 3502 (1 engine air filter)', price: 'See today\'s price', where: 'ECS Tuning',
+url: 'https://enthusiastautoholdingseah.onepath.io/KBQWox' }
+],
+companion: 'Panel filter — VW <b>5QM-129-620</b> (no suffix) from the 1.8L sections of the Golf charts, with MANN C 30 005 and FRAM CA11499 as the maker crosses for this element family. No WIX row is published — three conflicting WIX numbers circulate for this family and none is maker-confirmed for the Golf.'
+},
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2022, y1: 2024,
+title: 'Engine Air Filter — 2022–2024 Volkswagen Golf GTI Mk8 (2.0T)',
+oemBrand: 'Genuine VW/Audi', oemPart: '5QM129620',
+rows: [
+{ brand: 'MANN-FILTER', part: 'C 30 005', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'C 30 005', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '5QM129620', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter — Volkswagen <b>5QM 129 620</b> (no suffix), the line VW\'s own Golf/GTI charts print for the GTI in every year read; the same charts ALSO print 5Q0 129 620 B for this car, and maker crosses treat the two as the same physical element — one filter, no choice to make. MANN <b>C 30 005</b> (292 x 177 mm, 70 mm tall) crosses both GTI numbers and names the Golf VIII in MANN\'s applications — first pick. Note this is NOT the Golf R\'s situation: the R\'s suffix question stays open, but both of the GTI\'s chart numbers land on this one element. <b>Warnings:</b> 5QM 129 620 <b>B</b> is the base Golf 1.4T / Jetta filter — the suffix matters; MANN C 30 004 (80 mm) belongs to the DIESEL numbers 5Q0129620C / 5QM129620A and does NOT fit this car.'
+},
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Volkswagen Golf GTI (5QM129620 — Carried From Live Mk8 Verification)',
+oemBrand: 'Genuine VW/Audi', oemPart: '5QM129620',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '5QM129620', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '5QM129620', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'C 30 005', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'C 30 005', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Disclosure: panel element <b>5QM 129 620</b> (no suffix) is carried from this catalog live 2022-2024 Golf GTI air-filter entry — the line VW own Golf/GTI charts print for the GTI in every year read there; the same charts also print 5Q0 129 620 B and maker crosses treat the two as the same physical element. Maker cross <b>MANN C 30 005</b> names the Golf VIII in MANN applications. The 2025 powertrain is carryover — confirm by VIN. <b>Warnings from the live entry:</b> 5QM 129 620 B is the base Golf 1.4T / Jetta filter (the suffix matters) and MANN C 30 004 belongs to the diesel numbers and does NOT fit. This is the GTI element — do not substitute the Golf R suffix debate for it. Grey rows.'
+}
+], [637,735,1515,16145]);
+RPF_REGISTER("g|228", [
+{
+partId: 'fuel-filter', make: 'Ford', model: 'F-250 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
+title: 'Fuel Filter Kit — 2023–2025 Ford F-250/F-350 Super Duty (6.7L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4625AA',
+rows: [
+{ brand: "Motorcraft", part: "FD-4625AA", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4625AA+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Frame + engine-mounted filter kit. All three manuals\' (2023, 2024, 2025) diesel tables list <b>FD-4625AA</b>. <b>Trap:</b> a dealer page listing FD-4647 for this truck contradicts the manuals — do not use it.'
+},
+{
+partId: 'fuel-filter', make: 'Ford', model: 'F-350 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
+title: 'Fuel Filter Kit — 2023–2025 Ford F-350 Super Duty (6.7L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4625AA',
+rows: [
+{ brand: "Motorcraft", part: "FD-4625AA", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4625AA+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Frame + engine-mounted filter kit. All three manuals\' (2023, 2024, 2025) diesel tables list <b>FD-4625AA</b>. <b>Trap:</b> a dealer page listing FD-4647 for this truck contradicts the manuals — do not use it.'
+},
+{
+partId: 'fuel-filter', make: 'Ford', model: 'F-450 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
+title: 'Fuel Filter Kit — 2023–2025 Ford F-450 Super Duty (6.7L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4625AA',
+rows: [
+{ brand: "Motorcraft", part: "FD-4625AA", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4625AA+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Frame + engine-mounted filter kit. All three manuals\' (2023, 2024, 2025) diesel tables list <b>FD-4625AA</b>. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-450 in its own pages and its Motorcraft tables are keyed by engine with no F-450 exception, so these are the F-450\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. <b>Trap:</b> a dealer page and aftermarket kits citing FD-4647 for this truck contradict both Ford manuals — do not use it.'
+},
+{
+partId: 'fuel-filter', make: 'Ford', model: 'F-550 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
+title: 'Fuel Filter Kit — 2023–2025 Ford F-550 Super Duty (6.7L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FD-4625AA',
+rows: [
+{ brand: "Motorcraft", part: "FD-4625AA", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FD-4625AA+fuel+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Frame + engine-mounted filter kit. All three manuals\' (2023, 2024, 2025) diesel tables list <b>FD-4625AA</b>. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. <b>Trap:</b> a dealer page and aftermarket kits citing FD-4647 for this truck contradict both Ford manuals — do not use it.'
+}
+], [954,995,1015,1024]);
+RPF_REGISTER("g|245", [
+{
+partId: 'engine-air-filter', make: 'Nissan', model: 'Kicks', y0: 2021, y1: 2024,
+title: 'Engine Air Filter — 2021–2024 Nissan Kicks (1.6L)',
+oemBrand: 'Nissan (OEM)', oemPart: '16546-5RB1A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '16546-5RB1A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '16546-5RB1A', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WA10908', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter in the engine airbox — Nissan <b>16546-5RB1A</b> for the facelift Kicks (WIX WA10908 is the maker cross). The pre-facelift cars (2018–2020) list an earlier number, 16546-5RA0A — check the number on your old filter if your Kicks is a 2021 built early in the run.'
+},
+{
+partId: 'engine-air-filter', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
+title: 'Engine Air Filter — 2020–2025 Nissan Versa (1.6L)',
+oemBrand: 'Nissan (OEM)', oemPart: '16546-5RB1A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '16546-5RB1A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '16546-5RB1A', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WA10908', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter in the engine airbox — Nissan <b>16546-5RB1A</b> for the 2020–2025 Versa 1.6L (WIX WA10908 is the maker cross named for this car). The older Versa (2012–2019) uses a different element — do not carry its number over.'
+},
+{
+partId: 'engine-air-filter', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2020, y1: 2025,
+title: 'Engine Air Filter — 2020–2025 Nissan Versa 1.6L (Nissan 16546-5RB1A)',
+oemBrand: 'Nissan (OEM)', oemPart: '16546-5RB1A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '16546-5RB1A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '16546-5RB1A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Panel filter in the engine airbox. <b>16546-5RB1A</b> is carried from this catalog\'s existing verified 2020–2025 Versa air-filter entry (Batch 110; WIX WA10908 is the maker cross named for this car); the owner manuals do not print an air-filter number, so none is sourced from them. <b>Trap:</b> the older Versa (2012–2019) uses a different element — do not carry its number over to this generation. Seat the panel fully and latch the airbox before starting. No verified specific listing yet — grey rows.'
+}
+], [1161,1164,8775]);
+RPF_REGISTER("g|340", [
+{
+partId: 'cabin-air-filter', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
+title: 'Cabin Air Filter — 2018–2026 Volvo XC60 (all engines)',
+oemBrand: 'Volvo (OEM)', oemPart: '31407748 (multi / activated carbon)',
+rows: [
+{ brand: 'Volvo (OEM)', part: '31407748 (Multi Filter)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM)', part: '31407748 (Multi Filter)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The filter sits under the passenger side of the dash. Volvo sells TWO filters for this same housing: the <b>multi filter 31407748</b> (activated carbon — the one headlined here; dealer sites show it superseded by <b>32462532</b>) and the standard particle filter <b>31407747</b> — either drops in, the carbon one is the better buy. <b>Trap:</b> cars equipped with Volvo\'s Advanced Air Cleaner use a DIFFERENT filter — order by VIN if your car has it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Volvo', model: 'XC90', y0: 2016, y1: 2024,
+title: 'Cabin Air Filter — 2016–2024 Volvo XC90 (T5 / T6 / B5 / B6)',
+oemBrand: 'Volvo (OEM)', oemPart: '31407748 (multi / activated carbon)',
+rows: [
+{ brand: 'Volvo (OEM)', part: '31407748 (Multi Filter)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM)', part: '31407748 (Multi Filter)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The filter sits under the passenger side of the dash. Volvo sells TWO filters for this same XC90 housing: the <b>multi filter 31407748</b> (activated carbon — the one headlined here; dealer sites show it superseded by <b>32462532</b>) and the standard particle filter <b>31407747</b> — either drops in, the carbon one is the better buy. <b>Trap:</b> cars equipped with Volvo\'s Advanced Air Cleaner use a DIFFERENT filter — order by VIN if your car has it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Volvo XC90 (Volvo Multi Filter 31407748)',
+oemBrand: 'Volvo (OEM)', oemPart: '31407748 (multi / activated carbon)',
+rows: [
+{ brand: 'Volvo (OEM)', part: '31407748 (Multi Filter)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo (OEM)', part: '31407748 (Multi Filter)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Volvo <b>multi filter 31407748</b> (activated carbon) — already verified for the XC90 by name in this catalog (live 2016-2024 entry, dealer catalog data on XC90 2016+; the standard particle filter for the same housing is 31407747, and dealer sites show 31407748 superseded by 32462532). Disclosure: the 2025 books print no cabin filter number, so the number stands on the catalog\'s earlier XC90-by-name verification. <b>Trap:</b> cars with Volvo\'s Advanced Air Cleaner use a DIFFERENT filter — the 2025 books describe that air-cleaning system, so order by VIN if the car has it. Grey rows.'
+}
+], [2018,2056,15358]);
+RPF_REGISTER("g|353", [
+{
+partId: 'differential-fluid', make: 'Genesis', model: 'G70', y0: 2024, y1: 2024,
+title: 'Rear Differential Fluid (GL-5 75W-85) — 2024 Genesis G70',
+oemBrand: 'Genesis (OEM spec)', oemPart: 'Hypoid Gear Oil API GL-5 SAE 75W-85',
+rows: [
+{ brand: 'Genesis (OEM)', part: 'Hypoid Gear Oil API GL-5 SAE 75W-85', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM)', part: 'Hypoid Gear Oil API GL-5 SAE 75W-85', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2024 G70 manual\'s lubricants table, read directly: rear differential <b>without LSD — 1.2 L (2.5T) / 1.3 L (3.3T)</b> of HYPOID GEAR OIL <b>API GL-5 SAE 75W/85</b> (SK HK SYN GEAR OIL 75W85 or equivalent); <b>with LSD — 1.3 / 1.4 L</b> of the LSD-spec 75W85 (SK HK JL SYN LSD GEAR OIL 75W85 PLUS or SYN GEAR OIL 75W85 FM PLUS) — the LSD car needs the friction-modified oil, the open-diff oil is not a substitute. Front differential (AWD) takes 0.7 L of the same GL-5 75W-85. Scoped to 2024 — the only G70 manual whose differential table was read this pass; earlier years are held, not assumed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Genesis', model: 'G80', y0: 2017, y1: 2020,
+title: 'Differential / Transfer Case Fluid — 2017–2020 Genesis G80',
+oemBrand: 'Genesis (OEM spec)', oemPart: 'Hypoid Gear Oil API GL-5 SAE 75W/85',
+rows: [
+{ brand: 'Genesis (OEM)', part: 'Hypoid Gear Oil API GL-5 SAE 75W/85', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM)', part: 'Hypoid Gear Oil API GL-5 SAE 75W/85', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the G80 manual\'s lubricants table: front (AWD) and rear differentials take <b>HYPOID GEAR OIL API GL-5 SAE 75W/85</b> (SK HK SYN GEAR OIL 75W85 or equivalent) — front <b>0.74 US qt</b>, rear <b>1.48 US qt</b>. The AWD transfer case is separate: <b>0.65 US qt of SHELL TF0870B</b> — do not put gear oil in the transfer case or ATF in the differentials. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+title: 'Front Differential Oil (AWD) — 2022–2025 Genesis GV70 (GL-5 75W/85)',
+oemBrand: 'Genesis (OEM spec)', oemPart: 'Hypoid gear oil API GL-5, SAE 75W/85',
+rows: [
+{ brand: 'Genesis (OEM spec)', part: 'Hypoid gear oil API GL-5 SAE 75W/85', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM spec)', part: 'Hypoid gear oil API GL-5 SAE 75W/85', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry, AWD cars only — the GV70 owner manual\'s lubricants table (read directly) specifies <b>hypoid gear oil API GL-5, SAE 75W/85</b> (SK HK Syn Gear Oil 75W85 FM Plus or equivalent) for the front differential, capacity <b>0.71 ± 0.026 US qt (0.67 L)</b>. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Genesis', model: 'GV70', y0: 2022, y1: 2025,
+title: 'Rear Differential Oil — 2022–2025 Genesis GV70 (GL-5 75W/85)',
+oemBrand: 'Genesis (OEM spec)', oemPart: 'Hypoid gear oil API GL-5, SAE 75W/85',
+rows: [
+{ brand: 'Genesis (OEM spec)', part: 'Hypoid gear oil API GL-5 SAE 75W/85', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM spec)', part: 'Hypoid gear oil API GL-5 SAE 75W/85', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the GV70 owner manual\'s lubricants table (read directly) specifies <b>hypoid gear oil API GL-5, SAE 75W/85</b> (SK HK Syn Gear Oil 75W85 FM Plus or equivalent) for the rear differential, capacity <b>1.27 ± 0.05 US qt (1.2 L)</b>. Under severe usage replace at <b>72,000–80,000 mi</b>. <b>Note:</b> 3.5T cars with the electronic limited-slip differential take a different fluid in the e-LSD unit — see the separate e-LSD entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Genesis', model: 'GV80', y0: 2021, y1: 2025,
+title: 'Rear Differential Oil — 2021–2025 Genesis GV80 (GL-5 75W/85, 1.3 L)',
+oemBrand: 'Genesis spec', oemPart: 'Hypoid gear oil API GL-5 SAE 75W/85',
+rows: [
+{ brand: 'Genesis spec', part: 'GL-5 75W/85 hypoid gear oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis spec', part: 'GL-5 75W/85 hypoid gear oil', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the GV80 manual specifies <b>hypoid gear oil API GL-5, SAE 75W/85</b> (SK HK SYN GEAR OIL 75W85 FM PLUS or equivalent), <b>1.37 ± 0.05 US qt (1.3 ± 0.05 L)</b>. Same table, for reference: front differential (AWD) <b>0.71 US qt (0.67 L)</b> of the same GL-5 75W/85, and cars with the electronic limited-slip differential take a separate <b>SHELL TF0870 C, 410 ± 15 mL</b> e-LSD fill — do not mix the two. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-differential-fluid', make: 'Genesis', model: 'GV80', y0: 2026, y1: 2026,
+title: 'Front Differential Oil (AWD) — 2026 Genesis GV80 (GL-5 75W/85, 0.71 US qt — Carried, Verified for 2021–2025 GV80 Only)',
+oemBrand: 'Genesis (OEM spec)', oemPart: 'Hypoid gear oil API GL-5 SAE 75W/85',
+rows: [
+{ brand: 'Genesis (OEM spec)', part: 'GL-5 75W/85 front differential oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM spec)', part: 'GL-5 75W/85 front differential oil', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> AWD cars only — the GV80 manual table specifies <b>hypoid gear oil API GL-5, SAE 75W/85</b> (SK HK SYN GEAR OIL 75W85 FM PLUS or equivalent), <b>0.71 US qt (0.67 L)</b> for the front differential. <b>New-for-2026 note:</b> the base 2.5T is now also sold in RWD — a RWD car has no front differential and takes none of this. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Genesis', model: 'GV80', y0: 2026, y1: 2026,
+title: 'Rear Differential Oil — 2026 Genesis GV80 (GL-5 75W/85, 1.3 L — Carried, Verified for 2021–2025 GV80 Only)',
+oemBrand: 'Genesis (OEM spec)', oemPart: 'Hypoid gear oil API GL-5 SAE 75W/85',
+rows: [
+{ brand: 'Genesis (OEM spec)', part: 'GL-5 75W/85 rear differential oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis (OEM spec)', part: 'GL-5 75W/85 rear differential oil', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> the GV80 manual specifies <b>hypoid gear oil API GL-5, SAE 75W/85</b> (SK HK SYN GEAR OIL 75W85 FM PLUS or equivalent), <b>1.37 ± 0.05 US qt (1.3 ± 0.05 L)</b> for the rear differential. Cars with the electronic limited-slip differential take a separate e-LSD fill — see its own entry in this layer; do not mix the two. Grey rows are placeholders only.'
+}
+], [2048,2094,2345,2346,4231,21541,21542]);
+RPF_REGISTER("g|399", [
+{
+partId: 'engine-air-filter', make: 'Dodge', model: 'Hornet', motor: 'Plug-In Hybrid', engine: '1.3L Turbo PHEV', y0: 2024, y1: 2025,
+title: 'Engine Air Filter — 2024–2025 Dodge Hornet R/T (1.3L Turbo PHEV)',
+oemBrand: 'Mopar (OEM)', oemPart: '68377763AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68377763AA', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: '68377763AA', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter, located under the engine cover on the 1.3L (Hornet owner manual engine-compartment diagram) — Mopar <b>68377763AA</b>, the 1.3L FireFly element: a Mopar dealer Hornet table names it for the Hornet 1.3L, and manufacturer cross data for the ECOGARD XA11799 family — an application listed for the 2024–2025 Hornet — replaces Mopar 68377763AA (the same element serves the Jeep Renegade / Fiat 500X 1.3L). Replace every 30,000 miles / 3 years. <b>Trap:</b> the 2.0L GT takes 68469692AA — a different, larger element. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Jeep', model: 'Renegade', engine: '1.3L Turbo', y0: 2019, y1: 2023,
+title: 'Engine Air Filter — 2019–2023 Jeep Renegade (1.3L Turbo)',
+oemBrand: 'Mopar (OEM)', oemPart: '68377763AA',
+rows: [
+{ brand: 'Mopar', part: '68377763AA', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar', part: '68377763AA', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter, Mopar <b>68377763AA</b> — the 1.3L FireFly element: a Mopar dealer table names this number for the 1.3L (in the Dodge Hornet 1.3L application, whose research is in this catalog), the same element serving the Jeep Renegade / Fiat 500X 1.3L, and manufacturer cross data for the ECOGARD XA11799 family replaces this Mopar number. <b>Trap:</b> the 2.4L Renegade takes 68247339AA (the existing entry) — a different element; the 1.3L does NOT use it. No verified specific listing yet — grey rows.'
+}
+], [2293,3614]);
+RPF_REGISTER("g|788", [
+{
+partId: 'water-pump', make: 'Ford', model: 'Escape', engine: '2.0L EcoBoost', y0: 2020, y1: 2025,
+title: 'Auxiliary Water Pump — 2020–2025 Ford Escape (2.0L EcoBoost, Ford LX6Z-18D473-P)',
+oemBrand: 'Ford (OEM)', oemPart: 'LX6Z-18D473-P',
+rows: [
+{ brand: 'Ford (OEM)', part: 'LX6Z-18D473-P', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'LX6Z-18D473-P', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Ford.com names this application directly: <b>"Ford Engine Auxiliary Water Pump 2.0L Bronco Sport/Escape/Maverick — LX6Z18D473P."</b> Read the title carefully: this is the <b>auxiliary (electric) pump</b>, not the main belt-driven water pump. <b>Held honestly:</b> the 2.0L\'s main pump number could not be verified from a Ford source this pass (the lead K2GZ-8501-A is secondary-only), and Motorcraft PW625 belongs to the prior-generation 2.0L/2.3L — do not order PW625 for this car. <b>Scope disclosure:</b> the Ford.com listing names model and engine, not years — the 2020–2025 scope is this generation\'s run; confirm by VIN. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Ford', model: 'Maverick', engine: '2.0L EcoBoost', y0: 2022, y1: 2025,
+title: 'Auxiliary (Electric) Water Pump — 2022–2025 Ford Maverick (2.0L EcoBoost — LX6Z-18D473-P)',
+oemBrand: 'Ford (OEM)', oemPart: 'LX6Z-18D473-P',
+rows: [
+{ brand: 'Ford (OEM)', part: 'LX6Z-18D473-P', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'LX6Z-18D473-P', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford.com names this application directly: <b>"Ford Engine Auxiliary Water Pump 2.0L Bronco Sport/Escape/Maverick — LX6Z18D473P."</b> Read the title carefully: this is the <b>auxiliary (electric) pump</b> — it circulates coolant for the turbocharger after shutdown and supports heater-core flow — not the main belt-driven water pump (Motorcraft PW609, own entry). The two pumps fail independently; a truck can need either, or both, and neither substitutes for the other. <b>Scope disclosure:</b> the Ford.com listing names model and engine, not years — the 2022–2025 scope is this generation\'s run; confirm by VIN. No verified specific listing yet — grey rows.'
+}
+], [5617,6861]);
+RPF_REGISTER("g|1051", [
+{
+partId: 'spare-tire', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
+title: 'Spare Tire — 2024 Ford F-350 (SRW Outward; DRW Inner/Outboard Orientation Flips)',
+oemBrand: 'Ford spec', oemPart: 'Spare by VIN — size HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Spare tire/wheel (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Spare tire/wheel (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Changing a Road Wheel pp.508-518, esp. p.515: F-350 single rear wheel spare valve stem outward front/rear; <b>dual rear wheel: stem outward replacing inner, inward replacing outboard</b>. Winch stow minimum three clicks, tire flat against frame. Tire/wheel size, load rating, TPMS in spare HELD to door label/VIN — never borrow F-250 size. Grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Ford', model: 'F-250 Super Duty', y0: 2024, y1: 2024,
+title: 'Spare Tire — 2024 Ford F-250 Single Rear Wheel (Valve Stem Outward Front and Rear)',
+oemBrand: 'Ford spec', oemPart: 'Spare by VIN — size HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Spare tire/wheel (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Spare tire/wheel (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Changing a Road Wheel, section headed <b>F-250 and F-350 Single Rear Wheel Vehicles</b> (pp.513-515): spare valve stem <b>facing outward front, and outward for single-rear-wheel rear position</b>; dual-rear-wheel flip in the shared book not applied to F-250. Winch stow minimum three clicks, tire flat against frame. Tire/wheel size, load rating, TPMS HELD to door label/VIN. Grey rows.'
+}
+], [11716,11764]);
+RPF_REGISTER("g|1196", [
+{
+partId: 'engine-oil', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Volkswagen Tiguan 2.0L TSI (Spec on Car Label — 10,000-Mile Interval)',
+oemBrand: 'Volkswagen spec', oemPart: 'HELD spec/capacity — oil standard and viscosity on YOUR car label govern; change every 10,000 miles or 1 year',
+rows: [
+{ brand: 'Volkswagen spec', part: 'Engine oil (match label spec)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'Engine oil (match label spec)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'US Warranty and Maintenance booklet 25VWGASWMUSENV3 (05.2025, Tiguan listed) pp.29-30: <b>engine oil and filter changed at every Minor and Standard service — 10,000 miles or one year, whichever first</b>, sooner under severe conditions (p.29 note b); p.26: Volkswagen recommends VW High Performance Genuine Engine Oil and refers to the owner manual for permitted standards. <b>Spec HELD honestly:</b> no US primary read this pass prints the 2025 standard — VW 508 00 0W-20 is the dealer-reported lead and <b>NEEDS CONFIRMATION</b> against the underhood/filler label, which governs; viscosity alone is never enough, the VW approval number must match. Capacity also held (secondary figures conflict). First two services (10K/20K) are in Carefree Maintenance, p.26. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Volkswagen', model: 'Jetta', engine: '1.5T', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Volkswagen Jetta 1.5T (Spec on Car Label — 10,000-Mile Interval)',
+oemBrand: 'Volkswagen spec', oemPart: 'HELD spec/capacity — oil standard and viscosity on YOUR car label govern; change every 10,000 miles or 1 year',
+rows: [
+{ brand: 'Volkswagen spec', part: 'Engine oil (match label spec)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'Engine oil (match label spec)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'US Warranty and Maintenance booklet 25VWGASWMUSENV3 (05.2025) pp.29-30: <b>engine oil and filter changed at every Minor and Standard service — 10,000 miles or one year, whichever first</b>, sooner under severe conditions; p.26 refers to the owner manual for permitted standards. <b>Spec and capacity HELD honestly:</b> no US primary read this pass prints the 2025 standard or fill — VW 508 00 0W-20 is the widely dealer-reported lead and <b>NEEDS CONFIRMATION</b> against the underhood/filler label, which governs; secondary capacity figures conflict (about 4.2 to 5.7 qt all circulate), so <b>no capacity is printed</b>. Viscosity alone is never enough — the VW approval number must match. First two services (10K/20K) are in Carefree Maintenance. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Volkswagen Tiguan 2.0L TSI (Spec on Car Label — 10,000-Mile Interval) (CARRIED — Verified for 2025, Same Generation)',
+oemBrand: 'Volkswagen spec', oemPart: 'HELD spec/capacity — oil standard and viscosity on YOUR car label govern; change every 10,000 miles or 1 year',
+rows: [
+{ brand: 'Volkswagen spec', part: 'HELD spec/capacity — oil standard and viscosity on YOUR car label govern; change every 10,000 miles or 1 year', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'HELD spec/capacity — oil standard and viscosity on YOUR car label govern; change every 10,000 miles or 1 year', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, from the VW USA Warranty and Maintenance booklet 25VWGASWMUSENV3 (05.2025) pp.29–30: <b>engine oil and filter at every Minor and Standard service — 10,000 miles or one year</b>, sooner under severe conditions. <b>Spec HELD honestly:</b> no US primary read prints the standard for this generation — VW 508 00 0W-20 is a dealer-reported lead only and <b>NEEDS CONFIRMATION</b> against the underhood/filler label, which governs; secondary capacity figures conflict (5.7–6.3 qt) and none is printed. Grey rows.'
+}
+], [12926,14264,21890]);
+RPF_REGISTER("g|1206", [
+{
+partId: 'ac-desiccant', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'A/C Desiccant — 2025 Buick Enclave (Every Seven Years)',
+oemBrand: 'GM spec', oemPart: 'A/C desiccant (each) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'A/C desiccant (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C desiccant (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.327: <b>replace air conditioning desiccant every seven years</b>; system requires maintenance every seven years, service can be complex, see dealer. Desiccant location (separate vs condenser-integrated), seals and number HELD — integrated assembly must be confirmed by VIN before selling a loose part. Grey rows.'
+},
+{
+partId: 'ac-desiccant', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
+title: 'A/C Desiccant — 2025 Cadillac Escalade (Every Seven Years)',
+oemBrand: 'GM spec', oemPart: 'A/C desiccant (each) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'A/C desiccant (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C desiccant (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.413: <b>replace air conditioning desiccant every seven years</b>; complex service, see dealer. Location (separate vs condenser-integrated), seals and number HELD — integrated assembly confirmed by VIN before selling a loose part. Grey rows.'
+},
+{
+partId: 'ac-desiccant', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
+title: 'A/C Desiccant — 2025 Kia Telluride (Integration Held)',
+oemBrand: 'Kia spec', oemPart: 'A/C desiccant (each) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'A/C desiccant (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'A/C desiccant (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Air conditioning refrigerant p.8-15; p.8-7 check the air conditioning system at least once a year and keep the radiator and condenser front clean. No desiccant interval is claimed from another maker book, and separate-versus-condenser-integrated is HELD by VIN. Grey rows.'
+},
+{
+partId: 'ac-desiccant', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
+title: 'A/C Desiccant — 2025 GMC Yukon (Every Seven Years)',
+oemBrand: 'GM spec', oemPart: 'A/C desiccant (each) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'A/C desiccant (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C desiccant (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.405: <b>replace the air conditioning desiccant every seven years</b>; the service can be complex, see your dealer. Location (separate cartridge vs condenser-integrated), seals and number HELD — confirm the integrated assembly by VIN before selling a loose part. Refrigerant type and charge stay on the underhood label (live ac-refrigerant entry). Grey rows.'
+},
+{
+partId: 'ac-desiccant', make: 'Cadillac', model: 'Escalade', y0: 2026, y1: 2026,
+title: 'A/C Desiccant — 2026 Cadillac Escalade (Every Seven Years — Verified for 2026; Number HELD)',
+oemBrand: 'GM spec', oemPart: 'A/C desiccant (each) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'A/C desiccant (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C desiccant (each) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: Owner Checks in the 2026 book (p.392) print <b>replace Air Conditioning Desiccant every seven years</b> — a complex service, see dealer. Location (separate vs condenser-integrated), seals and number HELD — confirm the integrated assembly by VIN before selling a loose part. Grey rows.'
+}
+], [12975,13307,13441,14309,19418]);
+RPF_REGISTER("g|1641", [
+{
+partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Chevrolet Silverado 2500HD (CR2450, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'CR2450 lithium, one per remote key, positive side facing up',
+rows: [
+{ brand: 'GM spec', part: 'CR2450 lithium, one per remote key, positive side facing up', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'CR2450 lithium, one per remote key, positive side facing up', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Chevrolet Silverado 3500HD (CR2450, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'CR2450 lithium, one per remote key, positive side facing up',
+rows: [
+{ brand: 'GM spec', part: 'CR2450 lithium, one per remote key, positive side facing up', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'CR2450 lithium, one per remote key, positive side facing up', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
+}
+], [19617,19785]);

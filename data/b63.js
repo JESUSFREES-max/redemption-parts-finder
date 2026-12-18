@@ -1,0 +1,686 @@
+RPF_REGISTER("g|152", [
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Atlas', engine: '3.6L VR6', y0: 2018, y1: 2021,
+title: 'Engine Air Filter — 2018–2021 Volkswagen Atlas (3.6L VR6)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
+rows: [
+{ brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+3QF+129+620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter — VW <b>3QF 129 620</b>; Volkswagen\'s Atlas charts list this one element under BOTH Atlas engines. <b>Do NOT use the Tiguan\'s 5Q0-129-620-B</b> — different filter. FRAM CA12293 is verified in the FRAM-group maker bulletin cross for 3QF129620.'
+},
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Atlas', engine: '2.0L Turbo', y0: 2018, y1: 2021,
+title: 'Engine Air Filter — 2018–2021 Volkswagen Atlas (2.0L Turbo)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
+rows: [
+{ brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+3QF+129+620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter — VW <b>3QF 129 620</b>, listed inside the 2.0L section of Volkswagen\'s Atlas charts for every year 2018–2021 (same element as the 3.6L car); FRAM\'s maker bulletin names \'Atlas 2.0 TSI\' for CA12293 explicitly.'
+},
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Atlas Cross Sport', engine: '3.6L VR6', y0: 2020, y1: 2021,
+title: 'Engine Air Filter — 2020–2021 Volkswagen Atlas Cross Sport (3.6L VR6)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
+rows: [
+{ brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+3QF+129+620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter — VW <b>3QF 129 620</b>, listed for both engines in the combined \'Atlas / Atlas Cross Sport\' ServiceXpress charts (2020 + 2021). OEM row mirrors the Atlas entry.'
+},
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Atlas Cross Sport', engine: '2.0L Turbo', y0: 2020, y1: 2021,
+title: 'Engine Air Filter — 2020–2021 Volkswagen Atlas Cross Sport (2.0L Turbo)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
+rows: [
+{ brand: 'FRAM', part: 'CA12293', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12293+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+3QF+129+620+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter — VW <b>3QF 129 620</b>, shared with the 3.6L in the combined \'Atlas / Atlas Cross Sport\' charts. OEM row mirrors the Atlas entry.'
+},
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Atlas', y0: 2022, y1: 2023,
+title: 'Engine Air Filter — 2022–2023 Volkswagen Atlas (Both Engines — 3QF-129-620)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
+rows: [
+{ brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Year extension of the catalog\'s verified 2018–2021 entries: VW\'s Fluid Capacity Chart lists <b>one air filter, 3QF-129-620, for both the 2.0T and the 3.6L VR6</b> — the two engines share this element, which is why this extension entry is not engine-scoped. It closes the 2022–2023 gap left by the existing entries. <b>The 2024+ Gen4 car was not verified on this number this pass and is not claimed here.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Volkswagen', model: 'Atlas Cross Sport', y0: 2022, y1: 2025,
+title: 'Engine Air Filter — 2022–2025 Volkswagen Atlas Cross Sport (Both Engines — 3QF-129-620)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '3QF-129-620',
+rows: [
+{ brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM)', part: '3QF-129-620', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'LX 3795', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter — VW <b>3QF-129-620</b>, year extension of this catalog\'s verified 2020–2021 Cross Sport entries. Verified FOR THE CROSS SPORT for these years: maker catalog data for the <b>MAHLE LX 3795</b> cross lists \'Volkswagen Atlas, Atlas Cross Sport, 2.0L, 3.6L\' across 2018–2025 against OE 3QF129620 (the same OE cross is carried by the WIX WA10778 and Baldwin PA10101 maker data), and the element is unchanged on the 2024+ Gen4 car. One element serves both engines, which is why this extension entry is not engine-scoped. <b>Trap:</b> the Tiguan\'s 5Q0-129-620-B does NOT fit. No verified specific listing yet — grey rows.'
+}
+], [468,481,515,518,5446,5823]);
+RPF_REGISTER("g|251", [
+{
+partId: 'cabin-air-filter', make: 'BMW', model: '3 Series', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 BMW 330i (2.0L Turbo, B46/B48)',
+oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. Maker-verified crosses (MANN-FILTER catalog): <b>MANN CUK 30 007</b> (charcoal) and <b>CU 30 007</b> (particle), about 300 × 212 × 30 mm.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X3', y0: 2018, y1: 2024,
+title: 'Cabin Air Filter — 2018–2024 BMW X3 xDrive30i (2.0L Turbo, B46/B48)',
+oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>, verified for the G01 X3 (the G01 shares this microfilter with the G20 3 Series); <b>64119382885</b> is the plain particle version of the same filter. Maker-verified crosses (MANN-FILTER catalog): <b>MANN CUK 30 007</b> (charcoal) and <b>CU 30 007</b> (particle).'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X4', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 BMW X4 xDrive30i (G02, 2.0L Turbo, B46/B48)',
+oemBrand: 'BMW', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>, verified FOR THE X4 (G02) BY NAME: genuine-BMW listing data for this microfilter names the G01 X3, the <b>G02 X4</b>, the G20 3 Series and the G29 Z4, and MANN\'s <b>FP/CUK 30 007</b> product data lists the X4 (G02, F98) among its vehicles with OE numbers 64119382885 / 64119382886. <b>64119382885</b> is the plain particle version of the same filter. Maker-verified crosses (MANN-FILTER catalog): <b>MANN CUK 30 007</b> (charcoal) and <b>CU 30 007</b> (particle).'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: '4 Series', y0: 2021, y1: 2024,
+title: 'Cabin Air Filter — 2021–2024 BMW 430i (G22, 2.0L Turbo, B48)',
+oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. Verified FOR THE G22 BY NAME: MANN-FILTER data for this filter family names the <b>4 (G22, G23, G26)</b> against OE 64119382885 / 64119382886 with crosses <b>CUK 30 007</b> (charcoal) and <b>CU 30 007</b> (particle), about 300 × 212 × 30 mm, and MAHLE\'s own new-number announcement names the <b>430i 2021-2022</b> for its LA1726 cabin filter in the same family.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: '2 Series', y0: 2022, y1: 2024,
+title: 'Cabin Air Filter — 2022–2024 BMW 230i (G42)',
+oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'LA1726', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WP2205', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. Verified FOR THE 230i BY NAME in the makers\' own data: <b>WIX\'s own catalog page for WP2205 names "230 i (G42), B48 B20 B"</b> for this filter family, and <b>MAHLE\'s own new-number announcement names the BMW 230i 2022</b> for its <b>LA1726</b>. Maker crosses: <b>MANN CUK 30 007</b> (charcoal) / <b>CU 30 007</b> (particle) and Hengst E4980LC.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'M240i', y0: 2022, y1: 2024,
+title: 'Cabin Air Filter — 2022–2024 BMW M240i (G42)',
+oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'LA1726', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WP2205', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. This one IS shared with the 230i — and verified FOR THE M240i BY NAME in the maker\'s own data: <b>MAHLE\'s own new-number announcement names the "M240i xDrive 2022"</b> for its <b>LA1726</b> cabin filter, the same application it names the 230i for. Maker crosses: <b>MANN CUK 30 007</b> (charcoal) / <b>CU 30 007</b> (particle), <b>WIX WP2205</b> and Hengst E4980LC.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'M340i', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 BMW M340i (G20)',
+oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'LA1726', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WP2205', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. This one IS shared with the 330i — and verified FOR THE M340i BY NAME in the makers\' own data: <b>MAHLE\'s own new-number announcement names the "M340i 2022-2020" and "M340i xDrive 2022-2020"</b> for its <b>LA1726</b> cabin filter, and MANN\'s catalog data names the G20 M 340 i xDrive against this same BMW number. Maker crosses: <b>MANN CUK 30 007</b> (charcoal) / <b>CU 30 007</b> (particle), <b>WIX WP2205</b> and Hengst E4980LC.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'M440i', y0: 2021, y1: 2024,
+title: 'Cabin Air Filter — 2021–2024 BMW M440i (G22/G23)',
+oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'LA1726', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WP2205', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>; <b>64119382885</b> is the plain particle version of the same filter. This one IS shared with the 430i — and verified FOR THE M440i BY NAME in the maker\'s own data: <b>MAHLE\'s own new-number announcement names the "M440i 2022-2021" and "M440i xDrive 2022-2021"</b> for its <b>LA1726</b> cabin filter, the same application it names the 430i for. Maker crosses: <b>MANN CUK 30 007</b> (charcoal) / <b>CU 30 007</b> (particle), <b>WIX WP2205</b> and Hengst E4980LC.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X3 M40i', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 BMW X3 M40i (G01)',
+oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>, verified for the G01 X3 by name (the cabin filter is a body part, not an engine part — the G01 housing is identical on the 30i and M40i, and the G01-by-name evidence covers the car); <b>64119382885</b> is the plain particle version of the same filter. Maker-verified crosses: <b>MANN CUK 30 007</b> (charcoal) and <b>CU 30 007</b> (particle). No source separates an LCI (2022+) cabin number — the whole 2020–2024 scope takes this filter.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'X4 M40i', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 BMW X4 M40i (G02)',
+oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>, verified FOR THE X4 M40i BY NAME: TecDoc fitment data for this OE lists the X4 xDrive M40i explicitly. Maker crosses: <b>MANN CUK 30 007</b> (charcoal), <b>CU 30 007</b> (particle), MAHLE LAK 1398. The whole 2020–2024 scope takes this filter.'
+},
+{
+partId: 'cabin-air-filter', make: 'BMW', model: 'Z4 M40i', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 BMW Z4 M40i (G29)',
+oemBrand: 'BMW (OEM)', oemPart: '64119382886',
+rows: [
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '64119382886', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 30 007', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 30 007', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>, verified FOR THE Z4 M40i BY NAME: the genuine-BMW listing for this number names the <b>G29 Z4</b> among its models, and TecDoc fitment data for this OE includes the Z4 (G29). Maker crosses: <b>MANN CUK 30 007</b> (charcoal), <b>CU 30 007</b> (particle), MAHLE LAK 1398. The whole 2020–2024 scope takes this filter. <b>Note:</b> a later nanoparticle set (64115A2AD31) appears as an alternate on some spec sheets — it is not the headlined service part here.'
+}
+], [1222,1232,1356,1375,1394,1429,1441,1464,1538,1558,1564]);
+RPF_REGISTER("g|398", [
+{
+partId: 'engine-air-filter', make: 'Dodge', model: 'Hornet', engine: '2.0L Turbo', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Dodge Hornet GT (2.0L Turbo)',
+oemBrand: 'Mopar (OEM)', oemPart: '68469692AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68469692AA', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: '68469692AA', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter — Mopar <b>68469692AA</b>: WIX catalog data for the Hornet lists its WA11508 with Original Equipment Part Number <b>68469692AA</b> for the 2023–2025 Hornet 2.0L, and a Mopar dealer Hornet table names the same number for the 2.0L. Replace every 30,000 miles / 3 years (Hornet owner manual). <b>Conflict disclosed:</b> some WA11508 application lists also claim the 2024–2025 1.3L — the 1.3L element verified for the R/T is 68377763AA (separate entry), so match the number on the old element if your car is a 1.3L. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Jeep', model: 'Compass', engine: '2.0L Turbo', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Jeep Compass (2.0L Turbo — Mopar 68469692AA / WIX WA11508)',
+oemBrand: 'Mopar (OEM)', oemPart: '68469692AA',
+rows: [
+{ brand: 'WIX', part: 'WA11508', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'WIX', part: 'WA11508', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Panel filter — WIX\'s catalog data names their <b>WA11508</b> for the <b>2023–2025 Compass 2.0L Turbocharged</b> and gives the original-equipment number as <b>Mopar 68469692AA</b> (the same element also serves the Dodge Hornet / Alfa Tonale 2.0L platform-mates). <b>Engine-change trap:</b> this is a DIFFERENT filter from the 2.4L car\'s — the 2017–2022 Compass takes 68247339AA (WIX WA10337, see that entry); retailer listings that run \'2017–2025 Compass air filter\' as one part are wrong across the 2023 engine change. The owner\'s manual\'s maintenance plan replaces the engine air cleaner filter on its mileage rows and sooner in dusty/off-road use. No verified specific listing yet — grey rows.'
+}
+], [2292,6637]);
+RPF_REGISTER("g|416", [
+{
+partId: 'key-fob-battery', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+title: 'Key Fob (Smart Key) Battery — 2023–2025 Genesis GV60 (CR2032)',
+oemBrand: 'Genesis spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Genesis spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The GV60 smart key takes a single <b>CR2032</b> 3V lithium coin cell — confirmed by a Genesis dealer key-fob guide naming the GV60 by name and a GV60 (JW)-specific replacement guide. Replace only with the same type, + side up. No verified specific listing pinned yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Genesis', model: 'G90', y0: 2017, y1: 2022,
+title: 'Key Fob (Smart Key) Battery — 2017–2022 Genesis G90 (CR2032)',
+oemBrand: 'Genesis spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Genesis spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The G90 owner manuals (2017 and 2018 read directly, Smart Key battery section) specify verbatim: <b>Battery Type: CR2032</b>. Replace only with the same type. No verified specific listing pinned yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Key Fob (Remote Key) Battery — 2022–2025 GMC Hummer EV Pickup (CR2032)',
+oemBrand: 'GMC spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'GMC spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Hummer EV manual\'s remote-key Battery Replacement section reads: <b>\'Insert the new battery, positive side toward the back cover. Replace with a CR2032 or equivalent battery.\'</b> <b>Trap:</b> the Cadillac Lyriq — this truck\'s Ultium platform-mate — takes a CR2450, NOT a CR2032; the two GM EV fobs do not share a cell, so do not order by platform. If the fob battery dies completely, the manual\'s start procedure is to place the remote key in the rear cupholder, then press the brake pedal and POWER. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Nissan', model: 'Pathfinder', y0: 2017, y1: 2020,
+title: 'Key Fob (Intelligent Key) Battery — 2017–2020 Nissan Pathfinder (CR2032)',
+oemBrand: 'Nissan spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The owner\'s manual\'s Do-it-yourself section (p.8-22) states it plainly: <b>“Recommended battery: CR2032 or equivalent”</b> for this car\'s Intelligent Key. Standard battery life is 1–2 years; a fob that only works held against the start button is telling you the battery is done. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
+title: 'Key Fob Battery — 2020–2024 Mazda CX-30 (CR2032)',
+oemBrand: 'Mazda spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The CX-30 owner\'s manual\'s Key Battery Replacement section specifies <b>CR2032 or equivalent</b>. Mazda Service Alert SA-013/20 confirms the CX-30 transmitter battery is CR2032 (3V, 225 mAh) and warns it differs from the previous-generation transmitter\'s battery. <b>Trap:</b> CR2025 is the older Mazda key size — it is NOT this car\'s fob battery and can cause malfunction per the Service Alert. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Mazda', model: 'Mazda3', y0: 2019, y1: 2024,
+title: 'Key Fob Battery — 2019–2024 Mazda Mazda3 (CR2032)',
+oemBrand: 'Mazda spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Mazda3 owner\'s manual\'s Key Battery Replacement section specifies <b>CR2032 or equivalent</b> for this generation\'s flat side-button key. <b>Trap:</b> CR2025 is the pre-2019 rounded Mazda key\'s battery — do not carry it over to this car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
+title: 'Key Fob Battery — 2015–2020 Honda Fit (CR2032)',
+oemBrand: 'Honda spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Honda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Fit owner\'s manuals\' Replacing the Button Battery section specifies <b>CR2032</b> for the Smart Entry remote — the same spec in the 2015, 2016, 2017 and 2018 manuals. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+title: 'Key Fob Battery — 2015–2024 Nissan Murano (CR2032)',
+oemBrand: 'Nissan spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Murano owner\'s manuals\' Intelligent Key battery-replacement section specifies <b>CR2032 or equivalent</b>, + side facing the bottom of the lower case — the same wording in the 2015, 2018, 2021 and 2022 manuals. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+title: 'Key Fob Battery — 2016–2023 Nissan Maxima (CR2032)',
+oemBrand: 'Nissan spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Maxima owner\'s manuals specify <b>CR2032 or equivalent</b> for the Intelligent Key, + side facing the bottom of the lower case (2023 manual wording, same in earlier manuals). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2022,
+title: 'Key Fob Battery — 2013–2022 Toyota Avalon (CR2032)',
+oemBrand: 'Toyota spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Toyota spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Both generations\' manuals specify a <b>CR2032 lithium battery, + side up</b> — stated verbatim in the 2016 manual, the 2019 manual and the 2020 Hybrid manual (\'Use a CR2032 lithium battery… replace only with the same or equivalent type\'). One entry covers 2013–2022 because the spec never changed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Acura', model: 'TLX', y0: 2015, y1: 2025,
+title: 'Key Fob Battery — 2015–2025 Acura TLX (CR2032)',
+oemBrand: 'Acura spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Acura spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Both generations\' manuals specify <b>CR2032</b>: the 2015 manual states "Battery type: CR2032" for remotes with and without remote engine start (remote-start remotes also carry a non-replaceable rechargeable cell; the CR2032 is replaced every 3–4 years), and the 2022 manual states CR2032 for both of its remote variants. One battery spec covers the whole 2015–2025 run — no split to guess at. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Kia', model: 'Optima', y0: 2016, y1: 2020,
+title: 'Key Fob Battery — 2016–2020 Kia Optima (CR2032 smart key)',
+oemBrand: 'Kia spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Optima manual\'s Smart Key section states: "Replace the battery with a new battery (<b>CR2032</b>)" — verified on the 2017 Optima Hybrid manual\'s smart-key pages, with the same JF smart-key section and CR2032 instruction appearing in the 2016 Hybrid manual. Flagged honestly: a gas-model manual page was not separately fetched this pass, but the smart key itself is the same JF unit across gas and hybrid cars. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+title: 'Key Fob Battery — 2017–2022 Kia Sportage (CR2032)',
+oemBrand: 'Kia spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Sportage manual\'s transmitter and smart-key sections both state: "Replace the battery with a new battery (<b>CR2032</b>)" — verified on the 2020 manual, whose fob is the same QL unit used across this 2017–2022 generation (flagged honestly: the 2017–2019 and 2021–2022 manual pages were not separately fetched this pass). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+title: 'Key Fob Battery — 2021–2025 Kia K5 (CR2032 smart key)',
+oemBrand: 'Kia spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The K5 (DL3) manual\'s Smart Key battery-replacement section states: "Replace the battery with a new battery (<b>CR2032</b>)" — verified on Kia\'s own online manual for the DL3, covering all 2021–2025 smart keys. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
+title: 'Key Fob Battery — 2019–2024 Kia Forte (CR2032)',
+oemBrand: 'Kia spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Forte manual\'s transmitter / smart key section states: "Replace the battery with a new battery (<b>CR2032</b>)" — verified in the 2020 Forte manual (the same instruction appears in Kia\'s own online manual for the BD Forte). Pry the cover with a slim tool, mind the battery position, and keep the old cell away from children — the manual carries a button-battery warning. Applies to both the folding remote key and the smart key. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
+title: 'Key Fob (Intelligent Key) Battery — 2022–2025 Nissan Pathfinder (CR2032)',
+oemBrand: 'Nissan spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'One coin cell per Intelligent Key: the manuals\' battery-replacement section (2022 and 2025 read directly) states <b>"Recommended battery: CR2032 or equivalent"</b> — a 3-volt lithium coin cell. The R53 kept the same cell as the 2017–2020 car (own entry); this entry covers the new car\'s years. Match the code printed on the old cell before buying — CR2025 and CR2032 are the same diameter but different thicknesses and are not interchangeable. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Nissan', model: 'Murano', engine: '3.5L', y0: 2021, y1: 2024,
+title: 'Key Fob Battery — 2021–2024 Nissan Murano 3.5L V6 (CR2032)',
+oemBrand: 'Nissan spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The manuals\' Intelligent Key battery-replacement section specifies <b>CR2032 or equivalent</b>, positive side facing the bottom of the lower case — the same wording carried in this catalog\'s existing verified Murano key-fob entry (2015, 2018, 2021 and 2022 manuals) and in the 2024 manual summary. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Nissan', model: 'Pathfinder', motor: 'Gas', engine: '3.5L V6', y0: 2026, y1: 2026,
+title: 'Key Fob (Intelligent Key) Battery — 2026 Nissan Pathfinder (CR2032 — Carried from the Live Catalog 2022–2025 Entry)',
+oemBrand: 'Nissan spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Nissan spec', part: 'CR2032 (lithium)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'CR2032 (lithium)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>CR2032</b> coin cell, carried from this catalog\'s live 2022–2025 Pathfinder entry (manuals there state \'Recommended battery: CR2032 or equivalent\') — labelled carried for 2026; the 2026 pages read this run do not re-print the cell, so match the code on the cell that comes out of YOUR fob. One cell per fob. CR2025 is the same diameter but thinner and is not interchangeable. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Kia', model: 'K5', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Kia K5 (CR2032 Smart Key, Carried)',
+oemBrand: 'Kia spec', oemPart: 'CR2032 (lithium)',
+rows: [
+{ brand: 'Kia spec', part: 'CR2032 (lithium)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'CR2032 (lithium)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>carried</b> from this catalog\'s live 2021-2025 K5 entries: the K5 smart key takes a <b>CR2032</b> button battery. Kia\'s 2026 pages confirm the car still uses a Smart Key with push-button start (and Digital Key 2.0 on the GT1 package), but no 2026-dated source printing the fob cell was read this run, so CR2032 is labelled carried for 2026 — the cell that comes out of YOUR fob is the final word. Grey rows.'
+}
+], [2426,2437,3072,3651,3666,3687,3728,3738,3748,3761,3771,3802,3825,3874,3913,6134,8693,18339,18678]);
+RPF_REGISTER("g|440", [
+{
+partId: 'spark-plugs', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
+title: 'Spark Plugs — 2018–2023 Land Rover Discovery Sport (2.0L Ingenium, 12 mm)',
+oemBrand: 'Land Rover (OEM)', oemPart: 'LR091617',
+rows: [
+{ brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Land Rover (OEM)', part: 'LR091617', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4. Ingenium plug <b>LR091617</b> — a 12 mm plug (NGK <b>SILZKAR8G7Y</b>, factory gap 0.7 mm per NGK spec data); NGK\'s list names the Discovery Sport 1,997 cc car for it. <b>The plug DIAMETER is the tell:</b> GTDi = 14 mm, Ingenium = 12 mm — the two do not interchange. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Land Rover', model: 'Range Rover Evoque', y0: 2019, y1: 2023,
+title: 'Spark Plugs — 2019–2023 Land Rover Range Rover Evoque (2.0L Ingenium, 12 mm)',
+oemBrand: 'Land Rover (OEM)', oemPart: 'LR091617',
+rows: [
+{ brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Land Rover (OEM)', part: 'LR091617', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4. <b>LR091617</b> — the platform\'s Ingenium plug (12 mm, NGK <b>SILZKAR8G7Y</b>); the L551\'s only US engine is the Ingenium 2.0, and the verification is at engine level (NGK application data + the platform\'s trade-catalogue number), noted honestly. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Land Rover', model: 'Discovery', engine: '2.0L Ingenium', y0: 2017, y1: 2021,
+title: 'Spark Plugs — 2017–2021 Land Rover Discovery (2.0L Ingenium, 12 mm)',
+oemBrand: 'Land Rover (OEM)', oemPart: 'LR091617',
+rows: [
+{ brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKAR8G7Y (93710)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Land Rover (OEM)', part: 'LR091617', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4. <b>LR091617</b> — Land Rover\'s Trade Parts Catalogue lists \'2.0TP LR091617\' for the Discovery 5; the plug is the 12 mm NGK <b>SILZKAR8G7Y</b> (factory gap 0.7 mm per NGK spec data). The V6 below takes a completely different plug. No verified specific listing yet — grey rows.'
+}
+], [2558,2576,2737]);
+RPF_REGISTER("g|473", [
+{
+partId: 'transmission-fluid', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2025,
+title: 'Transmission Fluid — 2022–2025 Nissan Frontier (9-speed auto, Matic P ATF)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Matic P ATF',
+rows: [
+{ brand: 'Nissan spec', part: 'Matic P ATF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Matic P ATF', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 9-speed automatic takes <b>Genuine NISSAN Matic P ATF or equivalent ONLY</b>, per the 2022 Owner\'s Manual, which warns that non-equivalent fluid may damage the transmission and must not be mixed with other fluids. <b>Trap:</b> the old D40 truck took Matic S — Matic S is NOT the D41 fill. Nissan sets no standard-service mileage for this fluid (wear-count based; severe use 30,000 miles). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Nissan', model: 'Titan', y0: 2020, y1: 2024,
+title: 'Transmission Fluid — 2020–2024 Nissan Titan (9-speed auto, Matic P ATF)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Matic P ATF',
+rows: [
+{ brand: 'Nissan spec', part: 'Matic P ATF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Matic P ATF', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2020+ truck\'s 9-speed automatic (GE9R01A) takes <b>Genuine NISSAN Matic P ATF or equivalent ONLY</b>, per the 2020 and 2023 Owner\'s Manuals. <b>Trap:</b> the 2017–2019 Titan\'s 7-speed takes Matic S — Matic S is NOT the 9-speed fill, whatever a generic listing says. Nissan prints no ATF capacity in the owner\'s manual, so none is stated here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Infiniti', model: 'QX80', y0: 2025, y1: 2025,
+title: 'Transmission Fluid — 2025 Infiniti QX80 (9-speed automatic — Nissan Matic P ATF ONLY)',
+oemBrand: 'Infiniti spec', oemPart: 'Genuine NISSAN Matic P ATF',
+rows: [
+{ brand: 'Infiniti spec', part: 'Nissan Matic P ATF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'Nissan Matic P ATF', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>the fluid spec changed with the new car\'s 9-speed automatic.</b> The 2025 QX80 Owner\'s Manual (P.572) specifies \' <b>Genuine NISSAN Matic P ATF or equivalent</b>\' and warns: \' <b>INFINITI recommends using Genuine NISSAN Matic P ATF (or equivalent) ONLY in INFINITI automatic transmissions. Do not mix with other fluids.</b>\' Using a non-equivalent fluid may damage the transmission. <b>Trap:</b> the old QX80\'s 7-speed took Matic S — Matic S is NOT the fluid for this gearbox, and neither is Matic J, Matic R or any CVT fluid. The manual\'s capacities table prints no ATF capacity (shown as —), so no fill volume is printed here. No verified specific listing yet — grey rows.'
+}
+], [2833,2848,3536]);
+RPF_REGISTER("g|544", [
+{
+partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQS', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Wheel Bolts / Lug Torque — 2022–2025 Mercedes-Benz EQS (150 Nm / 111 lb-ft, after 80 Nm first pass)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'Wheel bolt torque 150 Nm (111 lb-ft)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolts (torque 150 Nm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolts (torque 150 Nm)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — this car uses wheel BOLTS, not lug nuts. The EQS manuals (sedan and SUV books agree) prescribe a two-stage diagonal tightening in the order 1 to 5: first pass to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. Never oil or grease the bolt threads, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap:</b> a spec-aggregator page claims EQ sedans take 125 Nm — that figure appears in NEITHER car\'s manual; both EQS books say 150 Nm, and 150 Nm is what is printed. Note the hub-cap / wheel-trim socket torque in the same chapter (25 Nm) is for the trim cap only, not the wheel bolts. The bolt\'s own Mercedes-Benz part number is not published in the owner\'s literature retrieved this pass, so none is printed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2023, y1: 2025,
+title: 'Wheel Bolts / Lug Torque — 2023–2025 Mercedes-Benz EQE (150 Nm / 111 lb-ft, after 80 Nm first pass)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'Wheel bolt torque 150 Nm (111 lb-ft)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolts (torque 150 Nm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolts (torque 150 Nm)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — this car uses wheel BOLTS, not lug nuts. The EQE Operator\'s Manual\'s wheel-change procedure: with the new wheel fitted on its centering pin and the bolts finger-tight, lower the vehicle, then tighten evenly in a diagonal pattern in the order 1 to 5 to an <b>initial maximum of 59 lb-ft (80 Nm)</b>, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. Never oil or grease the threads; if threads are damaged, do not continue driving. <b>Trap:</b> a spec-aggregator page claims \'EQ sedans mandate 125 Nm\' — the EQE\'s own manual says 150 Nm, and the manual wins; the same chapter\'s 25 Nm figure is for the hub cap only, not the wheel bolts. Restart the tire pressure monitoring system after a wheel change per the manual. The bolt\'s own Mercedes-Benz part number is not published in the owner\'s literature retrieved this pass, so none is printed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'E-Class', y0: 2017, y1: 2023,
+title: 'Wheel Bolts / Lug Torque — 2017–2023 Mercedes-Benz E-Class (W213 — 150 Nm / 111 lb-ft, 80 Nm First Pass)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'Wheel bolt torque 150 Nm (111 lb-ft)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolt torque 150 Nm (111 lb-ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolt torque 150 Nm (111 lb-ft)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'From the W213 Owner\'s Manual wheel-change procedure: tighten the wheel bolts crosswise to a <b>maximum of 80 Nm first, then to the specified 150 Nm (111 lb-ft)</b>. <b>Conflict disclosed:</b> 130 Nm (96 lb-ft) appears in <b>W212</b> E-Class manuals and in secondary W213 articles repeating it — that is the previous generation\'s figure and is <b>not</b> the W213 manual\'s spec. Under-torquing to 130 Nm leaves 20 Nm on the table; use 150 Nm and re-check after fitting. Grey rows are placeholders only.'
+},
+{
+partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'GLE', y0: 2020, y1: 2025,
+title: 'Wheel Bolts / Lug Torque — 2020–2025 Mercedes-Benz GLE (W167/V167 — 150 Nm / 111 lb-ft, 80 Nm First Pass)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'Wheel bolt torque 150 Nm (111 lb-ft)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolt torque 150 Nm (111 lb-ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolt torque 150 Nm (111 lb-ft)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'From the GLE Owner\'s Manual wheel-change procedure: tighten the wheel bolts evenly in a diagonal pattern to a <b>maximum of 80 Nm (59 lb-ft) first, then to the specified 150 Nm (111 lb-ft)</b>. <b>Trap:</b> 130 Nm (96 lb-ft) figures circulating for older Mercedes SUVs are not the V167 manual\'s spec — under-torquing leaves 20 Nm on the table. Re-check the torque after fitting. Grey rows are placeholders only.'
+},
+{
+partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQS', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Wheel Bolts / Lug Torque — 2026 Mercedes-Benz EQS (150 Nm / 111 lb-ft, After 80 Nm First Pass — CARRIED From The Live 2022–2025 Layer)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'Wheel bolt torque 150 Nm (111 lb-ft)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolt torque 150 Nm (111 lb-ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolt torque 150 Nm (111 lb-ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQS manual was read this run, so this spec is carried from the live 2022–2025 Mercedes-Benz EQS layer, where the EQS manuals prescribe a two-stage diagonal tightening in the order 1 to 5: first pass to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This car uses wheel BOLTS, not lug nuts. Never oil or grease the bolt threads, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap:</b> a spec-aggregator page claims EQ sedans take 125 Nm — that figure appears in NEITHER EQS book; the EQS books say 150 Nm, and 150 Nm is what is printed. Note the hub-cap / wheel-trim socket torque in the same chapter (25 Nm) is for the trim cap only, not the wheel bolts. The bolt\'s own Mercedes-Benz part number is not published in the owner\'s literature behind the live layer, so none is printed. Grey rows.'
+}
+], [3294,3304,5375,5436,24057]);
+RPF_REGISTER("g|624", [
+{
+partId: 'coolant-antifreeze', make: 'Kia', model: 'Optima', y0: 2019, y1: 2019,
+title: 'Coolant / Antifreeze — 2019 Kia Optima (phosphate-based ethylene glycol)',
+oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum parts',
+rows: [
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine does your Optima have?',
+helpText: 'Same coolant classification for all three gas engines — only the capacity changes. The hybrid has a separate inverter coolant circuit on top of the engine circuit (see the note in the last option).',
+options: [
+{ label: '2.4L GDI — 7.60 qt', useEntry: true },
+{ label: '1.6L Turbo — 7.50 qt', oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum parts',
+rows: [
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+],
+note: '1.6 T-GDI coolant capacity: <b>7.50 US qt (7.1 L)</b> per the 2019 manual table.' },
+{ label: '2.0L Turbo — 7.92 qt', oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum parts',
+rows: [
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2.0 T-GDI coolant capacity: <b>7.92 US qt (7.5 L)</b> per the 2019 manual table.' }
+]
+},
+companion: 'Spec entry — 2.4L capacity <b>7.60 US qt (7.2 L)</b>; the manual\'s printed classification is a <b>mixture of antifreeze and water, ethylene-glycol with phosphate-based coolant for aluminum parts</b>. <b>Held:</b> "Kia Long Life" branding — no fetched page uses those words, so they are not printed. Hybrid (2019 Hybrid manual): engine coolant <b>7.12 US qt (6.74 L)</b> plus a separate inverter coolant circuit of <b>3.30 US qt (3.13 L)</b>. Scoped to 2019 like the other Optima fluid entries — other years\' tables held. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Kia', model: 'Sportage', y0: 2020, y1: 2020,
+title: 'Coolant / Antifreeze — 2020 Kia Sportage (phosphate-based ethylene glycol)',
+oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum parts',
+rows: [
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine does your Sportage have?',
+helpText: 'Same coolant classification for both engines in the 2020 manual — only the capacity changes.',
+options: [
+{ label: '2.4L GDI — 8.24 qt', useEntry: true },
+{ label: '2.0L Turbo — 7.61 qt', oemBrand: 'Kia spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum parts',
+rows: [
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2.0 T-GDI coolant capacity: <b>7.61 US qt (7.2 L)</b> per the 2020 manual table.' }
+]
+},
+companion: 'Spec entry — 2.4L capacity <b>8.24 US qt (7.8 L)</b>; the manual\'s printed classification is a <b>mixture of antifreeze and water (ethylene-glycol with phosphate-based coolant)</b>. No bottle part number or "long life" branding is printed — none is published here. Scoped to the verified 2020 table like the other Sportage fluid entries. No verified specific listing yet — grey rows.'
+}
+], [3795,3816]);
+RPF_REGISTER("g|1368", [
+{
+partId: 'radiator-cap', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
+title: 'Radiator Cap — 2025 Toyota Highlander 2.4L Turbo (Rating By Label, HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Radiator cap (each) — rating/number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Radiator cap (each) — rating/number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Radiator cap (each) — rating/number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.388 warns <b>do not remove the engine coolant reservoir cap and radiator cap when the engine is hot</b> — the system may be under pressure — and p.467 labels the radiator cap beside the reservoir in the overheat procedure; p.388 also directs a dealer cap pressure test if coolant drops quickly after a refill. <b>No cap pressure rating is printed in this book</b>, so none is claimed: match the rating on the original cap by VIN. Number HELD. Grey rows.'
+},
+{
+partId: 'radiator-cap', make: 'Subaru', model: 'Ascent', engine: '2.4L Turbo', y0: 2025, y1: 2025,
+title: 'Radiator Cap — 2025 Subaru Ascent (2.4L Turbo) — HELD',
+oemBrand: 'Subaru spec', oemPart: 'Radiator cap (each) — rating/number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Radiator cap (each) — rating/number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Radiator cap (each) — rating/number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Subaru Ascent Owner Manual (model A3260BE-A), Specifications chapter, verifies the cooling system (SUBARU SUPER COOLANT, 11.7 US qt) but prints no cap pressure rating in the pages read, so none is claimed. Match the rating printed on the original cap and confirm by VIN. Number HELD. Grey rows.'
+}
+], [14367,14486]);
+RPF_REGISTER("g|1563", [
+{
+partId: 'engine-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Honda Accord Hybrid (2.0L Hybrid: 0W-20 — 4.2 US qt With Filter, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without',
+rows: [
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b>. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). <b>Do not borrow the gas figure:</b> the 1.5L Turbo takes only 3.7 US qt with filter. Service is Maintenance Minder driven (codes A/B). Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Honda Civic (2.0L Gas: 0W-20 — 4.2 US qt With Filter, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without',
+rows: [
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Sedan owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b>. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). <b>Do not borrow the old figure:</b> the 2022–2024 2.0L took 4.4 US qt with filter — the engine changed for 2025 and the 2026 book keeps the smaller fill. Service is Maintenance Minder driven (codes A/B). Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Honda Civic Hybrid (2.0L Hybrid: 0W-20 — 4.2 US qt With Filter, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without',
+rows: [
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b> — the same fill as the gas car, because the hybrid\'s engine is the same 1,993 cc block in Atkinson tune. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). Service is Maintenance Minder driven (codes A/B). Grey rows.'
+}
+], [17776,17943,17944]);
+RPF_REGISTER("g|1781", [
+{
+partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Wiper Blades — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
+oemBrand: 'Hyundai spec', oemPart: 'Front wiper blades (pair, by VIN) — sizes HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Front wiper blades (pair, by VIN) — sizes HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Front wiper blades (pair, by VIN) — sizes HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Hyundai USA 2026 IONIQ 5 Specifications page (hyundaiusa.com compare-specs, read first-hand this run): <b>Aero wiper blades standard on every trim, front 2-speed/variable intermittent wipers standard, rain-sensing wipers Limited only</b> — blades exist as aero blades, but the specs page prints no blade lengths, so sizes are HELD rather than borrowed from a retailer chart or a 2022-2024 car. Measure the blades or order by VIN. (The 2026 car also gained a rear wiper — its own live entry.) Job label <b>pair</b>. Grey rows.'
+},
+{
+partId: 'wiper-blades-front', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Wiper Blades — 2026 Toyota bZ4X (Verified on Toyota USA)',
+oemBrand: 'Toyota spec', oemPart: 'Front wiper blades (pair, by VIN) — sizes HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Front wiper blades (pair, by VIN) — sizes HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Front wiper blades (pair, by VIN) — sizes HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Toyota USA Newsroom 2026 release (pressroom.toyota.com, read first-hand this run): <b>rain-sensing variable intermittent windshield wipers with de-icer function are standard 2026 equipment</b> — blades exist in that system, but no Toyota page read this run prints blade lengths, so sizes are HELD rather than borrowed from a retailer chart, a 2023-2025 car or a Solterra. Measure the blades or order by VIN. Job label <b>pair</b>. Grey rows.'
+},
+{
+partId: 'wiper-blades-front', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Wiper Blades — 2026 Cadillac Vistiq',
+oemBrand: 'GM spec', oemPart: 'Front wiper blades (pair, by VIN) — sizes HELD',
+rows: [
+{ brand: 'GM spec', part: 'Front wiper blades (pair, by VIN) — sizes HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Front wiper blades (pair, by VIN) — sizes HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Live wiper-blades entry already covers front+rear together for 2026; this front-specific scope records the same verified facts: <b>Rainsense automatic front wipers and a heated wiper park / Windshield Wiper Deicer</b>, with the manual deferring type/length to the dealer — sizes HELD, measure the blades coming off. Job label <b>pair</b>. <b>Trap:</b> aggregator lengths for this new model are not printed as fact. Grey rows.'
+}
+], [22065,22226,22344]);

@@ -1,0 +1,1477 @@
+RPF_REGISTER("subaru|forester", [
+{
+partId: 'oil-filter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Oil Filter — 2014–2018 Subaru Forester (2.5L)',
+oemBrand: 'Subaru (OEM)', oemPart: '15208AA15A',
+rows: [
+{ brand: 'Subaru (OEM)', part: '15208AA15A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/283590493539?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Subaru (OEM)', part: '15208AA15A (6-Pack)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B071J2GZYN?tag=redemptionm06-20' },
+{ brand: 'Subaru (OEM)', part: '15208AA21A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/284012950284?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Subaru (OEM)', part: '15208AA21A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BQX1RDFK?tag=redemptionm06-20' }
+],
+companion: 'Spin-on filter that mounts on top of the engine. Subaru has superseded this number — the current filter is <b>15208AA21A</b>; either fits. (Same filter this site lists for the Outback 2.5L.)'
+},
+{
+partId: 'engine-air-filter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Engine Air Filter — 2014–2018 Subaru Forester (2.5L)',
+oemBrand: 'Subaru (OEM)', oemPart: '16546AA12A',
+rows: [
+{ brand: 'Subaru (OEM)', part: '16546AA12A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/143069770905?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA9997', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/267844489367?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA9997', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001C6Q34S?tag=redemptionm06-20' }
+],
+companion: 'Panel filter for the 2.5L FB25. <b>16546AA12A</b> is the current number — it supersedes 16546AA120, and either fits. (Same filter this site lists for the Outback.)'
+},
+{
+partId: 'cabin-air-filter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Cabin Air Filter — 2014–2018 Subaru Forester (2.5L)',
+oemBrand: 'Subaru (OEM)', oemPart: '72880FG000',
+rows: [
+{ brand: 'Subaru (OEM)', part: '72880FG000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/147712736173?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10930', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/157791866218?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'It sits behind the glove box and swaps out in minutes with no tools.'
+},
+{
+partId: 'spark-plugs', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: 'Spark Plugs — 2014–2018 Subaru Forester (2.5L)',
+oemBrand: 'Subaru (OEM)', oemPart: '22401AA781',
+rows: [
+{ brand: 'NGK', part: '93482 (4-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/304491144730?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Subaru (OEM)', part: '22401AA781', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/156377149395?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Subaru (OEM)', part: '22401AA781 (Set of 4)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B071R3R5MJ?tag=redemptionm06-20' }
+],
+companion: 'The factory plug is the <b>NGK SILZKAR7B11</b> iridium (NGK 93482; Subaru 22401AA781 is the same plug in a Subaru box). Set of 4. (Same plug this site lists for the Outback 2.5L.)'
+},
+{
+partId: 'car-battery-12v', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
+title: '12V Battery — 2014–2018 Subaru Forester (2.5L)',
+oemBrand: 'BCI Group', oemPart: '35',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 35', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0D6YS7396?tag=redemptionm06-20' },
+{ brand: 'Interstate', part: 'MTP-35', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Interstate', part: 'MTX-35', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/186917185093?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The factory battery is a Panasonic JIS Q85 — Group 35 is its BCI equivalent, and Interstate\'s own fit tool confirms Group 35 for the 2.5L.'
+},
+{
+partId: 'oil-filter', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2023,
+title: 'Oil Filter — 2019–2023 Subaru Forester (2.5L)',
+oemBrand: 'Subaru (OEM)', oemPart: '15208AA21A',
+rows: [
+{ brand: 'Subaru (OEM)', part: '15208AA21A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BQX1RDFK?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '57055', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/374839725567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Subaru (OEM)', part: '15208AA21A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/284012950284?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Subaru (OEM)', part: '15208AA15A (6-Pack)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B071J2GZYN?tag=redemptionm06-20' }
+],
+companion: 'Spin-on filter — Subaru\'s current <b>15208AA21A</b> (superseding AA15A / AA160 / AA20A), verified for the SK Forester by name. Change the crush washer (<b>803916010</b>) with the filter. First aftermarket pick is the <b>WIX 57055</b> — its bypass is the closest aftermarket match to Subaru\'s ~23 psi spec; the FRAM 7317 family runs ~13 psi, so no FRAM row is shown.'
+},
+{
+partId: 'engine-air-filter', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2023,
+title: 'Engine Air Filter — 2019–2023 Subaru Forester (2.5L)',
+oemBrand: 'Subaru (OEM)', oemPart: '16546AA16A',
+rows: [
+{ brand: 'Subaru (OEM)', part: '16546AA16A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B072YV45X1?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CA12295', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07QRB9FQR?tag=redemptionm06-20' },
+{ brand: 'Subaru (OEM)', part: '16546AA16A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/257842546540?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WA10713', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/257496763291?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter — Subaru <b>16546AA16A</b>, CHANGED from the 2014–2018 car\'s 16546AA12A (that older element does NOT fit the SK). Verified for the 2019+ Forester by name in genuine Subaru listing data.'
+},
+{
+partId: 'cabin-air-filter', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2023,
+title: 'Cabin Air Filter — 2019–2023 Subaru Forester (2.5L)',
+oemBrand: 'Subaru (OEM)', oemPart: '72880FL000',
+rows: [
+{ brand: 'Subaru (OEM)', part: '72880FL000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/143961437670?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Baldwin', part: 'PA10432', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WP2242', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box. <b>Read this before ordering:</b> the SK Forester takes <b>72880FL000</b> — NOT the 72880FL00A this site lists for the Outback/Crosstrek/Ascent. The numbers look interchangeable and are not; maker data (Baldwin bulletin Form 560-24, FRAM-group catalog) puts the 2019+ Forester under FL000 only. The old car\'s 72880FG000 does not fit either.'
+},
+{
+partId: 'spark-plugs', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2023,
+title: 'Spark Plugs — 2019–2023 Subaru Forester (2.5L)',
+oemBrand: 'Subaru (OEM)', oemPart: '22401AA940',
+rows: [
+{ brand: 'NGK', part: '91899 (DILKAR7Q8)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Subaru (OEM)', part: '22401AA940', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/146932166131?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 4, Laser Iridium. Subaru\'s own Forester manuals (2019 and 2020, Specifications) name <b>NGK DILKAR7Q8</b> (stock 91899) for the direct-injected FB25 — Subaru number <b>22401AA940</b>. <b>Warnings:</b> the old car\'s 22401AA781 / SILZKAR7B11 is actively mislisted for this car — do not use it; and 22401AA95A, claimed by one secondary guide, is unverified. No DENSO row — DENSO\'s global cross list shows no equivalent for this plug.'
+},
+// Batch 350: Subaru Forester 2019-24 depth — built 2026-12-08.
+{
+partId: 'engine-oil', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Engine Oil — 2019–2024 Subaru Forester (2.5L FB25, 0W-20 Synthetic)',
+oemBrand: 'Subaru spec', oemPart: 'SAE 0W-20 synthetic (API SP / SN PLUS, ILSAC GF-5 or GF-6A)',
+rows: [
+{ brand: 'Castrol', part: 'EDGE Extended Performance 0W-20 — 5-quart jug', dePick: true, price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DGVBJFDW?tag=redemptionm06-20' },
+{ brand: 'Castrol', part: 'EDGE Extended Performance 0W-20 — 5-quart jug', dePick: true, price: '—', where: 'CarParts.com', nolisting: true },
+{ brand: 'Castrol', part: 'EDGE Extended Performance 0W-20 — 5-quart jug', dePick: true, price: '—', where: 'ECS Tuning', nolisting: true },
+{ brand: 'Subaru spec', part: '0W-20 synthetic (API SP, ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: '0W-20 synthetic (API SP, ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — every U.S. SK Forester takes the same fill: the manuals (2019 Specifications p.490; 2022 p.514) require <b>0W-20 synthetic oil</b>, capacity <b>4.4 US qt (4.2 L) changing the oil and filter</b>, 1.1 US qt from low to full on the dipstick. Grade: <b>API SN with the words RESOURCE CONSERVING</b> (2019 print) updated in the 2022 print to <b>SN, SN PLUS or SP with RESOURCE CONSERVING, or ILSAC GF-5 / GF-6A</b> with the Starburst mark. If 0W-20 is unavailable, 5W-30 conventional may be used for replenishment only and must be changed back to 0W-20 at the next oil change — both prints say so. Change the oil filter (15208AA21A — see its entry) and its crush washer with the oil. <b>De\'s Pick:</b> Castrol EDGE Extended Performance 0W-20 is the oil De prefers to install — the Amazon row above is the verified 5-quart jug. Castrol rates it up to 25,000 miles; that 25,000-mile figure is Castrol\'s claim, and De\'s interval is 6,000 miles. One 5-quart jug covers the 4.4 US qt fill with filter. Rows with no verified specific listing pinned stay grey.'
+},
+{
+partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'CVT Fluid — 2019–2024 Subaru Forester (Lineartronic TR580 — Subaru Dealer Fluid Only)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Continuously variable transmission fluid — consult your SUBARU dealer (no type printed in the manual)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'CVT fluid (dealer fluid — no type published)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'CVT fluid (dealer fluid — no type published)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — read this before buying any bottle: the Forester manuals\' Fluids table (2019 p.492; 2022 p.516) prints <b>no CVT fluid type and no part number at all</b> — the type column literally says <b>"Consult your SUBARU dealer."</b> Total system capacity is <b>12.7 US qt (12.0 L)</b>, and the 2022 manual splits out the <b>Wilderness: 12.4 US qt (11.7 L)</b> — those are total capacities, NOT a drain-and-fill amount, which takes far less. <b>Held:</b> the CVTF-II bottle numbers quoted all over retailer pages for the TR580 were not verified against a Subaru catalog or bulletin page this pass, so no bottle number is printed here rather than guessed. Never substitute a generic "universal CVT" fluid or an ATF. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Coolant / Antifreeze — 2019–2024 Subaru Forester (SUBARU Super Coolant, Blue)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU Super Coolant',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Super Coolant (blue)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Super Coolant (blue)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The manuals\' Engine coolant table (2019 p.492; 2022 p.516) specifies <b>SUBARU Super Coolant</b> — the blue long-life fill — at <b>9.0 US qt (8.5 L)</b> total system capacity (a drain-and-fill takes less; the manual calls the figure a guideline). Subaru\'s schedule gives the factory fill an 11-year / 137,500-mile first life; mixing in a different coolant shortens that life, so top up with Super Coolant or the same blue Subaru-spec coolant only — never the old green. <b>Not printed:</b> the gallon-jug number (SOA868V9272 in retailer data) rests on retailer/mirror evidence only and is held until a Subaru catalog page confirms it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Brake Fluid — 2019–2024 Subaru Forester (DOT 3 or DOT 4)',
+oemBrand: 'Subaru spec', oemPart: 'FMVSS No. 116 DOT 3 or DOT 4 brake fluid',
+rows: [
+{ brand: 'Subaru spec', part: 'DOT 3 / DOT 4 (FMVSS No. 116)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'DOT 3 / DOT 4 (FMVSS No. 116)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the manuals\' Fluids table (2019 and 2022 prints, identical) specifies <b>FMVSS No. 116, DOT 3 or DOT 4 brake fluid</b>, no capacity printed (fill to the reservoir MAX line). Subaru\'s maintenance schedule replaces brake fluid every 30,000 miles / 30 months (15,000 / 15 in high-humidity or mountain use). DOT 3 and DOT 4 mix with each other; <b>DOT 5 silicone fluid must never go in this car</b>. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Front Differential Fluid — 2019–2024 Subaru Forester (Extra MT / GL-5 75W-90, 1.4 qt)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU Extra MT / API GL-5 (75W-90) — front differential',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — on CVT Foresters the front differential is its OWN fill, separate from the CVT fluid: the manuals\' gear-oil table (2019 p.491; 2022 p.515) gives the front differential <b>SUBARU Extra MT</b> (the factory fill) or <b>API GL-5 (75W-90)</b>, capacity <b>1.4 US qt (1.3 L)</b> — a guideline; fill to the plug level and check. Subaru\'s bulletin fluids table lists Extra MT as SOA748V0100 (5-gallon pail; quart SOA635300) — dealer-sold, which is why the rows are grey. Do not confuse this fill with the CVT fluid entry: different fluid, different plugs, and mixing them up is an expensive mistake. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Rear Differential Fluid — 2019–2024 Subaru Forester (GL-5 75W-90, 0.8 qt)',
+oemBrand: 'Subaru spec', oemPart: 'API GL-5 (75W-90) — rear differential, 0.8 US qt',
+rows: [
+{ brand: 'Subaru spec', part: 'GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the manuals\' gear-oil table (2019 p.491; 2022 p.515) gives the rear differential <b>API classification GL-5</b>, capacity <b>0.8 US qt (0.8 L)</b> — a guideline; fill to the plug level. <b>Conflict disclosed:</b> the 2022 print\'s rear-viscosity column, as transcribed, also shows a bare "90" figure alongside the grade line, while both prints attach <b>75W-90</b> to the GL-5 grade (marked recommended in 2022) and the 2019 print prints the combined Extra MT / GL-5 (75W-90) line for the differentials — 75W-90 is carried here; if your own manual\'s table reads differently, its figure governs your car. The rear differential is a standalone hypoid unit at the back of the car — it does not share the CVT or front-diff fill. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: '12V Battery — 2019–2024 Subaru Forester (Q85, Auto Stop-Start)',
+oemBrand: 'Subaru spec', oemPart: 'Battery type Q85',
+rows: [
+{ brand: 'Subaru spec', part: 'Q85 battery', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Q85 battery', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The manuals\' Electrical system table (2019 and 2022 prints) specifies battery type <b>Q85</b> (printed Q-85 in 2022), alternator 12 V-150 A. The Q85 is the heavy-duty battery for this car\'s <b>auto stop-start</b> system — buy a battery sold as a Q85 / stop-start (EFB or AGM) equivalent, not a plain economy flooded battery, or stop-start life and cranking will suffer. <b>Trap:</b> the 2014–2018 Forester\'s battery entry in this catalog is a different car — do not carry its group size over. Match the terminal layout against your old battery before ordering. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Key Fob Battery — 2019–2024 Subaru Forester (Access Key Fob CR2032; Transmitter Key CR1620)',
+oemBrand: 'Subaru spec', oemPart: 'Button battery CR2032 (access key fob) / CR1620 (transmitter key)',
+rows: [
+{ brand: 'Subaru spec', part: 'CR2032 button battery (access key fob)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'CR2032 button battery (access key fob)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'From the manual\'s "Replacing key battery" section (2019, pp.484–486) — <b>this car uses two different cells depending on the key, and they are not interchangeable:</b> the <b>access key fob</b> (push-button start cars) takes a <b>button battery CR2032</b> or equivalent, positive (+) side facing up; the <b>transmitter key</b> (buttons built into the key head, turn-key cars) takes a <b>CR1620</b> or equivalent, negative (−) side facing up. Buy the code printed on the cell you take out if yours differs. No reprogramming is needed after a battery swap. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Exterior Light Bulbs — 2019–2024 Subaru Forester (Bulb Chart: WY21W / W16W / W5W / H16 Fog)',
+oemBrand: 'Subaru spec', oemPart: 'Front/rear turn WY21W, backup W16W, side marker W5W, fog H16 (headlights LED)',
+rows: [
+{ brand: 'Subaru spec', part: 'WY21W turn signal bulb (12 V-21 W)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'WY21W turn signal bulb (12 V-21 W)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'From the manual\'s Bulb chart (2022, pp.520–521): <b>front turn signal WY21W (12 V-21 W), rear turn signal WY21W, backup light W16W (12 V-16 W), front side marker W5W (12 V-5 W), door step light W5W, front fog light (if equipped) H16 (12 V-19 W)</b>; vanity mirror 12 V-2 W and cargo area 12 V-13 W carry no bulb number in the chart. <b>Headlights:</b> the chart lists low/high beam as "— / —" because they are <b>LED units</b> — the chart\'s note says lights marked as LED are dealer-replacement items, so there is no headlight bulb to buy for this car. Replace bulbs only with the specified wattage — the manual warns a different wattage is a fire risk. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'A/C Refrigerant — 2019–2024 Subaru Forester (Type and Charge HELD — See Note)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Refrigerant type/charge HELD (see note — underhood label governs)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'A/C refrigerant (type/charge held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'A/C refrigerant (type/charge held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for this car yet, on purpose:</b> the Forester owner\'s manuals\' Specifications sections (2019 and 2022 prints read this pass) print <b>no A/C refrigerant type and no charge quantity</b> — that data lives in the service manual and on the car\'s underhood A/C label. Secondary web data (an R-1234yf type and a roughly 16.7 oz charge) circulates for the 2022 car but is not a primary source and is not published here as fact. <b>The underhood label on your car is the authority</b> for both type and charge weight; A/C service is certified-technician work. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Power Steering Fluid — 2019–2024 Subaru Forester (Electric Power Steering — No Fluid)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Electric power steering (EPS) — no power steering fluid',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'EPS — no fluid to buy', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'EPS — no fluid to buy', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'There is <b>no power steering fluid on this car</b>: the manuals\' Fluids tables list no steering fluid of any kind, because the SK Forester steers with an <b>electric power steering (EPS)</b> unit — Subaru\'s own recall WUC-88 covers a connector inside the 2019 car\'s EPS unit. There is no reservoir to check and nothing to top up; a listing selling power steering fluid "for" this car is selling you a bottle you cannot use. Heavy or dead steering on this car is an EPS/electrical diagnosis, not a fluid problem. Grey rows are placeholders only — there is nothing to buy.'
+},
+{
+partId: 'fuel-filter', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Fuel Filter — 2019–2024 Subaru Forester (In-Tank, 72,000-Mile Service — Number HELD)',
+oemBrand: 'Subaru (OEM)', oemPart: 'In-tank fuel filter (service part number HELD — see note)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'In-tank fuel filter (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'In-tank fuel filter (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Subaru\'s maintenance schedule for this car calls for <b>fuel filter replacement at 72,000 miles</b> — but the filter lives <b>inside the fuel tank</b> as part of the pump assembly area; there is no inline filter under the car to spin off. <b>Held:</b> no Subaru dealer catalog page tying a fuel-filter service number to the SK Forester was retrieved this pass, so no number is printed — confirm the filter/pump-module parts by VIN at a Subaru dealer before ordering. Treat any listing selling a cheap inline "fuel filter" as a routine service part for this car with suspicion. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'pcv-valve', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2019,
+title: 'PCV Valve — 2019 Subaru Forester ONLY (11810AA200, Steel — Bulletin 11-196-20)',
+oemBrand: 'Subaru (OEM)', oemPart: '11810AA200',
+rows: [
+{ brand: 'Subaru (OEM)', part: '11810AA200', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: '11810AA200', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>2019 cars only — this entry deliberately stops at 2019.</b> Subaru bulletin <b>11-196-20</b> (01/31/20) announces the PCV valve part change for the 2019 Forester: NEW <b>11810AA200</b>, made of <b>steel</b>, replacing OLD <b>11810AA180</b> in aluminum; the bulletin\'s interchangeability rule is new-parts-to-old-vehicles YES, old-to-new NO — never fit the old aluminum AA180 as a "replacement." <b>Conflict disclosed:</b> the separate safety recall WUW-08 remedy for affected early-2019 cars (built Jul 2018–Mar 2019) used p.n. <b>11810AA230</b>, released only against a verified recall VIN — that is a recall-campaign part, not the regular service part, and the two are not merged here; check open recalls by VIN first. No primary PCV number for 2020–2024 was retrieved, so those years get no entry rather than a carried-over guess. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Ignition Coils — 2019–2024 Subaru Forester (Coil Number HELD — See Note)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Ignition coil number HELD (see note)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Ignition coil (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Ignition coil (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no coil number is printed for this car yet, on purpose:</b> the candidate family circulating for the DI FB25 (a 22433AA730 / AA731 / AA770 set) surfaced only in used-parts and aggregator cross data — no Subaru dealer catalog page, Subaru bulletin, or DENSO/NGK maker-catalog page tying one of those numbers to the 2019–2024 Forester was retrieved this pass, and the older FB25 coils (22433AA680 family) belong to the previous, port-injected engine and must not be borrowed. This engine is coil-on-plug, one coil per cylinder (4 total), matched to the DILKAR7Q8 plugs. <b>Confirm the coil number by VIN at a Subaru dealer before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Front Brake Pads — 2019–2024 Subaru Forester (OEM Pad Number HELD — See Note)',
+oemBrand: 'Subaru (OEM)', oemPart: 'OEM front pad kit number HELD (see note)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Front pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no front pad kit number is printed for this car yet, on purpose:</b> no Subaru dealer catalog page, Akebono own-catalog page or Brembo own-catalog page tying a front pad number to the 2019–2024 SK Forester was retrieved this pass; the pad families in retailer data are not primary-verified, and the Brembo P 78 020 sometimes surfaced for "Forester" is an OLDER Forester/Outback pad — do not order it for this car. <b>Confirm the pad kit number by VIN at a Subaru dealer and match the pad shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Rear Brake Pads — 2019–2024 Subaru Forester (OEM Pad Number HELD — See Note)',
+oemBrand: 'Subaru (OEM)', oemPart: 'OEM rear pad kit number HELD (see note)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Rear pad kit (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no rear pad kit number is printed yet, on purpose:</b> the same primary-source gap as the front pads (no Subaru/Akebono/Brembo catalog page retrieved for the SK rear pad this pass). This car has an <b>electronic parking brake</b> — rear pad service requires the EPB service/retract procedure; do not force the caliper pistons back. <b>Confirm the pad kit number by VIN at a Subaru dealer and match the shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Front Brake Rotor — 2019–2024 Subaru Forester (OEM Rotor Number HELD — See Note)',
+oemBrand: 'Subaru (OEM)', oemPart: 'OEM front rotor number HELD (see note)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Front rotor (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Front rotor (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no front rotor number is printed for this car yet, on purpose:</b> no Subaru dealer catalog page or brake-maker catalog page tying a front rotor number (or a verified diameter) to the 2019–2024 SK Forester was retrieved this pass; retailer rotor listings are not primary-verified, and previous-generation Forester rotors must not be borrowed. <b>Confirm the rotor number and diameter by VIN at a Subaru dealer and measure your old rotor before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Rear Brake Rotor — 2019–2024 Subaru Forester (OEM Rotor Number HELD — See Note)',
+oemBrand: 'Subaru (OEM)', oemPart: 'OEM rear rotor number HELD (see note)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Rear rotor (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Rear rotor (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no rear rotor number is printed yet, on purpose:</b> the same primary-source gap as the front rotor. The rear rotor also carries the electronic-parking-brake hardware — confirm the exact rotor (including whether your car\'s parking-brake drum/shoe arrangement applies) by VIN before ordering. <b>Confirm by VIN and measure your old rotor before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Wiper Blades — 2019–2024 Subaru Forester (Blade Numbers HELD — See Note)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Wiper blade numbers HELD (see note)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Wiper blades (numbers held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Wiper blades (numbers held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — the Forester manuals give the full blade and blade-rubber replacement procedure but print <b>no blade part numbers and no blade lengths</b>, and no Subaru parts-catalog blade page was retrieved this pass. The 26 in driver / 17 in passenger / 14 in rear sizes quoted everywhere for this car rest on retailer fitment data only, so they are recorded as unverified in the batch notes and are NOT published here as the spec. <b>Confirm the Subaru blade (or rubber insert) numbers by VIN, and match the connector type against your old blades before ordering</b> — the front arms use a top-lock style fitting that not every universal blade includes. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'serpentine-belt', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Drive Belt (Serpentine) — 2019–2024 Subaru Forester (Belt Number HELD — See Note)',
+oemBrand: 'Subaru (OEM)', oemPart: 'Drive belt number HELD (see note)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no belt number is printed for this car yet, on purpose:</b> no belt part number appears in any Forester manual table read this pass, and no Gates/Continental maker-catalog application for the SK FB25 was retrieved. The FB25 is a timing-CHAIN engine, so this is the accessory drive belt only (alternator / A/C / water pump drive) — there is no timing belt to replace on this car. <b>Confirm the belt number by VIN at a Subaru dealer</b>, and compare rib count and length against the old belt before ordering. No verified specific listing yet — grey rows.'
+},
+// Batch 490: Subaru Forester 2025 depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'SAE 0W-16 synthetic — 4.7 US qt with filter',
+rows: [
+{ brand: 'Subaru spec', part: 'SAE 0W-16 synthetic — 4.7 US qt with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'SAE 0W-16 synthetic — 4.7 US qt with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — read from the 2025 owner manual (A8370BE-A), Specifications p.534:</b> <b>0W-16 synthetic oil is the required oil</b> for optimum performance and protection; oil grade <b>ILSAC GF-6B (Shield mark), GF-6A (Starburst) or API SP with “RESOURCE CONSERVING”</b>. Capacity: <b>4.7 US qt (4.4 L) changing oil and filter; 4.4 US qt oil only; 1.1 US qt from L to F</b>. If 0W-16 is unavailable, <b>0W-20 conventional may be used for replenishment only and must be changed back to 0W-16 synthetic at the next oil change</b>; conventional may be used if synthetic is unavailable. <b>GENERATION CHANGE — do not carry over:</b> the 2019–2024 SK car took 0W-20 at 4.4 qt — that fill is WRONG for this car. <b>Scope:</b> gasoline SL car only — the 2025 Hybrid has its own manual and the 2025 Wilderness is a carryover SK car (see research note). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'NGK (plug maker)', oemPart: 'DILKAR7Q8 (NGK designation — Subaru box number held)',
+rows: [
+{ brand: 'NGK', part: 'DILKAR7Q8 (NGK designation — Subaru box number held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'DILKAR7Q8 (NGK designation — Subaru box number held)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual Electrical System table (p.535) names the plug by maker designation only: NGK DILKAR7Q8.</b> No Subaru box part number is printed: the 2019–2024 car used the same NGK designation, but its Subaru box number is <b>NOT carried over unverified</b> to this new generation — confirm the box number by VIN at a Subaru parts counter. <b>Verified engine context:</b> FB25 2.5 L DOHC non-turbo, direct injection, compression ratio 12.0, firing order 1–3–2–4 (manual p.532). Gap and torque are not printed in the retrieved manual specifications — neither is stated here. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: '12V Battery — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'Battery type Q-85 (manual) — Subaru part number held',
+rows: [
+{ brand: 'Subaru spec', part: 'Battery type Q-85 (manual) — Subaru part number held', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Battery type Q-85 (manual) — Subaru part number held', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual Electrical System table (p.535) verifies the battery type as Q-85</b>, and the alternator as <b>12 V–130 A</b>. No Subaru battery part number was verified this pass, so none is printed. <b>Trap:</b> a Q-85 rating on a battery from another application does not by itself verify terminal layout / fit for this car — match the battery coming out and confirm by VIN. This is an auto-stop-start car: fit only a battery the maker rates for that duty. Grey rows are placeholders only.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Engine Coolant — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU SUPER COOLANT — 8.7 US qt',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'SUBARU SUPER COOLANT — 8.7 US qt', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'SUBARU SUPER COOLANT — 8.7 US qt', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual (p.535) verifies: coolant type SUBARU SUPER COOLANT, capacity 8.7 US qt (8.2 L)</b>, stated by Subaru as a guideline. <b>GENERATION CHANGE:</b> do not carry the 2019–2024 capacity figure over — this car\'s printed capacity is 8.7 qt. Do not mix another coolant family into Super Coolant. No Subaru jug part number was verified this pass, so none is printed. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'CVT Fluid (Lineartronic) — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'CVT fluid — type: consult SUBARU dealer (manual); capacity 11.9 US qt',
+rows: [
+{ brand: 'Subaru spec', part: 'CVT fluid — type: consult SUBARU dealer (manual); capacity 11.9 US qt', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'CVT fluid — type: consult SUBARU dealer (manual); capacity 11.9 US qt', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual Fluids table (p.535) verifies the CVT fluid capacity as 11.9 US qt (11.3 L) and prints NO fluid type: for type it says “Consult your SUBARU dealer.”</b> So no CVT fluid product name or number is printed here — the SK car\'s fluid naming is <b>not carried over unverified</b>. A CVT fill on this car is a dealer-fluid, level-at-temperature job; the wrong fluid is a transmission, not a fluid, problem. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'FMVSS No. 116, DOT 3 or DOT 4',
+rows: [
+{ brand: 'Subaru spec', part: 'FMVSS No. 116, DOT 3 or DOT 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'FMVSS No. 116, DOT 3 or DOT 4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual Fluids table (p.535) verifies: FMVSS No. 116, DOT 3 or DOT 4 brake fluid</b> (no separate capacity printed). Use one of the indicated types only, from a sealed container. Subaru\'s maintenance chart (read with the 2025 book) replaces brake fluid every 30,000 miles. <b>Trap:</b> DOT 5 silicone is not an indicated type and must never be used. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Front Differential Gear Oil — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'SUBARU Extra MT (factory fill) / API GL-5 75W-90 — 1.4 US qt',
+rows: [
+{ brand: 'Subaru spec', part: 'SUBARU Extra MT (factory fill) / API GL-5 75W-90 — 1.4 US qt', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'SUBARU Extra MT (factory fill) / API GL-5 75W-90 — 1.4 US qt', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual (p.534) verifies front differential: oil grade SUBARU Extra MT (the factory fill) or API classification GL-5 (75W-90); capacity 1.4 US qt (1.3 L)</b>, guideline only — check the level after refilling. The front differential is serviced with the CVT case on a Subaru — confirm the fill/check procedure in service information before draining anything, because the CVT and front-diff fills are separate. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Rear Differential Gear Oil — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'API GL-5 75W-90 — 0.8 US qt',
+rows: [
+{ brand: 'Subaru spec', part: 'API GL-5 75W-90 — 0.8 US qt', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'API GL-5 75W-90 — 0.8 US qt', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual (p.534) verifies rear differential: API classification GL-5 (75W-90); capacity 0.8 US qt (0.8 L)</b>, guideline only — check the level after refilling. Subaru\'s chart inspects differential gear oil every 30,000 miles and replaces it at 15,000 miles / 15 months under severe use. Do not substitute a GL-4 or an ATF-type fluid. Grey rows are placeholders only.'
+},
+{
+partId: 'tire', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Tires — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: '225/60R17 99H / 225/55R18 98V / 235/50R19 99V by trim',
+rows: [
+{ brand: 'Subaru spec', part: '225/60R17 99H / 225/55R18 98V / 235/50R19 99V by trim', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: '225/60R17 99H / 225/55R18 98V / 235/50R19 99V by trim', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual Tires table (p.535) verifies all three factory sizes: 225/60R17 99H on 17×7J, 225/55R18 98V on 18×7J, and 235/50R19 99V on 19×7½J; cold pressures Front 33 psi (230 kPa) / Rear 32 psi (220 kPa)</b> for every size. Fit YOUR trim\'s size — the door-jamb label governs your car. This is a full-time AWD car: replace tires as a matched set of four with even wear, or a mismatched circumference works the AWD system. Wheel nut torque is 89 lbf·ft (see the lug-nut entry). Grey rows are placeholders only.'
+},
+{
+partId: 'lug-nuts', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Wheel Lug Nuts / Wheel Torque — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'Wheel nut tightening torque 89 lbf·ft (120 N·m)',
+rows: [
+{ brand: 'Subaru spec', part: 'Wheel nut tightening torque 89 lbf·ft (120 N·m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Wheel nut tightening torque 89 lbf·ft (120 N·m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual Tires table (p.535) verifies wheel nut tightening torque: 89 lbf·ft (120 N·m, 12 kgf·m)</b>, equivalent to about 88–110 lbf at the end of the supplied wrench; Subaru directs having self-tightened nuts checked at a service facility as soon as possible. No lug-nut part number was verified this pass, so none is printed — match thread, seat and length against a nut coming off the car. Re-torque after the first miles on any wheel refit. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'Unleaded gasoline 87 AKI (90 RON) or higher — tank 16.6 US gal',
+rows: [
+{ brand: 'Subaru spec', part: 'Unleaded gasoline 87 AKI (90 RON) or higher — tank 16.6 US gal', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Unleaded gasoline 87 AKI (90 RON) or higher — tank 16.6 US gal', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual Fuel section (p.532) verifies: unleaded gasoline with 87 AKI (90 RON) or higher; fuel tank capacity 16.6 US gal (63 L).</b> The FB25 is direct-injection — fuel quality and on-time oil changes are its carbon control; there is no premium requirement. Grey rows are placeholders only.'
+},
+{
+partId: 'key-fob-battery', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Key Fob / Transmitter Battery — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'Transmitter: CR2025 or equivalent (manual)',
+rows: [
+{ brand: 'Subaru spec', part: 'Transmitter: CR2025 or equivalent (manual)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Transmitter: CR2025 or equivalent (manual)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual (p.527) verifies the transmitter (key-head remote) battery: button battery CR2025 or equivalent</b>, fitted after removing static, per the manual procedure. The access key fob (push-button-start cars) has its own replacement procedure on the preceding manual page; its cell size was not transcribed from a primary page this pass, so it is <b>not printed here — read it off the cell coming out of YOUR fob</b> rather than assuming the SK car\'s split. <b>Trap:</b> do not carry the 2019–2024 fob-battery split over unverified. Grey rows are placeholders only.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Exterior Light Bulbs / LED Units — 2025 Subaru Forester (2.5L FB25, SL)',
+oemBrand: 'Subaru spec', oemPart: 'Bulb chart p.538 — numbered sources are bulbs, lettered sources are LED (dealer)',
+rows: [
+{ brand: 'Subaru spec', part: 'Bulb chart p.538 — numbered sources are bulbs, lettered sources are LED (dealer)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Bulb chart p.538 — numbered sources are bulbs, lettered sources are LED (dealer)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Spec entry — the 2025 owner manual Bulb Chart (p.538) verifies the rule for this car: light sources indicated by a NUMBER are replaceable bulbs, and sources indicated by a LETTER are LEDs — “For LED replacement, consult your SUBARU dealer.”</b> The manual\'s Replacing Bulbs section covers headlights, front turn signal (if equipped) and rear combination lights. Individual bulb wattage/type codes were not transcribed from a primary page this pass, so no bulb number is printed — read the chart for your lamp position before ordering, and treat an LED position as a unit/dealer item, not a bulb swap. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-drain-plug', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Oil Drain Plug — 2025 Subaru Forester (2.5L FB25, SL) — HELD',
+oemBrand: 'Subaru (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning a drain plug number, thread size or drain-plug torque to the 2025 SL Forester was verified this pass, so none is printed. <b>Verified context:</b> the plug holds back <b>0W-16 synthetic, 4.7 US qt with filter</b> (manual p.534 — note the grade AND capacity both changed from the SK car). Match thread and sealing face of the plug coming out, and check for a weep after the first heat cycle. <b>Trap:</b> SK-generation plug data is not carried over. Confirm by VIN at a Subaru parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Thermostat — 2025 Subaru Forester (2.5L FB25, SL) — HELD',
+oemBrand: 'Subaru (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning a thermostat number — or a verified opening temperature — to the 2025 SL Forester was verified this pass, so neither is printed. <b>Verified context:</b> the system it regulates is <b>SUBARU SUPER COOLANT, 8.7 US qt</b> (manual p.535). On a direct-injection FB25 an overheat or slow-warm-up complaint starts with coolant level, fan and airflow checks before a thermostat is condemned. Confirm by VIN at a Subaru parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Water Pump — 2025 Subaru Forester (2.5L FB25, SL) — HELD',
+oemBrand: 'Subaru (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning a water pump number to the 2025 SL Forester was verified this pass, so none is printed — and whether the pump is belt- or electrically driven on this car was not pinned from a primary source, so no drive type is claimed. <b>Verified context:</b> coolant is <b>SUBARU SUPER COOLANT, 8.7 US qt</b> (manual p.535); a coolant loss on this car is a pressure-test diagnosis (pump, hoses, reservoir, radiator) before any part is ordered. Confirm by VIN at a Subaru parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'alternator', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Alternator — 2025 Subaru Forester (2.5L FB25, SL) — HELD',
+oemBrand: 'Subaru (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning an alternator part number to the 2025 SL Forester was verified this pass, so none is printed. <b>Verified context:</b> the manual Electrical System table (p.535) rates the unit: <b>alternator 12 V–130 A</b>, feeding a <b>Q-85 battery</b> on an auto-stop-start car — a replacement must match that output and the stop-start duty, and a charging complaint starts with battery and cable testing before the alternator is condemned. Confirm by VIN at a Subaru parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Starter Motor — 2025 Subaru Forester (2.5L FB25, SL) — HELD',
+oemBrand: 'Subaru (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning a starter motor number to the 2025 SL Forester was verified this pass, so none is printed. <b>Verified context:</b> this is an auto-stop-start car with a <b>Q-85 battery and 130 A alternator</b> (manual p.535) — its starter lives a far harder cycle life than a conventional car\'s, and a slow or no-crank complaint starts with the Q-85 battery and grounds, not the starter. Do not fit a non-stop-start-rated starter on assumption. Confirm by VIN at a Subaru parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-compressor', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'A/C Compressor — 2025 Subaru Forester (2.5L FB25, SL) — HELD',
+oemBrand: 'Subaru (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning an A/C compressor number to the 2025 SL Forester was verified this pass, so none is printed — and the refrigerant type/charge was <b>not</b> verified from a primary source this pass, so no refrigerant is named here: read the underhood refrigerant label on YOUR car before any A/C work. <b>Trap:</b> the SK car\'s refrigerant data is not carried over unverified. Confirm by VIN at a Subaru parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pump', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Fuel Pump (In-Tank) — 2025 Subaru Forester (2.5L FB25, SL) — HELD',
+oemBrand: 'Subaru (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning an in-tank fuel pump / module number to the 2025 SL Forester was verified this pass, so none is printed. <b>Verified context:</b> the tank is <b>16.6 US gal</b> and fuel is <b>87 AKI unleaded</b> (manual p.532); the FB25 is direct-injection, so it also carries a high-pressure fuel side — a pressure diagnosis must separate the in-tank supply pump from the high-pressure pump before either is ordered. Confirm by VIN at a Subaru parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-oil', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Engine Oil — 2019–2024 Subaru Forester (2.5L FB25: 0W-20 Synthetic — 4.4 US qt With Filter)',
+oemBrand: 'Subaru spec', oemPart: 'SAE 0W-20 synthetic — 4.4 US qt (4.2 L) with filter',
+rows: [
+{ brand: 'Subaru spec', part: 'Engine oil (0W-20 synthetic, API SP / ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Engine oil (0W-20 synthetic, API SP / ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every US SK Forester is this FB25 and takes the same fill: the manuals require <b>0W-20 synthetic oil</b>, capacity <b>4.4 US qt (4.2 L) changing the oil and filter</b>, 1.1 US qt from low to full on the dipstick (2019 Specifications p.490; 2022 p.514; confirmed unchanged in the 2024 manual p.502). Grade: <b>API SN with RESOURCE CONSERVING</b> (2019 print) updated in the 2022 print to <b>SN, SN PLUS or SP with RESOURCE CONSERVING, or ILSAC GF-5 / GF-6A</b> with the Starburst mark. If 0W-20 is unavailable, 5W-30 conventional may be used for replenishment only and must be changed back to 0W-20 at the next oil change. Change the oil filter (15208AA21A — see its entry) and its crush washer with the oil. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Engine Coolant — 2019–2024 Subaru Forester (2.5L FB25: SUBARU Super Coolant, Blue — 9.0 US qt)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU Super Coolant — 9.0 US qt (8.5 L) total system capacity',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Super Coolant (blue)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Super Coolant (blue)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Engine coolant table specifies <b>SUBARU Super Coolant</b> — the blue long-life fill — at <b>9.0 US qt (8.5 L)</b> total system capacity (2019 p.492; 2022 p.516; confirmed unchanged in the 2024 manual p.504; a drain-and-fill takes less — the manual calls the figure a guideline). Subaru\'s schedule gives the factory fill an 11-year / 137,500-mile first life; mixing in a different coolant shortens that life, so top up with Super Coolant or the same blue Subaru-spec coolant only — never the old green. <b>Not printed:</b> the gallon-jug number (SOA868V9272 in retailer data) still rests on retailer/mirror evidence only and is held until a Subaru catalog page confirms it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'CVT Fluid — 2019–2024 Subaru Forester (2.5L FB25, TR580: CVTF-II — Wilderness CVTF III)',
+oemBrand: 'Subaru (OEM)', oemPart: 'CVTF-II SOA427V1660 (quart case) / SOA427V1610 (5 gal) — Wilderness: CVTF III SOA427V2600',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'CVTF-II SOA427V1660 (Wilderness: CVTF III SOA427V2600)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'CVTF-II SOA427V1660 (Wilderness: CVTF III SOA427V2600)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — read this before buying any bottle: the Forester owner manuals print <b>no CVT fluid type at all</b> — the Fluids table type column literally says <b>\"Consult your SUBARU dealer\"</b> (2019 p.492; 2022 p.516). The fluid is named by Subaru\'s own bulletin <b>01-167-08R</b> (rev. 03/17/25): <b>CVTF-II (SOA427V1660 case of quarts / SOA427V1610 5-gal, green)</b> for Lineartronic TR580 NA models — that is the regular Forester — and <b>CVTF III (SOA427V2600, 5-gal)</b> for the <b>Forester Wilderness</b> only. The two fluids are NOT interchangeable. <b>Capacity split, disclosed:</b> total system capacity is <b>12.7 US qt (12.0 L)</b> non-Wilderness in the 2019 and 2022 manuals, but the <b>2024 manual prints 11.9 US qt (11.3 L)</b> for non-Wilderness cars; the <b>Wilderness is 12.4 US qt (11.7 L)</b> in both the 2022 and 2024 manuals. (The 2023 manual was not read this pass — check your own book.) Those are TOTAL capacities, NOT a drain-and-fill amount, which takes far less. Never substitute a generic \"universal CVT\" fluid or an ATF. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Front Differential Gear Oil — 2019–2024 Subaru Forester (2.5L FB25: Extra MT / GL-5 75W-90 — 1.4 US qt)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU Extra MT / API GL-5 (75W-90) — 1.4 US qt (1.3 L)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Extra MT / GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — on CVT Foresters the front differential is its OWN fill, separate from the CVT fluid: the manuals\' gear-oil table gives the front differential <b>SUBARU Extra MT</b> (the factory fill) or <b>API GL-5 (75W-90)</b>, capacity <b>1.4 US qt (1.3 L)</b> (2019 p.491; 2022 p.515; confirmed unchanged in the 2024 manual p.503) — a guideline; fill to the plug level and check. Subaru\'s bulletin fluids table lists Extra MT as SOA748V0100 (5-gallon pail; quart SOA635300) — dealer-sold, which is why the rows are grey. Do not confuse this fill with the CVT fluid entry: different fluid, different plugs, and mixing them up is an expensive mistake. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Rear Differential Gear Oil — 2019–2024 Subaru Forester (2.5L FB25: GL-5 75W-90 — 0.8 US qt)',
+oemBrand: 'Subaru spec', oemPart: 'API GL-5 (75W-90) — 0.8 US qt (0.8 L)',
+rows: [
+{ brand: 'Subaru spec', part: 'GL-5 (75W-90) gear oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'GL-5 (75W-90) gear oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' gear-oil table gives the rear differential <b>API classification GL-5</b>, capacity <b>0.8 US qt (0.8 L)</b> (2019 p.491; 2022 p.515; confirmed unchanged in the 2024 manual p.503) — a guideline; fill to the plug level. <b>Conflict disclosed:</b> the 2022 print\'s rear-viscosity column, as transcribed, also shows a bare \"90\" figure alongside the grade line, while both prints attach <b>75W-90</b> to the GL-5 grade (marked recommended in 2022) and the 2019 print prints the combined Extra MT / GL-5 (75W-90) line for the differentials — 75W-90 is carried here; if your own manual\'s table reads differently, its figure governs your car. The rear differential is a standalone hypoid unit at the back of the car — it does not share the CVT or front-diff fill. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Brake Fluid — 2019–2024 Subaru Forester (2.5L FB25: DOT 3 or DOT 4)',
+oemBrand: 'Subaru spec', oemPart: 'FMVSS No. 116 DOT 3 or DOT 4 brake fluid',
+rows: [
+{ brand: 'Subaru spec', part: 'DOT 3 / DOT 4 (FMVSS No. 116)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'DOT 3 / DOT 4 (FMVSS No. 116)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Fluids table (2019 and 2022 prints, identical) specifies <b>FMVSS No. 116, DOT 3 or DOT 4 brake fluid</b>, no capacity printed (fill to the reservoir MAX line). Subaru\'s maintenance schedule replaces brake fluid every 30,000 miles / 30 months (15,000 / 15 in high-humidity or mountain use). DOT 3 and DOT 4 mix with each other; <b>DOT 5 silicone fluid must never go in this car</b>. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Fuel — 2019–2024 Subaru Forester (2.5L FB25: 87 AKI Unleaded — 16.6 US gal Tank)',
+oemBrand: 'Subaru spec', oemPart: 'Unleaded gasoline, 87 AKI (90 RON) or higher — 16.6 US gal (63 L) tank',
+rows: [
+{ brand: 'Subaru spec', part: 'Fuel (87 AKI unleaded)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Fuel (87 AKI unleaded)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Fuel table requires <b>unleaded gasoline with an octane rating of 87 AKI (90 RON) or higher</b> (2019 Specifications p.489 and Fuel requirements p.291; 2022 p.513 — identical, no conflict) — regular unleaded is the specified fuel for this naturally aspirated FB25; premium is not required. Tank capacity: <b>16.6 US gal (63 liters, 13.9 Imp gal)</b>, printed identically in both manuals (the 2019 Specifications table omits the word \"US\" — its Gas Station Reference prints the full figure). No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Tires — 2019–2024 Subaru Forester (2.5L FB25: 225/60R17 / 225/55R18 — Pressure Follows the Size)',
+oemBrand: 'Subaru spec', oemPart: '225/60R17 99H — 33 psi front / 32 psi rear · 225/55R18 98H — 35 psi front / 33 psi rear',
+rows: [
+{ brand: 'Subaru spec', part: 'Tire (match size on tire pressure label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Tire (match size on tire pressure label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Tires table (2019 p.493; 2022 p.517 — identical) prints this car\'s two factory fitments: <b>225/60R17 99H</b> on a 17 × 7J wheel at <b>33 psi (230 kPa) front / 32 psi (220 kPa) rear</b> cold, and <b>225/55R18 98H</b> on an 18 × 7J wheel at <b>35 psi (240 kPa) front / 33 psi (230 kPa) rear</b> cold — <b>the pressure follows the size; there is no single Forester pressure.</b> <b>Wilderness split (2022+):</b> the 2022 manual adds a Wilderness column — <b>225/60R17 99T</b> (note the T speed rating, not the regular car\'s H) at the same 33/32 psi. <b>Honest limit:</b> the manual table does NOT name which non-Wilderness trim takes which size — the tire pressure label on YOUR car governs. The spare is a compact temporary at 60 psi (see the spare-tire-kit entry), and wheel torque has its own entry (lug-nuts). AWD cars need matched tread depth on all four corners. No verified specific listing — grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Spare Tire — 2019–2024 Subaru Forester (2.5L FB25: T145/80D17 Temporary — 60 psi)',
+oemBrand: 'Subaru spec', oemPart: 'T145/80D17 temporary spare — 60 psi (420 kPa)',
+rows: [
+{ brand: 'Subaru spec', part: 'Spare tire (T145/80D17)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Spare tire (T145/80D17)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this car carries a <b>temporary spare</b>, and the manuals\' Temporary spare tires table (US/Canada, 2019 p.493; 2022 p.517 — identical) specs it as <b>T145/80D17 at 60 psi (420 kPa)</b> cold — the same spare serves both the 17-inch and 18-inch road-wheel cars. <b>Spare pressure is 60 psi</b> — nearly double the road tires\' pressures, which is why a \'correct-looking\' 32–35 psi spare is in fact nearly flat for its job. (The same books list a 185/65R17 spare at 42 psi for other markets — not the US/Canada fitment.) It is a temporary-use tire for emergency use. Check its pressure and age whenever the road tires are serviced. Wheel nut torque on the spare is the same 120 N·m (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Lug Nuts / Wheel Nuts — 2019–2024 Subaru Forester (2.5L FB25: Torque 120 N·m / 89 lbf·ft)',
+oemBrand: 'Subaru spec', oemPart: 'Wheel nut tightening torque 120 N·m (89 lbf·ft, 12 kgf·m)',
+rows: [
+{ brand: 'Subaru spec', part: 'Lug nuts (torque 120 N·m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Lug nuts (torque 120 N·m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Tires table prints this car\'s wheel nut tightening torque as a single figure: <b>120 N·m (89 lbf·ft, 12 kgf·m)</b> (2019 p.493; 2022 p.517 — identical, no conflict), the same for the road wheels and the temporary spare. Both manuals footnote that the figure equals roughly 88–110 lbf (40–50 kgf) applied at the end of the wheel nut wrench, and that owner-tightened nuts should be torque-checked at a service facility as soon as possible. Tighten evenly in a crisscross sequence and re-check after the first miles. The lug nut\'s own Subaru part number is not published in the owner manuals, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Key Fob Battery — 2019–2024 Subaru Forester (2.5L FB25: Access Key Fob CR2032; Transmitter Key CR1620)',
+oemBrand: 'Subaru spec', oemPart: 'Button battery CR2032 (access key fob) / CR1620 (transmitter key)',
+rows: [
+{ brand: 'Subaru spec', part: 'CR2032 button battery (access key fob)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'CR2032 button battery (access key fob)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'From the manual\'s \"Replacing key battery\" section (2019, pp.484–486) — <b>this car uses two different cells depending on the key, and they are not interchangeable:</b> the <b>access key fob</b> (push-button start cars) takes a <b>button battery CR2032</b> or equivalent, positive (+) side facing up; the <b>transmitter key</b> (buttons built into the key head, turn-key cars) takes a <b>CR1620</b> or equivalent, negative (−) side facing up. Buy the code printed on the cell you take out if yours differs. No reprogramming is needed after a battery swap. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Exterior Light Bulbs — 2019–2024 Subaru Forester (2.5L FB25: WY21W / W16W / W5W / H16 Fog)',
+oemBrand: 'Subaru spec', oemPart: 'Front/rear turn WY21W, backup W16W, side marker W5W, fog H16 (headlights LED)',
+rows: [
+{ brand: 'Subaru spec', part: 'WY21W turn signal bulb (12 V-21 W)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'WY21W turn signal bulb (12 V-21 W)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'From the manual\'s Bulb chart (2022, pp.520–521): <b>front turn signal WY21W (12 V-21 W), rear turn signal WY21W, backup light W16W (12 V-16 W), front side marker W5W (12 V-5 W), door step light W5W, front fog light (if equipped) H16 (12 V-19 W)</b>; vanity mirror 12 V-2 W and cargo area 12 V-13 W carry no bulb number in the chart. <b>Headlights:</b> the chart lists low/high beam as \"— / —\" because they are <b>LED units</b> — the chart\'s note says lights marked as LED are dealer-replacement items, so there is no headlight bulb to buy for this car. Replace bulbs only with the specified wattage — the manual warns a different wattage is a fire risk. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Engine Specifications — 2019–2024 Subaru Forester (FB25 — 2,498 cc / 12.0:1)',
+oemBrand: 'Subaru spec', oemPart: 'FB25 — DOHC horizontally opposed DI 4-cyl, bore × stroke 94.0 × 90.0 mm (3.70 × 3.54 in), displacement 2,498 cc (152 cu-in), compression ratio 12.0:1, firing order 1-3-2-4',
+rows: [
+{ brand: 'Subaru spec', part: 'Engine specifications (FB25)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Engine specifications (FB25)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Engine table (2019 p.488; 2022 p.512 — identical, and the same figures stand in the 2024 book) names the engine\'s hard dimensions outright: <b>type: horizontally opposed, liquid-cooled 4-cylinder, 4-stroke direct-injection gasoline engine (FB25); bore × stroke 94.0 × 90.0 mm (3.70 × 3.54 in); displacement 2,498 cc (152 cu-in); compression ratio 12.0:1; firing order 1-3-2-4</b> — a high compression ratio for a modern DI engine, and the reason the oil, plug and fuel specs in this batch are FB25-specific. <b>Honest sourcing on output:</b> the owner manuals print <b>no horsepower or torque figure</b> — the familiar 182 hp / 176 lb-ft figures are Subaru marketing numbers, not manual specs, and are not presented as verified here. <b>Contrast:</b> the previous car\'s port-injected FB25 ran a lower compression ratio with different plug and oil specs — same engine family name, different engine tune; do not borrow SJ-generation specs. Use this entry to confirm WHICH FB25 a Forester has before ordering from any other entry. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Windshield Washer Fluid — 2019–2024 Subaru Forester (2.5L FB25: Washer Fluid; No Capacity in Owner Manuals)',
+oemBrand: 'Subaru spec', oemPart: 'Windshield washer fluid (owner manuals print no reservoir capacity and no Subaru part number)',
+rows: [
+{ brand: 'Subaru spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals treat washer fluid as an owner-maintenance level check and print <b>no reservoir capacity and no Subaru part number</b>: the Specifications Fluids tables (2019 p.492; 2022 p.516; 2024 p.503) list only CVT fluid and brake fluid, so no capacity is stated as a manual figure here — fill to the mark on YOUR car\'s tank. The only washer quantity any SK manual prints is the warning-light lower limit — the light comes on at approximately <b>0.6 US qt (0.6 L)</b> remaining — which is a warning threshold, NOT the reservoir capacity; the \'~1 gallon\' reservoir figures on retailer/spec-sheet sites are unverified and are not printed. Use a winter-rated washer fluid where temperatures freeze, keep the reservoir topped up, and never run the washers dry against a frozen windshield. No verified specific listing — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Spark Plugs — 2019–2024 Subaru Forester (2.5L FB25: NGK DILKAR7Q8 / Subaru 22401AA940)',
+oemBrand: 'Subaru (OEM)', oemPart: '22401AA940 — NGK DILKAR7Q8 (stock 91899), set of 4',
+rows: [
+{ brand: 'Subaru (OEM)', part: '22401AA940 / NGK DILKAR7Q8 (91899)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: '22401AA940 / NGK DILKAR7Q8 (91899)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — set of 4, Laser Iridium. Subaru\'s own Forester manuals\' Specifications name <b>NGK DILKAR7Q8</b> (stock 91899) for the direct-injected FB25 (2019 and 2022 prints; confirmed unchanged in the 2024 manual p.504) — Subaru number <b>22401AA940</b>. <b>Warnings:</b> the old car\'s 22401AA781 / SILZKAR7B11 is actively mislisted for this car — do not use it; and 22401AA95A, claimed by one secondary guide, is unverified. No DENSO row — DENSO\'s global cross list shows no equivalent for this plug. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Oil Filter — 2019–2024 Subaru Forester (2.5L FB25: 15208AA21A)',
+oemBrand: 'Subaru (OEM)', oemPart: '15208AA21A',
+rows: [
+{ brand: 'Subaru (OEM)', part: '15208AA21A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BQX1RDFK?tag=redemptionm06-20' },
+{ brand: 'Subaru (OEM)', part: '15208AA21A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — spin-on filter: Subaru\'s current <b>15208AA21A</b> (superseding AA15A / AA160 / AA20A), verified for the SK Forester by name in this catalog\'s Batch 48 pass and carried here at the full 2019–2024 engine scope. Change the crush washer (<b>803916010</b>) with the filter. The closest aftermarket bypass match is the <b>WIX 57055</b> — its bypass is the closest aftermarket match to Subaru\'s ~23 psi spec; the FRAM 7317 family runs ~13 psi, so no FRAM row is shown. The owner manuals print no filter number, so the number rests on the Subaru catalog/listing verification, as its Batch 48 entry states. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Engine Air Filter — 2019–2024 Subaru Forester (2.5L FB25: 16546AA16A)',
+oemBrand: 'Subaru (OEM)', oemPart: '16546AA16A',
+rows: [
+{ brand: 'Subaru (OEM)', part: '16546AA16A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B072YV45X1?tag=redemptionm06-20' },
+{ brand: 'Subaru (OEM)', part: '16546AA16A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — panel filter: Subaru <b>16546AA16A</b>, CHANGED from the 2014–2018 car\'s 16546AA12A (that older element does NOT fit the SK). Verified for the 2019+ Forester by name in genuine Subaru listing data in this catalog\'s Batch 48 pass, and carried here at the full 2019–2024 engine scope. Panel element in the engine-bay airbox; inspect sooner on dusty roads and match the element coming out. The owner manuals print no filter number. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 Subaru Forester (2.5L FB25: 72880FL000)',
+oemBrand: 'Subaru (OEM)', oemPart: '72880FL000',
+rows: [
+{ brand: 'Subaru (OEM)', part: '72880FL000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: '72880FL000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — behind the glove box. <b>Read this before ordering:</b> the SK Forester takes <b>72880FL000</b> — NOT the 72880FL00A this site lists for the Outback/Crosstrek/Ascent. The numbers look interchangeable and are not; maker data (Baldwin bulletin Form 560-24, FRAM-group catalog) puts the 2019+ Forester under FL000 only, as verified in this catalog\'s Batch 48 pass. The old car\'s 72880FG000 does not fit either. A clogged element cuts HVAC airflow before it smells — replace on the maintenance schedule and sooner in dusty or smoky use. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: '12V Battery — 2019–2024 Subaru Forester (2.5L FB25: Q85, Auto Stop-Start)',
+oemBrand: 'Subaru spec', oemPart: 'Battery type Q85',
+rows: [
+{ brand: 'Subaru spec', part: 'Q85 battery', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Q85 battery', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Electrical system table specifies battery type <b>Q85</b> (printed Q-85 in the 2022 and 2024 prints; 2024 confirmed p.504), alternator 12 V–150 A. The Q85 is the heavy-duty battery for this car\'s <b>auto stop-start</b> system — buy a battery sold as a Q85 / stop-start (EFB or AGM) equivalent, not a plain economy flooded battery, or stop-start life and cranking will suffer. <b>Trap:</b> the 2014–2018 Forester\'s battery entry in this catalog is a different car — do not carry its group size over. Match the terminal layout against your old battery before ordering. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Wiper Blades — 2019–2024 Subaru Forester (2.5L FB25: 26 in / 17 in / 14 in Rear H354 — Bosch US Catalog)',
+oemBrand: 'Bosch', oemPart: 'ICON 26OE (driver, 26 in) / 17OE (passenger, 17 in) / rear H354 (14 in)',
+rows: [
+{ brand: 'Bosch', part: '26OE / 17OE / H354 (26 / 17 / 14 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: '26OE / 17OE / H354 (26 / 17 / 14 in)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — from the maker\'s own catalog this pass (this entry UPGRADES the held wiper note in this catalog\'s general-scope set): <b>Bosch\'s 2025 US Wiper Blade Catalog</b> (boschautoparts.com, Subaru application section) fits the 2019–2024 Forester with a <b>26 in driver</b> blade (ICON 26OE; also 26A / FS26 / EVO26 in the other Bosch lines), a <b>17 in passenger</b> blade (ICON 17OE; also 17A / FS17 / EVO17) and the <b>H354 rear blade, 14 in (350 mm)</b>. <b>Conflict disclosed:</b> multiple overseas/retailer sources list the passenger blade as 16 in (including the Bosch Aerotwin A156S 26/16 set sold outside the US) — Bosch\'s US catalog, the primary source for US cars, says 17 in, and 17 in is what this entry prints; measure the blade coming off your car if yours differs. The Subaru owner manuals print no blade sizes or numbers (procedure only). Match the connector type against your old blades — the front arms use a top-lock style fitting that not every universal blade includes. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'A/C Refrigerant — 2019–2024 Subaru Forester (2.5L FB25) — HELD (Type and Charge on Underhood Label Only)',
+oemBrand: 'Subaru spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no refrigerant type or charge is printed for this car, on purpose: the Forester owner manuals\' Specifications sections (2019, 2022 and 2024 prints read this pass) print <b>no A/C refrigerant type and no charge quantity</b> — that data lives in the service manual and on the car\'s underhood A/C label. <b>Conflict disclosed:</b> secondary web data agrees the type is R-1234yf but DISAGREES on the charge — 16.7 oz (475 g) in one service-data roundup vs 15 oz (425 g) in another — and neither is a primary source, so neither figure is published here as fact. <b>The underhood label on your car is the authority</b> for both type and charge weight; A/C service is certified-technician work — recover and recharge by weight, never top off by pressure guesswork. Grey rows are placeholders only.'
+},
+// Batch 721: Subaru Forester 2025 — built 2026-12-11.
+{
+partId: 'engine-specs', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Subaru Forester 2.5L (FB25 Non-Turbo Redesign; Hybrid/Wilderness Are Separate Books)',
+oemBrand: 'Subaru spec', oemPart: 'FB25 2.5L DOHC non-turbo, 2,498 cc, 12.0:1',
+rows: [
+{ brand: 'Subaru spec', part: 'FB25 engine (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'FB25 engine (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.532: <b>FB25 (2.5 L, DOHC, non-turbo)</b>, horizontally opposed liquid-cooled 4-cylinder 4-stroke <b>direct injection</b> gasoline, <b>152 cu-in (2,498 cc), 94.0 x 90.0 mm, compression 12.0, firing order 1-3-2-4</b>. Electrical p.535: Q-85 battery, 12 V-130 A alternator. <b>Scope trap:</b> this book (A8370BE-A) is the redesign gas car; 2025 Hybrid has its own manual and 2025 Wilderness its own manual — parts interchange across those books <b>NEEDS CONFIRMATION</b>, never assumed. Output not printed in specs pages read, HELD. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Subaru Forester 2.5L (Number HELD; 2019-2024 Number Not Carried Over)',
+oemBrand: 'Subaru spec', oemPart: 'Oil filter — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Oil filter (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Oil filter (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual engine compartment p.495 locates <b>engine oil filter p.497</b>. No Subaru filter number in pages read, and the catalog 2019-2024 entry is <b>not carried into the redesign</b> — bypass/thread claims HELD until Subaru catalog by VIN. Drain gasket is a job item, held with it. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Subaru Forester 2.5L (UPR Faces Up; Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Air cleaner element — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Air cleaner element (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Air cleaner element (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.500-501: unsnap clips, pull cover rearward while lifting, clean case front and rear with damp cloth, projections into slits; <b>surface with UPR printed faces upward</b>. No element number printed; 2019-2024 element interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Subaru Forester 2.5L (Behind Glove Box, Arrow UP; Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Cabin air filter — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Cabin air filter (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Cabin air filter (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.291: glove box stoppers/damper, pinch both tabs for cover, tilt filter and pull slowly; <b>arrow mark on filter must point UP</b> — opposite of many cars, do not install by habit. Do not let debris fall into housing. Number and carbon/particle choice HELD. Grey rows.'
+},
+{
+partId: 'fuel-tank', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Fuel Tank — 2025 Subaru Forester 2.5L (16.6 US gal / 63 L)',
+oemBrand: 'Subaru spec', oemPart: '16.6 US gal (63 L, 13.9 Imp gal) — tank HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Fuel tank (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Fuel tank (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.532: <b>16.6 US gal (63 liters, 13.9 Imp gal)</b>, unleaded 87 AKI (90 RON) or higher, fuel section p.324. Tank, sender and lines HELD by VIN; Hybrid tank is a separate book and <b>NEEDS CONFIRMATION</b>, not this row. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Fuel Filler Cap — 2025 Subaru Forester 2.5L (Cap Fitted; Emergency Lid Release in Cargo Area)',
+oemBrand: 'Subaru spec', oemPart: 'Fuel filler cap — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Fuel filler cap (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Fuel filler cap (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual index: fuel filler lid and cap p.325 — this car <b>has a cap</b>, do not sell capless parts. P.476: if lid cannot open (malfunction/dead battery), access cover at <b>right side of cargo area trim</b>, pull clip to unlock. Cap/gasket/tether numbers HELD; Hybrid cap-gasket recall material is Hybrid-book scope, not applied here. Grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Temporary Spare — 2025 Subaru Forester 2.5L (T145/80 D17 or T155/80 D17, 60 psi, Rear Only)',
+oemBrand: 'Subaru spec', oemPart: 'T145/80 D17 or T155/80 D17 — match car',
+rows: [
+{ brand: 'Subaru spec', part: 'Temporary spare tire (each, match original)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Temporary spare tire (each, match original)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.536 lists <b>both T145/80 D17 and T155/80 D17, 60 psi (420 kPa)</b> — which size your trim carries <b>NEEDS CONFIRMATION</b> from the original/label, both designs shown. Pp.456-457: under under-floor storage, emergency only, <b>never tow on it, never any spare other than original (drivetrain damage), max 50 mph, no chain, rear wheel only</b> (front puncture: move rear wheel forward). Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Front Brake Pads — 2025 Subaru Forester 2.5L (Axle Set; Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Front pads — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Front brake pads (axle set, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Front brake pads (axle set, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.536 brake disc: usage-limit value and measuring method — <b>consult SUBARU dealer</b>; no pad number, compound or thickness in pages read. Price an axle set with hardware audit. Redesign caliper/pad interchange with 2019-2024 <b>NEEDS CONFIRMATION</b>; electric brake booster is noted by Subaru for this generation, so do not diagnose by vacuum-booster habit. Grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Subaru Forester 2.5L (Axle Set; Parking-Brake Procedure HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Rear pads — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Rear brake pads (axle set, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Rear brake pads (axle set, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.536 gives no disc limit (dealer) and pages read print no rear pad number. Electronic parking brake service procedure was not obtained in this pass — HELD, do not force pistons on assumption. 2019-2024 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Front Brake Rotors — 2025 Subaru Forester 2.5L (Pair; Disc Limit Dealer-Only in Book)',
+oemBrand: 'Subaru spec', oemPart: 'Front disc — number/diameter HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Front brake rotors (pair, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Front brake rotors (pair, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.536 <b>Brake Disc: if you need the usage limit value and measuring method, consult your SUBARU dealer</b> — no diameter/thickness printed, so none invented or borrowed from 2024/Wilderness. Measure the discs coming off and confirm by VIN. Grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Rear Brake Rotors — 2025 Subaru Forester 2.5L (Pair; Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Rear disc — number/diameter HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Rear brake rotors (pair, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Rear brake rotors (pair, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Same p.536 limit: disc usage limits are dealer information in this book. Rear diameter, vented/solid call and parking-brake interface HELD by VIN; front and rear are not assumed same. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Wiper Blades — 2025 Subaru Forester 2.5L (Front Assembly or Rubber, Rear Separate; Lengths HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Wiper blades — numbers HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Wiper blades (front pair + rear each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Wiper blades (front pair + rear each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual contents pp.516-518 separate <b>windshield blade assembly p.516, blade rubber p.517, rear assembly and rear rubber p.518</b> — rubber-only refills exist in the book, so price assembly vs rubber before selling whole blades. Lengths/connector HELD; wiper deicer p.254 equipped scope by trim. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Windshield Washer Fluid — 2025 Subaru Forester 2.5L (Tank p.514; Capacity HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Washer fluid — capacity HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Windshield washer fluid (each jug)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Windshield washer fluid (each jug)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.495 locates washer fluid tank, section <b>p.514</b>. Capacity and any Subaru fluid specification were not in pages obtained — HELD rather than borrowed. Tank/pump numbers HELD. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Power Steering Fluid — 2025 Subaru Forester 2.5L (None: Electric Power Steering)',
+oemBrand: 'Subaru spec', oemPart: 'No hydraulic fluid — electric steering',
+rows: [
+{ brand: 'Subaru spec', part: 'No power steering fluid to buy', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'No power steering fluid to buy', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.351: <b>the vehicle is equipped with an electric power steering system</b>; warning light on at ON then off after start, assist may be limited temporarily to prevent control computer/drive motor overheating under frequent sharp low-speed steering. <b>There is no reservoir or fluid to sell.</b> Grey rows are placeholders. Grey rows.'
+},
+{
+partId: 'steering-rack', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Steering Rack — 2025 Subaru Forester 2.5L (Dual-Pinion Electric; Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Dual-pinion EPS rack — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Electric steering rack (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Electric steering rack (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Subaru 2025 Forester release: <b>version of the WRX dual-pinion electronic power steering rack</b> — that wording does <b>not</b> prove a WRX rack bolts in; interchange <b>NEEDS CONFIRMATION</b>. Manual p.351 EPS warning/overheat behavior. Rack, motor, column and calibration HELD by VIN. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Fuses and Relays — 2025 Subaru Forester 2.5L (Main Box in Engine Bay; Ratings HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Ratings per box label — HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Fuse assortment (set, match box label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Fuse assortment (set, match box label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.495: <b>main fuse box</b> in engine compartment, fuses section p.521, accessories p.522. Charts/amperages not obtained legibly this pass, so ratings HELD; match box label, never uprate. Grey rows.'
+},
+{
+partId: 'headlight-assembly', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Headlight Assembly — 2025 Subaru Forester 2.5L (Steering Responsive LED Standard; Numbers HELD)',
+oemBrand: 'Subaru spec', oemPart: 'LED headlight assembly — numbers HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Headlight assembly (each side, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Headlight assembly (each side, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Subaru release: all trims <b>Steering Responsive LED Headlights with Automatic High Beam</b>. Manual pp.523-525 headlights/aim; bulb chart p.538: <b>letter = LED, for LED replacement consult dealer</b>. No halogen bulb sale for this position; side/trim numbers and aim/calibration HELD. Grey rows.'
+},
+{
+partId: 'tail-light-assembly', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Rear Combination Light — 2025 Subaru Forester 2.5L (Assembly With Replaceable Rear Turn Bulb)',
+oemBrand: 'Subaru spec', oemPart: 'Rear combination light — numbers HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Rear combination light (each side, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Rear combination light (each side, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.523-524: side cover, upper and lower screws, <b>slide assembly rearward</b>, disconnect connector; rear turn signal bulb holder turns counterclockwise and bulb pulls out. So at least the rear turn position is a bulb, not sealed-only — check bulb chart p.538 letter-vs-number before condemning an assembly. Numbers HELD. Grey rows.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Turn Signal Lights — 2025 Subaru Forester 2.5L (Front If Equipped p.523, Rear Bulb p.524)',
+oemBrand: 'Subaru spec', oemPart: 'Turn bulbs — types HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Turn signal bulb (each, state front or rear)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Turn signal bulb (each, state front or rear)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual contents: <b>front turn signal light (if equipped) p.523</b> — equipped scope <b>NEEDS CONFIRMATION</b> by trim; rear turn bulb is replaceable per p.524. P.537: replace only with specified wattage, different wattage could result in fire. Bulb types HELD, chart p.538 image not legible this pass. Grey rows.'
+},
+{
+partId: 'radiator-cap', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Radiator Cap — 2025 Subaru Forester 2.5L (Separate Cap p.499; Pressure HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Radiator cap — number/pressure HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Radiator cap (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Radiator cap (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.495 locates <b>radiator cap p.499</b> separate from coolant reservoir. Cap pressure/number not in pages read — HELD, no universal cap by thread alone. Coolant capacity p.535 is 8.7 US qt (8.2 L) SUBARU SUPER COOLANT for context. Grey rows.'
+},
+{
+partId: 'coolant-reservoir', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Coolant Reservoir — 2025 Subaru Forester 2.5L (p.499; Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Engine coolant reservoir — HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Coolant reservoir (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Coolant reservoir (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.495: engine coolant reservoir p.499, cooling system p.498 cross-ref p.535. <b>8.7 US qt (8.2 L) SUBARU SUPER COOLANT</b>, quantity a guideline. Reservoir, cap and hoses HELD; Hybrid cooling loops are separate-book scope. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'TPMS Sensor — 2025 Subaru Forester 2.5L (Individual Display; Sensor Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Pressure sensor/transmitter — HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'TPMS sensor (each wheel, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'TPMS sensor (each wheel, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Subaru release: TPMS with <b>individual wheel display</b> standard. Manual p.456: US models, spare mounted or rim replaced without transferring original pressure sensor/transmitter — light blinks about one minute then steady, system cannot monitor all four; dealer for sensor replacement/resetting per book. Frequency/number HELD. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Lineartronic CVT — 2025 Subaru Forester 2.5L (11.9 US qt Total Guideline, Fluid Dealer-Consult)',
+oemBrand: 'Subaru spec', oemPart: 'Lineartronic CVT — code HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'CVT transmission (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'CVT transmission (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.535 fluids: CVT fluid type <b>consult your SUBARU dealer</b>, capacity <b>11.9 US qt (11.3 L)</b> guideline only (not a drain-and-fill quantity), section p.503. Subaru release: Lineartronic CVT standard, Premium and up manual mode with paddles/eight preset ratios in that release. CVT code, converter, cooler HELD; Hybrid transaxle and Wilderness gearing interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'key-fob', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Access Key Fob — 2025 Subaru Forester 2.5L (Battery Section p.526; Fob Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Access key fob — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Access key fob (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Access key fob (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.526: replacing battery of <b>access key fob</b> is its own section (battery entry already on file). Fob frequency, emergency key, count and programming HELD by VIN; Base keyless scope <b>NEEDS CONFIRMATION</b> by trim before ordering. Grey rows.'
+},
+// Batch 848: Subaru Forester 2025 (new partIds only; verification-upgrades queued) — built 2026-12-12.
+{
+partId: 'ignition-coils', make: 'Subaru', model: 'Forester', y0: 2025, y1: 2025,
+title: 'Ignition Coils — 2025 Subaru Forester — HELD (No 2025 Primary Number Verified)',
+oemBrand: 'Subaru spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru source read this run pins a coil number to the 2025 SL Forester, so none is headlined rather than borrowed from the old car or another FB25 application — interchange <b>NEEDS CONFIRMATION</b>. One coil per cylinder (4), each on its plug; there are no plug wires. Match the number on the coil removed or confirm by VIN, and swap a suspect coil to another cylinder to see whether the misfire follows it before buying anything. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Subaru', model: 'Forester', y0: 2025, y1: 2025,
+title: 'Drive Belt — 2025 Subaru Forester — HELD (No Belt Number or Length Verified)',
+oemBrand: 'Subaru spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru source read this run pins a serpentine/drive belt number, rib count or length to the 2025 SL Forester, and none is borrowed from the old car (the live catalog old-car entry uses the serpentine-belt category; this entry uses drive-belt, a distinct valid category id). Lay any candidate belt against the old one and confirm rib count and length before fitting, photograph the routing before removal, and inspect the tensioner and idlers with the belt off. Order by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades-front', make: 'Subaru', model: 'Forester', y0: 2025, y1: 2025,
+title: 'Front Wiper Blades — 2025 Subaru Forester (26 in Driver / 17 in Passenger — Maker Fit Data, Measure First)',
+oemBrand: 'Maker fit data', oemPart: '26 in driver / 17 in passenger (front)',
+rows: [
+{ brand: 'Maker fit data', part: 'Front set, 26 in / 17 in', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Maker fit data', part: 'Front set, 26 in / 17 in', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Disclosure, stated plainly: front sizes <b>26 in driver / 17 in passenger</b> rest on <b>maker fit data</b> (Rain-X blade finder 2025 Forester page and blade-maker charts for this generation) — the 2025 Subaru manual prints no blade lengths, so this is a maker-data carry, not a Subaru figure, and no Subaru blade number is claimed. The 2025 manual does separate <b>blade assembly replacement from rubber-only replacement</b> — price both before buying whole blades. <b>Conflict noted:</b> some secondary pages print a 16 in passenger blade (that is the old car figure on maker charts); measure the blades on your car and check the arm connector before ordering. Grey rows.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Subaru', model: 'Forester', y0: 2025, y1: 2025,
+title: 'Rear Wiper Blade — 2025 Subaru Forester (14 in — Maker Fit Data, Match the Connector)',
+oemBrand: 'Maker fit data', oemPart: '14 in (rear)',
+rows: [
+{ brand: 'Maker fit data', part: 'Rear blade, 14 in', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Maker fit data', part: 'Rear blade, 14 in', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Disclosure: rear size <b>14 in</b> rests on maker fit data for this generation, as with the front blades — no Subaru length or number is printed in the 2025 book read, and none is claimed. Rear blades come in more than one connector version at this length (maker charts list two rear connector families), so <b>match the connector on the blade coming off</b>, not just the length. The manual covers rear blade assembly and rear rubber replacement separately — a rubber-only refill may be all the car needs. Grey rows.'
+},
+{
+partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2025, y1: 2025,
+title: 'Headlamps — 2025 Subaru Forester (LED, No Serviceable Headlight Bulb — Verified in the 2025 Bulb Chart)',
+oemBrand: 'Subaru spec', oemPart: 'LED headlamps — no serviceable headlight bulb',
+rows: [
+{ brand: 'Subaru spec', part: 'LED headlamp (assembly / dealer item)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'LED headlamp (assembly / dealer item)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified first-hand this run in the 2025 manual Bulb Chart: the chart rule is <b>light sources indicated by a number are bulbs, and sources indicated by a letter are LEDs — for LED replacement, consult your SUBARU dealer</b>. Low and high beam headlights, daytime running light, front position and front side marker are all <b>lettered (LED)</b> positions — there is NO headlight bulb to buy for this car, and no halogen capsule number exists for it. The only numbered front-area bulbs are the <b>front turn signal (if equipped), WY21W</b>, and the door step light W5W. A failed headlamp is an assembly/dealer item — see the headlight-assembly entry. Grey rows.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Subaru', model: 'Forester', y0: 2025, y1: 2025,
+title: 'Oil Drain Plug Gasket — 2025 Subaru Forester (Subaru 803916010 Crush Gasket — 2025 Catalog Fitment)',
+oemBrand: 'Subaru (OEM)', oemPart: '803916010',
+rows: [
+{ brand: 'Subaru (OEM)', part: '803916010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: '803916010', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Single-use crush gasket <b>803916010</b>, verified this run on the same <b>Subaru OEM catalog record that pairs it with filter 15208AA21A for the 2025 car</b> (the genuine filter-and-gasket kit record for this application) — headlined on that 2025 record, stated plainly, not carried blind from the old car. Fit a NEW gasket at every oil change and check for a weep after the first heat cycle. <b>Caution:</b> one dealer service guide labels this washer for the 2019–2024 car in its table while the OEM kit record covers the 2025 car — if the washer on your plug differs in size or face from the new one, stop and confirm by VIN rather than forcing it. Sold singly and in multi-packs — the pack quantity is on the listing, not assumed here. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Subaru', model: 'Forester', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 Subaru Forester — HELD (Type and Charge Not Verified in a Primary Source)',
+oemBrand: 'Subaru spec', oemPart: 'Refrigerant type and charge — HELD, underhood label governs',
+rows: [
+{ brand: 'Subaru spec', part: 'Refrigerant (label governs)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Refrigerant (label governs)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2025 manual specifications read first-hand this run print <b>no refrigerant type and no charge quantity</b> — that data lives on the car air conditioner label (the manual Vehicle Identification section lists the A/C label as one of the car labels). Secondary sources agree the recent-car refrigerant family is R-1234yf but disagree on charge and none is a primary source, so no type or weight is published here as fact. Read the underhood A/C label on the actual car and charge by weight from it. Pressurised system — certified technicians only. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Subaru', model: 'Forester', y0: 2025, y1: 2025,
+title: 'PCV Valve — 2025 Subaru Forester — HELD (No 2025 Primary Number Verified)',
+oemBrand: 'Subaru spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru source read this run pins a PCV valve number to the 2025 SL Forester — the live catalog PCV record for this model is a 2019-only entry, and its number is <b>not</b> extended to this generation. On a direct-injection FB25, oil consumption or a rough idle has several causes ahead of the PCV valve (oil grade and level first — this car takes 0W-16, see the engine-oil entry); test or inspect the valve fitted before ordering, and confirm the number by VIN. Grey rows are placeholders only.'
+},
+// Batch 876: Subaru Forester 2026 depth — built 2026-12-12.
+{
+partId: 'engine-specs', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Subaru Forester 2.5L (FB25, 180 hp — Base, Premium, Sport, Limited, Touring, Wilderness)',
+oemBrand: 'Subaru spec', oemPart: 'FB25 — 2.5L DOHC direct-injection SUBARU BOXER, 180 hp at 5,800 rpm, 178 lb-ft at 3,700 rpm, 2,498 cc, 12.0:1',
+rows: [
+{ brand: 'Subaru spec', part: 'FB25 — 2.5L DOHC direct-injection SUBARU BOXER, 180 hp at 5,800 rpm, 178 lb-ft at 3,700 rpm, 2,498 cc, 12.0:1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'FB25 — 2.5L DOHC direct-injection SUBARU BOXER, 180 hp at 5,800 rpm, 178 lb-ft at 3,700 rpm, 2,498 cc, 12.0:1', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified first-hand this run from Subaru primary sources: <b>Subaru USA\'s official 2026 Forester compare-specs page (subaru.com)</b> — <b>2.5-litre DOHC direct-injection BOXER with Dual Active Valve Control System, 180 hp at 5,800 rpm, 178 lb-ft at 3,700 rpm</b>, on <b>Base, Premium, Sport, Limited, Touring and Wilderness</b> — and <b>Subaru\'s official 2026 specifications</b>: displacement <b>2,498 cc, bore x stroke 94.0 x 90.0 mm, compression 12.0:1</b>. EPA per Subaru USA: <b>26 city / 33 highway</b> (Sport/Touring 25/32, Wilderness 24/28 on its all-terrain setup). Towing <b>1,500 lb</b>, Wilderness <b>3,500 lb</b> with its uprated transmission cooler (Subaru media). Lineartronic CVT, Symmetrical AWD, ground clearance 8.7 in (Wilderness 9.3 in). The Hybrid is a different powertrain with its own entries in this batch (motor: Hybrid) — do not blend the two cars\' figures. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Subaru Forester 2.5L (Full Synthetic SAE 0W-16, 4.7 US qt — Verified in the 2026 Manual)',
+oemBrand: 'Subaru spec', oemPart: 'Full synthetic SAE 0W-16, ILSAC GF-6B / GF-6A or API SP Resource Conserving — 4.7 US qt (4.4 L) with filter',
+rows: [
+{ brand: 'Subaru spec', part: 'Full synthetic SAE 0W-16, ILSAC GF-6B / GF-6A or API SP Resource Conserving — 4.7 US qt (4.4 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Full synthetic SAE 0W-16, ILSAC GF-6B / GF-6A or API SP Resource Conserving — 4.7 US qt (4.4 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Forester owner\'s manual (A8420BE-A) Specifications, printed p.550, read first-hand this run: 0W-16 synthetic oil is the required oil for optimum engine performance and protection; ILSAC GF-6B (Shield mark), GF-6A (Starburst mark) or API SP Resource Conserving; capacity changing oil and filter 4.7 US qt (4.4 L), changing oil only 4.4 US qt, L-to-F 1.1 US qt.</b> If 0W-16 synthetic is unavailable, 0W-20 CONVENTIONAL may be used for replenishment only and must be changed back to 0W-16 synthetic at the next oil change (manual wording). Subaru\'s official 2026 Getting Started Guide repeats the same grade and 4.7 qt fill for both the gas and hybrid cars. Interval per Subaru\'s 2026 Warranty and Maintenance Booklet: <b>every 6,000 mi or 6 months</b> (3,000 mi / 3 months severe). <b>Trap:</b> the 2019-2024 car took 0W-20 / 4.4 qt — those figures do NOT carry to this car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Subaru Forester 2.5L (15208AA21A — Carried from the 2025 Car\'s Subaru Catalog Record)',
+oemBrand: 'Subaru', oemPart: '15208AA21A — carried, see companion',
+rows: [
+{ brand: 'Subaru', part: '15208AA21A — carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: '15208AA21A — carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the 2026 owner\'s manual prints no oil-filter part number, so this entry carries <b>15208AA21A</b> from the Subaru OEM parts-catalog record verified for the <b>2025</b> car in this catalog (where it supersedes 15208AA20A / AA15A / AA160 and is sold in a genuine filter-and-gasket kit). The 2026 car is the same sixth-generation car with the same FB25, but no 2026-specific Subaru catalog line was paged this run, so the number is labelled carried — confirm by VIN and match the filter coming off. Changed with the oil every 6,000 mi / 6 months per the 2026 booklet. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Oil Drain Plug Gasket — 2026 Subaru Forester 2.5L (803916010 Crush Gasket — Carried from the 2025 Car\'s Catalog Record)',
+oemBrand: 'Subaru', oemPart: '803916010 — carried, see companion',
+rows: [
+{ brand: 'Subaru', part: '803916010 — carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: '803916010 — carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>803916010</b>, the crush gasket paired with the oil filter in Subaru\'s genuine filter-and-gasket kit record verified for the <b>2025</b> car in this catalog. No 2026-specific catalog line was paged this run, so it is labelled carried — it is a one-time-use crush gasket: fit a new one at every oil change and match the washer coming off YOUR drain plug before torquing. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Subaru Forester 2.5L (16546AA16A — Carried from the 2025 Car\'s Dealer Catalog Record)',
+oemBrand: 'Subaru', oemPart: '16546AA16A — carried, see companion',
+rows: [
+{ brand: 'Subaru', part: '16546AA16A — carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: '16546AA16A — carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>16546AA16A</b>, from the Subaru dealer parts-catalog record verified for the <b>2025</b> car in this catalog (corroborated there by WIX\'s own catalog). The 2026 manual confirms the service form — unsnap the case clips and fit the element with the <b>UPR-marked surface facing up</b> — but prints no element number, and no 2026-specific catalog line was paged, so the number is labelled carried: match the panel coming out of YOUR airbox and confirm by VIN. <b>Interval verified</b> from Subaru\'s 2026 booklet: replace every <b>30,000 mi</b>. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Subaru Forester 2.5L (72880FN00A — Carried from the 2025 Car\'s Catalog Record; Supersession Conflict Shown)',
+oemBrand: 'Subaru', oemPart: '72880FN00A — carried, see companion',
+rows: [
+{ brand: 'Subaru', part: '72880FN00A — carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: '72880FN00A — carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>72880FN00A</b>, the factory HVAC filter in the Subaru dealer-catalog record verified for the redesigned <b>2025</b> car in this catalog. <b>Conflict disclosed (from the 2025 record, unresolved):</b> one dealer-catalog report says FN00A was replaced by 72880FN100 while a genuine listing says the reverse — match the number on the filter coming out from behind YOUR glove box (arrow UP on fitting) and confirm by VIN. The 2026 Getting Started Guide confirms the cabin filter is a scheduled replacement item. <b>Interval verified</b> from the 2026 booklet: replace every <b>12,000 mi or 12 months</b>. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Subaru Forester 2.5L (NGK DILKAR7Q8 — Carried from the 2025 Manual; Set of 4; 60,000-Mile Interval Verified for 2026)',
+oemBrand: 'Subaru', oemPart: 'DILKAR7Q8 (NGK) — carried, see companion',
+rows: [
+{ brand: 'Subaru', part: 'DILKAR7Q8 (NGK) — carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'DILKAR7Q8 (NGK) — carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> plug type <b>NGK DILKAR7Q8</b> is carried from the <b>2025</b> Forester manual\'s Electrical System table in this catalog — the 2026 book\'s electrical page was not paged this run, so the type is labelled carried, not verified for 2026. Set of 4 — one per cylinder, the quantity the job needs. <b>Interval verified for 2026</b> from Subaru\'s 2026 Warranty and Maintenance Booklet: replace at <b>60,000 and 120,000 mi</b>. The Subaru boxed number is not printed — it was not verified for the 2025 car either. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Subaru Forester 2.5L (SUBARU Super Coolant, 8.7 US qt — Capacity Carried from the 2025 Manual; Schedule Verified for 2026)',
+oemBrand: 'Subaru spec', oemPart: 'SUBARU SUPER COOLANT — 8.7 US qt (8.2 L) total system — capacity carried, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'SUBARU SUPER COOLANT — 8.7 US qt (8.2 L) total system — capacity carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'SUBARU SUPER COOLANT — 8.7 US qt (8.2 L) total system — capacity carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> coolant type <b>SUBARU SUPER COOLANT</b> and capacity <b>8.7 US qt (8.2 L)</b> are carried from the <b>2025</b> manual\'s Specifications in this catalog; the 2026 book\'s coolant page was not paged this run. <b>Schedule verified for 2026</b> from Subaru\'s 2026 Warranty and Maintenance Booklet: <b>first replacement at 11 years or 137,500 mi, then every 6 years or 75,000 mi</b>. The bottled 50/50 product number in older entries is not re-verified for this car and is not headlined. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Transmission Fluid (CVT) — 2026 Subaru Forester 2.5L (11.9 US qt Total Verified for 2026; Wilderness 12.4 US qt — Fluid Name HELD: Manual Says Consult Dealer)',
+oemBrand: 'Subaru spec', oemPart: 'CVT fluid (by VIN) — 11.9 US qt total guideline (Wilderness 12.4 US qt); fluid name HELD, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'CVT fluid (by VIN) — 11.9 US qt total guideline (Wilderness 12.4 US qt); fluid name HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'CVT fluid (by VIN) — 11.9 US qt total guideline (Wilderness 12.4 US qt); fluid name HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Capacities verified for the 2026 car</b> from the 2026 owner\'s manual as transcribed from the book in a Subaru retailer\'s manual study read first-hand this run: <b>11.9 US qt total guideline</b> for the standard car and <b>12.4 US qt for the 2026 Wilderness</b> (its revised CVT runs a shorter final drive and an uprated cooler — Subaru media). <b>Fluid name held honestly:</b> the 2026 manual names no CVT fluid type — it directs owners to consult a Subaru dealer — so no fluid name is headlined; CVT fluids are NOT interchangeable on capacity logic. Schedule per the 2026 booklet: <b>inspect at 36,000 / 66,000 / 96,000 / 126,000 mi</b>, replace every 24,855 mi only under severe use. Confirm the fluid by VIN before any CVT work. Grey rows are placeholders only.'
+},
+{
+partId: 'complete-transmission', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Transmission — 2026 Subaru Forester 2.5L (Lineartronic CVT, 8-Speed Manual Mode — Assembly Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Lineartronic CVT assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Lineartronic CVT assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Lineartronic CVT assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Gearbox verified on Subaru USA\'s official 2026 specifications: a Lineartronic CVT with 8-speed manual mode</b> behind the 2.5L on every gas trim, Symmetrical AWD standard; the Wilderness runs a revised unit with a shorter final drive (Subaru media) — assemblies are trim-specific. No transmission code or assembly number for the 2026 car was verified from a Subaru primary source this run, so the number is HELD by VIN. Total fluid capacity guideline 11.9 US qt (Wilderness 12.4) is in the transmission-fluid entry. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Subaru Forester 2.5L (FMVSS No.116 DOT 3 or DOT 4 — Carried from the 2025 Manual; Replace Every 30,000 mi Verified for 2026)',
+oemBrand: 'Subaru spec', oemPart: 'FMVSS No. 116, DOT 3 or DOT 4 brake fluid (no capacity printed — reservoir filled to mark) — spec carried, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'FMVSS No. 116, DOT 3 or DOT 4 brake fluid (no capacity printed — reservoir filled to mark) — spec carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'FMVSS No. 116, DOT 3 or DOT 4 brake fluid (no capacity printed — reservoir filled to mark) — spec carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the <b>FMVSS No.116 DOT 3 or DOT 4</b> specification is carried from the <b>2025</b> manual\'s Fluids table in this catalog; the 2026 book\'s fluids page was not paged this run. No system capacity is printed in either book — the reservoir is filled to its mark. <b>Schedule verified for 2026</b> from Subaru\'s 2026 Warranty and Maintenance Booklet: <b>replace every 30,000 mi</b> (every 15,000 mi in high-humidity or mountainous use). Use a fresh sealed bottle — brake fluid absorbs water from the air. Grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Front Differential Gear Oil — 2026 Subaru Forester 2.5L (Extra MT / GL-5 75W-90, 1.4 US qt — Carried from the 2025 Manual)',
+oemBrand: 'Subaru spec', oemPart: 'SUBARU Extra MT or API GL-5 (75W-90) — front differential 1.4 US qt — carried, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'SUBARU Extra MT or API GL-5 (75W-90) — front differential 1.4 US qt — carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'SUBARU Extra MT or API GL-5 (75W-90) — front differential 1.4 US qt — carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> grade <b>SUBARU Extra MT, or API GL-5 (75W-90)</b>, and capacity <b>1.4 US qt</b> are carried from the <b>2025</b> manual\'s gear-oil table in this catalog; the 2026 book\'s gear-oil page was not paged this run. The printed quantity is a guideline — check the level after refilling. The 2026 booklet inspects front and rear differential gear oil at the 30,000-mile services and makes it a 15,000-mile replacement item under frequent severe use. Grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Rear Differential Gear Oil — 2026 Subaru Forester 2.5L (GL-5 75W-90, 0.8 US qt — Carried from the 2025 Manual)',
+oemBrand: 'Subaru spec', oemPart: 'API GL-5 (75W-90) — rear differential 0.8 US qt (0.8 L) — carried, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'API GL-5 (75W-90) — rear differential 0.8 US qt (0.8 L) — carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'API GL-5 (75W-90) — rear differential 0.8 US qt (0.8 L) — carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> grade <b>API GL-5 (75W-90)</b> and capacity <b>0.8 US qt (0.8 L)</b> are carried from the <b>2025</b> manual\'s gear-oil table in this catalog; the 2026 book\'s page was not paged this run. The printed quantity is a guideline — check the level after refilling. Inspected at the 30,000-mile services per the 2026 booklet. The Wilderness adds a rear differential temperature sensor (Subaru media) — the sensor is trim equipment, not a different oil. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: '12V Battery — 2026 Subaru Forester 2.5L (Battery Type Q-85 — Carried from the 2025 Manual)',
+oemBrand: 'Subaru spec', oemPart: 'Battery type Q-85 (per the 2025 manual\'s Electrical System table) — carried, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'Battery type Q-85 (per the 2025 manual\'s Electrical System table) — carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Battery type Q-85 (per the 2025 manual\'s Electrical System table) — carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> battery type <b>Q-85</b> is carried from the <b>2025</b> manual\'s Electrical System table in this catalog — the auto stop-start battery for this generation. The 2026 book\'s electrical page was not paged this run, so the type is labelled carried: match the designation, case size and terminal layout on the label of the battery coming out, and confirm by VIN. No orderable Subaru part number was verified for either year, so none is printed. Grey rows.'
+},
+{
+partId: 'alternator', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Alternator — 2026 Subaru Forester 2.5L (12V-130A — Carried from the 2025 Manual; Part Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Alternator 12 V-130 A (each) — rating carried, number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Alternator 12 V-130 A (each) — rating carried, number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Alternator 12 V-130 A (each) — rating carried, number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the <b>12 V-130 A</b> rating is carried from the <b>2025</b> manual\'s Electrical System table in this catalog; the 2026 book\'s electrical page was not paged this run. No Subaru parts-catalog line pinning the alternator\'s orderable number to this generation was verified for either year, so the number is HELD by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'tire', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Subaru Forester 2.5L (Wilderness 235/60R17 Verified for 2026; Standard Sizes Carried from the 2025 Manual; 33 psi Front / 32 psi Rear Verified in Subaru\'s 2026 Guide)',
+oemBrand: 'Subaru spec', oemPart: '225/60R17 99H / 225/55R18 98V / 235/50R19 99V (standard, carried) / Wilderness 235/60R17 all-terrain (verified 2026) — 33 psi front, 32 psi rear cold',
+rows: [
+{ brand: 'Subaru spec', part: '225/60R17 99H / 225/55R18 98V / 235/50R19 99V (standard, carried) / Wilderness 235/60R17 all-terrain (verified 2026) — 33 psi front, 32 psi rear cold', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: '225/60R17 99H / 225/55R18 98V / 235/50R19 99V (standard, carried) / Wilderness 235/60R17 all-terrain (verified 2026) — 33 psi front, 32 psi rear cold', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026:</b> Subaru\'s official 2026 Getting Started Guide prints cold pressures of <b>33 psi front / 32 psi rear</b> for the standard car, and Subaru media confirms the new Wilderness rides on <b>235 mm all-terrain tires on 17-inch wheels</b> (235/60R17 in Subaru\'s trim data). <b>Carried, stated plainly:</b> the standard sizes and load ratings — <b>225/60R17 99H, 225/55R18 98V, 235/50R19 99V</b> — are carried from the <b>2025</b> manual\'s Tires table in this catalog; the 2026 book\'s tire page was not paged this run. <b>Generation trap:</b> the Wilderness no longer wears the old car\'s 225-width tire, and the 2025 Wilderness was a different (carryover) car entirely. Read YOUR door-jamb placard — it is the final authority. Wheel-nut torque is in the lug-nuts entry. Grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Spare Tire — 2026 Subaru Forester 2.5L (Temporary Spare 60 psi, Rear Wheels Only — Verified in Subaru\'s 2026 Guide; Wilderness Full-Size Spare)',
+oemBrand: 'Subaru spec', oemPart: 'Temporary spare — 60 psi cold, rear wheels only (sizes carried, see companion); Wilderness: full-size spare',
+rows: [
+{ brand: 'Subaru spec', part: 'Temporary spare — 60 psi cold, rear wheels only (sizes carried, see companion); Wilderness: full-size spare', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Temporary spare — 60 psi cold, rear wheels only (sizes carried, see companion); Wilderness: full-size spare', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026 in Subaru\'s official Getting Started Guide (MSA5B2602A), read first-hand this run:</b> the temporary spare is inflated to <b>60 psi</b> and <b>must be used only on a rear wheel</b> — if a front tire punctures, move a rear wheel forward and fit the spare at the rear; the <b>Wilderness carries a full-size spare</b> (inflated to the road-tire pressure, 33 psi in the guide\'s Wilderness table). <b>Carried:</b> the temporary sizes <b>T145/80 D17 and T155/80 D17</b> are carried from the 2025 manual in this catalog — check which spare is actually in YOUR well. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Lug Nuts / Wheel Nuts — 2026 Subaru Forester 2.5L (Torque 89 lbf-ft / 120 Nm — Carried from the 2025 Manual)',
+oemBrand: 'Subaru spec', oemPart: 'Wheel nuts — torque 89 lbf·ft (120 N·m, 12 kgf·m) — carried, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'Wheel nuts — torque 89 lbf·ft (120 N·m, 12 kgf·m) — carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Wheel nuts — torque 89 lbf·ft (120 N·m, 12 kgf·m) — carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> wheel nut tightening torque <b>89 lbf-ft (120 Nm)</b> is carried from the <b>2025</b> manual\'s Tires table in this catalog; the 2026 book\'s tire page was not paged this run. Torque in a star pattern, in stages, and have the torque checked at a service facility as soon as possible after a roadside change. No nut part number is headlined — match thread and seat to the wheel fitted. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Subaru Forester 2.5L (Unleaded 87 Octane, 16.6 US gal Tank — Verified on Subaru USA\'s 2026 Specs)',
+oemBrand: 'Subaru spec', oemPart: 'Unleaded gasoline, 87 octane — tank 16.6 US gal',
+rows: [
+{ brand: 'Subaru spec', part: 'Unleaded gasoline, 87 octane — tank 16.6 US gal', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Unleaded gasoline, 87 octane — tank 16.6 US gal', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Subaru USA\'s official 2026 Forester compare-specs page (subaru.com), read first-hand this run: fuel requirement unleaded gasoline (87 octane); fuel capacity 16.6 gallons</b> — the same requirement and tank for every 2026 trim, gas and hybrid alike. EPA per Subaru USA: 26 city / 33 highway for the standard car (range 547 miles), 25/32 on Sport and Touring, 24/28 on the Wilderness (range 464 miles). Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Key Fob (Access Key) Battery — 2026 Subaru Forester 2.5L (Cell HELD — No 2026 Primary Page Paged)',
+oemBrand: 'Subaru spec', oemPart: 'Access key / transmitter battery — cell HELD, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'Access key / transmitter battery — cell HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Access key / transmitter battery — cell HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru primary page printing the 2026 car\'s fob cell was paged this run, so no cell is headlined. Context from this catalog\'s 2025 research, labelled as such: the 2025 manual verified the <b>transmitter key cell as CR2025</b>, while the 2025 access-key (smart fob) cell was itself held unverified — secondary guides naming CR2032 for Subaru smart keys are NOT a primary source. <b>The number stamped on the cell coming out of YOUR fob is the final check.</b> A battery swap does not unpair the key. Grey rows are placeholders only.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Exterior Light Bulbs — 2026 Subaru Forester 2.5L (Bulb Chart Carried from the 2025 Manual: Nearly All LED — Rear Turn WY21W, Door Step W5W, Vanity 2W)',
+oemBrand: 'Subaru spec', oemPart: 'LED assemblies at nearly every position (dealer replacement) — replaceable bulbs: rear turn WY21W 21W, front turn (if equipped) WY21W 21W, door step W5W 5W, vanity 2W — chart carried, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'LED assemblies at nearly every position (dealer replacement) — replaceable bulbs: rear turn WY21W 21W, front turn (if equipped) WY21W 21W, door step W5W 5W, vanity 2W — chart carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'LED assemblies at nearly every position (dealer replacement) — replaceable bulbs: rear turn WY21W 21W, front turn (if equipped) WY21W 21W, door step W5W 5W, vanity 2W — chart carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> this bulb chart is carried from the <b>2025</b> manual\'s Bulb Chart in this catalog — the chart marks headlights and nearly every exterior position <b>LED, replaced as assemblies through a dealer</b>, with the only numbered owner-replaceable bulbs being <b>rear turn signal WY21W 21W, front turn signal (if equipped) WY21W 21W, door step W5W 5W and vanity mirror 12V-2W</b>. The 2026 book\'s bulb chart was not paged this run, so the chart is labelled carried — check the bulb coming out of YOUR car before ordering. Subaru USA confirms steering-responsive LED headlights are standard for 2026. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Subaru Forester 2.5L (Axle Set — Number HELD)',
+oemBrand: 'Subaru', oemPart: 'Front brake pads (axle set, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Subaru', part: 'Front brake pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front brake pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning a front pad number to this generation was verified for the 2025 car in this catalog, and none was verified for 2026, so none is printed — a pad number circulating in secondary roundups for this generation traces to other Subaru applications and is fenced out. Verified context for 2026 (Subaru USA): 4-wheel ventilated disc brakes, <b>12.4 in front / 11.8 in rear rotors</b> on the standard car and <b>12.6 in front</b> on the heavier-duty trims — pad shapes follow the caliper fitted, so compare pad shape, wear-sensor arrangement and hardware against the pads coming off YOUR car and confirm by VIN. The system runs DOT 3 / DOT 4 fluid — see the brake-fluid entry. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Subaru Forester 2.5L (Axle Set, Electronic Parking Brake — Number HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear brake pads (axle set, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Subaru', part: 'Rear brake pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear brake pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear pad number was verified for this generation for either the 2025 or the 2026 car in this catalog, so none is printed. Rear service on this car involves the electronic parking brake — follow the manual\'s EPB service procedure and never force the pistons back. Confirm by VIN at a Subaru parts counter and compare against the pads coming off YOUR car. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Ignition Coils — 2026 Subaru Forester 2.5L (Set of 4 — Number HELD)',
+oemBrand: 'Subaru', oemPart: 'Ignition coil (each / set of 4, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Ignition coil (each / set of 4, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Ignition coil (each / set of 4, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning an ignition-coil number to the 2026 FB25 car was verified this run, so none is printed — the same hold as this catalog\'s 2025 entries. Set of 4 — one per cylinder, the quantity a full job needs. Match the coil coming off YOUR engine and confirm by VIN at a Subaru parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Drive Belt — 2026 Subaru Forester 2.5L (Number HELD)',
+oemBrand: 'Subaru', oemPart: 'Drive belt (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Subaru', part: 'Drive belt (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Drive belt (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning a drive belt number to the 2026 car was verified this run — the same hold as the live 2025 entry — so none is printed. The 2026 Warranty and Maintenance Booklet keeps drive belts an <b>inspection item at the 30,000-mile services</b> — cracking, glazing or fraying at inspection is the replacement trigger. Match rib count and length of the belt coming off and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Thermostat — 2026 Subaru Forester 2.5L (Number HELD)',
+oemBrand: 'Subaru', oemPart: 'Thermostat (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Subaru', part: 'Thermostat (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Thermostat (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning a thermostat (or thermostat housing assembly) number to the 2026 car was verified this run, so none is printed; on modern Subaru engines the thermostat may be serviced as part of a housing assembly, and guessing the service form is how wrong parts get ordered. <b>System context:</b> SUBARU Super Coolant — see the coolant entry. Confirm the assembly form and number by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Water Pump — 2026 Subaru Forester 2.5L (Number HELD)',
+oemBrand: 'Subaru', oemPart: 'Water pump (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Subaru', part: 'Water pump (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Water pump (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru catalog line pinning a water pump number to the 2026 car was verified this run — the same hold as the live 2025 entry — so none is printed. A pump is diagnosed work (bearing play, weep-hole staining, coolant loss traced first), and the assembly is ordered by VIN. System context: SUBARU Super Coolant — see the coolant entry. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Subaru Forester 2.5L (Type and Charge HELD — Underhood Label Governs)',
+oemBrand: 'Subaru spec', oemPart: 'Refrigerant type / charge HELD — see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'Refrigerant type / charge HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Refrigerant type / charge HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Subaru owner\'s manuals do not print the refrigerant type or charge — the same hold as this catalog\'s live entries for the prior cars — and no 2026 primary source stating them was read this run, so neither is printed rather than borrowed from another year. <b>The underhood A/C label on YOUR car is the authority</b> for type and weighed charge. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Power Steering — 2026 Subaru Forester 2.5L (Electric Power-Assisted Steering — NO Fluid)',
+oemBrand: 'Subaru spec', oemPart: 'Electric power-assisted rack-and-pinion steering — no fluid',
+rows: [
+{ brand: 'Subaru spec', part: 'Electric power-assisted rack-and-pinion steering — no fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Electric power-assisted rack-and-pinion steering — no fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Subaru USA\'s official 2026 specifications: electric power-assisted rack-and-pinion steering (EPAS)</b> — there is no power steering fluid to sell for this car, no reservoir and no hydraulic pump. Steering complaints on a 2026 car are an EPS diagnosis, not a fluid top-up. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Windshield Washer Fluid — 2026 Subaru Forester 2.5L (Capacity HELD — Not Printed in the Manual)',
+oemBrand: 'Subaru spec', oemPart: 'Windshield washer fluid — capacity HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Windshield washer fluid — capacity HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Windshield washer fluid — capacity HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Subaru owner\'s manuals do not print a washer reservoir capacity — the same hold as this catalog\'s live entries — and none was verified for 2026, so no figure is printed. Fill to the neck of YOUR reservoir with a washer fluid rated for your climate; freezing weather calls for a winter-rated fluid. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades-front', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Front Wiper Blades — 2026 Subaru Forester 2.5L (26 in / 17 in — Carried Maker Fit Data from the 2025 Car; Measure Before Ordering)',
+oemBrand: 'Subaru', oemPart: 'Front driver 26 in / front passenger 17 in (pair) — carried maker data, see companion',
+rows: [
+{ brand: 'Subaru', part: 'Front driver 26 in / front passenger 17 in (pair) — carried maker data, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front driver 26 in / front passenger 17 in (pair) — carried maker data, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>26 in driver / 17 in passenger</b>, carried from this catalog\'s 2025 Forester research, where the sizes rest on <b>blade-maker fit data</b> (Rain-X finder and maker charts) — the Subaru manual prints no blade lengths for either year, so this is a maker-data carry, not a Subaru figure, and no Subaru blade number is claimed. The manual does separate blade-assembly replacement from rubber-only replacement. Measure BOTH blades coming off YOUR car and match the attachment before ordering. Grey rows.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Rear Wiper Blade — 2026 Subaru Forester 2.5L (14 in — Carried Maker Fit Data from the 2025 Car)',
+oemBrand: 'Subaru', oemPart: 'Rear wiper blade 14 in (each) — carried maker data, see companion',
+rows: [
+{ brand: 'Subaru', part: 'Rear wiper blade 14 in (each) — carried maker data, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear wiper blade 14 in (each) — carried maker data, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>14 in</b>, carried from this catalog\'s 2025 Forester research, where the size rests on <b>blade-maker fit data</b> — no Subaru primary source prints a rear blade length for either year. Measure the blade coming off YOUR liftgate and match the connector before ordering. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Subaru', model: 'Forester', engine: '2.5L', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Subaru Forester Hybrid (2.5L Atkinson-Cycle BOXER + Electric Motors, 194 hp System — Premium, Sport, Limited, Touring Hybrid)',
+oemBrand: 'Subaru spec', oemPart: '2.5L Atkinson/Miller-cycle SUBARU BOXER (162 hp engine) + electric traction motor (118 hp / 199 lb-ft) — 194 hp total system, 2,498 cc, 12.0:1',
+rows: [
+{ brand: 'Subaru spec', part: '2.5L Atkinson/Miller-cycle SUBARU BOXER (162 hp engine) + electric traction motor (118 hp / 199 lb-ft) — 194 hp total system, 2,498 cc, 12.0:1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: '2.5L Atkinson/Miller-cycle SUBARU BOXER (162 hp engine) + electric traction motor (118 hp / 199 lb-ft) — 194 hp total system, 2,498 cc, 12.0:1', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified first-hand this run from Subaru primary sources: <b>Subaru USA\'s official 2026 compare-specs page</b> — <b>total hybrid system net power 194 hp; engine 162 hp at 5,600 rpm and 154 lb-ft at 3,600-4,800 rpm; permanent-magnet AC synchronous traction motor 118 hp / 199 lb-ft</b>, on <b>Premium, Sport, Limited and Touring Hybrid</b> (there is no Base or Wilderness Hybrid) — and <b>Subaru media\'s official 2026 Forester Hybrid specifications</b>: Atkinson/Miller-cycle engine, <b>displacement 2,498 cc, bore x stroke 94.0 x 90.0 mm</b>, lithium-ion battery, Lineartronic CVT integrating two motor-generators, final drive 3.700:1. EPA per Subaru: <b>35 city / 34 highway / 35 combined, range 581 miles</b>. Towing 1,500 lb. <b>This is a different powertrain from the gas car</b> — its entries in this batch carry motor: Hybrid; parts interchange with the gas car is NEEDS CONFIRMATION wherever a shared part is not verified for both. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Subaru', model: 'Forester', engine: '2.5L', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Subaru Forester Hybrid (Full Synthetic SAE 0W-16, 4.7 US qt — Verified for the Hybrid in Subaru Sources)',
+oemBrand: 'Subaru spec', oemPart: 'Full synthetic SAE 0W-16, ILSAC GF-6B / GF-6A or API SP Resource Conserving — 4.7 US qt (4.4 L) with filter',
+rows: [
+{ brand: 'Subaru spec', part: 'Full synthetic SAE 0W-16, ILSAC GF-6B / GF-6A or API SP Resource Conserving — 4.7 US qt (4.4 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Full synthetic SAE 0W-16, ILSAC GF-6B / GF-6A or API SP Resource Conserving — 4.7 US qt (4.4 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for the 2026 Hybrid:</b> Subaru\'s official 2026 Getting Started Guide — one book covering both cars — prints the single oil specification for the model: <b>only use 0W-16 synthetic engine oil, 4.7 US quarts during an oil and filter change</b>, with 0W-20 conventional allowed for replenishment only; and a Subaru retailer\'s study of the <b>2026 Forester Hybrid owner\'s manual (printed pp.536-539)</b>, read first-hand this run, confirms the Hybrid manual\'s oil entry is <b>identical: 0W-16 synthetic, 4.7 qt with filter, 4.4 qt oil only, 1.1 qt L-to-F</b>. Interval per the 2026 Hybrid booklet: <b>every 6,000 mi or 6 months</b> (3,000 / 3 months severe). The certification marks (GF-6B / GF-6A / API SP Resource Conserving) are the gas manual\'s printed wording (2026 gas book, p.550) — the Hybrid book\'s marks page was not paged, so they are stated as the shared specification, not quoted from the Hybrid book. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', engine: '2.5L', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Transmission Fluid (Hybrid Transaxle) — 2026 Subaru Forester Hybrid (6.2 US qt Verified in the 2026 Hybrid Manual — Fluid Name HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Hybrid CVT fluid (by VIN) — 6.2 US qt total; fluid name HELD, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'Hybrid CVT fluid (by VIN) — 6.2 US qt total; fluid name HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Hybrid CVT fluid (by VIN) — 6.2 US qt total; fluid name HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Capacity verified for the 2026 Hybrid</b> from the 2026 Forester Hybrid owner\'s manual as transcribed from the book in a Subaru retailer\'s manual study read first-hand this run: <b>6.2 US qt, printed under \'Continuously variable transmission fluid\'</b> — a completely different fill from the gas car\'s 11.9 qt, because the hybrid transaxle integrates the two motor-generators. <b>Fluid name held honestly:</b> the Hybrid manual names no fluid type, and the 2026 Hybrid booklet words the schedule row \'ATF (Hybrid)\' with <b>inspections at 36,000 / 66,000 / 96,000 / 126,000 mi</b> (severe-use replacement 24,855 mi). Never fill a hybrid transaxle on gas-car fluid logic — confirm by VIN at a Subaru parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'complete-transmission', make: 'Subaru', model: 'Forester', engine: '2.5L', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Transmission — 2026 Subaru Forester Hybrid (Lineartronic CVT Integrating Two Motor-Generators, 6-Speed Manual Mode — Assembly Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Hybrid Lineartronic CVT transaxle assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Hybrid Lineartronic CVT transaxle assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Hybrid Lineartronic CVT transaxle assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Transaxle verified from Subaru primary sources:</b> Subaru USA\'s 2026 specifications list the Hybrid\'s <b>Lineartronic CVT with 6-speed hybrid-type manual mode</b>, and Subaru media\'s official Hybrid specifications describe a <b>Lineartronic CVT integrating two motor-generators</b> with EV Drive Mode and a 3.700:1 final drive — it is NOT the gas car\'s 8-speed-mode CVT and assemblies never interchange between the two powertrains. No assembly number was verified from a Subaru primary source this run, so the number is HELD by VIN. Total fluid guideline 6.2 US qt is in the hybrid transmission-fluid entry. Grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Subaru', model: 'Forester', engine: '2.5L', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Battery Pack — 2026 Subaru Forester Hybrid (Lithium-Ion, 1.1 kWh — Verified in Subaru\'s Official Specifications; Pack Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'High-voltage lithium-ion traction battery, 1.1 kWh (each, by VIN) — pack number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'High-voltage lithium-ion traction battery, 1.1 kWh (each, by VIN) — pack number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'High-voltage lithium-ion traction battery, 1.1 kWh (each, by VIN) — pack number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from Subaru\'s official 2026 specifications:</b> the Hybrid\'s traction battery is a <b>high-voltage, sealed lithium-ion battery of 1.1 kWh with active cooling</b> (Subaru Canada\'s official 2026 Forester specifications and Subaru media\'s Hybrid specifications agree). No orderable pack part number was verified from a Subaru primary source this run, so the number is HELD by VIN. High-voltage work is dealer-level, insulated-tool work — never open the pack or touch the orange cables (Subaru\'s own warning in the 2026 guide). Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Subaru', model: 'Forester', engine: '2.5L', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Inverter Coolant (Power Control Unit) — 2026 Subaru Forester Hybrid (2.0 US qt Verified in the 2026 Hybrid Manual; Coolant Type Carried)',
+oemBrand: 'Subaru spec', oemPart: 'Inverter (power control unit) coolant — 2.0 US qt; type carried, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'Inverter (power control unit) coolant — 2.0 US qt; type carried, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Inverter (power control unit) coolant — 2.0 US qt; type carried, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Capacity verified for the 2026 Hybrid</b> from the 2026 Forester Hybrid owner\'s manual as transcribed from the book in a Subaru retailer\'s manual study read first-hand this run: <b>2.0 US qt for the inverter-with-converter-assembly coolant</b>, in its own reservoir (the 2026 guide\'s hybrid engine-compartment map shows a separate Power Control Unit Coolant Reservoir). The 2026 Hybrid booklet pairs \'Inverter Coolant (Hybrid)\' with engine coolant under one replacement rule (first at 11 years / 137,500 mi, then 6 years / 75,000 mi). <b>Type carried, stated plainly:</b> SUBARU Super Coolant is the engine-circuit type in this catalog\'s Subaru entries; the Hybrid book\'s inverter-circuit type line was not paged, so do not mix circuits on this entry\'s say-so — the reservoir cap and VIN decide. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', engine: '2.5L', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Coolant — 2026 Subaru Forester Hybrid (Capacity HELD — Schedule Verified for 2026)',
+oemBrand: 'Subaru spec', oemPart: 'Engine coolant — capacity HELD, see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'Engine coolant — capacity HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Engine coolant — capacity HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2026 Hybrid manual\'s engine-coolant capacity was not among the Hybrid-book figures transcribed in the sources read this run, and the gas car\'s 8.7 US qt figure is NOT borrowed across powertrains — the hybrid engine runs an Atkinson/Miller cycle with its own cooling circuit, so the capacity is HELD until the Hybrid book\'s specifications page is paged. <b>Schedule verified for 2026</b> from the Hybrid booklet: engine coolant and inverter coolant are replaced together, <b>first at 11 years or 137,500 mi, then every 6 years or 75,000 mi</b>. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Subaru', model: 'Forester', engine: '2.5L', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Subaru Forester Hybrid (Unleaded 87 Octane, 16.6 US gal Tank — Verified on Subaru USA\'s 2026 Specs)',
+oemBrand: 'Subaru spec', oemPart: 'Unleaded gasoline, 87 octane — tank 16.6 US gal',
+rows: [
+{ brand: 'Subaru spec', part: 'Unleaded gasoline, 87 octane — tank 16.6 US gal', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Unleaded gasoline, 87 octane — tank 16.6 US gal', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Subaru USA\'s official 2026 Forester compare-specs page, read first-hand this run:</b> the Hybrid trims carry the same <b>unleaded gasoline (87 octane)</b> requirement and <b>16.6-gallon</b> tank as the gas car. EPA per Subaru: <b>35 city / 34 highway / 35 combined, range 581 miles</b> — the range figure Subaru\'s Hybrid brochure headlines. Grey rows.'
+},
+{
+partId: 'tire', make: 'Subaru', model: 'Forester', engine: '2.5L', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Subaru Forester Hybrid (35 psi Front / 33 psi Rear on Premium & Limited Hybrid — Verified in Subaru\'s 2026 Guide; Sizes Carried)',
+oemBrand: 'Subaru spec', oemPart: 'Hybrid sizes carried from the gas car\'s table, see companion — 35 psi front, 33 psi rear cold (Premium & Limited Hybrid)',
+rows: [
+{ brand: 'Subaru spec', part: 'Hybrid sizes carried from the gas car\'s table, see companion — 35 psi front, 33 psi rear cold (Premium & Limited Hybrid)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Hybrid sizes carried from the gas car\'s table, see companion — 35 psi front, 33 psi rear cold (Premium & Limited Hybrid)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Pressures verified for 2026 in Subaru\'s official Getting Started Guide, read first-hand this run:</b> its tire table prints a separate <b>Hybrid Premium & Limited row at 35 psi front / 33 psi rear</b> (temporary spare 60 psi) — HIGHER than the standard car\'s 33/32, so never inflate a Hybrid to the gas car\'s figures on habit. <b>Sizes carried, stated plainly:</b> the guide prints no tire sizes, and the Hybrid book\'s tire page was not paged; Subaru media\'s Hybrid specifications list <b>235/50R19 on the Sport and Touring Hybrid</b> (19-inch wheels) — the Premium and Limited Hybrid wheel/tire sizes are carried from the gas car\'s 2025-manual table (225/55R18 family) and labelled carried: read YOUR door-jamb placard, it is the final authority. Grey rows.'
+}
+], [94,95,96,97,156,459,460,461,462,4395,4396,4397,4398,4399,4400,4401,4402,4403,4404,4405,4406,4407,4408,4409,4410,4411,4412,4413,4414,7152,7153,7154,7155,7156,7157,7158,7159,7160,7161,7162,7163,7164,7165,7166,7167,7168,7169,7170,7171,8187,8188,8189,8190,8191,8192,8193,8194,8195,8196,8197,8198,8199,8200,8201,8202,8203,8204,8205,8206,8207,12075,12076,12077,12078,12079,12080,12081,12082,12083,12084,12085,12086,12087,12088,12089,12090,12091,12092,12093,12094,12095,12096,12097,12098,16376,16377,16378,16379,16380,16381,16382,16383,17385,17386,17387,17388,17389,17390,17391,17392,17393,17394,17395,17396,17397,17398,17399,17400,17401,17402,17403,17404,17405,17406,17407,17408,17409,17410,17411,17412,17413,17414,17415,17416,17417,17418,17419,17420,17421,17422,17423,17424,17425]);

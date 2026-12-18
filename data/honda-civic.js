@@ -1,0 +1,1327 @@
+RPF_REGISTER("honda|civic", [
+{
+partId: 'oil-filter', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Oil Filter — 2016–2021 Honda Civic (2.0L)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02 (6-pack + drain washers)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/301489138519?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+]
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Engine Air Filter — 2016–2021 Honda Civic (2.0L)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-5BA-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-5BA-A00', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/185505825935?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'A-Premium', part: '17220-5BA-A00', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BLGYXR39?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WA10416', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This is the 2.0L non-turbo filter — the 1.5L turbo Civic uses a different one.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Spark Plugs — 2016–2021 Honda Civic (2.0L)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-RDF-A01',
+rows: [
+{ brand: 'NGK', part: '96964', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'NGK', part: '96964 (ONE plug — buy 4)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01MFAJYXY?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '12290-RDF-A01', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The factory NGK plug is the <b>DILKAR7H11GS</b> (NGK 96964). Set of 4. Factory gap: 0.044 in. This is the 2.0L non-turbo plug — the 1.5L turbo Civic uses a different one.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Cabin Air Filter — 2016–2021 Honda Civic',
+oemBrand: 'Honda (OEM)', oemPart: '80292-TBA-A11',
+rows: [
+{ brand: 'Honda (OEM)', part: '80292-TBA-A11', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/126991877212?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'EPAuto', part: 'CP182', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/304283294235?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' }
+]
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: '12V Battery — 2016–2021 Honda Civic (2.0L)',
+oemBrand: 'BCI Group', oemPart: '51R',
+rows: [
+{ brand: 'Interstate', part: 'MTX-51R', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188233715223?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Interstate', part: 'M-51R', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Catalogued for the 2.0L (this catalog\'s Civic scope); Interstate\'s fitment data lists the 51R for these cars.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Oil Filter — 2022–2025 Honda Civic (2.0L & 1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/265316176120?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — Honda <b>15400-PLM-A02</b> is a confirmed carryover for this generation; WIX\'s own catalog data names the 2022–2025 Civic in both engines against this number, so the verified rows carry over.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Civic', engine: '1.5L Turbo', y0: 2022, y1: 2025,
+title: 'Engine Air Filter — 2022–2025 Honda Civic (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-64A-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-64A-A00', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/147674873201?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'K&N', part: '33-5120', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/305200980390?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter — Honda <b>17220-64A-A00</b>; K&N\'s own maker data crosses its 33-5120 for the 2022+ Civic 1.5T to this number (shared with the 2023+ CR-V and Accord 1.5T). <b>Warnings:</b> the old Civic 1.5T filter 17220-5AA-A00 and the Accord\'s 17220-6A0-A00 do NOT fit, and the 2.0L Civic takes a different filter — the two engines\' filters never cross.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Engine Air Filter — 2022–2025 Honda Civic (2.0L)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-5BA-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-5BA-A00', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+17220-5BA-A00+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'A-Premium', part: '17220-5BA-A00', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BLGYXR39?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WA10416', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10416+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'PHILTOP', part: 'CA12051', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B097YBJLN7?tag=redemptionm06-20' }
+],
+companion: 'Panel filter — Honda <b>17220-5BA-A00</b> carries over unchanged from the 2016–2021 2.0L car (maker fit data names the 2022+ 2.0L for the same element). <b>Warning:</b> the 1.5L Turbo Civic takes 17220-64A-A00 — a different filter; never cross the two engines.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Cabin Air Filter — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM)', oemPart: '80291-TF3-E01',
+rows: [
+{ brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407153964672?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/306934043958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '49101', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'EPAuto', part: 'CP182', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' }
+],
+companion: 'Behind the glove box — the current Honda service number is <b>80291-TF3-E01</b> (it supersedes the factory-fitted 80292-TBA-A11), confirmed for this Civic from the 2025 Civic owner\'s-manual data. ECOGARD Amazon row is first pick. <b>Warning:</b> 80292-SDA-407 / FRAM CF10134 does NOT fit this housing.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Civic', engine: '1.5L Turbo', y0: 2022, y1: 2025,
+title: 'Spark Plugs — 2022–2025 Honda Civic (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-6A0-A01',
+rows: [
+{ brand: 'Honda (OEM)', part: '12290-6A0-A01 (each — order 4)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/147322156696?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '92411 (each — order 4)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/860089855412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MEYNSSHA', part: '92411 DILKAR8P8SY (4-Pack)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DT9TKFZ4?tag=redemptionm06-20' }
+],
+companion: 'Set of 4. The plug CHANGED for this generation: Honda <b>12290-6A0-A01</b> = <b>NGK DILKAR8P8SY (stock 92411)</b>, per Honda\'s manual spec table for the 1.5L turbo (the same plug as the 2023+ Accord/CR-V 1.5T). <b>Warnings:</b> the 2016–2021 Civic 1.5T plug 12290-59B-003 / NGK 95112 does NOT carry over, and 12290-5PA-A01 is the old Si/CR-V plug — neither fits this car\'s spec. Honda publishes no gap figure for this plug, so none is printed.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Spark Plugs — 2022–2025 Honda Civic (2.0L)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-RDF-A01',
+rows: [
+{ brand: 'NGK', part: '96964', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+96964+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '96964 (ONE plug — buy 4)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01MFAJYXY?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '12290-RDF-A01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+12290-RDF-A01+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 4. The factory NGK plug is the <b>DILKAR7H11GS</b> (NGK 96964) — Honda <b>12290-RDF-A01</b>, carried over on the same K20C2 engine (the 11th-gen manual lists this type for 2.0L models and DENSO\'s own cross ties it to RDF-A01). Factory gap: 0.044 in. <b>Warning:</b> the manual table\'s ILZKAR8J8SY footnote belongs to the Type R, not this engine; the 1.5L Turbo takes a different plug.'
+},
+// Batch 373: Honda Civic depth — built 2026-12-08.
+{
+partId: 'engine-oil', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2016, y1: 2021,
+title: 'Engine Oil — 2016–2021 Honda Civic (2.0L)',
+oemBrand: 'Honda spec', oemPart: '0W-20 — 4.2 US qt (4.0 L) change, 4.4 US qt (4.2 L) with filter',
+rows: [
+{ brand: 'Honda', part: 'Genuine Honda Motor Oil 0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Genuine Honda Motor Oil 0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2.0L non-turbo Civic takes <b>Genuine Honda Motor Oil 0W-20, or an API Premium-grade 0W-20 detergent oil</b>: <b>4.2 US qt (4.0 L) for a change, 4.4 US qt (4.2 L) including the filter</b> (2016 Civic Sedan manual, book 31TBA601, Specifications; the same figures are quoted from the 2021 Civic Sedan manual). <b>Traps:</b> the 1.5L turbo in the same years takes far less oil (3.4 / 3.7 qt — see its entry), and the 5.3 / 5.7 qt figures printed for \'2.0L engine models\' in the hatchback books belong to the <b>Civic Type R turbo</b>, not this engine — do not pour 5.7 qt into a 2.0L non-turbo. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Civic', engine: '1.5L Turbo', y0: 2016, y1: 2021,
+title: 'Engine Oil — 2016–2021 Honda Civic (1.5L Turbo)',
+oemBrand: 'Honda spec', oemPart: '0W-20 — 3.4 US qt (3.2 L) change, 3.7 US qt (3.5 L) with filter',
+rows: [
+{ brand: 'Honda', part: 'Genuine Honda Motor Oil 0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Genuine Honda Motor Oil 0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 1.5L turbo Civic takes <b>Genuine Honda Motor Oil 0W-20, or an API Premium-grade 0W-20 detergent oil</b>: <b>3.4 US qt (3.2 L) for a change, 3.7 US qt (3.5 L) including the filter</b> (2019 Civic Sedan manual, book 31TBA6300, Specifications — the 1.5L page; confirmed at the run\'s end by the figures quoted from the 2021 Civic Sedan manual). <b>Trap:</b> the 2.0L non-turbo in the same years takes 4.2 / 4.4 qt — borrowing its fill overfills the turbo engine by about half a quart. Finish every fill on the dipstick. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2016, y1: 2021,
+title: 'Engine Coolant — 2016–2021 Honda Civic (2.0L, Type 2)',
+oemBrand: 'Honda', oemPart: 'Honda Long-Life Antifreeze/Coolant Type 2 — 1.40 US gal (5.30 L) change incl. reserve tank',
+rows: [
+{ brand: 'Honda', part: 'Long-Life Antifreeze/Coolant Type 2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Long-Life Antifreeze/Coolant Type 2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2.0L Civic takes <b>Honda Long-Life Antifreeze/Coolant Type 2, premixed 50/50 with distilled water — do not add straight antifreeze or water</b>. Change capacity per the 2016 Civic Sedan manual (31TBA601): <b>1.40 US gal (5.30 L), including the 0.2 US gal (0.75 L) remaining in the reserve tank</b>; the Type 2 specification itself is printed identically in every 10th-gen book checked (2016, 2019, 2021). <b>Trap:</b> the 1.5L turbo\'s coolant capacity is smaller and its books disagree slightly with each other (see its entry) — do not borrow figures across engines. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Civic', engine: '1.5L Turbo', y0: 2016, y1: 2021,
+title: 'Engine Coolant — 2016–2021 Honda Civic (1.5L Turbo, Type 2 — Capacity Differs by Book, See Note)',
+oemBrand: 'Honda', oemPart: 'Honda Long-Life Antifreeze/Coolant Type 2 — 1.34 US gal CVT / 1.32 US gal MT (2019 sedan book); 1.30 / 1.28 US gal (2021 hatch book)',
+rows: [
+{ brand: 'Honda', part: 'Long-Life Antifreeze/Coolant Type 2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Long-Life Antifreeze/Coolant Type 2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry with a disclosed book difference — the coolant never changes: <b>Honda Long-Life Antifreeze/Coolant Type 2, premixed 50/50</b> in every book. The CAPACITY moves slightly by book: the <b>2019 sedan manual (31TBA6300) prints 1.34 US gal (5.09 L) for CVT cars and 1.32 US gal (5.01 L) for manual cars</b>, each including the 0.2 US gal in the reserve tank, while the <b>2021 hatchback manual (31TGG640) prints 1.30 US gal (4.92 L) CVT and 1.28 US gal (4.84 L) MT</b>, including 0.15 US gal in the reserve tank. Both are shown rather than one flattened — <b>fill to the reserve tank\'s MAX line and finish by level, not by volume alone</b>. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Brake Fluid — 2016–2021 Honda Civic (Honda Heavy Duty DOT 3)',
+oemBrand: 'Honda', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda', part: 'Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — every 10th-gen book checked (2016 sedan 31TBA601, 2019 sedan 31TBA6300, 2021 hatchback 31TGG640) specifies the same fluid for the brake/clutch system: <b>Honda Heavy Duty Brake Fluid DOT 3</b>. On manual-transmission cars the brakes and clutch share this one reservoir and fluid. Use fresh fluid from a sealed container, and never substitute DOT 5 (silicone). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Transmission Fluid — 2016–2021 Honda Civic (CVT HCF-2, Split by Engine; Manual MTF)',
+oemBrand: 'Honda', oemPart: 'CVT: Honda HCF-2 — 1.5L 3.9 US qt (3.7 L) / 2.0L 3.7 US qt (3.5 L) change; Manual: Honda MTF — 2.0 US qt (1.9 L) change',
+rows: [
+{ brand: 'Honda', part: 'HCF-2 Transmission Fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'HCF-2 Transmission Fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry, two transmissions in one note. <b>CVT (automatic): Honda HCF-2 only</b> — and the change capacity splits by engine: <b>3.9 US qt (3.7 L) for the 1.5L turbo</b> (2019 sedan book\'s 1.5L page; 2021 hatchback book, whose CVT is 1.5L-only) against <b>3.7 US qt (3.5 L) for the 2.0L</b> (2016 sedan book); the figures quoted from the 2021 sedan manual confirm the same 3.9 / 3.7 split. <b>Manual: Honda Manual Transmission Fluid (MTF), change 2.0 US qt (1.9 L)</b> in the sedan books for both engines. <b>Disclosed conflict:</b> the hatchback books print an MTF figure of 2.3 US qt against \'2.0L engine models\' — in those books the 2.0L is the <b>Type R</b> and its transmission, so that figure is NOT carried to the 2.0L non-turbo here. <b>Trap:</b> never put ATF DW-1 or a generic CVT fluid in this CVT — HCF-2 is its own fluid, and the wrong fluid is this car\'s most expensive fluid mistake. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Power Steering Fluid — 2016–2021 Honda Civic (NONE: Electric EPS)',
+oemBrand: 'Honda spec', oemPart: 'No power steering fluid — electric power steering (EPS)',
+rows: [
+{ brand: 'Honda spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'There is <b>no power steering fluid to buy or top up</b> on the 10th-gen Civic: the steering is <b>electric power steering (EPS)</b> — the manuals carry an EPS system and indicator, and no steering fluid appears in any fluids or specifications table checked (2016, 2019, 2021 books). There is no steering reservoir under the hood. Heavy steering or an EPS warning on this car is an electrical diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Windshield Washer Fluid — 2016–2021 Honda Civic (Tank 2.6 US qt, U.S.)',
+oemBrand: 'Honda spec', oemPart: 'Windshield washer fluid — tank capacity U.S.: 2.6 US qt (2.5 L); Canada: 4.8 US qt (4.5 L)',
+rows: [
+{ brand: 'Honda spec', part: 'Washer fluid (fill as required)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Washer fluid (fill as required)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2016 Civic Sedan manual (31TBA601) prints the washer tank capacities outright: <b>U.S. models 2.6 US qt (2.5 L); Canada models 4.8 US qt (4.5 L)</b>. <b>Trap:</b> the Canadian tank is nearly twice the U.S. tank — a Canadian-spec capacity figure must never be used to judge a U.S. car\'s fill, and vice versa. Use automotive windshield washer fluid meeting your region\'s freeze protection, and never put engine coolant in the washer reservoir. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Key Fob (Remote Transmitter) Battery — 2016–2021 Honda Civic (CR2032)',
+oemBrand: 'Honda spec', oemPart: 'CR2032 (3V lithium coin) — battery type per the manual',
+rows: [
+{ brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified from the car\'s own books: the Remote Transmitter Care sections of both the 2018 manual (book 31TGG6100) and the 2019 manual (book 31TGG6201) state it plainly — <b>\"Battery type: CR2032\"</b> — for both the keyless remote and the smart entry remote. Fit the new cell with the polarity as shown in the remote; a battery swap does not unpair the transmitter. Keep button batteries away from children — the manuals carry a chemical-burn warning for this cell. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Wheel Nuts — 2016–2021 Honda Civic (Torque 80 lb-ft / 108 N·m)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry, cross-checked across the run — the wheel nut torque is <b>80 lbf·ft (108 N·m, 11 kgf·m)</b> in the 2016 book, in the 2020 Civic Sedan book (which prints that single value), and on the 1.5L line of the 2019–2021 hatchback books. <b>Disclosed trap:</b> those hatchback books print a second torque — <b>94 lbf·ft (127 N·m) for \'2.0L engine models\'</b> — but in the hatchback book the only 2.0L is the <b>Civic Type R</b>; the sedan books, where the 2.0L non-turbo actually lives, print 80 lb-ft only, so 94 lb-ft is NOT used for the standard car. Tighten in the star pattern shown in the manual, going around two to three times. The nut\'s thread size and hex are NOT printed in any of these manuals, so they are not claimed here — match the nuts on the car before ordering replacements. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'A/C Refrigerant — 2016–2021 Honda Civic (R-1234yf, 13.2–15.0 oz)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 13.2–15.0 oz (375–425 g); lubricant RL85HM (POE) 2.7–3.6 oz',
+rows: [
+{ brand: 'Honda spec', part: 'R-1234yf refrigerant (see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'R-1234yf refrigerant (see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — unlike many cars, the U.S. 10th-gen Civic book prints the A/C spec outright: the 2016 Civic Sedan manual (31TBA601) lists <b>Refrigerant Type HFO-1234yf (R-1234yf), Charge Quantity 13.2–15.0 oz (375–425 g)</b>, with compressor lubricant <b>RL85HM (POE), 2.7–3.6 oz (77–103 g)</b>. <b>Traps:</b> Honda books for other markets also list R-134a for this generation — the U.S. car is R-1234yf per its own book, the two refrigerants must never be mixed, and the refrigerant label under YOUR car\'s hood still governs before any service. A/C charging is weighed, licensed work. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
+title: 'Tires — 2016–2021 Honda Civic (Sizes + Pressures by Wheel, Table in Note)',
+oemBrand: 'Honda spec', oemPart: '16in: 215/55R16 93H at 32 psi — 17in: 215/50R17 91H at 32 psi — 18in: 235/40R18 at 35 psi front / 33 psi rear',
+rows: [
+{ brand: 'Honda spec', part: 'Tire (size by wheel — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tire (size by wheel — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — this generation shipped on three wheel sizes, and the manuals print the table (2016 sedan book for the 16-inch fitment; 2021 hatchback book, 31TGG640, for the full table): <b>16-inch wheel: 215/55R16 93H, 32 psi (220 kPa) front and rear</b>, wheel 16 x 7J; <b>17-inch wheel: 215/50R17 91H, 32 psi front and rear</b>; <b>18-inch wheel: 235/40R18, 35 psi (240 kPa) front / 33 psi (230 kPa) rear</b>. Compact spare where fitted: <b>T125/80D16 97M at 60 psi (420 kPa)</b>. <b>Caution:</b> trims and body styles vary — the size and cold pressure on YOUR car\'s driver-doorjamb label govern before ordering, and all four corners must match. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2016,
+title: 'Exterior Light Bulbs — 2016 Honda Civic Sedan (H11 Low / HB3 High; Table in Note)',
+oemBrand: 'Honda spec', oemPart: 'Low beam 55W (H11), high beam 60W (HB3) — full bulb table in note',
+rows: [
+{ brand: 'Honda spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Exterior bulb set (see note for numbers)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified from the Light Bulbs table of the 2016 Civic Sedan manual (31TBA601, p.570), scoped to 2016 only: <b>Headlights low beam 55W (H11) — Touring models LED; high beam 60W (HB3) — Touring LED; Fog lights 35W (H8); Front side marker 3W; Front turn signal 21W (amber) — Touring LED; Brake lights 21W; Rear turn signal 21W (amber); Back-up lights 16W; High-mount brake light 21W</b>; daytime running lights, rear side markers, taillights and the license plate light are <b>LED</b> (assembly, not a bulb). <b>Why 2016 only:</b> later 10th-gen years moved more trims to full LED and no later U.S. bulb table was verified this pass, so this table is NOT carried forward — for a 2017–2021 car, match the bulb coming out of it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Civic', engine: '1.8L', y0: 2012, y1: 2015,
+title: 'Engine Oil — 2012–2015 Honda Civic (1.8L)',
+oemBrand: 'Honda spec', oemPart: '0W-20 — 3.7 US qt (3.5 L) change, 3.9 US qt (3.7 L) with filter',
+rows: [
+{ brand: 'Castrol', part: 'EDGE Extended Performance 0W-20 — 5-quart jug', dePick: true, price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DGVBJFDW?tag=redemptionm06-20' },
+{ brand: 'Castrol', part: 'EDGE Extended Performance 0W-20 — 5-quart jug', dePick: true, price: '—', where: 'CarParts.com', nolisting: true },
+{ brand: 'Castrol', part: 'EDGE Extended Performance 0W-20 — 5-quart jug', dePick: true, price: '—', where: 'ECS Tuning', nolisting: true },
+{ brand: 'Honda', part: 'Genuine Honda Motor Oil 0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Genuine Honda Motor Oil 0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 9th-gen 1.8L Civic takes <b>Genuine Honda Motor Oil 0W-20, or an API Premium-grade 0W-20 detergent oil</b>: <b>3.7 US qt (3.5 L) for a change, 3.9 US qt (3.7 L) including the filter</b> — printed identically in the 2012 Civic manual\'s specifications and in the 2014 Civic Sedan manual (book 31TR3, p.446), so the figure holds across the whole 2012–2015 run, through the 2014 transmission changeover. <b>Trap:</b> the 10th-gen cars that followed split this figure by engine (3.4/3.7 turbo, 4.2/4.4 for the 2.0L) — do not borrow either figure backward into the 1.8L. <b>De\'s Pick:</b> Castrol EDGE Extended Performance 0W-20 is the oil De prefers to install — the Amazon row above is the verified 5-quart jug. Castrol rates it up to 25,000 miles; that 25,000-mile figure is Castrol\'s claim, and De\'s interval is 6,000 miles. One 5-quart jug covers the 3.9 US qt fill including the filter. Rows with no verified specific listing pinned stay grey.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Civic', engine: '1.8L', y0: 2012, y1: 2015,
+title: 'Engine Coolant — 2012–2015 Honda Civic (1.8L, Type 2)',
+oemBrand: 'Honda', oemPart: 'Honda Long-Life Antifreeze/Coolant Type 2 — 1.48 US gal (5.59 L) change incl. reserve tank',
+rows: [
+{ brand: 'Honda', part: 'Long-Life Antifreeze/Coolant Type 2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Long-Life Antifreeze/Coolant Type 2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 9th-gen Civic takes <b>Honda Long-Life Antifreeze/Coolant Type 2, 50/50 with distilled water</b> (premixed — do not add straight antifreeze or water). Change capacity <b>1.48 US gal (5.59 L)</b>, printed in both the 2012 manual\'s specifications and the 2014 sedan manual (31TR3), the later book adding that the figure includes the <b>0.125 US gal (0.475 L) remaining in the reserve tank</b>. Same Type 2 coolant as the 10th-gen cars that followed, but a different capacity — do not borrow the newer cars\' figures. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Civic', engine: '1.8L', y0: 2012, y1: 2015,
+title: 'Brake Fluid — 2012–2015 Honda Civic (Honda Heavy Duty DOT 3)',
+oemBrand: 'Honda', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda', part: 'Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 9th-gen books specify <b>Honda Heavy Duty Brake Fluid DOT 3</b> for the brake/clutch system (2014 Civic Sedan manual, 31TR3, Specifications p.446: \'Brake/Clutch Fluid — Specified Honda Heavy Duty Brake Fluid DOT 3\'). On manual-transmission cars the brakes and clutch share this one reservoir and fluid. Use fresh fluid from a sealed container, and never substitute DOT 5 (silicone). The same DOT 3 specification carries into the 10th-gen car — see its entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Civic', engine: '1.8L', y0: 2012, y1: 2013,
+title: 'Transmission Fluid — 2012–2013 Honda Civic (Auto ATF DW-1; Manual MTF)',
+oemBrand: 'Honda', oemPart: 'Automatic: Honda ATF DW-1 — 2.5 US qt (2.4 L) change; Manual: Honda MTF — 1.5 US qt (1.4 L) change',
+rows: [
+{ brand: 'Honda', part: 'ATF DW-1 Automatic Transmission Fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'ATF DW-1 Automatic Transmission Fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2012–2013 Civic automatic is a conventional <b>5-speed automatic</b>, and its book specifies <b>Honda ATF DW-1, change capacity 2.5 US qt (2.4 L)</b> (2012 Civic manual, Specifications). <b>Manual cars: Honda Manual Transmission Fluid (MTF), change 1.5 US qt (1.4 L).</b> <b>Trap — the expensive one on this generation:</b> for 2014 the Civic switched to a CVT that takes HCF-2 (see the 2014–2015 entry). DW-1 and HCF-2 are different fluids for different transmissions — a 2013 car must never get CVT fluid on a \'2012–2015 Civic\' chart\'s say-so, and a 2014 car must never get DW-1. Confirm the transmission in YOUR car before buying fluid. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Civic', engine: '1.8L', y0: 2014, y1: 2015,
+title: 'Transmission Fluid — 2014–2015 Honda Civic (CVT HCF-2; Manual MTF)',
+oemBrand: 'Honda', oemPart: 'CVT: Honda HCF-2 — 3.6 US qt (3.4 L) change; Manual: Honda MTF — 1.5 US qt (1.4 L) change',
+rows: [
+{ brand: 'Honda', part: 'HCF-2 Transmission Fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'HCF-2 Transmission Fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — for 2014 the Civic\'s automatic became a <b>CVT</b>, and the 2014 Civic Sedan manual (31TR3, p.446) specifies <b>Honda HCF-2 for it, change capacity 3.6 US qt (3.4 L)</b>. <b>Manual cars: Honda Manual Transmission Fluid (MTF), change 1.5 US qt (1.4 L)</b> — unchanged from the earlier cars. <b>Traps:</b> the 2012–2013 cars take ATF DW-1 in a 5-speed automatic (see their entry) — never put DW-1 in this CVT; and the 10th-gen CVT that followed takes HCF-2 too but at different capacities by engine (3.9 / 3.7 qt), so do not borrow those figures backward either. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'Civic', engine: '1.8L', y0: 2012, y1: 2015,
+title: 'Wheel Nuts — 2012–2015 Honda Civic (Torque 80 lb-ft / 108 N·m)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Wheel nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2014 Civic Sedan manual\'s flat-tire procedure prints <b>Wheel nut torque: 80 lbf·ft (108 N·m, 11 kgf·m)</b>, tightened in the order shown in the book, going around two to three times; the same 80 lb-ft figure is printed in the 2016 book for the generation that followed, so the torque is cross-checked on both sides of this run. The nut\'s thread size and hex are NOT printed in the 9th-gen manuals checked, so they are not claimed here — match the nuts on the car before ordering replacements. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Civic', engine: '1.8L', y0: 2012, y1: 2015,
+title: 'A/C Refrigerant — 2012–2015 Honda Civic (Type + Charge HELD, Label Governs)',
+oemBrand: 'Honda spec', oemPart: 'Refrigerant type and charge HELD — see the refrigerant label under the hood',
+rows: [
+{ brand: 'Honda spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'A/C refrigerant (spec held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no refrigerant type or charge is printed for the 9th-gen car yet, on purpose:</b> no U.S. 2012–2015 Civic manual page retrieved this pass prints the refrigerant type or the charge amount, so nothing is claimed here. Aftermarket sources name R-134a for this generation, but that was not verified in a Honda primary source this pass, and the 10th-gen car\'s R-1234yf (see its entry) must never be assumed backward — a wrong-refrigerant charge is an expensive mistake. <b>Read the refrigerant label under YOUR car\'s hood before any A/C service</b> — it, not a chart, governs. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+// Batch 521: Honda Civic 2022-2025 2.0L depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Engine Oil — 2022–2025 Honda Civic (2.0L: 0W-20 — 4.4 US qt w/ Filter 2022–2024 / 4.2 US qt 2025)',
+oemBrand: 'Honda spec', oemPart: 'Honda Genuine Motor Oil 0W-20 / API Premium-grade 0W-20 detergent oil — change 4.2 US qt (4.0 L), with filter 4.4 US qt (4.2 L) [2022–2024]; change 3.9 US qt (3.7 L), with filter 4.2 US qt (4.0 L) [2025]',
+rows: [
+{ brand: 'Honda spec', part: 'Engine oil (0W-20)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Engine oil (0W-20)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — verified from the Civic\'s own books, and this scope contains a real split. <b>Grade, all years: Honda Genuine Motor Oil 0W-20, or API Premium-grade 0W-20 detergent oil</b> (2025 book words the commercial oil as API service SN or higher grade 0W-20 — same grade). <b>Capacity splits at 2025 because Honda changed the engine:</b> the 2022 book\'s 2.0L section and the 2024 manual\'s table both give <b>change 4.2 US qt, change including filter 4.4 US qt (4.2 L)</b>; the 2025 book (Specifications p.713) gives <b>change 3.9 US qt, change including filter 4.2 US qt (4.0 L)</b> for its new 1,993 cc 2.0L. Pouring the 2022–2024 4.4 qt fill into a 2025 car overfills it. <b>Engine-split trap:</b> the 1.5L turbo in the same tables takes only 3.7 US qt with filter — never borrow its figure either. No verified specific listing — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Engine Coolant — 2022–2025 Honda Civic (2.0L: Honda Long-Life Type 2 — 1.56 US gal 2022–2024 / 1.43 US gal 2025)',
+oemBrand: 'Honda spec', oemPart: 'Honda Long-Life Antifreeze/Coolant Type 2, 50/50 with distilled water — change 1.56 US gal (5.90 L) incl. 0.17 US gal in reserve tank [2022–2024]; 1.43 US gal (5.42 L) incl. 0.17 US gal in reserve tank [2025]',
+rows: [
+{ brand: 'Honda spec', part: 'Coolant (Honda Long-Life Type 2)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Coolant (Honda Long-Life Type 2)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the coolant type never changes in this scope: <b>Honda Long-Life Antifreeze/Coolant Type 2, premixed 50/50 with distilled water</b> — do not add straight antifreeze or water, per the manual\'s coolant section. <b>Capacity splits at 2025 with the engine change:</b> 2022 book 2.0L section and 2024 manual table: <b>1.56 US gal (5.90 L)</b> for a change, including the 0.17 US gal remaining in the reserve tank; 2025 book p.713: <b>1.43 US gal (5.42 L)</b>, same reserve-tank note. <b>Traps:</b> the 1.5L turbo takes 1.51 US gal (CVT) in the same tables, and the 1.76 US gal figure in the combined Hatchback/Type R books belongs to the Type R — neither applies to this car. The printed quantity is a change guideline; the reserve-tank MAX mark governs the final level. No Honda coolant part number is printed in the owner manuals, so none is stated. No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Transmission Fluid (CVT) — 2022–2025 Honda Civic (2.0L CVT: Honda HCF-2 — Change 2.9 US qt)',
+oemBrand: 'Honda spec', oemPart: 'Honda HCF-2 — change 2.9 US qt (2.7 L), CVT models',
+rows: [
+{ brand: 'Honda spec', part: 'CVT fluid (Honda HCF-2)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CVT fluid (Honda HCF-2)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — one figure holds across the whole scope, engine change included: the 2022 book\'s 2.0L section, the 2024 manual\'s table and the 2025 book p.713 all specify <b>Honda HCF-2, change capacity 2.9 US qt (2.7 L)</b> for the 2.0L CVT. That is a change quantity, not total capacity. The manual directs you to have a dealer check and replace CVT fluid and warns <b>never to mix HCF-2 with other transmission fluids</b> — using a fluid other than HCF-2 can damage the transmission and is not covered by warranty. <b>Engine-split trap:</b> the 1.5L turbo CVT in the same tables takes 3.9 US qt — a full quart more; do not borrow it. <b>Manual cars:</b> the 2.0L hatchback was also sold with a 6-speed manual (2022–2024) that takes Honda MTF per the manuals\' manual-transmission sections; the sedan books read do not cleanly separate a 2.0L MT change capacity, so none is printed here — the CVT figure above never goes in a manual gearbox. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Brake Fluid — 2022–2025 Honda Civic (2.0L: Honda Heavy Duty Brake Fluid DOT 3)',
+oemBrand: 'Honda spec', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda spec', part: 'Brake fluid (Honda DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Brake fluid (Honda DOT 3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every book read for this scope (2022, 2023 and 2025 Specifications) specifies the same fluid: <b>Honda Heavy Duty Brake Fluid DOT 3</b>. No capacity is printed — the reservoir is filled to its MAX mark, not by volume. Honda does not bless a DOT 4 substitution in this book the way some other makers do, so the printed spec is DOT 3; use a fresh sealed bottle (brake fluid absorbs moisture from the air, and moisture ruins braking performance), keep it off paint, and on manual-transmission hatchbacks the same reservoir fluid serves the clutch. Never DOT 5 silicone. No verified specific listing — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Differential / Final-Drive Fluid — 2022–2025 Honda Civic (2.0L FWD: No Separate Differential Fluid in Manual — HELD)',
+oemBrand: 'Honda spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly — and the honest answer is that there is nothing separate to buy:</b> this is a front-wheel-drive car whose final drive lives inside the transaxle case, and <b>no Specifications section read for this scope (2022, 2023, 2025 books) prints any differential, final-drive or transfer fluid</b> — no type, no capacity, no separate fill. The only gearbox fluid the books specify is the transmission fluid itself (Honda HCF-2 for the CVT — see the transmission-fluid entry). Do not let a generic AWD-style service menu sell a \'differential service\' for this car, and never add gear oil anywhere on the strength of a chart for a different drivetrain. This entry exists so the absence is stated, not guessed around. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'A/C Refrigerant — 2022–2025 Honda Civic (2.0L: HFO-1234yf / R-1234yf — 15.3–17.1 oz)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); lubricant ND-OIL 14 (POE), 6.4–7.3 cu-in (105–120 cm3)',
+rows: [
+{ brand: 'Honda spec', part: 'A/C refrigerant (R-1234yf)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'A/C refrigerant (R-1234yf)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Air Conditioning table is identical for the 2.0L in the 2022 book and the 2025 book p.712: <b>refrigerant HFO-1234yf (R-1234yf), charge quantity 15.3–17.1 oz (435–485 g), lubricant ND-OIL 14 (POE) at 6.4–7.3 cu-in (105–120 cm³)</b>. The engine change for 2025 did not touch this system. <b>Split in the same table:</b> the 1.5L models use a different compressor lubricant (RL85HM / RB100EV-01) — the 2.0L\'s ND-OIL 14 line is this car\'s. This is not R-134a: never charge this system with R-134a, a blend, or a sealant-laden DIY can, and never guess the charge by pressure — A/C service is weighed, recovered and licensed work. The underhood label on YOUR car confirms the charge before service. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Fuel — 2022–2025 Honda Civic (2.0L: Unleaded 87 or Higher — 12.39 US gal Tank)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane number 87 or higher — fuel tank capacity 12.39 US gal (46.9 L)',
+rows: [
+{ brand: 'Honda spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Fuel line is identical in the 2022 book\'s 2.0L section, the 2025 book p.712, and Honda\'s official 2024 and 2025 specification sheets: <b>unleaded gasoline, pump octane number 87 or higher; tank capacity 12.39 US gal (46.9 L)</b>. Regular 87 is the factory specification for both 2.0L engines in this scope — the 2025 engine change did not raise the octane requirement, and premium buys nothing the book promises. <b>Exclusions:</b> the 91-or-higher premium line in these books belongs to the manual-transmission performance models, and the 2025+ Hybrid\'s smaller 10.6 US gal tank belongs to a different powertrain — neither is this car. Secondary pages rounding the tank to 12.4 gal are rounding this same figure. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Tires — 2022–2025 Honda Civic (2.0L: 215/55R16 at 32 psi / 235/40R18 at 33 psi Front, 32 psi Rear)',
+oemBrand: 'Honda spec', oemPart: '215/55R16 93H on 16×7J — 32 psi (220 kPa) front and rear, cold; 235/40R18 91W on 18×8J — 33 psi (225 kPa) front, 32 psi (220 kPa) rear, cold',
+rows: [
+{ brand: 'Honda spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Tire table for the 2.0L is identical in the 2022 book, the 2024 manual\'s table and the 2025 book p.713: <b>215/55R16 93H (LX cars) at 32 psi front and rear, and 235/40R18 91W (Sport cars) at 33 psi front / 32 psi rear</b>, pressures cold. <b>The size follows the trim and wheel, not the engine</b> — the authority for YOUR car is the tire placard on the driver\'s door jamb, which the manual itself points to. Note the 18-inch fitment\'s front/rear split is real (front one psi higher); a single all-round setting is not the book for that car, while the 16-inch car is genuinely 32 all round. The 17-inch 215/50R17 line in these same tables belongs to 1.5L trims, not to a 2.0L car. Spare and wheel torque have their own entries. No verified specific listing — grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Spare Tire — 2022–2025 Honda Civic (2.0L: Compact Spare T125/80D16 / T125/85D16 — 60 psi, Where Equipped)',
+oemBrand: 'Honda spec', oemPart: 'Compact spare T125/80D16 97M (16-inch-wheel cars) / T125/85D16 99M (18-inch-wheel cars) on 16×4T wheel — 60 psi (420 kPa) cold, where equipped',
+rows: [
+{ brand: 'Honda spec', part: 'Spare tire (match size in trunk well)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Spare tire (match size in trunk well)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Compact Spare lines are identical in the 2022 book\'s 2.0L section and the 2025 book p.713: <b>T125/80D16 97M on cars with 16-inch wheels, T125/85D16 99M on cars with 18-inch wheels, both at 60 psi (420 kPa)</b> — nearly double the road tires\' pressure, which is normal for a compact spare and the figure most often gotten wrong. <b>Availability trap:</b> Honda marks the spare \'not available on all models\' — some cars in this scope were delivered with a tire repair kit and no spare at all, so check YOUR trunk well before buying anything. Temporary use only, and check its pressure periodically so it is ready. Wheel nut torque when fitting it is the same <b>80 lbf·ft</b> (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Lug Nuts / Wheel Lug Nuts — 2022–2025 Honda Civic (2.0L: Torque 80 lbf·ft / 108 N·m)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m)',
+rows: [
+{ brand: 'Honda spec', part: 'Wheel lug nuts (torque 80 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wheel lug nuts (torque 80 lbf·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the flat-tire sections of both the 2022 and 2023 Civic books print the same figure: <b>wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m)</b>. Tighten in the star order shown in that section, going around two to three times, with a torque wrench for the final pass — the book warns not to over-tighten by applying extra torque with your foot or a pipe. The lug nut\'s own Honda part number and thread are not published in the owner manuals, so none is printed here — match thread and seat style to the nut and wheel coming off YOUR car, and never carry the Type R\'s different wheel hardware over to this car. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Key Fob (Remote Transmitter) Battery — 2022–2025 Honda Civic (2.0L: CR2032)',
+oemBrand: 'Honda spec', oemPart: 'Battery type CR2032 (remote transmitter)',
+rows: [
+{ brand: 'Honda spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 manual\'s Replacing the Remote Battery section (p.585) names the cell outright: <b>battery type CR2032</b>. The procedure: remove the built-in key, pry the upper half of the cover off at the slot with the cloth-wrapped key grip, pry the old cell out by its edge with a cloth-wrapped flat-tip screwdriver, and fit the new cell with the correct polarity, matching the one that came out. Honda\'s warning stands: the transmitter battery can cause severe internal burns if swallowed — keep new and used cells away from children. A battery swap does not unpair the remote, and a weak remote still starts the car by touching it to the ENGINE START/STOP button per the manual\'s procedure. <b>Generation trap:</b> earlier Civics used smaller CR1616/CR1620-class cells in some fobs — do not carry a 10th-generation cell forward to this car. No verified specific listing — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Exterior Light Bulbs — 2022–2025 Honda Civic (2.0L: LED Almost Everywhere — Rear Turn 21 W / Back-Up 16 W)',
+oemBrand: 'Honda spec', oemPart: 'Headlights, parking/DRL, side markers, front turn, brake, taillights, license plate: LED; rear turn signal 21 W (amber); back-up 16 W; high-mount brake light 21 W; trunk light 5 W; vanity mirror 2.3 W',
+rows: [
+{ brand: 'Honda spec', part: 'Bulb (match position in chart)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Bulb (match position in chart)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Light Bulbs chart for the 2.0L is identical in the 2022 book and the 2025 book p.712, and its headline is that <b>almost nothing on this car is a replaceable bulb</b>: headlights (low and high beam), parking/daytime running lights, front side markers, front turn signals, brake lights, taillights and the rear license plate light are all <b>LED</b> — a dead one is an LED lamp/module diagnosis, not a bulb purchase. The actual wattage bulbs are few: <b>rear turn signal 21 W (amber), back-up lights 16 W, high-mount brake light 21 W</b>, plus interior trunk light 5 W and vanity mirror lights 2.3 W. <b>Discipline:</b> do not buy a generic \'Civic bulb kit\' full of halogen headlight bulbs for this car — there is no halogen headlight bulb to replace — and match wattage exactly on the three bulb positions that exist. No verified specific listing — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Engine Specifications — 2022–2025 Honda Civic (2.0L: 1,996 cc / 158 hp 2022–2024 — 1,993 cc / 150 hp 2025)',
+oemBrand: 'Honda spec', oemPart: '2022–2024: displacement 121.76 cu-in (1,996 cm3), spark plugs NGK DILKAR7H11GS / DILKAR7G11GS, DENSO DXE22HQR-D11S; 2025: displacement 121.57 cu-in (1,993 cm3), spark plug NGK DILZKAR7G11Y',
+rows: [
+{ brand: 'Honda spec', part: 'Engine specifications (2.0L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Engine specifications (2.0L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — read this first, because <b>this scope contains two different engines wearing the same \'2.0L\' badge</b>. The manuals print displacement and plug types: <b>2022–2024: 121.76 cu-in (1,996 cm³)</b>, plug types NGK DILKAR7H11GS, NGK DILKAR7G11GS and DENSO DXE22HQR-D11S (2022 book, 2.0L section); <b>2025: 121.57 cu-in (1,993 cm³)</b>, plug type NGK DILZKAR7G11Y only (2025 book p.712). <b>Honest sourcing on output:</b> the owner manuals print no power figures — the ratings are Honda\'s own published specification sheets: <b>2022–2024: 158 hp @ 6,500 rpm, 138 lb-ft @ 4,200 rpm, bore × stroke 86 × 85.9 mm, compression 10.8:1; 2025: 150 hp @ 6,400 rpm, 133 lb-ft @ 4,000 rpm, bore × stroke 81 × 96.7 mm, compression 13.0:1</b> (Honda Canada 2024 / 2025 Civic Sedan specification sheets). Almost nothing mechanical crosses the 2025 line unexamined — the oil, coolant and plug changes are in their own entries. The 2025+ Hybrid\'s 2.0L is a third, different powertrain and is not this entry. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Windshield Washer Fluid — 2022–2025 Honda Civic (2.0L: Tank Capacity U.S. 1.6 US qt / Canada 4.8 US qt)',
+oemBrand: 'Honda spec', oemPart: 'Washer fluid tank capacity — U.S.: 1.6 US qt (1.5 L); Canada: 4.8 US qt (4.5 L)',
+rows: [
+{ brand: 'Honda spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Washer Fluid line is identical in the 2022 book\'s 2.0L section and the 2025 book p.712: <b>tank capacity U.S. 1.6 US qt (1.5 L), Canada 4.8 US qt (4.5 L)</b> — the Canadian car\'s tank is three times the U.S. car\'s, so a \'fill it with a full jug\' habit calibrated on one market is wrong on the other. The books print no Honda part number for washer fluid itself, so none is stated: use a windshield washer fluid with freeze protection matched to your climate, never plain water where it can freeze, and top the small U.S. tank up before winter rather than after the first freeze. No verified specific listing — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Wiper Blades — 2022–2025 Honda Civic (2.0L: OE 600 mm Driver / 475 mm Passenger — Catalog Conflict Disclosed)',
+oemBrand: 'Honda spec', oemPart: 'Front driver 600 mm (about 24 in), front passenger 475 mm (about 19 in); hatchback rear 300 mm (about 12 in) — fitment-catalog / OE blade lengths, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Wiper blades (600 / 475 mm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wiper blades (600 / 475 mm)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — with its sourcing stated plainly: <b>the Civic owner manuals print no wiper blade sizes</b> (procedure only), so these lengths are fitment data: <b>Honda\'s OE front blades for this car measure 600 mm (driver) and 475 mm (passenger)</b> — about 24 and 19 in — and HELLA\'s 2026 application guide agrees at 24 / 19 in for 2022–2025. <b>Conflict disclosed:</b> Bosch\'s 2025 catalog lists a 26 in driver-side application for this car; that conflicts with the OE blade length, and the OE 600 mm figure is what is printed — measure the blade coming off YOUR car before buying if a listing claims 26 in. Hatchback cars add a rear blade of 300 mm (about 12 in); sedans have no rear wiper. No Honda wiper part number was verified from a primary Honda source this pass, so none is stated. No verified specific listing — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: '12V Battery — 2022–2025 Honda Civic (2.0L) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Civic owner manuals read for this scope print <b>no 12V battery part number, no group size and no CCA rating</b> for this car, so none is stated in this manual-built entry. <b>Verified context:</b> battery service on this car is covered by the manuals only as jump-starting and replacement-caution procedures — Honda publishes the battery specification through its parts catalog, not the owner\'s book. Match the group size, terminal layout and ratings printed on the label of the battery coming out of YOUR car, and confirm by VIN at a Honda parts counter — a listing titled for a different Honda or an earlier Civic generation is not verification for this one. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Front Brake Pads — 2022–2025 Honda Civic (2.0L) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Civic owner manuals print no brake pad numbers, and no Honda catalog line pinning ONE front pad number to the 2022–2025 2.0L car was verified from a primary Honda source this pass, so none is printed in this manual-built entry. <b>Verified context:</b> pad fitment on this platform follows the brake/wheel package, which differs by trim — compare pad shape, wear-sensor arrangement and hardware against the pads coming off YOUR car, and confirm by VIN at a Honda parts counter before buying. Do not carry a number over from the 1.5L, Si or Type R cars, whose brakes differ. The system\'s fluid spec is in the brake-fluid entry (Honda Heavy Duty DOT 3). Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Rear Brake Pads — 2022–2025 Honda Civic (2.0L) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Civic owner manuals print no brake pad numbers, and no Honda catalog line pinning ONE rear pad number to the 2022–2025 2.0L car was verified from a primary Honda source this pass, so none is printed in this manual-built entry. <b>Verified context:</b> the rear brakes on this car carry the electric parking brake — rear pad service is not a simple compress-the-piston job, and the caliper must be handled by the manual\'s / service procedure for EPB cars rather than forced back. Compare pad shape and hardware against the pads coming off YOUR car and confirm by VIN at a Honda parts counter; Si and Type R rear brakes do not cross to this car. The system\'s fluid spec is in the brake-fluid entry (Honda Heavy Duty DOT 3). Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Front Brake Rotors — 2022–2025 Honda Civic (2.0L) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Civic owner manuals print no brake rotor numbers or wear-limit dimensions, and no Honda catalog line pinning ONE front rotor number to the 2022–2025 2.0L car was verified from a primary Honda source this pass, so none is printed in this manual-built entry. <b>Verified context:</b> rotor diameter follows the trim\'s brake package on this platform (LX, Sport, 1.5L and performance cars do not all share one rotor), so measure the diameter and thickness of the rotor coming off YOUR car and confirm by VIN at a Honda parts counter — a listing titled \'2022–2025 Civic\' without a trim split is not verification. Replace rotors in axle pairs and bed new pads to them. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2022, y1: 2025,
+title: 'Serpentine / Drive Belt — 2022–2025 Honda Civic (2.0L) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Civic owner manuals print <b>no drive belt part number, length or routing</b>, and the 2025 engine change in this scope makes a single carried-over number especially unsafe to assume — no Honda catalog line pinning ONE belt number to each side of that split was verified from a primary Honda source this pass, so none is printed. <b>Verified context:</b> before ordering, record YOUR car\'s model year first (2022–2024 and 2025 cars are different engines — see the engine-specs entry), photograph the belt routing before removal, and confirm by VIN at a Honda parts counter. A belt listed for the 1.5L turbo or for an earlier Civic generation is not evidence for either engine in this scope. Grey rows are placeholders only.'
+},
+// Batch 781: Honda Civic 2.0L 2025 — built 2026-12-11.
+{
+partId: 'timing-chain', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Timing Chain — 2025 Honda Civic 2.0L (No Belt Service Item)',
+oemBrand: 'Honda spec', oemPart: 'Timing chain (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Timing chain (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Timing chain (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Maintenance Minder p.653 lists oil, filters, drive-belt inspection (sub 2), plugs (sub 4), transmission fluid (sub 3), coolant (sub 5) and brake fluid (sub 7) — <b>there is no timing belt item anywhere in the Minder</b>, and no belt is named in the specs pp.762-763: this 2.0L runs a timing chain. Chain, guides, tensioner and sprocket numbers are not printed in the owner book and are HELD by VIN; a timing-belt kit listing for this car is a wrong part. <b>Fence:</b> 2025 US gas Civics are LX/Sport sedan and Sport hatchback, 2.0L CVT only; the Si is a separate sedan-only 1.5L turbo with a 6-speed manual, the Sport Hybrid / Sport Touring Hybrid are a separate hybrid powertrain (their own book, 31T50600), and the Type R is a separate 2.0L turbo hatchback — none of their parts, fluids or figures are sold here. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Transmission — 2025 Honda Civic 2.0L (CVT, Paddle Shifters)',
+oemBrand: 'Honda spec', oemPart: 'CVT assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'CVT assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CVT assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Quick Reference p.29: <b>Continuously Variable Transmission, shift to P and depress the brake pedal when starting</b>; CVT fluid p.763: <b>Honda HCF-2 only, change 2.9 US qt (2.7 L)</b> (live transmission-fluid entry). Minder sub 3 replaces transmission fluid, with a <b>25,000-mile change footnote for regular mountainous low-speed driving</b> (higher transmission temperatures, p.653). Case, belt/chain drive, valve body and cooler integration are not printed and are HELD by VIN. <b>Trap:</b> the 2.32 US qt Honda MTF figure on the same p.763 belongs to the manual-transmission (Type R) column of this book — there is no manual gearbox on a US 2025 2.0L gas Civic, and the Si 6-speed is a different car. Grey rows. Grey rows.'
+},
+{
+partId: 'transmission-filter', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Transmission Filter — 2025 Honda Civic 2.0L CVT (Serviceability Not Printed)',
+oemBrand: 'Honda spec', oemPart: 'CVT filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'CVT filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CVT filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The book covers CVT fluid (p.763, HCF-2, 2.9 US qt change) and Minder sub 3, but the pages read <b>name no owner-serviceable CVT filter, pan or gasket</b> — internal strainer/filter serviceability is <b>NEEDS CONFIRMATION</b> from Honda service information before selling any filter kit. Grey rows. Grey rows.'
+},
+{
+partId: 'torque-converter', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Torque Converter — 2025 Honda Civic 2.0L CVT',
+oemBrand: 'Honda spec', oemPart: 'Torque converter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Torque converter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Torque converter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CVT with HCF-2 (p.763). No converter, lockup or stall specification is printed in this book. Converter, front seal and hardware are one audit, HELD by VIN; a stepped-automatic or Si manual clutch part is a wrong part here. Grey rows. Grey rows.'
+},
+{
+partId: 'thermostat', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Thermostat — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Thermostat/housing (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Thermostat/housing (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Thermostat/housing (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Coolant p.763: <b>Honda Long-Life Antifreeze/Coolant Type 2, 50/50, change 1.43 US gal (5.42 L) including 0.17 US gal in the reserve tank</b> for CVT models (live coolant entry); coolant check p.668 in this book. Thermostat design, housing integration and opening temperature are not printed and are HELD; the 1.76 US gal figure beside it is the manual/Type R column, never a 2.0L CVT figure. Seal and coolant with the job. Grey rows. Grey rows.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Water Pump — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Water pump (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Water pump (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Water pump (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Coolant pp.668 and 763 (Type 2, 1.43 US gal CVT change). Pump drive and integration are not diagrammed in the owner pages read — design <b>NEEDS CONFIRMATION</b> from Honda service information; do not assume an older Civic pump by engine family. Gasket/seals and Type 2 coolant in the audit. Grey rows. Grey rows.'
+},
+{
+partId: 'radiator', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Radiator — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Radiator (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Radiator (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Radiator (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Coolant p.763 and reserve-tank check p.668. Core size, fan/condenser integration and cap specification are not printed and are HELD by VIN. <b>Fence:</b> the hybrid Civic has its own cooling and power-control plumbing in a separate book — no hybrid radiator, fan or hose is sold here. Grey rows. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Cooling Fans — 2025 Honda Civic 2.0L (Main And Sub Fan Circuits)',
+oemBrand: 'Honda spec', oemPart: 'Cooling fan assembly (each, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Cooling fan assembly (each, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Cooling fan assembly (each, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine-compartment fuse table p.750 (CVT column): <b>MAIN FAN circuit in the R/M1 group and a SUB FAN 30 A circuit</b> — two fan circuits to check before condemning a motor. Fan count per trim, shroud and module integration are not printed; numbers HELD by VIN. Grey rows. Grey rows.'
+},
+{
+partId: 'radiator-hoses', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Radiator / Coolant Hoses — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Coolant hoses (each, by position/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Coolant hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Coolant hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Type 2 coolant, 1.43 US gal CVT change, p.763. The radiator pair is not the whole job: heater hoses, small bypass/reserve lines, clamps and every disturbed seal belong in the audit. Single gasoline cooling circuit — hybrid inverter plumbing fenced. Numbers HELD. Grey rows. Grey rows.'
+},
+{
+partId: 'heater-hose', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Heater Hoses — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Heater hoses (each, by position/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Heater hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Heater hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fuse table p.750 lists <b>HTR MTR 40 A</b>; coolant is Type 2, p.763. Hose routing, valves and tees are not diagrammed in this book and are HELD by VIN. Clamps and seals per disturbed joint. Grey rows. Grey rows.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Alternator — 2025 Honda Civic 2.0L (Output Not Printed)',
+oemBrand: 'Honda spec', oemPart: 'Alternator (each, by VIN) — number and output HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Alternator (each, by VIN) — number and output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Alternator (each, by VIN) — number and output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fuse table p.750, CVT column: <b>BATTERY 150 A</b> main fuse (the 125 A beside it is the manual/Type R column). Alternator output, pulley and regulator design are not printed in the specs pp.762-763 and are HELD — never headline an amp rating copied from a 2024 Civic or a hybrid, whose charging system is a different design. Grey rows. Grey rows.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Honda Civic 2.0L (ST Magnetic Switch 30 A)',
+oemBrand: 'Honda spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fuse table p.750 lists <b>ST MAGNETIC SW 30 A</b> and IG MAIN 30 A. Starter rating and design are not printed and are HELD by VIN — check the 12V battery and the switch circuit before condemning the motor. Grey rows. Grey rows.'
+},
+{
+partId: 'belt-tensioner', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Belt Tensioner — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Drive belt tensioner (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Drive belt tensioner (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Drive belt tensioner (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Minder sub 2 includes <b>inspect drive belt</b> (p.653); the live serpentine-belt entry is HELD on its number. Automatic vs manual tensioning design is not stated in the pages read and is <b>NEEDS CONFIRMATION</b> — belt, tensioner and idlers are one audit. Grey rows. Grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Ignition Coils — 2025 Honda Civic 2.0L (Set Of 4)',
+oemBrand: 'Honda spec', oemPart: 'Ignition coils (set of 4 / each, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Ignition coils (set of 4 / each, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Ignition coils (set of 4 / each, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Plugs p.762: <b>NGK DILZKAR7G11Y</b> for CVT models (live spark-plug entry); fuse table p.750 lists <b>IG COIL 15 A</b> and INJ 15 A on the CVT column. Coil design, boots and cylinder-position sameness are not printed; boots/seals belong in the job audit. <b>Trap:</b> ILZKAR8J8SY on the same page is the manual/Type R plug, and the Si 1.5T is a different engine in a different book — neither plug nor coil transfers on a Civic badge. Grey rows. Grey rows.'
+},
+{
+partId: 'fuel-pump', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Fuel Pump — 2025 Honda Civic 2.0L Direct Injection',
+oemBrand: 'Honda spec', oemPart: 'Fuel pump module (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Fuel pump module (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuel pump module (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fuel p.762: <b>unleaded 87 or higher, 12.39 US gal (46.9 L) tank</b> for CVT models (live fuel entry); Minder item 9 inspects <b>fuel lines and connections</b> (p.653). The owner book does not diagram the in-tank module vs any engine-driven high-pressure pump, rail or injectors — which pump a complaint needs is <b>NEEDS CONFIRMATION</b> from Honda service information. Module, sender, seal and lock ring one audit. Grey rows. Grey rows.'
+},
+{
+partId: 'fuel-filter', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Fuel Filter — 2025 Honda Civic 2.0L (Location Not Printed)',
+oemBrand: 'Honda spec', oemPart: 'Fuel filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Fuel filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuel filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fuel pp.638 and 762; the Minder (p.653) carries <b>no fuel-filter replacement item</b> — filter location, in-tank integration and a standalone service part are not established from the pages read, so no inline filter is sold on schedule habit. Serviceability <b>NEEDS CONFIRMATION</b>. Seals with any tank opening. Grey rows. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Fuel Filler — 2025 Honda Civic 2.0L (Capless, No Cap To Buy)',
+oemBrand: 'Honda spec', oemPart: 'No fuel filler cap — capless filler (funnel by VIN if needed)',
+rows: [
+{ brand: 'Honda spec', part: 'No fuel filler cap — capless filler (funnel by VIN if needed)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'No fuel filler cap — capless filler (funnel by VIN if needed)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Refueling pp.638-639 in this book: <b>capless filler — insert the nozzle slowly and fully, and after filling wait about five seconds before removing it</b>; a funnel provided with the vehicle is used for a portable container (p.759 in this book). There is no threaded cap to sell; a cap listing for this car is a wrong part. The fuel fill door locks with the doors (walk-away auto lock note, p.638). Grey placeholders. Grey rows.'
+},
+{
+partId: 'catalytic-converter', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Catalytic Converter — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Catalyst (each, by VIN/emissions) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Catalyst (each, by VIN/emissions) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Catalyst (each, by VIN/emissions) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Minder item 9 inspects the <b>exhaust system</b> (p.653). Catalyst count/position, manifold integration and emissions certification are not printed in this book — HELD by VIN, every position confirmed before selling one. Gaskets and hardware audited. Grey rows. Grey rows.'
+},
+{
+partId: 'exhaust-pipe', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Exhaust Pipe — 2025 Honda Civic 2.0L (Sedan / Hatchback Split Held)',
+oemBrand: 'Honda spec', oemPart: 'Exhaust pipe sections (each, by VIN/body) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Exhaust pipe sections (each, by VIN/body) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Exhaust pipe sections (each, by VIN/body) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Minder item 9 inspects the exhaust system (p.653). Sedan and hatchback rear sections differ by body, and no routing or section break is printed in this book — body style is confirmed on the car before selling any section. Hangers, gaskets and hardware HELD. Grey rows. Grey rows.'
+},
+{
+partId: 'muffler', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Muffler — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Muffler (each, by VIN/body) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Muffler (each, by VIN/body) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Muffler (each, by VIN/body) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'No exhaust drawing or tip/trim split in the owner pages read; sedan vs hatchback and LX vs Sport trim interchange is <b>NEEDS CONFIRMATION</b> by VIN/body. Hangers and gasket with the job. Grey rows. Grey rows.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'CV Axles — 2025 Honda Civic 2.0L FWD (Pair, By Side)',
+oemBrand: 'Honda spec', oemPart: 'CV axle (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'CV axle (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CV axle (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Front-wheel drive CVT car; Minder item 9 inspects <b>driveshaft boots</b> (p.653). Axle length and joint sameness side to side are not printed — each side is confirmed by VIN. Boots, clamps, axle seals and one-time-use hardware per side. The hybrid eCVT shafts and Si manual shafts are different cars. Grey rows. Grey rows.'
+},
+{
+partId: 'steering-rack', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Steering Gearbox / Rack — 2025 Honda Civic 2.0L (Electric EPS, 70 A)',
+oemBrand: 'Honda spec', oemPart: 'Steering rack/gearbox (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Steering rack/gearbox (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Steering rack/gearbox (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Minder item 9 inspects <b>tie rod ends, steering gearbox and boots</b> (p.653); fuse table p.750 lists <b>EPS 70 A</b> and no steering fluid appears anywhere in the p.763 fluid tables — electric steering, never a hydraulic rack or pump. Motor/ECU integration, ratio and trim splits not printed, HELD by VIN. Alignment and Honda Sensing calibration with the job. Grey rows. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Power Steering Fluid — 2025 Honda Civic (None — Electric Steering)',
+oemBrand: 'Honda spec', oemPart: 'No power steering fluid — electric power steering (EPS 70 A)',
+rows: [
+{ brand: 'Honda spec', part: 'No power steering fluid — electric power steering (EPS 70 A)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'No power steering fluid — electric power steering (EPS 70 A)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'EPS 70 A fuse p.750 and no steering fluid in the fluid tables p.763: <b>nothing to buy or flush</b>. A catalog pump, hose or fluid for this car is a wrong part. Grey placeholders. Grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Rear Brake Rotors — 2025 Honda Civic 2.0L (Pair, EPB)',
+oemBrand: 'Honda spec', oemPart: 'Rear rotors (pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Rear rotors (pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear rotors (pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Minder: sub 9 <b>service front and rear brakes</b> and item 9 inspects brake hoses/lines including ABS/VSA (p.653); Braking pp.615-620 in this book (brake hold p.617, ABS/EBD p.620). Diameter, thickness and hat are not printed and are HELD by VIN; rear service runs through the electric parking brake, never forced pistons. Pads and hardware in the audit. Grey rows. Grey rows.'
+},
+{
+partId: 'brake-caliper', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Brake Calipers — 2025 Honda Civic 2.0L (By Corner, EPB Rear)',
+oemBrand: 'Honda spec', oemPart: 'Caliper (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Caliper (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Caliper (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Disc brakes with ABS/EBD p.620 and an electric parking brake in the Braking section pp.615-617. The live front/rear pad entries are HELD on their numbers, so caliper, bracket and piston splits inherit that caution and are HELD by VIN. Seals, boots and pins per corner. Grey rows. Grey rows.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Electric Parking Brake — 2025 Honda Civic 2.0L (Switch, No Lever)',
+oemBrand: 'Honda spec', oemPart: 'EPB actuator/caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Braking pp.615-617 in this book: <b>electric parking brake switch (pull up to apply, press with the brake pedal to release) and automatic brake hold, which keeps the brake applied after the pedal is released — on CVT models until the accelerator is pressed</b> (brake hold p.617). No hand lever. Service/retract procedure and actuator-to-caliper integration HELD for Honda service information — do not force pistons. Grey rows. Grey rows.'
+},
+{
+partId: 'brake-booster', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Brake Booster — 2025 Honda Civic 2.0L (Design Not Printed)',
+oemBrand: 'Honda spec', oemPart: 'Brake booster unit (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Brake booster unit (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Brake booster unit (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Braking pp.615-620: ABS/EBD p.620, brake hold p.617; fuse table p.750 lists <b>ABS/VSA MTR 40 A and ABS/VSA FSR 40 A</b>. The book never diagrams the booster, so booster type and master-cylinder integration are <b>NEEDS CONFIRMATION</b> from Honda service information before selling any booster. DOT 3 fluid p.763 (live brake-fluid entry). Grey rows. Grey rows.'
+},
+{
+partId: 'front-suspension-strut', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Front Struts — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Front strut (each / pair, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Front strut (each / pair, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Front strut (each / pair, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Minder item 9 inspects <b>suspension components</b> (p.653). Strut, spring and mount numbers and any sedan/hatchback or LX/Sport tuning split are not printed in this book and are HELD by VIN. Mounts, bearings, boots and bump stops audited; alignment and Honda Sensing check with the job. Grey rows. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Suspension inspection is Minder item 9 (p.653). Rear damper design, body-style and trim splits are not printed — <b>NEEDS CONFIRMATION</b> by VIN/body. Mounts and hardware audited. Grey rows. Grey rows.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Wheel Hubs / Bearings — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Hub assembly (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Hub assembly (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Hub assembly (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Tires p.763: <b>235/40R18 91W, 33 psi front / 32 psi rear, 18 x 8J</b> on the hatchback Sport table read (live tire entry carries the sedan sizes); lug torque 80 lbf-ft in the live lug entry. Speed-sensor integration, axle-nut and one-time-use hardware are not printed and are HELD by VIN. Grey rows. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Fuses — 2025 Honda Civic 2.0L CVT (Engine Compartment, P.750)',
+oemBrand: 'Honda spec', oemPart: 'Fuses/relays (each, by position) — ratings by book table',
+rows: [
+{ brand: 'Honda spec', part: 'Fuses/relays (each, by position) — ratings by book table', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuses/relays (each, by position) — ratings by book table', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine-compartment fuse table p.750, CVT (*1) column: <b>BATTERY 150 A, EPS 70 A, ABS/VSA MTR 40 A, ABS/VSA FSR 40 A, HTR MTR 40 A, RR DEFROSTER 40 A, ST MAGNETIC SW 30 A, WIPER 30 A, IG MAIN 30 A, WASHER 15 A, BACK UP 15 A, IGP 15 A, INJ 15 A, IG COIL 15 A, DBW 15 A, STOP 10 A, HORN 10 A, MG CLUTCH 10 A, HAZARD 15 A, EVTC 20 A</b>. Ratings are read from the exact-year table and the box cover, never guessed or uprated — and never copied from the hybrid book (its BATTERY fuse is 175 A) or the manual/Type R column (125 A). Grey rows. Grey rows.'
+},
+{
+partId: 'headlight-assembly', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Headlight Assemblies — 2025 Honda Civic 2.0L (Full LED)',
+oemBrand: 'Honda spec', oemPart: 'Headlight assembly (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Headlight assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Headlight assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Bulb chart p.762: <b>headlights low and high beam LED, parking/daytime running, front side marker and front turn signal all LED</b> — there is no H11/HB3 bulb sale for a 2025 gas Civic from older Civic charts. Trim and module splits HELD by VIN; aim after replacement. Grey rows. Grey rows.'
+},
+{
+partId: 'tail-light-assembly', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Tail / Rear Combination Lights — 2025 Honda Civic 2.0L (21 W Turn, 16 W Back-Up)',
+oemBrand: 'Honda spec', oemPart: 'Rear combination light (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Rear combination light (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear combination light (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Bulb chart p.762: <b>brake, tail, rear side marker and license plate lights LED; rear turn signal 21 W amber and back-up light 16 W are the replaceable bulbs</b>; cargo/trunk light 5 W. Sedan vs hatchback housings differ by body — confirmed on the car/VIN before selling an assembly or bulb. Grey rows. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'TPMS — 2025 Honda Civic 2.0L (Calibration, Sensor Design Held)',
+oemBrand: 'Honda spec', oemPart: 'TPMS sensor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'TPMS sensor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'TPMS sensor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Tire pressures p.763 (235/40R18 at 33/32 psi on the table read; live tire entry). Whether this car reads individual wheel sensors or an indirect system, and any sensor number, are <b>not established from the pages read</b> — TPMS hardware is <b>NEEDS CONFIRMATION</b> on the car/VIN before selling a sensor; a low-pressure complaint starts with pressures and the book calibration procedure, not a parts order. Grey rows. Grey rows.'
+},
+// Batch 889: Honda Civic 2026 depth — built 2026-12-12.
+{
+partId: 'engine-specs', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Honda Civic (2.0L Gas — 1,993 cc / 150 hp, Verified for 2026 in Honda Sources)',
+oemBrand: 'Honda spec', oemPart: '2.0L DOHC i-VTEC inline-4 — 1,993 cc, 150 hp @ 6,500 rpm, 133 lb-ft @ 4,000–5,000 rpm (LX and Sport, CVT)',
+rows: [
+{ brand: 'Honda spec', part: '2.0L DOHC i-VTEC inline-4 — 1,993 cc, 150 hp @ 6,500 rpm, 133 lb-ft @ 4,000–5,000 rpm (LX and Sport, CVT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '2.0L DOHC i-VTEC inline-4 — 1,993 cc, 150 hp @ 6,500 rpm, 133 lb-ft @ 4,000–5,000 rpm (LX and Sport, CVT)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from Honda primary sources read first-hand this run: the 2026 Civic Sedan owner manual Specifications (Honda TechInfo) print <b>displacement 121.57 cu-in (1,993 cc)</b> and spark plug type NGK DILZKAR7G11Y for the 2.0L models, and Honda Newsroom\'s 2026 Civic Sedan Specifications & Features sheet states the LX/Sport 2.0-liter makes <b>150 hp @ 6,500 rpm (SAE net) and 133 lb-ft @ 4,000–5,000 rpm</b>, paired with a CVT. Bore x stroke 81 x 96.7 mm and compression 13.0:1 are carried from this catalog\'s live 2025 Civic entry (same engine). <b>Trap:</b> the combined sedan book also prints a 1.5L section — that engine belongs to other Civic models (Si/Type R family), NOT to the 2026 LX or Sport, which are 2.0L only per Honda Newsroom\'s 2026 pricing table. The other 2026 powertrain is the 2.0L Hybrid (own entry). No part number applies to a specification. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Honda Civic Hybrid (2.0L Hybrid — 1,993 cc / 200 hp Total System, Verified for 2026 in Honda Sources)',
+oemBrand: 'Honda spec', oemPart: '2.0L Atkinson-cycle inline-4 + two-motor hybrid — 1,993 cc, engine 141 hp @ 6,000 rpm / 134 lb-ft @ 4,500 rpm, total system 200 hp, 232 lb-ft',
+rows: [
+{ brand: 'Honda spec', part: '2.0L Atkinson-cycle inline-4 + two-motor hybrid — 1,993 cc, engine 141 hp @ 6,000 rpm / 134 lb-ft @ 4,500 rpm, total system 200 hp, 232 lb-ft', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '2.0L Atkinson-cycle inline-4 + two-motor hybrid — 1,993 cc, engine 141 hp @ 6,000 rpm / 134 lb-ft @ 4,500 rpm, total system 200 hp, 232 lb-ft', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from Honda primary sources read first-hand this run: the 2026 Civic Hatchback Hybrid owner manual Specifications (Honda TechInfo, same hybrid system as the sedan) print <b>displacement 121.57 cu-in (1,993 cc)</b> and spark plug type NGK DILZKAR7G11Y, and Honda Newsroom\'s 2026 Civic Sedan spec sheet gives the hybrid gasoline engine at <b>141 hp @ 6,000 rpm / 134 lb-ft @ 4,500 rpm</b>, while Honda Newsroom\'s 2026 Civic hybrid release states <b>total system output 200 hp with 232 lb-ft of torque</b> from the two-motor system — a direct-drive arrangement with no traditional transmission or CVT. Trims: Sport Hybrid and Sport Touring Hybrid. No part number applies to a specification. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Honda Civic (2.0L Gas: 0W-20 — 4.2 US qt With Filter, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without',
+rows: [
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Sedan owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b>. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). <b>Do not borrow the old figure:</b> the 2022–2024 2.0L took 4.4 US qt with filter — the engine changed for 2025 and the 2026 book keeps the smaller fill. Service is Maintenance Minder driven (codes A/B). Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Honda Civic Hybrid (2.0L Hybrid: 0W-20 — 4.2 US qt With Filter, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without',
+rows: [
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b> — the same fill as the gas car, because the hybrid\'s engine is the same 1,993 cc block in Atkinson tune. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). Service is Maintenance Minder driven (codes A/B). Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Engine Coolant — 2026 Honda Civic (2.0L Gas: Honda Type 2 — Change 1.43 US gal, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda Long-Life Antifreeze/Coolant Type 2 — change 1.43 US gal (5.42 L) incl. 0.17 US gal (0.65 L) in reserve tank',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Honda Long-Life Antifreeze/Coolant Type 2 — change 1.43 US gal (5.42 L) incl. 0.17 US gal (0.65 L) in reserve tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Honda Long-Life Antifreeze/Coolant Type 2 — change 1.43 US gal (5.42 L) incl. 0.17 US gal (0.65 L) in reserve tank', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — coolant TYPE and change capacity <b>verified for 2026</b> in the 2026 Civic Sedan owner manual Specifications (Honda TechInfo, read first-hand this run): Honda Long-Life Antifreeze/Coolant Type 2, 50/50 with distilled water, <b>change 1.43 US gal (5.42 L) including the 0.17 US gal (0.65 L) remaining in the reserve tank</b>. No Honda bottle number is printed in the owner manual, so none is stated. <b>Split:</b> the hybrid takes slightly more — 1.46 US gal — and has its own entry. Never mix in a generic green coolant. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Coolant — 2026 Honda Civic Hybrid (2.0L Hybrid: Honda Type 2 — Change 1.46 US gal, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda Long-Life Antifreeze/Coolant Type 2 — change 1.46 US gal (5.54 L) incl. 0.16 US gal (0.62 L) in reserve tank',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Honda Long-Life Antifreeze/Coolant Type 2 — change 1.46 US gal (5.54 L) incl. 0.16 US gal (0.62 L) in reserve tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Honda Long-Life Antifreeze/Coolant Type 2 — change 1.46 US gal (5.54 L) incl. 0.16 US gal (0.62 L) in reserve tank', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — coolant TYPE and change capacity <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): Honda Long-Life Antifreeze/Coolant Type 2, 50/50 with distilled water, <b>change 1.46 US gal (5.54 L) including the 0.16 US gal (0.62 L) in the reserve tank</b>. No Honda bottle number is printed in the owner manual, so none is stated. <b>Split:</b> the gas car takes 1.43 US gal (own entry), and this hybrid has a SECOND, separate High Voltage System coolant loop (own entry, dealer refill). Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Transmission Fluid (CVT HCF-2) — 2026 Honda Civic (2.0L Gas: Change 2.9 US qt, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda HCF-2 — change 2.9 US qt (2.7 L)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Honda HCF-2 — change 2.9 US qt (2.7 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Honda HCF-2 — change 2.9 US qt (2.7 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — fluid and capacity <b>verified for 2026</b> in the 2026 Civic Sedan owner manual Specifications (Honda TechInfo, read first-hand this run): the CVT takes <b>Honda HCF-2 only, change capacity 2.9 US qt (2.7 L)</b> — a change figure, not the dry-fill total, and the manuals warn never to mix HCF-2 with other transmission fluids. No bottle number is printed in the owner manual, so none is stated. <b>Traps:</b> the hybrid version of this car takes HEVF-Type 1, not HCF-2, and the 1.5L turbo CVT figure (3.9 US qt) in older Civic books belongs to a different model. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Transmission Fluid (HEVF-Type 1) — 2026 Honda Civic Hybrid (2.0L Hybrid: Change 2.3 US qt, Verified in the 2026 Owner Manual; Bottle Number HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda HEVF-Type 1 — change 2.3 US qt (2.2 L) (bottle number HELD, see companion)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Honda HEVF-Type 1 — change 2.3 US qt (2.2 L) (bottle number HELD, see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Honda HEVF-Type 1 — change 2.3 US qt (2.2 L) (bottle number HELD, see companion)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — fluid and capacity <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda HEVF-Type 1, change capacity 2.3 US qt (2.2 L)</b>, serviced on Maintenance Minder sub item 3 as dealer service. <b>Held honestly:</b> the HEVF-Type 1 BOTTLE number is not primary-verified, so none is printed; buy by the fluid NAME. <b>Traps:</b> this is NOT the gas car\'s HCF-2 — the two-motor system uses a direct-drive unit, not a belt CVT. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Honda Civic (2.0L Gas: HFO-1234yf, 15.3–17.1 oz — Oil ND-OIL 14, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 14 (POE), 6.4–7.3 cu-in (105–120 cm3)',
+rows: [
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 14 (POE), 6.4–7.3 cu-in (105–120 cm3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 14 (POE), 6.4–7.3 cu-in (105–120 cm3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Sedan owner manual Specifications, Air Conditioning (Honda TechInfo, read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>ND-OIL 14 (POE), 6.4–7.3 cu-in (105–120 cm3)</b>. <b>Trap:</b> the HYBRID version of this car uses a different compressor oil (ND-OIL 11) at a different quantity — the two cars share the refrigerant charge but not the oil. R-134a never goes in this system. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Honda Civic Hybrid (2.0L Hybrid: HFO-1234yf, 15.3–17.1 oz — Oil ND-OIL 11, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)',
+rows: [
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications, Air Conditioning (Honda TechInfo, read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)</b>. The hybrid\'s electric compressor is why its oil differs from the gas car\'s ND-OIL 14 — wrong oil in an electric compressor is a compressor failure, not a shortcut. Grey rows.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'A/C Compressor Oil — 2026 Honda Civic Hybrid (ND-OIL 11 POE, 7.32–8.24 cu-in — Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity',
+rows: [
+{ brand: 'Honda spec', part: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): the hybrid\'s A/C compressor lubricant is <b>ND-OIL 11 (POE)</b>, total quantity <b>7.32–8.24 cu-in (120–135 cm3)</b>. The quantity is the TOTAL system charge, not a top-up amount; how much goes back in depends on which component was replaced. The gas car\'s oil is ND-OIL 14 — a different oil for its compressor. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Honda Civic (Honda Heavy Duty DOT 3, Verified in the 2026 Owner Manuals)',
+oemBrand: 'Honda spec', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda spec', part: 'Honda Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Honda Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in BOTH 2026 owner manuals\' Specifications (gas sedan and hybrid books, Honda TechInfo, read first-hand this run): the specified brake fluid is <b>Honda Heavy Duty Brake Fluid DOT 3</b> for every 2026 Civic in this build, gas and hybrid alike, so this entry is shared and unscoped. Honda\'s Maintenance Minder sub item 7 calls for brake fluid replacement every 3 years regardless of mileage (carried from the live entries\' Minder tables). Always finish from a fresh sealed bottle. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Honda Civic (2.0L Gas: Unleaded 87+ — 12.39 US gal Tank, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane number 87 or higher — 12.39 US gal (46.9 L) tank',
+rows: [
+{ brand: 'Honda spec', part: 'Unleaded gasoline, pump octane number 87 or higher — 12.39 US gal (46.9 L) tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Unleaded gasoline, pump octane number 87 or higher — 12.39 US gal (46.9 L) tank', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Sedan owner manual Specifications (Honda TechInfo, read first-hand this run): <b>unleaded gasoline, pump octane number 87 or higher</b>, fuel tank capacity <b>12.39 US gal (46.9 L)</b>. <b>Trap:</b> the 91-or-higher premium line printed in the same combined book belongs to the 1.5L models — it is NOT this car\'s requirement. The hybrid\'s tank is smaller (10.6 US gal, own entry). The filler is capless — there is no gas cap to buy for this car. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Honda Civic Hybrid (2.0L Hybrid: Unleaded 87+ — 10.6 US gal Tank, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane number 87 or higher — 10.6 US gal (40.36 L) tank',
+rows: [
+{ brand: 'Honda spec', part: 'Unleaded gasoline, pump octane number 87 or higher — 10.6 US gal (40.36 L) tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Unleaded gasoline, pump octane number 87 or higher — 10.6 US gal (40.36 L) tank', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>unleaded gasoline, pump octane number 87 or higher</b>, fuel tank capacity <b>10.6 US gal (40.36 L)</b> — smaller than the gas car\'s 12.39 US gal tank, so range math from a gas Civic does not transfer. The filler is capless. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Windshield Washer Fluid — 2026 Honda Civic (U.S. Tank 1.6 US qt / Canada 4.8 US qt, Verified in the 2026 Owner Manuals)',
+oemBrand: 'Honda spec', oemPart: 'Windshield washer tank capacity — U.S.: 1.6 US qt (1.5 L); Canada: 4.8 US qt (4.5 L)',
+rows: [
+{ brand: 'Honda spec', part: 'Windshield washer tank capacity — U.S.: 1.6 US qt (1.5 L); Canada: 4.8 US qt (4.5 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Windshield washer tank capacity — U.S.: 1.6 US qt (1.5 L); Canada: 4.8 US qt (4.5 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in BOTH 2026 owner manuals\' Specifications (Honda TechInfo, read first-hand this run): the washer tank holds <b>1.6 US qt (1.5 L) on U.S. cars and 4.8 US qt (4.5 L) on Canadian cars</b> — gas and hybrid books print the same split, so this entry is shared and unscoped. <b>Trap:</b> the Canadian tank is three times the U.S. tank; quoting one size for every car is wrong. Any ready-to-use washer fluid is the practical fill; use a winter-rated fluid in freezing weather. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Exterior Light Bulbs — 2026 Honda Civic (LED Almost Everywhere — Rear Turn 21 W / Back-Up 16 W, Verified in the 2026 Owner Manuals)',
+oemBrand: 'Honda spec', oemPart: 'LED almost everywhere; rear turn signal 21 W (amber), back-up lights 16 W (assemblies/numbers HELD, see companion)',
+rows: [
+{ brand: 'Honda spec', part: 'LED almost everywhere; rear turn signal 21 W (amber), back-up lights 16 W (assemblies/numbers HELD, see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'LED almost everywhere; rear turn signal 21 W (amber), back-up lights 16 W (assemblies/numbers HELD, see companion)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 owner manuals\' Specifications, Light Bulbs (Honda TechInfo, read first-hand this run): headlights (low and high beam), parking/daytime running lights, side markers, front turn signals, brake lights, taillights and license plate light are all <b>LED</b> — a dead one is an assembly diagnosis, not a bulb purchase. The real wattage bulbs are few: <b>rear turn signal 21 W (amber) and back-up lights 16 W</b>. Assembly part numbers were not verified this run, so none are printed. A catalog bulb kit sold for a 2026 Civic\'s headlights is a wrong part. Grey rows are placeholders only.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Honda Civic (2.0L Gas: LX 215/55R16 at 32 psi / Sport 235/40R18 at 33 psi Front, 32 psi Rear — Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'LX: 215/55R16 93H on 16 x 7J — 32 psi front / 32 psi rear · Sport: 235/40R18 91W on 18 x 8J — 33 psi front / 32 psi rear',
+rows: [
+{ brand: 'Honda spec', part: 'LX: 215/55R16 93H on 16 x 7J — 32 psi front / 32 psi rear · Sport: 235/40R18 91W on 18 x 8J — 33 psi front / 32 psi rear', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'LX: 215/55R16 93H on 16 x 7J — 32 psi front / 32 psi rear · Sport: 235/40R18 91W on 18 x 8J — 33 psi front / 32 psi rear', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Sizes and pressures <b>verified for 2026</b> in the 2026 Civic Sedan owner manual Specifications, Tire table (Honda TechInfo, read first-hand this run): <b>215/55R16 93H</b> (LX) at <b>32 psi front and rear</b> cold, and <b>235/40R18 91W</b> (Sport) at <b>33 psi front / 32 psi rear</b> — the front pressure follows the size. <b>The tire pressure label on YOUR car governs</b> if it differs. The compact spare is T125/80D16 / T125/85D16 at 60 psi (own entry). Grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Honda Civic Hybrid (2.0L Hybrid: 235/40R18 at 35 psi Front / 33 psi Rear — Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: '235/40R18 91W on 18 x 8J — 35 psi front / 33 psi rear',
+rows: [
+{ brand: 'Honda spec', part: '235/40R18 91W on 18 x 8J — 35 psi front / 33 psi rear', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '235/40R18 91W on 18 x 8J — 35 psi front / 33 psi rear', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Size and pressures <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications, Tire table (Honda TechInfo Hatchback Hybrid book, read first-hand this run; the sedan hybrid manual material mirrors the same 235/40R18 fitment and pressures): <b>235/40R18 91W on 18 x 8J at 35 psi front / 33 psi rear</b> cold — higher than the gas Sport\'s pressures on the same size, so do not borrow the gas figures. <b>The tire pressure label on YOUR car governs.</b> There is NO compact spare on this car (tire repair kit instead, own entry). Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Honda Civic (2.0L Gas: 15400-PLM-A02 — Carried from the Live Catalog\'s 2022–2025 Entry)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> Honda oil filter <b>15400-PLM-A02</b>, carried from this catalog\'s live 2022–2025 Civic entry — labelled carried for 2026, confirm by VIN. It is changed WITH the oil (4.2 US qt 0W-20 with filter, verified in the 2026 manual — own entry). Spin-on, hand-tight plus per the filter\'s printed instruction. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Honda Civic Hybrid (2.0L Hybrid: 15400-PLM-A02 — Carried from the Live Catalog\'s 2022–2025 Entry)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> Honda oil filter <b>15400-PLM-A02</b>, carried from this catalog\'s live 2022–2025 Civic entry (the same filter serves both powertrains there) — labelled carried for 2026, confirm by VIN. Changed WITH the oil (4.2 US qt 0W-20 with filter, verified in the 2026 hybrid manual — own entry). Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Honda Civic (2.0L Gas: 17220-5BA-A00 — Carried from the Live Catalog\'s 2022–2025 Entry)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-5BA-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-5BA-A00', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '17220-5BA-A00', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> engine air filter <b>17220-5BA-A00</b>, carried from this catalog\'s live 2022–2025 Civic 2.0L entry — labelled carried for 2026, confirm by VIN. Replaced on Maintenance Minder sub item 2, sooner in dusty or high-soot urban driving. <b>Trap:</b> the 1.5L Turbo element (17220-64A-A00) in the live catalog belongs to a different Civic model, and the hybrid\'s element is held separately (own entry). Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Honda Civic (80291-TF3-E01 — Carried from the Live Catalog\'s 2022–2025 Entry)',
+oemBrand: 'Honda (OEM)', oemPart: '80291-TF3-E01',
+rows: [
+{ brand: 'Honda (OEM)', part: '80291-TF3-E01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '80291-TF3-E01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> dust and pollen (cabin) filter <b>80291-TF3-E01</b>, carried from this catalog\'s live 2022–2025 Civic entry, which carries the same number across powertrains — so this 2026 entry is shared and unscoped, labelled carried, confirm by VIN. Replaced on Maintenance Minder sub item 2, behind the glove box; note the airflow arrow direction on the old filter before fitting the new one. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Honda Civic (2.0L Gas: 12290-6MA-J01, NGK DILZKAR7G11Y — Type Verified in the 2026 Owner Manual, Honda Number Carried)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-6MA-J01 (NGK DILZKAR7G11Y) — set of 4',
+rows: [
+{ brand: 'Honda (OEM)', part: '12290-6MA-J01 (NGK DILZKAR7G11Y) — set of 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '12290-6MA-J01 (NGK DILZKAR7G11Y) — set of 4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Civic Sedan owner manual Specifications (Honda TechInfo, read first-hand this run) print <b>NGK DILZKAR7G11Y</b>. The Honda number <b>12290-6MA-J01</b> is <b>carried</b> — it is the Honda number this catalog documents for that NGK type (live Accord Hybrid / hybrid entries) and the number the 2026 Civic manual mirrors name for this plug — labelled carried for 2026, confirm by VIN. <b>Trap:</b> the live 2022–2024 Civic 2.0L plug (12290-RDF-A01, DILKAR7H11GS family) belongs to the OLD 1,996 cc engine — do not order it for this 1,993 cc car. The job quantity is a <b>set of 4</b>. Replaced on Maintenance Minder sub item 4. <b>Counterfeit caution:</b> iridium plugs are a known counterfeit target — buy from a traceable seller. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Honda Civic Hybrid (2.0L Hybrid: 12290-6MA-J01, NGK DILZKAR7G11Y — Type Verified in the 2026 Owner Manual, Honda Number Carried)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-6MA-J01 (NGK DILZKAR7G11Y) — set of 4',
+rows: [
+{ brand: 'Honda (OEM)', part: '12290-6MA-J01 (NGK DILZKAR7G11Y) — set of 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '12290-6MA-J01 (NGK DILZKAR7G11Y) — set of 4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run) print <b>NGK DILZKAR7G11Y</b> — the same type as the gas car. The Honda number <b>12290-6MA-J01</b> is <b>carried</b> from this catalog\'s documented number for that NGK type — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b>. Replaced on Maintenance Minder sub item 4. Counterfeit caution applies to iridium plugs — buy traceable. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Honda Civic (CR2032 — Carried from the Live Catalog\'s 2022–2025 Entry)',
+oemBrand: 'Honda spec', oemPart: 'CR2032',
+rows: [
+{ brand: 'Honda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the smart-entry remote battery is a <b>CR2032</b> coin cell, carried from this catalog\'s live 2022–2025 Civic entry — labelled carried for 2026, confirm against the cell that comes out of YOUR fob. One cell per fob. A weak fob battery shows as a dash warning before it strands anyone; the fob\'s built-in mechanical key still opens the door with a dead cell. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Lug Nuts / Wheel Nuts — 2026 Honda Civic (Torque 80 lbf-ft / 108 Nm — Carried from the Live Catalog\'s 2022–2025 Entry)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf-ft (108 Nm, 11 kgf-m)',
+rows: [
+{ brand: 'Honda spec', part: 'Wheel nut torque 80 lbf-ft (108 Nm, 11 kgf-m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wheel nut torque 80 lbf-ft (108 Nm, 11 kgf-m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> wheel nut torque <b>80 lbf-ft (108 Nm)</b>, carried from this catalog\'s live 2022–2025 Civic entry (verified there from those cars\' manuals) — labelled carried for 2026, and the door-jamb/tire label on YOUR car governs if it differs. Torque in a star pattern, re-check after the first short drive following any wheel removal. The nut part number itself was not verified for this generation and is not printed. Grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Spare Tire — 2026 Honda Civic (2.0L Gas: T125/80D16 / T125/85D16 Compact Spare, 60 psi — Carried from the Live Catalog\'s 2022–2025 Entry)',
+oemBrand: 'Honda spec', oemPart: 'Compact spare T125/80D16 97M (16-inch-wheel cars) / T125/85D16 99M (18-inch-wheel cars) on 16 x 4T — 60 psi (420 kPa)',
+rows: [
+{ brand: 'Honda spec', part: 'Compact spare T125/80D16 97M (16-inch-wheel cars) / T125/85D16 99M (18-inch-wheel cars) on 16 x 4T — 60 psi (420 kPa)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Compact spare T125/80D16 97M (16-inch-wheel cars) / T125/85D16 99M (18-inch-wheel cars) on 16 x 4T — 60 psi (420 kPa)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the gas Civic\'s compact spare sizes are carried from this catalog\'s live 2022–2025 Civic entry and are consistent with the 2026 sedan book\'s Tire table (which prints the same T125/80D16 / T125/85D16 sizes at <b>60 psi</b>) — labelled carried for 2026. <b>60 psi is the spec</b> — a spare that looks right at road-tire pressure is nearly flat for its job; keep speed under 50 mph on it. <b>Split:</b> the hybrid version of this car has NO spare — it carries a tire repair kit instead (own entry). Wheel nut torque is 80 lbf-ft (own entry). Grey rows.'
+},
+{
+partId: 'tire-repair-kit', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Tire Repair Kit — 2026 Honda Civic Hybrid (2.0L Hybrid: NO Spare Tire — Temporary Repair Kit Instead, Carried)',
+oemBrand: 'Honda spec', oemPart: 'Temporary tire repair kit (sealant + compressor) — no spare tire fitted',
+rows: [
+{ brand: 'Honda spec', part: 'Temporary tire repair kit (sealant + compressor) — no spare tire fitted', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Temporary tire repair kit (sealant + compressor) — no spare tire fitted', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the hybrid Civic fits <b>no spare tire</b> — it carries a <b>temporary tire repair kit (sealant bottle + compressor)</b> instead, carried from the hybrid\'s documented equipment in this catalog\'s Civic Hybrid context and the 2026 hybrid manual material — labelled carried for 2026. Check the sealant bottle\'s expiration date at service — an expired bottle is the replacement item here, not a tire. The kit is a get-to-a-shop measure for tread punctures only; sidewall damage means a tow. <b>Do not order the gas car\'s T125 spare for this car.</b> Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Honda Civic (600 mm Driver / 475 mm Passenger — Carried from the Live Catalog\'s 2022–2025 Entry, Conflict Noted There)',
+oemBrand: 'Honda spec', oemPart: 'Front driver 600 mm (about 24 in), front passenger 475 mm (about 19 in) — pair',
+rows: [
+{ brand: 'Honda spec', part: 'Front driver 600 mm (about 24 in), front passenger 475 mm (about 19 in) — pair', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Front driver 600 mm (about 24 in), front passenger 475 mm (about 19 in) — pair', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> front wiper sizes <b>600 mm driver / 475 mm passenger</b>, carried from this catalog\'s live 2022–2025 Civic 2.0L entry — which itself discloses a catalog conflict on fitment — labelled carried for 2026, so measure the blades on YOUR car before ordering. Sold as a <b>pair</b> for the job. Hatchback rear-blade sizing is not covered by this sedan-first build. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'TPMS — 2026 Honda Civic (System Type Carried as Indirect — Confirm on Your Car; No Sensor Number Printed)',
+oemBrand: 'Honda spec', oemPart: 'TPMS — system type by VIN/equipment, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'TPMS — system type by VIN/equipment, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'TPMS — system type by VIN/equipment, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried context, stated plainly:</b> this catalog\'s live Civic entries document this generation\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Honda Civic Hybrid (2.0L Hybrid: Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'Engine air filter (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Engine air filter (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Engine air filter (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda primary source read this run and no live catalog entry pins an engine air filter number to the Civic Hybrid\'s airbox, so none is printed. The gas car\'s element (17220-5BA-A00, own entry) is NOT extended to the hybrid — the hybrid airbox is a different part until a Honda catalog line proves otherwise. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: '12-Volt Battery — 2026 Honda Civic (2.0L Gas: Group HELD)',
+oemBrand: 'Honda spec', oemPart: '12V battery (each, specified type/size) — group HELD',
+rows: [
+{ brand: 'Honda spec', part: '12V battery (each, specified type/size) — group HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '12V battery (each, specified type/size) — group HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda primary source read this run pins the 2026 gas car\'s 12V battery group, CCA or Honda 31500-series number, so none is printed — the same hold as this catalog\'s live 2022–2025 Civic entry. Match the group, terminal orientation and rating off the battery IN the car and confirm by VIN; the car uses auto idle stop, so a battery of the wrong spec is a comeback. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: '12-Volt Battery — 2026 Honda Civic Hybrid (2.0L Hybrid: Group HELD)',
+oemBrand: 'Honda spec', oemPart: '12V battery (each, specified type/size) — group HELD',
+rows: [
+{ brand: 'Honda spec', part: '12V battery (each, specified type/size) — group HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '12V battery (each, specified type/size) — group HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda primary source read this run pins the 2026 hybrid\'s 12V battery group or number, so none is printed. This is the small 12V battery that boots the hybrid system\'s electronics (the high-voltage pack is a separate, held entry) — match it by the label on YOUR car\'s battery and by VIN, never by a generic group chart. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Honda Civic (Axle Set, By VIN — Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'Front pads (axle set, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Front pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Front pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a pad number to the 2026 Civic was verified this run — the same hold as this catalog\'s live 2022–2025 entries — so none is printed. Pads are an <b>axle set</b> (both wheels, the quantity the job needs). Pad shape splits by wheel/brake package on this generation, so no earlier Civic number is extended to 2026. Inspect on Maintenance Minder code B; confirm shape and number by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Honda Civic (Axle Set, By VIN — Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'Rear pads (axle set, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Rear pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a pad number to the 2026 Civic was verified this run — the same hold as this catalog\'s live 2022–2025 entries — so none is printed. Pads are an <b>axle set</b> (both wheels, the quantity the job needs). The rear calipers carry the <b>electric parking brake</b>: pistons are retracted with the service procedure, never forced back with a clamp. Inspect on Maintenance Minder code B; confirm shape and number by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Honda Civic (Pair, By VIN — Numbers HELD)',
+oemBrand: 'Honda spec', oemPart: 'Front rotors (pair, by VIN) — numbers HELD, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Front rotors (pair, by VIN) — numbers HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Front rotors (pair, by VIN) — numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rotor number or diameter table for the 2026 car was verified from a Honda primary source this run — the same hold as this catalog\'s live entries — so none is printed. Rotors are a <b>pair</b> (both wheels). Measure YOUR car\'s rotor and confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Honda Civic (Pair, By VIN — Numbers HELD)',
+oemBrand: 'Honda spec', oemPart: 'Rear rotors (pair, by VIN) — numbers HELD, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Rear rotors (pair, by VIN) — numbers HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear rotors (pair, by VIN) — numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rotor number or diameter table for the 2026 car was verified from a Honda primary source this run — the same hold as this catalog\'s live entries — so none is printed. Rotors are a <b>pair</b> (both wheels). Measure YOUR car\'s rotor and confirm by VIN before ordering. The rear brakes work with the electric parking brake. Grey rows are placeholders only.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Civic', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'CVT Transmission — 2026 Honda Civic (2.0L Gas: HCF-2 — Assembly Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'CVT assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'CVT assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CVT assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no CVT assembly number for the 2026 car was verified this run, so none is printed. <b>Verified context:</b> Honda Newsroom\'s 2026 pricing table confirms the gas car is a <b>2.0L with a CVT</b>, and its fluid is HCF-2 (own entry, verified for 2026). A complete-transmission purchase is a VIN-and-core-charge decision at a Honda counter, never a year-range listing. Grey rows are placeholders only.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Transmission (Direct Drive Unit) — 2026 Honda Civic Hybrid (2.0L Hybrid: HEVF-Type 1 — Assembly Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'Hybrid transmission / direct drive unit (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Hybrid transmission / direct drive unit (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Hybrid transmission / direct drive unit (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no assembly number for the 2026 hybrid drive unit was verified this run, so none is printed. <b>Verified context for 2026:</b> Honda Newsroom states the two-motor system makes 200 hp total with no traditional transmission or CVT — so a listing selling a belt-CVT for this car is a wrong part on its face. Its fluid is HEVF-Type 1 (own entry, verified for 2026), dealer-serviced on Minder sub item 3. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'High Voltage System Coolant — 2026 Honda Civic Hybrid (Second Loop — Type and Capacity HELD, Dealer Refill)',
+oemBrand: 'Honda spec', oemPart: 'HV system coolant — type/capacity HELD, dealer refill',
+rows: [
+{ brand: 'Honda spec', part: 'HV system coolant — type/capacity HELD, dealer refill', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HV system coolant — type/capacity HELD, dealer refill', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2026 Civic Hybrid has a <b>separate High Voltage System coolant loop</b> with its own tank (the 2026 hybrid manual material covers its level check and directs owners to a dealer if the level is below MIN) — but the manual does <b>not</b> print its coolant type or capacity, so both are HELD. Owner role is level check only; refill and leak work are dealer service. Do NOT top this loop from the engine loop\'s Type 2 bottle on an assumption — the engine coolant is its own entry. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'High Voltage Battery — 2026 Honda Civic Hybrid (Number HELD — No Scheduled Service)',
+oemBrand: 'Honda spec', oemPart: 'High Voltage battery (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'High Voltage battery (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'High Voltage battery (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no high-voltage battery number for the 2026 car was verified this run, so none is printed. <b>Context:</b> the pack has <b>no scheduled service item</b>; its cooling air intake must stay unobstructed, and pack work is high-voltage work for trained technicians — not a driveway swap. Honda Newsroom confirms the hybrid trims are Sport Hybrid and Sport Touring Hybrid for 2026. Confirm by VIN at a Honda counter. Grey rows are placeholders only.'
+},
+{
+partId: 'fuses-relays', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'Fuses — 2026 Honda Civic (Ratings By Label — No Table Printed)',
+oemBrand: 'Honda spec', oemPart: 'Fuses (each, by position) — ratings by label',
+rows: [
+{ brand: 'Honda spec', part: 'Fuses (each, by position) — ratings by label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuses (each, by position) — ratings by label', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly, by design:</b> no fuse rating table is printed here — the same position as this catalog\'s live Civic entries, carried for 2026. Fuse positions and ratings are read from the labels on YOUR car\'s fuse box covers; a rating copied from a chart for a different trim can leave a circuit unprotected or a system dead. Replace a blown fuse only with the same rating, and a fuse that blows twice is a fault to diagnose, not a fuse to uprate. Grey rows are placeholders only.'
+}
+], [9,10,23,24,140,567,568,569,570,571,572,4880,4881,4882,4883,4884,4885,4886,4887,4888,4889,4890,4891,4892,4893,4894,4895,4896,4897,4898,4899,7761,7762,7763,7764,7765,7766,7767,7768,7769,7770,7771,7772,7773,7774,7775,7776,7777,7778,7779,7780,13957,13958,13959,13960,13961,13962,13963,13964,13965,13966,13967,13968,13969,13970,13971,13972,13973,13974,13975,13976,13977,13978,13979,13980,13981,13982,13983,13984,13985,13986,13987,13988,13989,13990,17941,17942,17943,17944,17945,17946,17947,17948,17949,17950,17951,17952,17953,17954,17955,17956,17957,17958,17959,17960,17961,17962,17963,17964,17965,17966,17967,17968,17969,17970,17971,17972,17973,17974,17975,17976,17977,17978,17979,17980,17981,17982]);

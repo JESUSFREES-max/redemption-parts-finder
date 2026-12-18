@@ -1,0 +1,837 @@
+RPF_REGISTER("g|111", [
+{
+partId: 'spark-plugs', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Spark Plugs — 2017–2023 GMC Acadia (3.6L V6)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-130',
+rows: [
+{ brand: 'ACDelco', part: '41-130 (GM 12646780)', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 6, gap 0.031–0.035 in. GM’s Acadia manuals list <b>12646780 / ACDelco 41-130</b> for the 3.6L LGX. <b>Do NOT use 41-109</b> — that is the Traverse 3.6L plug; the platform-mate takes a different plug here. No NGK/DENSO equivalent is published yet: none was verified in the plug makers’ own catalogs for 41-130 this pass.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Colorado', engine: '3.6L V6', y0: 2017, y1: 2022,
+title: 'Spark Plugs — 2017–2022 Chevrolet Colorado (3.6L V6 LGZ)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-130',
+rows: [
+{ brand: 'ACDelco', part: '41-130 (GM 12646780)', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 6, gap 0.031–0.035 in. GM’s Colorado manuals list <b>12646780 / ACDelco 41-130</b> for the 3.6L LGZ — the same plug this catalog verifies for the GMC Acadia 3.6L. <b>Do NOT use 41-109</b> — that is the 2015–2016 LFX plug (and the Traverse plug). No NGK/DENSO equivalent published yet: none was verified in the plug makers’ own catalogs for 41-130 this pass.'
+},
+{
+partId: 'spark-plugs', make: 'GMC', model: 'Canyon', engine: '3.6L V6', y0: 2017, y1: 2022,
+title: 'Spark Plugs — 2017–2022 GMC Canyon (3.6L V6 LGZ)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-130',
+rows: [
+{ brand: 'ACDelco', part: '41-130 (GM 12646780)', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+41-130+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 6, gap 0.031–0.035 in. GM’s 2017 Canyon manual lists <b>12646780 / ACDelco 41-130</b> for the 3.6L LGZ, confirmed across the LGZ years in GM’s Colorado manuals. <b>Do NOT use 41-109</b> — that is the 2015–2016 LFX plug.'
+}
+], [280,287,291]);
+RPF_REGISTER("g|252", [
+{
+partId: 'spark-plugs', make: 'BMW', model: '3 Series', y0: 2019, y1: 2024,
+title: 'Spark Plugs — 2019–2024 BMW 330i (2.0L Turbo, B46/B48)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> is the NGK <b>SILZKGR8E8S</b> (NGK stock <b>96206</b>) for the 2019–2024 G20 330i B46/B48. <b>Hard scope stop:</b> 2025 and later cars take a different High Power plug — do NOT use this number on a 2025+ car.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'X3', y0: 2019, y1: 2024,
+title: 'Spark Plugs — 2019–2024 BMW X3 xDrive30i (2.0L Turbo, B46/B48)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> is the NGK <b>SILZKGR8E8S</b> (NGK stock <b>96206</b>), the current B46/B48 plug verified in maker catalog data for the B48 family and for the G01-era cars. <b>Scope stop at both ends:</b> 2025 and later cars take a different High Power plug, and the <b>2018 first-year X3 is NOT covered here</b> — early B48 builds used the predecessor plug family and no primary source this pass assigns the 2018 X3 by name, so it is held rather than guessed; check a 2018 car by VIN.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'X7', y0: 2019, y1: 2022,
+title: 'Spark Plugs — 2019–2022 BMW X7 xDrive40i (G07, 3.0L Turbo, B58)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 6 — BMW <b>12122455258</b> (also 12125A4EF60) = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>), verified FOR THE X7 xDrive40i BY NAME: B58 plug fitment data compiled from NGK/BMW listing data names the <b>G05/G06/G07 40i</b> for this plug, and DENSO\'s official OE cross pairs this BMW number with the NGK type; the 96206 SUPERSEDES the earlier NGK 95248 (SILZKGR8C8S) — a supersession, not a year split. The G07 was TU-generation from its first 2019 cars — there is no Gen-1 year in this model. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug for the F-chassis cars — it is WRONG for every G07, 2019 included. <b>2023–2024 LCI held:</b> the LCI car is a newer B58 generation and no primary source names its plug for this car — check by VIN.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'X4', y0: 2019, y1: 2024,
+title: 'Spark Plugs — 2019–2024 BMW X4 xDrive30i (G02, 2.0L Turbo, B46/B48)',
+oemBrand: 'BMW', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> is the NGK <b>SILZKGR8E8S</b> (NGK stock <b>96206</b>), the current B46/B48 service plug published in this catalog for the identical-platform G01 X3 xDrive30i and the G20 330i (both 2019–2024) from maker catalog data for the B48 family and the G-chassis cars. <b>Conflict disclosed:</b> the predecessor plug family BMW 12120040551 / NGK SILZKGR8B8S (94201) is still listed for early B48 cars and for G01/G02 cars in some sources — if your X4\'s build data or the plugs that come out carry the 40551 family, match what the car has and confirm by VIN before ordering; do not mix the two families in one engine. <b>Scope stop:</b> 2025 and later cars take a different High Power plug.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: '4 Series', y0: 2021, y1: 2024,
+title: 'Spark Plugs — 2021–2024 BMW 430i (G22, 2.0L Turbo, B48)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> is the NGK <b>SILZKGR8E8S</b> (NGK stock <b>96206</b>) for the G22 430i B48, named for the <b>G22/G23 430i</b> directly in plug fitment data for the 2019-2024 G-chassis cars. <b>Hard scope stop:</b> 2025 and later cars take a different High Power plug — do NOT use this number on a 2025+ car.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: '2 Series', y0: 2022, y1: 2024,
+title: 'Spark Plugs — 2022–2024 BMW 230i (G42, 2.0L Turbo, B48)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE 230i BY NAME: NGK fitment data for the <b>2 Coupe (G42) 230i, B48</b> names this plug family — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the OLDER F22-generation plug — marketplace listings wrongly attach it to the 2022 G42; it does NOT fit this car.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: '2 Series Gran Coupe', y0: 2020, y1: 2024,
+title: 'Spark Plugs — 2020–2024 BMW 228i Gran Coupe (F44, 2.0L Turbo, B48)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>). How this is verified for the F44, stated honestly: NGK fitment data names this car\'s B48 variants for the predecessor plug 95248 (SILZKGR8C8S), and maker/dealer data ties 12122455258 to the 96206 plug and states it REPLACES 95248 — the documented supersession chain, the same BMW number the G42 coupe takes. <b>Traps:</b> NGK 94201 / BMW 12120040551 is the early-B48 plug and NGK 97506 is the old F22 228i\'s N20 plug — neither fits this car.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'M240i', y0: 2022, y1: 2024,
+title: 'Spark Plugs — 2022–2024 BMW M240i (G42, 3.0L Turbo, B58)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE M240i BY NAME: NGK fitment data for the <b>2 Coupe (G42) M240 i, B58 B30 B</b> names this plug family — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F22 M240i — marketplace listings wrongly attach it to the G42 via copied Gen-1 content; it does NOT fit this car.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'M340i', y0: 2020, y1: 2024,
+title: 'Spark Plugs — 2020–2024 BMW M340i (G20, 3.0L Turbo, B58)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE M340i BY NAME: NGK fitment data for the <b>3 (G20) M 340 i xDrive, B58 B30 B</b> names this plug family — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F30 340i — marketplace listings wrongly attach it to the G20 via copied Gen-1 content; it does NOT fit this car. Cars from 2025 take a different "High Power" plug — this entry covers 2020–2024 only.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'M440i', y0: 2021, y1: 2024,
+title: 'Spark Plugs — 2021–2024 BMW M440i (G22/G23, 3.0L Turbo, B58)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE M440i BY NAME: the G22 plug guide names "<b>G22/G23 430i, M440i</b>" for this BMW number with quantity <b>6 for the M440i</b>, and B58 fitment data lists the <b>M440i (G22/G23/G26)</b> among the Gen-2 B58TU cars taking 12122455258 / 96206 — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F32 440i — marketplace listings wrongly attach it to the G22 via copied Gen-1 content; it does NOT fit this car. <b>Hard scope stop:</b> 2025 and later cars take a different High Power plug — do NOT use this number on a 2025+ car.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'M440i Gran Coupe', y0: 2022, y1: 2024,
+title: 'Spark Plugs — 2022–2024 BMW M440i Gran Coupe (G26, 3.0L Turbo, B58)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>, verified for the G26 B58TU by name (same documented chain as the M440i coupe / M340i entries). <b>Traps:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F-chassis cars — it does NOT fit this car; <b>12125A523E0 is the 2025+ plug</b> — do not use this number on a 2025+ car.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'X3 M40i', y0: 2020, y1: 2024,
+title: 'Spark Plugs — 2020–2024 BMW X3 M40i (G01, 3.0L Turbo, B58TU)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 6 — BMW <b>12122455258</b> (also carried as 12125A4EF60) = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>), verified FOR THE X3 M40i BY NAME: B58 generation data compiled from NGK + BMW listing sources names the <b>G01/G02 X3 and X4 M40i</b> among the B58TU cars taking this plug, and DENSO\'s OE cross list pairs the BMW number with the NGK type. The whole 2020–2024 scope — LCI / 48V cars included — is the one B58TU generation this plug belongs to. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug — correct for the 2018–2019 X3 M40i, WRONG for every 2020–2024 car; those earlier cars are deliberately out of this entry\'s scope.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'X4 M40i', y0: 2020, y1: 2024,
+title: 'Spark Plugs — 2020–2024 BMW X4 M40i (G02, 3.0L Turbo, B58TU)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 6 — BMW <b>12122455258</b> = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>), verified FOR THE X4 M40i BY NAME: B58 generation data compiled from NGK sources names the <b>G01/G02 X3 and X4 M40i</b> for this plug, and the whole 2020–2024 scope is B58TU. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug — correct for the 2018–2019 X4 M40i, WRONG for 2020–2024; those earlier cars are deliberately out of this entry\'s scope.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'Z4 M40i', y0: 2020, y1: 2024,
+title: 'Spark Plugs — 2020–2024 BMW Z4 M40i (G29, 3.0L Turbo, B58TU)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 6 — BMW <b>12122455258</b> = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>), verified FOR THE Z4 M40i BY NAME: a B58 plug guide compiled from NGK and BMW parts listings names the <b>Z4 M40i (G29)</b> in its Gen-2 B58TU table for this exact plug, and BMW\'s own booklet puts Z4 M40i plug replacement at the 6th oil service (~60,000 mi). The whole 2020–2024 scope is B58TU — the G29 M40i was B58TU from launch. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug — it surfaces in every B58 search but is WRONG for this car (different reach).'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'X5', y0: 2019, y1: 2023,
+title: 'Spark Plugs — 2019–2023 BMW X5 xDrive40i (G05, 3.0L Turbo, B58)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 6 — BMW <b>12122455258</b> (also 12125A4EF60) = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>), verified FOR THE X5 xDrive40i BY NAME: NGK\'s own catalogue lists the <b>X5 G05 xDrive40i, B58B30M1, from 09/18</b> for this plug family (as the superseded 95248, which the 96206 replaces). <b>2019 cars take THIS plug:</b> the G05 was TU-generation from its first 2019 cars — there is no Gen-1 year in this model. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug for the F-chassis cars and the 2018–2019 X3/X4 M40i — it is WRONG for every G05, 2019 included. <b>2024 LCI held:</b> the LCI car is a newer B58 generation and no primary source names its plug — check by VIN.'
+},
+{
+partId: 'spark-plugs', make: 'BMW', model: 'X6', y0: 2020, y1: 2023,
+title: 'Spark Plugs — 2020–2023 BMW X6 xDrive40i (G06, 3.0L Turbo, B58)',
+oemBrand: 'BMW (OEM)', oemPart: '12122455258',
+rows: [
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKGR8E8S (96206)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'BMW (OEM)', part: '12122455258', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Iridium plugs, set of 6 — BMW <b>12122455258</b> (also 12125A4EF60) = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>), verified FOR THE X6 xDrive40i BY NAME: B58 plug fitment data compiled from NGK/BMW listing data names the <b>G05/G06/G07 40i</b> for this plug; the 96206 SUPERSEDES the earlier NGK 95248 (SILZKGR8C8S) — a supersession, not a year split. The G06 was TU-generation from its first 2020 cars — there is no Gen-1 year in this model. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug for the F-chassis cars and the 2018–2019 X3/X4 M40i — it is WRONG for every G06. <b>2024 LCI held:</b> the LCI car is a newer B58 generation and no primary source names its plug — check by VIN.'
+}
+], [1223,1233,1265,1357,1376,1395,1407,1430,1442,1465,1488,1539,1559,1565,1594,1601]);
+RPF_REGISTER("g|263", [
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'Q5', y0: 2018, y1: 2024,
+title: 'Cabin Air Filter — 2018–2024 Audi Q5 (2.0T)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your Q5 take?',
+helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+options: [
+{ label: 'Dust & pollen (Basic)', useEntry: true },
+{ label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+rows: [
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element), from MANN product data naming the Q5 FY against the 4M0819439 OE family. The exact Audi suffix for the charcoal insert (the family runs 4M0819439 / A / B / C) could not be pinned to the US trim/PR codes from a primary source this pass, so the verified maker numbers lead here rather than a guessed Audi suffix.' }
+]
+},
+companion: 'Behind/below the glove compartment. Audi charts both versions for this car from the <b>4M0819439</b> family — plain dust &amp; pollen (MANN <b>CU 31 003</b>) and charcoal (MANN <b>CUK 31 003</b>) — same housing, your choice, all verified for the Q5 FY in MANN product data. <b>Trap:</b> the B8 Q5/A4 cabin family 8K0819439 / CU 2450 does NOT fit the FY.'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'A6', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 Audi A6 (C8, 2.0T + 3.0T)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'LA 1294', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12211', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your A6 take?',
+helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+options: [
+{ label: 'Dust & pollen (Basic)', useEntry: true },
+{ label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+rows: [
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (FP 31 003 is the premium anti-allergen version), from MANN\'s official FreciousPlus data naming the A6 (4A_/C8) directly. The exact Audi suffix for the charcoal insert could not be pinned to US trim/PR codes from a primary source, so the verified maker numbers lead here.' }
+]
+},
+companion: 'Behind/below the glove compartment. MANN\'s official data names the A6 (4A_/C8) against the <b>4M0819439</b> family — the same family as the Q5, verified for the A6 rather than assumed. Basic = MANN <b>CU 31 003</b>; charcoal = <b>CUK 31 003</b>. Same set for 2.0T and 3.0T cars.'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'A5', y0: 2018, y1: 2024,
+title: 'Cabin Air Filter — 2018–2024 Audi A5 (2.0T)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your A5 take?',
+helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+options: [
+{ label: 'Dust & pollen (Basic)', useEntry: true },
+{ label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+rows: [
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element), from MANN product data naming the A5 B9 Sportback against the 4M0819439 family.' }
+]
+},
+companion: 'Below the glove compartment — Audi family <b>4M0819439</b> for the B9 A5, verified for the A5 by name in MANN product data (the CUK 31 003 compatibility lists the A5 B9 Sportback) and dealer-catalog A5 pages. Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the B8 A5 cabin family 8K0819439 (MANN CU/CUK 2450) is the old size and does NOT fit the B9.'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'Q7', y0: 2017, y1: 2024,
+title: 'Cabin Air Filter — 2017–2024 Audi Q7',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your Q7 take?',
+helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+options: [
+{ label: 'Dust & pollen (Basic)', useEntry: true },
+{ label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+rows: [
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element), from MANN\'s own Q7 application row and US fitment data naming the Q7.' }
+]
+},
+companion: 'Below the glove compartment — Audi family <b>4M0819439</b> for the Q7, verified for the Q7 by name in MANN-FILTER\'s own applications catalogue (its Q7 row lists this cabin family) and in US fitment data naming the Q7 2017–2024 for both engines. Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the older Q7 (4L) and B8 cabin families are different sizes and do NOT fit the 4M.'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'Q8', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 Audi Q8',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your Q8 take?',
+helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+options: [
+{ label: 'Dust & pollen (Basic)', useEntry: true },
+{ label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+rows: [
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element), from MANN-FILTER\'s own FreciousPlus model overview, which lists the Q8 (4M) by name for both numbers.' }
+]
+},
+companion: 'Below the glove compartment — Audi family <b>4M0819439</b> for the Q8, verified for the Q8 by name in MANN-FILTER\'s own FreciousPlus model overview (its Q8 (4M) row lists this cabin family) and in MANN product data tying the basic element to this OE family. Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the older Q7 (4L) and B8 cabin families are different sizes and do NOT fit the 4M cars.'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'A7', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 Audi A7 (C8, 2.0T + 3.0T)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind/below the glove compartment. Verified FOR THE A7 BY NAME in the maker\'s own catalog: MANN-FILTER\'s FreciousPlus model overview lists <b>A7 (4K) 01/18-</b> against <b>CUK 31 003 / FP 31 003</b> (charcoal / premium anti-allergen versions of the same element), in the Audi <b>4M0819439</b> family. <b>Suffix caution:</b> which Audi suffix within 4M0819439 is the US charcoal insert could not be pinned from a primary source, so the verified maker numbers lead here — confirm by VIN. Same set for 2.0T and 3.0T cars.'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'S5', y0: 2018, y1: 2024,
+title: 'Cabin Air Filter — 2018–2024 Audi S5 (B9)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your S5 take?',
+helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439, also charted as 8W0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+options: [
+{ label: 'Dust & pollen (Basic)', useEntry: true },
+{ label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+rows: [
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element): TecDoc data for the CUK 31 003 family names the S5 TFSI quattro in Coupe, Sportback and Convertible form, and MANN\'s own FreciousPlus overview assigns CUK / FP 31 003 to the A5 (F5) platform this car sits on.' }
+]
+},
+companion: 'Below the glove compartment — Audi <b>4M0819439</b> for the B9 S5. Note this headline deliberately differs from the S4\'s 8W0819439: the two numbers are the same OE family, but the S5 sits on the A5 (F5) platform and its own catalog evidence (Pelican\'s S5 B9 catalog) charts the 4M0-819-439 family, exactly as the A5 entry headlines it. Verified for the S5 by name in TecDoc data naming the S5 TFSI quattro against this family. Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the B8 S5 cabin family 8K0819439 (MANN CU/CUK 2450) is the old size and does NOT fit the B9.'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'SQ5', y0: 2018, y1: 2024,
+title: 'Cabin Air Filter — 2018–2024 Audi SQ5 (FY)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your SQ5 take?',
+helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+options: [
+{ label: 'Dust & pollen (Basic)', useEntry: true },
+{ label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+rows: [
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element): TecDoc data for the CUK 31 003 / CU 31 003 family names the Q5 FY <b>SQ5 3.0 TFSI quattro</b> against the 4M0819439 OE family, and MANN\'s own FreciousPlus overview assigns CUK / FP 31 003 to the Q5 II (FY) this car sits on.' }
+]
+},
+companion: 'Below the glove compartment — Audi <b>4M0819439</b> for the FY SQ5, the same headline as the Q5 (the cabin filter is platform-, not engine-, specific — and that sharing was re-verified for the SQ5 itself in TecDoc data naming the SQ5 3.0 TFSI quattro against this family, not assumed). Maker-verified basic cross: <b>MANN CU 31 003</b>. <b>Trap:</b> the B8 SQ5 cabin family 8K0819439 (MANN CU/CUK 2450) is the old size and does NOT fit the FY.'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'SQ7', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 Audi SQ7 (4M)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your SQ7 take?',
+helpText: 'Audi charts TWO cabin filters for this platform from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+options: [
+{ label: 'Dust & pollen (Basic)', useEntry: true },
+{ label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+rows: [
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element): MANN data for this family carries the 4M0819439 OE refs and the Q7 4M platform applications.' }
+]
+},
+companion: 'Below the glove compartment — Audi <b>4M0819439</b> family for the 4M SQ7, the same headline as the Q5/SQ5 (the cabin filter is platform-, not engine-, specific). Stated honestly: the verification this pass is at 4M platform level — the same evidentiary basis as the live Q5/SQ5 cabin entries, on the same housing — and the exact US suffix (A vs B vs C) as the current service part is held, as on those entries; the verified MANN numbers lead instead. Maker-verified basic cross: <b>MANN CU 31 003</b> (311 × 220 × 31 mm).'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'RS 6 Avant', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 Audi RS 6 Avant (C8)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which cabin filter does your RS 6 Avant take?',
+helpText: 'Audi charts TWO cabin filters for this car from the same OE family (4M0819439): the standard dust &amp; pollen filter and an activated-charcoal version that also traps odours. They are the same size and slot — the charcoal one is simply the better filter. If you don\'t know which your car came with, either fits; pick the charcoal one unless you specifically want the plain filter.',
+options: [
+{ label: 'Dust & pollen (Basic)', useEntry: true },
+{ label: 'Charcoal (Comfort)', oemBrand: 'MANN-FILTER', oemPart: 'CUK 31 003',
+rows: [
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'FP 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The charcoal version — maker-verified cross <b>MANN CUK 31 003</b> (MANN\'s FP 31 003 is the premium anti-allergen version of the same element): MANN\'s official data names the A6 (4A_/C8) for this family, and the RS 6 Avant is the A6 C8 Avant body on the same housing.' }
+]
+},
+companion: 'Below the glove compartment — Audi <b>4M0819439</b> family for the RS 6 Avant, the same headline as the live A6 C8 entry (the cabin filter is body-, not engine-, specific, and this car is the A6 C8 Avant). Stated honestly: the verification this pass is at A6 C8 platform level — MANN\'s official FreciousPlus data names the <b>A6 (4A_/C8)</b> against CUK 31 003 / FP 31 003 — the same evidentiary basis as the live A6 and SQ7 cabin entries, on the same housing; the exact US suffix (A vs B vs C) as the current service part is held, as on those entries, so the verified MANN numbers lead instead. Maker-verified basic cross: <b>MANN CU 31 003</b> (311 × 220 × 31 mm).'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'Q5', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Audi Q5 / SQ5 / TFSI e, FY Cars (Audi 4M0819439, MANN CU / CUK 31 003)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind / below the glove compartment — Audi <b>4M0819439</b> family. Disclosure: verified for the Q5 FY by name in this catalog (live entries: MANN product data naming the Q5 FY against this OE family; the whole FY family — 2.0T, SQ5 and TFSI e — sits on <b>CU 31 003</b> plain / <b>CUK 31 003</b> activated-charcoal, same size and slot, because the HVAC case never changes with the engine). <b>Trap:</b> the B8 cabin family 8K0819439 does NOT fit the FY. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'Q7', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Audi Q7 / SQ7 (Audi 4M0819439, MANN CU 31 003 — Every 20,000 Miles or 2 Years)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Below the glove compartment — Audi family <b>4M0819439</b>. Disclosure: verified for the Q7 by name in this catalog\'s live 2017-2024 entry (MANN\'s applications catalogue Q7 row lists this cabin family; US fitment data names the Q7 for both engines; maker cross <b>MANN CU 31 003</b>), and the live SQ7 entry carries the same headline at 4M platform level — the cabin filter is platform-, not engine-, specific, so this one entry serves the SQ7 as well. Interval: <b>every 20,000 miles or 2 years</b> per Audi\'s US maintenance schedule as reported in secondary coverage read this run (the 2025 booklet itself was not reached — reported, not dressed up). <b>Trap:</b> the older Q7 (4L) and B8 cabin families are different sizes and do NOT fit the 4M. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Audi', model: 'Q8', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Audi Q8 / SQ8 / RS Q8 (Audi 4M0819439, MANN CU / CUK 31 003)',
+oemBrand: 'Genuine VW/Audi', oemPart: '4M0819439',
+rows: [
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '4M0819439', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 31 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CUK 31 003', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Below the glove compartment — one housing serves all three variants. Disclosure: carried forward from this catalog\'s live Q8-family entries, verified FOR THE Q8 BY NAME there — MANN-FILTER\'s own FreciousPlus model overview lists the Q8 (4M) for this family: basic dust-and-pollen <b>CU 31 003</b>, activated-charcoal <b>CUK 31 003</b>, premium anti-allergen FP 31 003, all in the <b>4M0819439</b> housing (311 x 220 x 31 mm per the live SQ8 entry). Same size and slot — the charcoal version is simply the better filter. <b>Trap:</b> the older Q7 (4L) and B8 cabin families are different sizes and do NOT fit the 4M cars. Grey rows.'
+}
+], [1253,1282,1310,1319,1327,1379,1468,1500,1521,1640,15585,15624,15736]);
+RPF_REGISTER("g|391", [
+{
+partId: 'reduction-gear-fluid', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
+title: 'Reduction Gear Fluid — 2022–2026 Hyundai Ioniq 5 (SP4M-1)',
+oemBrand: 'Hyundai spec', oemPart: 'HK ATF 65 SP4M-1 (spec)',
+rows: [
+{ brand: 'Hyundai spec', part: 'SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'SP4M-1', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'No transmission in the usual sense — each drive unit has a single-speed reduction gear, and the Ioniq 5 owner manual specifies <b>HK ATF 65 SP4M-1</b> for it. Capacities: 2WD rear unit 3.4–3.5 L; AWD adds a front unit at 3.2–3.3 L. Do NOT substitute ordinary gear oil or a generic ATF — the spec is SP4M-1 only. Normal use is inspect-only; the severe-use schedule replaces it every 80,000 miles. No Hyundai bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2023, y1: 2025,
+title: 'Reduction Gear Fluid — 2023–2025 Hyundai Ioniq 6 (SP4M-1)',
+oemBrand: 'Hyundai spec', oemPart: 'HK ATF 65 SP4M-1 (spec)',
+rows: [
+{ brand: 'Hyundai spec', part: 'SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'SP4M-1', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'No transmission in the usual sense — each drive unit has a single-speed reduction gear, and the Ioniq 6 owner manual specifies <b>HK ATF 65 SP4M-1</b> for it. Capacities: 2WD rear unit <b>3.4–3.5 L</b>; AWD adds a front unit at <b>3.2–3.3 L</b> (rear stays 3.4–3.5 L). Do NOT substitute ordinary gear oil or a generic ATF — the spec is SP4M-1 only. No Hyundai bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
+title: 'Reduction Gear Fluid — 2023–2025 Genesis GV60 (HK ATF 65 SP4M-1)',
+oemBrand: 'Genesis spec', oemPart: 'HK ATF 65 SP4M-1 (spec)',
+rows: [
+{ brand: 'Genesis spec', part: 'SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis spec', part: 'SP4M-1', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'No transmission in the usual sense — each drive unit has a single-speed reduction gear, and the GV60 owner manual specifies <b>HK ATF 65 SP4M-1</b> for it. Capacities: <b>2WD rear 3.4–3.5 L; AWD front 3.2–3.3 L, rear 3.4–3.5 L</b>. Do NOT substitute ordinary gear oil or a generic ATF — the spec is SP4M-1 only. Normal use is inspect-only; severe-use replacement every 80,000 mi. No Genesis bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+}
+], [2278,2408,2423]);
+RPF_REGISTER("g|589", [
+// Batch 311: Kia Seltos depth (9) + Nissan Kicks depth (7) — built 2026-12-08.
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Seltos', engine: '2.0L', y0: 2021, y1: 2025,
+title: 'Spark Plugs — 2021–2025 Kia Seltos 2.0L',
+oemBrand: 'NGK (OE supplier)', oemPart: 'ILZKR8C8G (NGK 90909)',
+rows: [
+{ brand: 'NGK', part: '90909 ILZKR8C8G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: '90909 ILZKR8C8G', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'ILZKR8C8G (Kia box — confirm number by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Laser Iridium — NGK <b>ILZKR8C8G</b>, NGK stock <b>90909</b>, published by NGK as the OE-equivalent plug for the Seltos 2.0L for 2021–2025, pre-gapped <b>0.032 in (0.8 mm)</b> — do not re-gap an iridium plug. Sold each, four per car. <b>Held:</b> the Kia box number (a 18867-09095 candidate circulates in secondary sources) is not printed here — it was not confirmed on a Kia catalog source this pass; the NGK type above is the verified buy spec. The 1.6L Turbo takes a DIFFERENT plug — see its own entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Soul', engine: '2.0L', y0: 2020, y1: 2025,
+title: 'Spark Plugs — 2020–2025 Kia Soul (2.0L Nu MPI only)',
+oemBrand: 'NGK', oemPart: 'ILZKR8C8G (NGK 90909)',
+rows: [
+{ brand: 'NGK', part: 'ILZKR8C8G (90909) Laser Iridium', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'ILZKR8C8G (90909) Laser Iridium', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4. The 2.0L Nu MPI plug is NGK Laser Iridium <b>ILZKR8C8G</b> (NGK stock no. <b>90909</b> per NGK\'s own catalog), pre-gapped <b>0.032 in (0.8 mm)</b>, replaced every <b>96,000 miles</b> per the 2024 Soul manual\'s maintenance schedule. <b>Held:</b> the Kia OEM plug number was not verified on a Kia primary source this pass and is not printed. <b>Trap:</b> NGK SILZKR7B11 (gap 0.044 in) is the 2012–2019 2.0L GDI plug — it does NOT fit this MPI engine. The 1.6L Turbo plug is a different part, already in this catalog as its own entry. No verified specific listing yet — grey rows.'
+}
+], [3581,3719]);
+RPF_REGISTER("g|647", [
+{
+partId: 'coolant-antifreeze', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+title: 'Coolant / Antifreeze — 2022–2024 Subaru BRZ (SUBARU SUPER COOLANT)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU SUPER COOLANT',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'SUBARU SUPER COOLANT', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'SUBARU SUPER COOLANT', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The BRZ manual\'s Engine Coolant table names the coolant type as <b>SUBARU SUPER COOLANT</b> (the blue long-life coolant), capacity <b>8.1 US qt (7.7 L) for AT models, 7.8 US qt (7.4 L) for MT models</b> — the manual notes the quantity is a guideline. The GR86 twin takes identical capacities under Toyota\'s own coolant name; buy the bottle your brand\'s manual names. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Coolant / Antifreeze — 2019–2024 Subaru Forester (SUBARU Super Coolant, Blue)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SUBARU Super Coolant',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Super Coolant (blue)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Super Coolant (blue)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The manuals\' Engine coolant table (2019 p.492; 2022 p.516) specifies <b>SUBARU Super Coolant</b> — the blue long-life fill — at <b>9.0 US qt (8.5 L)</b> total system capacity (a drain-and-fill takes less; the manual calls the figure a guideline). Subaru\'s schedule gives the factory fill an 11-year / 137,500-mile first life; mixing in a different coolant shortens that life, so top up with Super Coolant or the same blue Subaru-spec coolant only — never the old green. <b>Not printed:</b> the gallon-jug number (SOA868V9272 in retailer data) rests on retailer/mirror evidence only and is held until a Subaru catalog page confirms it. No verified specific listing yet — grey rows.'
+}
+], [3987,4397]);
+RPF_REGISTER("g|776", [
+{
+partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Atlas', y0: 2018, y1: 2025,
+title: 'Coolant / Antifreeze — 2018–2025 Volkswagen Atlas (G12evo, VW TL 774-L, Violet — At Least 40%, Max 55%)',
+oemBrand: 'Volkswagen spec', oemPart: 'Coolant additive G12evo (VW TL 774-L)',
+rows: [
+{ brand: 'Volkswagen spec', part: 'Coolant to VW TL 774-L (G12evo)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'Coolant to VW TL 774-L (G12evo)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'From the Atlas Owner\'s Manual coolant section (2023 manual, p.313): the system is factory-filled with <b>G12evo additive (TL 774-L)</b>, recognisable by its <b>violet</b> colour; the mixture must always contain <b>at least 40%</b> additive and <b>never more than 55%</b>, and top-ups are a blend of <b>distilled water and at least 40% G12evo</b>. <b>Note:</b> early cars were filled in the G13 (TL 774-J) era — G12evo is VW\'s current service coolant and is the manual\'s stated fill for the later cars; never use green/universal coolant, and never judge by colour alone — the TL 774-L specification on the bottle is the ordering key. No system capacity is printed here because the manual section verified this pass gives the mixture, not a litre figure. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Atlas Cross Sport', y0: 2020, y1: 2025,
+title: 'Coolant / Antifreeze — 2020–2025 Volkswagen Atlas Cross Sport (G12evo, VW TL 774-L, Violet — At Least 40%, Max 55%)',
+oemBrand: 'Volkswagen spec', oemPart: 'Coolant additive G12evo (VW TL 774-L)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'G12E0501GRTU (50/50 Premixed, 1 gal)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
+{ brand: 'Volkswagen spec', part: 'Coolant to VW TL 774-L (G12evo)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — from the Atlas-family Owner\'s Manual coolant section (2023 manual, verified in this catalog for the Atlas): the system is factory-filled with <b>G12evo additive (TL 774-L)</b>, recognisable by its <b>violet</b> colour; the mixture must always contain <b>at least 40%</b> additive and <b>never more than 55%</b>, and top-ups are a blend of <b>distilled water and at least 40% G12evo</b>. The Cross Sport shares this cooling specification across both engines and the Gen4 car; no Cross Sport-specific coolant document stating a different fill was found. Early cars were filled in the G13 (TL 774-J) era — G12evo is VW\'s current service coolant. Never use green/universal coolant, and never judge by colour alone — the TL 774-L specification on the bottle is the ordering key. No system capacity is printed because the verified manual section gives the mixture, not a litre figure (a secondary guide\'s \'20 L\' figure was not used). The Amazon row reuses the verified G12evo premix listing already carried in this catalog for this exact part number.'
+}
+], [5448,5829]);
+RPF_REGISTER("g|826", [
+{
+partId: 'water-pump', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+title: 'Water Pump — 2019–2025 Honda Passport (3.5L V6 J35Y6 — Honda 19200-RDV-J01)',
+oemBrand: 'Honda', oemPart: '19200-RDV-J01',
+rows: [
+{ brand: 'Honda', part: '19200-RDV-J01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '19200-RDV-J01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The water pump is driven by the timing belt and lives behind the timing covers, so it is replaced WITH the timing belt (own entry), not on its own labor. Genuine Honda pump <b>19200-RDV-J01</b> (Yamada-built; supersedes 19200-RDM-A01 / 19200-R70-A11 / 19200-RCA-A01) — the pump named in genuine-Honda timing-kit listings whose fitment list names the Passport 2019–2023 3.5L V6 explicitly, on the same unchanged J35Y6 for 2024–2025; AISIN is the OE-supplier equivalent line for this pump. The owner\'s manual\'s sub item 4 wording is \'replace timing belt and INSPECT water pump\' — inspection is the floor, replacement while the covers are off is the practice this entry follows. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2025,
+title: 'Water Pump — 2018–2025 Honda Odyssey (3.5L SOHC V6 — 19200-RDV-J01)',
+oemBrand: 'Honda (OEM)', oemPart: '19200-RDV-J01',
+rows: [
+{ brand: 'Honda (OEM)', part: '19200-RDV-J01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '19200-RDV-J01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Water pump <b>19200-RDV-J01</b> (comes with its gasket) — verified from the Honda Dream Shop-derived 2019 Odyssey parts list and corroborated by the genuine-parts timing kit listing, whose Aisin OE pump is this number with explicit Odyssey 2018–2023 fitment; this catalog headlines the same pump for the SOHC Pilot / Ridgeline. The pump is <b>timing-belt driven</b> and sits behind the belt — the manual\'s Maintenance Minder sub item 4 pairs the belt with \'inspect water pump,\' and the standard job replaces it with the belt, tensioner and idler rather than paying the labor twice. Coolant is Honda Type 2 (see that entry); the manual\'s change capacity for this van is 1.69 US gal including the reserve tank. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
+title: 'Water Pump — 2025 Honda Passport (3.5L V6 J35Y6, Honda 19200-RDV-J01)',
+oemBrand: 'Honda', oemPart: '19200-RDV-J01',
+rows: [
+{ brand: 'Honda', part: '19200-RDV-J01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '19200-RDV-J01', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The 2025 book pairs this part with the timing belt: Maintenance Minder sub item 4 reads <b>replace timing belt and inspect water pump</b> (printed p.497, read first-hand). Honda <b>19200-RDV-J01</b> is the pump number already verified for the 2019-2025 Passport in this catalog\'s depth build; the owner\'s manual prints no pump number (disclosed). A pump found weeping or rough at belt time is replaced on the same labor — never re-buried behind a new belt. Grey rows.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'Ridgeline', engine: '3.5L V6', y0: 2025, y1: 2025,
+title: 'Water Pump — 2025 Honda Ridgeline (3.5L V6 J35Y6, Honda 19200-RDV-J01)',
+oemBrand: 'Honda', oemPart: '19200-RDV-J01',
+rows: [
+{ brand: 'Honda', part: '19200-RDV-J01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '19200-RDV-J01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 book pairs this part with the timing belt: Maintenance Minder sub item 4 reads <b>replace timing belt and inspect water pump</b> (read first-hand). Honda <b>19200-RDV-J01</b> is the pump number already carried for the 2017-2025 Ridgeline in this catalog\'s depth build; the owner\'s manual prints no pump number (disclosed). A pump found weeping or rough at belt time is replaced on the same labor — never re-buried behind a new belt. Grey rows.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2026, y1: 2026,
+title: 'Water Pump — 2026 Honda Odyssey (3.5L SOHC V6 — 19200-RDV-J01, Carried from the Live Catalog 2018–2025 Entry)',
+oemBrand: 'Honda (OEM)', oemPart: '19200-RDV-J01',
+rows: [
+{ brand: 'Honda (OEM)', part: '19200-RDV-J01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '19200-RDV-J01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> water pump <b>19200-RDV-J01</b> (comes with its gasket), carried from this catalog\'s live 2018-2025 Odyssey entry (verified there from the Honda Dream Shop-derived 2019 Odyssey parts list and the genuine-parts timing kit listing with explicit Odyssey 2018-2023 fitment; the same pump is headlined for the SOHC Pilot / Ridgeline) and labelled carried for 2026, confirm by VIN. The pump is <b>timing-belt driven</b> and sits behind the belt — the 2026 manual\'s Maintenance Minder sub item 4 pairs the belt with \'inspect water pump\' (verified for 2026 this run), and the standard job replaces it with the belt, tensioner and idler rather than paying the labor twice. Coolant is Honda Type 2 (see that entry; 2026 change capacity 1.70 US gal including the reserve tank). No verified specific listing yet — grey rows.'
+}
+], [6199,6603,15159,15191,18470]);
+RPF_REGISTER("g|1150", [
+{
+partId: 'differential-fluid', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
+title: 'Rear Axle Fluid — 2025 Chevrolet Blazer AWD (See Dealer; 150,000 Normal / 75,000 Severe)',
+oemBrand: 'GM spec', oemPart: 'Rear axle fluid (AWD) — grade and capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear axle fluid (AWD) — grade and capacity HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear axle fluid (AWD) — grade and capacity HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.327: rear axle (AWD) <b>See your dealer</b> — no grade/capacity, and no front-axle line was read in the table, so no gear oil is claimed for either. Intervals are real: <b>rear axle every 150,000 mi normal (p.323), 75,000 mi severe (p.324)</b>. Do not power wash output seals. Clutch/module equipment and any additive by VIN <b>NEEDS CONFIRMATION</b> before draining. Grey rows.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Buick', model: 'Encore GX', y0: 2025, y1: 2025,
+title: 'Rear Axle Fluid — 2025 Buick Encore GX AWD (See Dealer; 150,000 Normal / 75,000 Severe)',
+oemBrand: 'GM spec', oemPart: 'Rear axle fluid (AWD) — grade and capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear axle fluid (AWD) — grade and capacity HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear axle fluid (AWD) — grade and capacity HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.298: rear axle AWD <b>see your dealer</b>, no grade/capacity; p.294 <b>150,000 mi normal</b>, p.295 <b>75,000 mi severe</b>. No gear-oil viscosity or additive claimed from siblings/earlier years. Do not directly power wash transfer-case or axle output seals. Grey rows.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Cadillac', model: 'XT5', y0: 2025, y1: 2025,
+title: 'Rear Axle Fluid — 2025 Cadillac XT5 AWD (Grade HELD; 150,000 Normal / 75,000 Severe)',
+oemBrand: 'GM spec', oemPart: 'Rear axle fluid (AWD) — grade and capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear axle fluid (AWD) — grade and capacity HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear axle fluid (AWD) — grade and capacity HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Intervals are real, grade is absent: <b>rear axle every 150,000 mi normal (p.332), 75,000 mi severe (p.333)</b>, but p.336 prints no axle fluid and p.339 no capacity — so no Dexron LS / clutch fluid from the 2017 entries is claimed for 2025. Clutch/module equipment, separate clutch fluid and any additive <b>NEEDS CONFIRMATION</b> by VIN before draining. Grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
+title: 'Rear Axle Fluid — 2026 Chevrolet Blazer AWD (2026 Grade and Capacity HELD)',
+oemBrand: 'GM spec', oemPart: 'Rear axle fluid (AWD) — grade and capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear axle fluid (AWD) — grade and capacity HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear axle fluid (AWD) — grade and capacity HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> the 2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) Recommended Fluids table (p.324) lists the rear axle (all-wheel drive) only as <b>see your dealer</b> — no grade or capacity is printed, so none is printed here. Verified schedule context (p.320): change rear axle fluid if equipped with AWD every <b>150,000 mi normal service / 75,000 mi severe service</b>, with the power-wash warning for the axle output seals quoted on the transfer case entry. FWD cars have no rear axle to service. Grey rows are placeholders only.'
+}
+], [12383,12414,12657,22816]);
+RPF_REGISTER("g|1214", [
+{
+partId: 'oil-drain-plug-gasket', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
+title: 'Oil Drain Plug Washer \u2014 2025 Frontier (New Washer Every Change)',
+oemBrand: 'Nissan spec', oemPart: 'Drain plug washer (each) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Drain plug washer (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Drain plug washer (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.436-437: reinstall drain plug with a <b>new washer, 22-29 ft-lb</b>; spin-on filter 11-15 ft-lb, more than 2/3 turn past resistance, old gasket material removed. Oil p.497 (live oil entry): <b>0W-20 SP recommended; if unavailable synthetic 0W-20 SP GF-6A may be used — no 5W-30 alternative printed</b>, 5 L / 5-1/4 qt with filter. Skid plate / Type A or B access cover if equipped pp.434-436. Washer size/number HELD. Grey rows.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Oil Drain Plug Washer — 2025 Sentra (New Washer Every Change)',
+oemBrand: 'Nissan spec', oemPart: 'Drain plug washer (each) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Drain plug washer (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Drain plug washer (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.457: <b>new washer, drain plug 22-29 ft-lb; filter 11-15 ft-lb, more than 2/3 turn past resistance</b>, old gasket material removed, under-engine protector reinstalled p.458. P.516 oil (live entry): 0W-20 SP, synthetic 0W-20 GF-6A SP fallback, 4.1 L / 4-3/8 qt with filter. Washer number not printed here — HELD in this entry. Grey rows.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Nissan', model: 'Armada', engine: '3.5L', y0: 2025, y1: 2025,
+title: 'Oil Drain Plug Washer — 2025 Nissan Armada 3.5L (New Washer At Every Oil Change) — Number HELD',
+oemBrand: 'Nissan spec', oemPart: 'Drain plug washer (each) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Drain plug washer (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Drain plug washer (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Armada Owner Manual p.534: the drain plug is re-installed <b>with a new washer</b> at every oil change, and the caution on the same page says to remove any old gasket material left on the sealing surface or an oil leak and engine damage can follow. Washer size, material and Nissan number are not printed — HELD by VIN. Treat the washer as a one-time-use part on this engine; the V8 car\'s washer is not assumed to fit. Grey rows.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Nissan', model: 'Murano', engine: '2.0L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Oil Drain Plug Washer — 2026 Nissan Murano 2.0L VC-Turbo (New Washer Every Change, 22–29 ft-lb)',
+oemBrand: 'Nissan spec', oemPart: 'Drain plug washer (each) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Drain plug washer (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Drain plug washer (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.493, direct: <b>clean and re-install the drain plug with a new washer</b>, drain plug tightening torque <b>22 to 29 ft-lb (29.4 to 39.2 N·m)</b> — the washer is a one-time-use part on every oil change on this car. Washer part number HELD (the book prints none); do not reuse the old washer or borrow a V6-car washer number. Grey rows.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Nissan', model: 'Pathfinder', engine: '3.5L V6', y0: 2026, y1: 2026,
+title: 'Oil Drain Plug Washer — 2026 Nissan Pathfinder 3.5L V6 (HELD — Washer Number and Torque Not Read)',
+oemBrand: 'Nissan spec', oemPart: 'Drain plug washer (each) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Drain plug washer (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Drain plug washer (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no R53 owner-book page read this run states the drain-plug washer or its torque, so neither a washer number nor a torque is printed — unlike the Murano, whose 2026 book prints both (Batch 985); that car\'s washer practice is <b>not borrowed</b> across models. Treat the washer as a replace-at-service audit item and confirm its number by VIN. Grey rows are placeholders only.'
+}
+], [13087,13253,14781,21841,21954]);
+RPF_REGISTER("g|1586", [
+{
+partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Chevrolet Colorado (13.3 in / 337 mm, Verified for 2026 in Chevrolet Pressroom — Rotor Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'Rear disc 13.3 in (337 mm) diameter — rotor number HELD',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Rear disc 13.3 in (337 mm) diameter — rotor number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Rear disc 13.3 in (337 mm) diameter — rotor number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>dimensions verified for 2026, number held</b>: Chevrolet Pressroom\'s 2026 specifications print <b>brake rotor size 13.3 / 337 (rear)</b> — the same rear size as the 2023-2025 truck. The rear rotor part number was HELD at 2023-2025 scope in this catalog and no 2026 GM catalog line verified one this run, so it stays HELD — measure the disc coming off and confirm by VIN. The rear calipers work with the <b>electric parking brake</b> (the 2026 manual\'s Electric Parking Brake section) — use the service procedure, never force a piston back. Axle pairs. Grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'GMC', model: 'Canyon', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 GMC Canyon (13.3 in / 337 mm Per 2026 Canyon Specification Data Read This Run — Rotor Number HELD)',
+oemBrand: 'GMC spec', oemPart: 'Rear disc 13.3 in (337 mm) diameter — rotor number HELD',
+rows: [
+{ brand: 'GMC spec', part: 'Rear disc 13.3 in (337 mm) diameter — rotor number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'Rear disc 13.3 in (337 mm) diameter — rotor number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>dimensions read for 2026, number held</b>: 2026 Canyon specification data read first-hand this run prints <b>rear brake rotor diameter 13.3 in</b> on the same 4-wheel disc / DuraLife system verified in GM order data. The rear rotor part number was not verified in a GMC catalog line this run, so it stays HELD — measure the disc coming off and confirm by VIN. The rear calipers work with the <b>electric parking brake</b> (the 2026 manual\'s Electric Parking Brake section) — use the service procedure, never force a piston back. Axle pairs. Grey rows.'
+}
+], [19025,20284]);
+RPF_REGISTER("g|1593", [
+{
+partId: 'tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
+title: 'Tires by Size — 2026 GMC Yukon (275/60R20, 275/50R22, 285/40R24 — Verified for 2026 in GMC Pressroom Specifications)',
+oemBrand: 'GMC spec', oemPart: '275/60R20 · 275/50R22 · 285/40R24 — cold pressure on the door-jamb label',
+rows: [
+{ brand: 'GMC spec', part: '275/60R20 / 275/50R22 / 285/40R24', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: '275/60R20 / 275/50R22 / 285/40R24', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon specifications (read first-hand this run) print tire sizes <b>275/60R20, 275/50R22 and 285/40R24</b> — the same three sizes the refreshed 2025 truck introduced, now verified on GMC\'s own 2026 page. AT4 trucks wear the 20-in size as an all-terrain fitment. <b>Cold pressure is not printed here</b> — it lives on the Tire and Loading Information label in YOUR truck\'s driver door opening, and it splits by size and load. <b>XL trap, disclosed:</b> these are Yukon (short-wheelbase) fitments as printed on the shared Yukon/Yukon XL page; nothing here is scoped to the Yukon XL model entry. Grey rows.'
+},
+{
+partId: 'tire', make: 'GMC', model: 'Yukon XL', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
+title: 'Tires by Size — 2026 GMC Yukon XL (275/60R20, 275/50R22, 285/40R24 — Verified for 2026 in GMC Pressroom Specifications)',
+oemBrand: 'GMC spec', oemPart: '275/60R20 / 275/50R22 / 285/40R24 — cold pressure on the door-jamb label',
+rows: [
+{ brand: 'GMC spec', part: '275/60R20 / 275/50R22 / 285/40R24 — cold pressure on the door-jamb label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: '275/60R20 / 275/50R22 / 285/40R24 — cold pressure on the door-jamb label', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>275/60R20, 275/50R22 and 285/40R24</b> for the combined Yukon/Yukon XL line. <b>XL note:</b> the sheet does not split tire sizes by wheelbase, but the XL\'s longer wheelbase DOES change the turning circle (13.2 m on 20/22-in, 13.6 m on 24-in, against 12.0/12.4 m short) — a wheelbase effect, disclosed rather than hidden. The Tire and Loading Information placard on YOUR driver\'s door jamb governs size and cold pressure. Grey rows are placeholders only.'
+}
+], [19109,21252]);
+RPF_REGISTER("g|1801", [
+{
+partId: 'coolant-reservoir', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
+title: 'Coolant Reservoir — 2026 Genesis GV70 (Number HELD)',
+oemBrand: 'Hyundai/Genesis (OEM)', oemPart: 'Coolant Reservoir (by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai/Genesis (OEM)', part: 'Coolant Reservoir (by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai/Genesis (OEM)', part: 'Coolant Reservoir (by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a part number for this item on the 2026 car. Reservoir numbers are HELD by VIN — engine and intercooler circuits are separate on these turbo engines, so confirm which reservoir the car needs before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'coolant-reservoir', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Coolant Reservoir — 2026 Hyundai Ioniq 6 N (Number HELD)',
+oemBrand: 'Hyundai spec', oemPart: 'Coolant reservoir (by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Coolant reservoir (by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Coolant reservoir (by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a reservoir part number for the 2026 N car. Reservoir numbers HELD by VIN; cap pressure and tank shape are read from the part on the car, never from the standard car book. Grey rows are placeholders only.'
+}
+], [22389,22473]);
+RPF_REGISTER("g|1893", [
+{
+partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Mercedes-Benz EQS SUV (CR2032 3 V — CARRIED From The Live 2023–2025 Layer)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'CR 2032 3 V (one cell) — CARRIED from 2023-2025 layer, not 2026-verified',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'CR 2032 3 V (one cell) — CARRIED from 2023-2025 layer, not 2026-verified', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'CR 2032 3 V (one cell) — CARRIED from 2023-2025 layer, not 2026-verified', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQS SUV manual was read this run, so this cell is carried from the live 2023–2025 Mercedes-Benz EQS SUV layer, where the EQS SUV Operator\'s Manual\'s \'Replacing the key battery\' section is explicit in its Requirements: \' <b>You require a CR 2032 3 V cell battery</b>\' — remove the emergency key, press it into the opening to lift the cover, tap the old cell out against your palm, and \' <b>insert the new battery with the positive pole facing upwards</b>\' using a lint-free cloth. Mercedes-Benz recommends having the battery replaced at a qualified specialist workshop, and warns that button cells are a fatal swallowing hazard for children. A weak cell shows up as the key no longer locking or unlocking the vehicle; check it with the key\'s indicator lamp first. <b>Lineup flag:</b> carried across the 450/580-to-400/550/680 lineup rename — read the code stamped on the cell that comes out of YOUR key and match it exactly. <b>Trap:</b> this cell is printed from the EQS SUV\'s own manual (X296) — the EQS sedan is a different book whose text never names a cell, and no figure was taken from the sedan in either direction. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQE SUV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Vehicle Key Battery — 2026 Mercedes-Benz EQE SUV (CR 2032 3 V — CARRIED From The Live 2023–2025 Layer)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'CR 2032 3 V (one cell) — CARRIED from 2023-2025 layer, not 2026-verified',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'CR 2032 3 V (one cell) — CARRIED from 2023-2025 layer, not 2026-verified', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'CR 2032 3 V (one cell) — CARRIED from 2023-2025 layer, not 2026-verified', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this cell is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s \'Replacing the key battery\' section states its Requirements plainly: \' <b>You require a CR 2032 3 V cell battery</b>\' — remove the emergency key, use it to open the cover, tap the old cell out, and fit the new cell with the <b>positive pole facing upwards</b>, handled with a lint-free cloth. Mercedes-Benz recommends replacement at a qualified specialist workshop, and the manual\'s danger warning is not decoration: a swallowed button cell can cause severe internal burns within two hours — keep cells away from children and get medical help immediately if one is swallowed. <b>Asymmetry trap, stated plainly:</b> this SUV\'s book names CR2032, so this entry carries it; the EQE SEDAN\'s book retrieved in its own layer never names a cell, so the sedan\'s key entry stays HELD — do not harmonise the two entries in either direction, and do not treat a family claim (\'all EQ keys take CR2032\') as a source for either car. Grey rows.'
+}
+], [24103,24143]);
+RPF_REGISTER("g|1916", [
+{
+partId: 'washer-fluid', make: 'BMW', model: 'X7', y0: 2024, y1: 2024,
+title: 'Windshield Washer Fluid — 2024 BMW X7 (BMW Windshield Washer Concentrate Or Equivalent, One Tank — Minimum Fill 0.4 US gal / 2 Liters, Book pp.376-377 — Verified For 2024)',
+oemBrand: 'BMW spec', oemPart: 'BMW Windshield Washer Concentrate or the equivalent — recommended minimum fill quantity 0.4 US gal / 2 liters; total reservoir capacity NOT printed in the 2024 book, see companion',
+rows: [
+{ brand: 'BMW spec', part: 'BMW Windshield Washer Concentrate or the equivalent — recommended minimum fill quantity 0.4 US gal / 2 liters; total reservoir capacity NOT printed in the 2024 book, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'BMW Windshield Washer Concentrate or the equivalent — recommended minimum fill quantity 0.4 US gal / 2 liters; total reservoir capacity NOT printed in the 2024 book, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X7 Owner\'s Manual (part no. 01405A7B198 - II/23), washer fluid, pp.376-377</b> — <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>, follow the usage instructions on the container, <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>, the reservoir is in the <b>engine compartment</b>, add fluid only with the engine cooled down, do not mix different concentrates or antifreeze, and silicon-containing additives can damage the wash system. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined (the 2025 book likewise prints no total — agreement in posture, not a carry). US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
+},
+{
+partId: 'washer-fluid', make: 'BMW', model: 'X5', y0: 2024, y1: 2024,
+title: 'Windshield Washer Fluid — 2024 BMW X5 (BMW Windshield Washer Concentrate Or Equivalent, One Tank — Minimum Fill 0.4 US gal / 2 Liters, Book pp.369-370 — Verified For 2024)',
+oemBrand: 'BMW spec', oemPart: 'BMW Windshield Washer Concentrate or the equivalent — recommended minimum fill quantity 0.4 US gal / 2 liters; total reservoir capacity NOT printed in the 2024 book, see companion',
+rows: [
+{ brand: 'BMW spec', part: 'BMW Windshield Washer Concentrate or the equivalent — recommended minimum fill quantity 0.4 US gal / 2 liters; total reservoir capacity NOT printed in the 2024 book, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'BMW Windshield Washer Concentrate or the equivalent — recommended minimum fill quantity 0.4 US gal / 2 liters; total reservoir capacity NOT printed in the 2024 book, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
+}
+], [25078,25107]);

@@ -1,0 +1,396 @@
+RPF_REGISTER("infiniti|q50", [
+{
+partId: 'timing-chain-kit', make: 'Infiniti', model: 'Q50', y0: 2016, y1: 2021,
+title: 'Timing Chain Kit — 2016–2021 Infiniti Q50 (3.0L VR30DDTT Twin-Turbo V6)',
+oemBrand: 'Nissan (OEM reference)', oemPart: '13028-5CA0A',
+rows: [
+{ brand: 'DNJ', part: 'TK4485WP', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DNJ', part: 'TK4485WP', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'DNJ', part: 'TK4485', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DNJ', part: 'TK4485', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'TSU / Camellia', part: 'W0133-2793356', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'TSU / Camellia', part: 'W0133-2793356', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'For the <b>3.0L twin-turbo (VR30DDTT)</b> engine only — it does <b>not</b> fit the 2.0L turbo Q50 (a Mercedes-built engine) or the older 3.5L / 3.7L VQ cars, and the timing kits sold for those VQ engines (Cloyes, Melling and others) do <b>not</b> fit this engine. <b>DNJ is the only quality aftermarket kit made for the VR30</b> — first pick is the <b>TK4485WP</b>, the full kit with the water pump; the <b>TK4485</b> is the same kit without the pump. The TSU / Camellia row is the camshaft chain by itself (Japanese-made; the engine uses two, one per bank). The Nissan number above (<b>13028-5CA0A</b>, the cam chain) is the factory fitment reference. <b>One thing no kit includes, from any brand: the gaskets and seals for this job.</b> There is no formed front-cover gasket for this engine — the cover is sealed with liquid gasket (RTV) from the factory — and the valve cover gaskets and front crank seal this job disturbs are not bundled in any kit, so plan on those separately. The kits also leave out the VVT cam gears and solenoids, which are inspected and reused unless worn. Amazon and eBay do not carry these kits, so the store slots show <b>No Listing Yet</b> instead of a link — the kits are sold through regular parts catalogs.'
+},
+{
+partId: 'engine-oil', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Engine Oil — Infiniti Q50 (5W-30 V6 / 0W-20 VR30 / MB 229.5 2.0t — pick your engine inside)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Motor Oil (grade by engine — see options)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '5W-30 (3.7L / 3.5L Hybrid)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '5W-30 (3.7L / 3.5L Hybrid)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine does your Q50 have?',
+helpText: 'Three different factory oil specs by engine — do not carry one engine\'s grade or capacity to another.',
+options: [
+{ label: '2014–2015 3.7L / Hybrid 3.5L — 5W-30, 5-1/8 qt with filter', useEntry: true },
+{ label: '2016+ 3.0t VR30 — 0W-20, 5-1/8 qt 2WD / 5-3/4 qt AWD', oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Motor Oil 0W-20 SN',
+rows: [
+{ brand: 'Nissan (OEM)', part: '0W-20 SN (VR30)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '0W-20 SN (VR30)', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'VR30 per the 2017 Q50 manual: <b>0W-20 SN</b>, <b>5-1/8 qt (4.8 L) 2WD / 5-3/4 qt (5.4 L) AWD</b> with filter. <b>Conflict disclosed:</b> a secondary aggregator\'s 6.2 qt figure for 2020–2022 is rejected — the factory manual controls; a 2020+ manual re-check is flagged in the research notes before extending the capacity claim by year.' },
+{ label: '2016–2019 2.0t — MB 229.5 0W-30, 6-5/8 qt 2WD / 7 qt AWD', oemBrand: 'Nissan (OEM)', oemPart: 'MB 229.5, SAE 0W-30',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'MB 229.5 0W-30 (2.0t)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'MB 229.5 0W-30 (2.0t)', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The Mercedes-sourced 2.0t takes <b>MB 229.5 oil (0W-30 headline; 0W-40 / 5W-30 / 5W-40 in the same approval)</b> per the 2017 manual — not Nissan 0W-20 or 5W-30.' }
+]
+},
+companion: 'Spec entry — the Q50 manuals specify: 3.7L and 3.5L Hybrid <b>5W-30, 5-1/8 qt (4.9 L) with filter</b>; VR30 and 2.0t are in the options above. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Coolant / Antifreeze — Infiniti Q50 (Nissan Long Life Blue — 2.0t EXCEPTION inside)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Long Life Antifreeze/Coolant (blue, pre-diluted)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Long Life Coolant (blue)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Long Life Coolant (blue)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine does your Q50 have?',
+helpText: 'The 2.0t is the exception — its manual specifies a different coolant entirely. Capacities also split by engine and, on the VR30, by grade.',
+options: [
+{ label: '3.7L / 3.5L Hybrid — Nissan Blue, 11-1/2 qt (hybrid inverter +2-1/2 qt)', useEntry: true },
+{ label: '3.0t VR30 — Nissan Blue, 9-1/4 qt (Sport 10-7/8 qt) + intercooler 3-3/8 qt', oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Long Life Coolant (blue) — VR30',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Long Life Coolant (blue)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Long Life Coolant (blue)', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'VR30 per the 2017 manual: engine <b>9-1/4 qt standard/premium, 10-7/8 qt Sport grade</b>, plus a separate <b>intercooler circuit 3-3/8 qt</b> — same Nissan Blue coolant.' },
+{ label: '2.0t ONLY — BASF Glysantin G48, 9-1/2 qt (NOT Nissan Blue)', oemBrand: 'Nissan (OEM)', oemPart: 'BASF Glysantin G48 or equivalent (2.0t only)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Glysantin G48 (2.0t)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Glysantin G48 (2.0t)', price: '—', where: 'eBay', nolisting: true }
+],
+note: '<b>Exception:</b> the 2017 manual specifies <b>BASF Glysantin G48</b> for the Mercedes-sourced 2.0t — do not fill this engine with Nissan Blue on assumption.' }
+]
+},
+companion: 'The Q50 manuals specify <b>pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue)</b> for every engine except the 2.0t (see options). The Nissan bottle number 999MP-L25500P is <b>HELD</b> — it was not seen on a primary page in this pass, so it is not printed as verified. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Transmission Fluid — Infiniti Q50 (Nissan Matic S ATF ONLY)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Matic S ATF',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Matic S ATF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Matic S ATF', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry with a <b>correction to a common assumption</b>: the Q50 manuals specify <b>Genuine Nissan Matic S ATF only</b> for the 7-speed automatic — do not mix, non-equivalent fluid may damage the transmission. <b>Matic J is NOT this car\'s ATF — it is the AWD transfer-case fluid</b> (see the differential-fluid entry). The manuals state no ATF capacity. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Differential + Transfer Fluid — Infiniti Q50 (rear 75W-90 synth / front 80W-90 / transfer Matic J)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Nissan Differential Oil Hypoid Super-S GL-5 75W-90 (rear)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Differential Oil (specs in note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Differential Oil (specs in note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Q50 manuals specify: rear differential <b>Nissan Differential Oil Hypoid Super-S GL-5 synthetic 75W-90</b>; front differential (AWD) <b>Hypoid Super GL-5 80W-90</b> conventional or API GL-5 80W-90; transfer case (AWD) <b>Genuine Nissan Matic J ATF only</b>. The manuals state no capacities for these units. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Brake Fluid — Infiniti Q50 (DOT 3)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Super Heavy Duty Brake Fluid (DOT 3)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Super Heavy Duty DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Super Heavy Duty DOT 3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Q50 manuals specify <b>Genuine Nissan Super Heavy Duty Brake Fluid or equivalent DOT 3</b>. No volume is stated in the manuals. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Key Fob Battery — Infiniti Q50 (CR2032)',
+oemBrand: 'Infiniti spec', oemPart: 'CR2032',
+rows: [
+{ brand: 'Infiniti spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Q50 manuals state the Intelligent Key takes <b>CR2032 or equivalent</b>, + side toward the bottom of the case. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Wiper Blades — Infiniti Q50 (26 in / 17 in)',
+oemBrand: 'Bosch (maker data)', oemPart: '26 in driver / 17 in passenger',
+rows: [
+{ brand: 'Bosch', part: '26 in / 17 in (sizes in note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: '26 in / 17 in (sizes in note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Bosch catalog data lists <b>26 in driver, 17 in passenger</b> for the Q50 (confirmed for 2021 and 2023 in Bosch listings); no rear blade. Nissan OEM blade numbers are HELD — sizes only are printed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Oil Filter — Infiniti Q50 V6 Cars (15208-65F0E — NOT the 2.0t)',
+oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+rows: [
+{ brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
+{ brand: 'Nissan (OEM)', part: '15208-65F0E', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — Nissan <b>15208-65F0E</b> for the 3.7L, 3.5L Hybrid and 3.0t VR30 cars, confirmed for the Q50 by name in Purolator and ECOGARD maker catalog fitments. <b>Flagged:</b> both confirmations are filter-maker catalogs, not a Nissan EPC page — an EPC confirmation is still wanted. <b>Trap:</b> the 2.0t takes a different, Mercedes-sourced filter — HELD, do not apply 65F0E to it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Front Brake Pads (Standard) — Infiniti Q50 (Brembo P 56 106 — OEM number HELD)',
+oemBrand: 'Brembo (maker data)', oemPart: 'Brembo P 56 106 (FMSI D1736)',
+rows: [
+{ brand: 'Brembo', part: 'P 56 106', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: 'P 56 106', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Maker row carries this entry: <b>Brembo\'s own catalog</b> number <b>P 56 106</b> (Akebono system, FMSI D1736 shape) for the standard (non-Sport) Q50 front brake. <b>OEM number HELD:</b> D1060-4GA0A / -4GA5A / -4CC0A all appear in cross lists and no EPC source separates them, so none is printed as the Q50 number. <b>Sport / Red Sport cars are different</b> (Akebono 4-piston, 355 mm discs) — their pad number is held entirely; do not use this pad on a Sport. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Front Brake Rotors (Standard) — Infiniti Q50 (320 mm x 28 mm — OEM number HELD)',
+oemBrand: 'Brembo (maker data)', oemPart: '320 mm x 28 mm vented (OEM number HELD)',
+rows: [
+{ brand: 'Brembo', part: '320 mm x 28 mm (number held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: '320 mm x 28 mm (number held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Dimensional entry — the standard Q50 front disc is <b>320 mm diameter x 28 mm, vented</b> (Brembo dimensional data, corroborated by Infiniti trim specs at 12.6 in). <b>OEM number HELD</b> between 40206-4GA0A and 40206-3JA0A in cross data. <b>Sport cars take a 355 mm x 32 mm disc</b> (cross-verified to 40206-JL00A in two catalogs) — measure your disc before ordering. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Spark Plugs — Infiniti Q50 (ALL engines HELD — conflict, see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Plug numbers HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Spark plugs (numbers held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Spark plugs (numbers held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no plug is printed for any Q50 engine yet, on purpose:</b> the VR30 candidates conflict (22401-5CA1D in secondary guides and an NGK cross vs 22401-4GA1C / NGK DILKAR8K9G claimed for 2022–2024, with conflicting gaps), and the 3.7L / Hybrid / 2.0t candidates come from sibling-car applications, not a Q50 primary listing. No NGK-own or Nissan EPC page naming a Q50 plug was retrieved. <b>Confirm by VIN at an Infiniti dealer.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Cabin Air Filter — Infiniti Q50 (OEM number HELD — conflict, see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'OEM number HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Cabin air filter (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Cabin air filter (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — OEM claims conflict across maker crosses (B7277-1CA0A / -1CA1A in WIX data for the V6 cars vs 27277-EG025 in a FRAM cross vs 27277-4HH0A for the 2.0t in WIX data), suggesting a year/engine split no primary source retrieved resolves. <b>No number is printed as verified — confirm by VIN.</b> No verified specific listing yet — grey rows.'
+},
+// Batch 613: Infiniti Q50 VR30 depth — built 2026-12-10.
+{
+partId: 'fuel', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2017, y1: 2017,
+title: 'Fuel — 2017 Infiniti Q50 3.0L VR30DDTT (91 AKI Minimum Premium, 20 gal)',
+oemBrand: 'Infiniti spec', oemPart: 'Unleaded premium, at least 91 AKI (RON 96); 76 L (20 US gal)',
+rows: [
+{ brand: 'Infiniti spec', part: '91 AKI premium', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: '91 AKI premium', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 Q50 owner manual (Infiniti USA) pp.10-2, 10-4: <b>at least 91 AKI (RON 96)</b>, 93 AKI (RON 98) recommended for maximum performance; capacity <b>76 L / 20 US gal / 16-5/8 Imperial gal</b>. Temporary 87 AKI only if premium unavailable, partial fill, avoid full throttle. Ethanol: <b>Do not use E-15 or E-85 fuel</b> (2017 wording) — wording is year-specific, not harmonized. VR30 only, not 2.0T/3.7/hybrid. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2019, y1: 2019,
+title: 'Fuel — 2019 Infiniti Q50 3.0L VR30DDTT (91 AKI Minimum Premium, 20 gal)',
+oemBrand: 'Infiniti spec', oemPart: 'Unleaded premium, at least 91 AKI (RON 96); 76 L (20 US gal)',
+rows: [
+{ brand: 'Infiniti spec', part: '91 AKI premium', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: '91 AKI premium', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2019 Q50 owner manual (Infiniti TechInfo) pp.10-2, 10-4 explicitly for VR30DDTT: <b>at least 91 AKI (RON 96)</b>, 93 AKI (RON 98) recommended for maximum performance; capacity <b>76 L / 20 US gal / 16-5/8 Imperial gal</b>. Temporary 87 AKI only if premium unavailable, partial fill, avoid full throttle. Ethanol: do not use fuel with <b>more than 15 percent ethanol</b> — wording is year-specific, not harmonized. VR30 only, not 2.0T/3.7/hybrid. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2022, y1: 2022,
+title: 'Fuel — 2022 Infiniti Q50 3.0L VR30DDTT (91 AKI Minimum Premium, 20 gal)',
+oemBrand: 'Infiniti spec', oemPart: 'Unleaded premium, at least 91 AKI (RON 96); 76 L (20 US gal)',
+rows: [
+{ brand: 'Infiniti spec', part: '91 AKI premium', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: '91 AKI premium', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2022 Q50 owner manual (Infiniti Canada host, US/Canadian content) pp.10-2, 10-4: <b>at least 91 AKI (RON 96)</b>, 93 AKI (RON 98) recommended for maximum performance; capacity <b>76 L / 20 US gal / 16-5/8 Imperial gal</b>. Temporary 87 AKI only if premium unavailable, partial fill, avoid full throttle. Ethanol: do not use fuel with <b>more than 15 percent ethanol</b> — wording is year-specific, not harmonized. VR30 only, not 2.0T/3.7/hybrid. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Infiniti', model: 'Q50', y0: 2017, y1: 2017,
+title: 'Wheel Nut Torque — 2017 Infiniti Q50 (80 ft-lb / 108 Nm)',
+oemBrand: 'Infiniti spec', oemPart: '80 ft-lb (108 N·m)',
+rows: [
+{ brand: 'Infiniti spec', part: '80 ft-lb (108 N·m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: '80 ft-lb (108 N·m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 Q50 owner manual (Infiniti USA) pp.8-42 to 8-43: <b>wheel nut tightening torque 80 ft-lb (108 N·m)</b>, with a torque wrench. Retighten after 600 miles (1,000 km), including after a flat. Manual gives no thread, seat, hex size or nut part number — none invented here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Infiniti', model: 'Q50', y0: 2019, y1: 2019,
+title: 'Wheel Nut Torque — 2019 Infiniti Q50 (80 ft-lb / 108 Nm)',
+oemBrand: 'Infiniti spec', oemPart: '80 ft-lb (108 N·m)',
+rows: [
+{ brand: 'Infiniti spec', part: '80 ft-lb (108 N·m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: '80 ft-lb (108 N·m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2019 Q50 owner manual (Infiniti TechInfo) p.8-42: <b>wheel nut tightening torque 80 ft-lb (108 N·m)</b>, with a torque wrench. Retighten after 600 miles (1,000 km), including after a flat. Manual gives no thread, seat, hex size or nut part number — none invented here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Infiniti', model: 'Q50', y0: 2022, y1: 2022,
+title: 'Wheel Nut Torque — 2022 Infiniti Q50 (80 ft-lb / 108 Nm)',
+oemBrand: 'Infiniti spec', oemPart: '80 ft-lb (108 N·m)',
+rows: [
+{ brand: 'Infiniti spec', part: '80 ft-lb (108 N·m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: '80 ft-lb (108 N·m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2022 Q50 owner manual (Infiniti Canada host, US/Canadian content) pp.8-34 to 8-35 and 8-39 to 8-40: <b>wheel nut tightening torque 80 ft-lb (108 N·m)</b>, with a torque wrench. Do not use oil or grease on studs or nuts. Manual gives no thread, seat, hex size or nut part number — none invented here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Infiniti', model: 'Q50', y0: 2017, y1: 2017,
+title: 'Tires — 2017 Infiniti Q50 (Factory Sizes, 35 PSI Cold — Match Placard)',
+oemBrand: 'Infiniti spec', oemPart: 'P225/55RF17 95V; P245/40RF19 94V; 245/40RF19 94W; Front 245/40R19 94Y / Rear 265/35R19 94W; Front 245/40RF19 94W / Rear 265/35RF19 94W',
+rows: [
+{ brand: 'Infiniti spec', part: 'P225/55RF17 95V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'P225/55RF17 95V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 Q50 owner manual (Infiniti USA) p.10-11: all conventional sizes <b>35 PSI (240 kPa) cold</b> — P225/55RF17 95V; P245/40RF19 94V; 245/40RF19 94W; Front 245/40R19 94Y / Rear 265/35R19 94W; Front 245/40RF19 94W / Rear 265/35RF19 94W. Wheels 17x7.5J +45, 19x8.5J +50, 19x9J +47, 19x9.5J +50. No 18-inch size in the 2017 table; one staggered set is non-run-flat R19, RF is run-flat. <b>Table is not mapped by grade or engine</b> (2017/2019 manuals also cover 2.0T), so do not assign a size to Luxe/Sport/Red Sport from this alone — match the driver-pillar placard. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Infiniti', model: 'Q50', y0: 2019, y1: 2019,
+title: 'Tires — 2019 Infiniti Q50 (Factory Sizes, 35 PSI Cold — Match Placard)',
+oemBrand: 'Infiniti spec', oemPart: 'P225/55RF17 95V; P225/50RF18 94V; P245/40RF19 94V; 245/40RF19 94W; Front 245/40R19 94Y / Rear 265/35R19 94W; Front 245/40RF19 94W / Rear 265/35RF19 94W',
+rows: [
+{ brand: 'Infiniti spec', part: 'P225/55RF17 95V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'P225/55RF17 95V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2019 Q50 owner manual (Infiniti TechInfo) p.10-12: all conventional sizes <b>35 PSI (240 kPa) cold</b> — P225/55RF17 95V; P225/50RF18 94V; P245/40RF19 94V; 245/40RF19 94W; Front 245/40R19 94Y / Rear 265/35R19 94W; Front 245/40RF19 94W / Rear 265/35RF19 94W. Wheels add 18x7.5J +45 to the 17/19-inch wheels. Staggered cars cannot rotate front-to-rear and a rear wheel must never go on the front. <b>Table is not mapped by grade or engine</b> (2017/2019 manuals also cover 2.0T), so do not assign a size to Luxe/Sport/Red Sport from this alone — match the driver-pillar placard. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Infiniti', model: 'Q50', y0: 2022, y1: 2022,
+title: 'Tires — 2022 Infiniti Q50 (Factory Sizes, 35 PSI Cold — Match Placard)',
+oemBrand: 'Infiniti spec', oemPart: 'P225/55RF17 95V; P225/50RF18 94V; P245/40RF19 94V; 245/40RF19 94W; Front 245/40RF19 94W / Rear 265/35RF19 94W',
+rows: [
+{ brand: 'Infiniti spec', part: 'P225/55RF17 95V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'P225/55RF17 95V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2022 Q50 owner manual (Infiniti Canada host, US/Canadian content) p.10-9: all conventional sizes <b>35 PSI (240 kPa) cold</b> — P225/55RF17 95V; P225/50RF18 94V; P245/40RF19 94V; 245/40RF19 94W; Front 245/40RF19 94W / Rear 265/35RF19 94W. Wheels 17x7.5J +45, 18x7.5J +45, 19x8.5J +50, 19x9J +47, 19x9.5J +50. <b>2022 table drops</b> the 2017/2019 non-run-flat staggered R19 set. <b>Table is not mapped by grade or engine</b> (2017/2019 manuals also cover 2.0T), so do not assign a size to Luxe/Sport/Red Sport from this alone — match the driver-pillar placard. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Infiniti', model: 'Q50', y0: 2017, y1: 2017,
+title: 'Spare Tire — 2017 Infiniti Q50 If So Equipped (T145/70R18 107M)',
+oemBrand: 'Infiniti spec', oemPart: 'T145/70R18 107M, 60 PSI (420 kPa); wheel 18x4T offset 0',
+rows: [
+{ brand: 'Infiniti spec', part: 'T145/70R18 107M', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'T145/70R18 107M', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 Q50 owner manual (Infiniti USA) pp.10-11, 8-46: T-type spare <b>T145/70R18 107M at 60 PSI (420 kPa)</b>, 18x4T wheel offset 0, temporary use, no TPMS. <b>If so equipped — not standard on every car.</b> Not carried into 2022: that manual has no spare row and says jacking tools are not standard. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Infiniti', model: 'Q50', y0: 2019, y1: 2019,
+title: 'Spare Tire — 2019 Infiniti Q50 If So Equipped (T145/70R18 107M)',
+oemBrand: 'Infiniti spec', oemPart: 'T145/70R18 107M, 60 PSI (420 kPa); wheel 18x4T offset 0',
+rows: [
+{ brand: 'Infiniti spec', part: 'T145/70R18 107M', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'T145/70R18 107M', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2019 Q50 owner manual (Infiniti TechInfo) pp.10-12, 8-45 to 8-46: T-type spare <b>T145/70R18 107M at 60 PSI (420 kPa)</b>, 18x4T wheel offset 0, temporary use, no TPMS, do not exceed 50 MPH (80 km/h), no chains, one spare maximum. <b>If so equipped — not standard on every car.</b> Not carried into 2022: that manual has no spare row and says jacking tools are not standard. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Infiniti', model: 'Q50', y0: 2017, y1: 2017,
+title: 'A/C Refrigerant — 2017 Infiniti Q50 (R-134a)',
+oemBrand: 'Nissan spec', oemPart: 'HFC-134a (R-134a); NISSAN A/C System Oil PAG or exact equivalent',
+rows: [
+{ brand: 'Nissan spec', part: 'R-134a', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'R-134a', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 Q50 owner manual (Infiniti USA) pp.10-3, 10-9: <b>HFC-134a (R-134a)</b>, PAG system oil or exact equivalent. <b>Charge amount HELD</b> — capacity table prints dashes; use the underhood A/C specification label. Do not carry into 2022, which is R-1234yf; changeover year was not read. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Infiniti', model: 'Q50', y0: 2019, y1: 2019,
+title: 'A/C Refrigerant — 2019 Infiniti Q50 (R-134a)',
+oemBrand: 'Nissan spec', oemPart: 'HFC-134a (R-134a); NISSAN A/C System Oil PAG or exact equivalent',
+rows: [
+{ brand: 'Nissan spec', part: 'R-134a', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'R-134a', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2019 Q50 owner manual (Infiniti TechInfo) pp.10-3, 10-10: <b>HFC-134a (R-134a)</b>, PAG system oil or exact equivalent. <b>Charge amount HELD</b> — capacity table prints dashes; use the underhood A/C specification label. Do not carry into 2022, which is R-1234yf; changeover year was not read. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Infiniti', model: 'Q50', y0: 2022, y1: 2022,
+title: 'A/C Refrigerant — 2022 Infiniti Q50 (R-1234yf — Not R-134a)',
+oemBrand: 'Nissan spec', oemPart: 'HFO-1234yf (R-1234yf); NISSAN A/C System Oil SP-A2 (PAG) or exact equivalent',
+rows: [
+{ brand: 'Nissan spec', part: 'R-1234yf', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'R-1234yf', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2022 Q50 owner manual (Infiniti Canada host, US/Canadian content) pp.10-3, 10-7: <b>HFO-1234yf (R-1234yf)</b>, SP-A2 PAG oil or exact equivalent — a <b>critical split from 2017/2019 R-134a</b>. Changeover year not read, so 2020/2021 are not claimed. <b>Charge amount HELD</b>; use the A/C specification label. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Infiniti', model: 'Q50', y0: 2017, y1: 2017,
+title: 'Exterior Light Bulbs — 2017 Infiniti Q50 (Mostly LED; Rear Turn WY21W, Plate W5W)',
+oemBrand: 'Infiniti spec', oemPart: 'Rear turn 21W WY21W; license plate 5W W5W; other listed exterior lights LED',
+rows: [
+{ brand: 'Infiniti spec', part: 'WY21W / W5W', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'WY21W / W5W', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 Q50 owner manual (Infiniti USA) p.8-31: headlight high/low, front turn, fog, parking, side markers, side turn, back-up, stop/tail and high-mounted stop are <b>LED with no bulb number</b>; replaceable numbered bulbs are <b>rear turn 21W WY21W and license plate 5W W5W</b>. Materially different from 2019/2022 all-LED charts. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Infiniti', model: 'Q50', y0: 2019, y1: 2019,
+title: 'Exterior Light Bulbs — 2019 Infiniti Q50 (All Listed Exterior Lights LED)',
+oemBrand: 'Infiniti spec', oemPart: 'LED — no owner-manual bulb numbers',
+rows: [
+{ brand: 'Infiniti spec', part: 'LED (no bulb number)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'LED (no bulb number)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2019 Q50 owner manual (Infiniti TechInfo) pp.8-30 to 8-31: <b>all listed exterior lights LED, bulb number dash</b> — headlights, turns, fog, parking/DRL, markers, back-up, tail/stop, license plate and high-mounted stop. Do not apply 2017 WY21W/W5W, and do not sell a generic bulb for these positions; assembly/module fitment needs catalog research. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Infiniti', model: 'Q50', y0: 2022, y1: 2022,
+title: 'Exterior Light Bulbs — 2022 Infiniti Q50 (All Listed Exterior Lights LED)',
+oemBrand: 'Infiniti spec', oemPart: 'LED — no owner-manual bulb numbers',
+rows: [
+{ brand: 'Infiniti spec', part: 'LED (no bulb number)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'LED (no bulb number)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2022 Q50 owner manual (Infiniti Canada host, US/Canadian content) p.8-23: <b>all listed exterior lights LED, bulb number dash</b> — headlights, turns, fog, parking/DRL, markers, back-up, tail/stop, license plate and high-mounted stop. Do not apply 2017 WY21W/W5W, and do not sell a generic bulb for these positions; assembly/module fitment needs catalog research. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2022, y1: 2022,
+title: 'Engine Specs — 2022 Infiniti Q50 VR30DDTT (2,997 cc, Timing Chain)',
+oemBrand: 'Infiniti spec', oemPart: 'VR30DDTT, 2,997 cm3, 86.0 x 86.0 mm, firing order 1-2-3-4-5-6',
+rows: [
+{ brand: 'Infiniti spec', part: 'VR30DDTT specs', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti spec', part: 'VR30DDTT specs', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2022 Q50 owner manual (Infiniti Canada host, US/Canadian content) p.10-8 (same table 2017 p.10-10, 2019 p.10-11): gasoline 4-cycle, 6-cylinder V-slanted 60 degrees, <b>86.0 x 86.0 mm, 2,997 cm3 (182.88 cu in), firing order 1-2-3-4-5-6, timing chain</b>; idle/timing no adjustment necessary. Table lists spark plug <b>DILKAR8K8G, 0.031 in (0.8 mm) gap</b> — flagged against the older held spark-plug entry for a catalog update, not duplicated as a plug entry here. No horsepower/compression/boost in this table — none added. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Infiniti', model: 'Q50', y0: 2022, y1: 2022,
+title: 'Windshield Washer Fluid — 2022 Infiniti Q50 (Nissan Concentrate or Equivalent)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Windshield Washer Concentrate Cleaner and Antifreeze or equivalent',
+rows: [
+{ brand: 'Nissan spec', part: 'Nissan washer concentrate', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Nissan washer concentrate', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2022 Q50 owner manual (Infiniti Canada host, US/Canadian content) pp.8-10 to 8-11, 10-3 (same type 2017/2019 p.10-3): <b>Genuine NISSAN Windshield Washer Concentrate Cleaner and Antifreeze or equivalent</b>; winter antifreeze per maker ratio, never engine coolant, never full-strength concentrate. <b>Capacity HELD</b> — tables print dashes. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Engine Air Filter — 2016–2022 Infiniti Q50 3.0L VR30DDTT (JS A202J)',
+oemBrand: 'JS Filters', oemPart: 'A202J (maker cross-reference includes Nissan 16546-30P00)',
+rows: [
+{ brand: 'JS Filters', part: 'A202J', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'JS Filters', part: 'A202J', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'JS Filters maker catalog: Q50 <b>01.16-05.17 and 05.17-01.25 US, 3000 VR30DDTT V37, A202J</b>; cross list includes Nissan 16546-30P00 (maker cross, not EPC-confirmed). EPC-mirror LH diagram proves 1 element LH, VR30/HI + VR30/LO. <b>Total quantity HELD</b> — RH/qty-2 line not obtained, so check both air boxes before ordering count. Not 2.0T/hybrid filters (16546-ED000/1MG0A traps). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'drive-belt', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2017,
+title: 'Accessory Drive Belt — 2016–2017 Infiniti Q50 3.0L VR30DDTT (11720-5CA0A)',
+oemBrand: 'Nissan (OEM)', oemPart: '11720-5CA0A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '11720-5CA0A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '11720-5CA0A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Infiniti TSB <b>EM16-006b / ITB17-004b</b> (Aug 7 2019, NHTSA MC-10164638): applied 2016-2017 Q50 V37, engine VR30DDTT, not hybrid, <b>Accessory Drive Belt 11720-5CA0A qty 1 if needed</b>. <b>Source-backed context:</b> bulletin is belt noisy or come OFF the idler pulley; remedy checks alignment and re-aligns A/C compressor — it does <b>not</b> establish a tensioner-failure flag or tensioner number. 2018-2022 not verified by this TSB; check bulletin VIN applicability. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tie-rod-inner', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2017, y1: 2019,
+title: 'Inner Tie Rod End, Front — 2017–2019 Infiniti Q50 3.0L (Moog EV801325)',
+oemBrand: 'Moog', oemPart: 'EV801325 — front inner, qty 2',
+rows: [
+{ brand: 'Moog', part: 'EV801325', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Moog', part: 'EV801325', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'DRiV/Moog maker line verbatim: <b>INFINITI Q50 2017-2019 Steering Tie Rod End Front Inner, qty 2, 3.0L V6 2997cc</b> (separate lines for hybrid and earlier cars). Inner only — no outer line found. Indexed table gives no RWD/AWD or Direct Adaptive Steering qualifier, so none claimed and years not extended. No verified specific listing yet — grey rows.'
+}
+], [201,4192,4193,4194,4195,4196,4197,4198,4199,4200,4201,4202,4203,9601,9602,9603,9604,9605,9606,9607,9608,9609,9610,9611,9612,9613,9614,9615,9616,9617,9618,9619,9620,9621,9622]);

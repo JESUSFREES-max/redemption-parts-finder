@@ -1,0 +1,1576 @@
+RPF_REGISTER("chevrolet|silverado 3500hd", [
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2020, y1: 2022,
+title: 'Oil Filter — 2020–2022 Chevrolet Silverado 3500HD (6.6L V8 Gas)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63E',
+rows: [
+{ brand: "ACDelco", part: "PF63", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20" },
+{ brand: 'ACDelco', part: 'PF63E', price: '—', where: 'eBay', nolisting: true },
+{ brand: "WIX", part: "WL10255", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/375522297176?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "PH10575", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/407351619008?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. GM publishes ONE combined 2500 HD/3500 HD manual per brand-year, and its tables list ACDelco <b>PF63E</b> (GM 12690385) on the 6.6L V8 gas row for 2020–2022 — verified for the 3500HD in that manual, not assumed from the 2500HD. <b>Traps:</b> PF66 is the 1500 truck\'s 2.7L filter, and the 6.6L DIESEL (Duramax) takes PF26. 2023+ trucks take plain PF63 — see that entry.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2023, y1: 2024,
+title: 'Oil Filter — 2023–2024 Chevrolet Silverado 3500HD (6.6L V8 Gas)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63',
+rows: [
+{ brand: "ACDelco", part: "PF63", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20" },
+{ brand: "ACDelco", part: "PF63 (GM 12707246)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/236489362072?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. The 2023–2024 Chevrolet HD manuals (combined 2500 HD/3500 HD) list ACDelco <b>PF63</b> (GM 12707246) for the 6.6L gas V8 — GM dropped the E suffix for these trucks at 2023. Order the plain PF63 for 2023–2024.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2020, y1: 2022,
+title: 'Engine Air Filter — 2020–2022 Chevrolet Silverado 3500HD (6.6L V8 Gas)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3244C',
+rows: [
+{ brand: "ACDelco", part: "A3244C (GM 84121219)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/860135047928?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+qualifier: {
+question: 'Does your truck have the high-capacity air cleaner?',
+helpText: 'GM\'s 2020–2022 HD tables (combined 2500 HD/3500 HD manual) split this filter by air-cleaner option: WITH the high-capacity air cleaner the filter is ACDelco A3244C (GM 84121219); WITHOUT it, A3246C (GM 84121217). Check the option label / RPO list or compare the old element\'s number before ordering — the two are not interchangeable. Not sure? Both are shown below.',
+options: [
+{ label: 'With high-capacity air cleaner — A3244C', useEntry: true },
+{ label: 'Without high-capacity air cleaner — A3246C', oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3246C',
+rows: [
+{ brand: "ACDelco", part: "A3246C (GM 84121217)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/236894282993?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+] }
+]
+},
+companion: 'Panel filter in the engine airbox. GM\'s Chevrolet HD tables for 2020–2022 list TWO filters by air-cleaner option — <b>A3244C</b> (high-capacity) and <b>A3246C</b> (standard) — so this entry asks which your truck has. <b>2023–2024 trucks list A3244C only</b> (see that entry); do not carry A3246C forward. No aftermarket cross was verified from a maker catalog yet, so only genuine rows are shown.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2023, y1: 2024,
+title: 'Engine Air Filter — 2023–2024 Chevrolet Silverado 3500HD (6.6L V8 Gas)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3244C',
+rows: [
+{ brand: "ACDelco", part: "A3244C (GM 84121219)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/860135047928?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter in the engine airbox. The 2023–2024 Chevrolet HD tables list ONLY <b>A3244C</b> (GM 84121219) for the 6.6L gas V8 — the standard-cleaner A3246C from the 2020–2022 tables is gone and must not be carried forward. No aftermarket cross was verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 Chevrolet Silverado 3500HD (6.6L V8 Gas)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF185',
+rows: [
+{ brand: "ACDelco", part: "CF185", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20" },
+{ brand: "FRAM", part: "CF11966", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/306776942129?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "ACDelco", part: "CF185 (GM 13508023)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/157929799649?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. GM\'s Chevrolet HD tables list <b>13508023 / ACDelco CF185</b> unchanged across 2020–2024 for the gas HD trucks. <b>Trap:</b> the 2019 HD truck\'s CF188 does not carry forward.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2020, y1: 2024,
+title: 'Spark Plugs — 2020–2024 Chevrolet Silverado 3500HD (6.6L V8 Gas)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-114',
+rows: [
+{ brand: "ACDelco", part: "41-114 (ONE plug — buy 8)", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20" },
+{ brand: "ACDelco", part: "41-114 (GM 12622441)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8, iridium, gap 0.037–0.043 in. (0.95–1.10 mm) — preset by the manufacturer, re-gapping NOT recommended. GM\'s Chevrolet HD tables list <b>12622441 / ACDelco 41-114</b> for the 6.6L gas V8 across 2020–2024. <b>Trap:</b> 41-106-IP is the 1500 truck\'s 2.7L plug.'
+},
+// Batch 704: Silverado 3500HD 2025 depth — built 2026-12-11.
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Chevrolet Silverado 3500HD (L8T Gas VIN 7 vs L5P Duramax VIN Y)',
+oemBrand: 'GM spec', oemPart: 'L8T 6.6L V8 gas / L5P 6.6L V8 turbo diesel',
+rows: [
+{ brand: 'GM spec', part: 'Engine (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Engine (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 GM Silverado 2500 HD/3500 HD manual 87855250 B p.402 names the 3500 HD gas engine <b>6.6L V8 (L8T), VIN code 7</b>; Duramax supplement 87855337 B p.66: <b>6.6L 8-cylinder turbo diesel (L5P), VIN code Y, V8</b>. Same 6.6L displacement, almost nothing service-wise shared — check the 8th VIN character (main p.400) before ordering anything. Horsepower/torque HELD, not printed in pages read. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Silverado 3500HD (L8T 5W-30 dexos1 8.0 qt vs Duramax 15W-40 CK-4 10.0 qt)',
+oemBrand: 'GM spec', oemPart: 'Gas 5W-30 dexos1 8.0 qt / Diesel 15W-40 CJ-4 or CK-4 10.0 qt',
+rows: [
+{ brand: 'GM spec', part: 'Engine oil (match engine)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Engine oil (match engine)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.311,401 (gas): <b>full synthetic dexos1 SAE 5W-30, 8.0 qt (7.6 L) with filter</b>; below -20 F use 0W-30. Supplement pp.48-49,65 (Duramax): <b>API CJ-4 or CK-4 SAE 15W-40, 10.0 qt (9.5 L) with filter</b>; below 0 F use 5W-40. Wrong oil can damage the DPF. Two 6.6L engines, two oils — never order by displacement. Oil-life system, at least yearly. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Silverado 3500HD L8T Gas Only (Gap 0.037-0.043 in, Do Not Re-Gap)',
+oemBrand: 'GM spec', oemPart: 'Gap 0.95-1.10 mm — plug number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Spark plugs (set of 8, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Spark plugs (set of 8, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.402: L8T spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, preset by the manufacturer — <b>re-gapping is not recommended and can damage the plug</b>. Set of 8. The 2025 book prints NO plug part number, so the 2020-2024 catalog number is NOT carried forward here; number HELD by VIN. Duramax has no spark plugs. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Silverado 3500HD (Air Filter Life System; Diesel Dust Valve)',
+oemBrand: 'GM spec', oemPart: 'Filter number HELD — gas and diesel differ by VIN',
+rows: [
+{ brand: 'GM spec', part: 'Engine air filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Engine air filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.313-314: passenger side, <b>Engine Air Filter Life system</b> times the change (replace at next oil change / replace soon messages), reset after replacement. Supplement pp.49-51 (diesel): six housing screws, do not clean with water or compressed air, <b>remove and clean the dust valve in the front intake duct</b>, check hood inlet duct. 2025 books print no filter numbers — HELD, not borrowed from 2023-2024. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Fuel and DEF — 2025 Silverado 3500HD (Gas 87/E15 or E85 If Yellow Sticker; Diesel ULSD B20 Max + DEF)',
+oemBrand: 'GM spec', oemPart: '87+ gas / ULSD under 15 ppm, B20 max; DEF ISO 22241, 7.0 gal',
+rows: [
+{ brand: 'GM spec', part: 'Fuel / DEF (match engine)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Fuel / DEF (match engine)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.268-269 (gas): <b>87 octane or greater</b>, Top Tier recommended; <b>E85 only with the yellow fuel-door sticker</b>, otherwise 15% ethanol max, no methanol/MMT. Supplement pp.21-22 (diesel): <b>Ultra Low Sulfur under 15 ppm, biodiesel B20 maximum</b>, avoid over B5 below 32 F, no gasoline/oil/ATF blends. Pp.62,65: <b>DEF meeting ISO 22241 or API DEF mark, 7.0 gal (26.5 L) tank</b>, do not overfill. Grey rows.'
+},
+{
+partId: 'fuel-tank', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Fuel Tank — 2025 Silverado 3500HD (36.0 gal Most; Diesel Cab Splits; Chassis Cab Dual Tanks)',
+oemBrand: 'GM spec', oemPart: '36.0 / 29.4 / 28.0 gal pickup; 23.5 + 40.0 chassis cab',
+rows: [
+{ brand: 'GM spec', part: 'Fuel tank (by VIN/cab/box)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Fuel tank (by VIN/cab/box)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.401, 3500 Series by name: standard box <b>36.0 gal except Double Cab diesel 29.4 gal</b>; long box <b>36.0 gal except Regular Cab diesel 28.0 gal</b>; <b>3500 chassis cab front 23.5 gal, rear 40.0 gal</b>. Cab, box, engine and chassis-cab all change the tank — a generic HD tank listing is a trap. Tank/pump numbers HELD. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Fuel Filler — 2025 Silverado 3500HD (Pickup Capless; Chassis Cab/Box Delete Has a Cap)',
+oemBrand: 'GM spec', oemPart: 'Pickup capless / chassis cab screw cap — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Capless funnel adapter or fuel cap (match body)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Capless funnel adapter or fuel cap (match body)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.270: pickup <b>capless refueling system does not have a fuel cap</b>; p.271 portable container needs the <b>capless funnel adapter</b> or spillage/system damage may follow. Pp.271-272: <b>chassis cab and box delete models DO have a screw cap</b> (clicks closed; wrong cap may set the malfunction lamp), and dual-tank trucks fuel the front tank first. Numbers HELD. Grey rows.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Diesel Fuel Filter — 2025 Silverado 3500HD Duramax (22,500 mi / 2 Years; Water Drain in Frame Rail)',
+oemBrand: 'GM spec', oemPart: 'Duramax fuel filter — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Diesel fuel filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Diesel fuel filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Supplement p.61: replace every <b>36,000 km (22,500 mi), every two years, or on CHANGE FUEL FILTER message</b>, sooner with biodiesel/dust/towing. Pp.23-24: water drain valve on the filter bottom, <b>under the vehicle driver side inside the frame rail</b>, close to 18 in-lb; driving on WATER IN FUEL can damage injection system. Electric priming pump after service. Gas truck has no such service filter in these pages. Number HELD. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Coolant — 2025 Silverado 3500HD (DEX-COOL; Gas 15.4 qt vs Duramax 30.1 + 2.0 qt Low-Temp)',
+oemBrand: 'GM spec', oemPart: 'DEX-COOL 50/50 GMW3420',
+rows: [
+{ brand: 'GM spec', part: 'DEX-COOL coolant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEX-COOL coolant', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.397,401 (gas): <b>only DEX-COOL, 50/50 with clean drinkable water, cooling system 15.4 qt (14.6 L)</b>. Supplement pp.52,62,65 (Duramax): <b>engine cooling 30.1 qt (28.5 L) PLUS a separate low-temperature cooling circuit 2.0 qt (1.9 L)</b> with its own reservoir and pressure cap — nearly double the gas truck, two caps to check. DEX-COOL meeting GMW3420 only. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Automatic Transmission Fluid — 2025 Silverado 3500HD (DEXRON ULV Both Engines, No Dipstick)',
+oemBrand: 'GM spec', oemPart: 'DEXRON ULV — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON ULV ATF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON ULV ATF', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.397 (gas) and supplement p.62 (Duramax) agree: <b>DEXRON ULV Automatic Transmission Fluid</b> — not DEXRON-VI, which this truck uses only in the transfer case. Main p.313: <b>no transmission dipstick</b>, special checking procedure, dealer/service-manual work; change fluid and filter at scheduled intervals. Capacity and filter number HELD. Grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Transfer Case Fluid — 2025 Silverado 3500HD 4WD (DEXRON-VI, 2.4 qt)',
+oemBrand: 'GM spec', oemPart: 'DEXRON-VI, 2.4 qt (2.3 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON-VI ATF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON-VI ATF', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.398,401 and supplement p.65: four-wheel-drive transfer case <b>DEXRON-VI, 2.4 qt (2.3 L)</b> — the one place DEXRON-VI belongs on this truck; the transmission itself is DEXRON ULV. P.325: fill to bottom of fill-plug hole on level surface, do not overtighten, never direct-power-wash output seals. 2WD trucks have no transfer case. Grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Front and Rear Axle Fluid — 2025 Silverado 3500HD (GM Says See Dealer; Spec HELD)',
+oemBrand: 'GM spec', oemPart: 'Axle lubricant — spec/capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Axle fluid (by VIN/RPO)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Axle fluid (by VIN/RPO)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.397 lists front axle (4WD), rear axle and driveshaft splines simply as <b>see your dealer</b> — the 2025 book prints no viscosity, limited-slip additive call, or capacity, so none is guessed here. P.325: no regular check unless leak or noise; high-pressure water can overcome seals and contaminate fluid. SRW/DRW and locker options make VIN/RPO lookup mandatory. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Power Steering Fluid — 2025 Silverado 3500HD (Hydraulic, GM Fluid, 2.1 qt)',
+oemBrand: 'GM spec', oemPart: 'GM Power Steering Fluid, 2.1 qt (2.0 L)',
+rows: [
+{ brand: 'GM spec', part: 'GM power steering fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM power steering fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.319,397,401 and supplement pp.62,65: this truck has <b>hydraulic power steering, GM Power Steering Fluid, 2.1 qt (2.0 L)</b> — use the named GM fluid, not ATF by assumption. Reservoir location in engine compartment overview p.309. Pump/gear/hose numbers HELD. Grey rows.'
+},
+{
+partId: 'chassis-lubrication', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Chassis Lubrication — 2025 Silverado 3500HD (NLGI #2 LB or GC-LB; Severe Commercial Every Oil Change)',
+oemBrand: 'GM spec', oemPart: 'NLGI #2, Category LB or GC-LB',
+rows: [
+{ brand: 'GM spec', part: 'Chassis grease NLGI #2 GC-LB', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Chassis grease NLGI #2 GC-LB', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.397: <b>chassis lubricant meeting NLGI #2, Category LB or GC-LB</b>; <b>severe commercial use vehicles: lubricate chassis components every oil change</b>. A worked 3500HD is exactly the truck this line is for — do not treat it as sealed-for-life by car habit. Fitting count/locations HELD to service information. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Silverado 3500HD (GM Approved DOT 4 Only)',
+oemBrand: 'GM spec', oemPart: 'DOT 4 hydraulic brake fluid',
+rows: [
+{ brand: 'GM spec', part: 'DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.322-323,397: <b>GM approved DOT 4</b> from a clean sealed container, as marked on the reservoir cap — not DOT 3 by habit. Do not top off to hide a leak or worn linings; add/remove only when hydraulic work is done. Fluid absorbs water, replace at specified intervals. Capacity HELD. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Brake Pads and Wear Sensors — 2025 Silverado 3500HD (Axle Sets; Pad Life System)',
+oemBrand: 'GM spec', oemPart: 'Pads with wear sensors — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Brake pads (axle set, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Brake pads (axle set, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.321-322: disc linings with audible wear indicators PLUS a <b>Brake Pad Life system</b> estimating front and rear percentage in the DIC; <b>pads always as complete axle sets</b>, system auto-detects or is manually reset per axle. Aftermarket pads <b>without wear sensors</b> force the system off — a real downgrade to disclose before buying. SRW/DRW pad and rotor numbers HELD by VIN. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: '12-Volt Battery — 2025 Silverado 3500HD (Main + Auxiliary Battery Positions)',
+oemBrand: 'GM spec', oemPart: 'Maintenance-free — group/CCA HELD',
+rows: [
+{ brand: 'GM spec', part: '12-volt battery (by label/VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '12-volt battery (by label/VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.309 overview shows <b>both a battery and an auxiliary battery</b> position; pp.323-324: original battery maintenance free, <b>use the replacement number on the original battery label</b>, original negative-cable nut only, hand tool not impact, no paints/lubricants on that nut. Disconnecting with ignition/RAP on can permanently discharge the OnStar back-up battery. Group/CCA and which trucks carry the auxiliary HELD. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Remote Key Battery — 2025 Silverado 3500HD (CR2450, Not CR2032)',
+oemBrand: 'GM spec', oemPart: 'CR2450 lithium',
+rows: [
+{ brand: 'GM spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.17: <b>CR2450 lithium or equivalent, positive side up</b> — the larger cell, not the CR2032 in many GM keys. Pp.15-16: up to eight remote keys, dead-key start via transmitter pocket, do not touch circuitry, reseal properly or liquid damage follows. Fob numbers HELD. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Fuses and Relays — 2025 Silverado 3500HD (Engine Block + Left and Right Dash Blocks)',
+oemBrand: 'GM spec', oemPart: 'Ratings per block labels — amperages HELD',
+rows: [
+{ brand: 'GM spec', part: 'Fuse assortment (match label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Fuse assortment (match label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.332-333: identical size and rating only, never exceed amperage, puller and spares on the instrument panel end cap. Blocks: <b>engine compartment p.334, instrument panel left p.338, right p.340</b>; diesel supplement p.58 adds its engine compartment fuse block pages. Individual amperages HELD to the labels — gas and diesel blocks are not assumed identical. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'TPMS Sensors — 2025 Silverado 3500HD (SRW Auto-Learn vs DRW Six-Sensor Relearn Tool)',
+oemBrand: 'GM spec', oemPart: 'Sensors — number/frequency HELD',
+rows: [
+{ brand: 'GM spec', part: 'TPMS sensor (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'TPMS sensor (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.351-353, the SRW/DRW split in the book: <b>dual rear wheels = six sensors matched with a relearn tool</b> in a set order (fronts, then outer/inner rears), two minutes for the first, five overall; <b>single rear wheels = auto-learn</b>, stationary about 20 minutes then up to 10 minutes driving at 12 mph minimum. P.350: spare has no sensor; non-approved sealant can damage sensors. Number/frequency HELD. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Wheel Nuts — 2025 Silverado 3500HD (140 lb ft; Dual Wheels Re-Check Torque)',
+oemBrand: 'GM spec', oemPart: '190 Nm (140 lb ft) — thread/seat HELD',
+rows: [
+{ brand: 'GM spec', part: 'Wheel nuts (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wheel nuts (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.402: wheel nut torque <b>190 Nm (140 lb ft)</b>. P.396 special service: <b>vehicles with dual wheels, check dual wheel nut torque at 160, 1,600 and 10,000 km</b>, repeated whenever a tire/wheel is serviced or removed. P.321: properly torqued nuts help prevent brake pulsation, tighten evenly in sequence. Thread, seat and SRW/DRW hardware numbers HELD. Grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Full-Size Spare — 2025 Silverado 3500HD (If Equipped; No TPMS Sensor)',
+oemBrand: 'GM spec', oemPart: 'Full-size spare if equipped — size HELD',
+rows: [
+{ brand: 'GM spec', part: 'Spare tire/wheel (by placard)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Spare tire/wheel (by placard)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.374: <b>if this vehicle came with a full-size spare</b> it was fully inflated when new but loses air over time — check regularly against the Tire and Loading label. P.350: <b>the spare does not have a TPMS sensor</b>, so the malfunction light stays until the road tire returns and matching is done. Tire sizes/pressures live on your door placard, not in these pages — HELD, SRW and DRW differ. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Wiper Blades — 2025 Silverado 3500HD (J-Hook Front Pair; Sizes HELD)',
+oemBrand: 'GM spec', oemPart: 'Front blades — lengths HELD',
+rows: [
+{ brand: 'GM spec', part: 'Wiper blades (pair, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wiper blades (pair, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main p.327: lift the latch where arm attaches, pull blade down to release the <b>J-hooked arm end</b>; replacement blades come in different types and GM sends proper type and length to the dealer — so lengths and numbers are HELD rather than borrowed from the 1500. Never let a bare arm touch the windshield. Same page: HUD and front-camera windshields are specific glass. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Exterior Lights — 2025 Silverado 3500HD (Base Bulbs vs Mid/Uplevel LED Assemblies)',
+oemBrand: 'GM spec', oemPart: 'Bulb or LED by trim — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Lamp bulb/assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Lamp bulb/assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main pp.328-331: <b>base level</b> headlamp, turn, taillamp, CHMSL/cargo (regular cab procedure) and license bulbs are owner-replaceable; <b>midlevel/uplevel headlamps and uplevel taillamps are LED, dealer replacement</b>. Explicit caution: <b>do not replace incandescent bulbs with aftermarket LED bulbs</b> — electrical system damage. Book prints no bulb numbers; HELD by trim/VIN. Grey rows.'
+},
+// Batch 935: Chevrolet Silverado 3500HD 2026 first layer — built 2026-12-13.
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Chevrolet Silverado 3500HD (6.6L V8 L8T Gas — 401 hp / 464 lb-ft, Max Payload 7,329 lb, Verified for 2026 in Chevrolet Primary Sources)',
+oemBrand: 'Chevrolet spec', oemPart: '6.6L V8 (L8T) — 401 hp / 464 lb-ft, VIN code 7, Allison 10-speed automatic',
+rows: [
+{ brand: 'Chevrolet spec', part: '6.6L V8 (L8T) — 401 hp / 464 lb-ft, VIN code 7, Allison 10-speed automatic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: '6.6L V8 (L8T) — 401 hp / 464 lb-ft, VIN code 7, Allison 10-speed automatic', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: Chevrolet\'s own 2026 Silverado 3500 HD material (chevrolet.com, read first-hand this run) rates the <b>6.6L V8 gas engine at 401 horsepower and 464 lb-ft of torque</b>, paired with the <b>10-speed Allison automatic transmission</b>. The genuine 2026 Owner\'s Manual (86595931 C, GMNA-19457873, read first-hand this run) identifies the engine in its Engine Specifications table (p.373) as <b>6.6L V8 (L8T), VIN code 7</b> (eighth VIN character), with a preset spark plug gap of 0.95-1.10 mm. <b>3500HD capability, from the same Chevrolet 2026 source — never borrow the 2500HD\'s lower maxima:</b> max available payload <b>7,329 lb</b> (the gas Regular Cab chassis cab tops the range; Crew Cab tops at 6,777 lb), max GVWR <b>14,000 lb</b>, max available GCWR <b>40,000 lb</b>. The 3500HD is the HD truck offered with <b>dual rear wheels and as a chassis cab</b> — both get their own entries below. <b>Two engines only for 2026</b> — this L8T gas V8 and the Duramax diesel (own entry). <b>Trap:</b> same 6.6L displacement as the diesel, a completely different engine; and no Silverado 1500 figure is used anywhere in this batch. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Chevrolet Silverado 3500HD (6.6L Duramax Diesel L5P — 470 hp / 975 lb-ft, Verified for 2026 in Chevrolet Primary Sources)',
+oemBrand: 'Chevrolet spec', oemPart: '6.6L Duramax Turbo-Diesel V8 (L5P) — 470 hp / 975 lb-ft, VIN code Y, Allison 10-speed automatic',
+rows: [
+{ brand: 'Chevrolet spec', part: '6.6L Duramax Turbo-Diesel V8 (L5P) — 470 hp / 975 lb-ft, VIN code Y, Allison 10-speed automatic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: '6.6L Duramax Turbo-Diesel V8 (L5P) — 470 hp / 975 lb-ft, VIN code Y, Allison 10-speed automatic', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: Chevrolet\'s own 2026 Silverado 3500 HD material (chevrolet.com, read first-hand this run) rates the <b>available Duramax 6.6L Turbo-Diesel V8 at 470 horsepower and 975 lb-ft of torque</b>, paired with the <b>10-speed Allison automatic</b>, with an exhaust brake and an available Power Take-Off Package on the chassis cab. The genuine 2026 6.6L Duramax Diesel Supplement (86595977 C, GMNA-19458018, read first-hand this run) identifies it at p.65 as the <b>6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN code Y, V8</b>. Truck-level capability for this model (Chevrolet 2026 material): max GVWR <b>14,000 lb</b> and max available GCWR <b>40,000 lb</b> — 3500HD figures, not the 2500HD\'s. The supplement is a combined Chevrolet/GMC book — it is the Duramax engine\'s own GM book and names Silverado on its cover material; no GMC Sierra HD truck figure is used as Chevrolet verification anywhere in this batch. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Chevrolet Silverado 3500HD 6.6L Gas (5W-30 dexos1 Full Synthetic, 8.0 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'SAE 5W-30 dexos1 full synthetic — 8.0 qt (7.6 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'SAE 5W-30 dexos1 full synthetic — 8.0 qt (7.6 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'SAE 5W-30 dexos1 full synthetic — 8.0 qt (7.6 L) with filter', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual specifies <b>full synthetic engine oil meeting the dexos1 specification, SAE 5W-30</b> (Engine Oil, p.282; fluids table, p.368), with <b>SAE 0W-30 below -29 degrees C (-20 degrees F)</b>, and prints <b>Engine Oil with Filter 7.6 L / 8.0 qt</b> (Capacities, p.372 — the table is shared across the 2500/3500 HD line and was re-read for this batch, not assumed). Change on the Oil Life System, within 600 miles of the message and <b>at least once a year</b> (schedule, p.365). No additives or flushes. <b>Trap:</b> the Duramax takes 15W-40 CK-4 diesel oil, not dexos1. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Chevrolet Silverado 3500HD Duramax (15W-40 API CK-4/CJ-4, 10.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GM spec', oemPart: 'SAE 15W-40 API CJ-4 or CK-4 — 10.0 qt (9.5 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'SAE 15W-40 API CJ-4 or CK-4 — 10.0 qt (9.5 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'SAE 15W-40 API CJ-4 or CK-4 — 10.0 qt (9.5 L) with filter', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement\'s own pages</b> (pp.46-48): <b>API CJ-4 or CK-4 oils are required, SAE 15W-40</b>; below -18 degrees C (0 degrees F) use <b>SAE 5W-40</b> for cold starting. The wrong oil can damage the DPF. Capacities (p.64): <b>9.5 L / 10.0 qt with filter</b>. Oil Life System rules match the gas book (within 600 miles, at least once a year; PTO/extended idle counts one hour as 33 miles — PTO matters on this chassis-cab truck). <b>Never dexos1</b> — that is the gas engine\'s oil. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Chevrolet Silverado 3500HD 6.6L Gas (87 Octane, E15 Max Unless Yellow FlexFuel Sticker, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'Regular unleaded ASTM D4814, 87 octane (R+M)/2 or greater; E85 only with the yellow fuel-door sticker',
+rows: [
+{ brand: 'GM spec', part: 'Regular unleaded ASTM D4814, 87 octane (R+M)/2 or greater; E85 only with the yellow fuel-door sticker', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Regular unleaded ASTM D4814, 87 octane (R+M)/2 or greater; E85 only with the yellow fuel-door sticker', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fuel (p.267) recommends <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater</b>, TOP TIER Approved Gasoline highly recommended (ACDelco Fuel System Cleaner at every oil change or 7,500 miles where TOP TIER is unavailable). <b>Only a truck with a yellow sticker on the fuel door may use E85/FlexFuel</b> (p.268); all other trucks are capped at 15 percent ethanol, and E85 is unsuitable below -18 degrees C. Grey rows are placeholders only — there is nothing to buy here.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Chevrolet Silverado 3500HD Duramax (ULSD Under 15 ppm, B20 Max, Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GM spec', oemPart: 'Ultra Low Sulfur diesel (under 15 ppm sulfur) — no blend over 20 percent biodiesel (B20 max)',
+rows: [
+{ brand: 'GM spec', part: 'Ultra Low Sulfur diesel (under 15 ppm sulfur) — no blend over 20 percent biodiesel (B20 max)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Ultra Low Sulfur diesel (under 15 ppm sulfur) — no blend over 20 percent biodiesel (B20 max)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement\'s own fuel pages</b> (pp.20-22): <b>Ultra Low Sulfur Fuel means under 15 ppm sulfur</b>; <b>do not use a diesel blend containing more than 20 percent biodiesel by volume</b>, and below 0 degrees C avoid biodiesel above 5 percent. Severe winter 1-D or Arctic grade only in extreme cold. Prohibited: gasoline, engine oil, ATF, raw vegetable oil, marine diesel and alcohol additives. If gasoline is ever fueled: <b>do not drive — tow it</b> and have the system drained and flushed. The truck has a fuel heating system for wax/gelling. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-tank', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Fuel Tank — 2026 Chevrolet Silverado 3500HD Gas (Pickup 36.0 gal; Chassis Cab Dual Tanks 23.5 + 40.0 gal, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'Pickup 36.0 gal (136.3 L); chassis cab front 23.5 gal + rear 40.0 gal — tank and pump numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Pickup 36.0 gal (136.3 L); chassis cab front 23.5 gal + rear 40.0 gal — tank and pump numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Pickup 36.0 gal (136.3 L); chassis cab front 23.5 gal + rear 40.0 gal — tank and pump numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Capacities <b>verified for 2026</b>: the genuine 2026 manual\'s Capacities table (p.372) prints the pickup lines for the <b>2500 Series and 3500 Series together — Standard Box and Long Box 136.3 L / 36.0 gal</b> for the gas truck — and then the lines that belong to THIS model alone: <b>3500 Series Chassis Cab - Front Tank 89.0 L / 23.5 gal and Rear Tank 151.4 L / 40.0 gal</b> (about 63 gallons combined, matching Chevrolet\'s own 2026 chassis-cab material). Those chassis-cab lines were fenced OUT of the 2500HD batch because no 2500HD is a chassis cab; on the 3500HD they are in scope and headlined. A gas chassis cab therefore runs TWO tanks with a transfer arrangement — order tank, pump and sender parts by body style first, then VIN. Tank, pump module and sender numbers HELD by VIN, cab and body. Grey rows.'
+},
+{
+partId: 'fuel-tank', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Fuel Tank — 2026 Chevrolet Silverado 3500HD Duramax (36.0 / 29.4 / 28.0 gal Pickup by Cab and Box; Chassis Cab 23.5 + 40.0 gal, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: '36.0 gal most pickups; double cab standard box 29.4 gal, regular cab long box 28.0 gal; chassis cab 23.5 + 40.0 gal — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: '36.0 gal most pickups; double cab standard box 29.4 gal, regular cab long box 28.0 gal; chassis cab 23.5 + 40.0 gal — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '36.0 gal most pickups; double cab standard box 29.4 gal, regular cab long box 28.0 gal; chassis cab 23.5 + 40.0 gal — numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Capacities <b>verified for 2026</b> in the genuine 2026 manual\'s Capacities table (p.372) — the diesel exceptions are printed in the same table: <b>Standard Box (Double Cab Diesel) 111.3 L / 29.4 gal; Long Box (Regular Cab Diesel) 106.0 L / 28.0 gal</b>; every other 3500 diesel pickup configuration reads 36.0 gal, and the <b>3500 Series Chassis Cab lines (front 23.5 gal + rear 40.0 gal)</b> apply to the diesel chassis cab as well — the table does not split those two lines by fuel. Ordering by year and engine alone gets the wrong tank on the two pickup exceptions and on every chassis cab — confirm cab, box and body first. The DEF tank is separate (7.0 gal, supplement p.64). Tank and pump numbers HELD. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Fuel Filler — 2026 Chevrolet Silverado 3500HD Gas (Pickup Capless; Chassis Cab / Box Delete Screw-On Cap — Both Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'Pickup: capless system, no fuel cap. Chassis cab / box delete: screw-on fuel cap — part numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Pickup: capless system, no fuel cap. Chassis cab / box delete: screw-on fuel cap — part numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Pickup: capless system, no fuel cap. Chassis cab / box delete: screw-on fuel cap — part numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>both systems verified for 2026, because the 3500HD is sold both ways</b>: the genuine 2026 manual\'s Filling the Tank (Pickup Models) section (pp.268-270) states <b>the capless refueling system does not have a fuel cap</b>, with two internal flapper doors — fully insert and latch the nozzle, and use the <b>capless funnel adapter</b> for a portable container. Its separate Filling the Tank (Chassis Cab and Box Delete Models) section (pp.270-271) describes a <b>real screw-on fuel cap: turn counterclockwise to remove, open slowly and wait for any hiss to stop, reinstall by turning clockwise until it clicks</b>. On the 2500HD the chassis-cab section was out of scope; on this truck it is a factory body style, so a 3500HD owner must know which body is on the frame before ordering any filler part. Cap and funnel numbers HELD. Grey rows.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Fuel Filter — 2026 Chevrolet Silverado 3500HD Duramax (22,500 Miles / 2 Years / DIC Message — Number HELD, Interval Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GM spec', oemPart: 'Diesel fuel filter — part number HELD (see companion)',
+rows: [
+{ brand: 'GM spec', part: 'Diesel fuel filter — part number HELD (see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Diesel fuel filter — part number HELD (see companion)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'catalytic-converter', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Diesel Exhaust Aftertreatment / DEF — 2026 Chevrolet Silverado 3500HD Duramax (ISO 22241, 7.0 gal Tank, Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GM spec', oemPart: 'DEF meeting ISO 22241 or bearing the API Diesel Exhaust Fluid Certification Mark — 7.0 gal (26.5 L) tank',
+rows: [
+{ brand: 'GM spec', part: 'DEF meeting ISO 22241 or bearing the API Diesel Exhaust Fluid Certification Mark — 7.0 gal (26.5 L) tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEF meeting ISO 22241 or bearing the API Diesel Exhaust Fluid Certification Mark — 7.0 gal (26.5 L) tank', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement</b>: its fluids table (p.61) requires <b>Diesel Exhaust Fluid that meets ISO 22241 or displays the API Diesel Exhaust Fluid Certification Mark</b>, and its Capacities table (p.64) prints the <b>DEF tank at 26.5 L / 7.0 gal — do not overfill</b>. DEF pages (pp.15-19): the blue DEF cap is behind the fuel/DEF door; never remove the fuel and DEF caps at the same time, and never put DEF in the fuel tank. DEF freezes below -11 degrees C (12 F); an empty or very low tank needs at least 2 gal added to release the speed limitation. Filed under the aftertreatment partId because this catalog has no DEF-specific partId. DPF/SCR hardware numbers HELD. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Chevrolet Silverado 3500HD 6.6L Gas (DEX-COOL 50/50, 15.4 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'DEX-COOL coolant, 50/50 mixture — engine cooling system 15.4 qt (14.6 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEX-COOL coolant, 50/50 mixture — engine cooling system 15.4 qt (14.6 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEX-COOL coolant, 50/50 mixture — engine cooling system 15.4 qt (14.6 L)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.368) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, and its Capacities table (p.372) prints the <b>engine cooling system at 14.6 L / 15.4 qt</b> (whole-system total; a drain-and-fill takes less). The schedule (p.365) drains and fills at <b>150,000 miles or six years</b>. <b>Trap:</b> the Duramax system holds 29.0 qt plus a separate low-temperature circuit — never fill a gas truck to the diesel figure or the reverse. Never mix green conventional coolant into DEX-COOL. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Chevrolet Silverado 3500HD Duramax (DEX-COOL GMW3420 50/50, 29.0 qt for 2026 — Verified in the 2026 Duramax Supplement)',
+oemBrand: 'GM spec', oemPart: 'DEX-COOL coolant meeting GMW3420, 50/50 mixture — engine cooling system 29.0 qt (27.5 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEX-COOL coolant meeting GMW3420, 50/50 mixture — engine cooling system 29.0 qt (27.5 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEX-COOL coolant meeting GMW3420, 50/50 mixture — engine cooling system 29.0 qt (27.5 L)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement</b>: its fluids table (p.61) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant</b>, its cooling chapter (p.52) requires the mix to meet <b>GM Standard GMW3420</b> (freeze protection to -37 degrees C, boil to 129 degrees C), and its Capacities table (p.64) prints the <b>engine cooling system at 27.5 L / 29.0 qt</b>. <b>2026 change, stated plainly:</b> this catalog\'s verified 2025 layer printed 30.1 qt (28.5 L) from the 2025 supplement — the 2026 supplement prints 29.0 qt, and the 2026 figure governs at 2026 scope. Drain and fill at 150,000 miles or six years (p.60). The separate 2.0 qt low-temperature circuit has its own entry. Grey rows.'
+},
+{
+partId: 'intercooler-coolant', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Low-Temperature Cooling Circuit — 2026 Chevrolet Silverado 3500HD Duramax (Separate 2.0 qt Reservoir, Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GM spec', oemPart: 'DEX-COOL 50/50 — low temperature cooling circuit 2.0 qt (1.9 L), separate reservoir',
+rows: [
+{ brand: 'GM spec', part: 'DEX-COOL 50/50 — low temperature cooling circuit 2.0 qt (1.9 L), separate reservoir', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEX-COOL 50/50 — low temperature cooling circuit 2.0 qt (1.9 L), separate reservoir', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement labels a separate <b>low temperature cooling circuit coolant reservoir and pressure cap</b> beside the engine surge tank (p.51), gives the circuit its own cooling chapter (p.53), and lists it separately in Capacities (p.64) at <b>1.9 L / 2.0 qt</b> on top of the 29.0 qt engine circuit, on the same DEX-COOL 50/50 fluid. Two reservoirs means check both levels. Pump, reservoir and cap numbers HELD. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Chevrolet Silverado 3500HD Gas (DEXRON ULV, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON ULV Automatic Transmission Fluid — capacity HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON ULV Automatic Transmission Fluid — capacity HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.368) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> for the automatic transmission (Chevrolet\'s 2026 HD material pairs both engines with the Allison 10-speed automatic). Severe Service (p.366) changes <b>fluid and filter every 45,000 miles</b> — a working 3500HD that tows or carries for a living lives on the severe schedule. There is no owner dipstick check — level service is a dealer procedure. <b>Traps:</b> DEXRON ULV is NOT interchangeable with DEXRON-VI, and the transfer case in this same truck takes DEXRON-VI (own entry) — the classic swap error. Capacity and filter number HELD. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Chevrolet Silverado 3500HD Duramax (DEXRON ULV, Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GM spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026 in the diesel book itself</b>: the genuine 2026 Duramax supplement\'s fluids table (p.61) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> — verified in the supplement, not carried over from the gas truck\'s table. The supplement\'s schedule (p.60) points to the owner\'s manual for other services, so no diesel-specific fluid interval is claimed here. Capacity, filter number and unit code HELD. Transfer case remains DEXRON-VI. Grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Transfer Case Fluid — 2026 Chevrolet Silverado 3500HD 4WD (DEXRON-VI, 2.4 qt, Verified for 2026 in Both 2026 Books)',
+oemBrand: 'GM spec', oemPart: 'DEXRON-VI Automatic Transmission Fluid — 2.4 qt (2.3 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON-VI Automatic Transmission Fluid — 2.4 qt (2.3 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON-VI Automatic Transmission Fluid — 2.4 qt (2.3 L)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.369) specifies <b>DEXRON-VI Automatic Transmission Fluid</b> for the transfer case (four-wheel drive), its Capacities table (p.372) prints <b>2.3 L / 2.4 qt</b>, and the 2026 Duramax supplement repeats 2.4 qt (p.64) — so both engines are covered, which is why this entry is unscoped, following the Batch 931 convention. Normal Service changes it at <b>50,000 miles</b> (p.365); Severe Service at <b>25,000 miles</b> (p.366). Never power-wash the transfer case or axle output seals. <b>Trap:</b> the transmission takes ULV, the transfer case takes VI. 2WD trucks (including most chassis cabs) have no transfer case. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Chevrolet Silverado 3500HD (DOT 4, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'DOT 4 hydraulic brake fluid — replace every five years',
+rows: [
+{ brand: 'GM spec', part: 'DOT 4 hydraulic brake fluid — replace every five years', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DOT 4 hydraulic brake fluid — replace every five years', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.368) specifies <b>DOT 4 Hydraulic Brake Fluid</b>, its brake chapter (pp.294-295) requires GM approved DOT 4 from a clean, sealed container, and its Owner Checks (p.366) replace brake fluid <b>every five years</b>. Unscoped, following the Batch 931 convention. Not DOT 3 and never DOT 5 silicone. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Power Steering Fluid — 2026 Chevrolet Silverado 3500HD (GM Power Steering Fluid, 2.1 qt, Verified for 2026 in Both 2026 Books)',
+oemBrand: 'GM spec', oemPart: 'GM Power Steering Fluid — 2.1 qt (2.0 L), hydraulic system',
+rows: [
+{ brand: 'GM spec', part: 'GM Power Steering Fluid — 2.1 qt (2.0 L), hydraulic system', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM Power Steering Fluid — 2.1 qt (2.0 L), hydraulic system', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.368) lists the <b>Hydraulic Power Steering System: GM Power Steering Fluid (see your dealer)</b> with a reservoir in the engine compartment (p.291), its Capacities table (p.372) prints <b>2.0 L / 2.1 qt</b>, and the 2026 Duramax supplement repeats the same fluid line and 2.1 qt (pp.61, 64) — both engines verified, so this entry is unscoped, following the Batch 931 convention. This is a hydraulic system, not electric steering. Do not substitute ATF on color alone; the exact GM fluid bottle number is HELD. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Lug Nuts / Wheel Nut Torque — 2026 Chevrolet Silverado 3500HD (140 lb-ft / 190 Nm Plus the DRW Re-Check Service, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'Wheel nut torque 140 lb-ft (190 Nm); dual-wheel re-check at 100 / 1,000 / 6,000 mi — nut number, thread and seat HELD',
+rows: [
+{ brand: 'GM spec', part: 'Wheel nut torque 140 lb-ft (190 Nm); dual-wheel re-check at 100 / 1,000 / 6,000 mi — nut number, thread and seat HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wheel nut torque 140 lb-ft (190 Nm); dual-wheel re-check at 100 / 1,000 / 6,000 mi — nut number, thread and seat HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>torque and the 3500HD dual-wheel service both verified for 2026</b>: the genuine 2026 manual\'s Capacities table (p.373) prints <b>Wheel Nut Torque 190 Nm / 140 lb-ft</b> for the HD line — re-read for this batch, the same figure as the 2500HD, NOT a higher dually figure, so do not invent one. What the 3500HD adds is the service on top of it: the manual\'s Special Application Services (p.367) read <b>Vehicles with Dual Wheels: Check dual wheel nut torque at 160, 1,600, and 10,000 km (100, 1,000, and 6,000 mi) of driving. Repeat this service whenever a tire/wheel is serviced or removed</b>, and its Dual Tire Rotation section (p.325) repeats the same three checkpoints whenever a wheel, wheel bolt or wheel nut is new, replaced or serviced. Tighten evenly in sequence — the brake chapter ties proper wheel-nut torque to preventing brake pulsation. Thread size, seat style and the lug-nut part number are not printed in the 2026 sources read and are HELD — torque alone does not prove lug fit, and DRW wheels take their own hardware. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Chevrolet Silverado 3500HD (CR2450, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'CR2450 lithium, one per remote key, positive side facing up',
+rows: [
+{ brand: 'GM spec', part: 'CR2450 lithium, one per remote key, positive side facing up', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'CR2450 lithium, one per remote key, positive side facing up', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
+},
+{
+partId: 'ac-desiccant', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'A/C Desiccant — 2026 Chevrolet Silverado 3500HD (Replace Every Seven Years, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'A/C desiccant — part number HELD (see companion)',
+rows: [
+{ brand: 'GM spec', part: 'A/C desiccant — part number HELD (see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C desiccant — part number HELD (see companion)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Service fact <b>verified for 2026, number held</b>: the genuine 2026 manual\'s schedule (p.366) reads <b>Replace Air Conditioning Desiccant every seven years</b> to help the longevity and efficient operation of the system, and calls the service complex (dealer). The 2026 books print no desiccant part number, so none is headlined. Plan it with proper refrigerant recovery — never vent refrigerant. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Chevrolet Silverado 3500HD (Type and Charge HELD — the 2026 Manual Defers to the Underhood Refrigerant Label)',
+oemBrand: 'GM spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly, deferral verified:</b> the genuine 2026 manual\'s Capacities table (p.372) states, for the air conditioning refrigerant type and charge amount, <b>see the refrigerant label under the hood</b> — GM prints neither figure in the book, so neither is printed here. <b>Twin trap, disclosed:</b> no Silverado 1500 or GMC Sierra HD refrigerant figure is borrowed to fill this gap. Read the underhood label on YOUR truck; refrigerant work is certified-technician work. Grey rows are placeholders only.'
+},
+{
+partId: 'chassis-lubrication', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Chassis Lubrication — 2026 Chevrolet Silverado 3500HD (NLGI #2 LB or GC-LB, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'Chassis lubricant meeting NLGI #2, Category LB or GC-LB',
+rows: [
+{ brand: 'GM spec', part: 'Chassis lubricant meeting NLGI #2, Category LB or GC-LB', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Chassis lubricant meeting NLGI #2, Category LB or GC-LB', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.368) specifies <b>chassis lubricant meeting the requirements of NLGI #2, Category LB or GC-LB</b>, and its schedule lubricates body components at the 7,500-mile services, with severe commercial use vehicles lubricating chassis components every oil change (p.368) — the duty cycle most 3500HDs actually live. The same table defers front/rear axle and driveshaft spline lubricants to the dealer — axle gear oil is HELD in the differential entries, never guessed as a generic viscosity. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'TPMS Sensors — 2026 Chevrolet Silverado 3500HD (Dual-Rear-Wheel Trucks Use the Sensor Matching / Relearn Process — Verified for 2026 in the 2026 Owner\'s Manual, Sensor Number HELD)',
+oemBrand: 'GM spec', oemPart: 'TPMS sensors — part number and frequency HELD (see companion)',
+rows: [
+{ brand: 'GM spec', part: 'TPMS sensors — part number and frequency HELD (see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'TPMS sensors — part number and frequency HELD (see companion)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Process verified for 2026, hardware held — and this is a 3500HD-specific service fact:</b> the genuine 2026 manual\'s TPMS chapter (p.324) opens its matching section with <b>Use this TPMS Sensor Matching Process if your vehicle is equipped with dual rear wheels</b>: each sensor has a unique identification code that must be matched to its tire/wheel position with a <b>TPMS relearn tool</b>, in order — driver side front, passenger side front, passenger side outer rear, and on through all six wheel positions — after every rotation or sensor replacement, and after a spare carrying a sensor is swapped in. A dual-rear-wheel 3500HD therefore runs <b>six monitored positions, not four</b>, and a rotation without the relearn leaves the DIC reporting the wrong corners. No sensor part number or frequency is printed in the 2026 books read, so none is headlined — confirm by VIN. Single-rear-wheel trucks follow the manual\'s automatic-learn description instead. Grey rows are placeholders only.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Exterior Bulbs — 2026 Chevrolet Silverado 3500HD (Base Bulbs Serviceable, Uplevel Tail Lamps LED — Structure Verified for 2026 in the 2026 Owner\'s Manual, Bulb Numbers HELD)',
+oemBrand: 'GM spec', oemPart: 'Base lamps serviceable bulbs (numbers HELD); midlevel/uplevel and LED lamps are dealer-serviced assemblies',
+rows: [
+{ brand: 'GM spec', part: 'Base lamps serviceable bulbs (numbers HELD); midlevel/uplevel and LED lamps are dealer-serviced assemblies', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Base lamps serviceable bulbs (numbers HELD); midlevel/uplevel and LED lamps are dealer-serviced assemblies', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Lamp structure <b>verified for 2026</b> in the genuine 2026 manual\'s lighting chapter (pp.300-303): the <b>base headlight assembly has serviceable turn signal, low-beam and high-beam bulbs</b> (owner replacement procedure printed); <b>midlevel headlight and uplevel turn signal replacement are dealer service</b>; the <b>uplevel taillights, turn signals, stoplights and back-up lights are LEDs</b> (dealer replacement), while the base taillight assembly has serviceable bulbs; and the book warns <b>do not replace incandescent bulbs with aftermarket LED replacement bulbs</b>. The 2026 book prints <b>no bulb part numbers</b>, so none are headlined — match the bulb coming out and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Headlight Bulbs — 2026 Chevrolet Silverado 3500HD (Base Bulbs Replaceable, Higher Trims Dealer-Serviced — Verified for 2026 in the 2026 Owner\'s Manual, Numbers HELD)',
+oemBrand: 'GM spec', oemPart: 'Base assembly: replaceable halogen bulbs (numbers HELD); midlevel/uplevel: dealer-serviced assemblies',
+rows: [
+{ brand: 'GM spec', part: 'Base assembly: replaceable halogen bulbs (numbers HELD); midlevel/uplevel: dealer-serviced assemblies', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Base assembly: replaceable halogen bulbs (numbers HELD); midlevel/uplevel: dealer-serviced assemblies', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified structure for 2026, numbers held</b>: the genuine 2026 manual (pp.300-302) gives the <b>base level headlight assembly an owner bulb-replacement procedure</b> (cover, socket counterclockwise, connector clip) and directs <b>midlevel headlight replacement and uplevel service to the dealer</b>, with LED lighting assemblies dealer-replaced. Headlight aim is preset. <b>No headlight bulb number is printed in the 2026 book</b>, so none is headlined — do not carry a halogen number from an earlier HD layer into 2026 scope without a GM catalog line naming 2026. Grey rows are placeholders only.'
+},
+{
+partId: 'tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Chevrolet Silverado 3500HD (Placard Governs — Factory Sizes Named in the 2026 Manual, Dual-Rear-Wheel Sets of Six)',
+oemBrand: 'GM spec', oemPart: 'Per the truck certification / tire placard label — factory sizes named in the 2026 manual listed in the companion; DRW trucks replace in sets of six',
+rows: [
+{ brand: 'GM spec', part: 'Per the truck certification / tire placard label — factory sizes named in the 2026 manual listed in the companion; DRW trucks replace in sets of six', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Per the truck certification / tire placard label — factory sizes named in the 2026 manual listed in the companion; DRW trucks replace in sets of six', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>sizes and the dual-wheel rules verified as printed for 2026</b>: the genuine 2026 manual\'s tire-chain cautions (p.332) name this truck\'s factory sizes: <b>LT245/75R17, LT235/80R17, LT265/70R17, LT275/70R18, LT305/70R18, LT235/80R18, LT275/65R20 and LT265/60R22</b>, each with its chain class and axle rule — <b>LT235/80R17, the dual-rear-wheel size, is rear-axle-only for chains</b>, and Chevrolet\'s own 2026 chassis-cab material puts sturdy <b>18-inch steel DRW wheels</b> under the dual-wheel truck. The manual\'s tire chapter (p.328) adds the 3500HD quantity rules: <b>replace worn tires in complete sets of four — six for dual rear wheels — and a rear axle set is two tires on a single-rear-wheel truck but FOUR on a dual-rear-wheel truck</b>. Those are the sizes the book itself prints — but size, load range and pressure for a specific truck still come from <b>its own certification label / tire placard, which governs</b>. Never fit a Silverado 1500 size by analogy. Grey rows.'
+},
+{
+partId: 'front-differential-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Front Differential (Axle) Fluid — 2026 Chevrolet Silverado 3500HD 4WD (Fluid Type HELD — the 2026 Manual Defers Front and Rear Axle Fluid to the Dealer)',
+oemBrand: 'GM spec', oemPart: 'HELD — manual lists front axle fluid as "See your dealer"',
+rows: [
+{ brand: 'GM spec', part: 'HELD — manual lists front axle fluid as "See your dealer"', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — manual lists front axle fluid as "See your dealer"', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Partial-spec entry, <b>4WD trucks only</b>. <b>The fluid TYPE is held, because GM holds it — and the deferral itself is verified for 2026:</b> the genuine 2026 manual\'s fluids table (p.368) lists <b>Front Axle (Four-Wheel Drive) and Rear Axle — See your dealer</b>, and its Capacities table prints no front-axle capacity, so neither is claimed here. <b>Trap:</b> generic 75W-90 / 75W-85 axle-oil lines circulating for HD trucks are not a manual-printed spec for this truck — do not use them. Confirm the fluid by VIN at a GM parts counter before service. The rear axle is covered in the rear-differential entry. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Rear Differential Fluid — 2026 Chevrolet Silverado 3500HD (Locking Rear Axle, Available 12-Inch Ring Gear — Fluid Type and Capacity HELD, the 2026 Manual Defers Axle Fluid to the Dealer)',
+oemBrand: 'GM spec', oemPart: 'HELD — manual lists rear axle fluid as "See your dealer"',
+rows: [
+{ brand: 'GM spec', part: 'HELD — manual lists rear axle fluid as "See your dealer"', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — manual lists rear axle fluid as "See your dealer"', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Axle hardware verified for 2026, fluid held honestly:</b> Chevrolet\'s own 2026 Silverado 3500 HD material (chevrolet.com, read first-hand this run) headlines the <b>heavy-duty locking rear differential</b> and an <b>available large axle with a 12-inch ring gear</b> — the rear axle is where this truck\'s 14,000 lb GVWR and 40,000 lb GCWR are earned — and the genuine 2026 manual (p.236) covers both the <b>automatic mechanical locking rear axle</b> (engages on its own when traction is low) and an <b>electronic locking rear axle if equipped</b> (button on the center stack, off-road use). <b>The fluid TYPE and capacity are held, because GM holds them:</b> the manual\'s fluids table (p.368) lists <b>Front Axle (Four-Wheel Drive) and Rear Axle — See your dealer</b> and its Capacities table prints no rear-axle capacity, so neither is claimed here, and no axle ratio is printed either — ratio, ring gear and locker type all follow the truck\'s RPO list. <b>Lead, labeled:</b> secondary sources put a synthetic gear oil in this axle — it is not a manual-printed spec for this truck, so it is disclosed as a lead and not headlined. Confirm fluid and capacity by VIN/RPO before filling. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Chevrolet Silverado 3500HD 6.6L Gas (ACDelco PF63 / GM 12707246 Carried — Service Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'ACDelco', oemPart: 'PF63 (GM 12707246)',
+rows: [
+{ brand: 'ACDelco', part: 'PF63 (GM 12707246)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF63 (GM 12707246)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried, basis stated plainly:</b> <b>ACDelco PF63 / GM 12707246</b>, carried from this catalog\'s live Silverado 3500HD entries — verified there in GM\'s Chevrolet HD manual tables for <b>2023-2024</b> (the plain PF63 replaced the PF63E at 2023). It is labelled carried for 2026, NOT 2026-verified: <b>the genuine 2026 manual prints no parts table and no filter number</b>. The service around it IS verified for 2026: full-synthetic SAE 5W-30 dexos1, 8.0 qt with filter, on the Oil Life System. <b>Traps:</b> PF63E is the 2020-2022 filter, PF66 belongs to other GM engines, and the Duramax diesel takes a different filter entirely (held entry). Confirm by VIN. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Chevrolet Silverado 3500HD 6.6L Gas (ACDelco A3244C / GM 84121219 Carried — Service Rule Verified for 2026)',
+oemBrand: 'ACDelco', oemPart: 'A3244C (GM 84121219)',
+rows: [
+{ brand: 'ACDelco', part: 'A3244C (GM 84121219)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07J5LR4XV?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'A3244C (GM 84121219)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried, basis stated plainly:</b> <b>ACDelco A3244C / GM 84121219</b>, carried from this catalog\'s live Silverado 3500HD entries — verified there in GM\'s HD tables for 2023-2024, where A3244C is the ONLY listed element (the 2020-2022 standard-cleaner A3246C was dropped and must not be carried forward). The 2026 manual prints no filter number, so the number stays labelled carried for 2026. What IS verified for 2026: the <b>Engine Air Filter Life System</b> — replace at the next oil change on REPLACE AT NEXT OIL CHANGE, promptly on REPLACE ENGINE AIR FILTER SOON (schedule, p.365). Confirm by VIN. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Chevrolet Silverado 3500HD Duramax (ACDelco A3244C / GM 84121219 Carried)',
+oemBrand: 'ACDelco (GM)', oemPart: 'A3244C (GM 84121219)',
+rows: [
+{ brand: 'ACDelco (GM)', part: 'A3244C (GM 84121219)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07J5LR4XV?tag=redemptionm06-20' },
+{ brand: 'ACDelco (GM)', part: 'A3244C (GM 84121219)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried, basis stated plainly:</b> <b>ACDelco A3244C / GM 84121219</b>, carried from this catalog\'s live HD record, where the number is verified at 2023-2024 scope for the HD airbox element. The 2026 Duramax supplement carries a full air-cleaner inspection/replacement procedure and the Engine Air Filter Life System (pp.48-50) but prints <b>no element number</b>, so the number is labelled carried for 2026, never supplement-verified — match the element coming out (the diesel housing and dust valve differ in service detail from the gas truck) and confirm by VIN. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter (Passenger Compartment) — 2026 Chevrolet Silverado 3500HD (ACDelco CF185 / GM 13508023 Carried — 22,500 Miles / 24 Months Verified for 2026)',
+oemBrand: 'ACDelco', oemPart: 'CF185 (GM 13508023)',
+rows: [
+{ brand: 'ACDelco', part: 'CF185 (GM 13508023)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'CF185 (GM 13508023)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried, basis stated plainly:</b> <b>ACDelco CF185 / GM 13508023</b>, carried from this catalog\'s live Silverado 3500HD entries — verified there in GM\'s Chevrolet HD tables unchanged across 2020-2024. The 2026 manual prints no cabin-filter number, so the number is labelled carried for 2026. The service rule IS verified for 2026: the genuine 2026 manual\'s schedule (p.365) replaces the <b>passenger compartment air filter every 36,000 km (22,500 mi) or every 24 months</b>, whichever comes first, sooner in heavy traffic, poor air quality, high dust or allergen areas. Confirm by VIN. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Chevrolet Silverado 3500HD 6.6L Gas (ACDelco 41-114 / GM 12622441 Carried — Gap 0.037-0.043 in and 97,500-Mile Interval Verified for 2026)',
+oemBrand: 'ACDelco', oemPart: '41-114 (GM 12622441) — set of 8',
+rows: [
+{ brand: 'ACDelco', part: '41-114 (GM 12622441) — set of 8', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: '41-114 (GM 12622441) — set of 8', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Number carried, service data verified for 2026:</b> <b>ACDelco 41-114 / GM 12622441</b> is carried from this catalog\'s live Silverado 3500HD entries — verified there in GM\'s HD tables across 2020-2024 — because the genuine 2026 manual prints no plug number. What the 2026 book DOES verify first-hand: its Engine Specifications table (p.373) gives the <b>6.6L V8 (L8T), VIN code 7</b>, a <b>spark plug gap of 0.95-1.10 mm (0.037-0.043 in), preset — re-gapping is not recommended and can damage the plug</b>, and its schedule (p.365) replaces plugs at <b>156,000 km (97,500 mi)</b>, inspecting wires/boots at the same time. This V8 takes <b>eight plugs — a set of 8</b>; never buy a single as the headline quantity. Confirm the number by VIN. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Chevrolet Silverado 3500HD Duramax (Number HELD, No Number Printed in the 2026 Books)',
+oemBrand: 'GM spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly on the number:</b> neither the genuine 2026 manual nor the 2026 Duramax supplement prints an oil-filter part number for the L5P, so none is headlined for 2026 — the same hold this catalog\'s 2025 diesel layer carries. The service around it IS verified for 2026: 15W-40 CJ-4/CK-4, 10.0 qt with filter, on the Oil Life System. <b>Trap:</b> the gas engine\'s PF63 does not substitute — same displacement, different engine, different filter. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Chevrolet Silverado 3500HD (Number HELD — Brake Pad Life System Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly on the number:</b> no front pad number, shape or size is printed in the 2026 primary sources read, so none is headlined. What IS verified for 2026: the truck\'s <b>Brake Pad Life System</b> estimates front and rear pad life in the Driver Information Center and must be reset at every pad change, and <b>pads are always replaced as complete axle sets</b> (manual, pp.292-294). Pad fitment varies by cab, GVWR and brake package — a 14,000 lb GVWR dual-wheel truck does not take a single-rear-wheel pad set on faith — confirm by VIN and RPO before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Chevrolet Silverado 3500HD (Number HELD — Brake Pad Life System Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly on the number:</b> no rear pad number, shape or size is printed in the 2026 primary sources read, so none is headlined. The 2026-verified service facts are the same axle-set rule and Brake Pad Life System reset as the front entry (manual, pp.292-294) — and the rear fitment is its own part, never a copy of the front. Confirm by VIN and RPO, including whether the truck is single or dual rear wheel, before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Chevrolet Silverado 3500HD (Number and Dimensions HELD, No Rotor Figure Printed in the 2026 Books Read)',
+oemBrand: 'GM spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no front rotor number or diameter/thickness figure for the 3500HD was read in a 2026 Chevrolet primary source this run, so neither is printed here — rotor dimensions circulating in dealer and secondary material are not headlined as Chevrolet verification. The 2026 manual\'s brake chapter (p.292) covers rotor inspection (uneven wear, resurface or replace as needed) and ties pulsation checks to wheel-nut torque. Confirm diameter, thickness and number by VIN/RPO. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Chevrolet Silverado 3500HD (Number and Dimensions HELD, No Rotor Figure Printed in the 2026 Books Read)',
+oemBrand: 'GM spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no rear rotor number or dimension was read in a 2026 Chevrolet primary source this run, so none is printed. Do not assume the rear disc matches the front — on GM\'s full-size trucks the pair routinely differ, dual-rear-wheel rear rotors differ again, and no figure is borrowed from the Tahoe, the Silverado 1500 or any sibling to fill this gap. Confirm by VIN/RPO. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: '12V Battery — 2026 Chevrolet Silverado 3500HD (Maintenance-Free — Group, CCA and Number HELD, the Manual Defers to the Battery Label)',
+oemBrand: 'GM spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held on rating and number, deferral verified:</b> the genuine 2026 manual\'s Battery chapter (p.295) states the original equipment battery is <b>maintenance free</b> and directs the reader to <b>the replacement number shown on the original battery label</b> — no group size, CCA or part number is printed in the 2026 books read, so none is headlined. Diesel trucks and dual-battery configurations differ from the gas truck — match the battery coming out and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Drive Belt — 2026 Chevrolet Silverado 3500HD (Routing Verified for 2026 in Both Books — Belt Number HELD)',
+oemBrand: 'GM spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Routing verified, number held:</b> the genuine 2026 manual prints <b>Engine Drive Belt Routing diagrams for the 6.6L gas engine in single-generator and dual-generator form</b> (pp.373-374), and the 2026 Duramax supplement prints its own <b>single-generator, dual-generator and fan-drive belt routings</b> for the L5P (p.65) — the two engines\' belts and routings are not interchangeable. Neither book prints a belt part number or length, so none is headlined for either engine; this entry is unscoped on the number only, and the routing split above governs. Confirm by VIN and generator configuration. Grey rows are placeholders only.'
+},
+// Batch 946: Chevrolet Silverado 3500HD 2026 second layer — built 2026-12-13.
+{
+partId: 'brake-master-cylinder', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Brake Master Cylinder — 2026 Chevrolet Silverado 3500HD (Brake Fluid Reservoir Verified in the 2026 Owner\'s Manual; Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'DOT 4 hydraulic brake fluid system — master cylinder number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DOT 4 hydraulic brake fluid system — master cylinder number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DOT 4 hydraulic brake fluid system — master cylinder number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) locates the <b>brake fluid reservoir in the engine compartment overview</b>, specifies <b>GM-approved DOT 4 brake fluid from a clean, sealed container</b> (Brake Fluid; Recommended Fluids, p.368: DOT 4 Hydraulic Brake Fluid) and requires brake fluid replacement <b>every five years</b>. No master cylinder number is printed — held by VIN and brake package. <b>Do not borrow a GMC Sierra 3500HD figure as Chevrolet verification.</b> Grey rows.'
+},
+{
+partId: 'alternator', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Alternator (Generator) — 2026 Chevrolet Silverado 3500HD (Single vs Dual Generator Routing Verified in the 2026 Owner\'s Manual; Rating and Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'Single-generator and dual-generator configurations verified — alternator number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Single-generator and dual-generator configurations verified — alternator number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Single-generator and dual-generator configurations verified — alternator number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Configuration <b>verified for 2026, number and rating held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) prints <b>two different gas drive-belt routings — 6.6L Engine (Single Generator) and 6.6L Engine (Dual Generator)</b> (Engine Drive Belt Routing, pp.373-374), and the 6.6L Duramax supplement (86595977 C, read first-hand this run) prints <b>single-generator, dual-generator and fan drive belt routings for the L5P diesel</b> (p.65). The manuals print <b>no alternator amp rating or part number</b>, so none is claimed — do not import a rating from a dealer listing or a Sierra page. Held by VIN, engine (L8T gas vs L5P diesel) and single/dual fitment. Grey rows.'
+},
+{
+partId: 'water-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Water Pump — 2026 Chevrolet Silverado 3500HD (Cooling Capacities Verified Split by Engine in the 2026 Manuals; Pump Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'Cooling system 15.4 qt gas (L8T) / 29.0 qt Duramax (L5P) — water pump number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Cooling system 15.4 qt gas (L8T) / 29.0 qt Duramax (L5P) — water pump number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Cooling system 15.4 qt gas (L8T) / 29.0 qt Duramax (L5P) — water pump number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'System <b>verified for 2026, pump number held</b>: gas cooling capacity is <b>14.6 L / 15.4 qt</b> in the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Capacities, p.372), while the 6.6L Duramax supplement (86595977 C, read first-hand this run) (Capacities, p.64) gives the diesel a completely different <b>27.5 L / 29.0 qt engine cooling system plus a separate 1.9 L / 2.0 qt low-temperature cooling circuit</b>. <b>L8T and L5P cooling hardware is not interchangeable, and no pump number is printed in either book — held by VIN and engine.</b> Coolant in both is 50/50 DEX-COOL meeting GMW3420. Grey rows.'
+},
+{
+partId: 'radiator', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Radiator — 2026 Chevrolet Silverado 3500HD (DEX-COOL System Verified in the 2026 Owner\'s Manual; Radiator Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEX-COOL (GMW3420) cooling system — radiator number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DEX-COOL (GMW3420) cooling system — radiator number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DEX-COOL (GMW3420) cooling system — radiator number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
+},
+{
+partId: 'coolant-reservoir', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Coolant Surge Tank — 2026 Chevrolet Silverado 3500HD (Surge Tank and Pressure Cap Verified in the 2026 Owner\'s Manual; Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'Coolant surge tank, driver side of engine compartment — number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Coolant surge tank, driver side of engine compartment — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Coolant surge tank, driver side of engine compartment — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Part and location <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) lists the <b>coolant surge tank and pressure cap in the engine compartment overview</b>, places the surge tank <b>on the driver side of the engine compartment</b>, and sets the level at or above the indicated mark, filled to the full cold mark (Cooling System, pp.286-288). For Duramax trucks the supplement carries its own fill procedure — <b>do not use the gas fill procedure on an L5P</b>. Tank number is not printed — held by VIN. Grey rows.'
+},
+{
+partId: 'radiator-cap', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Coolant Surge Tank Pressure Cap — 2026 Chevrolet Silverado 3500HD (Pressure Cap Verified in the 2026 Owner\'s Manual; Rating and Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'Surge tank pressure cap — pressure rating and number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Surge tank pressure cap — pressure rating and number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Surge tank pressure cap — pressure rating and number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Part <b>verified for 2026, rating held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.287-288) covers the <b>coolant surge tank pressure cap</b> in detail — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur. The book prints <b>no cap pressure rating or part number</b>, so none is claimed. This truck uses a surge-tank cap, not an old-style radiator-neck cap. Held by VIN. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Engine Cooling Fan — 2026 Chevrolet Silverado 3500HD (Clutched Fan Verified in the 2026 Owner\'s Manual; Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'Clutched engine cooling fan — number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Clutched engine cooling fan — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Clutched engine cooling fan — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Type <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Fan) states <b>the vehicle has a clutched engine cooling fan</b> — read first-hand this run at the Engine Fan section (the book\'s line: \'The vehicle has a clutched engine cooling fan\'). The 6.6L Duramax supplement (86595977 C, read first-hand this run) carries its own Engine Fan section for the diesel. Fan and clutch numbers are not printed — held by VIN and engine (L8T vs L5P). Grey rows.'
+},
+{
+partId: 'power-steering-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Power Steering Pump — 2026 Chevrolet Silverado 3500HD (Fluid and Capacity Verified in Both 2026 Manuals; Pump Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'GM Power Steering Fluid, 2.0 L / 2.1 qt system capacity — pump number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'GM Power Steering Fluid, 2.0 L / 2.1 qt system capacity — pump number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'GM Power Steering Fluid, 2.0 L / 2.1 qt system capacity — pump number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'System <b>verified for 2026 in both books, pump number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) locates the <b>power steering fluid reservoir in the engine compartment</b>, specifies <b>GM Power Steering Fluid</b> (Recommended Fluids, p.368) and gives <b>hydraulic power steering capacity 2.0 L / 2.1 qt</b> (Capacities, p.372); the 6.6L Duramax supplement (86595977 C, read first-hand this run) (pp.61, 64) repeats the <b>same fluid and the same 2.1 qt capacity for the L5P diesel</b> — stated from both Chevrolet books, not assumed, and not borrowed from a Sierra source. Pump number is printed in neither — held by VIN. Grey rows.'
+},
+{
+partId: 'u-joint', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Universal Joint — 2026 Chevrolet Silverado 3500HD (Driveshaft U-Joints Verified as an Inspection Item in the 2026 Owner\'s Manual; Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'Driveshaft u-joints — size and number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Driveshaft u-joints — size and number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Driveshaft u-joints — size and number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Item <b>verified as fitted for 2026, size held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Multi-Point Vehicle Inspection, p.367) lists <b>axle boots or driveshaft and u-joints</b> among the systems a trained technician inspects — confirming this HD truck\'s driveshaft u-joints are a service item, while printing <b>no u-joint size, series or part number</b>. Size differs by shaft position, drive and wheelbase — held by VIN and position, measured on the shaft in hand. Grey rows.'
+},
+{
+partId: 'transmission-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Transmission Filter — 2026 Chevrolet Silverado 3500HD (Severe-Service Fluid and Filter Change Verified in the 2026 Owner\'s Manual; Filter Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEXRON ULV automatic transmission fluid — filter number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DEXRON ULV automatic transmission fluid — filter number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DEXRON ULV automatic transmission fluid — filter number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Service <b>verified for 2026, filter number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) requires, under <b>Additional Required Services — Severe Service, every 45,000 mi: change automatic transmission fluid and filter</b> (p.366), and specifies <b>DEXRON ULV automatic transmission fluid</b> (Recommended Fluids, p.368). The 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.61) specifies the same DEXRON ULV for the diesel\'s transmission. Filter number is printed in neither book — held by VIN and transmission. Grey rows.'
+},
+{
+partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Engine Drive Belt — 2026 Chevrolet Silverado 3500HD (Belt Routing Verified for Single and Dual Generator in the 2026 Manuals; Belt Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'Drive belt routing verified (single / dual generator) — belt number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Drive belt routing verified (single / dual generator) — belt number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Drive belt routing verified (single / dual generator) — belt number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Routing <b>verified for 2026, belt number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Drive Belt Routing, pp.373-374) prints separate routings for the gas 6.6L with a <b>single generator and with dual generators</b>; the 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.65) prints the <b>L5P single-generator and dual-generator routings plus a separate fan drive belt routing</b>. <b>A gas single-generator belt, a gas dual-generator belt and a diesel belt are different applications.</b> No belt number or length is printed — held by VIN, engine and generator fitment. Grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
+title: 'Ignition Coils — 2026 Chevrolet Silverado 3500HD Gas 6.6L V8 (L8T) Only (Spark Plug Service Verified in the 2026 Owner\'s Manual; Coil Number HELD)',
+oemBrand: 'Chevrolet spec', oemPart: 'Gas L8T only — coil number HELD, see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Gas L8T only — coil number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Gas L8T only — coil number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Gas-only, stated plainly: ignition coils exist on the <b>gas 6.6L V8 (L8T)</b> — the Duramax L5P diesel has <b>no ignition coils and no spark plugs</b> (it uses glow plugs / wait-to-start, supplement p.4), so do not order this partId for a diesel. For the gas truck, the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) verifies the ignition service around the coils: <b>replace spark plugs and inspect plug wires and/or boots every 97,500 mi</b> (Maintenance Schedule, p.365) with plug gap <b>0.95-1.10 mm (0.037-0.043 in), preset, do not re-gap</b> (Engine Specifications, p.373). Coil number is not printed — held by VIN. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Washer Fluid — 2026 Chevrolet Silverado 3500HD (Specification Verified for 2026 in the 2026 Owner\'s Manual Fluids Table)',
+oemBrand: 'Chevrolet spec', oemPart: 'Automotive windshield washer fluid meeting regional freeze protection',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Automotive windshield washer fluid meeting regional freeze protection', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Automotive windshield washer fluid meeting regional freeze protection', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec <b>verified for 2026</b> in the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) Recommended Fluids table (p.369): <b>Windshield Washer — automotive windshield washer fluid that meets regional freeze protection requirements</b>. No brand or part number is claimed — any washer fluid meeting that freeze-protection requirement satisfies the manual. Washer-fluid was NOT in the first 2026 layer (batch 935 swapped in tpms-sensor instead), so this is a new second-layer entry with zero overlap. Grey rows.'
+},
+{
+partId: 'starter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Starter Motor — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no starter number. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) lists only the <b>starter switch</b> among Multi-Point Inspection visible/functional checks (p.367) — no starter motor spec. The Duramax supplement adds a <b>wait-to-start / glow-plug system</b> (p.4) that the gas L8T does not have, so cranking parts are <b>not interchangeable between L8T and L5P</b>. Held by VIN and engine. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Thermostat — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> neither the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) nor the 6.6L Duramax supplement (86595977 C, read first-hand this run) prints a thermostat opening temperature or part number. The gas book\'s coolant fill procedure runs the engine until the gauge reads <b>approximately 90 C (195 F)</b> (Cooling System, p.288) — that is a fill-check temperature, <b>not a thermostat rating</b>. Gas L8T and Duramax L5P thermostats are separate applications — held by VIN and engine. Grey rows are placeholders only.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Upper Radiator Hose — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no upper hose number, diameter or routing. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) mentions the <b>upper radiator hose only as a heat reference</b> — remove the pressure cap only when the system, including the upper radiator hose, is no longer hot (Cooling System, p.288) — and lists hoses among Multi-Point Inspection leak checks (p.367). Hose differs gas L8T vs Duramax L5P — held by VIN and engine. Grey rows are placeholders only.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Lower Radiator Hose — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no lower hose number, diameter or routing. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) lists <b>hoses under Systems, Fluids and Visible Leak Inspection</b> at Multi-Point Inspection (p.367) and specifies the coolant they carry (50/50 DEX-COOL, GMW3420) — nothing more. Lower hose differs gas L8T vs Duramax L5P (the diesel also has a separate low-temperature circuit, supplement p.64) — held by VIN and engine. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-compressor', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'A/C Compressor — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Capacities, p.372) deliberately prints <b>no refrigerant type, charge or compressor number</b> — it states: <b>for the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood; see your dealer for more information</b>. Following the book, the compressor number and the refrigerant charge are both held — to the under-hood label and the VIN, not to a generic chart. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-condenser', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'A/C Condenser — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no condenser number or core size. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) routes all A/C refrigerant data to the <b>under-hood refrigerant label (Capacities, p.372)</b> and requires <b>A/C desiccant replacement every seven years</b> (Maintenance Schedule, p.366) — condenser hardware itself is not specified. Held by VIN and cooling package. Grey rows are placeholders only.'
+},
+{
+partId: 'blower-motor', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Blower Motor — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no blower motor number or resistor/control specification. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) covers the climate system at control level only — no blower hardware data. Front (and rear, if equipped) blowers differ — held by VIN and position. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Fuel Pump — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no fuel pump number. The split matters: the gas L8T uses gasoline (see the live first-layer fuel entry), while the 6.6L Duramax supplement (86595977 C, read first-hand this run) covers <b>diesel fuel, biodiesel limits, water-in-fuel and a replaceable fuel filter on a Fuel Filter Life system</b> — a high-pressure diesel injection supply is not a gasoline in-tank pump application. Pump held by VIN and engine; <b>never cross L8T and L5P fuel parts</b>. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-injector', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Fuel Injector — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no injector number for either engine. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) covers the gas fuel system only at owner level, and the 6.6L Duramax supplement (86595977 C, read first-hand this run) warns that <b>poor diesel fuel quality, water in fuel and wrong biodiesel</b> damage the diesel injection system — gas direct-injection and Duramax diesel injectors are entirely different parts. Held by VIN and engine (L8T vs L5P). Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Oxygen Sensor — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oxygen sensor is a <b>gasoline L8T application</b> — the Duramax L5P diesel uses exhaust aftertreatment with <b>Diesel Exhaust Fluid meeting ISO 22241</b> and a particulate filter (supplement pp.15-19, 61), not gasoline-style O2 sensing, so <b>do not order this partId for a diesel truck</b>. For the gas truck, the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) prints no sensor number, position chart or thread spec — upstream vs downstream held by VIN and position. Grey rows are placeholders only.'
+},
+{
+partId: 'muffler', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Muffler — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no muffler number, inlet/outlet size or exhaust routing. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) lists the <b>exhaust system only as a Multi-Point Inspection visible/functional check (p.367)</b>. Exhaust differs gas L8T vs Duramax L5P (the diesel carries DPF/DEF aftertreatment, supplement) and by cab/bed — held by VIN, engine and configuration. Grey rows are placeholders only.'
+},
+{
+partId: 'exhaust-manifold', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Exhaust Manifold — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no exhaust manifold number or torque sequence for either engine. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) checks the exhaust system at Multi-Point Inspection only (p.367), and the 6.6L Duramax supplement (86595977 C, read first-hand this run) covers the diesel\'s <b>exhaust brake and aftertreatment</b> rather than manifold hardware. Gas L8T and turbocharged L5P manifolds are different parts — held by VIN, engine and side. Grey rows are placeholders only.'
+},
+{
+partId: 'control-arm', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Control Arm — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no control arm number. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) covers <b>steering components only as a Multi-Point Inspection check (p.367)</b> — no arm, bushing or ball-joint specification. Upper vs lower, left vs right and 2WD vs 4WD are separate parts — held by VIN and position. Grey rows are placeholders only.'
+},
+{
+partId: 'ball-joint', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Ball Joint — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no ball joint number or wear specification. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) lists <b>steering components as a Multi-Point Inspection check only (p.367)</b>. Upper vs lower and load-carrying vs follower joints differ — held by VIN and position. Grey rows are placeholders only.'
+},
+{
+partId: 'tie-rod-end', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Tie Rod End — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no tie rod end number, thread or alignment specification. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) mentions alignment only as an <b>optional check at tire inspection (MPVI, p.367)</b> and steering components as an inspection item. Inner vs outer, left vs right differ — held by VIN and position; an alignment follows replacement. Grey rows are placeholders only.'
+},
+{
+partId: 'sway-bar-link', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Sway Bar Link — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no sway bar link number or length, and the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) does not name the stabilizer bar at all — steering/suspension appears only as Multi-Point Inspection checks (p.367). Front vs rear and drive configuration differ — held by VIN and position. Grey rows are placeholders only.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Wheel Hub Assembly — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no hub assembly number, bearing specification or hub bolt torque. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) gives only the related <b>wheel nut torque — 140 lb ft (190 Nm)</b> (Capacities, p.373) and the dual-wheel torque re-checks at 100 / 1,000 / 6,000 mi for DRW trucks (Special Application Services, p.367). Hub differs front/rear, 2WD/4WD and SRW/DRW — held by VIN and position. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'CV Axle / Front Drive Axle Shaft — 4WD — 2026 Chevrolet Silverado 3500HD (HELD — No Axle Shaft Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no front axle shaft number. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) covers the driven front axle only at owner level — <b>axle boots / driveshaft and u-joints are a Multi-Point Inspection check (p.367)</b>, front/rear axle lubricant is <b>dealer-specified (Recommended Fluids, p.368: front axle and rear axle — see your dealer)</b>, and this entry applies to <b>4WD trucks only</b>. Left vs right held by VIN and position. Grey rows are placeholders only.'
+},
+{
+partId: 'shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Front Shock Absorber — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no front shock number, length or valving. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) lists <b>shocks and struts only as a Multi-Point Inspection visible-leak item (p.367)</b>. Front shocks differ by drive (2WD/4WD), cab and suspension package — held by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Rear Shock Absorber — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear shock number, length or valving. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) lists <b>shocks and struts only as a Multi-Point Inspection visible-leak item (p.367)</b>. Rear shocks differ SRW vs DRW and by rear axle / suspension package — held by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Brake Caliper — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no caliper number. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) covers the brake system only as an inspection item (Multi-Point Inspection, Brakes — check brake system, p.367) with <b>DOT 4 hydraulic brake fluid</b> (Recommended Fluids, p.368). Caliper varies by position, SRW/DRW and brake package — held by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-hose', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Brake Hose — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no brake hose number. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) specifies the fluid the hose carries — <b>DOT 4 hydraulic brake fluid</b>, replaced every five years (pp.366, 368) — and no hose routing or length. Hose is position-specific (front/rear, left/right) — held by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-booster', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Brake Booster — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no booster number or type. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) treats braking as a checked system (Multi-Point Inspection, p.367; DOT 4 fluid, p.368) and, on Duramax trucks, adds an <b>exhaust brake</b> (6.6L Duramax supplement (86595977 C, read first-hand this run), Brakes p.19) — that is engine braking, not the service-brake booster. Booster held by VIN and engine (L8T gas vs L5P diesel fitments may differ). Grey rows are placeholders only.'
+},
+{
+partId: 'belt-tensioner', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Drive Belt Tensioner — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no tensioner number. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) and the 6.6L Duramax supplement (86595977 C, read first-hand this run) print <b>belt routings only (gas single/dual generator, pp.373-374; diesel single/dual generator plus fan belt, supplement p.65)</b> — no tensioner specification. Tensioner follows the routing: gas vs diesel and single vs dual generator are separate applications, held by VIN and engine. Grey rows are placeholders only.'
+},
+{
+partId: 'idler-pulley', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Drive Belt Idler Pulley — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no idler pulley number or diameter. The 2026 manuals read first-hand this run (owner\'s manual pp.373-374; Duramax supplement p.65) show idlers only as part of the <b>printed belt routing diagrams, which differ by engine and generator count</b>. Pulley position and engine (L8T vs L5P) decide the part — held by VIN, engine and position in the routing. Grey rows are placeholders only.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Valve Cover Gasket — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no valve cover gasket number or material for either engine. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) and the 6.6L Duramax supplement (86595977 C, read first-hand this run) are owner-level books — engine sealing hardware is service-manual data. Gas L8T and Duramax L5P covers and gaskets are different parts — held by VIN, engine and side. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-mount', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Engine Mount — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no engine mount number, durometer or torque. The 2026 manuals read first-hand this run contain no mount specification. Mounts carry very different loads by engine — the <b>gas L8T and the Duramax L5P are not assumed interchangeable</b> — held by VIN, engine and position. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Transmission Mount — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no transmission mount number or torque. The 2026 manuals read first-hand this run contain no mount specification — they verify the transmission fluid (DEXRON ULV, p.368 / supplement p.61) and the severe-service fluid-and-filter interval, not mount hardware. Held by VIN, drive and cab configuration. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Chevrolet Silverado 3500HD (HELD — No Number in the 2026 Owner\'s Manual)',
+oemBrand: 'Chevrolet', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no wiper blade size, arm type or part number. The genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) lists <b>windshield and wipers only as a Multi-Point Inspection visual inspection item (p.367)</b> and covers the wiper/washer control at owner level — no blade dimension is printed, so none is borrowed from a Sierra or a 1500 listing. Held by VIN; measure the blades on the truck. Grey rows are placeholders only.'
+},
+// Batches 1320-1323: Silverado 3500HD + Sierra 3500HD 2025 year-gap layers x40 — built 2026-12-17.
+{
+partId: 'ac-compressor', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'A/C Compressor — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'A/C compressor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'A/C compressor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'A/C compressor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no a/c compressor part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 Silverado 3500HD layer holds this same part on this same basis — the 2026 manual prints no compressor number and routes all refrigerant type and charge data to the under-hood refrigerant label — carried as corroboration only, never as a 2025 source. Compressor fitment follows the A/C and cooling package on YOUR truck; confirm by VIN, and plan desiccant and seal service with any compressor replacement. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-condenser', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'A/C Condenser — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'A/C condenser (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'A/C condenser (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'A/C condenser (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no a/c condenser part number or core size naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and notes the condenser sits in a stacked cooling package whose fitment follows engine and cooling options — carried as corroboration only, never as a 2025 source. Confirm by VIN and match the condenser removed; desiccant and O-ring service is owed in the audit with any condenser listing. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-desiccant', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'A/C Desiccant — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Seven-Year Service Carried, Labelled)',
+oemBrand: 'Chevrolet', oemPart: 'A/C desiccant (by system, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'A/C desiccant (by system, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'A/C desiccant (by system, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no a/c desiccant part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records, from the 2026 owner\'s manual schedule, <b>replace the air conditioning desiccant every seven years</b>, a complex dealer-level service done with proper refrigerant recovery — never vent refrigerant — carried as the service rule only, never as a 2025 source or a 2025 number. Whether the desiccant services separately or only with the condenser/receiver is GM service data, held with the number. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 Chevrolet Silverado 3500HD (HELD — Type and Charge Not Verified for 2025, Underhood Label Governs)',
+oemBrand: 'Chevrolet', oemPart: 'A/C refrigerant (by system) — 2025 type/charge HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'A/C refrigerant (by system) — 2025 type/charge HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'A/C refrigerant (by system) — 2025 type/charge HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no refrigerant type or charge weight naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so neither is printed, and no refrigerant name or gram figure is borrowed from another GM truck or year. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — the 2026 manual\'s Capacities table defers refrigerant type and charge amount to <b>the refrigerant label under the hood</b> — carried as corroboration only, never as a 2025 source. Read the label on YOUR truck; refrigerant work is certified-technician work, never a parts-store top-up can by guess. Grey rows are placeholders only.'
+},
+{
+partId: 'alternator', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Alternator (Generator) — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Single vs Dual Generator Split by Engine)',
+oemBrand: 'Chevrolet', oemPart: 'Alternator / generator (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Alternator / generator (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Alternator / generator (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no alternator part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified-2025 context:</b> the 2025 specification data read first-hand this run (MotorTrend\'s 2025 Silverado 3500HD specs) lists an <b>alternator, 170 amps, on the (L8T) 6.6L V8 gas engine</b> — a rating for the standard gas fitment, not a part number, and not carried onto the diesel. <b>Carried, labelled:</b> the live 2026 layer records separate <b>single-generator and dual-generator</b> drive-belt routings for both the gas engine and the Duramax, so generator count, engine (L8T gas vs L5P diesel) and rating all split the part — carried as corroboration only, never as a 2025 source. Confirm by VIN, engine and generator configuration before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ball-joint', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Ball Joints — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Ball joint (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Ball joint (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Ball joint (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no ball joint part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis, and the live 2025 layer\'s chassis-lubrication entry records the 2025 book\'s rule — <b>chassis lubricant NLGI #2, Category LB or GC-LB, and severe commercial use trucks lubricate chassis components every oil change</b> — carried as service context only, never as a 2025 part number. Whether a joint services separately or only with its control arm, and upper vs lower / 2WD vs 4WD splits, are GM service data held with the numbers. Confirm by position and VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'belt-tensioner', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Drive Belt Tensioner — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Tensioner Follows Engine and Belt Routing)',
+oemBrand: 'Chevrolet', oemPart: 'Drive belt tensioner (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Drive belt tensioner (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Drive belt tensioner (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no belt tensioner part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer\'s drive-belt entries record that belt routing splits by engine and generator count — gas single-generator, gas dual-generator, Duramax single/dual-generator, plus a separate Duramax fan drive belt — so the tensioner follows the exact routing on YOUR truck and a gas tensioner is never assumed onto the diesel, or the reverse — carried as corroboration only, never as a 2025 source. Confirm by VIN, engine (L8T gas vs L5P diesel) and generator configuration; inspect the belt and idlers with the tensioner. Grey rows are placeholders only.'
+},
+{
+partId: 'blower-motor', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Blower Motor — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Blower motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Blower motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Blower motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no blower motor part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Separate a control/resistor complaint from the motor itself before ordering, check the cabin air filter first on a weak-airflow complaint, and confirm by VIN and HVAC configuration (single-zone vs dual-zone). Grey rows are placeholders only.'
+},
+{
+partId: 'brake-booster', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Brake Booster — 2025 Chevrolet Silverado 3500HD (HELD — Number and Type Not Verified for 2025; Gas vs Diesel Fitment May Differ)',
+oemBrand: 'Chevrolet', oemPart: 'Brake booster (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Brake booster (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Brake booster (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no brake booster part number or booster type naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so neither is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns that the Duramax\'s <b>exhaust brake is engine braking, not the service-brake booster</b>; the live 2025 layer\'s brake-fluid entry records the system fluid as <b>GM approved DOT 4 only</b> — both carried as context only, never as a 2025 booster source. Booster fitment may split by engine (L8T gas vs L5P diesel) and brake package — held by VIN and engine, never assumed shared between the two 6.6L engines. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Brake Calipers — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis, and the live 2025 layer\'s brake-pads entry records the 2025 book\'s rules — <b>pads always as complete axle sets</b>, a Brake Pad Life system estimating front and rear percentage, and aftermarket pads without wear sensors forcing that system off — carried as service context only, never as a 2025 caliper source. Calipers split by position, side, SRW vs DRW and brake package; confirm by VIN, and a seal/hardware audit is owed with any caliper listing. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-hose', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Brake Hoses — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis, and the live 2025 layer\'s brake-fluid entry records the fluid these hoses carry as <b>GM approved DOT 4 only, from a clean sealed container</b> — carried as context only, never as a 2025 hose source. Hoses are position-specific (front/rear, left/right) and split further by SRW vs DRW; confirm by position and VIN, and never reuse crush washers or stretched hoses. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Brake Master Cylinder — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Brake master cylinder (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Brake master cylinder (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Brake master cylinder (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no brake master cylinder part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records the brake fluid reservoir in the engine compartment overview and the same GM-approved DOT 4 system, and the live 2025 layer\'s brake-fluid entry verifies for 2025 that the fluid is <b>GM approved DOT 4 only</b> and warns not to top off to hide a leak or worn linings — both carried as system context only, never as a 2025 master-cylinder source. Master cylinder fitment follows brake package and VIN; bench-bleed and system-bleed procedure is GM service data. Grey rows are placeholders only.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Chevrolet Silverado 3500HD (HELD — 2025 Headline Number Not Verified in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Cabin air filter (passenger compartment, by VIN) — 2025 number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Cabin air filter (passenger compartment, by VIN) — 2025 number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Cabin air filter (passenger compartment, by VIN) — 2025 number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no cabin air filter part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so the 2025 headline stays HELD and no number is printed as the 2025 number. <b>Carried, labelled:</b> this catalog\'s live 2020-2024 Silverado 3500HD entries record <b>ACDelco CF185 / GM 13508023</b>, verified there in GM\'s Chevrolet HD tables unchanged across 2020-2024, and the live 2026 layer carries that same number forward explicitly labelled carried, alongside a 2026-verified service rule — replace the passenger compartment air filter every 22,500 mi or 24 months, sooner in dust and poor air quality. All of that is carried context for the hunt, never a 2025 source: confirm the CF185 by VIN before treating it as the 2025 filter. Grey rows are placeholders only.'
+},
+{
+partId: 'catalytic-converter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Catalytic Converter — 2025 Chevrolet Silverado 3500HD (HELD — Gas L8T Only; Duramax Diesel Uses DPF/SCR Aftertreatment, Not This Part)',
+oemBrand: 'Chevrolet', oemPart: 'Catalytic converter (gas L8T, each bank, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Catalytic converter (gas L8T, each bank, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Catalytic converter (gas L8T, each bank, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no catalytic converter part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Engine split, stated plainly:</b> this part belongs to the <b>6.6L L8T gas V8 only</b> — the Duramax L5P diesel has no catalytic converter of this kind; it runs diesel particulate filter (DPF) and SCR aftertreatment fed by DEF. <b>Carried, labelled:</b> the live 2025 layer\'s fuel entry records the diesel side from the 2025 Duramax supplement — <b>DEF meeting ISO 22241, 7.0 gal (26.5 L) tank, do not overfill</b> — and the live 2026 layer files its diesel aftertreatment/DEF entry under this same partId on the same basis; both carried as context only, never as a 2025 converter source. Gas converters split by bank and emissions certification (federal vs California) — confirm by VIN and the emissions label before ordering; a diesel aftertreatment part is never a substitute. Grey rows are placeholders only.'
+},
+{
+partId: 'control-arm', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Control Arms — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Control arm (each position/side, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Control arm (each position/side, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Control arm (each position/side, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no control arm part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and notes the splits that govern it — upper vs lower, left vs right, and 2WD vs 4WD are separate parts, and whether a ball joint services separately from its arm is service-manual data — carried as corroboration only, never as a 2025 source. Confirm by position, side, drive and VIN; an alignment follows any arm replacement. Grey rows are placeholders only.'
+},
+{
+partId: 'coolant-reservoir', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Coolant Reservoir / Surge Tank — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Diesel Adds a Separate Low-Temperature Reservoir)',
+oemBrand: 'Chevrolet', oemPart: 'Coolant surge tank / reservoir (each circuit, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Coolant surge tank / reservoir (each circuit, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Coolant surge tank / reservoir (each circuit, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no coolant reservoir / surge tank part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2025 layer\'s coolant entry records the 2025 books\' split — <b>DEX-COOL only; gas cooling system 15.4 qt, Duramax 30.1 qt PLUS a separate low-temperature cooling circuit of 2.0 qt with its own reservoir and pressure cap</b> — and the live 2026 layer places the main surge tank on the driver side of the engine compartment with its level set at the full cold mark; both carried as context only, never as a 2025 tank source. A Duramax truck therefore has two reservoirs to identify before ordering, and the gas fill procedure is not the diesel procedure. Confirm by circuit and VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Engine Cooling Fan — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Fan and Clutch Follow Engine)',
+oemBrand: 'Chevrolet', oemPart: 'Engine cooling fan / fan clutch (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Engine cooling fan / fan clutch (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Engine cooling fan / fan clutch (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no cooling fan or fan clutch part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records, from the 2026 owner\'s manual, that <b>the vehicle has a clutched engine cooling fan</b>, with the Duramax supplement carrying its own engine fan section and a separate fan drive belt routing for the diesel — carried as corroboration only, never as a 2025 source. Fan, clutch and shroud fitment follows engine (L8T gas vs L5P diesel) and cooling package; a gas fan assembly is never assumed onto the diesel. Confirm by VIN and engine. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'CV Axle / Front Drive Axle Shafts (4WD) — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'CV axle / front drive axle shaft (4WD, each side, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'CV axle / front drive axle shaft (4WD, each side, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'CV axle / front drive axle shaft (4WD, each side, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no cv axle / front drive axle shaft part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Scope:</b> front drive axle shafts exist on <b>4WD trucks only</b> — a 2WD 3500HD has no front cv axles; the rear is a solid axle with a driveshaft, not cv shafts. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis (4WD-scoped, number held), and the live 2025 layer\'s axle-fluid entry records that the 2025 book defers front axle fluid to the dealer with no spec printed — both carried as context only, never as a 2025 shaft source. Shafts split by side and by front axle rating; confirm by side and VIN, and match the shaft removed. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Engine Drive Belt — 2025 Chevrolet Silverado 3500HD (HELD — Number and Length Not Verified for 2025; Routing Splits by Engine and Generator Count)',
+oemBrand: 'Chevrolet', oemPart: 'Engine drive belt (each routing, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Engine drive belt (each routing, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Engine drive belt (each routing, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no drive belt part number or belt length naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer\'s belt entries record the routing split that governs this part — the gas 6.6L prints <b>separate single-generator and dual-generator routings</b>, and the Duramax supplement prints its own <b>single-generator and dual-generator routings plus a separate fan drive belt</b> — so a gas single-generator belt, a gas dual-generator belt, a diesel main belt and the diesel fan belt are four different applications; carried as corroboration only, never as a 2025 source. Confirm by VIN, engine (L8T gas vs L5P diesel) and generator configuration, and photograph the routing before removal. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-mount', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Engine Mounts — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025; Mounts Split by Engine)',
+oemBrand: 'Chevrolet', oemPart: 'Engine mount (each position, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Engine mount (each position, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Engine mount (each position, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no engine mount part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Mounts split by position and by engine: the L8T gas V8 and the much heavier, higher-torque L5P Duramax diesel do not share mount loads, so a gas mount is never assumed onto a diesel truck, or the reverse. Confirm by position, engine and VIN; replace in axle/position sets where service data calls for it and support the engine safely before unbolting. Grey rows are placeholders only.'
+},
+// Batches 1324-1327: Silverado 3500HD + Sierra 3500HD 2025 year-gap layers x40 — built 2026-12-17.
+{
+partId: 'exhaust-manifold', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Exhaust Manifold — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Exhaust manifold (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Exhaust manifold (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Exhaust manifold (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no exhaust manifold part number or torque sequence naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — the 2026 manual checks the exhaust system at Multi-Point Inspection only, and the Duramax supplement covers the diesel\'s exhaust brake and aftertreatment rather than manifold hardware, with gas L8T and turbocharged L5P manifolds as different parts — carried as corroboration only, never as a 2025 source. Confirm by VIN, engine (L8T gas vs L5P diesel) and side; gaskets, studs and bolts are owed in the audit with any manifold listing. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Front Brake Rotors — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Front brake rotor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Front brake rotor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Front brake rotor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no front brake rotor part number, diameter or thickness naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — no rotor figure in the 2026 books, only rotor inspection and a pulsation warning tied to wheel-nut torque — and the live 2025 layer\'s brake-pads entry records that <b>SRW/DRW pad and rotor numbers are HELD by VIN</b>, with pads always as complete axle sets on a Brake Pad Life system — carried as corroboration and service context only, never as a 2025 rotor source. Rotors split by SRW vs DRW, brake package and front axle rating; confirm by VIN/RPO and replace in axle pairs. Grey rows are placeholders only.'
+},
+{
+partId: 'front-differential-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Front Differential Fluid — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Front differential / front axle fluid (by VIN, 4WD) — spec HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Front differential / front axle fluid (by VIN, 4WD) — spec HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Front differential / front axle fluid (by VIN, 4WD) — spec HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no front axle fluid type, viscosity or capacity naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed, and no generic axle-oil grade is borrowed to fill the gap. <b>Carried, labelled:</b> the live 2025 layer\'s differential-fluid entry records the 2025 book\'s own position — <b>front axle (4WD), rear axle and driveshaft splines are listed simply as "see your dealer"</b>, with no viscosity, limited-slip additive call or capacity printed, and no regular check unless leak or noise — and the live 2026 layer holds the same deferral for 2026 — both carried as corroboration only. This entry is 4WD trucks only. Confirm the fluid by VIN/RPO at a GM parts counter before service. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-injector', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Fuel Injector — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Fuel injector (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Fuel injector (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Fuel injector (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no fuel injector part number for either engine naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns that poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system, with gas direct-injection and Duramax diesel injectors as entirely different parts; the live 2025 layer\'s diesel fuel-filter entry likewise warns that <b>driving on WATER IN FUEL can damage the injection system</b> — carried as corroboration only, never as a 2025 source. Confirm by VIN and engine (L8T gas vs L5P diesel) and by cylinder position; never cross gas and diesel injectors. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Fuel Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Fuel pump (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Fuel pump (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Fuel pump (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no fuel pump part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and stresses the split — a high-pressure diesel injection supply is not a gasoline in-tank pump application — and the live 2025 layer\'s fuel entry records the two systems\' fuels: <b>gas 87 octane, E85 only with the yellow fuel-door sticker, otherwise E15 max; diesel ULSD under 15 ppm, B20 maximum, plus DEF</b> — carried as corroboration only, never as a 2025 source. Confirm by VIN, engine (L8T gas vs L5P diesel), tank configuration and cab; never cross L8T and L5P fuel parts. Grey rows are placeholders only.'
+},
+{
+partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Headlight Bulb — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Headlight bulb (each, by VIN and trim) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Headlight bulb (each, by VIN and trim) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Headlight bulb (each, by VIN and trim) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no headlight bulb number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2025 layer\'s exterior-lights entry records the 2025 book\'s structure — <b>base level headlamps are owner-replaceable; midlevel/uplevel headlamps are LED, dealer replacement</b>, with an explicit caution <b>not to replace incandescent bulbs with aftermarket LED bulbs</b> — and the live 2026 layer holds the same base-vs-dealer-serviced structure with numbers held — carried as corroboration only, never as a 2025 number. Whether YOUR truck even takes a replaceable bulb splits by trim and assembly; confirm by VIN and trim before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'idler-pulley', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Drive Belt Idler Pulley — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Drive belt idler pulley (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Drive belt idler pulley (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Drive belt idler pulley (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no idler pulley part number or diameter naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — the 2026 manuals show idlers only inside the printed belt routing diagrams, which differ by engine and generator count, so pulley position and engine decide the part — carried as corroboration only, never as a 2025 source. Confirm by VIN, engine (L8T gas vs L5P diesel), generator configuration and the pulley\'s exact position in YOUR truck\'s routing; inspect the belt and tensioner with the idler. Grey rows are placeholders only.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Lower Radiator Hose — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Lower radiator hose (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Lower radiator hose (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Lower radiator hose (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no lower radiator hose part number, diameter or routing naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — hoses appear only under Systems, Fluids and Visible Leak Inspection, with the coolant specified as 50/50 DEX-COOL meeting GMW3420 and the diesel carrying a separate low-temperature circuit — and the live 2025 layer\'s coolant entry records <b>DEX-COOL 50/50 only, gas cooling system 15.4 qt vs Duramax 30.1 qt plus a separate 2.0 qt low-temperature circuit</b> — carried as corroboration only, never as a 2025 hose source. The lower hose differs gas L8T vs Duramax L5P; confirm by VIN and engine and match the hose removed. Grey rows are placeholders only.'
+},
+{
+partId: 'muffler', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Muffler — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Muffler (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Muffler (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Muffler (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no muffler part number, inlet/outlet size or exhaust routing naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — the exhaust system appears only as a Multi-Point Inspection visible/functional check, and exhaust differs gas L8T vs Duramax L5P (the diesel carries DPF/DEF aftertreatment) and by cab/bed — carried as corroboration only, never as a 2025 source. Confirm by VIN, engine and cab/bed configuration, and match the exhaust section removed; hangers, gaskets and clamps are owed in the audit with any muffler listing. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Oxygen Sensor — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Oxygen sensor (each, by VIN and position) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Oxygen sensor (each, by VIN and position) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Oxygen sensor (each, by VIN and position) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no oxygen sensor part number, position chart or thread spec naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns that an oxygen sensor is a <b>gasoline L8T application</b> — the Duramax L5P diesel uses exhaust aftertreatment with Diesel Exhaust Fluid and a particulate filter, not gasoline-style O2 sensing, so <b>do not order this partId for a diesel truck</b> — and the live 2025 layer\'s fuel entry records the diesel\'s <b>DEF meeting ISO 22241, 7.0 gal tank</b> — carried as corroboration only, never as a 2025 source. For the gas truck, confirm by VIN and position (upstream vs downstream, bank) before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Power Steering Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Power steering pump (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Power steering pump (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Power steering pump (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no power steering pump part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2025 layer\'s power-steering-fluid entry records the system as <b>hydraulic power steering, GM Power Steering Fluid, 2.1 qt (2.0 L)</b>, with pump, gear and hose numbers HELD there too, and the live 2026 layer records the same fluid and the same 2.1 qt capacity for both engines with the pump number held — carried as system context only, never as a 2025 pump source. Use the named GM fluid, not ATF by assumption; confirm the pump by VIN and engine (L8T gas vs L5P diesel) before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Radiator — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Radiator (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Radiator (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Radiator (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no radiator part number or core size naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2025 layer\'s coolant entry records <b>only DEX-COOL, 50/50 with clean drinkable water, meeting GMW3420</b>, with cooling capacity splitting sharply by engine — <b>gas 15.4 qt vs Duramax 30.1 qt plus a separate 2.0 qt low-temperature circuit</b> — and the live 2026 layer holds the radiator on this same basis with the same DEX-COOL system — carried as corroboration only, never as a 2025 radiator source. Radiator fitment follows engine, cab and cooling package; confirm by VIN and match the radiator removed. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-cap', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Coolant Surge Tank Pressure Cap — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Coolant surge tank pressure cap (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Coolant surge tank pressure cap (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Coolant surge tank pressure cap (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no surge tank pressure cap part number or pressure rating naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so neither is printed, and no rating is guessed from a generic cap chart. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — this truck uses a <b>surge-tank cap, not an old-style radiator-neck cap</b>, never turn it hot — and the live 2025 layer\'s coolant entry notes the Duramax\'s separate low-temperature circuit has <b>its own reservoir and pressure cap, so a diesel truck has two caps to check</b> — carried as context only, never as a 2025 cap source. Confirm by VIN, and by circuit on a Duramax. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Rear brake pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Rear brake pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Rear brake pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear brake pad part number, shape or size naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2025 layer\'s brake-pads entry records the 2025 book\'s rules — <b>pads always as complete axle sets</b>, a <b>Brake Pad Life system estimating front and rear percentage</b>, and aftermarket pads <b>without wear sensors forcing that system off</b> — and the live 2026 layer holds the rear pads on this same basis, the rear fitment being its own part, never a copy of the front — carried as service context only, never as a 2025 rear-pad source. Rear pads split by SRW vs DRW and brake package; confirm by VIN and match the pads removed. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Rear Brake Rotors — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Rear brake rotor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Rear brake rotor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Rear brake rotor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or thickness naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns not to assume the rear disc matches the front, with dual-rear-wheel rear rotors differing again, and the live 2025 layer\'s brake-pads entry records <b>SRW/DRW pad and rotor numbers HELD by VIN</b> — carried as context only, never as a 2025 rotor source, and no figure is borrowed from the Silverado 1500 or any sibling. Confirm by VIN/RPO, SRW vs DRW, and measure the rotor removed. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Rear Differential Fluid — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Rear differential fluid (by axle, by VIN/RPO) — spec HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Rear differential fluid (by axle, by VIN/RPO) — spec HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Rear differential fluid (by axle, by VIN/RPO) — spec HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear differential fluid specification, viscosity or capacity naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2025 layer\'s differential-fluid entry records that the 2025 book lists front axle (4WD), rear axle and driveshaft splines simply as <b>see your dealer</b> — no viscosity, limited-slip additive call or capacity printed, so none is guessed — and the live 2026 layer holds the fluid on this same basis alongside a locking rear axle and an available 12-inch ring gear — carried as context only, never as a 2025 fluid source. Axle ratio, ring gear, locker type and SRW vs DRW all follow the truck\'s RPO list; confirm fluid and capacity by VIN/RPO before filling. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Rear Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Rear shock absorber (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Rear shock absorber (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Rear shock absorber (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear shock absorber part number, length or valving naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — the 2026 manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — carried as corroboration only, never as a 2025 source. Rear shocks differ SRW vs DRW and by rear axle and suspension package; confirm by VIN and match the shock removed, and service rear shocks as a pair on the axle. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Serpentine Belt (Drive Belt) — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Serpentine / drive belt (each routing, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Serpentine / drive belt (each routing, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Serpentine / drive belt (each routing, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no serpentine belt part number or belt length naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2025 layer already holds this same application under the drive-belt partId on this same basis, and the live 2026 layer\'s belt entries record the routing split that governs this part — <b>gas single-generator, gas dual-generator, Duramax single/dual-generator, plus a separate Duramax fan drive belt</b> — four different applications, the two engines\' belts never interchangeable — carried as corroboration only, never as a 2025 source. Confirm by VIN, engine (L8T gas vs L5P diesel) and generator configuration, and photograph the routing before removal. Grey rows are placeholders only.'
+},
+{
+partId: 'shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Front Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Front shock absorber (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Front shock absorber (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Front shock absorber (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no front shock absorber part number, length or valving naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — the 2026 manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — carried as corroboration only, never as a 2025 source, and no shock figure is borrowed from a Silverado or Sierra sibling. Front shocks differ by drive (2WD vs 4WD), cab and suspension package; confirm by VIN and match the shock removed. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Starter Motor — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Starter motor (each, by VIN and engine) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Starter motor (each, by VIN and engine) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Starter motor (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no starter motor part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — the 2026 manual lists only the starter switch among Multi-Point Inspection checks, and the Duramax supplement adds a <b>wait-to-start / glow-plug system the gas L8T does not have, so cranking parts are not interchangeable between L8T and L5P</b> — carried as corroboration only, never as a 2025 source. Confirm by VIN and engine before ordering, and rule out battery, cables and grounds before condemning the starter. Grey rows are placeholders only.'
+}
+], [934,935,936,937,938,939,11649,11650,11651,11652,11653,11654,11655,11656,11657,11658,11659,11660,11661,11662,11663,11664,11665,11666,11667,11668,11669,11670,11671,11672,19765,19766,19767,19768,19769,19770,19771,19772,19773,19774,19775,19776,19777,19778,19779,19780,19781,19782,19783,19784,19785,19786,19787,19788,19789,19790,19791,19792,19793,19794,19795,19796,19797,19798,19799,19800,19801,19802,19803,19804,19805,19806,20227,20228,20229,20230,20231,20232,20233,20234,20235,20236,20237,20238,20239,20240,20241,20242,20243,20244,20245,20246,20247,20248,20249,20250,20251,20252,20253,20254,20255,20256,20257,20258,20259,20260,20261,20262,20263,20264,20265,20266,20267,20268,25737,25738,25739,25740,25741,25742,25743,25744,25745,25746,25747,25748,25749,25750,25751,25752,25753,25754,25755,25756,25777,25778,25779,25780,25781,25782,25783,25784,25785,25786,25787,25788,25789,25790,25791,25792,25793,25794,25795,25796]);

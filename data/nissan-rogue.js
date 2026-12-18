@@ -1,0 +1,2129 @@
+RPF_REGISTER("nissan|rogue", [
+// Batch 19 (Nissan Rogue 2014-2020 standard four) added 2026-11-25.
+{
+partId: 'oil-filter', make: 'Nissan', model: 'Rogue', y0: 2014, y1: 2020,
+title: 'Oil Filter — 2014–2020 Nissan Rogue (2.5L 4-Cylinder)',
+oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+rows: [
+{ brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '51358', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/125645063529?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/358451154034?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. The 2.5L Rogue takes the same <b>15208-65F0E</b> Nissan uses across most of its lineup — the same filter this site lists for the Altima. One filter serves the whole 2014–2020 run. (The smaller Rogue Sport takes a different filter.)'
+},
+{
+partId: 'engine-air-filter', make: 'Nissan', model: 'Rogue', y0: 2014, y1: 2020,
+title: 'Engine Air Filter — 2014–2020 Nissan Rogue (2.5L 4-Cylinder)',
+oemBrand: 'Nissan (OEM)', oemPart: '16546-4BA1A',
+rows: [
+{ brand: 'FRAM', part: 'CA11858', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01HU1MU68?tag=redemptionm06-20' },
+{ brand: 'Nissan (OEM)', part: '16546-4BA1A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/257358354184?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WA10215', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/306890620342?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter in the engine airbox. One element serves the whole 2014–2020 2.5L run; Nissan also lists it under the updated suffix <b>16546-4BA1B</b> — same filter. The Rogue Sport (2.0L) takes a different element.'
+},
+{
+partId: 'cabin-air-filter', make: 'Nissan', model: 'Rogue', y0: 2014, y1: 2020,
+title: 'Cabin Air Filter — 2014–2020 Nissan Rogue (2.5L 4-Cylinder)',
+oemBrand: 'Nissan (OEM)', oemPart: '27277-4BU0A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '27277-4BU0A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/156945398948?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11854', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/178505715504?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP10179', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/364192508949?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The in-cabin microfilter — it sits in the center console / blower housing area on these Rogues. One element, <b>27277-4BU0A</b>, serves the whole 2014–2020 2.5L run.'
+},
+{
+partId: 'spark-plugs', make: 'Nissan', model: 'Rogue', y0: 2014, y1: 2020,
+title: 'Spark Plugs — 2014–2020 Nissan Rogue (2.5L 4-Cylinder)',
+oemBrand: 'Nissan (OEM spec)', oemPart: 'FXE20HE11C',
+rows: [
+{ brand: 'DENSO', part: '3490 (FXE20HE11C)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/125949601483?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Nissan (OEM spec)', part: 'FXE20HE11C', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/860052198138?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'DENSO', part: '3490 (FXE20HE11C) (each — spark plug sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3490' }
+],
+companion: 'Set of 4. Nissan\'s factory service manual for this Rogue specifies the <b>DENSO FXE20HE11C</b> iridium plug (DENSO 3490), factory gap 0.043 in (1.1 mm) — do not regap iridium plugs. <b>Warning:</b> many listings sell the older Rogue\'s NGK DILKAR6A-11 for this car; that plug fits the 2008–2013 Rogue and the Rogue Select, <b>not</b> the 2014–2020 Rogue.'
+},
+{
+partId: 'oil-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Oil Filter — 2021–2025 Nissan Rogue (T33)',
+oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1E',
+rows: [
+{ brand: 'Nissan (OEM)', part: '15208-65F1E', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+15208-65F1E+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Nissan\'s own parts store lists <b>15208-65F1E</b> for the 2018–2025 Rogue, superseding 15208-65F1A / 65F1B — it covers both the 2021 2.5L and the 2022+ 1.5L VC-Turbo. <b>Big warning:</b> the older Rogue\'s 15208-65F0E is widely listed for this car, but Nissan bulletin NPSB/24-808 says it is <b>not a valid replacement</b> here — its bypass valve opens at 98 kPa against this filter\'s 250 kPa spec, which may cause premature engine wear. The common WIX 51358 / FRAM PH7317 crosses run to the old spec, so no aftermarket row is shown until the makers\' own catalogs confirm a cross for this number.'
+},
+{
+partId: 'engine-air-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2021,
+title: 'Engine Air Filter — 2021 Nissan Rogue (2.5L, T33)',
+oemBrand: 'Nissan (OEM)', oemPart: '16546-6RA0A',
+rows: [
+{ brand: 'ECOGARD', part: 'XA12002', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B09Y2LQWQK?tag=redemptionm06-20' },
+{ brand: 'Nissan (OEM)', part: '16546-6RA0A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6RA0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA12967', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12967+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WA9994', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9994+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MANN-FILTER', part: 'C 20 906', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+20+906+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: '2021 only — the 2.5L year of this generation. Nissan\'s parts store lists <b>16546-6RA0A</b> for the 2021 Rogue. Maker catalogs (MANN, Hengst, FRAM, WIX) cross this number and the 1.5L car\'s 16546-6RC1A to one identical element, so the aftermarket rows are shared with the 2022+ entry. The 2014–2020 Rogue\'s 16546-4BA1A does NOT fit this generation.'
+},
+{
+partId: 'engine-air-filter', make: 'Nissan', model: 'Rogue', y0: 2022, y1: 2025,
+title: 'Engine Air Filter — 2022–2025 Nissan Rogue (1.5L VC-Turbo, T33)',
+oemBrand: 'Nissan (OEM)', oemPart: '16546-6RC1A',
+rows: [
+{ brand: 'ECOGARD', part: 'XA12002', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B09Y2LQWQK?tag=redemptionm06-20' },
+{ brand: 'Nissan (OEM)', part: '16546-6RC1A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+16546-6RC1A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA12967', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12967+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WA9994', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9994+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MANN-FILTER', part: 'C 20 906', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+C+20+906+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: '2022–2025 — the 1.5L VC-Turbo cars. Nissan\'s dealer catalog assigns <b>16546-6RC1A</b> to the 1.5L; maker catalogs (Hengst, Febi, MANN) cross it and the 2021 car\'s 16546-6RA0A to the same physical element, so the aftermarket rows match the 2021 entry. The 2014–2020 Rogue\'s 16546-4BA1A does NOT fit this generation.'
+},
+{
+partId: 'cabin-air-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Cabin Air Filter — 2021–2025 Nissan Rogue (T33)',
+oemBrand: 'Nissan (OEM)', oemPart: 'B7277-6RC0J',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'B7277-6RC0J', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+B7277-6RC0J+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12552', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12552+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'K&N', part: 'VF2076', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=K%26N+VF2076+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Nissan\'s current catalog number is the kit <b>B7277-6RC0J</b>, which supersedes the bare element numbers 27277-6RC0A / 27277-6RC0B / 27277-6RR0A — a listing under any of those four numbers can be the right part. FRAM\'s own page verifies their CF12552 for this car. <b>Warning:</b> the 2014–2020 Rogue\'s 27277-4BU0A and the Sentra\'s 27277-5NA1A (seen in combo kits) are different filters.'
+},
+{
+partId: 'spark-plugs', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2021,
+title: 'Spark Plugs — 2021 Nissan Rogue (2.5L, T33)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Nissan number not yet verified',
+rows: [
+{ brand: 'DENSO', part: 'DXE22H11C', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+DXE22H11C+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 4. The 2021 car\'s 2.5L (PR25DD) takes the <b>DENSO DXE22H11C</b> (DENSO stock 3529), gap 0.043 in — that type and gap are printed in Nissan\'s own owner\'s-manual spec table. Nissan\'s 22401-series number for this plug is not printed yet: dealer-catalog candidates conflict, so it waits for a Nissan catalog session rather than a guess. <b>Warning:</b> the older Rogue\'s FXE20HE11C and NGK DILKAR6A-11 are widely listed for the 2021 — both are wrong for this engine.'
+},
+{
+partId: 'spark-plugs', make: 'Nissan', model: 'Rogue', y0: 2022, y1: 2025,
+title: 'Spark Plugs — 2022–2025 Nissan Rogue (1.5L VC-Turbo, T33)',
+oemBrand: 'Nissan (OEM)', oemPart: '22401-6RC1E',
+rows: [
+{ brand: 'Nissan (OEM)', part: '22401-6RC1E', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Nissan+22401-6RC1E+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: 'ILMAR8G8GS', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+ILMAR8G8GS+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of <b>3</b> — the 1.5L VC-Turbo is a 3-cylinder. Nissan dealer catalogs list <b>22401-6RC1E</b> for this engine; the plug is the <b>NGK ILMAR8G8GS</b>, gap 0.031 in, per Nissan\'s owner\'s-manual and service-manual spec tables. Neither Rogue 2.5L plug type fits this engine.'
+},
+// Batch 349: Nissan Rogue T33 depth — built 2026-12-08.
+{
+partId: 'engine-oil', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+title: 'Engine Oil — 2021 Nissan Rogue (2.5L PR25DD, 0W-20)',
+oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20, Genuine NISSAN Motor Oil 0W-20 (API SN/SP)',
+rows: [
+{ brand: 'Nissan spec', part: '0W-20 (API SN/SP)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: '0W-20 (API SN/SP)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — 2021 only, the 2.5L year of this generation. The Rogue owner\'s manual\'s Capacities table gives the PR25DD <b>5-3/8 qt (5.1 L) with an oil filter change</b> (5-1/8 qt / 4.8 L without) and <b>Genuine NISSAN Motor Oil 0W-20</b>. <b>Spec-year note:</b> the 2021 manual prints the oil as API SN (GF-5 fallback); the 2022 manual print specs this same engine at 0W-20 SP (synthetic GF-6 SP fallback) — a current API SP / ILSAC GF-6A 0W-20 synthetic satisfies both prints. <b>Trap:</b> this engine holds about half a quart MORE than the old T32 2.5L — do not use the 2014–2020 Rogue\'s 4-7/8 qt figure. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'Engine Oil — 2022–2025 Nissan Rogue (1.5L VC-Turbo KR15DDT, 0W-20)',
+oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20, Genuine NISSAN Motor Oil 0W-20 SP',
+rows: [
+{ brand: 'Nissan spec', part: '0W-20 SP (GF-6)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: '0W-20 SP (GF-6)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 1.5L VC-Turbo 3-cylinder. The Rogue owner\'s manual\'s Capacities table gives the KR15DDT <b>5 qt (4.7 L) with an oil filter change</b> (4-7/8 qt / 4.6 L without) and <b>Genuine NISSAN Motor Oil 0W-20 SP</b>, with a synthetic 0W-20 GF-6 SP oil as the printed fallback. <b>Conflict disclosed:</b> several secondary oil guides claim 5.4 qt for this engine — that is the 2.5L PR25DD\'s figure copied across, and it is rejected against the manual\'s own KR15DDT column. Always finish to the dipstick. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'CVT Transmission Fluid — 2021–2025 Nissan Rogue (T33, Nissan NS-3)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN CVT Fluid NS-3, 999MP-NS300P (quart)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '999MP-NS300P NS-3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '999MP-NS300P NS-3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Both T33 engines drive the same Xtronic CVT family. The owner\'s manual\'s Capacities table specifies <b>Genuine NISSAN CVT Fluid NS-3</b> and warns: use NS-3 (or equivalent) <b>ONLY</b> in Nissan CVTs and <b>do not mix with other fluids</b> — fluid that is not equivalent may damage the CVT. The quart bottle number <b>999MP-NS300P</b> is Nissan\'s own, from its bulletin parts tables (also listed under the bulk code 999MP-CV0NS3). <b>Capacity:</b> the owner\'s manual prints none — the level is set by the factory service procedure (fluid temperature + overflow check), so no quart figure is stated here rather than guessed. NS-2 and generic "CVT" fluids are NOT this spec. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+title: 'Coolant / Antifreeze — 2021 Nissan Rogue (2.5L PR25DD, Nissan Long Life Blue)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Long Life Antifreeze/Coolant (blue), pre-diluted, 999MP-L25500P (gallon)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '999MP-L25500P Blue Long Life', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '999MP-L25500P Blue Long Life', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The owner\'s manual specifies <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)</b> or equivalent, total system capacity <b>9-1/4 qt (8.8 L) including the reservoir</b> (reservoir alone 7/8 qt / 0.8 L) — a drain-and-fill takes less. The gallon bottle number <b>999MP-L25500P</b> is Nissan\'s own, from its bulletin parts tables; it is sold pre-diluted, so do not add water. This is the BLUE long-life coolant — the older Nissan GREEN coolant and universal green/yellow fills are not the spec. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'Coolant / Antifreeze — 2022–2025 Nissan Rogue (1.5L VC-Turbo KR15DDT, Nissan Long Life Blue)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Long Life Antifreeze/Coolant (blue), pre-diluted, 999MP-L25500P (gallon)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '999MP-L25500P Blue Long Life', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '999MP-L25500P Blue Long Life', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The owner\'s manual specifies <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)</b> or equivalent (gallon <b>999MP-L25500P</b>), engine cooling system capacity <b>9 qt (8.5 L) including the reservoir</b>. <b>This engine has TWO coolant circuits:</b> the manual separately lists an <b>intercooler coolant system, 3-1/8 qt (3.0 L) including its own reservoir</b>, filled with the same blue coolant — a full service on this car budgets for both, and the intercooler reservoir is not the engine reservoir. A drain-and-fill takes less than the totals. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Brake Fluid — 2021–2025 Nissan Rogue (T33, DOT 3)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN Super Heavy Duty Brake Fluid DOT 3, 999MP-A4100P',
+rows: [
+{ brand: 'Nissan (OEM)', part: '999MP-A4100P DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '999MP-A4100P DOT 3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the owner\'s manual\'s Capacities table specifies <b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3</b>, filled to the level in the Do-it-yourself section. The bottle number <b>999MP-A4100P</b> is Nissan\'s own, printed in its bulletin parts tables for this exact fluid name. Use a fresh sealed bottle — brake fluid absorbs water from the air. DOT 5 silicone fluid must never go in this system. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Transfer Case Fluid — 2021–2025 Nissan Rogue AWD (T33, Hypoid Super-S GL-5 75W-90)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN Differential Oil Hypoid Super-S GL-5 synthetic 75W-90',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Hypoid Super-S GL-5 75W-90', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Hypoid Super-S GL-5 75W-90', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — AWD cars only. The owner\'s manual\'s Capacities table lists the transfer fluid as <b>Genuine NISSAN Differential Oil Hypoid Super-S GL-5 synthetic 75W-90</b> or equivalent. <b>Do not merge this with the rear differential:</b> on this car the transfer takes 75W-90 while the rear differential takes a different fluid (75W-80 — see its own entry). The owner\'s manual prints no transfer capacity, so none is stated here rather than guessed; fill per the factory service procedure. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Differential Fluid — 2021–2025 Nissan Rogue AWD (T33, Hypoid S1 GL-5 75W-80)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN HYPOID FLUID·S1 GL-5 75W-80',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'HYPOID FLUID S1 GL-5 75W-80', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'HYPOID FLUID S1 GL-5 75W-80', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — AWD cars only. The owner\'s manual\'s Capacities table lists the differential gear oil as <b>Genuine NISSAN HYPOID FLUID·S1 GL-5 75W-80</b> or equivalent. <b>Watch the split:</b> the rear differential takes 75W-80, the transfer case takes 75W-90 (its own entry), and the AWD coupling itself takes a third fluid — Nissan LSC Coupling Transmission Fluid 12-301 per the same manual table — so "AWD gear oil" is not one bottle on this car. The owner\'s manual prints no differential capacity, so none is stated here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Key Fob Battery — 2021–2025 Nissan Rogue (T33 Intelligent Key, CR2032)',
+oemBrand: 'Nissan spec', oemPart: 'CR2032 lithium coin cell',
+rows: [
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The T33 owner\'s manual\'s Intelligent Key battery procedure states it directly: <b>"Recommended battery: CR2032 or equivalent"</b> — one cell, installed with the <b>+ side facing downward</b>, holding the cell by its edges (touching both faces drains it). Remove the mechanical key, split the case at the side slits, swap, snap shut, and test the buttons — no reprogramming is needed. <b>Trap:</b> some older Nissan fobs take the thinner CR2025; this generation\'s key takes the CR2032. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: '12V Battery — 2021–2025 Nissan Rogue (T33, Group 48 / H6, EFB, 720 CCA)',
+oemBrand: 'Nissan spec (maker data)', oemPart: 'Group 48 (H6) EFB, 720 CCA (Nissan OEM battery number held — see note)',
+rows: [
+{ brand: 'Nissan spec', part: 'Group 48 (H6) EFB 720 CCA', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Group 48 (H6) EFB 720 CCA', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — battery-maker application data (Deka/East Penn and Exide catalogs, agreed by Motorcraft\'s application data) for the 2021–2025 Rogue, both engines: the OE battery is <b>Group 48 (H6), an EFB (enhanced flooded battery), rated 720 CCA</b> — replace with an EFB or AGM of the same group and at least the same CCA, not a plain flooded battery, because this car\'s charging strategy is built around the EFB. <b>Trap:</b> Group 47 (H5) batteries are widely sold for "Rogue" — that is the smaller Rogue SPORT\'s size, not this car\'s. Nissan\'s own OEM battery part number is held: no Nissan catalog page for it was retrieved this pass, so no number is printed rather than guessed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Wiper Blades — 2021–2025 Nissan Rogue (T33, 26 in + 17 in)',
+oemBrand: 'Nissan spec', oemPart: '26 in driver / 17 in passenger (Nissan blade numbers held — see note)',
+rows: [
+{ brand: 'Nissan spec', part: '26 in + 17 in front pair', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: '26 in + 17 in front pair', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — Bosch\'s application data for this car lists a <b>26 in driver-side</b> and <b>17 in passenger-side</b> front blade, and the fitment sources checked agree on 26/17 for the whole 2021–2025 run. <b>Conflict disclosed:</b> some replacement catalogs list a 16 in passenger blade for the newest years — if your old passenger blade measures 16 in, match the blade coming off the car. Nissan\'s own blade part numbers are held (a number seen on a non-primary guide is not printed); any quality beam blade in the verified sizes fits the hook arms. The rear blade is its own entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Wiper Blade — 2021–2025 Nissan Rogue (T33, 12 in)',
+oemBrand: 'Nissan spec', oemPart: '12 in rear blade (Nissan blade number held — see note)',
+rows: [
+{ brand: 'Nissan spec', part: '12 in rear blade', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: '12 in rear blade', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the T33 has a rear wiper with washer, and the fitment sources checked agree on a <b>12 in rear blade</b> for 2021–2025. The rear blade is a dedicated rear-arm unit (snap-claw fitting), not a cut-down front blade — buy a blade sold as a rear blade in the 12 in size. Nissan\'s own rear blade number is held pending a Nissan catalog read. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Exterior Light Bulbs — 2021–2025 Nissan Rogue (T33, LED assemblies + serviceable bulbs)',
+oemBrand: 'Nissan spec', oemPart: 'LED headlight/taillight assemblies (no headlight bulb); rear turn W21W, back-up W16W, side marker/plate W5W',
+rows: [
+{ brand: 'Nissan spec', part: 'W21W / W16W / W5W service bulbs', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'W21W / W16W / W5W service bulbs', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — per Nissan\'s own spec data for this generation, the <b>headlights (low and high beam), daytime running lights and stop/tail lights are LED assemblies: there is no replaceable headlight bulb</b>, and a failed unit is replaced as an assembly matched by VIN — any listing selling an H11/9005 "Rogue 2021+" headlight bulb is selling the older cars\' bulb. The serviceable bulbs on the manual\'s light chart are: <b>rear turn signal W21W (21 W), back-up light W16W (16 W), side marker and license plate W5W (5 W)</b>. The front turn signal is <b>7444NA or factory LED depending on the assembly fitted</b> — look at your lamp before ordering. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'A/C Refrigerant — 2021–2025 Nissan Rogue (T33, R-1234yf)',
+oemBrand: 'Nissan spec', oemPart: 'HFO-1234yf (R-1234yf), A/C oil ND-OIL12 (PAG)',
+rows: [
+{ brand: 'Nissan spec', part: 'R-1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'R-1234yf refrigerant', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the owner\'s manual states the A/C system must be charged with <b>HFO-1234yf (R-1234yf)</b> refrigerant and <b>ND-OIL12 (PAG)</b> system oil or the exact equivalent, and warns any other refrigerant or oil will severely damage the system. The charge quantity is on the car\'s underhood A/C specification label (the manual points there rather than printing a figure), so no quantity is stated here. This car does NOT take R-134a. A/C service is trained-technician work. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Windshield Washer Fluid — 2021–2025 Nissan Rogue (T33)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze or equivalent',
+rows: [
+{ brand: 'Nissan spec', part: 'Washer concentrate / ready-to-use washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Washer concentrate / ready-to-use washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the owner\'s manual\'s Capacities table gives the washer reservoir at <b>1-3/8 gal (5 L) on cars with the liquid level sensor and 5/8 gal (2.4 L) without it</b>, filled with Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze or equivalent. Any ready-to-use washer fluid is the practical fill; in freezing weather use a winter-rated fluid so the rear washer line does not freeze. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Tires — 2021–2025 Nissan Rogue (T33, 235/65R17 / 235/60R18 / 235/55R19, torque split by year)',
+oemBrand: 'Nissan spec', oemPart: '235/65R17 (S), 235/60R18 (SV), 235/55R19 (SL/Platinum); wheel nut torque 83 ft-lb (2021–2023) / 80 ft-lb (2024–2025)',
+rows: [
+{ brand: 'Nissan spec', part: '235/65R17 / 235/60R18 / 235/55R19', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: '235/65R17 / 235/60R18 / 235/55R19', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — factory sizes by trim for this generation: <b>235/65R17 (S), 235/60R18 (SV), 235/55R19 (SL and Platinum)</b>; the tire size and cold pressure on YOUR car\'s driver-door-jamb label are the final authority. Wheel-nut torque CHANGED mid-generation, verified year by year in Nissan\'s manuals: <b>83 ft-lb (113 N·m) for 2021–2023, 80 ft-lb (108 N·m) for 2024–2025</b>, rechecked after 600 miles. <b>Trap:</b> combined \'2021–Present\' manual mirrors print the 2024+ figure for all years, and the Rogue Sport (a different car) is 80 ft-lb all years. Nissan recommends rotation at the maintenance-schedule interval. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Brake Pads — 2021–2025 Nissan Rogue (T33, OEM pad number HELD — see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'OEM front pad number HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Front pads (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Front pads (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no front pad number is printed for this car yet, on purpose:</b> no Nissan dealer-catalog page and no Akebono/Brembo maker-catalog page tying a front pad number to the T33 Rogue was retrieved this pass, and retailer pad listings are not primary-verified. <b>Traps:</b> the pads that surface for "Rogue" searches are usually the Rogue SPORT\'s or the 2014–2020 T32\'s (D1060-4BA0A family) — different cars, different brakes; do not order them for a T33. <b>Confirm the pad number by VIN at a Nissan dealer and match the pad shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Brake Pads — 2021–2025 Nissan Rogue (T33, OEM pad number HELD — see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'OEM rear pad number HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Rear pads (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Rear pads (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no rear pad number is printed yet, on purpose:</b> the same primary-source gap as the front pads (no Nissan/Brembo/Akebono catalog page retrieved for the T33 rear pad this pass). This car has an electric parking brake — rear pad service needs the parking brake put in service mode per the factory procedure, never forced back. Rogue Sport and T32 rear pads must not be borrowed. <b>Confirm by VIN and match the pad shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'serpentine-belt', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+title: 'Drive Belt (Serpentine) — 2021 Nissan Rogue (2.5L PR25DD, belt number HELD — see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Drive belt number HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no belt number is printed for this engine yet, on purpose:</b> the owner\'s manual prints no belt number, and the one maker fitment that surfaced for the 2021 2.5L (a Gates number) reached this pass only through a retailer listing relaying it — not through Gates\' own catalog — so it is held rather than published. The PR25DD shares its basic architecture with the Altima\'s 2.5L but belt length is routing-specific; do not order an Altima belt on similarity. <b>Confirm the belt number by VIN at a Nissan dealer, and match the old belt\'s length and rib count.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'serpentine-belt', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'Drive Belt (Serpentine) — 2022–2025 Nissan Rogue (1.5L VC-Turbo KR15DDT, belt number HELD — see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Drive belt number HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no belt number is printed for this engine yet, on purpose:</b> no Nissan catalog page and no Gates/Continental maker-catalog page for the KR15DDT\'s drive belt was retrieved this pass. The 3-cylinder VC-Turbo\'s accessory drive is its own routing — the 2.5L\'s belt does not carry over, and neither does any Qashqai/X-Trail belt on platform similarity alone. <b>Confirm the belt number by VIN at a Nissan dealer, and match the old belt\'s length and rib count.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Brake Rotors — 2021–2025 Nissan Rogue (T33, Nissan 40206-6RR0B — BUILD ORIGIN SPLIT, read note)',
+oemBrand: 'Nissan (OEM)', oemPart: '40206-6RR0B (supersedes 40206-6RA0A, 40206-6RR0A)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '40206-6RR0B', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '40206-6RR0B', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Stop — check where your Rogue was built before ordering front rotors.</b> US-built cars (VIN starts <b>5N1</b>) and Japan-built cars (VIN starts <b>JN8</b>) use <b>different front rotors that are NOT interchangeable</b>. The current Nissan number is <b>40206-6RR0B</b>, which supersedes 40206-6RA0A and 40206-6RR0A — but parts catalogs conflict on which of these numbers belongs to which build origin (6RR0B is primarily listed for Japan-built cars, 6RA0A is often associated with US-built or earlier production). <b>Confirm the exact rotor by VIN at a Nissan parts counter before buying</b> — year and trim alone will not settle it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2024,
+title: 'Rear Brake Rotors — 2021–2024 Nissan Rogue (T33, 292 mm, Nissan 43206-6RA0A / 43206-6RR0A)',
+oemBrand: 'Nissan (OEM)', oemPart: '43206-6RA0A / 43206-6RR0A (Brembo 09.C929.11)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '43206-6RA0A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '43206-6RA0A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Solid rear rotor, <b>292 mm diameter</b>. Brembo\'s maker catalog (PRIME 09.C929.11) lists this rotor for the <b>2021–2024</b> Rogue crossing Nissan <b>43206-6RA0A and 43206-6RR0A</b> — the entry is scoped to 2024 because that is the maker\'s stated range; the 2025 car was not claimed by the source, so confirm a 2025 by VIN. The older 43206-4CE0A in the same cross family belongs to the previous (T32) generation — do not order it for a T33. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+title: 'Ignition Coils — 2021 Nissan Rogue (2.5L PR25DD, Nissan 22448-6CA1A, set of 4)',
+oemBrand: 'Nissan (OEM)', oemPart: '22448-6CA1A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '22448-6CA1A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '22448-6CA1A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The 2021-only 2.5L Rogue (PR25DD) takes coil <b>22448-6CA1A</b> — the same coil Nissan fits to the 2019–2025 Altima 2.5L; it is a Hanshin/Hitachi-built coil with a single 10 mm hold-down bolt, sold each, four per car. <b>Do not substitute the older UF549-family coils (22448-JA00C and relatives)</b> — those fit the earlier QR25DE cars, not this engine. The 2022–2025 1.5L VC-Turbo uses completely different coils (separate entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2024, y1: 2025,
+title: 'Ignition Coils — 2024–2025 Nissan Rogue (1.5L VC-Turbo KR15DDT — TWO designs by build origin, read note)',
+oemBrand: 'Nissan (OEM)', oemPart: '22448-6RC0C (Japan-built, thru Dec 2023 production) / 22448-6RR0A (US-built, from Dec 2023 production)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '22448-6RC0C / 22448-6RR0A (confirm build origin)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '22448-6RC0C / 22448-6RR0A (confirm build origin)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Both designs shown — this engine has a build-origin split.</b> Nissan\'s own parts catalog lists two different coils for the 1.5L VC-Turbo Rogue: <b>22448-6RC0C for Japan-built cars through December 2023 production</b>, and <b>22448-6RR0A for US-built cars from December 2023 production</b>. They are <b>not interchangeable</b> — check the first characters of your VIN (JN8 = Japan, 5N1 = US) and the build date on the door jamb before ordering; three coils per car. This entry is scoped 2024–2025 because the catalog split is documented on the 2024 model year; the 2022–2023 1.5L coil number was not separately verified, so do not assume this split covers those years unchanged — confirm by VIN. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'control-arm', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Lower Control Arm & Ball Joint Assembly — 2021–2025 Nissan Rogue (T33, Nissan 54500-6RA0B / 54500-6RR0B)',
+oemBrand: 'Nissan (OEM)', oemPart: '54500-6RA0B / 54500-6RR0B (MOOG RK623999)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '54500-6RA0B', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '54500-6RA0B', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Front lower arm with the ball joint and bushings pre-installed. MOOG\'s maker catalog lists its <b>RK623999</b> assembly for the <b>2021–2025 Rogue</b>, crossing Nissan <b>54500-6RA0B and 54500-6RR0B</b>. Side note: both Nissan numbers carry the <b>54500- prefix, which in Nissan\'s numbering is the RIGHT-hand front lower arm</b> (54501- is the left) — the maker listing itself does not print a side, so <b>confirm the side against your VIN and the listing photo before ordering</b>. An alignment is required after fitting. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-reservoir', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Coolant Reservoir (Expansion Tank) — 2021–2025 Nissan Rogue (T33, Nissan 21710-6RC0A)',
+oemBrand: 'Nissan (OEM)', oemPart: '21710-6RC0A (Partslink NI3014141)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '21710-6RC0A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '21710-6RC0A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'One reservoir number — <b>21710-6RC0A</b> — fits every 2021–2025 Rogue trim and both engines (aftermarket Partslink number NI3014141). The tank is sold <b>without the cap</b>; the cap is a separate entry in this catalog (21430-AX30A). <b>Do not order the 2014–2020 reservoir (21710-4BA0A)</b> — the T33 tank is a different shape and it will not fit. Refill with Nissan Long Life blue coolant only (see the coolant entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'radiator-cap', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Coolant Reservoir Cap — 2021–2025 Nissan Rogue (T33, Nissan 21430-AX30A — pressurized tank cap)',
+oemBrand: 'Nissan (OEM)', oemPart: '21430-AX30A',
+rows: [
+{ brand: 'Nissan (OEM)', part: '21430-AX30A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '21430-AX30A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The T33 Rogue has <b>no separate radiator cap</b> — the coolant reservoir tank is pressurized and its cap, <b>21430-AX30A</b>, is the pressure cap for the whole system (the factory service manual calls it the reservoir tank cap). It is sold separately from the reservoir. <b>Never remove it with the engine hot</b> — wrap it in a thick cloth and turn it a quarter turn to vent pressure first, per the factory procedure. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-filter', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'CVT Filter & Pan Gasket — 2022–2025 Nissan Rogue (1.5L VC-Turbo, Jatco JF022E — Nissan 31728-X270A / 31397-X230A)',
+oemBrand: 'Nissan (OEM)', oemPart: '31728-X270A (filter) / 31397-X230A (pan gasket)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '31728-X270A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '31728-X270A', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '31397-X230A (pan gasket)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '31397-X230A (pan gasket)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'For the 1.5L car\'s CVT (Jatco JF022E, Nissan GE0F14A): filter <b>31728-X270A</b> and pan gasket <b>31397-X230A</b>, refilled with Nissan NS-3 fluid (separate entry). <b>Description conflict disclosed:</b> one transmission source calls 31728-X270A the in-pan strainer while another calls the same number the external cartridge filter — the number is consistent, what it names is not, so <b>confirm which filter position the number covers on your exact transmission before ordering</b>, and order the other filter position\'s part by VIN at the same time if the pan is coming off. The 2021 2.5L CVT filter is a separate HELD entry — do not use these numbers for it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-filter', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+title: 'CVT Filter — 2021 Nissan Rogue (2.5L, OEM filter number HELD — see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'OEM CVT filter number HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'CVT filter (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'CVT filter (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Number held on purpose.</b> The verified filter data in this catalog (31728-X270A / 31397-X230A) documents the <b>1.5L car\'s JF022E</b> transmission. The 2021 2.5L car\'s CVT filter numbers from the earlier JF017E family (31728-28X0A and relatives) were found only in older-Rogue contexts and were <b>not verified for the T33 2.5L</b>, so no number is printed here rather than risk shipping the wrong filter. Order by VIN from a Nissan parts counter; the fluid is Nissan NS-3 either way (separate entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Engine Oil Drain Plug Gasket — 2021–2025 Nissan Rogue (T33, Nissan 11026-01M02, copper crush washer)',
+oemBrand: 'Nissan (OEM)', oemPart: '11026-01M02 (also 11026-JA00A)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '11026-01M02', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '11026-01M02', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Copper crush washer for the M12×1.25 oil drain plug: <b>11026-01M02</b> (the same washer is also sold as 11026-JA00A), <b>12 mm ID / 17.7 mm OD</b> per the hardware catalog. This is Nissan\'s standard M12 drain-plug washer used across many models, not a Rogue-only part. It is a <b>one-time-use crush washer — fit a new one at every oil change</b>; reusing the old one is the usual cause of a slow drain-plug weep. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2023,
+title: 'Lug Nuts & Wheel Torque — 2021–2023 Nissan Rogue (T33, M12×1.25, torque 83 ft-lb / 113 N·m)',
+oemBrand: 'Nissan spec', oemPart: 'M12×1.25 thread, 5×114.3, 66.1 mm bore; wheel nut torque 83 ft-lb (113 N·m)',
+rows: [
+{ brand: 'Nissan spec', part: 'M12×1.25 lug nuts (set)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'M12×1.25 lug nuts (set)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Wheel hardware: <b>M12×1.25</b> thread, 5×114.3 bolt pattern, 66.1 mm center bore. Torque from the owner\'s manual: the <b>2021–2023 Nissan manuals print 83 ft-lb (113 N·m)</b> (2022 manual p.448, 2023 manual p.464, as read directly from the manuals). <b>Conflict disclosed:</b> one secondary mirror of the 2023 manual has been reported at 80 ft-lb, and the 2024–2025 manuals do print 80 — if your own glovebox manual says 80, follow your manual. Torque in a star pattern and re-check after 25–50 miles. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Nissan', model: 'Rogue', y0: 2024, y1: 2025,
+title: 'Lug Nuts & Wheel Torque — 2024–2025 Nissan Rogue (T33, M12×1.25, torque 80 ft-lb / 108 N·m)',
+oemBrand: 'Nissan spec', oemPart: 'M12×1.25 thread, 5×114.3, 66.1 mm bore; wheel nut torque 80 ft-lb (108 N·m)',
+rows: [
+{ brand: 'Nissan spec', part: 'M12×1.25 lug nuts (set)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'M12×1.25 lug nuts (set)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Wheel hardware: <b>M12×1.25</b> thread, 5×114.3 bolt pattern, 66.1 mm center bore. Torque from the owner\'s manual: the <b>2024 manual (p.482) and the 2025 manual print 80 ft-lb (108 N·m)</b>. Note the split — the <b>2021–2023 manuals print 83 ft-lb</b> (separate entry); do not carry one figure across the whole T33 run. Torque in a star pattern and re-check after 25–50 miles. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+title: 'Oxygen Sensor, Upstream (A/F Ratio Sensor) — 2021 Nissan Rogue (2.5L, Nissan 22693-6RA0A)',
+oemBrand: 'Nissan (OEM)', oemPart: '22693-6RA0A (Mitsubishi cross 1588A654)',
+rows: [
+{ brand: 'Nissan (OEM)', part: '22693-6RA0A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '22693-6RA0A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The upstream sensor on the 2021 2.5L car is a <b>wideband air-fuel ratio sensor, Nissan 22693-6RA0A</b> — one only, in the manifold ahead of the cat, M18×1.5 thread, 22 mm hex. It crosses to Mitsubishi <b>1588A654</b> (the T33 shares its platform with the 2022+ Outlander). <b>Do not confuse it with 226A0-5CA0A</b>, a related number for a different application that appears in the same references, and it is <b>not interchangeable with the downstream sensor</b>. Soak the threads in penetrating oil before removal — seizure is the normal fight on this job. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cv-axle', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2023,
+title: 'Front CV Axle Shafts — 2021–2023 Nissan Rogue (T33, Nissan 39100-6RC3A / 39101-6RR2A / 39101-6RR2D — confirm by VIN)',
+oemBrand: 'Nissan (OEM)', oemPart: '39100-6RC3A / 39101-6RR2A / 39101-6RR2D (side split — confirm by VIN)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Front CV axle (number by VIN — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Front CV axle (number by VIN — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The documented T33 front-axle numbers are <b>39100-6RC3A, 39101-6RR2A and 39101-6RR2D</b> — but the source does <b>not</b> map them to side, drivetrain or build origin, and fitment varies by all three (Nissan\'s 39100-/39101- prefixes conventionally split right/left, but treat that as a hint, not a promise): <b>confirm the exact axle by VIN before ordering</b>. Job notes: the <b>axle nut is one-time-use</b> — always fit a new one; on AWD cars, Nissan TSB NTB21-094B requires a <b>new transfer-case oil seal and dust cover whenever the right-hand front axle is removed</b>; and a single click on takeoff may be TSB NTB12-055J (a grease fix at the hub splines), not a failed joint — check before replacing. Scoped 2021–2023, the range the source documents. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'strut-assembly', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2021, y1: 2025,
+title: 'Front Strut Assembly — 2021–2025 Nissan Rogue AWD (1.5L, OEM strut number HELD — see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'OEM front strut number HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Front strut (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Front strut (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Number held on purpose.</b> A right-front strut number (54302-6RA1D) appears in a <b>single OEM marketplace listing</b> for the 2021–2025 AWD Rogue — one listing is a lead, not verification, and no left-side number was found at all, so nothing is printed here. Struts on this car split by side, drivetrain and trim; <b>order by VIN from a Nissan parts counter</b> and replace struts in axle pairs. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Wheel Hub Assemblies, Front & Rear — 2021–2025 Nissan Rogue (T33, OEM hub numbers HELD — see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'OEM hub numbers HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Wheel hub assembly (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Wheel hub assembly (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Numbers held on purpose.</b> Front-hub crosses in the 40202-4BA0A / 513357 family are claimed by bearing makers across <b>2014–2025</b> Rogues — but 4BA0A is a previous-generation (T32) number family, which conflicts with a T33-specific hub; rear-hub leads (43202-6RA1A / 43202-6RS1A) rest on a single hub-factory source with unclear year scoping. Neither end verified to the standard this catalog requires, so no numbers are printed. Hubs split front/rear and FWD/AWD — <b>order by VIN</b>. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'TPMS Sensor — 2021–2025 Nissan Rogue (T33, OEM sensor number HELD — see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'OEM TPMS sensor number HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'TPMS sensor (number held — match the old sensor)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'TPMS sensor (number held — match the old sensor)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>OE number held on purpose.</b> Standard Motor Products\' application data lists its <b>TPM393</b> sensor for the <b>2021–2025 Rogue</b>, but the maker-to-Nissan OE cross was not confirmed this pass (40700-6LB0A circulates in supplier listings as an uncorroborated lead), so no Nissan number is printed. Practical rule for this car: <b>match the frequency and the OE number printed on the old sensor</b> — Nissan used more than one sensor family in this era and they do not relearn across families. A relearn is required after fitting. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'pcv-valve', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'PCV Valve — 2022–2025 Nissan Rogue (1.5L VC-Turbo KR15DDT, OEM PCV number HELD — see note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'OEM PCV valve number HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'PCV valve (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'PCV valve (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Number held on purpose.</b> The only 1.5L Rogue PCV number found (11810-6RC0A) rests on a <b>single AliExpress buying guide</b> with no dealer or maker corroboration — not good enough to print. Verified Nissan PCV numbers from older engines (for example 11810-1KC0A) belong to the QR25DE era and are <b>not</b> carried over to the KR15DDT. Order by VIN from a Nissan parts counter. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'thermostat', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'Thermostat / Coolant Control Valve — 2022–2025 Nissan Rogue (1.5L VC-Turbo KR15DDT, number HELD — read note)',
+oemBrand: 'Nissan (OEM)', oemPart: 'OEM thermostat / control-valve number HELD (see note)',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Coolant control valve (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Coolant control valve (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Read before ordering a \'thermostat\' for this engine.</b> The KR15DDT cooling circuit in the factory service manual routes coolant through an electronically controlled <b>multi-way control valve</b> rather than a conventional wax thermostat — a standalone thermostat may not exist as a service part for this engine, and no T33 control-valve number was verified this pass, so none is printed. <b>Do not substitute an older Rogue thermostat</b> (the 21200-EA000 family and its Gates/MotoRad equivalents fit earlier generations only). Diagnose coolant-temperature faults by code and by VIN at a Nissan parts counter. No verified specific listing yet — grey rows.'
+},
+// Batch 480: Nissan Rogue 2021-2025 depth — built 2026-12-09.
+{
+partId: 'intercooler-coolant', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'Intercooler Coolant — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT — Blue Coolant, 3-1/8 qt)',
+oemBrand: 'Nissan', oemPart: '999MP-L25500P',
+rows: [
+{ brand: 'Nissan', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'KR15DDT cars only — the VC-Turbo runs a SEPARATE low-temperature cooling circuit for its charge air cooler, with its own reservoir and an electric pump (own entry). The owner\'s manual capacities table gives <b>intercooler coolant 3-1/8 qt (3 L) with reservoir, reservoir alone 1/2 qt (0.5 L)</b>, and the fluid is the SAME <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue), 999MP-L25500P</b>, as the engine circuit — one bottle serves both systems, but they are filled and bled separately; do not top the intercooler reservoir from the engine reservoir\'s level marks. The 2.5L car has no intercooler circuit at all. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-drain-plug', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Oil Drain Plug — 2021–2025 Nissan Rogue (T33 — Torque: 22–29 ft-lb PR25DD / 22–27 ft-lb KR15DDT)',
+oemBrand: 'Nissan spec', oemPart: 'Drain plug torque 22–29 ft-lb (PR25DD) / 22–27 ft-lb (KR15DDT) — plug number HELD, see note',
+rows: [
+{ brand: 'Nissan spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the torques ARE verified from the owner\'s manuals, the plug\'s own part number is not, so it is not headlined. Manual figures: <b>oil drain plug tightening torque 22–29 ft-lb (29.4–39.2 N·m) on the 2.5L PR25DD; 22–27 ft-lb (30.0–37.0 N·m) on the 1.5L KR15DDT</b> (2022 manual splits the KR15DDT line out), and <b>oil filter 11–15 ft-lb</b> on both engines. Always fit a NEW crush washer (11026-01M02, own entry) — the manual\'s procedure says \'re-install the drain plug with a new washer\'. Match the old plug\'s thread and head before ordering a replacement plug; magnetic and oversize \'repair\' plugs are not the factory part. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-shock-mount', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2023,
+title: 'Rear Shock Absorber Mount Insulator & Debris Cap — 2021–2023 Nissan Rogue (T33 — 55320-5MP1A / 56204-5MP0B, TSB NTB24-011)',
+oemBrand: 'Nissan', oemPart: '55320-5MP1A',
+rows: [
+{ brand: 'Nissan', part: '55320-5MP1A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '55320-5MP1A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'From Nissan\'s own PARTS INFORMATION in <b>Technical Service Bulletin NTB24-011</b> (Feb 2, 2024, \'Road debris present on rear shock mounts\', applied vehicles <b>2021–2023 Rogue (T33) built on or before Oct 18, 2023</b>): if the car clicks, rattles or squeaks from the rear over bumps and has NO debris cap on the rear shock mounting bracket with road debris present on it, replace BOTH rear shock absorber mounting brackets/insulators and install debris caps — <b>INSULATOR ASSY – MOUNTING, SHOCK ABSORBER 55320-5MP1A ×2, CAP – REAR SHOCK ABSORBER (debris cap) 56204-5MP0B ×2, NUT 01223-A2011 ×2</b>. Scope ends at 2023 because that is the bulletin\'s applied range — do not extend it to 2024–25 on this source. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'timing-chain', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Timing Chain — 2021–2025 Nissan Rogue (T33, Both Engines — Chain, No Belt Service Interval)',
+oemBrand: 'Nissan spec', oemPart: 'Timing chain (both engines) — chain number HELD, see note',
+rows: [
+{ brand: 'Nissan spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 Rogue owner\'s manual\'s engine specifications table states <b>\'Camshaft operation: Timing chain\' for BOTH the PR25DD and the KR15DDT</b>: there is no timing belt on any T33 Rogue and no belt-replacement interval to schedule. The chain itself is a repair part, not a maintenance item — it is serviced on symptoms (rattle on cold start, timing correlation codes) with the guides, tensioner and sprockets inspected at the same time. <b>Held honestly:</b> no Nissan catalog chain or kit number was verified this pass, so none is printed — timing-kit listings that span the T32 and T33 cars in one fitment line are not evidence for this generation. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fuel Tank Capacity — 2021–2025 Nissan Rogue (T33 — 14-1/2 gal / 55 L)',
+oemBrand: 'Nissan spec', oemPart: '14-1/2 gal (55 L) fuel tank',
+rows: [
+{ brand: 'Nissan spec', part: '14-1/2 gal (55 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: '14-1/2 gal (55 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the owner\'s manual capacities table gives the T33 fuel tank at <b>14-1/2 gal (55 L)</b> for both engines and both drivetrains, so range math and fuel-additive dosing can be figured off that figure. The in-tank fuel pump and level sender are serviced as a tank unit on this car; no pump or sender number was verified from a Nissan catalog this pass, so none is printed here. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Power Steering — 2021–2025 Nissan Rogue (T33 — Electric Power Steering, No Fluid)',
+oemBrand: 'Nissan spec', oemPart: 'Electric power steering — no hydraulic fluid',
+rows: [
+{ brand: 'Nissan spec', part: 'EPS — no fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'EPS — no fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — there is NO power steering fluid to buy or change on the T33: the car uses <b>electric power steering</b>, and the owner\'s manual\'s engine-compartment contents list the reservoirs as coolant, engine oil, brake fluid and washer fluid only — no steering reservoir exists under the hood. Heavy steering, a steering warning light or uneven assist on this car is an electrical/rack diagnosis (battery voltage, EPS motor, torque sensor, rack), never a fluid top-up. Any \'power steering fluid for 2021–2025 Rogue\' listing is selling a fluid this car does not use. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+title: 'Water Pump — 2021 Nissan Rogue (T33, 2.5L PR25DD) — HELD',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog or pump-maker (AISIN/Gates) catalog line pinned the PR25DD pump number this pass. <b>Disclosed secondary claim:</b> a single aftermarket OEM-fitment table names <b>21010-3RC2A</b> for this car, shared with the 2020–2025 Sentra 2.0L — plausible, but one secondary source is not verification, so it is not headlined. The PR25DD pump is belt-driven (see the serpentine-belt entry). <b>Trap:</b> the T32 car\'s 21010-3TA0B-family pumps fit the QR25DE, a different engine — a \'Rogue 2.5L\' listing spanning 2014–2021 is describing the old car. Confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'Water Pump — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT) — HELD',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog or maker catalog line pinned the KR15DDT engine-coolant pump number this pass. <b>Verified context:</b> the T33 factory service manual\'s KR15DDT drive-belt exploded view shows the (mechanical, belt-driven) water pump alongside the crankshaft pulley and A/C compressor — that is the ENGINE circuit pump; the intercooler circuit has its own ELECTRIC pump (own entry), and the two are not interchangeable. <b>Disclosed secondary claim:</b> an aftermarket OEM-fitment table names <b>21010-6RC0A</b> as this engine\'s unique pump — not headlined on one secondary source. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'Oxygen Sensor — Upstream / A/F Sensor 1 — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT) — HELD',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned the KR15DDT air/fuel ratio sensor number this pass (this catalog\'s upstream entry covers the 2021 2.5L car only — 22693-6RA0A — and that number is not carried across to the 3-cylinder engine). <b>Verified context</b> from the T33 factory service manual: <b>A/F sensor 1 is installed on the exhaust manifold</b> and reports exhaust oxygen concentration to the ECM for mixture control; the KR15DDT is a 3-cylinder turbo with its own exhaust manifold and catalyst layout, so neither the PR25DD sensor nor any T32 Rogue sensor should be assumed to fit. Read the number off the old sensor\'s body or confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Oxygen Sensor — Downstream / Heated Oxygen Sensor 2 — 2021–2025 Nissan Rogue (T33) — HELD',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned the downstream sensor number for either T33 engine this pass. <b>Verified context</b> from the T33 factory service manual: <b>heated oxygen sensor 2 is installed on the downstream side of the three-way catalyst (manifold)</b>; under normal conditions it is not used for engine control — it monitors the catalyst, and its signal is only used for A/F control if A/F sensor 1 fails — so a downstream code on this car is a catalyst/sensor diagnosis, not a tune-up item. <b>Trap:</b> the 226A0-family downstream sensors sold for the 2014–2020 Rogue are T32 parts. Confirm by VIN and compare the connector and lead length against the old sensor. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+title: 'PCV Valve — 2021 Nissan Rogue (T33, 2.5L PR25DD) — HELD',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned the PR25DD PCV valve number this pass — this entry fills the 2021 scope next to the catalog\'s (also held) 2022–2025 KR15DDT PCV entry, and neither scope gets a guessed number. <b>Disclosed secondary claim:</b> an aftermarket buying guide names <b>11810-6RC0A</b> for \'2021–2026 Rogue\' PCV service — a single unverified source that does not even split the two engines, so it is not headlined for either. <b>Trap:</b> 11810-1KC0A is the QR25DE (T32/older) valve. On a direct-injection engine a clogged PCV system shows up as oil consumption and intake-valve deposits — diagnose before replacing, and confirm the number by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2021,
+title: 'Thermostat — 2021 Nissan Rogue (T33, 2.5L PR25DD) — HELD',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned the PR25DD thermostat / water-control-valve number this pass — this entry fills the 2021 scope next to the catalog\'s (also held) 2022–2025 KR15DDT thermostat entry. <b>Trap, stated plainly:</b> the thermostats that dominate \'Nissan Rogue\' listings — <b>21200-EA000 and 21200-6N210</b> — are QR25DE-era parts for the older cars; the PR25DD is a different engine family (Altima L34 generation) and those numbers must not be carried over on a listing\'s year-range claim. Overheating or slow warm-up on this car also implicates the coolant control valve and the electric fans — diagnose before parts. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2023,
+title: 'Ignition Coils — 2022–2023 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT) — HELD (Scope Gap)',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry closes the scope gap between the catalog\'s verified 2021 coil entry (22448-6CA1A — the 2.5L PR25DD car) and its 2024–2025 KR15DDT entries — but the KR15DDT coil number for 2022–2023 production was not pinned from a Nissan catalog this pass, so none is printed. <b>Why the 2024–25 numbers are not back-applied:</b> the catalog\'s own 2024–25 entry splits coils by build plant and a December 2023 production break (22448-6RC0C Japan-built / 22448-6RR0A US-built) — a split like that is exactly why earlier production cannot be assumed to take the same coil. Three coils, one per cylinder, over NGK ILMAR8G8GS plugs (own entry). Read the number off the old coil or confirm by VIN and build plant. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Radiator — 2021–2025 Nissan Rogue (T33) — HELD (Build-Plant Split)',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned a T33 radiator number (21410 family) this pass. <b>The split that forces the hold, disclosed from secondary fit data:</b> used/OEM fitment data for the KR15DDT car specifies a radiator for <b>US-built models with the 1.5L only, explicitly not fitting Japan-built cars or the 2.5L</b> — so build plant AND engine both matter on this part, and a single headline number would be wrong for part of the range. The cap is 21430-AX30A (own entry) and the reservoir is 21710-6RC0A (own entry); neither verifies the radiator itself. Note your car\'s build plant (VIN plate: US-built VINs start 5N1/JN8 pattern by plant — read the plate, do not guess) and confirm the radiator by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Shock Absorber — 2021–2025 Nissan Rogue (T33) — HELD',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog or shock-maker (KYB/Monroe) catalog line pinned the T33 rear shock number this pass. <b>Verified context:</b> Nissan TSB NTB24-011 documents rear-shock-area noise on 2021–2023 cars — but the bulletin\'s parts are the MOUNT insulator and debris cap (55320-5MP1A / 56204-5MP0B, own verified entry), NOT the shock itself; check the mounts and caps before condemning a shock for a rear rattle. <b>Disclosed secondary claim:</b> an aftermarket suspension guide names 56210-6RR0E among T33 shock numbers — not headlined on that evidence. Shocks are replaced in pairs. The front struts are a separate (held) entry. Grey rows are placeholders only.'
+},
+{
+partId: 'alternator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Alternator / Generator — 2021–2025 Nissan Rogue (T33) — HELD (KR15DDT Uses a Sub Starter & Generator)',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned a charging-unit number for either engine this pass. <b>Verified context that changes the shopping:</b> the T33 factory service manual\'s KR15DDT drive-belt layout names a <b>\'sub starter & generator\'</b> — the 1.5L VC-Turbo car does NOT use a conventional alternator + starter pair, so a generic \'2022 Rogue alternator\' listing built around a standard 23100-family unit is suspect for that engine on its face. The 2021 2.5L PR25DD car does use a conventional belt-driven alternator, but its number is equally unverified here. <b>Trap:</b> 23100-4BA0A / 23100-4BB0A units are T32 Rogue / Rogue Sport parts. Diagnose charging complaints (battery, cables, then charging output) before ordering, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Starter Motor — 2021–2025 Nissan Rogue (T33) — HELD (KR15DDT Uses a Sub Starter & Generator)',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog line pinned a starter number for either engine this pass. <b>Verified context:</b> as with the alternator entry, the factory service manual shows the KR15DDT (2022–2025) car cranking through its <b>sub starter & generator</b> unit rather than a separate conventional starter — stop/start restarts on this engine are part of that system\'s job. The 2021 PR25DD car uses a conventional starter, number unverified here. <b>Trap:</b> 23300-3TA0A-family and 23300-ET80A starters are QR25DE (T32/older) parts, whatever a listing\'s year range claims. A no-crank on either car is battery, terminal and ground diagnosis first — the 12V battery is a Group 48/H6 EFB (own entry). Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Mass Air Flow (MAF) Sensor — 2021–2025 Nissan Rogue (T33) — HELD',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog or sensor-maker (Hitachi/DENSO) catalog line pinned a T33 MAF number this pass. <b>Trap:</b> the MAF numbers that fill \'Nissan Rogue\' listings — the 22680-7S000 family and 22680-3VA0A / AFH60M-47 — are documented for earlier Nissan cars (through the mid-2010s); neither is verified for the PR25DD or the KR15DDT, and the turbo car\'s intake metering is not assumed to share the 2.5L car\'s sensor. A MAF code on this car is a diagnosis first (intake leaks, a contaminated element, wiring) — cleaning or replacing on the code alone wastes money. Read the number off the fitted sensor\'s housing or confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'Drive Belt Auto-Tensioner — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT) — HELD',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the tensioner\'s existence and service check are verified, its part number is not — no Nissan catalog or tensioner-maker (INA/Gates/Litens) catalog line pinned it this pass. <b>Verified context</b> from the T33 factory service manual\'s KR15DDT engine-maintenance section: the drive belt runs an <b>auto-tensioner</b>, and belt service starts by checking that <b>the tensioner\'s indicator (notch on the fixed side) sits within the possible-use range</b> — an indicator out of range means belt/tensioner service, judged on the car, not by mileage alone. The belt itself is a separate (held) entry in this catalog. Chirps on this engine also come from the water pump and A/C compressor pulleys in the same layout — spin-check each before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tie-rod-inner', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Inner Tie Rod — 2021–2025 Nissan Rogue (T33) — HELD (NHTSA PE24020 Context)',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan dealer catalog or MOOG catalog line pinned the T33 inner tie rod number this pass. <b>Verified context worth knowing before you buy:</b> NHTSA\'s Office of Defects Investigation opened <b>PE24020 (Aug 5, 2024)</b> into allegations of inner tie rod bending/deformation on 2021 Rogues — and closed it after finding a low number of allegations relative to the population, with <b>no consistent failure pattern and no trend of bending in normal operation without external impact</b>; a bent inner tie rod on this car is therefore impact damage until proven otherwise, and the closing is not a finding that no defect can exist on an individual car. <b>Trap:</b> T32 tie rod ends (the ES800582/ES800583 and K750094-family kits) fit the old car. Any tie rod work needs an alignment afterwards. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'Intercooler (Charge Air Cooler) Electric Water Pump — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT) — HELD',
+oemBrand: 'Nissan', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the pump is verified to exist as a distinct service part, but the factory service manual sections read this pass do not print its part number, and no Nissan catalog line pinned it — so none is headlined. <b>Verified context:</b> the T33 service manual\'s KR15DDT cooling procedure services the charge-air-cooler circuit separately and checks the <b>\'charge air cooler cooling electric water pump\'</b> by its duty value at idle (in range at <b>68–83%</b>) while refilling the sub-radiator/intercooler reservoir (capacity and fluid in the intercooler-coolant entry). It is NOT the belt-driven engine water pump (own entry) and the two do not interchange. Low intercooler coolant, an inoperative electric pump or air locked in the low-temp circuit shows up as power loss and heat-soak complaints on the turbo car. Confirm by VIN. Grey rows are placeholders only.'
+},
+// Batch 511: Nissan Rogue 2021-2023 2.5L depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Engine Oil — 2021–2023 Nissan Rogue (2.5L PR25DD: 0W-20 — 5-3/8 US qt)',
+oemBrand: 'Nissan spec', oemPart: 'SAE 0W-20 — 5-3/8 US qt (5.1 L) with filter, 5-1/8 US qt (4.8 L) without',
+rows: [
+{ brand: 'Nissan spec', part: 'Engine oil (0W-20, 5-3/8 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Engine oil (0W-20, 5-3/8 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — verified in all three books. The Capacities tables (Technical and consumer information) give the PR25DD <b>5-3/8 US qt (5.1 L) with an oil filter change, 5-1/8 US qt (4.8 L) without</b>, and <b>Genuine NISSAN Motor Oil 0W-20</b>. <b>Spec-year note:</b> the 2021 book prints the oil as <b>API SN</b> (GF-5 synthetic fallback); the 2022 and 2023 books print this same engine at <b>0W-20 SP</b> (synthetic GF-6 SP fallback) — a current API SP / ILSAC GF-6 0W-20 synthetic satisfies both prints. <b>Traps:</b> the KR15DDT beside it in the 2022–2023 tables takes only <b>5 US qt</b> — do not pour the 2.5L fill into the turbo car or vice versa; and this engine holds about half a quart MORE than the old T32 2.5L (4-7/8 qt) — the 2014–2020 figure does not carry over. SCOPE — this entry is for the <b>2.5L PR25DD car only</b>: all 2021 Rogues, and the 2022–2023 2.5L cars (base trims / markets where the PR25DD continued). The 2022–2023 Rogue ALSO offered the <b>1.5L VC-Turbo (KR15DDT, 3-cylinder)</b> — most US 2022–2023 Rogues are that car, and its figures are in its own catalog entries. Confirm YOUR engine (engine-compartment label / VIN / 4-cylinder PR25DD) before using any figure here. No verified specific listing — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Engine Coolant — 2021–2023 Nissan Rogue (2.5L PR25DD: Nissan Long Life Blue — 9-1/4 US qt)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue) — 9-1/4 US qt (8.8 L) with reservoir',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Coolant (Nissan Long Life Blue, pre-diluted)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Coolant (Nissan Long Life Blue, pre-diluted)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Capacities tables in the 2021, 2022 and 2023 books all specify <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue) or equivalent</b> for the PR25DD, total system capacity <b>9-1/4 US qt (8.8 L) including the reservoir</b> (reservoir alone 7/8 US qt / 0.8 L) — a drain-and-fill takes less. It is sold pre-diluted, so do not add water. <b>Traps:</b> the KR15DDT engine circuit beside it is <b>9 US qt</b> and that car has a SECOND, separate intercooler circuit (3-1/8 US qt) — <b>this 2.5L has no intercooler circuit at all</b>; and the older Nissan GREEN coolant and universal green/yellow fills are not the spec for this car. No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'CVT Transmission Fluid — 2021–2023 Nissan Rogue (2.5L: Nissan CVT Fluid NS-3)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN CVT Fluid NS-3 — no capacity printed in the owner manual',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Transmission fluid (CVT NS-3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Transmission fluid (CVT NS-3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — both T33 engines drive the Xtronic CVT family, and the Capacities tables in all three books specify <b>Genuine NISSAN CVT Fluid NS-3</b>, with Nissan\'s warning to use NS-3 (or equivalent) <b>ONLY in Nissan CVTs and never mix it with other fluids</b> — non-equivalent fluid may damage the CVT. <b>Capacity discipline:</b> the owner manuals print <b>no CVT capacity</b> (the table shows dashes), so none is stated here — the level is set by the factory service procedure (fluid temperature + overflow check), not by a quart figure. NS-2 and generic \'CVT\' fluids are NOT this spec. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Brake Fluid — 2021–2023 Nissan Rogue (2.5L: DOT 3)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3 — refill to level',
+rows: [
+{ brand: 'Nissan spec', part: 'Brake fluid (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Brake fluid (DOT 3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Capacities tables in the 2021, 2022 and 2023 books specify <b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3</b>, refilled to the proper level per the Do-it-yourself section; there is no system capacity to quote. Use a fresh sealed bottle — brake fluid absorbs water from the air. <b>Traps:</b> <b>DOT 4 is NOT printed for this car</b> — charts that list \'DOT 3/4\' for the T33 Rogue are borrowing other Nissans\' wording; the book says DOT 3. DOT 5 silicone fluid must never go in this system. No verified specific listing — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Transfer Case Fluid (AWD) — 2021–2023 Nissan Rogue (2.5L: Hypoid Super-S GL-5 75W-90)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN Differential Oil Hypoid Super-S GL-5 synthetic 75W-90 — no capacity printed',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Transfer case fluid (GL-5 75W-90)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Transfer case fluid (GL-5 75W-90)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — AWD cars only. The Capacities tables in all three books list the transfer fluid as <b>Genuine NISSAN Differential Oil Hypoid Super-S GL-5 synthetic 75W-90 or equivalent</b>. <b>Do not merge this with the rear differential:</b> on this car the transfer takes 75W-90 while the rear differential takes a different fluid (75W-80 — see its own entry), and the AWD coupling takes a third fluid (see the rear-differential entry). The owner manuals print <b>no transfer capacity</b>, so none is stated here — fill per the factory service procedure. FWD cars have no transfer case. No verified specific listing — grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Rear Differential Fluid (AWD) — 2021–2023 Nissan Rogue (2.5L: Hypoid S1 GL-5 75W-80)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine NISSAN HYPOID FLUID·S1 GL-5 75W-80 — no capacity printed',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Rear differential fluid (GL-5 75W-80)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Rear differential fluid (GL-5 75W-80)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — AWD cars only. The Capacities tables in all three books list the differential gear oil as <b>Genuine NISSAN HYPOID FLUID·S1 GL-5 75W-80 or equivalent</b>. <b>Watch the three-fluid split:</b> the rear differential takes 75W-80, the transfer case takes 75W-90 (its own entry), and the AWD coupling itself takes a third fluid — <b>Genuine NISSAN LSC Coupling Transmission Fluid 12-301</b> per the same tables — so \'AWD gear oil\' is not one bottle on this car. <b>Trap:</b> the old T32 Rogue\'s 80W-90 conventional differential oil does NOT carry over to the T33. The owner manuals print <b>no differential capacity</b>, so none is stated here. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'A/C Refrigerant — 2021–2023 Nissan Rogue (2.5L: R-1234yf, ND-OIL12)',
+oemBrand: 'Nissan spec', oemPart: 'HFO-1234yf (R-1234yf) — charge on underhood A/C label; A/C oil ND-OIL12 (PAG)',
+rows: [
+{ brand: 'Nissan spec', part: 'A/C refrigerant (R-1234yf)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'A/C refrigerant (R-1234yf)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals state the A/C system must be charged with <b>HFO-1234yf (R-1234yf)</b> refrigerant and <b>ND-OIL12 (PAG)</b> system oil or the exact equivalent, and warn that any other refrigerant or oil will severely damage the system. <b>Charge discipline:</b> the manuals print <b>no charge weight</b> — they point to the car\'s underhood A/C specification label, so no gram figure is stated here; read YOUR car\'s label before service. This car does NOT take R-134a. A/C charging is weighed, trained-technician work — this entry is the spec, not a DIY kit. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Fuel — 2021–2023 Nissan Rogue (2.5L: Unleaded 87 AKI — 14-1/2 gal Tank)',
+oemBrand: 'Nissan spec', oemPart: 'Unleaded regular 87 AKI (RON 91) or above — 14-1/2 US gal (55 L) tank',
+rows: [
+{ brand: 'Nissan spec', part: 'Fuel (unleaded 87 AKI)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Fuel (unleaded 87 AKI)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals verify both halves, identically in 2021, 2022 and 2023. Fuel Information: <b>unleaded regular gasoline, octane at least 87 AKI (Research Octane Number 91)</b>; never use leaded gasoline (it damages the three-way catalyst), do not use fuel over <b>15% ethanol</b>, do not use E-85 (this is not a flex-fuel car), and Nissan does not recommend MMT-containing fuel. Tank: the Capacities tables print <b>14-1/2 US gal (55 L)</b> for both engines and both drivetrains. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Tires — 2021–2023 Nissan Rogue (2.5L: 235/65R17 / 235/60R18 / 235/55R19 — Split Pressures)',
+oemBrand: 'Nissan spec', oemPart: '235/65R17: 36 psi front / 33 psi rear — 235/60R18 and 235/55R19: 33 psi front / 30 psi rear (cold)',
+rows: [
+{ brand: 'Nissan spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Wheels and Tires tables (2021 book p.10-23 area; 2023 book p.10-11) list this generation\'s factory fitments with SPLIT front/rear cold pressures: <b>235/65R17 — 250 kPa (36 psi) front, 230 kPa (33 psi) rear; 235/60R18 — 230 kPa (33 psi) front, 210 kPa (30 psi) rear; 235/55R19 — 33 psi front, 30 psi rear</b>, on 17×7.5J / 18×7.5J / 19×7.5J wheels (40 mm offset). <b>Traps:</b> a single \'33 psi all round\' figure is wrong for the 17-inch car, whose front tires take 36 psi; and the size follows the TRIM, not the engine — the 2.5L and the VC-Turbo wear the same sizes. The Tire and Loading Information label on YOUR car\'s driver door jamb is the final authority. Spare and wheel torque have their own entries. No verified specific listing — grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Spare Tire — 2021–2023 Nissan Rogue (2.5L: T155/80D17 2WD / T165/90D17 AWD — 60 psi)',
+oemBrand: 'Nissan spec', oemPart: 'T155/80D17 (2WD) / T165/90D17 (AWD) on 17×4T — 420 kPa (60 psi)',
+rows: [
+{ brand: 'Nissan spec', part: 'Spare tire (match 2WD / AWD size)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Spare tire (match 2WD / AWD size)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Wheels and Tires tables spec this car\'s spare BY DRIVETRAIN: <b>T155/80D17 on 2WD cars, T165/90D17 on AWD cars</b>, on a 17×4T wheel (30 mm offset), inflated to <b>420 kPa (60 psi)</b> — nearly double the road tires\' pressures, which is normal for a compact spare and the figure most often gotten wrong at the pump. <b>Trap:</b> ordering \'the Rogue spare\' without the drivetrain split gets the wrong size for half the cars. A compact spare is a get-to-a-shop tire: observe the speed and distance limits molded on its sidewall, and check its pressure whenever the road tires are serviced. Wheel torque when fitting it is the same <b>83 lbf·ft</b> (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Lug Nuts / Wheel Nuts — 2021–2023 Nissan Rogue (2.5L: Torque 83 lbf·ft / 113 N·m)',
+oemBrand: 'Nissan spec', oemPart: 'Wheel nut torque 83 lbf·ft (113 N·m) — 2021–2023 books',
+rows: [
+{ brand: 'Nissan spec', part: 'Wheel nuts (torque 83 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Wheel nuts (torque 83 lbf·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — engine-scoped companion to this catalog\'s 2021–2023 Rogue wheel-nut entry: the <b>2021–2023 Nissan manuals print 83 lbf·ft (113 N·m)</b> for this scope (2022 manual and 2023 manual read for this catalog). Tighten evenly in a star pattern with a torque wrench after any wheel refit and re-check after the first miles. <b>Traps:</b> the figure CHANGED mid-generation — the <b>2024–2025 manuals print 80 lbf·ft (108 N·m)</b>, and combined \'2021–present\' mirrors that print 80 for all years are wrong for a 2021–2023 car; the Rogue Sport (a different car) is 80 lbf·ft all years. The wheel nut\'s own Nissan part number is not published in the owner manual, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Key Fob (Intelligent Key) Battery — 2021–2023 Nissan Rogue (2.5L: CR2032)',
+oemBrand: 'Nissan spec', oemPart: 'CR2032 or equivalent',
+rows: [
+{ brand: 'Nissan spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Intelligent Key battery replacement procedure states it directly: <b>\'Recommended battery: CR2032 or equivalent\'</b> — one cell, installed with the <b>+ side facing the bottom of the case</b>, holding the cell by its edges (holding it across both faces seriously depletes it). Remove the mechanical key, split the case at the side slits, swap, snap shut, and test the buttons — a battery swap does not unpair the key. <b>Trap:</b> some older Nissan fobs take the thinner CR2025; this generation\'s key takes the CR2032. Always read the old cell before buying. No verified specific listing — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Exterior Light Bulbs — 2021–2023 Nissan Rogue (2.5L: LED Headlamps + W21W / W16W / W5W Serviceable Bulbs)',
+oemBrand: 'Nissan spec', oemPart: 'Headlamp / DRL / stop-tail LED — rear turn W21W 21W, back-up W16W 16W, side marker / plate W5W 5W, front turn 7444NA or LED',
+rows: [
+{ brand: 'Nissan spec', part: 'Bulb (match bulb number in table)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Bulb (match bulb number in table)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2021 manual\'s Exterior and Interior Lights chart (Do-it-yourself) is this car\'s bulb authority. <b>Headlight high/low beams, front parking, daytime running, front fog, side turn and stop/tail are LED</b> — there is no headlamp bulb to buy; a dead headlamp is an LED lamp-assembly diagnosis. The chart\'s serviceable bulbs include <b>front turn signal 7444NA (28/8W) or LED depending on the assembly fitted, rear turn signal W21W (21W), back-up W16W (16W), front and rear side marker W5W (5W), and license plate W5W (5W, assembly)</b>. <b>Discipline:</b> look at YOUR lamp before ordering the front turn bulb — the chart splits it by assembly — and do not order H11/9005-style bulb numbers sold for the 2014–2020 Rogue for this car. No verified specific listing — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Spark Plugs — 2021–2023 Nissan Rogue (2.5L PR25DD: DXE22H11C, Gap 0.043 in)',
+oemBrand: 'Nissan spec', oemPart: 'DXE22H11C (DENSO type) — gap 0.043 in (1.1 mm), set of 4',
+rows: [
+{ brand: 'Nissan spec', part: 'Spark plugs (DXE22H11C)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Spark plugs (DXE22H11C)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Engine Specifications tables in the 2022 and 2023 books name the PR25DD plug directly in a two-engine table: <b>standard plug DXE22H11C, gap 0.043 in (1.1 mm)</b>, set of 4, iridium platinum-tipped (the manuals say do not reuse them by cleaning or regapping). <b>Traps:</b> the column beside it, <b>ILMAR8G8GS at 0.031 in</b>, is the KR15DDT VC-Turbo\'s plug — the two engines\' plugs do NOT interchange, and a 3-plug set sold for a \'2022 Rogue\' is the turbo car\'s set; the older Rogue\'s FXE20HE11C and NGK DILKAR6A-11 are also widely listed for this car and are wrong for this engine. Nissan\'s own 22401-series box number for this plug is NOT printed in the owner manuals, so none is stated here. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Windshield Washer Fluid — 2021–2023 Nissan Rogue (2.5L: 5.0 L With Level Sensor / 2.4 L Without)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze or equivalent — 5.0 L with liquid level sensor, 2.4 L without',
+rows: [
+{ brand: 'Nissan spec', part: 'Washer fluid (match reservoir size)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Washer fluid (match reservoir size)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Capacities tables in all three books split the washer reservoir BY EQUIPMENT: <b>5.0 L (1-3/8 US gal) on cars with a liquid level sensor, 2.4 L (5/8 US gal) without</b>, filled with <b>Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze or equivalent</b>. <b>Trap:</b> quoting one reservoir size for every T33 Rogue is wrong by more than double on the small-reservoir cars — if YOUR car has no low-washer warning, it almost certainly has the 2.4 L reservoir. No verified specific listing — grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Power Steering — 2021–2023 Nissan Rogue (2.5L: Electric Power Steering, No Fluid)',
+oemBrand: 'Nissan spec', oemPart: 'Electric power steering — no hydraulic fluid',
+rows: [
+{ brand: 'Nissan spec', part: 'Power steering (EPS — no fluid)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Power steering (EPS — no fluid)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — there is NO power steering fluid to buy or change on this car: the T33 uses <b>electric power steering</b>, and the manuals\' engine-compartment check locations list the reservoirs as coolant, engine oil, brake fluid and washer fluid only — no steering reservoir exists under the hood on either engine. Heavy steering, a steering warning light or uneven assist on this car is an electrical/rack diagnosis (battery voltage, EPS motor, torque sensor, rack), never a fluid top-up. Any \'power steering fluid for 2021–2023 Rogue\' listing is selling a fluid this car does not use. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: '12V Battery — 2021–2023 Nissan Rogue (2.5L) — HELD (group / CCA not in owner manual)',
+oemBrand: 'Nissan (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan owner-manual line pinning a 12V battery part number, case/group size or CCA rating to the 2021–2023 Rogue was verified this pass, so none is printed in this engine-scoped entry. <b>Verified context:</b> the manuals describe a sealed maintenance-free battery with a variable voltage control system (do not ground accessories directly to the battery terminal — it bypasses that system) but print no group size. <b>Trap:</b> a Group 48 (H6) EFB / 720 CCA fitment for this generation circulates in this catalog from battery-maker application data — that is maker data, not a Nissan manual figure, and it is not re-printed here as a manual spec; Group 47 (H5) batteries widely sold for \'Rogue\' are the smaller Rogue SPORT\'s size. The label on YOUR car\'s battery governs: match group, technology, terminal orientation and CCA to the battery coming out, and confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-filter', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Oil Filter — 2021–2023 Nissan Rogue (2.5L PR25DD) — HELD',
+oemBrand: 'Nissan (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan owner-manual line pinning an oil filter part number to the PR25DD was verified this pass, so none is printed in this engine-scoped entry — the manuals name only a \'genuine NISSAN oil filter or its equivalent\' and print no number. <b>Traps:</b> Nissan\'s 65F filter family has a documented build-date split on this platform (the 15208-65F0E default vs the 15208-65F1B variant for a defined build window, with 65F1E also circulating for T33 cars) — picking one number for every 2021–2023 2.5L car without the VIN/build date repeats exactly the error those bulletins exist to prevent. The oil this filter serves is verified: <b>0W-20, 5-3/8 US qt with filter</b> (see the engine-oil entry). Confirm by VIN and build date at a Nissan parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Wiper Blades — 2021–2023 Nissan Rogue (2.5L) — HELD (manual prints no sizes)',
+oemBrand: 'Nissan (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2021–2023 Rogue owner manuals print <b>no wiper blade lengths and no blade part numbers</b> in the sections read this pass, so no size is stated here rather than borrowed from a blade-maker fitment chart. <b>Verified context:</b> measure the driver and passenger blades coming off YOUR car (they are not assumed equal), match the connector to them, and check the rear blade separately — it is not the same part as either front blade. A size verified for this generation exists elsewhere in this catalog in the live unscoped 2021–2025 wiper entries; it is not re-printed in this engine-scoped entry because this batch is built from owner-manual sources only. Confirm by VIN at a Nissan parts counter if an OE blade is wanted. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Nissan', model: 'Rogue', engine: '2.5L', y0: 2021, y1: 2023,
+title: 'Front Brake Pads — 2021–2023 Nissan Rogue (2.5L) — HELD',
+oemBrand: 'Nissan (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog or friction-maker line pinning ONE front pad number to the 2021–2023 Rogue 2.5L was verified this pass, so none is printed — the hold that already stands for this generation in this catalog. <b>Verified context:</b> the brake system this pad serves runs <b>DOT 3</b> fluid (see the brake-fluid entry), and T33 front brakes split by build origin on related parts (the front-rotor entry in this catalog carries a build-origin split) — pad shape, wear-sensor arrangement and hardware must be compared against the pads coming off YOUR car, by VIN and build origin, before ordering. Do not carry a 2014–2020 Rogue pad number forward to this generation. Confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
+},
+// Batch 767: Nissan Rogue 2025 — built 2026-12-11.
+{
+partId: 'engine-specs', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Nissan Rogue 1.5L VC-Turbo KR15DDT (3-Cylinder, Variable Compression)',
+oemBrand: 'Nissan spec', oemPart: 'KR15DDT gasoline DOHC 3-cylinder, timing chain',
+rows: [
+{ brand: 'Nissan spec', part: 'KR15DDT gasoline DOHC 3-cylinder, timing chain', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'KR15DDT gasoline DOHC 3-cylinder, timing chain', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Nissan Rogue Owner Manual OM25E0 0T33U1 (2024 Nissan Motor Co., Nissan USA) p.573: <b>KR15DDT, gasoline 4-cycle DOHC, 3-cylinder in-line, firing order 1-2-3, timing chain</b>; bore 84.0 mm, stroke/displacement CHANGE with compression ratio — <b>90.1 mm / 1,497 cc at 8:1, 88.9 mm / 1,477 cc at 14:1</b>, so a single displacement claim needs its ratio. Plug ILMAR8G8GS, 0.8 mm gap (live plug entry). Idle and ignition timing: no adjustment necessary. Only engine in this book (compartment pp.12/504-505); the 2021 2.5L PR25DD is NOT a 2025 engine. Altima KR20 and other-year interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'turbocharger', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
+title: 'Turbocharger / Variable Compression System — 2025 Nissan Rogue KR15DDT',
+oemBrand: 'Nissan spec', oemPart: 'Turbocharger and VC actuator (each, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Turbocharger and VC actuator (each, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Turbocharger and VC actuator (each, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.96: <b>variable compression system varies the compression ratio continuously</b>, status shown in the display; specs p.573 prove 8:1 to 14:1 endpoints. Separate intercooler cooling circuit pp.507-508 (live coolant/pump entries) must be audited with any turbo job — seals, oil/coolant lines and gaskets HELD by VIN, never assumed in a box. No turbo number, boost figure or actuator split printed; PR25DD has no such system and KR20DDET interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
+title: 'Engine Cooling Fan — 2025 Nissan Rogue (Automatic, Can Run With Ignition OFF)',
+oemBrand: 'Nissan spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.503: <b>automatic engine cooling fan may come on at any time without warning, even ignition OFF</b> — disconnect negative battery cable before working near it. P.505: fan may run about <b>10 minutes after a hot shutdown</b>. Fan count, shroud, motor and module integration not printed and HELD by VIN; do not sell a bare motor until integration is confirmed. Grey rows.'
+},
+{
+partId: 'radiator-hoses', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
+title: 'Radiator Hoses — 2025 Nissan Rogue KR15DDT (Engine Plus Intercooler Circuits)',
+oemBrand: 'Nissan spec', oemPart: 'Coolant hoses (each, by position/VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Coolant hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Coolant hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.546-547: check radiator front for dirt/insects/leaves and hoses for <b>cracks, deformation, rot or loose connections</b>. Two circuits with two reservoirs pp.504-508 (engine 9 qt with reservoir, intercooler 3-1/8 qt, p.567) — a hose list that covers only the radiator pair is incomplete. Clamps and seals in the job audit; numbers HELD. Grey rows.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
+title: 'Valve Cover Gasket — 2025 Nissan Rogue KR15DDT (Valve Clearance Only If Noise Increases)',
+oemBrand: 'Nissan spec', oemPart: 'Valve cover gasket/seals (set, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Valve cover gasket/seals (set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Valve cover gasket/seals (set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.548: <b>engine valve clearance inspect only if valve noise increases, adjust if necessary</b> — no routine interval. If the cover comes off, its gasket and every disturbed seal are line items, not reused by assumption; whether Nissan sells a molded gasket, liquid sealant or cover assembly is not printed and HELD. Grey rows.'
+},
+{
+partId: 'fuel-filter', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Fuel Filter — 2025 Nissan Rogue (In-Tank, No Periodic Maintenance)',
+oemBrand: 'Nissan spec', oemPart: 'In-tank fuel filter — no routine replacement, number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'In-tank fuel filter — no routine replacement, number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'In-tank fuel filter — no routine replacement, number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.548, plainly: <b>periodic maintenance is not required (in-tank type filter)</b>. P.503 warns fuel lines stay under high pressure with the engine off and recommends dealer service of filter/lines. Never sell an inline canister filter or a mileage interval for this car. Module integration and number HELD by VIN. Grey rows.'
+},
+{
+partId: 'fuel-pump', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
+title: 'Fuel Pump Module — 2025 Nissan Rogue (In-Tank Filter, High-Pressure Lines)',
+oemBrand: 'Nissan spec', oemPart: 'Fuel pump/sender module (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Fuel pump/sender module (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Fuel pump/sender module (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'In-tank filter p.548 and high-pressure fuel line warning p.503; tank 14-1/2 gal (55 L) p.567 is the live fuel entry. <b>Trap:</b> p.503 boilerplate says Multiport Fuel Injection (MFI) models — this book never describes the KR15DDT injection hardware, so direct-injection pump/injector claims are <b>NEEDS CONFIRMATION</b> from Nissan service info, not built from the engine code. Pump, sender, seal and lock ring HELD as one audit. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Fuel Filler — 2025 Nissan Rogue (Capless — No Fuel Cap)',
+oemBrand: 'Nissan spec', oemPart: 'Capless filler system — nothing to buy as a cap',
+rows: [
+{ brand: 'Nissan spec', part: 'Capless filler system — nothing to buy as a cap', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Capless filler system — nothing to buy as a cap', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.213-214: <b>the fuel tank is not equipped with a fuel-filler cap</b>; push the middle left side of the door to open. Fuel pp.568-570: <b>unleaded regular at least 87 AKI (91 RON), never over 15% ethanol, no E85, no MMT, no leaded fuel</b>. A catalog gas cap for a 2025 Rogue is a wrong part. Filler neck/door hardware HELD by VIN. Grey placeholders.'
+},
+{
+partId: 'evap-canister', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Fuel Tank Vapor Vent System — 2025 Nissan Rogue',
+oemBrand: 'Nissan spec', oemPart: 'Vapor vent lines/canister (by VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Vapor vent lines/canister (by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Vapor vent lines/canister (by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.548: <b>check vapor lines for leaks or looseness, tighten connections or replace parts as necessary</b>; fuel lines/connections inspected the same way. The book names no canister, purge or close valve and gives no numbers — component layout HELD for Nissan service info, capless system pp.213-214 means no cap-seal diagnosis. Grey rows.'
+},
+{
+partId: 'catalytic-converter', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
+title: 'Three-Way Catalyst — 2025 Nissan Rogue KR15DDT',
+oemBrand: 'Nissan spec', oemPart: 'Three-way catalyst (each, by VIN/emissions) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Three-way catalyst (each, by VIN/emissions) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Three-way catalyst (each, by VIN/emissions) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.286 three-way catalyst; ignition/fuel malfunctions can overheat and damage it, and leaded fuel will damage it p.568. Catalyst count/position (close-coupled vs underfloor), emissions certification and gaskets/hardware not printed — HELD by VIN, both positions confirmed before selling one. PR25DD and other-year interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'exhaust-pipe', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Exhaust Pipes and Hangers — 2025 Nissan Rogue',
+oemBrand: 'Nissan spec', oemPart: 'Exhaust pipe sections/hangers (each, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Exhaust pipe sections/hangers (each, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Exhaust pipe sections/hangers (each, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.548: <b>visually inspect exhaust pipes, muffler and hangers for leaks, cracks, deterioration and damage</b>; pp.546-547 loose supports, cracks, holes, unusual sound or fumes mean immediate inspection. FWD/AWD routing split not printed and <b>NEEDS CONFIRMATION</b>; gaskets and hardware in the audit. Numbers HELD. Grey rows.'
+},
+{
+partId: 'muffler', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Muffler — 2025 Nissan Rogue',
+oemBrand: 'Nissan spec', oemPart: 'Muffler (each, by VIN/drivetrain) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Muffler (each, by VIN/drivetrain) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Muffler (each, by VIN/drivetrain) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Named in the p.548 exhaust inspection (pipes, muffler, hangers). No section drawing, tip/trim split or number in this book; all-terrain-tire and AWD cars are not assumed same underneath. Hangers and gasket priced with the job, all HELD. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'CVT Transmission — 2025 Nissan Rogue (FWD And AWD, NS-3)',
+oemBrand: 'Nissan spec', oemPart: 'CVT assembly (each, by VIN/drivetrain) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'CVT assembly (each, by VIN/drivetrain) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'CVT assembly (each, by VIN/drivetrain) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Continuously Variable Transmission, fluid p.511; p.567 <b>Genuine Nissan CVT Fluid NS-3 only, do not mix</b> (live fluid/filter entries). P.549 severe use (carrier/towing/camper/rough roads): <b>replace CVT fluid every 60,000 mi or check CONSULT deterioration data, replace if over 210,000</b>. No CVT model code or capacity printed here; FWD/AWD and prior-year interchange <b>NEEDS CONFIRMATION</b>. Assembly HELD by VIN. Grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'AWD Coupling Oil — 2025 Nissan Rogue AWD (LSC 12-301, Not Diff Or Transfer Oil)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine Nissan LSC Coupling Transmission Fluid 12-301 or equivalent',
+rows: [
+{ brand: 'Nissan spec', part: 'Genuine Nissan LSC Coupling Transmission Fluid 12-301 or equivalent', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Genuine Nissan LSC Coupling Transmission Fluid 12-301 or equivalent', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'AWD only. Manual p.568: <b>coupling oil is Genuine Nissan LSC Coupling Transmission Fluid 12-301 or equivalent</b> — a THIRD AWD fluid beside rear differential HYPOID S1 GL-5 75W-80 and transfer Hypoid Super-S GL-5 75W-90 (both live entries, p.568). Coupling oil is inspected on schedule pp.550+; p.549 severe-use 20,000 mi/24 month replacement names differential and transfer, NOT the coupling. Capacity not printed, HELD. Grey rows.'
+},
+{
+partId: 'cv-axle', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'CV Axles / Drive Shafts and Boots — 2025 Nissan Rogue',
+oemBrand: 'Nissan spec', oemPart: 'Drive shaft (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Drive shaft (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Drive shaft (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.548: steering gear and linkage, axle and suspension parts, <b>drive shaft boots — check damage, looseness, oil or grease leakage, more often in severe use</b>; boots inspected through the schedule pp.550+. AWD adds propeller shaft (damage, looseness, grease leakage p.548) and rear shafts. Corners, FWD/AWD and seals HELD by VIN; axle seals in the job audit. Grey rows.'
+},
+{
+partId: 'steering-rack', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Steering Gear (Electric) — 2025 Nissan Rogue',
+oemBrand: 'Nissan spec', oemPart: 'Steering gear/rack (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Steering gear/rack (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Steering gear/rack (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Steering gear and linkage inspection p.548; electric power steering with no fluid is the live entry. Motor/module integration, ratio and any ProPILOT equipment split not printed — HELD by VIN, never a hydraulic rack or pump. Alignment after replacement. Grey rows.'
+},
+{
+partId: 'tie-rod-end', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Outer Tie Rod Ends — 2025 Nissan Rogue (Linkage Inspection)',
+oemBrand: 'Nissan spec', oemPart: 'Outer tie rod end (each / pair, by side) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Outer tie rod end (each / pair, by side) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Outer tie rod end (each / pair, by side) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Linkage is inspected for damage, looseness and leakage p.548 and on schedule; the inner tie rod is a separate live held entry, so inner and outer are never merged into one vague listing. Side, thread and boot/clamp details HELD; alignment with the job. Grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Rear Brake Rotors — 2025 Nissan Rogue (Pair, Electronic Parking Brake)',
+oemBrand: 'Nissan spec', oemPart: 'Rear rotors (pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Rear rotors (pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Rear rotors (pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Disc brakes self-adjust every pedal application, audible pad wear warnings p.520; pads and rotors checked for wear, deterioration and fluid leaks p.548. Front rotors carry a live build-origin split, so rear origin/trim splits are <b>NEEDS CONFIRMATION</b>, not assumed absent. Diameter, thickness and number HELD; EPB service procedure from Nissan service info. Grey rows.'
+},
+{
+partId: 'brake-hose', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Brake Lines and Cables — 2025 Nissan Rogue',
+oemBrand: 'Nissan spec', oemPart: 'Brake hose/line (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Brake hose/line (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Brake hose/line (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.548: <b>inspect brake lines and cables for proper installation, chafing, cracks, deterioration and leaking; replace deteriorated or damaged parts immediately</b>. DOT 3 fluid p.568 is the live entry. Corner lengths, brackets, washers and hard-line sections HELD by VIN. Grey rows.'
+},
+{
+partId: 'brake-caliper', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Brake Calipers — 2025 Nissan Rogue (By Corner, EPB Rear)',
+oemBrand: 'Nissan spec', oemPart: 'Caliper (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Caliper (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Caliper (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Self-adjusting disc brakes p.520, fluid-leak check p.548, electronic parking brake p.305 — rear calipers are not plain hydraulic units to swap by habit. Piston size, bracket inclusion, EPB motor integration and build-origin splits not printed and HELD. Seals, boots, pins and hardware audited per corner. Grey rows.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Electronic Parking Brake — 2025 Nissan Rogue',
+oemBrand: 'Nissan spec', oemPart: 'EPB actuator/caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.305: pull the switch up to apply (<b>applies even with ignition OFF</b>), ignition ON plus brake pedal and push down to release; emergency apply by pulling and holding while driving. No hand lever, no parking brake shoes claimed. Service/retract procedure and actuator integration HELD for Nissan service info — do not force pistons. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Fuses and Fusible Links — 2025 Nissan Rogue (Two Boxes Plus Storage Switch)',
+oemBrand: 'Nissan spec', oemPart: 'Fuses/fusible links (each, by position) — ratings by cover',
+rows: [
+{ brand: 'Nissan spec', part: 'Fuses/fusible links (each, by position) — ratings by cover', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Fuses/fusible links (each, by position) — ratings by cover', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.520-523: <b>engine compartment fuse/fusible link box</b> (item 6, p.504) and <b>passenger compartment box</b> with the puller; never higher or lower amperage than the cover specifies; melted fusible links replaced only with genuine Nissan parts. <b>Trap:</b> extended storage switch if equipped in the driver-side fuse panel pp.522-523 — dead accessories may be that switch not pushed in. Ratings read from covers. Grey rows.'
+},
+{
+partId: 'key-fob', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Intelligent Key — 2025 Nissan Rogue (Mechanical Key Inside)',
+oemBrand: 'Nissan spec', oemPart: 'Intelligent Key (each, by VIN/equipment) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Intelligent Key (each, by VIN/equipment) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Intelligent Key (each, by VIN/equipment) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Key battery pp.523-525: remove the mechanical key, separate the case at the side slits, <b>CR2032</b> (live battery entry), do not touch circuitry. Remote engine start and power liftgate buttons are if-equipped (pp.204-208), so button count splits keys — number, frequency and programming HELD by VIN. Grey rows.'
+},
+{
+partId: 'washer-reservoir', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Washer Reservoir — 2025 Nissan Rogue (Two Sizes By Level Sensor)',
+oemBrand: 'Nissan spec', oemPart: 'Washer reservoir (each, by equipment) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Washer reservoir (each, by equipment) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Washer reservoir (each, by equipment) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.568, a real split: <b>with liquid level sensor 5 L (1-3/8 gal), without sensor 2.4 L (5/8 gal)</b> — more than double, so equipment decides the tank. Reservoir item 8 p.504, fluid p.512 (live fluid entry); clogged nozzle p.519 goes to a dealer, never a needle or pin. Pump/sensor integration HELD. Grey rows.'
+},
+{
+partId: 'windshield', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Windshield — 2025 Nissan Rogue (Camera/Equipment By VIN)',
+oemBrand: 'Nissan spec', oemPart: 'Windshield glass (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Windshield glass (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Windshield glass (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Wiper care pp.518-519: worn blades can damage the windshield and impair vision; clean glass until water does not bead. Driver-assistance camera, HUD, acoustic, deicer and sensor variants are equipment-dependent in this book and not tabulated — every variant <b>NEEDS CONFIRMATION</b> by VIN, calibration with the job. Number HELD. Grey rows.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Liftgate Struts / Power Liftgate Drive — 2025 Nissan Rogue',
+oemBrand: 'Nissan spec', oemPart: 'Liftgate support or power drive (each, by equipment) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Liftgate support or power drive (each, by equipment) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Liftgate support or power drive (each, by equipment) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Power liftgate if equipped pp.207-213: switch, key button over 1 second, close-and-lock switches, <b>pinch sensor on each side</b>, kick sensor if equipped, manual operation when turned off. Manual and power liftgates do not take assumed-same struts; side and drive integration HELD by VIN. Grey rows.'
+},
+{
+partId: 'headlight-assembly', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Headlight Assemblies — 2025 Nissan Rogue (Fog Inside Lens Can Be Normal)',
+oemBrand: 'Nissan spec', oemPart: 'Headlight assembly (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Headlight assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Headlight assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Lights pp.526-527; p.526: <b>fog may temporarily form inside exterior light lenses in rain or a car wash from temperature difference — not a malfunction</b>. Serviceable bulbs are the live exterior-bulbs entry; assembly trim/LED splits, modules and aim procedure HELD by VIN. Grey rows.'
+},
+{
+partId: 'tail-light-assembly', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Tail / Rear Lamp Assemblies — 2025 Nissan Rogue',
+oemBrand: 'Nissan spec', oemPart: 'Rear lamp assembly (each, by side/position) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Rear lamp assembly (each, by side/position) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Rear lamp assembly (each, by side/position) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.526 lists them separately: <b>high-mounted stop, cargo, license plate, back-up/tail, rear turn signal/stop/tail, rear side marker</b> — one vague tail light listing cannot cover body and liftgate pieces. Positions, sides and LED/bulb integration HELD; bulbs live separately. Grey rows.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'A/C Compressor Oil — 2025 Nissan Rogue (ND-OIL12 PAG)',
+oemBrand: 'Nissan spec', oemPart: 'A/C System Oil ND-OIL12 (PAG) or exact equivalent',
+rows: [
+{ brand: 'Nissan spec', part: 'A/C System Oil ND-OIL12 (PAG) or exact equivalent', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'A/C System Oil ND-OIL12 (PAG) or exact equivalent', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.568/572: <b>HFO-1234yf (R-1234yf) with A/C system oil ND-OIL12 (PAG) or the exact equivalent; any other refrigerant or oil will cause severe damage and require replacing all A/C components</b>. Charge on the underhood label p.574; only new SAE J2842 certified evaporators, never salvaged. Oil quantity by component HELD. Grey rows.'
+},
+{
+partId: 'chassis-lubrication', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Multi-Purpose Grease — 2025 Nissan Rogue (NLGI No. 2 Lithium)',
+oemBrand: 'Nissan spec', oemPart: 'NLGI No. 2 lithium soap base grease',
+rows: [
+{ brand: 'Nissan spec', part: 'NLGI No. 2 lithium soap base grease', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'NLGI No. 2 lithium soap base grease', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.568: <b>multi-purpose grease NLGI No. 2 (lithium soap base)</b> — the only grease spec printed. Which joints are greasable versus sealed is not stated, so no zerk count or interval claimed; CV boot grease is by the boot kit, HELD. Grey rows.'
+},
+{
+partId: 'battery-cable-set', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Battery Cables / Variable Voltage Control — 2025 Nissan Rogue',
+oemBrand: 'Nissan spec', oemPart: 'Battery cable/sensor (each, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Battery cable/sensor (each, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Battery cable/sensor (each, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Battery pp.514-516 with <b>variable voltage control system p.516</b> and jump starting p.515; p.503 never connect/disconnect battery or transistorized components with ignition ON, and disconnect negative before fan work. Current-sensor integration on the negative cable not diagrammed here and HELD — do not sell plain universal cables. 12V battery is live separately. Grey rows.'
+},
+{
+partId: 'wheel-rim', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Road Wheels — 2025 Nissan Rogue (17/18/19 x 7.5J, 40 mm Offset)',
+oemBrand: 'Nissan spec', oemPart: 'Road wheel (each / set of 4, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Road wheel (each / set of 4, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Road wheel (each / set of 4, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.573: <b>17 x 7.5J, 18 x 7.5J and 19 x 7.5J, all 40 mm (1.57 in) offset</b>; spare wheels 17 x 4T and 18 x 4T, 30 mm offset. <b>Trap:</b> same 235/65R17 size carries two cold pressures — <b>all-season 36 front / 33 rear psi, all-terrain 33 / 30</b>; 235/60R18 and 235/55R19 33/30. Bolt pattern, bore and trim designs not printed, HELD. Grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
+title: 'Spare Tire — 2025 Nissan Rogue (Three Temporary Sizes, 60 psi)',
+oemBrand: 'Nissan spec', oemPart: 'Temporary spare (each, by placard/VIN) — size by car',
+rows: [
+{ brand: 'Nissan spec', part: 'Temporary spare (each, by placard/VIN) — size by car', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Temporary spare (each, by placard/VIN) — size by car', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.574 lists <b>T155/80D17, T165/90D17 and T155/90D18, all 60 psi (420 kPa) cold</b>, on 17 x 4T or 18 x 4T wheels p.573 — which one a given trim/drivetrain carries is not tabulated and <b>NEEDS CONFIRMATION</b> from the placard. Flat tire p.479, changing wheels p.537, chains p.536. No full-size spare claimed. Grey rows.'
+},
+// Batch 870: Nissan Rogue 2026 depth — built 2026-12-12.
+{
+partId: 'engine-specs', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Nissan Rogue 1.5L VC-Turbo (KR15DDT 3-Cylinder, 201 hp — S, SV, SL / Dark Armor, Rock Creek, Platinum)',
+oemBrand: 'Nissan spec', oemPart: 'KR15DDT — 1.5L DOHC 12-valve VC-Turbo 3-cylinder, 201 hp at 5,600 rpm, 225 lb-ft at 2,800 rpm, variable compression 8:1-14:1',
+rows: [
+{ brand: 'Nissan spec', part: 'KR15DDT — 1.5L DOHC 12-valve VC-Turbo 3-cylinder, 201 hp at 5,600 rpm, 225 lb-ft at 2,800 rpm, variable compression 8:1-14:1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'KR15DDT — 1.5L DOHC 12-valve VC-Turbo 3-cylinder, 201 hp at 5,600 rpm, 225 lb-ft at 2,800 rpm, variable compression 8:1-14:1', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified on Nissan USA\'s official 2026 Rogue specifications page (nissanusa.com specs-trims), read first-hand this run: <b>1.5-liter VC-Turbo DOHC 12-valve 3-cylinder engine, 201 hp at 5,600 rpm, 225 lb-ft at 2,800 rpm</b>, Xtronic CVT, on every gas trim. Launch-2026 trims: S, SV, SL, Rock Creek, Platinum; the mid-year 2026.5 update dropped the SL and added the Dark Armor — same engine throughout. EPA per Nissan USA: FWD 29 city / 36 highway / 32 combined, AWD 28 / 35 / 31, Rock Creek AWD 27 / 32 / 29. Fuel tank 14.5 gal (verified on the same page). Towing up to 1,500 lb. <b>Carried detail</b> from this catalog\'s live 2025 Rogue entry (2025 owner\'s manual): bore 84.0 mm, stroke/displacement vary WITH the compression ratio — 90.1 mm / 1,497 cc at 8:1 and 88.9 mm / 1,477 cc at 14:1 — firing order 1-2-3, timing chain; labelled carried for 2026. <b>Scope fence:</b> the 2026 Rogue Plug-In Hybrid is a different powertrain and is NOT covered by this entry. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Nissan Rogue 1.5L VC-Turbo (0W-20 SP, 5 US qt With Filter — Carried from the Live Catalog\'s T33 Manual Entry)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Motor Oil 0W-20 SP (or synthetic 0W-20 GF-6A SP) — 5 US qt (4.7 L) with filter, 4-7/8 qt (4.6 L) without',
+rows: [
+{ brand: 'Nissan spec', part: '0W-20 SP full synthetic motor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: '0W-20 SP full synthetic motor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2022-2025 Rogue entry, verified there from the T33 owner\'s manual Capacities table: <b>KR15DDT drain and refill 5 US qt (4.7 L) with an oil-filter change, 4-7/8 qt (4.6 L) without; Genuine NISSAN Motor Oil 0W-20 SP, synthetic 0W-20 GF-6A SP as the printed fallback</b> — the engine is unchanged for 2026 per Nissan USA, but the figure is labelled carried because the 2026 US manual was not paged this run. <b>2026 schedule</b> (dealer transcription of the 2026 manual\'s maintenance section): replace oil and filter every <b>7,500 mi or 12 months</b> on the standard schedule. <b>Conflict disclosed in the live entry and kept:</b> secondary guides claiming 5.4 qt are copying the 2.5L figure — rejected; always finish to the dipstick. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Nissan Rogue 1.5L VC-Turbo (15208-65F1E — Carried from the Live Catalog\'s T33 Entry; NOT the 65F0E)',
+oemBrand: 'Nissan', oemPart: '15208-65F1E',
+rows: [
+{ brand: 'Nissan', part: '15208-65F1E', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '15208-65F1E', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> spin-on filter <b>15208-65F1E</b>, carried from this catalog\'s live 2021-2025 Rogue (T33) entry — labelled carried for 2026, confirm by VIN. <b>Trap, fenced:</b> the older T32 Rogue and much of Nissan\'s lineup take <b>15208-65F0E</b> — a different filter that Nissan bulletins treat as NOT interchangeable with the 65F1-family filters; do not substitute on \'all Nissans take the same filter\' logic, and match the filter that comes off YOUR car. Changed with the oil at every service (2026 schedule: 7,500 mi / 12 months standard). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Nissan Rogue 1.5L VC-Turbo (16546-6RC1A — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: '16546-6RC1A',
+rows: [
+{ brand: 'Nissan', part: '16546-6RC1A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '16546-6RC1A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> panel element <b>16546-6RC1A</b>, carried from this catalog\'s live 2022-2025 Rogue (1.5L VC-Turbo) entry — labelled carried for 2026, confirm by VIN and match the panel that comes out of the airbox. <b>Trap:</b> the 2021 2.5L car\'s 16546-6RA0A is a different element for a different engine the US 2026 car does not offer. <b>2026 schedule</b> (dealer transcription of the 2026 manual): replace every <b>30,000 mi</b>. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Nissan Rogue 1.5L VC-Turbo (Set of 3 — 22401-6RC1E / NGK ILMAR8G8GS, Gap 0.031 in — Carried; 60,000-Mile Interval for 2026)',
+oemBrand: 'Nissan', oemPart: '22401-6RC1E (NGK ILMAR8G8GS) — set of 3, gap 0.031 in (0.8 mm)',
+rows: [
+{ brand: 'Nissan', part: '22401-6RC1E (NGK ILMAR8G8GS) — set of 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '22401-6RC1E (NGK ILMAR8G8GS) — set of 3', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> set of <b>3</b> — the quantity the job needs on a 3-cylinder. Nissan <b>22401-6RC1E</b> = <b>NGK ILMAR8G8GS</b>, gap <b>0.031 in (0.8 mm)</b>, carried from this catalog\'s live 2022-2025 Rogue entry, where the plug and gap are verified from Nissan\'s owner/service-manual spec tables for the KR15DDT — labelled carried for 2026, confirm by VIN. <b>Interval change disclosed:</b> the 2026 schedule (dealer transcription of the 2026 manual) replaces plugs at <b>60,000 mi</b> — the 2021-2022 books printed 105,000 mi for this engine, so do not carry the old interval forward. <b>Traps:</b> neither 2.5L Rogue plug (DXE22H11C / FXE20HE11C families) fits this engine, and a 4-plug set sold for a \'Rogue\' is the wrong quantity. Do not regap iridium plugs. Buy genuine plugs from a reputable seller — counterfeit iridium is judged on seller/listing evidence, never price alone. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Nissan Rogue 1.5L VC-Turbo (Nissan Long Life Blue, 9 US qt With Reservoir — Carried from the Live Catalog\'s T33 Manual Entry)',
+oemBrand: 'Nissan', oemPart: 'Pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue), 999MP-L25500P (gallon) — 9 US qt (8.5 L) with reservoir',
+rows: [
+{ brand: 'Nissan', part: 'Pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2022-2025 Rogue entry, verified there from the T33 owner\'s manual: <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)</b> or equivalent, engine system <b>9 US qt (8.5 L) including the reservoir</b> (reservoir alone 7/8 qt) — labelled carried for 2026. Sold pre-diluted — do not add water. <b>This engine has TWO coolant circuits:</b> the separate intercooler system (3-1/8 qt) has its own entry — a full service budgets for both, and the intercooler reservoir is not the engine reservoir. A drain-and-fill takes less than the total. <b>Traps:</b> the older Nissan GREEN coolant is not the spec. Grey rows.'
+},
+{
+partId: 'intercooler-coolant', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Intercooler Coolant — 2026 Nissan Rogue 1.5L VC-Turbo (Nissan Long Life Blue, 3-1/8 US qt — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: '999MP-L25500P — pre-diluted Long Life Blue, 3-1/8 US qt (3.0 L) with reservoir',
+rows: [
+{ brand: 'Nissan', part: 'Pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the KR15DDT\'s charge-air intercooler runs on its OWN coolant circuit — <b>3-1/8 US qt (3.0 L) including its own reservoir</b> (reservoir alone 1/2 qt), filled with the same pre-diluted Nissan Long Life Blue coolant — carried from this catalog\'s live 2022-2025 Rogue entry (T33 owner\'s manual), labelled carried for 2026. <b>Trap:</b> topping the intercooler reservoir does nothing for the engine circuit and vice versa — check both, they are separate tanks. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'CVT Fluid — 2026 Nissan Rogue 1.5L VC-Turbo (Xtronic CVT, Nissan NS-3 Only — Owner-Manual Capacity Not Printed; Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: 'Genuine NISSAN CVT Fluid NS-3, 999MP-NS300P (quart)',
+rows: [
+{ brand: 'Nissan', part: 'Genuine NISSAN CVT Fluid NS-3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Genuine NISSAN CVT Fluid NS-3', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2021-2025 Rogue entry, verified there from the T33 owner\'s manuals: the Xtronic CVT takes <b>Genuine NISSAN CVT Fluid NS-3 ONLY</b> (quart 999MP-NS300P) — Nissan warns to use NS-3 (or equivalent) only in Nissan CVTs and <b>never mix it with other fluids</b>; non-equivalent fluid may damage the CVT. <b>Capacity discipline:</b> the owner\'s manuals print NO CVT capacity — the level is set by the factory service procedure (fluid temperature + overflow check). A T33 service-manual transcription prints a total of about 10-1/4 US qt (9.7 L); that is a service-book total, NOT a drain-and-fill quantity, and the two figures are kept separate here on purpose. <b>2026 schedule</b> (dealer transcription of the 2026 manual): inspect CVT fluid every 7,500 mi; replace at <b>60,000 mi under severe use</b>. NS-2 and generic \'CVT\' fluids are NOT this spec. Grey rows.'
+},
+{
+partId: 'transmission-filter', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'CVT Filter and Pan Gasket — 2026 Nissan Rogue 1.5L VC-Turbo (Jatco JF022E — 31728-X270A / 31397-X230A, Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: '31728-X270A (filter) / 31397-X230A (pan gasket)',
+rows: [
+{ brand: 'Nissan', part: '31728-X270A (filter) / 31397-X230A (pan gasket)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '31728-X270A (filter) / 31397-X230A (pan gasket)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> CVT oil-pan filter <b>31728-X270A</b> and pan gasket <b>31397-X230A</b> for the Jatco JF022E, carried from this catalog\'s live 2022-2025 Rogue entry — labelled carried for 2026, confirm by VIN before a pan drop. Service with NS-3 fluid only (own entry). Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Transmission — 2026 Nissan Rogue 1.5L VC-Turbo (Xtronic CVT — Assembly Number HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Xtronic CVT assembly (each, by VIN/drivetrain) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Xtronic CVT assembly (each, by VIN/drivetrain) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Xtronic CVT assembly (each, by VIN/drivetrain) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Nissan USA\'s official 2026 specifications: every gas Rogue pairs the 1.5L VC-Turbo with the Xtronic CVT</b>, FWD or Intelligent AWD (AWD standard on Rock Creek and Platinum). No assembly number was verified from a Nissan primary source for 2026 — the same hold this catalog\'s live 2025 entry carries — so the number is HELD by VIN/drivetrain; FWD and AWD units do not interchange on model-year logic. Fluid is NS-3 only (own entry). Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Drive Belt (Serpentine) — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Drive belt (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Drive belt (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Drive belt (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog line pinning a drive-belt number to the 2026 KR15DDT was verified this run — the same hold as this catalog\'s live 2022-2025 Rogue belt entry — so none is printed. <b>2026 schedule context</b> (dealer transcription of the 2026 manual): engine drive belts are inspected at 37,500 / 45,000 / 52,500 mi visits. Match the belt coming off YOUR engine by length and rib count and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Drive Belt Auto-Tensioner — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Drive belt auto-tensioner (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan', part: 'Drive belt auto-tensioner (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Drive belt auto-tensioner (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no tensioner number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. A weak tensioner takes the new belt with it: check bearing play and tensioner travel whenever the belt is off, and confirm the part by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Ignition Coils — 2026 Nissan Rogue 1.5L VC-Turbo (Set of 3 — TWO Designs by Build Origin, Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: '22448-6RC0C (Japan-built) / 22448-6RR0A (US-built) — set of 3, confirm by VIN/build origin',
+rows: [
+{ brand: 'Nissan', part: '22448-6RC0C / 22448-6RR0A — set of 3, by build origin', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '22448-6RC0C / 22448-6RR0A — set of 3, by build origin', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> set of <b>3</b> — one per cylinder. Carried from this catalog\'s live 2024-2025 Rogue entry, which documents a <b>build-origin split: 22448-6RC0C (Japan-built, through Dec 2023 production) vs 22448-6RR0A (US-built, from Dec 2023 production)</b> — labelled carried for 2026: read the coil coming off YOUR engine and confirm build origin by VIN before ordering, because the two designs are not presented as interchangeable. <b>Trap:</b> the 2.5L car\'s 22448-6CA1A coil is a different engine\'s part. Grey rows.'
+},
+{
+partId: 'thermostat', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Thermostat / Coolant Control Valve — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Thermostat / coolant control valve (by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Thermostat / coolant control valve (by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Thermostat / coolant control valve (by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog line pinning a thermostat / coolant-control-valve number to the 2026 KR15DDT was verified — the same hold as the live 2022-2025 entry — so none is printed; on this engine coolant temperature is managed as a control-valve assembly, and guessing the service form is how wrong parts get ordered. <b>System context:</b> refill is Nissan Long Life Blue, engine circuit 9 US qt plus the separate 3-1/8 qt intercooler circuit (own entries). Confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Water Pump — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Water pump (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan', part: 'Water pump (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Water pump (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no water-pump number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. Confirm the pump form and number by VIN; do not borrow a pump number from the 2.5L PR25DD or from another KR-series engine. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Intercooler Electric Water Pump — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Intercooler (charge air cooler) electric water pump (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan', part: 'Intercooler electric water pump (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Intercooler electric water pump (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the intercooler circuit (own coolant entry) is circulated by an electric pump, but no pump number for the 2026 car was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'PCV Valve — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'PCV valve (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan', part: 'PCV valve (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'PCV valve (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no PCV valve number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed rather than borrowed from the 2.5L car. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Oxygen Sensor, Upstream (A/F Ratio Sensor) — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Upstream A/F ratio sensor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan', part: 'Upstream A/F ratio sensor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Upstream A/F ratio sensor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no upstream sensor number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. <b>Trap:</b> the 2.5L car\'s 22693-6RA0A is a different engine\'s sensor and is NOT carried onto this car. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'turbocharger', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Turbocharger / Variable Compression System — 2026 Nissan Rogue KR15DDT (System Verified — Numbers HELD)',
+oemBrand: 'Nissan', oemPart: 'Turbocharger and VC actuator (each, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan', part: 'Turbocharger and VC actuator (each, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Turbocharger and VC actuator (each, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>System verified on Nissan USA\'s official 2026 specifications:</b> the KR15DDT\'s VC-Turbo varies its compression ratio between <b>8:1 and 14:1</b> — the defining hardware of this engine, and the reason displacement is quoted two ways in the engine-specs entry. No turbocharger or VC-actuator part number was verified from a Nissan primary source for 2026 — the same hold as the live 2025 entry — so numbers are HELD by VIN. Turbo and VC work is specialist service; a failed VC actuator is not a \'turbo replacement\' by default. Grey rows are placeholders only.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Valve Cover Gasket — 2026 Nissan Rogue KR15DDT (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Valve cover gasket/seals (set, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan', part: 'Valve cover gasket/seals (set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Valve cover gasket/seals (set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no valve-cover gasket set number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2025 entry — so none is printed. Order the full seal set the job touches (cover gasket plus plug-tube seals) by VIN, never a cover gasket alone on assumption. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-filter', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Fuel Filter — 2026 Nissan Rogue (In-Tank, No Periodic Replacement — Carried from the Live Catalog\'s 2025 Entry)',
+oemBrand: 'Nissan spec', oemPart: 'In-tank fuel filter — no routine replacement, number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'In-tank fuel filter — no routine replacement', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'In-tank fuel filter — no routine replacement', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2025 Rogue entry: the fuel filter is <b>in the tank with the pump module and has NO periodic replacement interval</b> — it is serviced only with the pump module. Labelled carried for 2026. <b>Trap:</b> an inline \'fuel filter\' sold for a 2026 Rogue is a wrong part — there is no inline filter to change. Grey rows.'
+},
+{
+partId: 'catalytic-converter', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Three-Way Catalyst — 2026 Nissan Rogue KR15DDT (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Three-way catalyst (each, by VIN/emissions) — number HELD',
+rows: [
+{ brand: 'Nissan', part: 'Three-way catalyst (each, by VIN/emissions) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Three-way catalyst (each, by VIN/emissions) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no catalyst number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2025 entry — so none is printed. Catalyst fitment splits by emissions certification (federal vs California) as well as VIN; confirm both before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'cabin-air-filter', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter (In-Cabin Microfilter) — 2026 Nissan Rogue (B7277-6RC0J — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: 'B7277-6RC0J',
+rows: [
+{ brand: 'Nissan', part: 'B7277-6RC0J', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'B7277-6RC0J', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> in-cabin microfilter <b>B7277-6RC0J</b>, carried from this catalog\'s live 2021-2025 Rogue entry — the cabin filter does not split by powertrain; labelled carried for 2026, confirm by VIN. <b>2026 schedule</b> (dealer transcription of the 2026 manual): the microfilter is replaced at <b>every standard 7,500 mi / 12-month visit</b> — more often than older Rogue schedules printed, so do not carry an old 15,000-mile habit onto a 2026 car. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Nissan Rogue (DOT 3 — Carried from the Live Catalog\'s T33 Entry; Replace Every 15,000 mi / 24 Months for 2026)',
+oemBrand: 'Nissan', oemPart: 'Genuine NISSAN Super Heavy Duty Brake Fluid DOT 3, 999MP-A4100P',
+rows: [
+{ brand: 'Nissan', part: 'Genuine NISSAN Super Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Genuine NISSAN Super Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2021-2025 Rogue entry, verified there from the T33 manuals: <b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3 (FMVSS 116)</b>, bottle 999MP-A4100P, filled to level (no system capacity) — labelled carried for 2026. <b>2026 schedule</b> (dealer transcription of the 2026 manual): replace every <b>15,000 mi or 24 months</b> standard (7,500 mi / 12 months severe). Use a fresh sealed bottle — brake fluid absorbs water from the air. Grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Transfer Case Oil (AWD) — 2026 Nissan Rogue (Hypoid Super-S GL-5 75W-90 — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: 'Genuine NISSAN Differential Oil Hypoid Super-S GL-5 synthetic 75W-90',
+rows: [
+{ brand: 'Nissan', part: 'Genuine NISSAN Differential Oil Hypoid Super-S GL-5 synthetic 75W-90', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Genuine NISSAN Differential Oil Hypoid Super-S GL-5 synthetic 75W-90', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> AWD cars only — carried from this catalog\'s live 2021-2025 Rogue entry (T33 manuals): <b>Hypoid Super-S GL-5 synthetic 75W-90</b>; T33 service data puts the fill at about 0.31 L — labelled carried for 2026. <b>2026 schedule</b> (dealer transcription of the 2026 manual): inspect every 7,500 mi; on AWD under severe use the driveline oils are replaced on the severe schedule. <b>Trap:</b> transfer oil, rear-differential oil and coupling oil are THREE different fluids on this car — each has its own entry; never fill one unit with another unit\'s oil. FWD cars have no transfer case. Grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Rear Differential Oil (AWD) — 2026 Nissan Rogue (Hypoid S1 GL-5 75W-80 — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: 'Genuine NISSAN HYPOID FLUID S1 GL-5 75W-80',
+rows: [
+{ brand: 'Nissan', part: 'Genuine NISSAN HYPOID FLUID S1 GL-5 75W-80', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Genuine NISSAN HYPOID FLUID S1 GL-5 75W-80', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> AWD cars only — carried from this catalog\'s live 2021-2025 Rogue entry (T33 manuals): rear differential takes <b>HYPOID FLUID S1 GL-5 75W-80</b>; T33 service data puts the fill at about 0.5 L — labelled carried for 2026. <b>Trap:</b> the grade is 75W-80, NOT the transfer case\'s 75W-90 and NOT a generic 75W-90 SUV fill — and the AWD coupling takes its own LSC oil (own entry). FWD cars have no rear differential. Grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'AWD Coupling Oil — 2026 Nissan Rogue AWD (Nissan LSC 12-301 — Not Diff or Transfer Oil; Carried from the Live Catalog\'s 2025 Entry)',
+oemBrand: 'Nissan', oemPart: 'Genuine Nissan LSC Coupling Transmission Fluid 12-301 or equivalent',
+rows: [
+{ brand: 'Nissan', part: 'Genuine Nissan LSC Coupling Transmission Fluid 12-301', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Genuine Nissan LSC Coupling Transmission Fluid 12-301', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> AWD cars only — carried from this catalog\'s live 2025 Rogue entry: the electromagnetic AWD coupling takes <b>Genuine Nissan LSC Coupling Transmission Fluid 12-301</b> (T33 service data: about 0.58 L) — labelled carried for 2026. <b>Trap, in the live entry\'s own framing:</b> coupling oil is NOT differential oil and NOT transfer oil, despite all three living in the rear driveline — filling the coupling with gear oil is a documented wrong-fluid comeback. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Nissan Rogue (R-1234yf — Charge Splits by Build Origin, Carried from the Live Catalog\'s T33 Entries)',
+oemBrand: 'Nissan spec', oemPart: 'HFO-1234yf (R-1234yf) — charge per underhood A/C label; A/C oil ND-OIL12 (PAG)',
+rows: [
+{ brand: 'Nissan spec', part: 'HFO-1234yf (R-1234yf)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'HFO-1234yf (R-1234yf)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2021-2025 Rogue entries: refrigerant <b>HFO-1234yf (R-1234yf)</b>, compressor oil <b>ND-OIL12 (PAG)</b> — labelled carried for 2026. <b>Build-origin split disclosed:</b> T33 service data prints the charge as <b>0.525 kg for US production with Idle Stop/Start vs 0.550 kg for Japan production</b> — the <b>underhood A/C specification label on YOUR car is the final authority</b>, never a single memorised figure. <b>Traps:</b> R-134a fittings and oils do not belong in this system. A/C charging is weighed, licensed work. Grey rows.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'A/C Compressor Oil — 2026 Nissan Rogue (ND-OIL12 PAG — Carried from the Live Catalog\'s 2025 Entry)',
+oemBrand: 'Nissan spec', oemPart: 'A/C System Oil ND-OIL12 (PAG) or exact equivalent',
+rows: [
+{ brand: 'Nissan spec', part: 'A/C System Oil ND-OIL12 (PAG)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'A/C System Oil ND-OIL12 (PAG)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>ND-OIL12 (PAG)</b>, carried from this catalog\'s live 2025 Rogue A/C-oil entry — labelled carried for 2026. Oil quantity follows the component replaced per the service procedure, never a single guessed fill. Do not mix PAG with POE or mineral oils. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: '12V Battery — 2026 Nissan Rogue (Group 48 / H6 EFB, 720 CCA — Carried from the Live Catalog\'s T33 Entry; Nissan Number Held There Too)',
+oemBrand: 'Nissan', oemPart: 'Group 48 (H6) EFB, 720 CCA (Nissan OEM battery number held — see companion)',
+rows: [
+{ brand: 'Nissan', part: 'Group 48 (H6) EFB, 720 CCA', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Group 48 (H6) EFB, 720 CCA', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>Group 48 (H6) EFB, 720 CCA</b>, carried from this catalog\'s live 2021-2025 Rogue entry — labelled carried for 2026; that entry also holds the Nissan orderable battery number, and the hold is kept here: match the <b>group, EFB type, CCA and terminal layout on the label of the battery coming out</b>. <b>Trap:</b> a plain flooded battery is out of spec for an idle-stop/start car — the replacement must be EFB (or better) rated for stop/start duty. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Key Fob (Intelligent Key) Battery — 2026 Nissan Rogue (CR2032 — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan spec', oemPart: 'CR2032 lithium coin cell',
+rows: [
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>CR2032</b>, carried from this catalog\'s live 2021-2025 Rogue entry (T33 Intelligent Key) — labelled carried for 2026. The mechanical key inside the fob releases the cover; a cell swap does not unpair the key. <b>Trap:</b> a CR2025 is thinner and makes intermittent contact in a CR2032 key — match the cell that comes out. Grey rows.'
+},
+{
+partId: 'tire', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Nissan Rogue (235/65R17 / 235/60R18 / 235/55R19; Rock Creek 235/65R17 All-Terrain — Sizes Verified on Nissan USA)',
+oemBrand: 'Nissan spec', oemPart: '235/65R17 (S, Rock Creek all-terrain) / 235/60R18 (SV) / 235/55R19 (SL, Dark Armor, Platinum) by trim — see companion',
+rows: [
+{ brand: 'Nissan spec', part: '235/65R17', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: '235/65R17', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Sizes verified on Nissan USA\'s official 2026 pages, read first-hand this run:</b> S wears <b>P235/65HR17 all-season</b>; <b>Rock Creek wears 235/65R17 all-terrain</b> (Falken Wild Peak per Nissan\'s Rock Creek material) on 17-inch dark-painted wheels, AWD standard. The 18- and 19-inch fitments — <b>235/60R18 (SV)</b> and <b>235/55R19 (SL / Dark Armor / Platinum)</b> — are <b>carried</b> from this catalog\'s live 2021-2025 Rogue entry (same T33 trim ladder), labelled carried for 2026. <b>Pressures carried</b> from the live T33 entries (owner\'s-manual Wheels and Tires tables): <b>235/65R17 all-season 36 psi front / 33 psi rear; all-terrain, 18-inch and 19-inch fitments 33 psi front / 30 psi rear</b> (cold) — labelled carried; <b>read YOUR door-jamb Tire and Loading label before inflating</b>, it is the final authority. <b>2026 schedule:</b> rotate every 7,500 mi standard. Wheel-nut torque is in the lug-nuts entry. Grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Spare Tire — 2026 Nissan Rogue (Temporary Spares, 60 psi — Sizes Carried from the Live Catalog\'s 2025 Manual Entry; Fitment by Placard)',
+oemBrand: 'Nissan spec', oemPart: 'Temporary spare (each, by placard/VIN) — T155/80D17 / T165/90D17 / T155/90D18, 60 psi (420 kPa)',
+rows: [
+{ brand: 'Nissan spec', part: 'Temporary spare — size by placard/VIN, 60 psi', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Temporary spare — size by placard/VIN, 60 psi', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> 2026 dealer inventory records show a compact spare mounted inside under the cargo floor on 2026 cars; the SIZE list is carried from this catalog\'s live 2025 Rogue entry (2025 owner\'s manual): <b>T155/80D17, T165/90D17 and T155/90D18, all at 60 psi (420 kPa) cold</b>, on 17x4T or 18x4T wheels — which size a given trim/drivetrain carries is NOT tabulated in the manual and <b>NEEDS CONFIRMATION from YOUR car\'s placard/spare well</b>. Emergency use only. No full-size spare is claimed. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Lug Nuts / Wheel Nuts — 2026 Nissan Rogue (M12x1.25 — Torque 80 ft-lb Carried from the 2024-2025 Books; Split Disclosed)',
+oemBrand: 'Nissan spec', oemPart: 'M12x1.25 thread, 5x114.3, 66.1 mm bore — wheel nut torque 80 ft-lb (108 Nm)',
+rows: [
+{ brand: 'Nissan spec', part: 'Wheel nuts — torque 80 ft-lb (108 Nm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Wheel nuts — torque 80 ft-lb (108 Nm)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> wheel-nut torque <b>80 ft-lb (108 Nm)</b>, carried from this catalog\'s live 2024-2025 Rogue entry (verified there from those years\' manuals) — labelled carried for 2026. <b>Split disclosed, never blended:</b> the 2021-2023 books print <b>83 ft-lb (113 Nm)</b>; the figure changed mid-generation, so a combined \'2021-present\' figure from a manual mirror is wrong for one half of the run or the other. Thread M12x1.25, pattern 5x114.3, bore 66.1 mm carried with it. Torque in a star pattern, in stages, and re-check after 600 miles. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Front Wiper Blades — 2026 Nissan Rogue (26 in Driver + 17 in Passenger — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan spec', oemPart: '26 in driver / 17 in passenger (Nissan blade numbers held — see companion)',
+rows: [
+{ brand: 'Nissan spec', part: '26 in driver / 17 in passenger', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: '26 in driver / 17 in passenger', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>26 in driver / 17 in passenger</b>, carried from this catalog\'s live 2021-2025 Rogue entry — the owner\'s manuals print no blade sizes, and that entry holds the Nissan blade numbers; the hold is kept here, sizes labelled carried for 2026. Match the blades coming off YOUR car before ordering. Grey rows.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Rear Wiper Blade — 2026 Nissan Rogue (12 in — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan spec', oemPart: '12 in rear blade (Nissan blade number held — see companion)',
+rows: [
+{ brand: 'Nissan spec', part: '12 in rear blade', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: '12 in rear blade', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>12 in</b> rear blade, carried from this catalog\'s live 2021-2025 Rogue entry, which holds the Nissan blade number — labelled carried for 2026, match the blade coming off YOUR car. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Exterior Light Bulbs — 2026 Nissan Rogue (LED Headlamps Verified on Nissan USA; Serviceable Rear Bulbs Carried)',
+oemBrand: 'Nissan spec', oemPart: 'LED headlight/taillight assemblies (no headlight bulb); rear turn W21W, back-up W16W, side marker/plate W5W',
+rows: [
+{ brand: 'Nissan spec', part: 'LED assemblies; rear turn W21W, back-up W16W, marker/plate W5W', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'LED assemblies; rear turn W21W, back-up W16W, marker/plate W5W', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Nissan USA\'s official 2026 specifications, read first-hand this run: LED low/high beam headlamps</b> — there is no replaceable headlight bulb; a failed headlamp is an assembly. <b>Bulb list carried</b> from this catalog\'s live 2021-2025 Rogue entry (T33 manuals): <b>rear turn W21W, back-up W16W, side marker / license plate W5W</b>, with stop/tail in the LED assemblies — labelled carried for 2026; check the bulb that comes out before ordering, because trim-level lamp content varies. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Nissan Rogue (OEM Pad Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Front brake pads (axle set, by VIN) — OEM number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Front brake pads (axle set, by VIN) — OEM number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Front brake pads (axle set, by VIN) — OEM number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog line pinning a front pad number to the 2026 Rogue was verified this run — the same hold as this catalog\'s live 2021-2025 entry — so none is printed. Pads are an axle set (both front wheels, the quantity the job needs). <b>2026 schedule context:</b> pads and rotors are inspected at every standard visit. Confirm the pad shape by VIN — do not borrow a number from the T32 Rogue. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Nissan Rogue (OEM Pad Number HELD; Electronic Parking Brake)',
+oemBrand: 'Nissan', oemPart: 'Rear brake pads (axle set, by VIN) — OEM number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Rear brake pads (axle set, by VIN) — OEM number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Rear brake pads (axle set, by VIN) — OEM number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear pad number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as the live 2021-2025 entry — so none is printed. Pads are an axle set. The rear calipers carry the <b>electronic parking brake</b> — the pistons are wound back with the service procedure, never forced with a clamp. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Nissan Rogue (40206-6RR0B — Carried from the Live Catalog\'s T33 Entry; Build-Origin Note Kept)',
+oemBrand: 'Nissan', oemPart: '40206-6RR0B (supersedes 40206-6RA0A, 40206-6RR0A) — pair',
+rows: [
+{ brand: 'Nissan', part: '40206-6RR0B — pair', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '40206-6RR0B — pair', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> front rotor <b>40206-6RR0B</b> (superseding 40206-6RA0A / 40206-6RR0A), carried from this catalog\'s live 2021-2025 Rogue entry, which flags a <b>build-origin split</b> on this rotor family — labelled carried for 2026: confirm by VIN and build origin, and replace rotors as a <b>pair</b> (the quantity the job needs). Measure thickness and runout before reusing any rotor. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Nissan Rogue (Unleaded Regular 87 AKI — 14.5 gal Tank Verified on Nissan USA)',
+oemBrand: 'Nissan spec', oemPart: 'Unleaded regular gasoline, at least 87 AKI (RON 91) — 14-1/2 gal (55 L) tank',
+rows: [
+{ brand: 'Nissan spec', part: 'Unleaded regular 87 AKI — 14-1/2 gal (55 L) tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Unleaded regular 87 AKI — 14-1/2 gal (55 L) tank', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Tank verified on Nissan USA\'s official 2026 specifications, read first-hand this run: 14.5 gal</b>, regular gasoline. <b>Grade carried</b> from this catalog\'s live T33 entries (owner\'s manuals): <b>unleaded regular at least 87 AKI (RON 91)</b> — labelled carried for 2026. The filler is capless (live 2025 entry) — there is no gas cap to buy or lose. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Power Steering — 2026 Nissan Rogue (Electric Power Steering, NO Fluid — Verified on Nissan USA)',
+oemBrand: 'Nissan spec', oemPart: 'Electric power steering — no hydraulic fluid',
+rows: [
+{ brand: 'Nissan spec', part: 'Electric power steering — no hydraulic fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Electric power steering — no hydraulic fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Nissan USA\'s official 2026 specifications, read first-hand this run: electric power-assist rack-and-pinion steering.</b> There is <b>no power-steering fluid, reservoir or pump</b> on this car — any \'power steering fluid\' sold for a 2026 Rogue is a wrong part. Steering effort or noise complaints are electrical/mechanical diagnosis, not a fluid top-up. Grey rows.'
+},
+// Batch 884: Nissan Rogue 2026 depth — built 2026-12-12.
+{
+partId: 'washer-fluid', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Windshield Washer Fluid — 2026 Nissan Rogue (5.0 L With Liquid Level Sensor / 2.4 L Without — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze or equivalent — 5.0 L with liquid level sensor, 2.4 L without',
+rows: [
+{ brand: 'Nissan spec', part: 'Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze or equivalent — 5.0 L with liquid level sensor, 2.4 L without', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze or equivalent — 5.0 L with liquid level sensor, 2.4 L without', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Rogue owner\'s manual (Capacities and recommended fluids/lubricants, read first-hand this run): the washer reservoir holds <b>5 L (1-3/8 US gal) on cars with the liquid level sensor and 2.4 L (5/8 US gal) without it</b>, filled with <b>Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze or equivalent</b>. <b>Trap:</b> quoting one reservoir size for every Rogue is wrong by more than double on the small-reservoir cars — if YOUR car has no low-washer warning, it almost certainly has the 2.4 L reservoir. Any ready-to-use washer fluid is the practical fill; use a winter-rated fluid in freezing weather so the rear washer line does not freeze. Grey rows.'
+},
+{
+partId: 'washer-reservoir', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Washer Reservoir — 2026 Nissan Rogue (Two Sizes By Level Sensor — Number HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Washer reservoir (each, by equipment) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Washer reservoir (each, by equipment) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Washer reservoir (each, by equipment) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no reservoir part number for the 2026 car was verified from a Nissan primary source this run, so none is printed. <b>Verified for 2026</b> in the 2026 owner\'s manual (read first-hand): the tank itself splits by equipment — <b>5 L (1-3/8 gal) with the liquid level sensor, 2.4 L (5/8 gal) without</b> — more than double, so equipment decides the tank before any number is chased. Pump and level-sensor integration are not diagrammed in the owner book and are held with the number; the fluid spec is its own entry. Confirm by VIN/equipment. Grey rows are placeholders only.'
+},
+{
+partId: 'chassis-lubrication', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Multi-Purpose Grease — 2026 Nissan Rogue (NLGI No. 2 Lithium Soap Base — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Nissan spec', oemPart: 'NLGI No. 2 lithium soap base grease',
+rows: [
+{ brand: 'Nissan spec', part: 'NLGI No. 2 lithium soap base grease', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'NLGI No. 2 lithium soap base grease', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Rogue owner\'s manual (Capacities section, read first-hand this run): <b>multi-purpose grease NLGI No. 2 (Lithium soap base)</b> — the only grease specification the book prints, carried identically in this catalog\'s live 2025 Rogue entry. Which joints are greasable versus sealed-for-life is not stated in the book, so no zerk count or greasing interval is claimed; CV boot grease comes with the boot kit, not from this spec. Grey rows.'
+},
+{
+partId: 'wheel-rim', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Road Wheels — 2026 Nissan Rogue (17 / 18 / 19 x 7.5J, 40 mm Offset — Verified in the 2026 Owner\'s Manual; Wheel Numbers HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Road wheel 17 x 7.5J / 18 x 7.5J / 19 x 7.5J, offset 40 mm (each, by trim/VIN) — wheel numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Road wheel 17/18/19 x 7.5J, 40 mm offset (each, by trim/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Road wheel 17/18/19 x 7.5J, 40 mm offset (each, by trim/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> in the 2026 Rogue owner\'s manual (Specifications — Wheels and tires, read first-hand this run): conventional road wheels are <b>17 x 7.5J, 18 x 7.5J and 19 x 7.5J, all at 40 mm (1.57 in) offset</b>; spare wheels are 17 x 4T and 18 x 4T at 30 mm offset. Trim fitment carried from Nissan USA\'s 2026 pages (Batch 870): 17-inch on S and Rock Creek, 18-inch on SV, 19-inch on SL / Dark Armor / Platinum. <b>Trap carried from the live entries:</b> the same 235/65R17 tire size carries two cold pressures — all-season 36 front / 33 rear psi, all-terrain 33 / 30; the 18- and 19-inch fitments run 33 / 30. Bolt pattern, bore and trim wheel designs are not printed in the owner book, and no wheel part number was verified this run, so numbers are HELD by VIN/trim. Grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Spare Tire Sizes — 2026 Nissan Rogue (T155/80D17 / T165/90D17 / T155/90D18, 60 psi — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Nissan spec', oemPart: 'Temporary spare T155/80D17 / T165/90D17 / T155/90D18 on 17x4T or 18x4T — 60 psi (420 kPa)',
+rows: [
+{ brand: 'Nissan spec', part: 'Temporary spare T155/80D17 / T165/90D17 / T155/90D18 on 17x4T or 18x4T — 60 psi (420 kPa)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Temporary spare T155/80D17 / T165/90D17 / T155/90D18 on 17x4T or 18x4T — 60 psi (420 kPa)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Rogue owner\'s manual (Specifications — Wheels and tires, read first-hand this run): the temporary spare sizes printed are <b>T155/80D17, T165/90D17 and T155/90D18, all at 60 psi (420 kPa) cold</b>, on 17 x 4T or 18 x 4T wheels at 30 mm offset. Which size a given car carries is NOT tabulated by trim/drivetrain in the 2026 book — <b>read the spare in YOUR car\'s well and the door-jamb label before ordering</b> (this catalog\'s live Batch 870 spare entry carries the same size list from the 2025 book). A compact spare is a get-to-a-shop tire: observe the speed and distance limits molded on its sidewall, and check its pressure whenever the road tires are serviced. Grey rows.'
+},
+{
+partId: 'timing-chain', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Timing Chain — 2026 Nissan Rogue 1.5L VC-Turbo (Chain Drive Verified in the 2026 Owner\'s Manual — No Belt, No Service Interval; Number HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Timing chain (set, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan spec', part: 'Timing chain (set, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Timing chain (set, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Rogue owner\'s manual (Specifications — Engine, read first-hand this run): <b>camshaft operation is by timing chain</b> on the KR15DDT — there is no timing belt on this car and no belt-replacement interval to schedule. The chain is a repair part, not a maintenance item: it is serviced on symptoms (rattle on cold start, timing correlation codes) with guides, tensioner and sprockets inspected at the same time, and on this engine the variable-compression hardware makes timing work specialist work. <b>Held honestly:</b> no Nissan catalog chain or kit number was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed; timing-kit listings that span the T32 and T33 cars in one fitment line are not evidence for this generation. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-drain-plug', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Oil Drain Plug — 2026 Nissan Rogue 1.5L VC-Turbo (Torque 22-27 ft-lb — Carried from the Live Catalog\'s T33 Entry; Plug Number HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Oil drain plug (each) — torque 22-27 ft-lb (30.0-37.0 Nm); plug number HELD, see companion',
+rows: [
+{ brand: 'Nissan spec', part: 'Oil drain plug — torque 22-27 ft-lb; number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Oil drain plug — torque 22-27 ft-lb; number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the torque figure is carried from this catalog\'s live 2021-2025 Rogue entry, verified there from the T33 owner\'s manuals: <b>oil drain plug tightening torque 22-27 ft-lb (30.0-37.0 Nm) on the 1.5L KR15DDT</b> (the 2.5L PR25DD figure, 22-29 ft-lb, belongs to an engine the US 2026 car does not offer — do not blend them), and oil filter 11-15 ft-lb. The plug\'s own part number was not verified there or here, so it is HELD — match the old plug\'s thread and head before ordering a replacement; magnetic and oversize \'repair\' plugs are not the factory part. Always fit a NEW crush washer at every oil change (own entry) — the manual procedure says to re-install the drain plug with a new washer. Grey rows are placeholders only.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Engine Oil Drain Plug Gasket — 2026 Nissan Rogue (11026-01M02 Copper Crush Washer — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: '11026-01M02 (also sold as 11026-JA00A) — copper crush washer, each',
+rows: [
+{ brand: 'Nissan', part: '11026-01M02 (also sold as 11026-JA00A) — copper crush washer, each', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '11026-01M02 (also sold as 11026-JA00A) — copper crush washer, each', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> copper crush washer <b>11026-01M02</b> (also sold as 11026-JA00A), <b>12 mm ID / 17.7 mm OD</b> for the M12x1.25 drain plug, carried from this catalog\'s live 2021-2025 Rogue entry — labelled carried for 2026, confirm by VIN. This is Nissan\'s standard M12 drain-plug washer used across many models, not a Rogue-only part. It is a <b>one-time-use crush washer — fit a new one at every oil change</b>; reusing the old one is the usual cause of a slow drain-plug weep. Drain plug torque for this engine is 22-27 ft-lb (own entry). Grey rows.'
+},
+{
+partId: 'coolant-reservoir', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Coolant Reservoir (Expansion Tank) — 2026 Nissan Rogue 1.5L VC-Turbo (21710-6RC0A — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: '21710-6RC0A',
+rows: [
+{ brand: 'Nissan', part: '21710-6RC0A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '21710-6RC0A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> reservoir <b>21710-6RC0A</b>, carried from this catalog\'s live 2021-2025 Rogue entry (one number across T33 trims and engines; aftermarket Partslink NI3014141) — labelled carried for 2026, confirm by VIN. The tank is sold <b>without the cap</b>; the cap is its own entry (21430-AX30A). <b>Do not order the 2014-2020 reservoir (21710-4BA0A)</b> — the T33 tank is a different shape and will not fit. This is the ENGINE circuit\'s tank (9 US qt with reservoir, verified in the 2026 manual); the intercooler circuit has its own separate reservoir (own coolant entry in Batch 870). Refill with Nissan Long Life Blue only. Grey rows.'
+},
+{
+partId: 'radiator-cap', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Coolant Reservoir Cap — 2026 Nissan Rogue (21430-AX30A Pressurized Tank Cap — Carried from the Live Catalog\'s T33 Entry)',
+oemBrand: 'Nissan', oemPart: '21430-AX30A',
+rows: [
+{ brand: 'Nissan', part: '21430-AX30A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '21430-AX30A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> cap <b>21430-AX30A</b>, carried from this catalog\'s live 2021-2025 Rogue entry — labelled carried for 2026, confirm by VIN. The T33 Rogue has <b>no separate radiator cap</b> — the coolant reservoir tank is pressurized and this cap is the pressure cap for the whole engine cooling system (the factory service manual calls it the reservoir tank cap); it is sold separately from the reservoir (own entry). <b>Never remove it with the engine hot</b> — wrap it in a thick cloth and turn it a quarter turn to vent pressure first, per the factory procedure. Grey rows.'
+},
+{
+partId: 'control-arm', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Front Lower Control Arm & Ball Joint Assembly — 2026 Nissan Rogue (54500-6RA0B / 54500-6RR0B — Carried from the Live Catalog\'s T33 Entry; Side Confirmation Required)',
+oemBrand: 'Nissan', oemPart: '54500-6RA0B / 54500-6RR0B (MOOG RK623999) — confirm side by VIN',
+rows: [
+{ brand: 'Nissan', part: '54500-6RA0B / 54500-6RR0B (MOOG RK623999) — confirm side by VIN', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '54500-6RA0B / 54500-6RR0B (MOOG RK623999) — confirm side by VIN', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> front lower arm with ball joint and bushings pre-installed — MOOG\'s maker catalog lists its <b>RK623999</b> assembly for the 2021-2025 Rogue crossing Nissan <b>54500-6RA0B and 54500-6RR0B</b>, carried from this catalog\'s live entry and labelled carried for 2026 (the T33 suspension is unchanged per Nissan USA\'s 2026 material; confirm by VIN). <b>Side trap, kept from the live entry:</b> both Nissan numbers carry the 54500- prefix, which in Nissan numbering is the RIGHT-hand front lower arm (54501- is the left) — the maker listing itself does not print a side, so <b>confirm the side against your VIN and the listing photo before ordering</b>. An alignment is required after fitting. Grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Nissan Rogue (Pair, Electronic Parking Brake — Number HELD; 2021-2024 Cross Disclosed, Not Carried as Verified)',
+oemBrand: 'Nissan spec', oemPart: 'Rear brake rotors (pair, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan spec', part: 'Rear brake rotors (pair, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Rear brake rotors (pair, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog line pinning a rear rotor number to the 2026 Rogue was verified this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. Rotors are a pair (both rear wheels, the quantity the job needs). <b>Lead disclosed, not carried:</b> this catalog\'s live 2021-2024 entry documents a 292 mm solid rear rotor crossing Nissan 43206-6RA0A / 43206-6RR0A from Brembo\'s maker catalog, scoped by that source to 2024 — it is a lead to confirm by VIN for a 2026 car, NOT a verified 2026 fitment, and the older 43206-4CE0A belongs to the previous T32 generation. The rear calipers carry the electronic parking brake — pistons are wound back with the service procedure, never forced. Confirm diameter, thickness and number by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-shock-mount', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Rear Shock Absorber Mount Insulator & Debris Cap — 2026 Nissan Rogue (Number HELD — TSB NTB24-011 Scope Ends at 2023, Not Extended)',
+oemBrand: 'Nissan', oemPart: 'Rear shock mount insulator / debris cap (pair, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Rear shock mount insulator / debris cap (pair, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Rear shock mount insulator / debris cap (pair, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no mount number for the 2026 car was verified this run, so none is printed. <b>Context disclosed, scope respected:</b> this catalog\'s live entry documents Nissan TSB NTB24-011 (Feb 2, 2024) — rear shock mount insulators 55320-5MP1A and debris caps 56204-5MP0B for <b>2021-2023 Rogues built on or before Oct 18, 2023</b> with road debris on the mounts. That bulletin\'s applied range ENDS at 2023, so its numbers are <b>not carried onto a 2026 car as a fitment</b> — they are a diagnostic lead only: a rear click/rattle over bumps on any T33 is mounts and debris first, shocks second. Confirm 2026 hardware by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Fuel Filler — 2026 Nissan Rogue (Capless — No Fuel Cap to Buy; 87 AKI Minimum Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Nissan spec', oemPart: 'Capless filler system — no fuel-filler cap fitted',
+rows: [
+{ brand: 'Nissan spec', part: 'Capless filler system — no fuel-filler cap fitted', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Capless filler system — no fuel-filler cap fitted', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Rogue owner\'s manual (Fuel information, read first-hand this run) specifies <b>unleaded regular gasoline with an octane rating of at least 87 AKI (91 RON)</b> and no fuel with more than 15 percent ethanol; and this catalog\'s live 2025 Rogue entry documents from that car\'s manual that <b>the fuel tank is not equipped with a fuel-filler cap</b> — the T33 filler is capless, carried for 2026. <b>Trap:</b> a catalog \'gas cap\' sold for a 2026 Rogue is a wrong part — there is no cap to replace; an EVAP leak diagnosis on this car starts at the capless filler seal and vent system, not a cap gasket. Filler neck and door hardware are held by VIN (no number verified). Grey rows are placeholders only — there is nothing to buy here.'
+},
+{
+partId: 'fuses-relays', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Fuses and Fusible Links — 2026 Nissan Rogue (Two Boxes Plus Extended Storage Switch — Carried from the Live Catalog\'s 2025 Entry; Ratings By Cover)',
+oemBrand: 'Nissan spec', oemPart: 'Fuses / fusible links (each, by position) — ratings read from the box covers',
+rows: [
+{ brand: 'Nissan spec', part: 'Fuses / fusible links (each, by position) — ratings read from the box covers', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Fuses / fusible links (each, by position) — ratings read from the box covers', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2025 Rogue entry, documented there from the owner\'s manual: an <b>engine compartment fuse/fusible link box</b> and a <b>passenger compartment box</b> with the fuse puller; never fit a higher or lower amperage than the cover specifies, and melted fusible links are replaced only with genuine Nissan parts. <b>Trap kept from the live entry:</b> the extended storage switch (if equipped) lives in the driver-side fuse panel — a bank of dead accessories on a stored car may be that switch not pushed in, not a row of blown fuses. Fuse ratings and positions are read from YOUR car\'s covers, never from a generic chart, so no rating table is printed here. The fuse-box locations are also confirmed in the 2026 manual\'s Do-it-yourself section (fuse box cover, read first-hand this run). Grey rows.'
+},
+{
+partId: 'alternator', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Alternator / Generator — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD — KR15DDT Uses a Sub Starter & Generator)',
+oemBrand: 'Nissan', oemPart: 'Charging unit (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Charging unit (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Charging unit (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog line pinning a charging-unit number to the 2026 KR15DDT was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed. <b>Verified context that changes the shopping, carried from the live entry:</b> the T33 factory service manual\'s KR15DDT drive-belt layout names a <b>\'sub starter & generator\'</b> — the 1.5L VC-Turbo car does NOT use a conventional alternator + starter pair, so a generic \'Rogue alternator\' listing built around a standard 23100-family unit is suspect for this engine on its face. <b>Trap:</b> 23100-4BA0A / 23100-4BB0A units are T32 Rogue / Rogue Sport parts. Diagnose charging complaints in order (battery, cables, then charging output) before ordering, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Starter Motor — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD — KR15DDT Uses a Sub Starter & Generator)',
+oemBrand: 'Nissan', oemPart: 'Starter / sub starter & generator unit (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Starter / sub starter & generator unit (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Starter / sub starter & generator unit (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog line pinning a starter number to the 2026 KR15DDT was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed. <b>Verified context, carried from the live entry:</b> the factory service manual shows the KR15DDT car cranking through its <b>sub starter & generator</b> unit rather than a separate conventional starter — stop/start restarts on this engine (standard Idle Stop-Start per Nissan USA\'s 2026.5 release, read first-hand this run) are part of that system\'s job. <b>Trap:</b> 23300-3TA0A-family and 23300-ET80A starters are QR25DE (T32/older) parts, whatever a listing\'s year range claims. A no-crank is battery, terminal and ground diagnosis first — the 12V battery is a Group 48/H6 EFB (Batch 870 entry). Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-cable-set', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Battery Cables / Variable Voltage Control — 2026 Nissan Rogue (Numbers HELD — Current Sensor on the Negative Cable)',
+oemBrand: 'Nissan spec', oemPart: 'Battery cable / sensor assembly (each, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Battery cable / sensor assembly (each, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Battery cable / sensor assembly (each, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no cable or sensor number for the 2026 car was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry:</b> the T33 battery system runs a <b>variable voltage control system</b>, and the current-sensor integration on the negative cable is not diagrammed in the owner book — do not sell plain universal cables for this car; a cut-and-clamp terminal repair can take the charging control with it. The live entry also carries the book\'s cautions: never connect or disconnect the battery or transistorized components with the ignition ON, and disconnect the negative cable before working near the cooling fan. The 12V battery itself is a Group 48/H6 EFB (Batch 870 entry). Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Brake Calipers — 2026 Nissan Rogue (By Corner, EPB Rear — Numbers HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Brake caliper (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Brake caliper (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Brake caliper (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no caliper number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry:</b> self-adjusting disc brakes with a fluid-leak check at every inspection, and the rear calipers carry the <b>electronic parking brake</b> — they are not plain hydraulic units to swap by habit, and their pistons are wound back with the service procedure, never forced with a clamp. Piston size, bracket inclusion, EPB motor integration and any build-origin splits are not printed in the owner book and are held with the numbers. Seals, boots, pins and hardware are audited per corner with the job. Confirm by corner and VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-hose', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Brake Hoses / Lines and Cables — 2026 Nissan Rogue (By Corner — Numbers HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Brake hose / line (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Brake hose / line (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Brake hose / line (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no hose or line number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Inspection standard carried from the live entry (owner\'s manual):</b> inspect brake lines and cables for proper installation, chafing, cracks, deterioration and leaking, and replace deteriorated or damaged parts immediately. Corner lengths, brackets, sealing washers and hard-line sections all split by position and are held by VIN. The fluid is DOT 3 only (Batch 870 entry) — a hose job is finished with a full bleed from a fresh sealed bottle. Grey rows are placeholders only.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Electronic Parking Brake Actuator — 2026 Nissan Rogue (Number HELD — Service Retract Procedure Required)',
+oemBrand: 'Nissan spec', oemPart: 'EPB actuator / caliper assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'EPB actuator / caliper assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'EPB actuator / caliper assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no actuator number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Operation carried from the live entry (owner\'s manual):</b> pull the switch up to apply — it <b>applies even with the ignition OFF</b> — and release with ignition ON, brake pedal pressed and the switch pushed down; pulling and holding the switch while driving is the emergency apply. There is no hand lever and no parking brake shoe set to sell for this car. The service/retract procedure and actuator-to-caliper integration are Nissan service information, held with the number — never force EPB pistons back with a clamp. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Engine Cooling Fan — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD — Fan Can Run With Ignition OFF)',
+oemBrand: 'Nissan spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no fan assembly number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Safety context carried from the live entry (owner\'s manual):</b> the automatic engine cooling fan <b>may come on at any time without warning, even with the ignition OFF</b>, and may run about 10 minutes after a hot shutdown — disconnect the negative battery cable before working near it. Fan count, shroud, motor and control-module integration are not printed in the owner book and are held with the number; do not sell a bare motor until the integration on YOUR car is confirmed. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Radiator — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD — Build-Plant Split)',
+oemBrand: 'Nissan', oemPart: 'Radiator (each, by VIN/build plant) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Radiator (each, by VIN/build plant) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Radiator (each, by VIN/build plant) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog line pinning a radiator number to the 2026 KR15DDT was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed. <b>The split that forces the hold, carried from the live entry:</b> used/OEM fitment data for the KR15DDT car specifies a radiator for <b>US-built models with the 1.5L only, explicitly not fitting Japan-built cars or the 2.5L</b> — build plant AND engine both matter on this part, and a single headline number would be wrong for part of the range. Read YOUR car\'s build plant off the VIN plate (do not guess) and confirm by VIN. The cap (21430-AX30A) and reservoir (21710-6RC0A) are their own entries; neither verifies the radiator itself. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-hoses', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Radiator / Coolant Hoses — 2026 Nissan Rogue 1.5L VC-Turbo (Engine Plus Intercooler Circuits — Numbers HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Coolant hoses (each, by position/VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Coolant hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Coolant hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no hose number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry, cross-checked in the 2026 manual this run:</b> this engine has TWO coolant circuits with two reservoirs — engine 9 US qt with reservoir and intercooler 3-1/8 US qt (2026 owner\'s manual Capacities, read first-hand) — so a hose list that covers only the radiator pair is incomplete. The manual\'s inspection standard: check the radiator front for dirt, insects and leaves, and hoses for cracks, deformation, rot or loose connections. Clamps and seals are audited with the job; every hose is ordered by position and VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Front CV Axle Shafts / Drive Shaft Boots — 2026 Nissan Rogue (Numbers HELD — 2021-2023 Numbers Disclosed as Leads, Not Carried)',
+oemBrand: 'Nissan spec', oemPart: 'Drive shaft / CV axle (each, by corner/VIN) — numbers HELD, see companion',
+rows: [
+{ brand: 'Nissan spec', part: 'Drive shaft / CV axle (each, by corner/VIN) — numbers HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Drive shaft / CV axle (each, by corner/VIN) — numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no axle number for the 2026 car was verified this run — the same position as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Leads disclosed, not carried:</b> the live 2021-2023 T33 entry documents front-axle numbers 39100-6RC3A / 39101-6RR2A / 39101-6RR2D, but its source does not map them to side, drivetrain or build origin and its scope ends at 2023 — treat them as leads to confirm by VIN for a 2026 car, never as a verified fitment. <b>Job notes carried from the live entries:</b> the axle nut is one-time-use (always fit a new one); on AWD cars Nissan TSB NTB21-094B requires a new transfer-case oil seal and dust cover whenever the right-hand front axle is removed; and a single click on takeoff may be TSB NTB12-055J (a grease fix at the hub splines), not a failed joint — check before replacing. The owner\'s manual schedule has drive shaft boots checked for damage, looseness and leakage, more often in severe use. Grey rows are placeholders only.'
+},
+{
+partId: 'strut-assembly', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Front Strut Assembly — 2026 Nissan Rogue 1.5L VC-Turbo (OEM Strut Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Front strut assembly (each, by side/VIN) — OEM number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Front strut assembly (each, by side/VIN) — OEM number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Front strut assembly (each, by side/VIN) — OEM number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no strut number for the 2026 car was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed. <b>Why the hold stands, carried from the live entry:</b> a right-front strut number (54302-6RA1D) appears in a single OEM marketplace listing for the earlier AWD car — one listing is a lead, not verification, and no left-side number was found at all. Struts on this car split by side, drivetrain and trim (Rock Creek runs its own off-road-tuned suspension per Nissan USA\'s 2026.5 material, read first-hand this run); order by VIN from a Nissan parts counter and replace struts in axle pairs. Mounts, bearings and dust covers are audited with the job. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Rear Shock Absorber — 2026 Nissan Rogue (Number HELD — Check Mounts and Debris Caps First)',
+oemBrand: 'Nissan', oemPart: 'Rear shock absorber (pair, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Rear shock absorber (pair, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Rear shock absorber (pair, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog or shock-maker (KYB/Monroe) catalog line pinning a rear shock number to the 2026 Rogue was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed. Shocks are replaced in pairs (both rear wheels, the quantity the job needs). <b>Diagnosis first, carried from the live entry:</b> Nissan TSB NTB24-011 documents rear-shock-area noise on 2021-2023 cars whose fix is the MOUNT insulator and debris cap, not the shock itself (own entry, scope respected) — check mounts and caps before condemning a shock for a rear rattle. A secondary aftermarket guide\'s 56210-6RR0E claim is disclosed in the live entry and is not headlined on that evidence. Confirm by VIN/drivetrain. Grey rows are placeholders only.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Wheel Hub Assemblies, Front & Rear — 2026 Nissan Rogue (OEM Hub Numbers HELD)',
+oemBrand: 'Nissan', oemPart: 'Wheel hub assembly (each, by corner/VIN) — OEM numbers HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Wheel hub assembly (each, by corner/VIN) — OEM numbers HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Wheel hub assembly (each, by corner/VIN) — OEM numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no hub number for the 2026 Rogue was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed. <b>Why the hold stands, carried from the live entry:</b> front-hub crosses in the 40202-4BA0A / 513357 family are claimed by bearing makers across 2014-2025 Rogues, but 4BA0A is a previous-generation (T32) number family, which conflicts with a T33-specific hub; rear-hub leads (43202-6RA1A / 43202-6RS1A) rest on a single hub-factory source with unclear year scoping. Neither end meets this catalog\'s verification standard. Hubs split front/rear and FWD/AWD — order by corner and VIN, and match the ABS sensor integration on the hub coming off YOUR car. Grey rows are placeholders only.'
+},
+{
+partId: 'tie-rod-end', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Outer Tie Rod Ends — 2026 Nissan Rogue (Numbers HELD — Linkage Inspection Standard Carried)',
+oemBrand: 'Nissan spec', oemPart: 'Outer tie rod end (each / pair, by side) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Outer tie rod end (each / pair, by side) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Outer tie rod end (each / pair, by side) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no outer tie rod end number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry:</b> the steering linkage is inspected for damage, looseness and leakage on the manual\'s schedule; the inner tie rod is its own (held) entry, so inner and outer are never merged into one vague listing. Side, thread and boot/clamp details are held with the numbers, and any tie rod work is finished with an alignment. <b>Trap carried from the live inner-rod entry:</b> T32 tie rod hardware (the ES800582/ES800583 family) fits the old car, not this one. Confirm by side and VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'tie-rod-inner', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Inner Tie Rod — 2026 Nissan Rogue (Number HELD — NHTSA PE24020 Context Carried)',
+oemBrand: 'Nissan', oemPart: 'Inner tie rod (each, by side/VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Inner tie rod (each, by side/VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Inner tie rod (each, by side/VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog or MOOG catalog line pinning an inner tie rod number to the 2026 Rogue was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed. <b>Verified context carried from the live entry:</b> NHTSA\'s Office of Defects Investigation opened PE24020 (Aug 5, 2024) into allegations of inner tie rod bending/deformation on 2021 Rogues and closed it after finding a low number of allegations relative to the population, with no consistent failure pattern and no trend of bending in normal operation without external impact — a bent inner tie rod on this car is therefore impact damage until proven otherwise, and the closing is not a finding that no defect can exist on an individual car. Any tie rod work needs an alignment afterwards. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Steering Gear / Rack (Electric) — 2026 Nissan Rogue (Number HELD — No Hydraulic Rack or Pump on This Car)',
+oemBrand: 'Nissan spec', oemPart: 'Steering gear / rack assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Steering gear / rack assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Steering gear / rack assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no steering gear number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry, cross-checked in the 2026 manual this run:</b> steering is <b>electric power steering — there is no steering fluid, pump or hydraulic rack on this car</b> (the 2026 book\'s Electric power steering section, read first-hand; the power-steering spec entry is in Batch 870). Motor/module integration, ratio and any ProPILOT Assist equipment split are not printed in the owner book and are held with the number. An alignment follows any gear replacement. Grey rows are placeholders only.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Mass Air Flow (MAF) Sensor — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Mass air flow sensor (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Mass air flow sensor (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Mass air flow sensor (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog or sensor-maker (Hitachi/DENSO) catalog line pinning a MAF number to the 2026 KR15DDT was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed. <b>Trap, carried from the live entry:</b> the MAF numbers that fill \'Nissan Rogue\' listings — the 22680-7S000 family and 22680-3VA0A / AFH60M-47 — are documented for earlier Nissan cars (through the mid-2010s); neither is verified for the KR15DDT. A MAF code on this car is a diagnosis first (intake leaks, a contaminated element, wiring) — cleaning or replacing on the code alone wastes money. Read the number off the fitted sensor\'s housing or confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Oxygen Sensor, Downstream (Heated Oxygen Sensor 2) — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Downstream heated oxygen sensor (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'Downstream heated oxygen sensor (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Downstream heated oxygen sensor (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan catalog line pinning a downstream sensor number to the 2026 KR15DDT was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed. <b>Verified context carried from the live entry (T33 factory service manual):</b> heated oxygen sensor 2 sits on the downstream side of the three-way catalyst; under normal conditions it is not used for engine control — it monitors the catalyst, and its signal is only used for A/F control if A/F sensor 1 fails — so a downstream code on this car is a catalyst/sensor diagnosis, not a tune-up item. <b>Trap:</b> the 226A0-family downstream sensors sold for the 2014-2020 Rogue are T32 parts. The upstream A/F sensor is its own (held) entry in Batch 870. Confirm by VIN and compare connector and lead length against the old sensor. Grey rows are placeholders only.'
+},
+{
+partId: 'tpms-sensor', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'TPMS Sensor — 2026 Nissan Rogue (OEM Sensor Number HELD — Match the Old Sensor)',
+oemBrand: 'Nissan', oemPart: 'TPMS sensor (each) — OEM number HELD, see companion',
+rows: [
+{ brand: 'Nissan', part: 'TPMS sensor (each) — OEM number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'TPMS sensor (each) — OEM number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Nissan number for the 2026 TPMS sensor was verified this run — the same hold as this catalog\'s live 2021-2025 Rogue entry — so none is printed. <b>Context carried from the live entry:</b> Standard Motor Products\' application data lists its TPM393 sensor for the 2021-2025 Rogue, but the maker-to-Nissan OE cross was not confirmed (40700-6LB0A circulates in supplier listings as an uncorroborated lead). Practical rule for this car: <b>match the frequency and the OE number printed on the old sensor</b> — Nissan used more than one sensor family in this era and they do not relearn across families. A relearn is required after fitting, and the spare\'s pressure is checked with the road tires (60 psi, own entry). Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pump', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Fuel Pump Module — 2026 Nissan Rogue 1.5L VC-Turbo (In-Tank, With the Fuel Filter — Number HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Fuel pump / sender module (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Fuel pump / sender module (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Fuel pump / sender module (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no pump module number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entries:</b> the fuel filter is in the tank with the pump module and has no periodic replacement interval (Batch 870 fuel-filter entry) — a pump job and a \'filter\' job are the same module job on this car; the tank holds 14.5 gal (55 L), verified in the 2026 manual this run. Pump, sender, tank seal and lock ring are audited as one job and held together. <b>Caution carried from the live entry:</b> the owner book\'s generic MFI boilerplate never describes this engine\'s injection hardware, so high-pressure pump/injector claims are not built from it — those are Nissan service information, by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'evap-canister', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Fuel Tank Vapor Vent System / EVAP Canister — 2026 Nissan Rogue (Numbers HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Vapor vent lines / canister (by VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Vapor vent lines / canister (by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Vapor vent lines / canister (by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no canister, purge valve or close valve number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Inspection standard carried from the live entry (owner\'s manual):</b> check vapor lines for leaks or looseness, tighten connections or replace parts as necessary; fuel lines and connections are inspected the same way. The owner book names no EVAP component layout, so the layout is held for Nissan service information. <b>System note:</b> the filler is capless (own entry) — there is no cap seal to blame in an EVAP leak diagnosis on this car. Grey rows are placeholders only.'
+},
+{
+partId: 'exhaust-pipe', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Exhaust Pipes and Hangers — 2026 Nissan Rogue (Numbers HELD — FWD/AWD Routing Split Not Printed)',
+oemBrand: 'Nissan spec', oemPart: 'Exhaust pipe sections / hangers (each, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Exhaust pipe sections / hangers (each, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Exhaust pipe sections / hangers (each, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no exhaust section or hanger number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Inspection standard carried from the live entry (owner\'s manual):</b> visually inspect exhaust pipes, muffler and hangers for leaks, cracks, deterioration and damage; loose supports, cracks, holes, unusual sound or fumes mean immediate inspection. The FWD/AWD routing split is not printed in the owner book and is <b>NEEDS CONFIRMATION</b> by VIN/drivetrain — never assume the two drivetrains share sections underneath. Gaskets and hardware are audited with the job. The catalyst is its own (held) entry in Batch 870. Grey rows are placeholders only.'
+},
+{
+partId: 'muffler', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Muffler — 2026 Nissan Rogue (Number HELD — By VIN/Drivetrain)',
+oemBrand: 'Nissan spec', oemPart: 'Muffler (each, by VIN/drivetrain) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Muffler (each, by VIN/drivetrain) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Muffler (each, by VIN/drivetrain) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no muffler number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry:</b> the muffler is named in the owner\'s manual\'s exhaust inspection (pipes, muffler and hangers checked for leaks, cracks, deterioration and damage), but the book prints no section drawing, tip/trim split or number — and all-terrain (Rock Creek) and AWD cars are not assumed to be the same underneath as FWD cars. Hangers and the joint gasket are priced with the job, all held together. Confirm by VIN and drivetrain. Grey rows are placeholders only.'
+},
+{
+partId: 'headlight-assembly', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Headlight Assemblies — 2026 Nissan Rogue (LED — Numbers HELD; Fog Inside the Lens Can Be Normal)',
+oemBrand: 'Nissan spec', oemPart: 'Headlight assembly (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Headlight assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Headlight assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no headlight assembly number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Verified system context:</b> LED low/high beam headlamps on every 2026 gas Rogue (Nissan USA specifications, carried in Batch 870\'s exterior-light-bulbs entry) — there is no replaceable headlight bulb; a failed headlamp is an assembly, split by side and trim. <b>Diagnosis note carried from the live entry (owner\'s manual):</b> fog may temporarily form inside exterior light lenses in rain or a car wash from the temperature difference — that is not a malfunction and not a reason to replace an assembly. Trim/LED splits, modules and the aim procedure are held by VIN. Serviceable rear bulbs are the Batch 870 bulbs entry. Grey rows are placeholders only.'
+},
+{
+partId: 'tail-light-assembly', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Tail / Rear Lamp Assemblies — 2026 Nissan Rogue (Numbers HELD — Body and Liftgate Pieces Are Separate)',
+oemBrand: 'Nissan spec', oemPart: 'Rear lamp assembly (each, by side/position) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Rear lamp assembly (each, by side/position) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Rear lamp assembly (each, by side/position) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear lamp assembly number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry (owner\'s manual):</b> the book lists the rear lighting separately — high-mounted stop lamp, cargo lamp, license plate lamp, back-up/tail, rear turn signal/stop/tail and rear side marker — so one vague \'tail light\' listing cannot cover body-side and liftgate pieces; positions, sides and LED/bulb integration are held per piece. The serviceable bulbs themselves (rear turn W21W, back-up W16W, marker/plate W5W) are verified in Batch 870\'s exterior-light-bulbs entry. Grey rows are placeholders only.'
+},
+{
+partId: 'key-fob', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Intelligent Key — 2026 Nissan Rogue (Number HELD — Button Count Splits Keys; CR2032 Inside)',
+oemBrand: 'Nissan spec', oemPart: 'Intelligent Key (each, by VIN/equipment) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Intelligent Key (each, by VIN/equipment) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Intelligent Key (each, by VIN/equipment) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Intelligent Key part number, frequency or programming path for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry (owner\'s manual):</b> the mechanical key lives inside the fob (release it, separate the case at the side slits, and do not touch the circuitry when swapping the cell); the cell is a <b>CR2032</b> (Batch 870 key-fob-battery entry). Remote engine start and power liftgate buttons are if-equipped, so button count splits keys by equipment — a fob with the wrong button layout is the wrong key even if it pairs. Confirm by VIN/equipment; programming is dealer/locksmith work. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Liftgate Support Struts / Power Liftgate Drive — 2026 Nissan Rogue (Numbers HELD — Manual and Power Gates Differ)',
+oemBrand: 'Nissan spec', oemPart: 'Liftgate support or power drive (each, by equipment) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Liftgate support or power drive (each, by equipment) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Liftgate support or power drive (each, by equipment) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no strut or drive number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry (owner\'s manual):</b> the power liftgate (if equipped) runs from the dash switch, the key button (held over 1 second) and close-and-lock switches, with a <b>pinch sensor on each side</b> and a kick sensor if equipped, and it can be operated manually when turned off. Manual and power liftgates do not take assumed-same supports — side and drive integration are held by VIN/equipment. A sagging gate is diagnosed (struts vs drive vs pinch sensor) before parts are ordered. Grey rows are placeholders only.'
+},
+{
+partId: 'windshield', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
+title: 'Windshield — 2026 Nissan Rogue (Number HELD — Camera/Equipment Variants By VIN, Calibration With the Job)',
+oemBrand: 'Nissan spec', oemPart: 'Windshield glass (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Windshield glass (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Windshield glass (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no windshield glass number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry:</b> driver-assistance camera, HUD, acoustic, deicer and sensor variants are equipment-dependent and are not tabulated in the owner book — every variant is <b>NEEDS CONFIRMATION</b> by VIN, and camera calibration is part of the job, never an afterthought. The book\'s wiper-care pages add that worn blades can damage the windshield and impair vision, and glass should be cleaned until water does not bead. A windshield ordered on year/model alone is a wrong-glass comeback waiting to happen. Grey rows are placeholders only.'
+}
+], [166,167,168,169,406,407,408,409,410,411,4375,4376,4377,4378,4379,4380,4381,4382,4383,4384,4385,4386,4387,4388,4389,4390,4391,4392,4393,4394,5541,5542,5543,5544,5545,5546,5547,5548,5549,5550,5551,5552,5553,5554,5555,5556,5557,5558,5559,6951,6952,6953,6954,6955,6956,6957,6958,6959,6960,6961,6962,6963,6964,6965,6966,6967,6968,6969,6970,6971,7570,7571,7572,7573,7574,7575,7576,7577,7578,7579,7580,7581,7582,7583,7584,7585,7586,7587,7588,7589,13485,13486,13487,13488,13489,13490,13491,13492,13493,13494,13495,13496,13497,13498,13499,13500,13501,13502,13503,13504,13505,13506,13507,13508,13509,13510,13511,13512,13513,13514,13515,13516,13517,17177,17178,17179,17180,17181,17182,17183,17184,17185,17186,17187,17188,17189,17190,17191,17192,17193,17194,17195,17196,17197,17198,17199,17200,17201,17202,17203,17204,17205,17206,17207,17208,17209,17210,17211,17212,17213,17214,17215,17216,17217,17218,17730,17731,17732,17733,17734,17735,17736,17737,17738,17739,17740,17741,17742,17743,17744,17745,17746,17747,17748,17749,17750,17751,17752,17753,17754,17755,17756,17757,17758,17759,17760,17761,17762,17763,17764,17765,17766,17767,17768,17769,17770,17771,17772]);

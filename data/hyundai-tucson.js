@@ -1,0 +1,1735 @@
+RPF_REGISTER("hyundai|tucson", [
+{
+partId: 'oil-filter', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Oil Filter — 2016–2021 Hyundai Tucson (all engines)',
+oemBrand: 'Hyundai (OEM)', oemPart: '26300-35505',
+rows: [
+{ brand: 'FRAM', part: 'PH9688', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0CYTG21J4?tag=redemptionm06-20' },
+{ brand: 'Hyundai (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/196913710762?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/406487077225?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — one filter serves every 2016–2021 Tucson engine (2.0L, 2.4L and the 2016–2018 1.6L Turbo). Hyundais current number is <b>26300-35505</b>, superseding 26300-35503 / 26300-35504. FRAM row is the PH9688 (2-pack listing).'
+},
+{
+partId: 'engine-air-filter', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Engine Air Filter — 2016–2021 Hyundai Tucson (all engines)',
+oemBrand: 'Hyundai (OEM)', oemPart: '28113-D3300',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '28113-D3300', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/125131194868?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA12065', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/176269289420?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MANN-FILTER', part: 'C 28 035', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/267595066280?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter in the engine airbox. One element serves the whole 2016–2021 Tucson line — every engine (Purflux/FRAM-group catalog crosses Hyundai <b>28113-D3300</b> for the TL generation).'
+},
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Cabin Air Filter — 2016–2021 Hyundai Tucson',
+oemBrand: 'Hyundai (OEM)', oemPart: '97133-D1000',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '97133-D1000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188030033311?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ECOGARD', part: 'XC10490', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01N7K57CS?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CF12160', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box. Maker catalogs list Hyundai <b>97133-D1000</b> (with D3000 / D3200 as equivalent references) for this filter across all 2016–2021 Tucsons. Do not confuse it with the prior generations 97133-1R000.'
+},
+{
+partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.0L', y0: 2016, y1: 2021,
+title: 'Spark Plugs — 2016–2021 Hyundai Tucson (2.0L only)',
+oemBrand: 'Hyundai (OEM)', oemPart: '18846-11070',
+rows: [
+{ brand: 'NGK', part: '9723 (SILZKR7B11)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B003B3ECB6?tag=redemptionm06-20' },
+{ brand: 'Hyundai (OEM)', part: '18846-11070', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/115741837845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 4, Laser Iridium. Hyundai <b>18846-11070</b> is the NGK <b>SILZKR7B11</b> (stock 9723), gap 0.044 in. <b>2.0L ONLY:</b> the 2.4L (2018–2021) and 1.6L Turbo (2016–2018) plugs are NOT verified yet — do not use this plug for those engines.'
+},
+{
+partId: 'oil-filter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2022, y1: 2025,
+title: 'Oil Filter — 2022–2025 Hyundai Tucson (2.5L)',
+oemBrand: 'Hyundai (OEM)', oemPart: '26350-2S000',
+rows: [
+{ brand: "Hyundai (OEM)", part: "26350-2S000", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
+{ brand: "WIX", part: "WL10514", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10514+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'CARTRIDGE service kit — Hyundai <b>26350-2S000</b> (current kit may say 26350-2S001), verified FOR THE TUCSON 2.5L in ECOGARD\'s maker article and Purolator application data. <b>Traps:</b> the old Tucson\'s spin-on 26300-35505 does NOT fit this generation, and the Hybrid takes a different cartridge — see its own entry.'
+},
+{
+partId: 'oil-filter', make: 'Hyundai', model: 'Tucson', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2022, y1: 2025,
+title: 'Oil Filter — 2022–2025 Hyundai Tucson (1.6L Turbo Hybrid)',
+oemBrand: 'Hyundai (OEM)', oemPart: '26350-2M000',
+rows: [
+{ brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
+{ brand: "Hyundai (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'CARTRIDGE service kit — Hyundai <b>26350-2M000</b>; WIX\'s WL10473 application data names the Tucson Hybrid/PHEV year by year, 2022–2025. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine.'
+},
+{
+partId: 'engine-air-filter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2022, y1: 2025,
+title: 'Engine Air Filter — 2022–2025 Hyundai Tucson (2.5L)',
+oemBrand: 'Hyundai (OEM)', oemPart: '28113-L1000',
+rows: [
+{ brand: "WIX", part: "WA11090", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B09T4QG64B?tag=redemptionm06-20" },
+{ brand: "Hyundai (OEM)", part: "28113-L1000", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/itm/256882057352?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA12816', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter — Hyundai <b>28113-L1000</b>, verified FOR THE TUCSON 2.5L in Premium Guard maker data naming Tucson 2022–2026. WIX Amazon row first. <b>Traps:</b> the old Tucson\'s 28113-D3300 does NOT fit, and the Hybrid takes a different element — see its own entry.'
+},
+{
+partId: 'engine-air-filter', make: 'Hyundai', model: 'Tucson', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2022, y1: 2025,
+title: 'Engine Air Filter — 2022–2025 Hyundai Tucson (1.6L Turbo Hybrid)',
+oemBrand: 'Hyundai (OEM)', oemPart: '28113-L5100',
+rows: [
+{ brand: "Hyundai (OEM)", part: "28113-L5100", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-L5100+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CA12817", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12817+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WA11259", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA11259+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter — Hyundai <b>28113-L5100</b>, the Hybrid-only element (cross data also shows an alternate number 28113-P0400 for this same hybrid filter — it is NOT a fits-all-Tucsons number). <b>Trap:</b> the gas car\'s 28113-L1000 does NOT fit the Hybrid.'
+},
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Cabin Air Filter — 2022–2025 Hyundai Tucson',
+oemBrand: 'Hyundai (OEM)', oemPart: '97133-L1000',
+rows: [
+{ brand: "ECOGARD", part: "XC11893", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "CF12820", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "Hyundai (OEM)", part: "97133-L1000", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box — Hyundai <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers), verified FOR THE TUCSON in ECOGARD\'s and FRAM\'s application data naming Tucson 2022–2025, both engines. <b>Trap:</b> the old Tucson\'s 97133-D1000 does NOT fit this generation. Spark plugs for this generation are not listed yet — the manuals print no plug number and the candidates conflict, so they are held rather than guessed.'
+},
+// Batch 326: Hyundai Tucson depth (15) + Kia Forte depth (10) — built 2026-12-08.
+{
+partId: 'engine-oil', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Engine Oil — 2016–2021 Hyundai Tucson (2.0L / 2.4L 5W-20 — 1.6T 5W-30 inside)',
+oemBrand: 'Hyundai spec', oemPart: 'SAE 5W-20, API Latest (ILSAC Latest) — 2.0L Nu GDI',
+rows: [
+{ brand: 'Hyundai spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine does your Tucson have?',
+helpText: 'The 2.0L and 2.4L take 5W-20; the 1.6L Turbo (2016–2018 Eco / Sport / Night trims only — the turbo was dropped for 2019) takes 5W-30 meeting ACEA A5/B5. Capacities are the manuals\' drain-and-refill figures.',
+options: [
+{ label: '2.0L GDI — 5W-20, 4.23 qt', useEntry: true },
+{ label: '2.4L GDI — 5W-20, 5.07 qt', oemBrand: 'Hyundai spec', oemPart: 'SAE 5W-20, API Latest (ILSAC Latest) — 2.4L Theta II GDI (US manual)',
+rows: [
+{ brand: 'Hyundai spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: '5W-20 (API Latest / ILSAC Latest)', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2.4L: <b>SAE 5W-20</b>, capacity <b>5.07 US qt (4.8 L)</b> drain and refill, per the US 2019 Tucson manual\'s lubricants table. <b>Conflict disclosed:</b> the global TL manual\'s table prints <b>ACEA A5/B5</b> against the 2.4 GDI instead — the US manual governs US cars; an A5/B5 5W-30 also satisfies the global table if that is what your cap/manual shows.' },
+{ label: '1.6L Turbo (2016–2018) — 5W-30, 4.76 qt', oemBrand: 'Hyundai spec', oemPart: 'SAE 5W-30, ACEA A5/B5 — 1.6L T-GDI',
+rows: [
+{ brand: 'Hyundai spec', part: '5W-30 (ACEA A5/B5)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: '5W-30 (ACEA A5/B5)', price: '—', where: 'eBay', nolisting: true }
+],
+note: '1.6 T-GDI: <b>SAE 5W-30 / ACEA A5/B5</b>, capacity <b>4.76 US qt (4.5 L)</b> drain and refill, per the TL manual\'s lubricants table (if A5/B5 is unavailable, the manual allows ACEA A3/B3 or A3/B4). Do NOT use the 2.0L\'s 5W-20 call in the turbo.' }
+]
+},
+companion: 'Spec entry — all figures from the Tucson TL owner\'s manual Recommended Lubricants and Capacities table, with the 2.4L grade/capacity cross-checked against the US 2019 manual (2.0L: 4.23 qt; 2.4L: 5.07 qt — the dealer-published summary of that manual agrees with the TL table\'s capacities). Generic oil-guide sites print 0W-20 / 5W-30 splits for this car that do NOT match the manuals — do not follow them. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Coolant / Antifreeze — 2016–2021 Hyundai Tucson (phosphate-based ethylene glycol)',
+oemBrand: 'Hyundai spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum radiator',
+rows: [
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine does your Tucson have?',
+helpText: 'Same coolant classification for every TL engine — only the capacity changes.',
+options: [
+{ label: '2.0L — 7.29 qt', useEntry: true },
+{ label: '2.4L — 7.50 qt', oemBrand: 'Hyundai spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum radiator',
+rows: [
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2.4 GDI (A/T) coolant capacity: <b>7.50 US qt (7.1 L)</b> per the TL manual table.' },
+{ label: '1.6L Turbo (2016–2018) — 7.61 qt', oemBrand: 'Hyundai spec', oemPart: 'Ethylene-glycol, phosphate-based coolant for aluminum radiator',
+rows: [
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+],
+note: '1.6 T-GDI coolant capacity: <b>7.61 US qt (7.2 L)</b> per the TL manual table.' }
+]
+},
+companion: 'Spec entry — 2.0L (A/T) capacity <b>7.29 US qt (6.9 L)</b>; the TL manual\'s printed classification is a <b>mixture of antifreeze and water — phosphate-based ethylene-glycol coolant for aluminum radiator</b>. Use a phosphate-based (Asian-vehicle) coolant; do not mix with conventional green silicated coolant. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Transmission Fluid — 2016–2021 Hyundai Tucson (ATF SP-IV 6AT / 70W DCT fluid)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Hyundai Genuine ATF SP-IV (6-speed automatic)',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'ATF SP-IV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'ATF SP-IV', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which transmission does your Tucson have?',
+helpText: 'The 2.0L and 2.4L have a conventional 6-speed automatic taking ATF SP-IV. The 2016–2018 1.6L Turbo has a 7-speed DUAL-CLUTCH that takes a 70W gear-oil-type DCT fluid — a completely different product.',
+options: [
+{ label: '6-speed automatic (2.0L / 2.4L) — ATF SP-IV', useEntry: true },
+{ label: '1.6T 7-speed dual-clutch (2016–2018) — SAE 70W DCT fluid', oemBrand: 'Hyundai spec', oemPart: 'SAE 70W, API GL-4 dual-clutch fluid (HK DCTF 70W type)',
+rows: [
+{ brand: 'Hyundai spec', part: 'SAE 70W GL-4 DCT fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'SAE 70W GL-4 DCT fluid', price: '—', where: 'eBay', nolisting: true }
+],
+note: '7-speed DCT: <b>SAE 70W, API GL-4</b> dual-clutch fluid (the manual names HK DCTF 70W / SPIRAX S6 GHME 70W DCTF / GS DCTF HD 70W), capacity <b>2.01–2.11 US qt (1.9–2.0 L)</b>. Never put ATF SP-IV in the DCT.' }
+]
+},
+companion: 'Spec entry — 6AT total capacities per the TL manual table: <b>2.0L 2WD 7.71 US qt (7.3 L) / 2.0L AWD 7.50 US qt (7.1 L) / 2.4L AWD 7.08 US qt (6.7 L)</b>, fluid <b>MICHANG / SK / NOCA ATF SP-IV or Hyundai Genuine ATF SP-IV</b> (total capacities; a service drain-and-fill is partial). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Brake Fluid — 2016–2021 Hyundai Tucson (DOT 3 or DOT 4)',
+oemBrand: 'Hyundai spec', oemPart: 'FMVSS116 DOT-3 or DOT-4',
+rows: [
+{ brand: 'Hyundai spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS116)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'DOT 3 / DOT 4 brake fluid (FMVSS116)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the TL manual table specifies <b>FMVSS116 DOT-3 or DOT-4</b> brake/clutch fluid, capacity 0.74–0.85 US qt (0.7–0.8 L); fill between MIN and MAX on the reservoir. Note the newer NX4 Tucson (2022+) tightens this to a DOT-4 LV spec — see that entry; do not carry this DOT 3 allowance forward to the new car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Front Brake Pads — 2016–2021 Hyundai Tucson (FMSI D1847)',
+oemBrand: 'Hyundai (OEM)', oemPart: '58101-D7A10 (family incl. 58101-D3A00 / D3A10 / D7A00 / D9A00)',
+rows: [
+{ brand: 'Brembo', part: 'P30096N (P 30 096, D1847)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: 'P30096N (P 30 096, D1847)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Akebono', part: 'ACT1847 ProACT (D1847)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Akebono', part: 'ACT1847 (front axle set — FMSI D1847)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fakebono%2Fakact1847' },
+{ brand: 'Brembo', part: 'P30096N (front axle set, 2-wheel — PRIME ceramic, D1847 shape)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fbrembo%2Fbrp30096n' }
+],
+companion: 'Maker-cross entry — Brembo\'s <b>P 30 096</b> cross data ties this pad to <b>FMSI D1847</b> (141 mm wide × 61 mm high × 18 mm thick, Akebono brake system), with crosses <b>Akebono ACT1847</b> and Hyundai pad-set numbers <b>58101-D3A00 / D3A10 / D3A11 / D7A10 / D9A00 / F2A50</b>, fitting the Tucson TL (Brembo fit list: Tucson 2015–2023, the TL generation). <b>Caution:</b> other Brembo shapes (D1295-family, WVA 24501-family) are also listed against "Tucson" in European catalogs for other markets/brake systems — if your old pads do not match the D1847 outline, stop and match by the old pad / VIN before ordering. The rear pad shape is <b>held</b> this pass — no primary page resolved it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', engine: '2.4L', y0: 2019, y1: 2021,
+title: 'Spark Plugs — 2019–2021 Hyundai Tucson 2.4L (NGK SILZKR7E11)',
+oemBrand: 'NGK', oemPart: 'SILZKR7E11 (NGK stock no. 92315)',
+rows: [
+{ brand: 'NGK', part: 'SILZKR7E11 (92315)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKR7E11 (92315)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4. NGK\'s catalog data for the Tucson 2.4L Theta II GDI lists a <b>different plug from the 2.0L</b>: Laser Iridium <b>SILZKR7E11</b>, gap <b>0.044 in</b>, flagged "Actual OE Manufacturer." <b>Correction of a common claim:</b> plug roundups that sell the 2.0L\'s SILZKR7B11 (the plug in this catalog\'s 2.0L entry, OEM 18846-11070) as the 2.4L plug too are contradicted by NGK\'s own application data — the same B11/E11 split appears in NGK data for the Sonata, Sorento and Optima 2.4L cars. The Hyundai OEM box number for this plug is <b>held</b> (not confirmed on a Hyundai page this pass). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo', y0: 2016, y1: 2018,
+title: 'Spark Plugs — 2016–2018 Hyundai Tucson 1.6T (NGK SILZKR8E8G)',
+oemBrand: 'NGK', oemPart: 'SILZKR8E8G (NGK stock no. 97080)',
+rows: [
+{ brand: 'NGK', part: 'SILZKR8E8G (97080)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'SILZKR8E8G (97080)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4. NGK catalog data lists the Tucson 1.6L T-GDI (2016–2018) plug as <b>SILZKR8E8G</b> — a colder heat-range-8 plug than the 2.0/2.4 cars\' heat-range-7 plugs; NGK flags it "Actual OE Manufacturer" with a 45,000-mile OE service interval (turbo plugs live a harder life — do not stretch them to the NA cars\' interval). <b>Gap conflict disclosed:</b> NGK\'s own spec block for this plug prints pre-gap <b>.031 in</b>, while NGK catalog notes carried for this exact Tucson application print <b>0.032 in</b> — the plug ships pre-gapped; verify against the old plugs / your manual rather than re-gapping iridium tips. The 1.6T was dropped from the US Tucson after 2018. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: '12V Battery — 2016–2021 Hyundai Tucson (Group 48 / H6)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'CMF68L-DIN (68 Ah, 600 CCA SAE, RC 110) — Group 48 / H6 case',
+rows: [
+{ brand: 'Interstate', part: 'MTX-48/H6 (Group 48/H6, AGM)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Interstate', part: 'MTX-48/H6 (Group 48/H6, AGM)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Fitment entry — Hyundai\'s own service data specifies the TL battery as <b>CMF68L-DIN: 68 Ah, 600 A CCA (SAE), RC 110 min</b>. US application data puts that battery in a <b>BCI Group 48 / H6</b> case (flooded ≈730 CCA or AGM ≈760 CCA listings), and the Interstate line for the size is <b>MTX-48/H6</b> (MTP-48/H6A flooded) — Interstate cross data names the Tucson 2016–2021 for this group. <b>Conflict disclosed:</b> one retail guide claims Group 47/H5 is the primary fit — the application data and the Interstate cross both say 48/H6, so match the label on your old battery before ordering if it disagrees. Cars with Idle Stop & Go need the AGM version, not a plain flooded battery. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Wiper Blades — 2016–2021 Hyundai Tucson (26″ driver / 16″ passenger / 14″ rear)',
+oemBrand: 'Hyundai (OEM)', oemPart: '26 in driver / 16 in passenger / 14 in rear',
+rows: [
+{ brand: 'Bosch', part: 'MicroEdge 40726 (26 in driver)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'MicroEdge 40726 (26 in driver)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Rear blade, 14 in', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: '40726 MicroEdge (driver side blade only, 26 in, framed MicroEdge — not a pair)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fwiper-blade%2Fbosch%2Fbs40726' }
+],
+companion: 'Sizes from Bosch catalogue data (Bosch\'s catalogue chart for the Tucson III): <b>650 mm (26 in) driver, 400 mm (16 in) passenger, 350 mm (14 in) rear</b> — an asymmetric pair, NOT the 26/18 split some generic charts print for Hyundai SUVs. The Bosch ICON set designation for this pairing is <b>held</b> (not confirmed on a Bosch page for this car this pass), so only the MicroEdge driver number is printed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Engine Oil — 2022–2025 Hyundai Tucson (0W-20 full synthetic, both engines)',
+oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 (full synthetic) — 2.5L',
+rows: [
+{ brand: 'Hyundai spec', part: '0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: '0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine does your Tucson have?',
+helpText: 'Both NX4 engines take the same 0W-20 full-synthetic spec — only the capacity changes. Hyundai\'s footnote requires API SN PLUS (or above) FULL SYNTHETIC; a mineral or semi-synthetic fill drops you to the severe-service interval.',
+options: [
+{ label: '2.5L gas — 0W-20, 6.13 qt', useEntry: true },
+{ label: '1.6L Turbo Hybrid / Plug-in Hybrid — 0W-20, 5.1 qt', oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 (full synthetic) — 1.6 T-GDI HEV',
+rows: [
+{ brand: 'Hyundai spec', part: '0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: '0W-20 full synthetic (API SN PLUS/SP or ILSAC GF-6)', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Hybrid / PHEV: <b>SAE 0W-20</b>, capacity <b>5.1 US qt (4.8 L)</b> drain and refill, per the US Tucson Hybrid owner\'s manual\'s lubricants table.' }
+]
+},
+companion: 'Spec entry — 2.5L capacity <b>6.13 US qt (5.8 L)</b> drain and refill, from the 2022 US Tucson manual\'s Recommended Lubricants and Capacities table (p. 2-14); the hybrid figure is from the 2022 US Tucson Hybrid manual\'s matching table. This generation is 0W-20 only — the TL car\'s 5W-20 call does not carry over. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Coolant / Antifreeze — 2022–2025 Hyundai Tucson (ethylene glycol, aluminum-safe)',
+oemBrand: 'Hyundai spec', oemPart: 'Ethylene-glycol coolant for aluminum radiator (2.5L: 10.11 US qt)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which Tucson do you have?',
+helpText: 'The gas 2.5L has one big circuit. The Hybrid / Plug-in Hybrid has TWO smaller circuits — engine coolant and a separate inverter coolant — and both take the same phosphate-based ethylene-glycol classification.',
+options: [
+{ label: '2.5L gas — 10.11 qt', useEntry: true },
+{ label: 'Hybrid / PHEV — engine 4.95 qt + inverter 5.23 qt', oemBrand: 'Hyundai spec', oemPart: 'Phosphate-based ethylene-glycol coolant for aluminum radiator (hybrid, two circuits)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene-glycol coolant (aluminum-safe)', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Hybrid / PHEV per the US Tucson Hybrid manual: engine coolant <b>4.95 US qt (4.69 L)</b> plus a separate <b>inverter coolant circuit of 5.23 US qt (4.95 L)</b> — service BOTH circuits; the inverter loop is the one DIY guides most often miss.' }
+]
+},
+companion: 'Spec entry — 2.5L capacity <b>10.11 US qt (9.57 L)</b>, classification "mixture, antifreeze with water (ethylene glycol base coolant for aluminum radiator)" per the 2022 US manual. Use an Asian-vehicle phosphate-based coolant and never mix coolant families. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Transmission Fluid — 2022–2025 Hyundai Tucson (ATF SP-IV gas / SP4M-1 hybrid)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Hyundai Genuine ATF SP-IV (2.5L 8-speed automatic)',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'ATF SP-IV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'ATF SP-IV', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which Tucson do you have?',
+helpText: 'The two NX4 automatics take DIFFERENT fluid specs — the gas car\'s manual prints ATF SP-IV, the hybrid\'s manual prints the newer ATF SP4M-1. Do not treat the two as interchangeable without checking your own manual.',
+options: [
+{ label: '2.5L gas 8-speed automatic — ATF SP-IV', useEntry: true },
+{ label: 'Hybrid / PHEV 6-speed automatic — ATF SP4M-1', oemBrand: 'Hyundai (OEM)', oemPart: 'Hyundai Genuine ATF SP4M-1 (hybrid 6-speed automatic)',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'ATF SP4M-1', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Hybrid / PHEV: <b>ATF SP4M-1</b> (the manual names SP4M-1 / S-OIL ATF SP4M-1 or other Hyundai-approved brands meeting SP4M-1), total capacity <b>6.3 US qt (6.0 L)</b>, per the US Tucson Hybrid manual.' }
+]
+},
+companion: 'Spec entry with a real split — gas 2.5L 8AT: <b>ATF SP-IV</b> (MICHANG / SK / NOCA / Hyundai Genuine), total capacity <b>6.87 US qt (6.5 L)</b> per the 2022 US manual; hybrid 6AT: <b>ATF SP4M-1, 6.3 US qt</b> per the Hybrid manual. The spec difference between the two manuals is carried here exactly as printed — when in doubt, the fluid spec on YOUR car\'s manual page governs. Total capacities; service fill is partial. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Brake Fluid — 2022–2025 Hyundai Tucson (DOT-4 LV spec)',
+oemBrand: 'Hyundai spec', oemPart: 'SAE J1704 DOT-4 LV / FMVSS116 DOT-4 / ISO 4925 CLASS-6',
+rows: [
+{ brand: 'Hyundai spec', part: 'DOT-4 LV brake fluid (SAE J1704 / ISO 4925 Class 6)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'DOT-4 LV brake fluid (SAE J1704 / ISO 4925 Class 6)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — both NX4 manuals (gas and Hybrid) specify <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b>, quantity "as required." This is the low-viscosity DOT 4 LV formulation the ABS/ESC system is calibrated for — a step UP from the TL car\'s DOT 3-or-4 allowance, so generic "any DOT 3" advice understates this car\'s spec. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: '12V Battery — 2022–2025 Hyundai Tucson (Group 48 / H6)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'MF68L-DIN (68 Ah, 600 A) / AGM70L-DIN (70 Ah, 760 A) labels — Group 48 / H6 case',
+rows: [
+{ brand: 'Interstate', part: 'M-48/H6 (Group 48/H6)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Interstate', part: 'M-48/H6 (Group 48/H6)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Fitment entry — Interstate\'s own product page for the <b>M-48/H6</b> lists the <b>2022, 2023 and 2024 Hyundai Tucson</b> among its applications (Group 48 / H6). Hyundai\'s manuals show two factory label types for this car: <b>MF68L-DIN</b> (68 Ah, RC 110 min, 600 A cold-test) in the 2022–2023 manuals and <b>AGM70L-DIN</b> (70 Ah, RC 120 min, 760 A) in the 2025 manual — match the TYPE on your old battery\'s label: an AGM car (stop-start / hybrid trims) must get an AGM back, never a plain flooded downgrade. The hybrid\'s 12V battery is a normal service item separate from the high-voltage pack. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Key Fob Battery — 2022–2025 Hyundai Tucson (CR2032)',
+oemBrand: 'Hyundai spec', oemPart: 'CR2032',
+rows: [
+{ brand: 'Hyundai spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The NX4 manuals state it directly: "Battery Type: <b>CR2032</b>" — verified identically in the 2022 gas manual\'s remote-key section, the 2023 gas manual\'s smart-key section, and the 2023 Hybrid manual (same key across gas, hybrid and plug-in hybrid cars). Remove the mechanical key, pry the rear cover with a slim tool, and mind the battery position. (The TL 2016–2021 fob battery is <b>held</b> this pass — no TL manual page was fetched; do not assume it carries over without checking.) No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2022, y1: 2025,
+title: 'Spark Plugs — 2022–2025 Hyundai Tucson (2.5L — Hyundai 18871-11070)',
+oemBrand: 'Hyundai (OEM)', oemPart: '18871-11070',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '18871-11070', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '18871-11070', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4. Hyundai\'s dealer-catalog data for the Tucson assigns <b>18871-11070</b> to the <b>2.5L GDI</b> car (2022–2026 in the catalog). Maker alternative on record: <b>DENSO 3495</b> (Iridium Long Life, gap 0.044 in) is cataloged for the 2022–2023 Tucson 2.5L. <b>Conflict disclosed:</b> some maintenance guides print <b>18875-08085</b> as the 2.5L plug — Hyundai\'s catalog assigns that number to the <b>1.6T Hybrid</b> (see its own entry), so do not order it for the 2.5L. Iridium plugs ship pre-gapped; verify the gap, do not bend the fine-wire tip. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2022, y1: 2025,
+title: 'Spark Plugs — 2022–2025 Hyundai Tucson Hybrid / PHEV (1.6L Turbo — Hyundai 18875-08085, NGK SILZKR8J8GS)',
+oemBrand: 'Hyundai (OEM)', oemPart: '18875-08085 (NGK SILZKR8J8GS, NGK 95077)',
+rows: [
+{ brand: 'NGK', part: 'SILZKR8J8GS (95077)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '18875-08085', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4. NGK\'s maker fitment for <b>SILZKR8J8GS (stock 95077)</b> lists the <b>Tucson (NX4E, NX4A) 1.6 T-GDi, Hybrid and Plug-in-Hybrid</b> variants by name and gives the OE reference as <b>18875-08085</b>; Hyundai\'s dealer-catalog data independently assigns 18875-08085 to the Tucson 1.6T. <b>Trap:</b> some catalogs also list the old TL-generation 1.6T plug <b>NGK SILZKR8E8G (97080)</b> against the 2022+ 1.6L — that is the previous car\'s plug carried over in error; the NX4 fitment above governs. The 2.5L gas car takes a different plug (18871-11070). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2022, y1: 2025,
+title: 'Ignition Coils — 2022–2025 Hyundai Tucson (2.5L — Hyundai 27300-2S000)',
+oemBrand: 'Hyundai (OEM)', oemPart: '27300-2S000',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '27300-2S000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '27300-2S000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'One coil per cylinder (4 total), pencil style. Hyundai <b>27300-2S000</b> is the 2.5L Smartstream coil named for the Tucson 2.5L in Hyundai/Kia parts data for this engine family. <b>Trap:</b> some listings cross this application to <b>UF764</b> — that Standard Motor Products number belongs to the older 27300-2GGA0 coil (2.0/2.4 cars), so order by the Hyundai number, not the UF cross alone. The Hybrid\'s coil is not listed here — its maker application was confirmed but the OE cross number was not, so it is held rather than guessed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Front Brake Pads — 2022–2025 Hyundai Tucson (Hyundai 58101-N9A10 family, Brembo P 30 140)',
+oemBrand: 'Hyundai (OEM)', oemPart: '58101-N9A10 (family 58101-N9A00 / -N9A11 / -N7A10 / -GIA60)',
+rows: [
+{ brand: 'Brembo', part: 'P 30 140', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '58101-N9A10', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Front pad set — Brembo\'s maker catalog cross for its <b>P 30 140</b> groups the Hyundai OE numbers <b>58101-N9A10 / -N9A11 / -N7A10 / -GIA60</b> in one NX4 front-axle family (the -GIA60 suffix is the number this same family carries on the Ioniq 5 entry in this catalog); the front disc is <b>325 mm</b> vented. Any of those suffixes on a genuine box is this pad family — still compare the shape against the old pads before fitting. <b>Trap:</b> the Santa Cruz truck and the old TL Tucson use different front pads — do not order by platform name alone. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Rear Brake Pads — 2022–2025 Hyundai Tucson (Hyundai 58302-N9A10 family, Brembo P 30 139)',
+oemBrand: 'Hyundai (OEM)', oemPart: '58302-N9A10 (family 58302-N9A00 / -N7A10 / -N7A60)',
+rows: [
+{ brand: 'Brembo', part: 'P 30 139', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '58302-N9A10', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Rear pad set — Brembo\'s maker catalog cross for its <b>P 30 139</b> (Textar 2648701 family) lists the Hyundai OE numbers <b>58302-N9A10 / -N9A00 / -N7A10 / -N7A60</b> for this rear axle. The rear calipers carry the <b>electronic parking brake — put the EPB in service mode before pushing the pistons back</b>, or the caliper motors can be damaged. Compare the shape and wear-sensor position against the old pads before fitting. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Front Brake Rotors — 2022–2025 Hyundai Tucson (325 mm vented — OEM number held)',
+oemBrand: 'Hyundai spec', oemPart: '325 mm (12.8 in) vented front disc — OEM number held',
+rows: [
+{ brand: 'Hyundai spec', part: 'Front brake disc, 325 mm vented', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Front brake disc, 325 mm vented', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the NX4 front disc is <b>325 mm (12.8 in), vented</b>: US Tucson specification listings print a 12.8 in front rotor diameter, and the Brembo P 30 140 pad family verified for this car is built for the 325 mm disc. <b>Held:</b> Hyundai\'s 51712- disc number for the NX4 was not verified on a Hyundai catalog page this pass, so none is printed. <b>Trap:</b> maker catalogs widely list the 305 mm 51712-C1000 / -D7000 disc against \"Tucson\" — that is the old TL car\'s rotor and it does NOT fit this generation. Sold each; replace rotors in axle pairs and measure your disc before ordering. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Wiper Blades — 2022–2025 Hyundai Tucson (26″ driver / 16″ passenger)',
+oemBrand: 'Bosch catalogue', oemPart: '650 mm (26 in) driver / 400 mm (16 in) passenger',
+rows: [
+{ brand: 'Bosch', part: 'Wiper blade 26 in (driver)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'Wiper blade 16 in (passenger)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Front sizes from Bosch catalogue data for the Tucson IV (2020–2025): <b>650 mm (26 in) driver, 400 mm (16 in) passenger</b> — the same asymmetric pairing as the old car, carried over. <b>Rear blade conflict disclosed:</b> secondary guides split between <b>11 in and 12 in</b> for the NX4\'s hidden rear wiper, and the Bosch chart leaves the rear unconfirmed — measure the blade on your car before ordering a rear. The NX4 wipers park hidden under the hood edge; use the manual\'s service position before lifting the arms. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'serpentine-belt', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2022, y1: 2025,
+title: 'Serpentine Belt (Main Drive Belt) — 2022–2025 Hyundai Tucson (2.5L — Hyundai 25212-2S000, 6PK1080)',
+oemBrand: 'Hyundai (OEM)', oemPart: '25212-2S000 (6PK1080)',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '25212-2S000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '25212-2S000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Main accessory drive belt for the 2.5L: Hyundai <b>25212-2S000</b>, a <b>6-rib, 1080 mm (6PK1080)</b> EPDM belt — the OE-replacement data for this number names the Smartstream 2.5 cars including the Tucson. <b>Do not stop at this belt:</b> this engine runs a SECOND, separate water-pump belt (25212-2S050, next entry) that most belt listings never mention — replace both together. The Hybrid\'s belt numbers conflict in the sources checked, so no hybrid belt is printed here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2022, y1: 2025,
+title: 'Water Pump Drive Belt — 2022–2025 Hyundai Tucson (2.5L — Hyundai 25212-2S050)',
+oemBrand: 'Hyundai (OEM)', oemPart: '25212-2S050',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '25212-2S050', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '25212-2S050', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The belt everyone misses: on the 2.5L the water pump is driven by its own small belt, Hyundai <b>25212-2S050</b>, separate from the main serpentine belt (25212-2S000). A \"serpentine belt\" order for this car normally includes only the main belt — if the pump belt is cracked or glazed and gets left on, it can take the new main belt\'s job down with it when it fails. Inspect both, replace both. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'thermostat', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2022, y1: 2023,
+title: 'Thermostat / Integrated Thermal Management (ITM) Module — 2022–2023 Hyundai Tucson (2.5L — Hyundai 25600-2S001QQH)',
+oemBrand: 'Hyundai (OEM)', oemPart: '25600-2S001QQH (ITM module, revised — original 25600-2S000)',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '25600-2S001QQH', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '25600-2S001QQH', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'There is <b>no separate thermostat</b> on this engine — temperature control lives inside the <b>Integrated Thermal Management (ITM) module</b>. Hyundai TSB <b>24-EM-001H</b> covers the 2022–2023 Tucson 2.5L for DTC <b>P2181</b>: replace the original ITM <b>25600-2S000</b> with the revised <b>25600-2S001QQH</b>, with a new water-inlet O-ring <b>25462-2S000</b> and Hyundai pink coolant <b>00232-19098</b>. <b>Second revision disclosed:</b> the later TSB 26-EM-004H names a further control assembly <b>25600-2S650QQH</b> for the same cars — ask the parts counter which revision your VIN takes before ordering. Refill requires the scan-tool ITM coolant-filling mode to bleed air. Scoped 2022–2023 like the TSBs; the 2024–2025 module number was not verified this pass. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Rear Differential Fluid (AWD) — 2022–2025 Hyundai Tucson (GL-5 75W/85, 0.56–0.67 qt)',
+oemBrand: 'Hyundai spec', oemPart: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 or equivalent)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Hypoid gear oil GL-5 75W/85', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Hypoid gear oil GL-5 75W/85', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'AWD (HTRAC) cars only — spec entry from the Tucson manual\'s Recommended Lubricants and Capacities table: rear differential oil <b>HYPOID GEAR OIL API GL-5, SAE 75W/85</b> (SK HCT-5 GEAR OIL 75W/85 or equivalent), capacity <b>0.56–0.67 US qt (0.53–0.63 L)</b> — the same figures print in the 2022 and 2025 manuals. One quart covers the job. If the differential has been submerged, Hyundai says change the oil. Front-wheel-drive cars have no rear differential. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Transfer Case Fluid (AWD) — 2022–2025 Hyundai Tucson (0.65–0.71 qt)',
+oemBrand: 'Hyundai spec', oemPart: 'Transfer case oil (AWD) — see note, 0.65–0.71 US qt (0.62–0.68 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Transfer case oil to the manual specification', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Transfer case oil to the manual specification', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'AWD (HTRAC) cars only — the manual\'s lubricants table gives the transfer case capacity as <b>0.65–0.71 US qt (0.62–0.68 L)</b>, in the same table row family as the rear differential\'s <b>GL-5 SAE 75W/85 hypoid gear oil</b> specification (printed in full against the differential line). One quart covers the job. Do the transfer case and rear differential together — they are the two AWD fluids owners most often never change. If the transfer case has been submerged, Hyundai says change the oil. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Lug Nuts / Wheel Torque — 2022–2025 Hyundai Tucson (79–94 lb-ft, M12×1.5)',
+oemBrand: 'Hyundai spec', oemPart: 'Wheel lug nut torque 79–94 lbf·ft (11–13 kgf·m / 107–127 N·m), M12×1.5, 21 mm hex',
+rows: [
+{ brand: 'Hyundai spec', part: 'Lug nut set, M12×1.5 conical seat', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Lug nut set, M12×1.5 conical seat', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the manual\'s tire table and tire-changing section both print the wheel lug nut torque as <b>79–94 lbf·ft (11–13 kgf·m)</b>, and the 2025 manual repeats it as 107–127 N·m. Thread is <b>M12×1.5</b> with a 21 mm hex. <b>Known issue on these cars:</b> the factory two-piece capped lug nuts can swell until the factory wrench no longer fits — a solid one-piece M12×1.5 conical-seat nut is the permanent fix. Torque in a star pattern and re-check after 50–100 miles. Cold tire pressure is <b>35 psi (240 kPa)</b> front and rear at normal load. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Exterior Light Bulbs — 2022–2025 Hyundai Tucson (LED front / P21/5W rear Type A)',
+oemBrand: 'Hyundai spec', oemPart: 'Rear Type A: tail/stop P21/5W, rear turn PY21W, reverse P21W, license W5W (front lamps LED)',
+rows: [
+{ brand: 'Hyundai spec', part: 'P21/5W tail/stop bulb (rear Type A)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'PY21W rear turn / P21W reverse bulb set', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'From the manual\'s bulb-wattage table: the front of the NX4 is all <b>LED</b> (headlamp high/low, DRL/position, front turn, side marker) — there is no replaceable front bulb. At the rear it splits: <b>Type A</b> cars use bulbs — tail/stop <b>P21/5W (5/21 W)</b>, rear turn <b>PY21W (21 W, amber)</b>, reverse <b>P21W (21 W)</b> — while <b>Type B</b> rear lamps are LED. License plate lamp is <b>W5W (5 W)</b> on bulb cars, LED on LED cars, and the high-mounted stop lamp is LED. Check which rear lamp type your car has before ordering — the bulb list only fits Type A. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'TPMS Sensor — 2022–2025 Hyundai Tucson (Hyundai 52940-BV100, 433 MHz, Schrader 3185)',
+oemBrand: 'Hyundai (OEM)', oemPart: '52940-BV100 (Schrader 3185, 433 MHz)',
+rows: [
+{ brand: 'Schrader', part: '3185 (OE 52940-BV100)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '52940-BV100', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Schrader — the OE sensor maker — publishes its <b>3185</b> as the OE replacement for Hyundai sensor <b>52940-BV100</b>, with the application named as <b>Hyundai Tucson NX4 (from 2021-01)</b>: a <b>433 MHz</b> rubber snap-in sensor. <b>Trap:</b> the old TL Tucson sensors (52933-D9100, then 52940-L1100) do not carry over — do not order by \"Tucson\" alone. One sensor per wheel; the spare (where fitted) has none. A new sensor may need a relearn drive cycle before the dash pressures update. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'A/C Refrigerant — 2022–2025 Hyundai Tucson (R-1234yf, 550 ± 25 g)',
+oemBrand: 'Hyundai spec', oemPart: 'R-1234yf, 550 ± 25 g (compressor lubricant PAG, 120 ± 10 cc)',
+rows: [
+{ brand: 'Hyundai spec', part: 'R-1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'R-1234yf refrigerant', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the NX4 air conditioning system is charged with <b>R-1234yf, 550 ± 25 g</b>, with <b>PAG compressor lubricant, 120 ± 10 cc</b>, per the Tucson specification tables (the under-hood refrigerant label on your car prints the same charge). <b>Disclosure:</b> some reproductions of the spec table print inconsistent ounce conversions for the 550 g charge — charge by grams. R-1234yf is mildly flammable and the system is not interchangeable with R-134a fittings or oil — A/C service belongs to a certified technician with the right recovery equipment. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Tires — 2022–2025 Hyundai Tucson (235/65R17 / 235/60R18 / 235/55R19, 35 psi)',
+oemBrand: 'Hyundai spec', oemPart: '235/65 R17 on 7.0J×17 / 235/60 R18 on 7.5J×18 / 235/55 R19 on 7.5J×19 — 35 psi (240 kPa)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Tire 235/65R17', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Tire 235/55R19', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Factory sizes from the manual\'s tire table: <b>235/65 R17 (7.0J×17)</b> and <b>235/55 R19 (7.5J×19)</b> on the 2022 cars, with <b>235/60 R18 (7.5J×18)</b> added in the 2025 manual\'s table — cold pressure <b>35 psi (240 kPa)</b> front and rear at normal and maximum load for every size. Compact spare (where fitted) is <b>T135/90 D17 at 60 psi (420 kPa)</b>. The door-jamb placard on YOUR car governs if its size differs. Always replace tires in matching sets on AWD cars — a big tread-depth mismatch strains the HTRAC coupling. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'sway-bar-link', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Sway Bar Links — 2022–2025 Hyundai Tucson (front 54830-N9000; rear 55530-N9000 / 55531-N9000)',
+oemBrand: 'Hyundai (OEM)', oemPart: '54830-N9000 (front, both sides)',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '54830-N9000 (front)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '54830-N9000 (front)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Maker chassis-catalog data for the Tucson (NX4) lists the front stabilizer link as <b>54830-N9000</b> — one number, both sides — and the rear links as a handed pair: <b>55530-N9000 (LH) / 55531-N9000 (RH)</b>. A clunk over small bumps at low speed is the classic symptom. Replace links in axle pairs; the rear pair must be ordered by side. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tie-rod-end', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Tie Rod Ends — 2022–2025 Hyundai Tucson (56820-N9100 LH / 56825-N9100 RH)',
+oemBrand: 'Hyundai (OEM)', oemPart: '56820-N9100 (LH) / 56825-N9100 (RH)',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '56820-N9100 / 56825-N9100 (pair)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '56820-N9100 / 56825-N9100 (pair)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Maker chassis-catalog data for the Tucson (NX4) lists the outer tie rod ends as <b>56820-N9100 (LH)</b> and <b>56825-N9100 (RH)</b> — the catalog shows the earlier <b>-N7000</b> suffixes as the old numbers for the same ends, so either suffix on a genuine box is this application. The inner axial joint is <b>56540-N9000</b>. Count the exposed threads or measure before removing the old end, and get an alignment after fitting — toe changes with any tie-rod work. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'control-arm', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Front Lower Control Arms — 2022–2025 Hyundai Tucson (54500-N9000 LH / 54501-N9000 RH)',
+oemBrand: 'Hyundai (OEM)', oemPart: '54500-N9000 (LH) / 54501-N9000 (RH)',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '54500-N9000 / 54501-N9000 (pair)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '54500-N9000 / 54501-N9000 (pair)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Maker chassis-catalog data for the Tucson (NX4) lists the complete front lower arms as <b>54500-N9000 (LH)</b> and <b>54501-N9000 (RH)</b>. The lower ball joint is cataloged separately as <b>54530-L1000</b> — if only the joint is worn, it can be priced on its own before committing to a whole arm. Torque arm bolts at ride height (suspension loaded) so the bushings are not pre-twisted, and align the car afterwards. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Engine Oil — 2022–2024 Hyundai Tucson (2.5L — SAE 0W-20, 6.13 qt)',
+oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 (full synthetic) — 6.13 US qt (5.8 L) drain and refill',
+rows: [
+{ brand: 'Hyundai spec', part: 'Engine oil (0W-20 full synthetic, 6.13 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Engine oil (0W-20 full synthetic, 6.13 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 US Tucson owner manual\'s Recommended Lubricants and Capacities table (p. 2-14) verifies all three figures for the Smartstream G2.5 GDI: <b>viscosity SAE 0W-20</b>, oil meeting <b>API SN PLUS/SP or ILSAC GF-6</b>, and <b>capacity 6.13 US qt (5.8 L) drain and refill</b>. The manual\'s footnote requires <b>API latest (or ILSAC latest) FULL SYNTHETIC</b> grade — if a mineral or semi-synthetic oil is used, the oil and filter must be changed on the severe-maintenance schedule instead. Pair with the oil-filter entry: this engine takes the <b>26350-2S000 cartridge</b> kit, not a spin-on. <b>Traps:</b> the Hybrid\'s 5.1 qt capacity and the old TL car\'s 5W-20 grade do NOT apply to this car. No verified specific listing — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Engine Coolant — 2022–2024 Hyundai Tucson (2.5L — 10.11 US qt)',
+oemBrand: 'Hyundai spec', oemPart: 'Ethylene-glycol coolant for aluminum radiator — 10.11 US qt (9.57 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Coolant (ethylene glycol, aluminum-safe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Coolant (ethylene glycol, aluminum-safe)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 US manual\'s lubricants table (p. 2-14) verifies the classification word for word: <b>“MIXTURE, Antifreeze with water (Ethylene glycol base coolant for aluminum radiator)”</b>, at a <b>total capacity of 10.11 US qt (9.57 L)</b> for the 2.5L\'s single circuit. Use an Asian-vehicle phosphate-based ethylene-glycol coolant and never mix coolant families. <b>Trap:</b> the Hybrid/PHEV runs TWO smaller circuits (engine 4.95 qt + inverter 5.23 qt) — those figures are a different car; this gas car has one 10.11 qt circuit and no inverter loop. The TSB-verified refill coolant for ITM work on 2022–2023 cars is Hyundai pink coolant 00232-19098 (see the thermostat entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Transmission Fluid — 2022–2024 Hyundai Tucson (2.5L 8-speed automatic — ATF SP-IV)',
+oemBrand: 'Hyundai spec', oemPart: 'ATF SP-IV — 6.87 US qt (6.5 L) total capacity',
+rows: [
+{ brand: 'Hyundai spec', part: 'Transmission fluid (ATF SP-IV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Transmission fluid (ATF SP-IV)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 US manual\'s lubricants table (p. 2-14) verifies the 2.5L\'s 8-speed automatic fluid as <b>MICHANG ATF SP-IV, SK ATF SP-IV, NOCA ATF SP-IV, HYUNDAI genuine ATF SP-IV, or other brands meeting the SP-IV specification approved by Hyundai</b>, with a <b>total capacity of 6.87 US qt (6.5 L)</b> — total capacity, so a drain-and-fill service takes less. The manual states the fluid level does not need checking under normal usage and recommends dealer fluid changes per the maintenance schedule; the fluid is red when new. <b>Trap:</b> the Hybrid\'s 6-speed takes the newer <b>ATF SP4M-1</b> — a different spec for a different gearbox; do not substitute it here. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Brake Fluid — 2022–2024 Hyundai Tucson (2.5L — DOT-4 LV)',
+oemBrand: 'Hyundai spec', oemPart: 'SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO 4925 CLASS-6',
+rows: [
+{ brand: 'Hyundai spec', part: 'Brake fluid (DOT-4 LV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Brake fluid (DOT-4 LV)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 US manual\'s lubricants table (p. 2-14) specifies brake fluid as <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b>, quantity “as required” (fill between MIN and MAX on the reservoir). This is the low-viscosity DOT 4 LV formulation the ABS/ESC system is calibrated for. <b>Trap:</b> the old TL Tucson allowed DOT 3 or DOT 4 — that allowance does NOT carry forward to this car; generic “any DOT 3” advice understates the NX4 spec. Do not use silicone DOT 5. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Fuel — 2022–2024 Hyundai Tucson (2.5L — unleaded 87+, 54 L tank)',
+oemBrand: 'Hyundai spec', oemPart: 'Unleaded gasoline AKI 87 or higher (RON 91) — tank 54 L (57.06 US qt / 14.27 US gal)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this is the NX4\'s first fuel entry in this catalog. Both halves are manual-verified. Fuel requirements (2022 US manual, ch. 1): the car is designed to use <b>only unleaded fuel having an octane number (R+M)/2 of 87 (Research Octane Number 91) or higher</b>; Hyundai recommends against fuel with <b>ethanol content exceeding 15 percent</b>, and leaded fuel and methanol-blended fuel must never be used. Tank (lubricants and capacities table, p. 2-14): <b>Fuel 57.06 US qt (54 L)</b> — that is <b>14.27 US gal</b>, the same tank dealer spec sheets round to 14.3 gal. <b>Trap:</b> premium fuel is not required or recommended for the 2.5L — 87 is the spec, and the Hybrid/PHEV tank is a different, smaller unit. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Tires — 2022–2024 Hyundai Tucson (2.5L — 235/65R17 / 235/55R19, 35 psi)',
+oemBrand: 'Hyundai spec', oemPart: '235/65 R17 on 7.0J×17 / 235/55 R19 on 7.5J×19 — 35 psi (240 kPa)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 US manual\'s Tires and Wheels table (p. 2-12) lists exactly two full-size fitments for these model years: <b>235/65 R17 (7.0J×17)</b> and <b>235/55 R19 (7.5J×19)</b>, both at <b>35 psi (240 kPa)</b> cold, front and rear, at normal and maximum load; the compact spare (where fitted) is <b>T135/90 D17 at 60 psi (420 kPa)</b>. <b>Scope note:</b> the 235/60R18 size printed in later/global manuals is NOT in the 2022–2024 US table — if your car wears 18s, the door-jamb placard governs. Always replace tires in matching size, type and tread pattern, and keep tread depths matched on AWD (HTRAC) cars. No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Lug Nuts / Wheel Torque — 2022–2024 Hyundai Tucson (2.5L — 79–94 lbf·ft, M12×1.5)',
+oemBrand: 'Hyundai spec', oemPart: 'Wheel lug nut torque 79–94 lbf·ft (11–13 kgf·m / 107–127 N·m), M12×1.5, 21 mm hex',
+rows: [
+{ brand: 'Hyundai spec', part: 'Wheel nuts (torque 79–94 lb-ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Wheel nuts (torque 79–94 lb-ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 US manual\'s Tires and Wheels table (p. 2-12) prints the wheel nut torque as <b>79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)</b>, and the tire-rotation section repeats “proper torque is 79~94 lbf·ft.” Thread is <b>M12×1.5</b> with a 21 mm hex. <b>Known issue on these cars:</b> the factory two-piece capped lug nuts can swell until the factory wrench no longer fits — a solid one-piece M12×1.5 conical-seat nut is the permanent fix. Torque in a star pattern and re-check after 50–100 miles. The lug nut\'s own Hyundai part number is not published in the owner manual, so none is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Key Fob Battery — 2022–2024 Hyundai Tucson (2.5L — CR2032)',
+oemBrand: 'Hyundai spec', oemPart: 'CR2032',
+rows: [
+{ brand: 'Hyundai spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the NX4 manuals state it directly: “Battery Type: <b>CR2032</b>” — verified in the 2022 gas manual\'s remote-key section and the 2023 gas manual\'s smart-key section (the same key serves gas, hybrid and plug-in hybrid cars, so no engine split exists for this part). Remove the mechanical key, pry the rear cover with a slim tool, and mind the battery position when fitting the new cell. <b>Trap:</b> do not carry the TL car\'s fob assumptions forward without reading the old cell — always read the cell coming out before buying. No verified specific listing — grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Rear Differential Fluid (AWD) — 2022–2024 Hyundai Tucson (2.5L — GL-5 75W/85, 0.56–0.67 qt)',
+oemBrand: 'Hyundai spec', oemPart: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 or equivalent) — 0.56–0.67 US qt (0.53–0.63 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Rear differential oil (GL-5 75W/85)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Rear differential oil (GL-5 75W/85)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — AWD (HTRAC) cars only. The 2022 US manual\'s lubricants table (p. 2-14) verifies rear differential oil as <b>HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W/85 or equivalent)</b>, capacity <b>0.56–0.67 US qt (0.53–0.63 L)</b> — one quart covers the job. If the differential has been submerged, Hyundai says change the oil. Front-wheel-drive cars have no rear differential — this entry does not apply. Do it together with the transfer case (next AWD entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Transfer Case Fluid (AWD) — 2022–2024 Hyundai Tucson (2.5L — 0.65–0.71 qt)',
+oemBrand: 'Hyundai spec', oemPart: 'Transfer case oil (AWD) — 0.65–0.71 US qt (0.62–0.68 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Transfer case oil to the manual specification', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Transfer case oil to the manual specification', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — AWD (HTRAC) cars only. The 2022 US manual\'s lubricants table (p. 2-14) gives the transfer case capacity as <b>0.65–0.71 US qt (0.62–0.68 L)</b>, in the same table row family as the rear differential\'s <b>GL-5 SAE 75W/85 hypoid gear oil</b> specification (printed in full against the differential line; the transfer-case line itself prints capacity only, so no separate classification is claimed here). One quart covers the job. Do the transfer case and rear differential together — they are the two AWD fluids owners most often never change. If the transfer case has been submerged, Hyundai says change the oil. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'A/C Refrigerant — 2022–2024 Hyundai Tucson (2.5L — R-1234yf, 550 ± 25 g)',
+oemBrand: 'Hyundai spec', oemPart: 'R-1234yf, 550 ± 25 g (compressor lubricant PAG, 120 ± 10 cc)',
+rows: [
+{ brand: 'Hyundai spec', part: 'R-1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'R-1234yf refrigerant', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the NX4 air conditioning system is charged with <b>R-1234yf, 550 ± 25 g</b>, with <b>PAG compressor lubricant, 120 ± 10 cc</b>, per the Tucson specification tables (the under-hood refrigerant label on your car prints the same charge; the 550 g / R-1234yf pairing is confirmed in the 2022 specification data). <b>Disclosure:</b> some reproductions of the spec table print inconsistent ounce conversions for the 550 g charge — charge by grams. R-1234yf is mildly flammable and the system is not interchangeable with R-134a fittings or oil — A/C service belongs to a certified technician with the right recovery equipment. No verified specific listing — grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Rear Brake Rotors — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Hyundai catalog line pinning a rear rotor number, diameter or minimum thickness to the NX4 was verified this pass, so none is printed — this catalog carries a front-rotor entry for this generation (325 mm vented, OEM number also held) but no rear-rotor entry until now. <b>Verified context:</b> the rear brakes work with the electric parking brake — put the EPB in service mode before compressing rear pistons — and the rear pad family is verified in this catalog as <b>58302-N9A10 (Brembo P 30 139)</b>. Measure diameter and thickness on the rotor coming off, replace rotors as an axle pair, and torque wheels to <b>79–94 lbf·ft</b> (2022 manual p. 2-12). Confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'alternator', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Alternator — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Hyundai catalog line pinning an alternator number or a single amperage to the 2022–2024 2.5L Tucson was verified this pass, so neither is printed — output varies by trim and option content on this generation. <b>Verified context:</b> test the 12V battery and charging voltage before condemning the alternator; the battery fitment verified in this catalog for this car is <b>Group 48 / H6</b>, and Hyundai\'s manuals show two factory label types (MF68L-DIN flooded / AGM70L-DIN AGM) — an AGM car must get an AGM back. Match the unit coming out by connector, pulley and mounting, and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Starter Motor — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Hyundai catalog line pinning a starter number to the 2022–2024 2.5L Tucson was verified this pass, so none is printed. <b>Verified context:</b> this is a stop/start-era car — a no-crank or slow-crank complaint starts with the 12V battery (Group 48 / H6 in this catalog; match the flooded vs AGM type on the old battery\'s label), cables and grounds before a starter order. Match the connector and mounting on the starter coming out and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Water Pump — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Hyundai catalog line pinning a water pump number to the 2022–2024 2.5L Tucson was verified this pass, so none is printed. <b>Verified context:</b> this engine drives its pump off a SECOND, separate belt — verified in this catalog as <b>25212-2S050</b> (the main accessory belt is 25212-2S000, 6PK1080) — so budget both belts with pump work. The system it serves is <b>ethylene-glycol coolant for aluminum radiator, 10.11 US qt total</b> (2022 manual p. 2-14; see the coolant entry), and temperature control on this engine lives in the ITM module, not a standalone thermostat (see the thermostat entry, TSB scope 2022–2023). Confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'belt-tensioner', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Drive Belt Tensioner — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Hyundai catalog line pinning a belt tensioner number to the 2022–2024 2.5L Tucson was verified this pass, so none is printed. <b>Verified context:</b> the belts it tensions are verified in this catalog — main accessory belt <b>25212-2S000 (6PK1080)</b> and the separate water-pump belt <b>25212-2S050</b>; photograph YOUR car\'s routing before removal. Check tensioner bearing play and pulley alignment with the belt off; a weak tensioner kills a new belt early, and a chirp is a tensioner/pulley diagnosis as well as a belt. Confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'front-suspension-strut', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Front Suspension Struts — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Hyundai or strut-maker catalog line pinning a front strut number to the 2022–2024 2.5L Tucson was verified this pass, so none is printed. <b>Verified context:</b> the chassis numbers verified in this catalog for this car are the front lower arms <b>54500-N9000 (LH) / 54501-N9000 (RH)</b>, lower ball joint 54530-L1000, front sway-bar link 54830-N9000 and outer tie-rod ends 56820-N9100 / 56825-N9100 — price a worn joint or link on its own before committing to struts. Replace struts in axle pairs, torque wheels to <b>79–94 lbf·ft</b>, and align the car afterwards. Confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Rear Shock Absorbers — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Hyundai or shock-maker catalog line pinning a rear shock number to the 2022–2024 2.5L Tucson was verified this pass, so none is printed. <b>Verified context:</b> a rear clunk over small bumps is more often the rear sway-bar links — verified in this catalog as the handed pair <b>55530-N9000 (LH) / 55531-N9000 (RH)</b> — than the shocks themselves; diagnose before ordering. FWD and AWD rear suspension hardware differs on this generation, so match the unit coming off and confirm by VIN at a Hyundai parts counter. Replace shocks in axle pairs. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'CV Axle / Half-Shaft — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Hyundai catalog line pinning a CV axle / half-shaft number to the 2022–2024 2.5L Tucson was verified this pass, so none is printed — axles split by side, drivetrain (FWD vs AWD HTRAC) and transmission on this generation, and a guessed side is a wrong part. <b>Verified context:</b> the gearbox the axles plug into takes <b>ATF SP-IV</b> (2022 manual p. 2-14) — expect fluid loss on axle removal and top up only with SP-IV. A click on full-lock turns is the classic outer-joint symptom; a torn boot caught early is a boot job, not an axle. Match spline count and length to the axle coming off and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-mount', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Engine Mounts — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Hyundai catalog line pinning an engine mount number to the 2022–2024 2.5L Tucson was verified this pass, so none is printed — mounts are position-specific (engine side, transmission side, torque strut) and are not interchangeable. <b>Verified context:</b> diagnose by loading the powertrain in Drive and Reverse against the brake and watching for excessive lift or a clunk on throttle tip-in; a collapsed mount also shows as idle vibration through the wheel. Identify WHICH mount has failed before ordering, match it to the mount coming off, and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+// Batch 530: Hyundai Tucson 2022-2024 2.5L depth — built 2026-12-09.
+{
+partId: 'spare-tire-kit', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Spare Tire / Tire Mobility Kit — 2022–2024 Hyundai Tucson (2.5L: Compact Spare T135/90D17 — 60 psi)',
+oemBrand: 'Hyundai spec', oemPart: 'Compact spare T135/90D17 on 4.0B×17 steel wheel — 420 kPa (60 psi) cold; cars without a spare carry the Tire Mobility Kit instead (see companion)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Spare tire (T135/90D17) / mobility kit', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Spare tire (T135/90D17) / mobility kit', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Tires and Wheels table in every book read (2022 U.S. p.2-12; 2024 Canada p.2-12, identical) lists the compact spare as <b>T135/90D17 on a 4.0B×17 wheel at 420 kPa (60 psi)</b> — well above the road tires\' 35 psi, which is normal for a compact spare and the figure most often gotten wrong; the load/speed table rates it LI 104 / M (130 km/h). <b>Equipment split, stated plainly:</b> the same books carry a full Tire Mobility Kit chapter (compressor + sealant bottle) for cars equipped WITHOUT a spare — check the under-floor compartment of YOUR car to see which one it actually has before buying either a spare or a sealant refill, and note the sealant has an expiry date printed on the bottle. Temporary use only: the manual\'s flat-tire section limits speed and distance on the compact spare, forbids towing and tire chains on it, and sets wheel bolt torque at the same 79–94 lbf·ft as the road wheels. No Hyundai spare-kit part number is printed in the owner manuals, so none is stated. No verified specific listing — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Exterior Light Bulbs — 2022–2024 Hyundai Tucson (2.5L: LED Front — Rear Type A P21/5W / PY21W / P21W, Type B LED)',
+oemBrand: 'Hyundai spec', oemPart: 'Front: all LED. Rear Type A (bulb): tail/stop P21/5W 5/21W, rear turn PY21W 21W, reverse P21W 21W, rear side marker P21/5W, license plate W5W 5W. Rear Type B: LED',
+rows: [
+{ brand: 'Hyundai spec', part: 'Bulb / lamp (match Type A chart for your car)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Bulb / lamp (match Type A chart for your car)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Bulb Wattage table (2024 book p.2-11, the chart this catalog\'s broader Tucson entry was built from) is this car\'s bulb authority. <b>The front is all LED:</b> headlight high and low, DRL/position, front turn signal, front side marker and mirror side repeater are LED with no wattage — a dead one is a lamp/module diagnosis, not a bulb swap. <b>The rear splits by lamp type:</b> on <b>Type A</b> cars the serviceable bulbs are <b>tail/stop P21/5W (5/21 W), rear turn PY21W (21 W amber), reverse P21W (21 W), rear side marker P21/5W, and license plate W5W (5 W)</b>; on <b>Type B</b> cars the tail/stop, reverse, side-marker and license lamps are LED. The high-mounted stop lamp is LED on both. <b>Discipline:</b> confirm whether YOUR car\'s rear lamps are Type A or Type B before buying anything, and match the bulb coming out. No verified specific listing — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Engine Specifications — 2022–2024 Hyundai Tucson (Smartstream G2.5 GDI — 2,497 cc / 88.5 × 101.5 mm)',
+oemBrand: 'Hyundai spec', oemPart: 'Smartstream G2.5 GDI — 4-cylinder in-line, displacement 2,497 cc (152.4 cu in), bore × stroke 88.5 × 101.5 mm (3.5 × 4 in), firing order 1-3-4-2',
+rows: [
+{ brand: 'Hyundai spec', part: 'Engine specifications (Smartstream G2.5 GDI)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Engine specifications (Smartstream G2.5 GDI)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Engine table is identical in the books read (2022 U.S. specifications; 2024 Canada p.2-10): <b>Smartstream G2.5 GDI, displacement 2,497 cc (152.4 cu in), bore × stroke 88.5 × 101.5 mm (3.5 × 4 in), firing order 1-3-4-2, 4 cylinders in-line</b> — the naturally aspirated dual-injection (GDI + MPI) engine this whole batch is written for, turning an 8-speed automatic. <b>Bore trap:</b> dealer spec sheets in circulation print the bore as 85.5 mm; the owner manual\'s own table prints <b>88.5 mm</b>, and the manual figure is the one carried here. <b>Honest sourcing on output:</b> the owner manuals print no power figures — Hyundai\'s published U.S. rating for this engine in this car is <b>187 hp @ 6,100 rpm and 178 lb-ft @ 4,000 rpm</b>, and its published compression ratio is 13.0:1; neither figure is a manual table. <b>Contrast:</b> the Hybrid\'s Smartstream G1.6 T-GDI (1,598 cc, 75.6 × 89 mm in the same table) is a different engine — do not order 2.5L parts for it or the reverse. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Windshield Washer Fluid — 2022–2024 Hyundai Tucson (2.5L: Washer Fluid; No Capacity in Owner Manual)',
+oemBrand: 'Hyundai spec', oemPart: 'Windshield washer fluid (owner manuals print no reservoir capacity and no Hyundai part number)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals treat washer fluid as an owner-maintenance level check (the reservoir is in the engine-compartment layout and washer fluid level is on the owner inspection lists) and print <b>no reservoir capacity and no Hyundai part number</b>, so neither is stated as a manual figure here and no third-party tank figure is imported. Use a winter-rated washer fluid where temperatures freeze, keep the reservoir topped up, and never run the washers dry against a frozen windshield. No verified specific listing — grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Power Steering — 2022–2024 Hyundai Tucson (2.5L) — ELECTRIC (MDPS), NO FLUID',
+oemBrand: 'Hyundai spec', oemPart: 'Motor Driven Power Steering (MDPS) — electric assist, no power steering fluid, no reservoir',
+rows: [
+{ brand: 'Hyundai spec', part: 'Power steering (electric — no fluid)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Power steering (electric — no fluid)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — there is <b>no power steering fluid to buy or change</b> on this car: the manuals name the system <b>Motor Driven Power Steering (MDPS)</b> — a dedicated MDPS section and warning light in every book read — and the complete Recommended Lubricants table (2022/2023 U.S. p.2-14; 2024 Canada pp.2-14/2-15) lists engine oil, ATF, coolant, brake fluid, rear-differential and transfer-case oil and fuel, with <b>no power steering fluid at all</b>, because this generation steers electrically. A heavy-steering or assist-loss complaint (the MDPS warning light is the tell) is an electrical diagnosis — 12V battery and charging first, then the MDPS unit — not a fluid top-off. Any listing selling \'Tucson power steering fluid\' for this generation is selling for the wrong car. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Wiper Blades — 2022–2024 Hyundai Tucson (2.5L: 26 in Driver / 16 in Passenger — Rear Unconfirmed)',
+oemBrand: 'Hyundai spec', oemPart: 'Front driver 26 in (650 mm), front passenger 16 in (400 mm) — fitment-catalog sizes, see companion; rear blade size not confirmed',
+rows: [
+{ brand: 'Hyundai spec', part: 'Wiper blades (26 / 16 in front)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Wiper blades (26 / 16 in front)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — with its sourcing stated plainly: <b>the Tucson owner\'s manuals print no wiper blade sizes</b> (they cover the replacement procedure and the service position only), so these sizes are <b>fitment-catalog data — Bosch catalogue data for the Tucson IV naming driver 650 mm (26 in) and passenger 400 mm (16 in)</b>, unchanged across this scope and consistent with this catalog\'s broader 2022–2025 Tucson wiper entry. <b>Rear blade held:</b> secondary guides split between 11 in and 12 in for the NX4\'s hidden rear wiper and the Bosch chart leaves the rear unconfirmed — measure the blade on YOUR car before ordering a rear. The NX4 wipers park hidden under the hood edge; put them in the manual\'s service position before lifting the arms. No Hyundai wiper part number is printed in the owner manuals, so none is stated. No verified specific listing — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Spark Plugs — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print <b>no spark plug part number</b> — plugs appear only as a scheduled-maintenance replacement item — so no number is printed in this manual-built entry. <b>Verified context:</b> the 2.5L takes a set of 4 iridium plugs; match the number on the plug coming out. <b>Conflict disclosed:</b> the candidates in circulation conflict — this catalog\'s broader 2022–2025 Tucson entry carries <b>18871-11070</b> from Hyundai dealer-catalog data for the 2.5L GDI, while web maintenance guides print <b>18875-08085</b>, which Hyundai\'s catalog assigns to the <b>1.6T Hybrid</b> in its own entry here; neither is repeated here as manual-verified. <b>Scope note, not a verification:</b> settle the number by VIN at a Hyundai parts counter before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-filter', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Oil Filter — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print <b>no oil filter part number</b> — the filter appears only as the item replaced with the oil (the 6.13 US qt fill in the exact-scope engine-oil entry is the drain-and-refill figure) — so no number is printed in this manual-built entry. <b>Verified context:</b> on this engine the filter is a cartridge service kit under a cap housing, NOT the spin-on can of the previous generation. <b>Conflict disclosed:</b> secondary sources split three ways for the NX4 — the cartridge <b>26350-2S000</b> (which this catalog\'s broader 2022–2025 entry carries from ECOGARD / Purolator maker data for the 2.5L), the old TL spin-on 26300-35505, and the Hybrid\'s 26350-2M000 cartridge; the spin-on does not fit this generation and the hybrid cartridge is a different powertrain\'s part. <b>Scope note, not a verification:</b> confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-air-filter', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Engine Air Filter — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print <b>no engine air filter part number</b> — the air cleaner element appears only as a scheduled inspection/replacement item — so no number is printed in this manual-built entry. <b>Verified context:</b> the element is a panel filter in the engine airbox, serviced on the maintenance schedule and sooner in dusty use. <b>Conflict disclosed:</b> web sources name three different numbers for the NX4 element — 28113-L1000, 28113-N9100 and 28113-P0400 — and this catalog\'s broader entries split the generation by engine: <b>28113-L1000</b> for the 2.5L gas car (Premium Guard maker data) vs <b>28113-L5100</b> for the Hybrid, with P0400 appearing as an alternate on the hybrid cross. <b>Scope note, not a verification:</b> measure the element coming out of YOUR car and confirm by VIN at a Hyundai parts counter; the old TL car\'s 28113-D3300 does not fit this generation. Grey rows are placeholders only.'
+},
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Cabin Air Filter — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print <b>no cabin (climate-control air filter) part number</b> — the element appears only as a scheduled-maintenance item — and the numbers in circulation for the NX4 conflict, so none is printed in this manual-built entry. <b>Verified context:</b> the element sits behind the glove box and is a hand-tool service. <b>Conflict disclosed:</b> this catalog\'s broader 2022–2025 Tucson entry carries <b>97133-L1000</b> (also cataloged as 97133-L0000) from ECOGARD / FRAM application data, while web maintenance guides print <b>97133-N9100</b> with 97133-N9000 as an alternate — a genuine two-family conflict that a shared listing title does not settle. <b>Scope note, not a verification:</b> measure the element coming out of YOUR car (length, width, thickness, airflow direction) and confirm by VIN at a Hyundai parts counter; the old TL car\'s 97133-D1000 does not fit. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: '12V Battery — 2022–2024 Hyundai Tucson (2.5L) — HELD (Label Verified: MF68L-DIN, 68 Ah / RC 110 / 600 A)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print <b>no Hyundai battery part number and no BCI group size</b>, so neither is stated as a manual figure in this entry. <b>Verified context:</b> what the manuals DO print is the battery label decode (2024 book p.9-30, consistent with the scope\'s other books) — the factory label reads <b>MF68L-DIN: 12V, 68 Ah (20HR), RC 110 min, 600 A cold-test current (SAE/EN)</b> — and an AGM section warning that AGM-equipped cars must be serviced as AGM and charged only with an AGM-rated automatic charger. <b>Scope note, not a verification:</b> this catalog\'s broader 2022–2025 entry puts this battery in a Group 48 / H6 case on Interstate application data naming the 2022–2024 Tucson, and notes a later AGM70L-DIN label in the 2025 book — match the TYPE and rating on YOUR car\'s label (an AGM car must get an AGM back, never a plain flooded downgrade) and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Front Brake Pads — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print no brake pad numbers — brakes appear in them only as the DOT-4 LV fluid specification (exact-scope brake-fluid entry) and the instruction that disc brake pads be inspected for wear whenever tires are rotated (2024 book p.9-34) — so no number is printed in this manual-built entry. <b>Verified context:</b> front pad service on this car is conventional hydraulic work with an electric parking brake at the REAR only. <b>Scope note, not a verification:</b> this catalog\'s broader 2022–2025 entry records the maker-catalog family for this axle — Hyundai 58101-N9A10 family, Brembo P 30 140, 325 mm vented front disc — from Brembo cross data rather than the manual; that family data is not repeated here as manual-verified. Compare pad shape and hardware against the pads coming off YOUR car, measure the rotor before ordering friction parts, and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Rear Brake Pads — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print no brake pad numbers, so none is printed in this manual-built entry. <b>Verified context:</b> the rear brakes carry the <b>electric parking brake (EPB)</b> — rear pad service requires putting the EPB in service mode before the pistons are retracted; forcing the pistons back damages the actuator. The system\'s fluid spec is DOT-4 LV (exact-scope brake-fluid entry). <b>Scope note, not a verification:</b> this catalog\'s broader 2022–2025 entry records the maker-catalog family for this axle — Hyundai 58302-N9A10 family, Brembo P 30 139 — from Brembo cross data rather than the manual. Compare shape and wear-sensor arrangement against the pads coming off YOUR car and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Front Brake Rotors — 2022–2024 Hyundai Tucson (2.5L) — HELD (325 mm Vented per Broader Entry)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print no rotor part number, diameter or minimum-thickness figure, so none is stated as a manual figure here. <b>Scope note, not a verification:</b> this catalog\'s broader 2022–2025 front-rotor entry records a <b>325 mm vented</b> front disc for this generation with the OEM number itself held — that diameter is maker/service data, not a manual table. Measure YOUR car\'s disc diameter and thickness with a micrometer before ordering, replace rotors in axle pairs, and confirm by VIN at a Hyundai parts counter. The pad family that runs on this disc is in the front-brake-pads entry. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Serpentine Belt (Main Drive Belt) — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print no drive belt part number or belt length — the drive belt appears only as a scheduled inspection item — so none is printed in this manual-built entry. <b>Verified context:</b> this engine runs TWO belts (a main drive belt and a separate water-pump drive belt — see its own entry); a belt complaint starts with identifying WHICH belt, then its tensioner and pulleys. <b>Scope note, not a verification:</b> this catalog\'s broader 2022–2025 entry carries Hyundai <b>25212-2S000 (6PK1080)</b> for the 2.5L main belt from catalog data rather than the manual. Photograph the routing before removal, match rib count and length to the belt coming off, and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Water Pump Drive Belt — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print no belt part numbers, so none is printed in this manual-built entry. <b>Verified context:</b> unlike most engines in this catalog, the Smartstream 2.5 drives its water pump with a <b>separate small belt</b> apart from the main serpentine belt — ordering \'the Tucson belt\' without saying which one is the classic wrong-part trap on this car, and a coolant-temperature complaint on a high-mile car should include eyes on this belt. <b>Scope note, not a verification:</b> this catalog\'s broader 2022–2025 entry carries Hyundai <b>25212-2S050</b> for this belt from catalog data rather than the manual. Match the belt coming off and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Ignition Coils — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print no ignition coil part number, so none is printed in this manual-built entry. <b>Verified context:</b> this engine is coil-on-plug — one pencil coil per cylinder, 4 total — and a single-cylinder misfire is diagnosed by swapping the suspect coil to another cylinder and watching whether the code follows the coil before any part is bought. <b>Scope note, not a verification:</b> this catalog\'s broader 2022–2025 entry carries Hyundai <b>27300-2S000</b> for the 2.5L coil from catalog data rather than the manual; the Hybrid\'s coil is a different powertrain\'s part. Confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'tpms-sensor', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'TPMS Sensor — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals describe the Tire Pressure Monitoring System, its warning light and the reset procedure, but print <b>no sensor part number and no radio frequency</b>, so neither is stated as a manual figure here. <b>Verified context:</b> a TPMS light that flashes at start-up before staying on points at a system/sensor fault rather than a low tire — check all four road-tire pressures (35 psi cold, exact-scope tire entry) before condemning a sensor. <b>Scope note, not a verification:</b> this catalog\'s broader 2022–2025 entry carries Hyundai <b>52940-BV100</b> (Schrader 3185, 433 MHz) from the OE sensor maker\'s own data rather than the manual. Confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'sway-bar-link', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Sway Bar Links — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print no chassis part numbers, so none is printed in this manual-built entry. <b>Verified context:</b> a clunk over small bumps at low speed is the classic failed-link symptom on this platform; links are replaced in axle pairs and the front link is shared side-to-side while the rears are handed on this generation. <b>Scope note, not a verification:</b> this catalog\'s broader 2022–2025 entry records maker chassis-catalog data — front 54830-N9000 (both sides), rear 55530-N9000 LH / 55531-N9000 RH — rather than manual data. Match the link coming off and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'tie-rod-end', make: 'Hyundai', model: 'Tucson', engine: '2.5L', y0: 2022, y1: 2024,
+title: 'Tie Rod Ends — 2022–2024 Hyundai Tucson (2.5L) — HELD',
+oemBrand: 'Hyundai (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Tucson owner manuals print no steering part numbers, so none is printed in this manual-built entry. <b>Verified context:</b> outer tie rod ends on this car are handed (left and right differ), any tie-rod replacement ends with a wheel alignment, and play is checked with the wheel loaded and rocked at 3 and 9 o\'clock before a part is condemned. <b>Scope note, not a verification:</b> this catalog\'s broader 2022–2025 entry records maker chassis-catalog data — 56820-N9100 LH / 56825-N9100 RH — rather than manual data. Count the exposed threads or mark the inner rod before removal so the new end lands close enough to drive to the alignment rack, and confirm by VIN at a Hyundai parts counter. Grey rows are placeholders only.'
+},
+// Batch 773: Hyundai Tucson 2025 — built 2026-12-11.
+{
+partId: 'engine-specs', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Hyundai Tucson 2.5L Smartstream G2.5 GDI (Gas, Facelift)',
+oemBrand: 'Hyundai spec', oemPart: 'Smartstream G2.5 GDI, 2,497 cc, 88.5 x 101.5 mm, 1-3-4-2',
+rows: [
+{ brand: 'Hyundai spec', part: 'Smartstream G2.5 GDI, 2,497 cc, 88.5 x 101.5 mm, 1-3-4-2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Smartstream G2.5 GDI, 2,497 cc, 88.5 x 101.5 mm, 1-3-4-2', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Hyundai Tucson Owner Manual NX4a_en_US (US gas book, 621 pp.; genuine book via disclosed ownersman/ownersmanuals2 mirrors and transcription cross-check, no publication number in extracted text) p.10-2: <b>one engine — Smartstream G2.5 GDI, 152.4 cu in (2,497 cc), 88.5 x 101.5 mm, firing order 1-3-4-2, 4 in-line</b>; 2WD/4WD, 108.4 in wheelbase. <b>Fence:</b> Hybrid/PHEV are a SEPARATE US book (NX4PHEV_en_US, 1.6 T-GDI, different tank/coolant/ATF) — never sell their parts here; global/UK books add 2.0/1.6T/diesel/MHEV/DCT/manual cars that are not US gas Tucsons. 2025 is the facelift: do not carry 2022-2024 values forward (coolant, ATF, A/C charge and reverse bulb all changed or were restated). ISG p.6-49, active air flap p.6-60. Engine code/output not printed, HELD. Sportage and 2022-2024 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Transmission — 2025 Hyundai Tucson Gas (8-Speed Automatic, Lever Or Rotary Dial)',
+oemBrand: 'Hyundai spec', oemPart: 'Automatic transmission assembly (each, by VIN/drive) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.6-12-6-21: <b>eight forward speeds and one reverse</b>, in BOTH shift-lever and rotary gear shift dial types (dial p.6-17), paddle manual mode, stay-in-N p.6-15. P.10-7 ATF <b>SP4M-1, 6.87 US qt (6.5 L)</b> — note the live 2022-2025 fluid entry says SP-IV for gas, flagged for correction, not repeated here. Normal schedule ch.9: <b>no check, no service required; severe replace every 60,000 mi</b> — no-service is not lifetime. Hybrid 6-speed and DCT/manual global boxes never apply. 2WD/4WD by VIN; interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'transmission-filter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Transmission Filter — 2025 Hyundai Tucson Gas (Serviceability Not Printed)',
+oemBrand: 'Hyundai spec', oemPart: 'Transmission filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Transmission filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Transmission filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The book schedules ATF (normal no service, severe 60,000 mi, ch.9) but <b>never names a transmission filter, pan or gasket</b> — serviceability without splitting the case is <b>NEEDS CONFIRMATION</b> from Hyundai service info before selling one. No generic filter-and-gasket kit on schedule evidence. Seals/hardware audited with the job. Grey rows.'
+},
+{
+partId: 'torque-converter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Torque Converter — 2025 Hyundai Tucson 2.5L Gas (ISG)',
+oemBrand: 'Hyundai spec', oemPart: 'Torque converter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Torque converter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Torque converter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Eight-speed automatic p.6-17, Idle Stop and Go pp.6-49-6-54 with battery-sensor calibration, trailer towing section p.6-68 (towing weight HELD — transcription figure conflicts with its own tongue limit, see research). No converter/lockup/stall spec printed. Converter, front seal and bolts one audit, HELD by VIN; 2WD/4WD and hybrid interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'thermostat', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Thermostat — 2025 Hyundai Tucson 2.5L Gas (8.99 Qt System)',
+oemBrand: 'Hyundai spec', oemPart: 'Thermostat/housing (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Thermostat/housing (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Thermostat/housing (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.10-7 coolant <b>8.99 US qt (8.51 L), ethylene glycol for aluminum radiator</b> — the live 2022-2025 coolant entry prints 10.11 qt for the 2.5L, a facelift/book conflict flagged, not edited here. Schedule ch.9: coolant first <b>120,000 mi/120 months, then every 24,000 mi/24 months</b>. Electronic vs wax design, housing integration and opening temperature not printed and HELD; live thermostat entry ends 2023, so 2025 fitment <b>NEEDS CONFIRMATION</b>. Seal with the job. Grey rows.'
+},
+{
+partId: 'water-pump', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Water Pump — 2025 Hyundai Tucson 2.5L Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Water pump (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Water pump (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Water pump (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Cooling system explanation ch.9 (radiator, reservoir, hoses, connections checked for leakage/damage); coolant 8.99 qt p.10-7. A separate live water-pump drive belt entry exists, but pump drive, electric/mechanical design and integration are not printed in this book — <b>NEEDS CONFIRMATION</b> before selling a pump or assuming the belt drives it alone. Gasket/seal and coolant in the audit. Hybrid pump never assumed same. Grey rows.'
+},
+{
+partId: 'radiator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Radiator — 2025 Hyundai Tucson Gas (Active Air Flap Ahead Of It)',
+oemBrand: 'Hyundai spec', oemPart: 'Radiator (each, by VIN/drive) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Radiator (each, by VIN/drive) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Radiator (each, by VIN/drive) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Aluminum-radiator coolant p.10-7; <b>active air flap p.6-60</b> sits in the airflow path and its malfunction can mimic cooling faults — check it before condemning the radiator. Core size, fan/condenser stack, 2WD/4WD and trailer-equipment splits not printed, HELD by VIN. 2022-2024 facelift interchange <b>NEEDS CONFIRMATION</b> (front end changed). Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine compartment p.9-4 and cooling-system inspection ch.9; fan count, shroud, motor and module integration not printed. Do not sell a bare motor until integration is confirmed, and audit the active air flap p.6-60 with any overheat complaint. Number HELD by VIN. Grey rows.'
+},
+{
+partId: 'radiator-hoses', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Radiator / Coolant Hoses — 2025 Hyundai Tucson 2.5L Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Coolant hoses (each, by position/VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Coolant hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Coolant hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ch.9: check radiator, coolant reservoir, <b>hoses and connections for leakage and damage</b>; vacuum hose inspected every 8,000 mi on schedule. Heater hoses and every disturbed clamp/seal belong in the job audit, not just the radiator pair. Single engine circuit here — the hybrid inverter circuit is a different book. Numbers HELD. Grey rows.'
+},
+{
+partId: 'alternator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Alternator — 2025 Hyundai Tucson 2.5L Gas (ISG Charging)',
+oemBrand: 'Hyundai spec', oemPart: 'Alternator (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Alternator (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Alternator (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Idle Stop and Go pp.6-49-6-54, <b>battery sensor calibration p.6-53</b>, battery pp.9-31-9-34 — charging complaints start with battery/sensor state, not a parts cannon. Output, pulley type and ISG-specific design not printed, HELD by VIN; hybrid has no equivalent assumption. Belt and tensioner audited together. Grey rows.'
+},
+{
+partId: 'starter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Hyundai Tucson 2.5L Gas (ISG Restarts)',
+oemBrand: 'Hyundai spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine Start/Stop button p.6-6, ISG restart conditions pp.6-49-6-54, vehicle auto-shut off p.6-10. An ISG car cycles its starter far more than a key-start car; starter design/rating not printed and HELD — never a generic 2.5L starter by engine code alone. Battery sensor calibration after battery work p.6-53. Grey rows.'
+},
+{
+partId: 'belt-tensioner', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Belt Tensioner — 2025 Hyundai Tucson 2.5L Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Drive belt tensioner (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Drive belt tensioner (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Drive belt tensioner (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Schedule ch.9: drive belts <b>inspect first at 48,000 mi/72 months, then every 8,000 mi/12 months; replace when cracks occur or tension is reduced excessively</b>. Explanation says check tension and adjust as necessary — automatic vs manual tensioner design is therefore <b>NEEDS CONFIRMATION</b>, not assumed. Live serpentine and water-pump belts are separate entries; tensioner/idlers audited per belt. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Hyundai Tucson Gas (87 AKI, E15 Max, 14.26 Gal)',
+oemBrand: 'Hyundai spec', oemPart: 'Unleaded 87 AKI or higher, E15 max — 14.26 US gal (54 L) tank',
+rows: [
+{ brand: 'Hyundai spec', part: 'Unleaded 87 AKI or higher, E15 max — 14.26 US gal (54 L) tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Unleaded 87 AKI or higher, E15 max — 14.26 US gal (54 L) tank', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.10-7 tank <b>14.26 US gal (54 L)</b>; pp.9-75-9-76: <b>unleaded 87 AKI (RON 91) or higher, never over 15% ethanol, no methanol, no E85, no leaded fuel, MMT not recommended</b>; TOP TIER recommended, one Hyundai detergent bottle every 8,000 mi/12 months if TOP TIER unavailable (schedule ch.9), no other additives. Hybrid 13.7 gal and PHEV 11 gal tanks are the separate book — tank size alone identifies the fence. Grey rows.'
+},
+{
+partId: 'fuel-filter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Fuel Filter — 2025 Hyundai Tucson Gas (Maintenance Free, Tank Air Filter Separate)',
+oemBrand: 'Hyundai spec', oemPart: 'Fuel filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Fuel filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Fuel filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ch.9 plainly: <b>fuel filter is considered maintenance free</b>, periodic inspection by fuel quality; replace immediately for flow restriction, surging, loss of power or hard starting. The <b>fuel tank air filter is a separate scheduled inspection item</b> — never merge the two into one filter sale. Location/integration and number HELD. Grey rows.'
+},
+{
+partId: 'fuel-pump', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Fuel Pump — 2025 Hyundai Tucson 2.5L Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Fuel pump module (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Fuel pump module (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Fuel pump module (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Maintenance-free filter and fuel lines/hoses/connections inspection ch.9; tank 54 L p.10-7. This book calls the engine G2.5 GDI p.10-2 but <b>never diagrams injection hardware</b> — high-pressure pump, rail and injector counts (including any port-injection side) are <b>NEEDS CONFIRMATION</b> from Hyundai service info, not built from the GDI badge. Pump, sender, seal and lock ring one audit, HELD. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Fuel Filler Cap — 2025 Hyundai Tucson Gas (Real Cap, Scheduled Inspection)',
+oemBrand: 'Hyundai spec', oemPart: 'Fuel filler cap (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Fuel filler cap (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Fuel filler cap (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fuel filler door pp.5-77-5-78 and schedule ch.9: <b>vapor hose, fuel filler cap and fuel tank inspected</b> — this car has a real cap, not a capless filler. Cap tether/seal and door actuator splits not printed, HELD by VIN. Grey rows.'
+},
+{
+partId: 'evap-canister', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Evaporative / ORVR System — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Canister/vapor components (by VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Canister/vapor components (by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Canister/vapor components (by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Emission control pp.9-73-9-74: crankcase, <b>evaporative including onboard refueling vapor recovery (ORVR)</b>, and exhaust systems; vapor hose and tank air filter on schedule ch.9. Component layout (canister, valves, filter position) not diagrammed and HELD for Hyundai service info. Grey rows.'
+},
+{
+partId: 'catalytic-converter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Catalytic Converter — 2025 Hyundai Tucson 2.5L Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Catalyst (each, by VIN/emissions) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Catalyst (each, by VIN/emissions) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Catalyst (each, by VIN/emissions) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Exhaust emission control p.9-74; metallic/silicone/ferrocene fuel additives can damage the catalyst p.9-76, leaded fuel banned p.9-75. Catalyst count/position, manifold integration and emissions certification not printed — HELD by VIN, both positions confirmed before selling one. Gaskets/hardware in the audit. Grey rows.'
+},
+{
+partId: 'exhaust-pipe', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Exhaust Pipe — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Exhaust pipe sections (each, by VIN/drive) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Exhaust pipe sections (each, by VIN/drive) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Exhaust pipe sections (each, by VIN/drive) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Schedule ch.9: <b>exhaust pipe and muffler inspected every 8,000 mi/12 months</b>. 4WD propeller shaft shares the tunnel (pp.6-45-6-48, shaft inspected on schedule), so 2WD/4WD routing is <b>NEEDS CONFIRMATION</b>, never assumed same. Hangers, gaskets and hardware audited. Grey rows.'
+},
+{
+partId: 'muffler', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Muffler — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Muffler (each, by VIN/drive) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Muffler (each, by VIN/drive) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Muffler (each, by VIN/drive) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Named with the exhaust pipe in the every-8,000-mi inspection, ch.9. No section drawing, tip/trim split or number in this book; facelift rear styling means 2022-2024 interchange <b>NEEDS CONFIRMATION</b>. Hangers and gasket with the job. Grey rows.'
+},
+{
+partId: 'cv-axle', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'CV Axles / Drive Shafts — 2025 Hyundai Tucson Gas (4WD Adds Propeller Shaft)',
+oemBrand: 'Hyundai spec', oemPart: 'Drive shaft (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Drive shaft (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Drive shaft (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ch.9: check <b>drive shaft, boots, clamps, rubber couplings and center-bearing rubber</b> for cracks/deterioration, repack grease if necessary; drive shaft and 4WD propeller shaft on schedule, severe inspect more frequently. Corners, 2WD/4WD and axle seals HELD by VIN. Grey rows.'
+},
+{
+partId: 'steering-rack', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Steering Gear Rack (MDPS) — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Steering rack/gear (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Steering rack/gear (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Steering rack/gear (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Motor Driven Power Steering p.5-41</b>, haptic steering-wheel warning, lane-following equipment ch.7; schedule ch.9 steering gear rack, linkage and boots inspected, free-play and boot/ball-joint checks in the explanations. Motor/ECU integration and ratio not printed, HELD; never a hydraulic rack. Alignment and driver-assistance calibration with the job. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Power Steering Fluid — 2025 Hyundai Tucson (None — Electric MDPS)',
+oemBrand: 'Hyundai spec', oemPart: 'No power steering fluid — MDPS electric steering',
+rows: [
+{ brand: 'Hyundai spec', part: 'No power steering fluid — MDPS electric steering', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'No power steering fluid — MDPS electric steering', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'MDPS p.5-41 and no steering fluid anywhere in the p.10-7 lubricants table: <b>there is nothing to buy or flush</b>. A catalog power-steering pump, hose or fluid for a 2025 Tucson gas is a wrong part. Grey placeholders.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Rear Brake Rotors — 2025 Hyundai Tucson Gas (Pair, EPB)',
+oemBrand: 'Hyundai spec', oemPart: 'Rear rotors (pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Rear rotors (pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Rear rotors (pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Disc brakes with wear indicators p.6-29, discs/pads/calipers/rotors inspected ch.9 (pads, disc and rotor for excessive wear, calipers for leakage). Diameter, thickness and trim/drive splits not printed, HELD; live front rotors do not prove the rear. EPB service procedure from Hyundai service info. Grey rows.'
+},
+{
+partId: 'brake-caliper', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Brake Calipers — 2025 Hyundai Tucson Gas (By Corner, EPB Rear)',
+oemBrand: 'Hyundai spec', oemPart: 'Caliper (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Caliper (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Caliper (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Calipers checked for fluid leakage ch.9; <b>Electronic Parking Brake pp.6-29-6-32</b> plus Auto Hold — rear calipers are not plain hydraulic units to swap by habit, and the ch.9 parking-brake explanation still says inspect cables, boilerplate that does not prove cable hardware. Piston size, bracket and EPB motor integration HELD. Seals, boots, pins per corner. Grey rows.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Electronic Parking Brake — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'EPB actuator/caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'EPB pp.6-29-6-32, Auto Hold p.6-33; no hand lever in the US gas book (the UK book lever is a different market). Service/retract procedure and actuator integration HELD for Hyundai service info — do not force pistons. Grey rows.'
+},
+{
+partId: 'front-suspension-strut', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Front Struts — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Front strut (each / pair, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Front strut (each / pair, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Front strut (each / pair, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Suspension mounting bolts inspected every 8,000 mi and retightened to specified torque, ch.9; wheel sizes 17/18/19 p.10-4 and 2WD/4WD heights differ p.10-2 (65.15 vs 66.33 in), so damping/spring splits by drive and wheel are <b>NEEDS CONFIRMATION</b>. Mounts, bearings, boots and bump stops audited; alignment with the job. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Suspension bolts ch.9; 4WD rear driveline and different ride height p.10-2 mean 2WD/4WD shocks are not assumed same. No electronic suspension claimed for the US gas car in this book (that section appears in the hybrid book). Mounts and hardware audited, numbers HELD. Grey rows.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Wheel Hubs / Bearings — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Hub assembly (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Hub assembly (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Hub assembly (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'TPMS pp.8-8-8-13, ABS/ESC ch.6, lug torque 79-94 lbf-ft p.10-4. Driven vs non-driven rear corners (2WD/4WD), speed-sensor integration and axle-nut hardware not printed and HELD by VIN; one-time-use hardware confirmed from service info. Grey rows.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'A/C Compressor Oil — 2025 Hyundai Tucson Gas (PAG, 100 g System)',
+oemBrand: 'Hyundai spec', oemPart: 'PAG compressor lubricant — 3.53 plus/minus 0.35 oz (100 plus/minus 10 g) system',
+rows: [
+{ brand: 'Hyundai spec', part: 'PAG compressor lubricant — 3.53 plus/minus 0.35 oz (100 plus/minus 10 g) system', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'PAG compressor lubricant — 3.53 plus/minus 0.35 oz (100 plus/minus 10 g) system', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.10-5: <b>R-1234yf 21.16 plus/minus 0.88 oz (600 plus/minus 25 g), compressor lubricant PAG 3.53 plus/minus 0.35 oz (100 plus/minus 10 g)</b> — the live 2022-2025 refrigerant entry prints 550 g and 120 cc, a facelift conflict flagged for correction. PAG viscosity/grade not printed, HELD; oil by component from service info, never the whole system charge into one part. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Fuses — 2025 Hyundai Tucson Gas (Instrument Panel Plus Engine Compartment)',
+oemBrand: 'Hyundai spec', oemPart: 'Fuses/relays (each, by position) — ratings by panel description',
+rows: [
+{ brand: 'Hyundai spec', part: 'Fuses/relays (each, by position) — ratings by panel description', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Fuses/relays (each, by position) — ratings by panel description', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fuses pp.9-48-9-58: instrument panel replacement, engine compartment panel replacement, then the <b>fuse panel description pp.9-51-9-58</b> — ratings read from that description and the covers, never guessed or uprated. Hybrid high-voltage fusing is the separate book. Grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Spare Tire / Tire Mobility Kit — 2025 Hyundai Tucson Gas (If Equipped)',
+oemBrand: 'Hyundai spec', oemPart: 'Compact spare T135/90 D17 if equipped, else Tire Mobility Kit (each, by VIN)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Compact spare T135/90 D17 if equipped, else Tire Mobility Kit (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Compact spare T135/90 D17 if equipped, else Tire Mobility Kit (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.10-4: <b>compact spare T135/90 D17 on 4.0B x 17, 60 psi, marked if equipped</b>; ch.8 covers BOTH flat-tire-with-spare (jack and tools) and flat-tire-with-Tire-Mobility-Kit, so equipment by VIN decides what the car carries — never sell a spare or a kit by trim guess. Road tires 235/65R17, 235/60R18, 235/55R19 at 35 psi p.10-4 are the live entry. Grey rows.'
+},
+{
+partId: 'headlight-assembly', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Headlight Assemblies — 2025 Hyundai Tucson Gas (All LED Front, Facelift)',
+oemBrand: 'Hyundai spec', oemPart: 'Headlight assembly (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Headlight assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Headlight assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.10-3 front is <b>entirely LED: high, low, DRL/parking, turn, side marker, mirror repeater</b> — no serviceable front bulb, and facelift lamps make 2022-2024 interchange <b>NEEDS CONFIRMATION</b> at best. Replacement pp.9-59-9-61; High Beam Assist ch.5. Trim/module splits and aim HELD by VIN. Grey rows.'
+},
+{
+partId: 'tail-light-assembly', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Tail / Rear Lamp Assemblies — 2025 Hyundai Tucson Gas (Type A Bulb Or Type B LED)',
+oemBrand: 'Hyundai spec', oemPart: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.10-3: <b>Type A tail and tail/stop P21/5W, Type B LED; turn PY21W, reverse W16W, side marker PY21W or LED, plate W5W or LED, high-mounted stop LED</b>. Note reverse is <b>W16W for 2025</b> — the live 2022-2025 bulbs entry says P21W, flagged. Glove box lamp prints W5W at 10 W, a book inconsistency left as printed. Body/liftgate positions and type HELD by VIN. Grey rows.'
+},
+// Batch 865: Hyundai Tucson 2026 depth — built 2026-12-12.
+{
+partId: 'engine-specs', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Hyundai Tucson 2.5L Smartstream G2.5 GDI/MPI (SE, SEL, SEL Plus, XRT, SEL Premium, Limited — 187 hp)',
+oemBrand: 'Hyundai', oemPart: 'Smartstream G2.5 GDI/MPI, 2.5L inline-4, DOHC 16-valve, 13.0:1 — 187 hp at 6,100 rpm, 178 lb-ft at 4,000 rpm',
+rows: [
+{ brand: 'Hyundai', part: 'Smartstream G2.5 GDI/MPI, 2.5L inline-4, DOHC 16-valve, 13.0:1 — 187 hp at 6,100 rpm, 178 lb-ft at 4,000 rpm', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Smartstream G2.5 GDI/MPI, 2.5L inline-4, DOHC 16-valve, 13.0:1 — 187 hp at 6,100 rpm, 178 lb-ft at 4,000 rpm', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified on Hyundai USA\'s official 2026 Tucson compare-specs page (hyundaiusa.com), read first-hand this run: <b>2.5L inline-4, DOHC 16-valve, compression 13.0:1, 187 hp at 6,100 rpm, 178 lb-ft at 4,000 rpm, GDI with MPI, 8-speed automatic with SHIFTRONIC, FWD or HTRAC AWD</b>. EPA per Hyundai: FWD 25/33/28 mpg, AWD 24/30/26; towing 2,750 lb with trailer brakes, 1,650 lb without. Dimensions from the same Hyundai page: length 182.7 in, width 73.4 in, wheelbase 108.5 in. Displacement 2,497 cc and bore x stroke 88.5 x 101.5 mm with firing order 1-3-4-2 are <b>carried</b> from this catalog\'s live 2022-2024 Tucson engine-specs entry (the 2026 Hyundai USA page prints displacement in litres only). <b>2027 trap:</b> the all-new 2027 Tucson drops this engine for a 1.6L turbo — do not use 2027 pages for a 2026 car. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Hyundai Tucson 2.5L (Full Synthetic SAE 0W-20, 5.8 L / 6.13 US qt — Verified in the 2026 Owner Manual)',
+oemBrand: 'Hyundai spec', oemPart: 'Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 — 6.13 US qt (5.8 L) drain and refill',
+rows: [
+{ brand: 'Hyundai spec', part: 'Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 — 6.13 US qt (5.8 L) drain and refill', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 — 6.13 US qt (5.8 L) drain and refill', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026: the 2026 US Tucson owner\'s manual lubricants table specifies Smartstream G2.5 GDI drain and refill 6.13 US qt (5.8 L), SAE 0W-20, API SN PLUS/SP or ILSAC GF-6, full synthetic</b> — confirmed in transcriptions of that US manual read first-hand this run (the same figures print in Hyundai\'s official NX4a webhelp for this engine family). Schedule (2026 US manual): oil and filter every <b>8,000 miles or 12 months</b> normal, <b>5,000 miles or 6 months</b> severe (conditions D, H, I, L for oil); a lower-grade oil puts the car on the severe interval. Hyundai warns oil of any other viscosity may cause engine damage. Never add oil additives. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Hyundai Tucson 2.5L (Cartridge 26350-2S000 — Carried from the Live Catalog Maker-Verified NX4 Entry)',
+oemBrand: 'Hyundai', oemPart: '26350-2S000 cartridge service kit',
+rows: [
+{ brand: 'Hyundai', part: '26350-2S000 cartridge service kit', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '26350-2S000 cartridge service kit', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the owner\'s manual prints no oil-filter number, so this entry carries <b>26350-2S000</b> (current kit may say 26350-2S001) from this catalog\'s live 2022-2025 Tucson 2.5L entry, where it is verified for the Tucson 2.5L in ECOGARD maker data and Purolator application data — the 2026 car is the same NX4 hardware, but the number is labelled carried, not 2026-book-verified; confirm by VIN. Cartridge service kit — drain the housing cap first. <b>Traps:</b> the old Tucson spin-on 26300-35505 does NOT fit, and the Hybrid cartridge 26350-2M000 is different. Changed with the oil at every 8,000-mile / 12-month service (5,000 / 6 severe). Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Hyundai Tucson 2.5L (28113-L1000 — Carried from the Live Catalog; Maker Data Names Tucson 2022-2026)',
+oemBrand: 'Hyundai', oemPart: '28113-L1000',
+rows: [
+{ brand: 'Hyundai', part: '28113-L1000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '28113-L1000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the manual prints no air-filter number; <b>28113-L1000</b> is carried from this catalog\'s live 2022-2025 Tucson 2.5L entry, whose companion notes Premium Guard maker data naming the Tucson <b>2022-2026</b> for this element — the strongest carry in this batch, still labelled carried because no 2026 Hyundai page was read naming it; confirm by VIN and match the panel that comes out. <b>Traps:</b> the old Tucson 28113-D3300 does NOT fit, and the Hybrid takes 28113-L5100. Schedule (2026 US manual): inspect at 8,000 and 16,000 miles, replace at <b>24,000 miles</b>. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Hyundai Tucson 2.5L (Set of 4 — Hyundai 18871-11070 Carried; Replace at 96,000 Miles Verified)',
+oemBrand: 'Hyundai', oemPart: '18871-11070 (set of 4)',
+rows: [
+{ brand: 'Hyundai', part: '18871-11070 (set of 4)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '18871-11070 (set of 4)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Interval verified for 2026 (US manual normal schedule): replace at 96,000 miles</b>; severe conditions A, B, F, G, H, I, K shorten it. <b>Number carried, stated plainly:</b> <b>18871-11070</b> is carried from this catalog\'s live 2022-2025 Tucson 2.5L entry, where Hyundai dealer-catalog data assigns it to the 2.5L GDI car for 2022-2026; the owner\'s manual prints no plug number, so it is labelled carried for 2026. <b>Conflict disclosed in the live entry and kept:</b> some guides print 18875-08085 for the 2.5L — Hyundai assigns that number to the 1.6T Hybrid; do not order it for this car. Iridium plugs ship pre-gapped; verify, do not bend the fine-wire tip. Buy genuine plugs from a reputable seller — counterfeit iridium is judged on seller evidence, never price alone. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Hyundai Tucson 2.5L (Phosphate-Based Ethylene Glycol — Type and Schedule Verified; Capacity HELD on Conflicting Hyundai Figures)',
+oemBrand: 'Hyundai spec', oemPart: 'Phosphate-based ethylene glycol coolant for aluminum radiator — capacity HELD, see companion',
+rows: [
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol coolant for aluminum radiator — capacity HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol coolant for aluminum radiator — capacity HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Type and schedule verified for 2026:</b> phosphate-based ethylene glycol coolant for aluminum radiator; first replacement at <b>120,000 miles or 120 months</b>, then every <b>24,000 miles or 24 months</b> (2026 US manual schedule). <b>Capacity HELD honestly:</b> Hyundai figures conflict — the 2022 US NX4 manual prints 10.11 US qt (9.57 L), a 2026-model coolant guide prints 8.99 US qt, the live 2025 Tucson thermostat entry prints an 8.99 qt system, and the global 2026 NX4 book prints 8.1 L for G2.5 GDI. No single figure is headlined rather than guessed; fill by the reservoir level procedure and confirm against the 2026 US book in the car. Top up with deionized, distilled or soft water only, never hard water, alcohol or methanol coolant. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Hyundai Tucson 2.5L (8-Speed Automatic — ATF SP-IV, 6.5 L — Carried from the Live Catalog US-Manual Entry)',
+oemBrand: 'Hyundai spec', oemPart: 'ATF SP-IV (MICHANG / SK / NOCA / Hyundai Genuine) — 6.87 US qt (6.5 L) total capacity',
+rows: [
+{ brand: 'Hyundai spec', part: 'ATF SP-IV (MICHANG / SK / NOCA / Hyundai Genuine) — 6.87 US qt (6.5 L) total capacity', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'ATF SP-IV (MICHANG / SK / NOCA / Hyundai Genuine) — 6.87 US qt (6.5 L) total capacity', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>ATF SP-IV, total capacity 6.87 US qt (6.5 L)</b> is carried from this catalog\'s live Tucson entries sourced to Hyundai\'s official US NX4a webhelp lubricants table; the 2026 US manual page itself was not paged directly this run, so the spec is labelled carried for 2026. <b>Schedule verified for 2026:</b> the normal chart reads <b>no check, no service required</b>; the severe chart calls for replacement every <b>60,000 miles</b> (conditions A, C, E, F, G, H, I, K). This is total capacity — a service fill is partial. <b>Trap:</b> the Hybrid\'s SP4M-1 is a different fluid spec — do not cross-fill. Grey rows.'
+},
+{
+partId: 'serpentine-belt', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Serpentine Belt (Main Drive Belt) — 2026 Hyundai Tucson 2.5L (25212-2S000, 6PK1080 — Carried from the Live Catalog)',
+oemBrand: 'Hyundai', oemPart: '25212-2S000 (6PK1080)',
+rows: [
+{ brand: 'Hyundai', part: '25212-2S000 (6PK1080)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '25212-2S000 (6PK1080)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>25212-2S000, 6-rib 1080 mm (6PK1080)</b> is carried from this catalog\'s live 2022-2025 Tucson 2.5L entry (OE-replacement data names the Smartstream 2.5 cars including the Tucson); the manual prints no belt number. Schedule (2026 US manual): drive belts first inspected at <b>48,000 miles or 72 months</b>, then every 8,000 miles or 12 months. <b>Do not stop at this belt:</b> this engine runs a second, separate water-pump belt (25212-2S050, own entry) that most listings never mention — replace both together. Grey rows.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Water Pump Drive Belt — 2026 Hyundai Tucson 2.5L (25212-2S050 — Carried from the Live Catalog)',
+oemBrand: 'Hyundai', oemPart: '25212-2S050',
+rows: [
+{ brand: 'Hyundai', part: '25212-2S050', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '25212-2S050', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>25212-2S050</b>, the 2.5L\'s separate stretch water-pump drive belt, is carried from this catalog\'s live 2022-2025 Tucson entry; the manual prints no belt number. This belt is routinely missed because the main serpentine belt (25212-2S000, own entry) is the only one most catalogs headline — inspect and replace the pair together at the drive-belt inspection points (first at 48,000 miles or 72 months per the 2026 schedule). Grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Ignition Coils — 2026 Hyundai Tucson 2.5L (27300-2S000 — Carried from the Live Catalog)',
+oemBrand: 'Hyundai', oemPart: '27300-2S000',
+rows: [
+{ brand: 'Hyundai', part: '27300-2S000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '27300-2S000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> one pencil coil per cylinder (4 total); <b>27300-2S000</b> is carried from this catalog\'s live 2022-2025 Tucson 2.5L entry, where Hyundai/Kia parts data names it for the Tucson 2.5L. <b>Trap kept from the live entry:</b> some listings cross this application to UF764 — that Standard number belongs to the older 27300-2GGA0 coil (2.0/2.4 cars); order by the Hyundai number. The Hybrid coil number is held (own entry). Grey rows.'
+},
+{
+partId: 'fuel', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Hyundai Tucson 2.5L (Unleaded 87 AKI, E15 Max — 14.3 US gal Tank, Verified on Hyundai USA)',
+oemBrand: 'Hyundai spec', oemPart: 'Unleaded gasoline AKI 87 or higher (RON 91) — tank 14.3 US gal (54 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Unleaded gasoline AKI 87 or higher (RON 91) — tank 14.3 US gal (54 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Unleaded gasoline AKI 87 or higher (RON 91) — tank 14.3 US gal (54 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Hyundai USA\'s official 2026 Tucson compare-specs page, read first-hand this run: fuel tank capacity 14.3 gal</b> for every gas trim. Fuel grade: unleaded <b>87 AKI (RON 91) or higher</b>, ethanol up to 15 percent allowed, no methanol, no leaded fuel — the requirement carried in this catalog\'s live Tucson fuel entries from the US manual\'s Fuel requirements chapter and unchanged for the NX4 facelift. <b>Trap:</b> premium is not required for the 2.5L, and the Hybrid (13.7 gal) and Plug-In Hybrid (11.1 gal) tanks are smaller, different units (own entries). Additive: one bottle every 8,000 miles if TOP TIER detergent gasoline is not used regularly. No fuel part number exists. Grey rows.'
+},
+{
+partId: 'thermostat', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Thermostat / Integrated Thermal Management (ITM) Module — 2026 Hyundai Tucson 2.5L (HELD — No 2026 Number Verified)',
+oemBrand: 'Hyundai', oemPart: 'Thermostat / ITM module (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Hyundai', part: 'Thermostat / ITM module (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Thermostat / ITM module (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD, counted:</b> there is no separate thermostat on this engine — temperature control lives inside the Integrated Thermal Management (ITM) module. This catalog\'s live entries verify revised module numbers only for 2022-2023 (25600-2S001QQH, with a later 25600-2S650QQH revision) and hold the number for 2024-2025; <b>no 2026 module number was verified from a Hyundai primary source this run, so none is printed</b>. Confirm by VIN at a Hyundai parts counter — revision matters on this part. The 2026 cooling-system figures that are verified (coolant type and 120,000-mile first change) are in the coolant entry. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-specs', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Hyundai Tucson Hybrid 1.6L Turbo (231 hp Combined, 270 V / 1.49 kWh)',
+oemBrand: 'Hyundai', oemPart: 'Smartstream G1.6 T-GDI HEV — 1.6L turbo inline-4, 10.5:1, 231 hp / 271 lb-ft combined',
+rows: [
+{ brand: 'Hyundai', part: 'Smartstream G1.6 T-GDI HEV — 1.6L turbo inline-4, 10.5:1, 231 hp / 271 lb-ft combined', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Smartstream G1.6 T-GDI HEV — 1.6L turbo inline-4, 10.5:1, 231 hp / 271 lb-ft combined', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified on Hyundai USA\'s official 2026 Tucson compare-specs page, read first-hand this run: <b>1.6L turbo inline-4, 178 hp at 5,500 rpm / 195 lb-ft at 1,500-4,500 rpm, compression 10.5:1; permanent-magnet motor 47.7 kW (64 hp) at 1,800-2,100 rpm / 195 lb-ft; lithium-ion battery 270 V, 1.49 kWh, 64 kW output; combined 231 hp / 271 lb-ft; 6-speed automatic; FWD or HTRAC AWD</b>. EPA per Hyundai: FWD up to 38 combined, AWD 36-38 combined by trim; towing 2,000 lb with trailer brakes. Trims: SE, SEL, SEL Convenience, Limited, Night. Displacement 1,598 cc is carried from this catalog\'s live hybrid entries (Hyundai USA prints litres only). <b>2027 trap:</b> the 2027 hybrid is quoted at 233 hp — not this car. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Hyundai Tucson Hybrid and Plug-In Hybrid (Full Synthetic SAE 0W-20, 4.8 L / 5.07 US qt — Verified in the 2026 (P)HEV Manual)',
+oemBrand: 'Hyundai spec', oemPart: 'Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 — 5.07 US qt (4.8 L) drain and refill',
+rows: [
+{ brand: 'Hyundai spec', part: 'Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 — 5.07 US qt (4.8 L) drain and refill', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 — 5.07 US qt (4.8 L) drain and refill', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Tucson Hybrid owner\'s manual Recommended lubricants and capacities table (book NX4e PHEV), read first-hand this run: engine oil drain and refill 4.8 L, SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> (the US-unit figure 5.07 US qt prints in the US 2025 PHEV book of the same manual family and in transcriptions of the US 2026 book read this run). One fill serves both the Hybrid and the Plug-In Hybrid. Schedule: every <b>8,000 miles or 12 months</b> normal, <b>5,000 miles or 6 months</b> severe (D, H, I, L). <b>Market trap in the book itself:</b> the same table prints SAE 5W-30 ACEA A5/B5 for the Middle East only — US cars take 0W-20. <b>Trap:</b> never fill a hybrid to the gas car\'s 5.8 L. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Hyundai Tucson Hybrid and Plug-In Hybrid (Cartridge 26350-2M000 — Carried from the Live Catalog Maker-Verified Entry)',
+oemBrand: 'Hyundai', oemPart: '26350-2M000 cartridge service kit',
+rows: [
+{ brand: 'Hyundai', part: '26350-2M000 cartridge service kit', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '26350-2M000 cartridge service kit', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the manual prints no filter number; <b>26350-2M000</b> is carried from this catalog\'s live 2022-2025 Tucson Hybrid entry, where WIX WL10473 application data names the Tucson Hybrid/PHEV year by year — labelled carried for 2026, confirm by VIN. Cartridge service kit — drain the housing cap first; the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L cartridge 26350-2S000 does NOT fit this engine. Changed with the oil every 8,000 miles / 12 months (5,000 / 6 severe). Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Hyundai Tucson Hybrid and Plug-In Hybrid (28113-L5100 — Carried from the Live Catalog)',
+oemBrand: 'Hyundai', oemPart: '28113-L5100',
+rows: [
+{ brand: 'Hyundai', part: '28113-L5100', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '28113-L5100', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the manual prints no air-filter number; <b>28113-L5100</b>, the hybrid-only element, is carried from this catalog\'s live 2022-2025 Tucson Hybrid entry (cross data also shows an alternate 28113-P0400 for the same hybrid filter — it is not a fits-all-Tucsons number). Labelled carried for 2026; confirm by VIN and match the panel that comes out. <b>Trap:</b> the gas car\'s 28113-L1000 does NOT fit the hybrid intake. Schedule (2026 (P)HEV manual): inspect at each service, replace at <b>24,000 miles</b>. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Hyundai Tucson Hybrid and Plug-In Hybrid (Set of 4 — Hyundai 18875-08085 Carried; Replace at 48,000 Miles Verified)',
+oemBrand: 'Hyundai', oemPart: '18875-08085 (NGK SILZKR8J8GS, set of 4)',
+rows: [
+{ brand: 'Hyundai', part: '18875-08085 (NGK SILZKR8J8GS, set of 4)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '18875-08085 (NGK SILZKR8J8GS, set of 4)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — one per cylinder. <b>Interval verified for 2026 ((P)HEV manual schedule): replace at 48,000 miles</b> — half the gas car\'s 96,000-mile interval. <b>Number carried, stated plainly:</b> <b>18875-08085 (NGK SILZKR8J8GS, NGK 95077)</b> is carried from this catalog\'s live 2022-2025 Tucson Hybrid/PHEV entry, where NGK maker fitment names the Tucson NX4 1.6 T-GDi Hybrid and Plug-in-Hybrid by name and Hyundai dealer-catalog data assigns the same number. <b>Trap kept from the live entry:</b> the old TL-generation 1.6T plug SILZKR8E8G is listed against this car in error — the NX4 fitment governs. Buy genuine plugs from a reputable seller — counterfeit iridium is judged on seller evidence, never price alone. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Hyundai Tucson Hybrid and Plug-In Hybrid (Phosphate-Based Ethylene Glycol, 7.70 L — Verified in the 2026 (P)HEV Manual)',
+oemBrand: 'Hyundai spec', oemPart: 'Phosphate-based ethylene glycol coolant — 8.18 US qt (7.70 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol coolant — 8.18 US qt (7.70 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol coolant — 8.18 US qt (7.70 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Tucson Hybrid manual lubricants table, read first-hand this run: engine coolant 7.70 L, mixture of antifreeze and water (phosphate-based ethylene glycol coolant for aluminum radiator)</b>; the US-unit figure 8.18 US qt prints in the US 2025 PHEV book of the same family. Schedule: first replacement at <b>120,000 miles or 120 months</b>, then every <b>24,000 miles or 24 months</b>. <b>Conflict disclosed:</b> this catalog\'s live 2022-2025 hybrid coolant entry prints 4.95 US qt (4.69 L) from the pre-facelift US hybrid book — the facelift book\'s 7.70 L figure governs the 2026 car and the two must not be blended; the live entry should be checked at merge. The separate inverter loop has its own entry — service BOTH circuits. Top up with deionized, distilled or soft water only. Grey rows.'
+},
+{
+partId: 'ev-system-coolant', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Inverter Coolant — 2026 Hyundai Tucson Hybrid (HEV Loop, 1.66 L — Verified in the 2026 (P)HEV Manual; PHEV Loop Has Its Own Entry)',
+oemBrand: 'Hyundai spec', oemPart: 'Phosphate-based ethylene glycol coolant — HEV inverter loop 1.75 US qt (1.66 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol coolant — HEV inverter loop 1.75 US qt (1.66 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol coolant — HEV inverter loop 1.75 US qt (1.66 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Tucson Hybrid manual lubricants table, read first-hand this run: inverter coolant, HEV 1.66 L</b> (US figure 1.75 US qt in the US book of the same family), same phosphate-based ethylene glycol classification as the engine loop. Schedule matches the engine coolant: first change at <b>120,000 miles or 120 months</b>, then every <b>24,000 miles or 24 months</b>. <b>Split trap:</b> the Plug-In Hybrid\'s inverter loop is far bigger (6.4 L, dealer-handled — own entry under the Plug-In Hybrid scope); do not fill an HEV to the PHEV figure or the reverse. <b>Conflict disclosed:</b> the live 2022-2025 entry prints 5.23 US qt (4.95 L) for the inverter loop from the pre-facelift book — the 2026 book\'s 1.66 L governs here. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Hyundai Tucson Hybrid and Plug-In Hybrid (6-Speed Automatic — ATF SP4M-1, 6.0 L, Verified in the 2026 (P)HEV Manual)',
+oemBrand: 'Hyundai spec', oemPart: 'ATF SP4M-1 (MICHANG / SK / S-OIL / Hyundai Genuine) — 6.34 US qt (6.0 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'ATF SP4M-1 (MICHANG / SK / S-OIL / Hyundai Genuine) — 6.34 US qt (6.0 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'ATF SP4M-1 (MICHANG / SK / S-OIL / Hyundai Genuine) — 6.34 US qt (6.0 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Tucson Hybrid manual lubricants table, read first-hand this run: automatic transmission fluid 6.0 L — MICHANG ATF SP4M-1, SK ATF SP4M-1, S-OIL ATF SP4M-1, Hyundai genuine ATF SP4M-1.</b> Schedule (2026 (P)HEV manual): <b>no check, no service required</b> on the normal chart. Total capacity — a service fill is partial. <b>Trap:</b> the gas car\'s ATF SP-IV is a different spec; never cross-fill the two gearboxes. Grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Battery Pack — 2026 Hyundai Tucson Hybrid (270 V Lithium-Ion, 1.49 kWh — System Verified; Service Numbers HELD)',
+oemBrand: 'Hyundai', oemPart: 'Lithium-ion polymer traction battery — 270 V, 1.49 kWh, 64 kW output; service numbers HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Lithium-ion polymer traction battery — 270 V, 1.49 kWh, 64 kW output; service numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Lithium-ion polymer traction battery — 270 V, 1.49 kWh, 64 kW output; service numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified on Hyundai USA\'s official 2026 compare-specs page, read first-hand this run: <b>lithium-ion battery, 270 Volt, system capacity 1.49 kWh, power output 64 kW</b>, paired with the 47.7 kW (64 hp) motor. <b>Service numbers held honestly:</b> no traction-battery part number was verified from a Hyundai primary source for 2026, so none is printed — pack service is dealer work, by VIN. The 12V auxiliary battery is a separate, normal service item (own unscoped entry). Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'HSG Belt (Hybrid Starter and Generator) — 2026 Hyundai Tucson Hybrid and Plug-In Hybrid (Schedule Verified; Belt Number HELD)',
+oemBrand: 'Hyundai', oemPart: 'HSG belt (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Hyundai', part: 'HSG belt (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'HSG belt (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Schedule verified for 2026 ((P)HEV manual): the HSG (Hybrid Starter and Generator) belt is inspected at every 8,000-mile / 12-month service and replaced at 64,000 miles or 48 months</b> (severe use shortens it). <b>Number held honestly:</b> no HSG belt part number was verified from a Hyundai primary source this run — this catalog\'s live hybrid belt data conflicts in the sources it checked, so none is printed rather than guessed. Confirm by VIN. A worn HSG belt strands the hybrid system even with a healthy traction battery — do not skip the inspections. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Hyundai Tucson Hybrid (Unleaded 87 AKI — 13.7 US gal Tank, Verified on Hyundai USA)',
+oemBrand: 'Hyundai spec', oemPart: 'Unleaded gasoline AKI 87 or higher (RON 91) — tank 13.7 US gal (52 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Unleaded gasoline AKI 87 or higher (RON 91) — tank 13.7 US gal (52 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Unleaded gasoline AKI 87 or higher (RON 91) — tank 13.7 US gal (52 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Hyundai USA\'s official 2026 compare-specs page, read first-hand this run: Hybrid fuel tank capacity 13.7 gal</b> (the (P)HEV manual prints fuel HEV 52 L). Same fuel requirement as the gas car: unleaded <b>87 AKI or higher</b>, ethanol up to 15 percent, no methanol; additive every 8,000 miles if TOP TIER gasoline is not used regularly. Total range per Hyundai: 520 miles FWD or AWD on the SE. <b>Traps:</b> the gas tank is 14.3 gal and the Plug-In Hybrid tank is 11.1 gal — three different tanks on one nameplate (own entries). No fuel part number exists. Grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Ignition Coils — 2026 Hyundai Tucson Hybrid and Plug-In Hybrid (HELD — OE Cross Number Not Verified)',
+oemBrand: 'Hyundai', oemPart: 'Ignition coils (set of 4, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Hyundai', part: 'Ignition coils (set of 4, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Ignition coils (set of 4, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD, counted:</b> one pencil coil per cylinder (4 total). This catalog\'s live Tucson ignition-coil entry covers the 2.5L only and states the Hybrid\'s maker application was confirmed but its OE cross number was not; <b>no hybrid coil number was verified from a Hyundai or coil-maker primary source this run, so none is printed</b>. Confirm by VIN — do not order the 2.5L\'s 27300-2S000 for this engine on assumption. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-specs', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Plug-In Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Hyundai Tucson Plug-In Hybrid 1.6L Turbo (SEL, Limited AWD — 268 hp Combined, 32-Mile Electric Range)',
+oemBrand: 'Hyundai', oemPart: 'Smartstream G1.6 T-GDI PHEV — 268 hp / 271 lb-ft combined, AWD, 6-speed automatic',
+rows: [
+{ brand: 'Hyundai', part: 'Smartstream G1.6 T-GDI PHEV — 268 hp / 271 lb-ft combined, AWD, 6-speed automatic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Smartstream G1.6 T-GDI PHEV — 268 hp / 271 lb-ft combined, AWD, 6-speed automatic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified on Hyundai USA\'s official 2026 Tucson Plug-in Hybrid page and compare-specs table, read first-hand this run: <b>combined 268 hp / 271 lb-ft; engine 178 hp at 5,500 rpm / 195 lb-ft at 1,500-4,500 rpm; motor 72 kW (97 hp) at 2,300-3,600 rpm / 224 lb-ft; battery lithium-ion 360 V, 13.8 kWh, 88 kW output; 32-mile all-electric range, 35 mpg combined on gasoline, 77 MPGe; HTRAC AWD standard; 6-speed automatic</b>. Trims for 2026: SEL and Limited, both AWD. <b>Conflicts disclosed:</b> some secondary pages print 252 hp for this car — Hyundai\'s own 268 hp governs and the 252 figure is rejected; reviews printing a smaller usable battery figure are describing usable capacity against Hyundai\'s 13.8 kWh system capacity — shown, never blended. <b>End-of-line note:</b> Hyundai has confirmed the PHEV does not continue to the US 2027 Tucson — 2026 is the last US year. Grey rows.'
+},
+{
+partId: 'ev-system-coolant', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Plug-In Hybrid', y0: 2026, y1: 2026,
+title: 'Inverter Coolant — 2026 Hyundai Tucson Plug-In Hybrid (PHEV Loop, 6.4 L — Dealer-Handled, Verified in the 2026 (P)HEV Manual)',
+oemBrand: 'Hyundai spec', oemPart: 'Phosphate-based ethylene glycol coolant — PHEV inverter loop 6.76 US qt (6.4 L), dealer-handled',
+rows: [
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol coolant — PHEV inverter loop 6.76 US qt (6.4 L), dealer-handled', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Phosphate-based ethylene glycol coolant — PHEV inverter loop 6.76 US qt (6.4 L), dealer-handled', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Tucson Hybrid manual lubricants table, read first-hand this run: inverter coolant PHEV (except Europe) 6.4 L, with the classification printed as contact a Hyundai authorised repairer / service partner</b> (US figure 6.76 US qt in the US book of the same family) — dealer work, not a driveway top-up. <b>Split trap:</b> the HEV loop on the same page is only 1.66 L (own entry); the PHEV loop also serves the bigger 13.8 kWh battery and 97 hp motor. The engine loop (7.70 L) is in the Hybrid-scope coolant entry and serves this car too. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Plug-In Hybrid', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Hyundai Tucson Plug-In Hybrid (Unleaded 87 AKI — 11.1 US gal Tank, Verified on Hyundai USA)',
+oemBrand: 'Hyundai spec', oemPart: 'Unleaded gasoline AKI 87 or higher (RON 91) — tank 11.1 US gal (42 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Unleaded gasoline AKI 87 or higher (RON 91) — tank 11.1 US gal (42 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Unleaded gasoline AKI 87 or higher (RON 91) — tank 11.1 US gal (42 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Hyundai USA\'s official 2026 compare-specs page, read first-hand this run: Plug-In Hybrid fuel tank capacity 11.1 gal</b> — the smallest tank on the nameplate, because the 13.8 kWh battery takes the space. Same 87 AKI unleaded requirement as the other powertrains. Total range per Hyundai data: about 420 miles combined. Charge port and cable: the PHEV carries a 7.2 kW on-board charger per Hyundai data feeds (about two hours on 240 V) — charging hardware is by VIN and no cable part number is printed here. Grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Plug-In Hybrid', y0: 2026, y1: 2026,
+title: 'Plug-In Hybrid Battery Pack — 2026 Hyundai Tucson PHEV (360 V Lithium-Ion, 13.8 kWh — System Verified; Service Numbers HELD)',
+oemBrand: 'Hyundai', oemPart: 'Lithium-ion traction battery — 360 V, 13.8 kWh, 88 kW output; service numbers HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Lithium-ion traction battery — 360 V, 13.8 kWh, 88 kW output; service numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Lithium-ion traction battery — 360 V, 13.8 kWh, 88 kW output; service numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified on Hyundai USA\'s official 2026 compare-specs page, read first-hand this run: <b>lithium-ion battery, 360 Volt, system capacity 13.8 kWh, power output 88 kW</b>, giving the 32-mile EPA electric range. <b>Service numbers held honestly:</b> no pack part number was verified from a Hyundai primary source for 2026, so none is printed — pack service is dealer work, by VIN. Reviews that print a lower usable-capacity figure are not contradicting the 13.8 kWh system capacity; the two measures are never blended here. Grey rows are placeholders only.'
+},
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Hyundai Tucson (97133-L1000 — Carried from the Live Catalog)',
+oemBrand: 'Hyundai', oemPart: '97133-L1000',
+rows: [
+{ brand: 'Hyundai', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Behind the glove box. <b>Carried, stated plainly:</b> <b>97133-L1000</b> (also cataloged as 97133-L0000 — one filter, two numbers) is carried from this catalog\'s live 2022-2025 Tucson entry, where ECOGARD and FRAM application data name the Tucson for it across both engines; the manual prints no cabin-filter number. Labelled carried for 2026; confirm by VIN. <b>Trap:</b> the old Tucson\'s 97133-D1000 does NOT fit this generation. Schedule (2026 US manuals): replace every <b>16,000 miles</b> (gas book) / 16,000 miles or 24 months ((P)HEV book). Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Hyundai Tucson (DOT-4 LV Spec — Replace at 48,000 Miles / 48 Months, Verified in the 2026 Manuals)',
+oemBrand: 'Hyundai spec', oemPart: 'SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO 4925 CLASS-6',
+rows: [
+{ brand: 'Hyundai spec', part: 'SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO 4925 CLASS-6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO 4925 CLASS-6', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Tucson Hybrid manual lubricants table, read first-hand this run: brake fluid SAE J1704 DOT-4 LV, ISO 4925 CLASS-6, FMVSS 116 DOT-4</b> (the gas book carries the same LV classification in this catalog\'s live NX4 entries). Schedule (2026 US manuals, both books): inspect every 8,000 miles or 12 months, <b>replace every 48,000 miles or 48 months</b>. <b>Trap:</b> plain DOT 3 from the old TL Tucson\'s allowance does NOT carry forward to this car — the NX4 spec is the low-viscosity DOT-4 LV. Fill between MIN and MAX on the reservoir. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Hyundai Tucson (58101-N9A10 Family — Carried from the Live Catalog Maker Cross)',
+oemBrand: 'Hyundai', oemPart: '58101-N9A10 (family 58101-N9A00 / -N9A11 / -N7A10 / -GIA60)',
+rows: [
+{ brand: 'Hyundai', part: '58101-N9A10 (family 58101-N9A00 / -N9A11 / -N7A10 / -GIA60)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '58101-N9A10 (family 58101-N9A00 / -N9A11 / -N7A10 / -GIA60)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the front pad family <b>58101-N9A10 / -N9A11 / -N7A10 / -GIA60</b> is carried from this catalog\'s live 2022-2025 Tucson entry, where Brembo\'s maker cross for P 30 140 groups those OE numbers in one NX4 front-axle family for the 325 mm vented disc; the manuals print no pad number. Labelled carried for 2026 — compare the shape against the old pads before fitting. On Hybrid/PHEV cars most wear is corrosion, not pad wear, because regenerative braking does the daily stopping — inspect the discs when the pads come off. Grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Hyundai Tucson (58302-N9A10 Family — Carried from the Live Catalog Maker Cross)',
+oemBrand: 'Hyundai', oemPart: '58302-N9A10 (family 58302-N9A00 / -N7A10 / -N7A60)',
+rows: [
+{ brand: 'Hyundai', part: '58302-N9A10 (family 58302-N9A00 / -N7A10 / -N7A60)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '58302-N9A10 (family 58302-N9A00 / -N7A10 / -N7A60)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the rear pad family <b>58302-N9A10 / -N9A00 / -N7A10 / -N7A60</b> is carried from this catalog\'s live 2022-2025 Tucson entry (Brembo P 30 139 family) for the NX4 rear axle with electronic parking brake; the manuals print no pad number. Labelled carried for 2026 — compare against the old pads and service the EPB correctly before compressing the rear calipers. Grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Hyundai Tucson (325 mm / 12.8 in Vented — Size Verified; OEM Disc Number HELD)',
+oemBrand: 'Hyundai', oemPart: '325 mm (12.8 in) vented front disc — OEM number HELD, see companion',
+rows: [
+{ brand: 'Hyundai', part: '325 mm (12.8 in) vented front disc — OEM number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '325 mm (12.8 in) vented front disc — OEM number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>the front disc is 325 mm (12.8 in), vented</b>: Hyundai USA\'s 2026 pages confirm 4-wheel discs with EPB across the lineup, and the 12.8 in front diameter prints in the 2026 specification data read this run, matching this catalog\'s live NX4 entry (rear disc 12.0 in). <b>Held:</b> Hyundai\'s 51712- disc number for the NX4 was not verified on a Hyundai catalog page this run, so none is printed. <b>Trap kept from the live entry:</b> maker catalogs widely list the 305 mm 51712-C1000 / -D7000 disc against Tucson — that is the old TL car\'s rotor and it does NOT fit this generation. Sold each; replace in axle pairs and measure your disc before ordering. Grey rows.'
+},
+{
+partId: 'tire', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Hyundai Tucson (235/65R17 / 235/60R18 / 235/55R19, 35 psi — Verified on Hyundai USA and in the 2026 Manual)',
+oemBrand: 'Hyundai spec', oemPart: '235/65 R17 on 7.0Jx17 / 235/60 R18 on 7.5Jx18 / 235/55 R19 on 7.5Jx19 — 35 psi (240 kPa) cold',
+rows: [
+{ brand: 'Hyundai spec', part: '235/65 R17 on 7.0Jx17 / 235/60 R18 on 7.5Jx18 / 235/55 R19 on 7.5Jx19 — 35 psi (240 kPa) cold', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: '235/65 R17 on 7.0Jx17 / 235/60 R18 on 7.5Jx18 / 235/55 R19 on 7.5Jx19 — 35 psi (240 kPa) cold', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified two ways this run:</b> Hyundai USA\'s official 2026 compare-specs table lists the tires by trim as <b>235/65 R17, 235/60 R18 and 235/55 R19</b> across gas, Hybrid and Plug-In Hybrid, and the 2026 US gas manual\'s Tires and wheels table (via the dealer transcription read this run) prints the same three sizes at <b>35 psi (240 kPa) cold, front and rear, at normal and maximum load</b>. The door-jamb placard on YOUR car governs if its size differs. Electrified cars carry a Tire Mobility Kit in place of a spare on Hyundai\'s table; gas cars carry the compact spare (own entry). Always replace tires in matching sets on AWD cars. Grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Spare Tire / Tire Mobility Kit — 2026 Hyundai Tucson (Gas: Compact Spare T135/90D17 at 60 psi; Electrified: Tire Mobility Kit)',
+oemBrand: 'Hyundai spec', oemPart: 'Compact spare T135/90 D17 on 4.0Bx17 if equipped, else Tire Mobility Kit',
+rows: [
+{ brand: 'Hyundai spec', part: 'Compact spare T135/90 D17 on 4.0Bx17 if equipped, else Tire Mobility Kit', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Compact spare T135/90 D17 on 4.0Bx17 if equipped, else Tire Mobility Kit', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Hyundai USA\'s official 2026 compare-specs table, read first-hand this run:</b> the compact temporary spare is standard on the gas trims, while Hybrid and Plug-In Hybrid cars carry the <b>Tire Mobility Kit</b> in place of a spare. Spare size and pressure <b>carried</b> from this catalog\'s live Tucson entries and the 2026 US gas manual transcription read this run: <b>T135/90 D17 at 60 psi (420 kPa) cold</b>. Check the spare (or the kit\'s sealant date) at every tire service — a flat spare or an expired kit is no spare at all. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Lug Nuts / Wheel Torque — 2026 Hyundai Tucson (79-94 lbf-ft, M12x1.5 — Verified in the 2026 Manual)',
+oemBrand: 'Hyundai spec', oemPart: 'Wheel lug nut torque 79-94 lbf-ft (11-13 kgf-m / 107-127 N-m), M12x1.5, 21 mm hex',
+rows: [
+{ brand: 'Hyundai spec', part: 'Wheel lug nut torque 79-94 lbf-ft (11-13 kgf-m / 107-127 N-m), M12x1.5, 21 mm hex', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Wheel lug nut torque 79-94 lbf-ft (11-13 kgf-m / 107-127 N-m), M12x1.5, 21 mm hex', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026:</b> the 2026 US gas manual\'s tire table prints wheel lug nut torque <b>79-94 lbf-ft (11-13 kgf-m, 107-127 N-m)</b> (dealer transcription of ownersmanual.hyundai.com read first-hand this run), and the 2026 Hybrid book\'s Tyres and wheels table prints the same 11-13 kgf-m figure. Thread <b>M12x1.5</b> with a 21 mm hex is carried from this catalog\'s live Tucson entries. <b>Known issue kept from the live entry:</b> factory two-piece capped lug nuts can swell until the factory wrench no longer fits — a solid one-piece M12x1.5 conical-seat nut is the permanent fix. Torque in a star pattern and re-check after 50-100 miles. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Hyundai Tucson (R-1234yf, 550 plus/minus 25 g — Carried from the Live Catalog; PAG Figure in Conflict, Disclosed)',
+oemBrand: 'Hyundai spec', oemPart: 'R-1234yf, 550 plus/minus 25 g (compressor lubricant PAG — see companion)',
+rows: [
+{ brand: 'Hyundai spec', part: 'R-1234yf, 550 plus/minus 25 g (compressor lubricant PAG — see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'R-1234yf, 550 plus/minus 25 g (compressor lubricant PAG — see companion)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>R-1234yf, 550 plus/minus 25 g</b> is carried from this catalog\'s live 2022-2025 Tucson A/C entry, sourced to the Tucson specification tables; the under-hood refrigerant label on YOUR car prints the same charge and governs. <b>Conflict disclosed:</b> the live entry prints PAG compressor lubricant 120 plus/minus 10 cc, while this catalog\'s live 2025 gas A/C-oil entry prints 100 plus/minus 10 g for the system — the two PAG figures are not blended here; charge refrigerant by grams and confirm oil by the compressor label. R-1234yf is mildly flammable and not interchangeable with R-134a fittings or oil — A/C service belongs to a certified technician. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: '12V Battery — 2026 Hyundai Tucson (Group 48 / H6 — Factory Labels Carried from the Live Catalog)',
+oemBrand: 'Hyundai', oemPart: 'Group 48 / H6 case — MF68L-DIN (68 Ah, 600 A) / AGM70L-DIN (70 Ah, 760 A) factory labels',
+rows: [
+{ brand: 'Hyundai', part: 'Group 48 / H6 case — MF68L-DIN (68 Ah, 600 A) / AGM70L-DIN (70 Ah, 760 A) factory labels', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Group 48 / H6 case — MF68L-DIN (68 Ah, 600 A) / AGM70L-DIN (70 Ah, 760 A) factory labels', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the <b>Group 48 / H6</b> fitment and the two factory label types — <b>MF68L-DIN</b> (68 Ah, RC 110, 600 A) in the earlier NX4 manuals and <b>AGM70L-DIN</b> (70 Ah, RC 120, 760 A) in the 2025 manual — are carried from this catalog\'s live 2022-2025 Tucson battery entry (Interstate application data names the Tucson for H6); no 2026 battery label was read first-hand this run. Match the TYPE on your old battery\'s label: an AGM car (stop-start / electrified trims) must get an AGM back, never a plain flooded downgrade. On Hybrid/PHEV cars the 12V battery is a normal service item separate from the traction pack. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Hyundai Tucson (CR2032 — Carried from the Live Catalog)',
+oemBrand: 'Hyundai', oemPart: 'CR2032',
+rows: [
+{ brand: 'Hyundai', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the smart key takes a <b>CR2032</b> coin cell, carried from this catalog\'s live 2022-2025 Tucson key-fob entry; the 2026 manual\'s smart-key battery page was not paged directly this run. One cell per fob. A weak fob battery shows up first as intermittent no-start-detected messages — swap the cell before diagnosing the car. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Exterior Light Bulbs — 2026 Hyundai Tucson (LED Front; Rear Bulb Type A or LED Type B — Carried, Cross-Checked on Hyundai USA)',
+oemBrand: 'Hyundai', oemPart: 'Rear Type A: tail/stop P21/5W, rear turn PY21W, reverse P21W, license W5W (front lamps LED)',
+rows: [
+{ brand: 'Hyundai', part: 'Rear Type A: tail/stop P21/5W, rear turn PY21W, reverse P21W, license W5W (front lamps LED)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Rear Type A: tail/stop P21/5W, rear turn PY21W, reverse P21W, license W5W (front lamps LED)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried with a 2026 cross-check:</b> Hyundai USA\'s official 2026 table, read first-hand this run, confirms <b>Bi-LED headlights and LED front turn signals on every trim, with taillights bulb-type on some trims and LED on others</b> — exactly the Type A / Type B split in this catalog\'s live Tucson bulb entry, from which the bulb list is carried: Type A rear — tail/stop <b>P21/5W</b>, rear turn <b>PY21W</b>, reverse <b>P21W</b>, license <b>W5W</b>; Type B rear lamps are LED assemblies. There is no replaceable front bulb. Check which rear lamp type your car has before ordering. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Hyundai Tucson (26 in Driver / 16 in Passenger Carried; Rear Size HELD)',
+oemBrand: 'Hyundai', oemPart: 'Front driver 650 mm (26 in), front passenger 400 mm (16 in) — rear HELD, see companion',
+rows: [
+{ brand: 'Hyundai', part: 'Front driver 650 mm (26 in), front passenger 400 mm (16 in) — rear HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Front driver 650 mm (26 in), front passenger 400 mm (16 in) — rear HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> front sizes <b>650 mm (26 in) driver / 400 mm (16 in) passenger</b> are carried from this catalog\'s live 2022-2025 Tucson entry (Bosch catalogue data for the Tucson IV). <b>Rear held:</b> secondary guides split between 11 in and 12 in for the NX4\'s hidden rear wiper and no primary source settled it this run — measure the blade on your car before ordering a rear. The wipers park hidden under the hood edge; use the manual\'s service position before lifting the arms. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Hyundai', model: 'Tucson', y0: 2026, y1: 2026,
+title: 'Fuses / Relays — 2026 Hyundai Tucson (Instrument Panel Plus Engine Compartment Panels — Carried from the Live 2025 Entry)',
+oemBrand: 'Hyundai', oemPart: 'Fuses/relays (each, by position) — ratings by panel description',
+rows: [
+{ brand: 'Hyundai', part: 'Fuses/relays (each, by position) — ratings by panel description', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Fuses/relays (each, by position) — ratings by panel description', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the two-panel layout (instrument panel plus engine compartment, ratings printed on each panel\'s own description label) is carried from this catalog\'s live 2025 Tucson gas fuses entry; the 2026 fuse pages were not paged directly this run. Always replace a fuse with the same rating printed on the panel label — a repeatedly blowing fuse is a fault to diagnose, not a bigger fuse. Grey rows.'
+}
+], [178,179,180,181,864,865,866,867,868,3889,3890,3891,3892,3893,3894,3895,3896,3897,3898,3899,3900,3901,3902,3903,5560,5561,5562,5563,5564,5565,5566,5567,5568,5569,5570,5571,5572,5573,5574,5575,5576,5577,5578,5579,7371,7372,7373,7374,7375,7376,7377,7378,7379,7380,7381,7382,7383,7384,7385,7386,7387,7388,7389,7390,7940,7941,7942,7943,7944,7945,7946,7947,7948,7949,7950,7951,7952,7953,7954,7955,7956,7957,7958,7959,13687,13688,13689,13690,13691,13692,13693,13694,13695,13696,13697,13698,13699,13700,13701,13702,13703,13704,13705,13706,13707,13708,13709,13710,13711,13712,13713,13714,13715,13716,13717,13718,13719,13720,16971,16972,16973,16974,16975,16976,16977,16978,16979,16980,16981,16982,16983,16984,16985,16986,16987,16988,16989,16990,16991,16992,16993,16994,16995,16996,16997,16998,16999,17000,17001,17002,17003,17004,17005,17006,17007,17008,17009,17010,17011,17012]);

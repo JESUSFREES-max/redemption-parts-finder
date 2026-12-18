@@ -1,0 +1,3176 @@
+RPF_REGISTER("honda|cr-v", [
+{
+partId: 'oil-filter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Oil Filter — 2017–2022 Honda CR-V (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02 (6-pack + drain washers)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/301489138519?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Same filter as the Civic and Accord on this page — Honda uses this one across most of its 4-cylinder engines.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Engine Air Filter — 2017–2022 Honda CR-V (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-5AA-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-5AA-A00', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/820300756245?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Honda (OEM)', part: '17220-5AA-A00', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0876XW82W?tag=redemptionm06-20' },
+{ brand: 'ECOGARD', part: 'XA10498', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B06VVNVDXH?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CA12050', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'EPAuto', part: 'GP050', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07MFB28F6?tag=redemptionm06-20' }
+]
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2020,
+title: 'Spark Plugs — 2017–2020 Honda CR-V (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-5PA-A01',
+rows: [
+{ brand: 'NGK', part: '95660', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/305213889935?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '95660 (4-Pack)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07FNW214T?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '12290-5PA-A01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/363856176880?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The factory NGK plug is the <b>ILZKAR8J8SY</b> (NGK 95660). Set of 4. This is the 1.5L turbo plug.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Cabin Air Filter — 2017–2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: '80292-TF0-G01',
+rows: [
+{ brand: 'Honda (OEM)', part: '80292-TF0-G01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407153964672?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407153964672?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ITESIER (Engine + Cabin Filter Kit)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DZY385G8?tag=redemptionm06-20' }
+],
+companion: 'Honda has superseded this filter — the current number is <b>80291-TF3-E01</b>; either fits. The filter sits behind the glove box and swaps out in minutes with no tools.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: '12V Battery — 2017–2022 Honda CR-V (1.5T)',
+oemBrand: 'BCI Group', oemPart: '51R',
+rows: [
+{ brand: 'Interstate', part: 'MTX-51R', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188233715223?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Interstate', part: 'M-51R', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'What group size is printed on your current battery\'s top label?',
+helpText: 'Honda genuinely fitted BOTH sizes to these CR-Vs across 2017–2022 (Interstate\'s application data lists 51R and H5 in the same range). The two are different shapes and do not interchange — the label on the battery in the car is the decider.',
+options: [
+{ label: '51R', useEntry: true },
+{ label: 'H5 (47)', oemBrand: 'BCI Group', oemPart: 'H5 (47)',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 47 (H5)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BXSPTMX2?tag=redemptionm06-20' },
+{ brand: 'Interstate', part: 'MTX-47/H5', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/186489583692?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+note: 'Later and start-stop-equipped CR-Vs take the H5 case, often as an EFB from the factory — the AGM above is the right replacement class.' }
+]
+},
+companion: 'If the label is unreadable, text De a photo of the battery at <a href="sms:13607728205">360-772-8205</a> and he\'ll read the size off it.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2026,
+title: 'Oil Filter — 2023–2026 Honda CR-V (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/265316176120?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The oil filter did NOT change for this generation — Honda\'s manuals for the 2023+ CR-V still list <b>15400-PLM-A02</b>, the same filter as the 2017–2022 car and most Honda 4-cylinders, so the verified rows carry over.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2026,
+title: 'Engine Air Filter — 2023–2026 Honda CR-V (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-64A-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-64A-A00', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/147674873201?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'K&N', part: '33-5120', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The air filter CHANGED for this generation: Honda <b>17220-64A-A00</b> (the smaller 11th-gen Civic 1.5T airbox element). <b>Warnings:</b> the 2017–2022 filter 17220-5AA-A00 does NOT fit, and 17220-6MA-J01 is the Hybrid\'s filter — combo kits repeatedly bundle it with the 1.5T parts. The K&N row is their washable panel, cross-verified against this Honda number on K&N\'s own product data.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2026,
+title: 'Cabin Air Filter — 2023–2026 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: '80291-TF3-E01',
+rows: [
+{ brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407153964672?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/306934043958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '49101', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Same physical filter as the 2017–2022 car — Honda lists it for 2017–2026 — but the current service number is <b>80291-TF3-E01</b> (it supersedes the older 80292-TF0-G01 the earlier entry headlines). FRAM\'s fitment verifies their CF11182 for these years. The filter sits behind the glove box.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2026,
+title: 'Spark Plugs — 2023–2026 Honda CR-V (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-6A0-A01',
+rows: [
+{ brand: 'NGK', part: '92411 (each — order 4)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/860089855412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Honda (OEM)', part: '12290-6A0-A01 (each — order 4)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/147322156696?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 4. The plug CHANGED for this generation: Honda <b>12290-6A0-A01</b> = <b>NGK DILKAR8P8SY (stock 92411)</b>, per Honda\'s owner\'s-manual data. <b>Warning:</b> the 2017–2022 plug (12290-5PA-A01 / NGK ILZKAR8J8SY) does NOT carry over, and 12290-59B-003 pushed by low-quality gap sites is an older Civic plug — not this car\'s. Honda publishes no gap figure for this plug, so none is printed.'
+},
+// Batch 336: Honda CR-V depth (10) + Toyota Tacoma depth (12) — built 2026-12-08.
+{
+partId: 'engine-oil', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2026,
+title: 'Engine Oil — 2017–2026 Honda CR-V (0W-20 — 1.5T 3.7 qt / 2.4L 4.7 qt)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (API Premium-grade / SN or higher)',
+rows: [
+{ brand: 'Honda spec', part: '0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine is in your CR-V?',
+helpText: 'Every gas CR-V in these years takes SAE 0W-20 — only the capacity differs. The 2.4L was the 2017–2019 LX engine; everything else here is the 1.5L turbo.',
+options: [
+{ label: '1.5L Turbo (2017–2026) — 3.7 qt with filter', useEntry: true },
+{ label: '2.4L (2017–2019 LX) — 4.7 qt with filter', oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (API Premium-grade)',
+rows: [
+{ brand: 'Honda spec', part: '0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2017–2019 LX 2.4L: <b>SAE 0W-20</b>, capacity <b>4.7 US qt (4.4 L) with filter</b>, 4.4 qt without, per the 2017 CR-V manual\'s Specifications.' }
+]
+},
+companion: 'Spec entry — the Honda manuals (2017 book and the techinfo.honda.com Specifications for the 2023–2026 cars, identical figures) specify <b>SAE 0W-20</b> for both generations. 1.5T capacity: <b>3.7 US qt (3.5 L) with filter</b>, 3.4 qt without. <b>Correction:</b> a secondary oil guide\'s "4.4 qt with filter" for the 1.5T is the 2.4L\'s without-filter figure transposed — the manual figure controls. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2026,
+title: 'Coolant / Antifreeze — 2017–2026 Honda CR-V (Honda Type 2, OL999-9011)',
+oemBrand: 'Honda (OEM)', oemPart: 'OL999-9011 (Long Life Type 2, 50/50)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which CR-V do you have?',
+helpText: 'All of them take Honda Long Life Antifreeze/Coolant Type 2 (blue, pre-mixed 50/50) — only the change capacity differs.',
+options: [
+{ label: '2017–2022 1.5T — change 1.64 US gal', useEntry: true },
+{ label: '2017–2019 2.4L — change 1.65 US gal', oemBrand: 'Honda (OEM)', oemPart: 'OL999-9011 (Long Life Type 2, 50/50)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2.4L cars: change <b>1.65 US gal (6.24 L)</b> including 0.17 gal remaining in the reserve tank, per the 2017 manual.' },
+{ label: '2023–2026 1.5T — change 1.56 US gal', oemBrand: 'Honda (OEM)', oemPart: 'OL999-9011 (Long Life Type 2, 50/50)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'OL999-9011', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2023–2026: change <b>1.56 US gal (5.91 L)</b> including 0.16 gal in the reserve tank, per the current manual Specifications.' }
+]
+},
+companion: 'The Honda manuals specify <b>Honda Long Life Antifreeze/Coolant Type 2</b>, pre-mixed 50/50 — never add plain water as a substitute. The gallon bottle number <b>OL999-9011</b> is Honda\'s Type 2 bottle, named in Honda Service Bulletins (13-081, 13-006) — the same bottle this catalog verifies across the Honda family (see the Accord coolant entry). 2017–2022 1.5T change capacity: <b>1.64 US gal (6.20 L)</b> including the reserve tank. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2026,
+title: 'Brake Fluid — 2017–2026 Honda CR-V (Honda Heavy Duty DOT 3)',
+oemBrand: 'Honda spec', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda spec', part: 'Heavy Duty DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Heavy Duty DOT 3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the US Honda manuals for BOTH generations (2017 book; techinfo.honda.com Specifications for 2024) specify <b>Honda Heavy Duty Brake Fluid DOT 3</b>. Non-US books that say "DOT 3 or DOT 4" are not the US specification — follow the US book for a US car, and never use DOT 5 (silicone). No capacity is published; the system is filled by the bleed procedure. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2026,
+title: 'CVT Transmission Fluid — 2017–2026 Honda CR-V (Honda HCF-2, 08200-HCF2)',
+oemBrand: 'Honda (OEM)', oemPart: '08200-HCF2 (HCF-2 CVT Fluid)',
+rows: [
+{ brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which CR-V and drivetrain?',
+helpText: 'Every gas CR-V here has the CVT and takes Honda HCF-2 ONLY — but the change amount splits by generation AND by 2WD vs AWD. These are drain-and-fill change amounts from the manuals.',
+options: [
+{ label: '2017–2022 2WD — change 3.9 qt', useEntry: true },
+{ label: '2017–2022 AWD — change 4.5 qt', oemBrand: 'Honda (OEM)', oemPart: '08200-HCF2 (HCF-2 CVT Fluid)',
+rows: [
+{ brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2017–2022 AWD: HCF-2 change <b>4.5 US qt (4.3 L)</b> per the manual Specifications (both the 1.5T and the 2.4L CVT cars).' },
+{ label: '2023–2026 2WD — change 3.7 qt', oemBrand: 'Honda (OEM)', oemPart: '08200-HCF2 (HCF-2 CVT Fluid)',
+rows: [
+{ brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2023–2026 2WD: HCF-2 change <b>3.7 US qt (3.5 L)</b> per the current manual Specifications — less than the older car; do not carry the 2017–2022 figure forward.' },
+{ label: '2023–2026 AWD — change 4.1 qt', oemBrand: 'Honda (OEM)', oemPart: '08200-HCF2 (HCF-2 CVT Fluid)',
+rows: [
+{ brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '08200-HCF2', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2023–2026 AWD: HCF-2 change <b>4.1 US qt (3.9 L)</b> per the current manual Specifications.' }
+]
+},
+companion: 'Spec entry — the Honda manuals specify <b>Honda HCF-2</b> CVT fluid; the quart bottle is <b>08200-HCF2</b>, named in Honda Service Bulletin 20-125. <b>Never substitute</b> a universal CVT fluid, Honda CVT Type 2.0, or DW-1 ATF — HCF-2 is its own fluid (the same warning this catalog carries on the Accord CVT entry). 2017–2022 2WD change: <b>3.9 US qt (3.7 L)</b>. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2026,
+title: 'Rear Differential Fluid — 2017–2026 Honda CR-V AWD (DPSF-II, 08200-9007)',
+oemBrand: 'Honda (OEM)', oemPart: '08200-9007 (Dual Pump Fluid II / DPSF-II)',
+rows: [
+{ brand: 'Honda (OEM)', part: '08200-9007', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '08200-9007', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — AWD cars only (2WD CR-Vs have no rear differential). Both generations\' manuals specify <b>Honda DPSF-II</b> — the same fluid sold as <b>Honda Dual Pump Fluid II</b>, quart bottle <b>08200-9007</b> — change <b>1.32 US qt (1.25 L)</b> (total capacity 1.57 qt). The DPSF-II / Dual Pump Fluid II naming difference in Honda\'s own documents is the same fluid, disclosed rather than split. This is NOT gear oil and NOT CVT fluid. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2026,
+title: 'Key Fob Battery — 2017–2026 Honda CR-V (CR2032)',
+oemBrand: 'Honda spec', oemPart: 'CR2032',
+rows: [
+{ brand: 'Honda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The US CR-V manuals\' Remote Transmitter Care pages state "Battery type: <b>CR2032</b>" for both the retractable-key remote and the keyless remote, in both generations. <b>Conflict disclosed:</b> a secondary key-fob guide claims CR1620 for the 2017–2022 remote — it is not supported by the US manual pages and is not printed here; the manual controls. If the cell in your fob reads differently, trust the cell in your hand and tell De. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2025,
+title: 'Front Brake Pads — 2017–2025 Honda CR-V (45022-TLA-A01 / Brembo P 28 098)',
+oemBrand: 'Honda (OEM)', oemPart: '45022-TLA-A01',
+rows: [
+{ brand: 'Honda (OEM)', part: '45022-TLA-A01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '45022-TLA-A01', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Brembo', part: 'P 28 098', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: 'P 28 098', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'BC2036', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'BC2036', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'BC2036', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fbosch%2Fbsbc2036' }
+],
+qualifier: {
+question: 'Which generation is your CR-V?',
+helpText: 'The pad SHAPE (FMSI D2036) carries across both generations in the makers\' own catalogues — but the Honda box number is only primary-verified for the 2017–2022 car.',
+options: [
+{ label: '2017–2022 — Honda 45022-TLA-A01', useEntry: true },
+{ label: '2023–2025 — same D2036 shape (Honda number held)', oemBrand: 'Brembo (maker data)', oemPart: 'P 28 098 (FMSI D2036)',
+rows: [
+{ brand: 'Brembo', part: 'P 28 098', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: 'P 28 098', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'BC2036', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'BC2036', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'BC2036', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fbosch%2Fbsbc2036' }
+],
+note: '2023–2025 gas cars: <b>Brembo\'s and Bosch\'s own catalogues</b> extend the same D2036 pad (P 28 098 / BC2036) to these years, but no Honda primary source for the 2023+ pad box number was retrieved — so the maker rows carry this option and the Honda number is held, disclosed rather than assumed. The 2026 car is not covered by the maker data retrieved, so this entry stops at 2025.' }
+]
+},
+companion: 'Maker-verified entry: <b>Brembo\'s own catalogue</b> crosses its <b>P 28 098</b> to Honda OE <b>45022-TLA-A01</b>, and <b>Bosch\'s own data</b> assigns <b>BC2036</b> (FMSI D2036) to the 2017–2023 CR-V — two maker sources agreeing on the shape and the OE number. Match the shape against your old pads before ordering. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Rear Brake Pads — 2017–2022 Honda CR-V (43022-TLA-A00 / Brembo P 28 097)',
+oemBrand: 'Honda (OEM)', oemPart: '43022-TLA-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '43022-TLA-A00', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '43022-TLA-A00', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Brembo', part: 'P 28 097', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: 'P 28 097', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'BC2037', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'BC2037', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'BC2037', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fbosch%2Fbsbc2037' }
+],
+companion: 'Maker-verified entry: <b>Brembo\'s</b> OE cross lists <b>P 28 097</b> against Honda <b>43022-TLA-A00</b> (FMSI D2037), and <b>Bosch BC2037</b> is the same shape family. <b>Conflict disclosed:</b> cross lists also carry 43022-TLA-A01 / -A11 / -A20 and 43022-THA-H00 / 43022-TNY-E00 — an unresolved supersession/variant chain; only the verified original <b>-A00</b> is published, and the other suffixes are not merged in. The 2023+ rear pad is held (no maker data retrieved for it this pass). Match the shape against your old pads. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2026,
+title: 'Wiper Blades — 2017–2026 Honda CR-V (26/17/12 in, then 24/19/10 in)',
+oemBrand: 'Honda (OEM)', oemPart: '76620-TLA-A02 LH / 76630-TLA-A02 RH / 76730-TRN-H01 rear (2017–2022)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front pair + rear (numbers in note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front pair + rear (numbers in note)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which generation is your CR-V?',
+helpText: 'The blade numbers, sizes AND the connector changed with the 2023 redesign — the newer car uses a narrow push-button fitting, not the older J-hook.',
+options: [
+{ label: '2017–2022 — 26 / 17 / 12 in, J-hook', useEntry: true },
+{ label: '2023–2026 — 24 / 19 / 10 in, push-button', oemBrand: 'Honda (OEM)', oemPart: '76620-3A0-A01 LH / 76630-3A0-A01 RH / 76730-TG4-T01 rear',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front pair + rear (numbers in note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front pair + rear (numbers in note)', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2023–2026 genuine blades: driver <b>76620-3A0-A01</b> (24 in), passenger <b>76630-3A0-A01</b> (19 in), rear <b>76730-TG4-T01</b> (10 in) — narrow push-button fitting per Trico\'s maker catalogue. Do not fit J-hook blades from the older car.' }
+]
+},
+companion: 'Genuine blade numbers and sizes from <b>Trico\'s maker catalogue OE crosses</b>, agreeing with the Honda parts-catalogue data for both generations: 2017–2022 driver <b>76620-TLA-A02</b> (26 in), passenger <b>76630-TLA-A02</b> (17 in), rear <b>76730-TRN-H01</b> (12 in), J-hook fitting. <b>Conflict held out:</b> one secondary size site lists the 2017–2022 passenger blade at 16 in and the rear at 13 in — against Trico and the majority data, so those sizes are not printed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2026,
+title: 'Oil Drain Plug Washer — 2017–2026 Honda CR-V (94109-14000, 14 mm)',
+oemBrand: 'Honda (OEM)', oemPart: '94109-14000',
+rows: [
+{ brand: 'Honda (OEM)', part: '94109-14000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '94109-14000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Fitment entry from Honda\'s own bulletins: <b>Honda Service Bulletin 19-032</b> (2017–2018 CR-V) and <b>Service Bulletin 26-017</b> (2023–2026 CR-V) both list the 14 mm drain-plug washer <b>94109-14000</b>, quantity 1, in their CR-V oil-change parts lists — one number across both generations. It is a crush washer: replace it at every oil change, do not reuse the old one. The drain plug BOLT itself is held (not separately verified in a primary source this pass). No verified specific listing yet — grey rows.'
+},
+// Batch 347: Honda CR-V 2023-25 gaps + Hybrid fluids — built 2026-12-08.
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'A/C Refrigerant — 2023–2025 Honda CR-V (1.5L Turbo, R-1234yf, RB100EV-01 oil)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf), charge 17.1–18.9 oz (485–535 g); lubricant RB100EV-01 (POE)',
+rows: [
+{ brand: 'Honda spec', part: 'R-1234yf refrigerant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'R-1234yf refrigerant', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the CR-V owner\'s manual\'s Specifications (2024 gas book, techinfo.honda.com) give refrigerant <b>HFO-1234yf (R-1234yf)</b>, charge quantity <b>17.1–18.9 oz (485–535 g)</b>, with lubricant <b>RB100EV-01 (POE)</b>, quantity <b>6.71–7.50 cu-in (110–123 cm3)</b>. <b>Do not cross-fill from the Hybrid:</b> the CR-V Hybrid\'s manual prints the same refrigerant and charge but a DIFFERENT lubricant (ND-OIL 11, 120–135 cm3) — see the Hybrid entry; the two are not merged. A/C service is qualified-personnel work; the underhood sticker is the final authority for your car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Windshield Washer Fluid — 2023–2025 Honda CR-V (tank 1.6 US qt U.S. models)',
+oemBrand: 'Honda spec', oemPart: 'Washer fluid — reservoir capacity 1.6 US qt (1.5 L) U.S. / 4.8 US qt (4.5 L) Canada',
+rows: [
+{ brand: 'Honda spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the CR-V manual\'s Specifications list the washer reservoir at <b>1.6 US qt (1.5 L)</b> on U.S. models and <b>4.8 US qt (4.5 L)</b> on Canadian models (the Canadian car gets the big tank for winter). Honda prints no proprietary washer-fluid part number for this car — any quality ready-to-use washer fluid is the fill; use a winter-rated fluid where it freezes and never plain water alone in freezing weather. This entry exists so the tank size is on record. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Exterior Light Bulbs — 2023–2025 Honda CR-V (all LED except rear turn signal, 21 W amber)',
+oemBrand: 'Honda spec', oemPart: 'LED assemblies throughout; rear turn signal 21 W (amber) — only serviceable exterior bulb',
+rows: [
+{ brand: 'Honda spec', part: 'Rear turn signal bulb 21 W amber (trade number in note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear turn signal bulb 21 W amber (trade number in note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The CR-V manual\'s Light Bulbs table (2024 Specifications) is almost all <b>LED</b>: low and high beam headlights, front turn/parking/DRL, front and rear side markers, mirror turn signals, brake lights, taillights, back-up lights, high-mount brake light and license-plate light are LED assemblies — there is no replaceable bulb in them, and a failed one is an assembly replacement, not a bulb swap. The ONLY conventional exterior bulb is the <b>rear turn signal: 21 W, amber</b>. <b>Held:</b> Honda prints the wattage but no trade/base number for that bulb in the manual, so none is printed here — match the bulb in your hand before ordering. Inside, everything is LED except the vanity-mirror lights (1.4 W). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Tires — 2023–2025 Honda CR-V (235/65R17 or 235/60R18; spare T155/90D17)',
+oemBrand: 'Honda spec', oemPart: '235/65R17 104H / 235/60R18 103H; compact spare T155/90D17 112M',
+rows: [
+{ brand: 'Honda spec', part: '235/65R17 104H', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '235/60R18 103H', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Factory sizes from the CR-V manual\'s Specifications: <b>235/65R17 104H</b> on 17 x 7 1/2J wheels at <b>33 psi front / 32 psi rear</b>, and <b>235/60R18 103H</b> on 18 x 7 1/2J wheels at <b>35 psi front / 32 psi rear</b>. Compact spare: <b>T155/90D17 112M at 60 psi</b>. The driver\'s-doorjamb placard is the authority for the size and pressures on your exact trim — some trims wear other sizes, and the placard wins over any table, including this one. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Lug Nuts / Wheel Nut Torque — 2023–2025 Honda CR-V (80 lbf·ft)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf·ft (108 N·m) — nut part number held',
+rows: [
+{ brand: 'Honda spec', part: 'Wheel nuts (torque 80 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wheel nuts (torque 80 lbf·ft)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Torque entry — the CR-V manual\'s flat-tire procedure states it directly: <b>wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m)</b>, tightened in the star order shown in the manual, going around two to three times. <b>Held:</b> the wheel-nut part number and thread size were not verified from a Honda source this pass, so no nut is specified here — match the nuts on the car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Transfer Case Fluid — 2023–2025 Honda CR-V AWD (no separate fluid — shared with the CVT)',
+oemBrand: 'Honda spec', oemPart: 'No separate transfer fluid — lubricated from the CVT (Honda HCF-2, see Transmission Fluid entry)',
+rows: [
+{ brand: 'Honda spec', part: 'No separate fluid (HCF-2 in the CVT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'No separate fluid (HCF-2 in the CVT)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'There is no transfer-case fill to buy or change on this car: Honda\'s Specifications and Maintenance Minder for the 2023–2025 CR-V list a CVT fluid (HCF-2) and a rear-differential fluid (DPSF-II) and <b>no transfer-case fluid and no transfer service item at all</b> — the AWD transfer assembly is lubricated from the transmission side, so keeping the CVT\'s HCF-2 serviced (see the Transmission Fluid entry) is the transfer assembly\'s fluid service. The only separate AWD fluid is the rear differential\'s DPSF-II. Do not let anyone sell you a transfer-case gear-oil change for this car. Grey rows are placeholders only — there is nothing separate to buy.'
+},
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Power Steering Fluid — 2023–2025 Honda CR-V (none — electric power steering)',
+oemBrand: 'Honda spec', oemPart: 'None — electric power steering (no power steering fluid)',
+rows: [
+{ brand: 'Honda spec', part: 'No fluid — electric power steering', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'No fluid — electric power steering', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'There is no power steering fluid to buy for this car: Honda\'s Specifications for the 2023–2025 CR-V list every service fluid the car takes — engine oil, coolant, brake fluid, CVT fluid and rear-differential fluid — and power steering fluid is not among them, because the steering is <b>electric power steering</b> with no hydraulic pump, reservoir or fluid. Do not put ATF or steering fluid anywhere under this hood looking for a steering fill. Steering faults on this car are electrical/mechanical service, not fluid service. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: '12V Battery — 2023–2025 Honda CR-V (1.5L Turbo — group size HELD, see note)',
+oemBrand: 'Honda (OEM)', oemPart: '12V battery group / Honda number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: '12V battery (group held — confirm from the label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '12V battery (group held — confirm from the label)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no battery group is printed for this generation yet, on purpose:</b> the U.S. CR-V owner\'s manual\'s Specifications print no 12V battery group, capacity or CCA for the 2023–2025 car (unlike the fluid tables), and no Honda DreamShop / dealer catalog battery page for it was retrieved this pass. Retailer fitment data for this generation conflicts by trim and idle-stop equipment, and the 2017–2022 car in this catalog genuinely carried more than one case size — so the older car\'s sizes are NOT carried forward as settled. <b>Read the group size and CCA off the label on the battery in the car</b> (or confirm by VIN at a Honda dealer) before ordering, and match the battery type (flooded/EFB/AGM) on that label — idle-stop cars are sensitive to it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Rear Brake Pads — 2023–2025 Honda CR-V (FMSI D2037 shape — Honda number held)',
+oemBrand: 'Brembo (maker data)', oemPart: 'P 28 097 (FMSI D2037) — Honda box number held, see note',
+rows: [
+{ brand: 'Brembo', part: 'P 28 097', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: 'P 28 097', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'BC2037', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'BC2037', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Akebono', part: 'ACT2037', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Akebono', part: 'ACT2037', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'BC2037', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fbosch%2Fbsbc2037' },
+{ brand: 'Akebono', part: 'ACT2037', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fakebono%2Fakact2037' }
+],
+companion: 'Maker-verified shape entry: the rear pad SHAPE is <b>FMSI D2037</b> — the same shape this catalog verified for the 2017–2022 car from <b>Brembo\'s own cross (P 28 097)</b>, <b>Bosch BC2037</b> and <b>Akebono ACT2037</b> — and <b>Wagner\'s own part data</b> lists its D2037 rear set for the CR-V through 2024 and for 2025–2026, so the shape carries into this generation. <b>Held, disclosed:</b> Honda\'s own rear pad box number for the 2023+ car was not retrieved from a Honda catalog this pass — the 2017–2022 number (43022-TLA-A00) and its suffix chain are NOT assumed to carry over, so no Honda row is printed. Rear pads on this car sit with the electric parking brake — put the EPB in service mode before compressing the pistons. Match the shape against your old pads before ordering. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Front Brake Rotor — 2023–2025 Honda CR-V (OEM rotor number HELD — see note)',
+oemBrand: 'Honda (OEM)', oemPart: 'OEM front rotor number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front rotor (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front rotor (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no front rotor number is printed for this generation yet, on purpose:</b> no Honda dealer catalog / DreamShop page tying a front rotor number to the 2023–2025 CR-V was retrieved this pass, and retailer rotor listings are not primary-verified. Rotor diameters quoted on secondary spec summaries are not printed here as verified either. <b>Confirm the rotor number and diameter by VIN at a Honda dealer and measure your old rotor before ordering</b> — and do not borrow a 2017–2022 CR-V or Civic rotor on platform similarity. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Rear Brake Rotor — 2023–2025 Honda CR-V (OEM rotor number HELD — see note)',
+oemBrand: 'Honda (OEM)', oemPart: 'OEM rear rotor number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear rotor (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear rotor (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no rear rotor number is printed yet, on purpose:</b> the same primary-source gap as the front rotor (no Honda catalog page retrieved for the 2023–2025 CR-V rear rotor this pass). The rear PAD shape is now resolved (D2037 — see its entry); a verified pad does not verify a rotor. The rear rotor also carries the electric-parking-brake caliper — service the EPB correctly when the rotor comes off. <b>Confirm by VIN and measure your old rotor before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Drive Belt (Serpentine) — 2023–2025 Honda CR-V (1.5L Turbo — belt number HELD, see note)',
+oemBrand: 'Honda (OEM)', oemPart: 'Drive belt number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Drive belt (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — Honda\'s Maintenance Minder for this car makes the drive belt an <b>inspection item only</b> (sub item 2, with the air and cabin filters): the manual prints no belt part number and no fixed replacement interval, and no Honda catalog or Gates/Continental maker-catalog belt number for the 2023–2025 CR-V was retrieved this pass. The 1.5T belt is NOT borrowed from the Civic or Accord 1.5T listings — same engine family does not prove the same belt length or routing on this car. <b>Confirm the belt number by VIN at a Honda dealer</b>, and replace on condition (cracks, glazing, noise) per the inspection. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'thermostat', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Thermostat — 2023–2025 Honda CR-V (1.5L Turbo — thermostat number HELD, see note)',
+oemBrand: 'Honda (OEM)', oemPart: 'Thermostat number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Thermostat (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Thermostat (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no thermostat number or opening temperature is printed yet:</b> no Honda catalog page for the 2023–2025 CR-V thermostat was retrieved this pass, and the 1.5T thermostat/housing arrangements differ across Honda models that share this engine family, so no Civic/Accord number is borrowed. <b>Confirm the thermostat (and whether it is serviced with its housing) by VIN at a Honda dealer</b> before ordering. Coolant for the refill is Honda Type 2 — see the Coolant entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Water Pump — 2023–2025 Honda CR-V (1.5L Turbo — pump number HELD, see note)',
+oemBrand: 'Honda (OEM)', oemPart: 'Water pump number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Water pump (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Water pump (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no water pump number is printed yet:</b> no Honda catalog page for the 2023–2025 CR-V water pump was retrieved this pass, and aftermarket pump listings for the L15 family are not primary-verified for this car. <b>Confirm the pump number by VIN at a Honda dealer</b> before ordering; refill with Honda Type 2 coolant (see the Coolant entry) and budget the drive-belt inspection while the front of the engine is apart. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Ignition Coils — 2023–2025 Honda CR-V (1.5L Turbo — coil number HELD, see note)',
+oemBrand: 'Honda (OEM)', oemPart: 'Ignition coil number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Ignition coil (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Ignition coil (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no coil number is printed yet:</b> no Honda catalog page and no DENSO/NGK maker-catalog coil number for the 2023–2025 CR-V was retrieved this pass. Coil-on-plug, one per cylinder (4 total). The plugs themselves ARE verified for this car (12290-6A0-A01 / NGK DILKAR8P8SY — see the Spark Plugs entry); a verified plug does not verify its coil, and Civic 1.5T coil numbers are not borrowed. <b>Confirm by VIN at a Honda dealer.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-filter', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'CVT Transmission Filter — 2023–2025 Honda CR-V (filter number HELD, see note)',
+oemBrand: 'Honda (OEM)', oemPart: 'CVT filter number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'CVT filter (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'CVT filter (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — Honda\'s Maintenance Minder (sub item 3) calls only for replacing the CVT <b>fluid</b> (HCF-2 — see the Transmission Fluid entry); the manual names no service filter for this CVT, and no Honda catalog page verifying a replaceable filter number for the 2023–2025 CR-V was retrieved this pass. Older Honda CVT filter numbers from other models are NOT carried over. If a dealer\'s catalog shows a strainer/warmer filter for your VIN, that VIN lookup is the authority — <b>confirm by VIN before ordering any filter.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel-filter', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2023,
+title: 'Fuel Filter / Fuel Pump Module — 2023 Honda CR-V (1.5L Turbo — 17045-TLA-A02, Filter Integrated in Module)',
+oemBrand: 'Honda (OEM)', oemPart: '17045-TLA-A02 (fuel pump module assembly)',
+rows: [
+{ brand: 'Honda (OEM)', part: '17045-TLA-A02', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '17045-TLA-A02', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified from <b>American Honda Service Bulletin 24-074</b> (the 2023 CR-V fuel pump safety recall): the parts information names <b>Fuel Pump Module Assembly 17045-TLA-A02</b> for the <b>2023 CR-V LX, EX and EX-L</b>. There is <b>no separately serviceable fuel filter</b> on this car — the filter lives inside this in-tank module, so a "fuel filter" job on a 2023 CR-V is a module job. <b>Scope is 2023 only, on purpose:</b> the bulletin does not name 2024–2025 cars or the Hybrid, and those numbers are not assumed to carry over. If your 2023 is under the recall, the module may be replaced free at a Honda dealer — check your VIN for recall status before buying one. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'pcv-valve', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'PCV Valve — 2023–2025 Honda CR-V (1.5L Turbo — Honda Number HELD, Lead in Note)',
+oemBrand: 'Honda (OEM)', oemPart: 'PCV valve number HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'PCV valve (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'PCV valve (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> a lead exists — retailer listings for a genuine Honda PCV valve <b>17130-59B-003</b> name the <b>2023–2025 CR-V 1.5L Turbo</b> in their compatibility tables, and the number fits the L15 turbo family — but no Honda DreamShop / dealer catalog page for this car was retrieved this pass, so the lead is <b>not</b> printed as the verified number. Do not substitute the older Honda PCV numbers (17130-5A2-A01, 17130-PND-A01) on family resemblance. <b>Match the number on the old valve or confirm by VIN before ordering.</b> Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Oxygen Sensor — Upstream / Air-Fuel Ratio — 2023–2025 Honda CR-V (1.5L Turbo — Number HELD, Lead in Note)',
+oemBrand: 'Honda (OEM)', oemPart: 'Upstream sensor number HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Upstream A/F sensor (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Upstream A/F sensor (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the lead is <b>36531-64A-A01</b>, named as the upstream air-fuel ratio sensor for the <b>2023–2025 CR-V 1.5L Turbo, FWD and AWD</b>, by a used-parts retailer\'s application page — no Honda catalog page and no Denso/NTK maker-catalog page naming it was retrieved this pass, so it is <b>not</b> printed as verified. The upstream sensor is a wideband A/F sensor, not a plain switching O2 sensor — do not substitute a universal or downstream sensor here. <b>Confirm by VIN, and match the connector and lead length against the old sensor before ordering.</b> Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Oxygen Sensor — Downstream (Post-Cat) — 2023–2025 Honda CR-V (1.5L Turbo — Number HELD, Lead in Note)',
+oemBrand: 'Honda (OEM)', oemPart: 'Downstream sensor number HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Downstream O2 sensor (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Downstream O2 sensor (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the lead is <b>36532-64A-A01</b>, named as the heated downstream (post-catalyst) oxygen sensor for the <b>2023–2025 CR-V 1.5L Turbo</b> by the same retailer application page as the upstream lead — retailer evidence only, no Honda or maker catalog confirmation retrieved, so it is <b>not</b> printed as verified. The downstream sensor only monitors the catalyst; it is a different part from the upstream A/F sensor above and the two do not interchange. <b>Confirm by VIN before ordering.</b> Grey rows are placeholders only.'
+},
+{
+partId: 'radiator', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Radiator — 2023–2025 Honda CR-V (1.5L Turbo — Honda Number HELD, Lead in Note)',
+oemBrand: 'Honda (OEM)', oemPart: 'Radiator number HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Radiator (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Radiator (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the lead is <b>19010-68A-A01</b>, from a used-parts source whose donor car was a 1.5T AWD — its own fitment table lists the number for 2023–2026 CR-V 1.5T as AWD/FWD, so <b>no separate FWD radiator number was established</b>, and no Honda catalog page was retrieved. <b>Trap:</b> one retailer article calls 80100-3A0-A01 a combined "radiator & condenser assembly" — 80100- is Honda\'s condenser family (see the A/C Condenser entry); do not order it as a radiator. <b>Confirm the radiator number by VIN and match core size and hose/outlet positions against the old unit before ordering.</b> Grey rows are placeholders only.'
+},
+{
+partId: 'ac-condenser', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'A/C Condenser — 2023–2025 Honda CR-V (1.5L Turbo — Honda Number HELD, Lead in Note)',
+oemBrand: 'Honda (OEM)', oemPart: 'A/C condenser number HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'A/C condenser (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'A/C condenser (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the lead is <b>80100-3A0-A01</b> (condenser including receiver-drier), from a third-party article quoting a dealer parts table for a 2024 CR-V — the Honda listing itself was not retrieved, so the number is <b>not</b> printed as verified. The Hybrid condenser is a different number again, so do not cross-shop Hybrid listings for this gas car. A condenser swap means recovering and recharging R-1234yf (see the A/C Refrigerant entry) — qualified-personnel work. <b>Confirm by VIN before ordering.</b> Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Starter Motor — 2023–2025 Honda CR-V (1.5L Turbo — Honda Number HELD, Conflicting Leads in Note)',
+oemBrand: 'Honda (OEM)', oemPart: 'Starter number HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Starter motor (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Starter motor (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly — two conflicting leads:</b> <b>31200-64A-A01</b> (a retailer\'s cross to the Denso-built starter, Denso 438000-607, 1.8 kW, named for the 2023 CR-V 1.5T) and <b>31200-5AG-Z01</b> (a second source, possibly a build-plant split). Neither rests on a Honda catalog page or Denso\'s own catalog retrieved this pass, so neither is printed as verified — and the split means guessing wrong is a real risk. <b>Read the number off the old starter or confirm by VIN before ordering.</b> Grey rows are placeholders only.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Alternator — 2023–2025 Honda CR-V (1.5L Turbo — Honda Number HELD, No Candidate Verified)',
+oemBrand: 'Honda (OEM)', oemPart: 'Alternator number HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Alternator (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Alternator (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no alternator number for the 2023–2025 CR-V surfaced on any source this pass, primary or retailer — so none is printed, and none is guessed from the 64A numbering pattern other parts on this car use. <b>Trap:</b> <b>31100-5PA-A02 is explicitly a 2020 (prior-generation) CR-V alternator</b> — do not carry it over to this generation. <b>Read the number off the old alternator or confirm by VIN at a Honda dealer before ordering</b>, and test the charging system and the 12V battery first — a no-charge complaint on this car is not automatically the alternator. Grey rows are placeholders only.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Front Wheel Hub Bearing — 2023–2025 Honda CR-V (Press-In Bearing — Honda Number HELD, Lead in Note)',
+oemBrand: 'Honda (OEM)', oemPart: 'Front hub bearing number HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front hub bearing (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front hub bearing (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> first, the design — Honda sells this corner as a <b>press-in front hub bearing (44300- family), not a bolt-on hub assembly</b>, so expect press work, not four bolts. The lead number is <b>44300-3T0-J01</b>, reportedly superseded by <b>44300-30A-A01</b>, from dealer-catalog data quoted secondhand by an aggregator — the dealer pages themselves were not retrieved, so neither number is printed as verified. <b>Confirm by VIN before ordering, and budget a hub/bearing press (and an alignment check) for the job.</b> Grey rows are placeholders only.'
+},
+{
+partId: 'shock-absorber', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Rear Shock Absorber — 2023–2025 Honda CR-V (TWO Designs, 2WD vs AWD — Numbers HELD, Leads in Note)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear shock numbers HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear shock absorber (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear shock absorber (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly, with the both-designs split stated:</b> an aftermarket maker\'s catalog splits this car\'s rear shock by drive — <b>52611-3D5-A01 for 2WD</b> and <b>52611-3D4-A51 for AWD</b> — but that maker is not Honda and no Honda catalog page was retrieved this pass, so neither number is printed as verified. There is <b>no single rear-shock number for this generation</b>: ordering without knowing which drive your car is invites the wrong part. <b>Confirm your drive type and the number by VIN before ordering</b>, and replace rear shocks in pairs. Grey rows are placeholders only.'
+},
+// Batch 473: Honda CR-V 2023-2025 depth — built 2026-12-09.
+{
+partId: 'wiper-blades-rear', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Rear Wiper Blade — 2023–2025 Honda CR-V (10 in — Honda 76730-TG4-T01)',
+oemBrand: 'Honda (OEM)', oemPart: '76730-TG4-T01',
+rows: [
+{ brand: 'Honda (OEM)', part: '76730-TG4-T01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '76730-TG4-T01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified:</b> the 2023–2025 CR-V rear blade is <b>76730-TG4-T01, 10 in (250 mm)</b> — the Honda number carried in this catalog\'s verified wiper entry for this generation and cross-checked against Trico maker data for the same car. It is a standalone depth entry here because the combined front+rear wiper entry buries it in a qualifier. <b>Traps:</b> the 2017–2022 car\'s rear blade is a different, longer (12 in) part, and front blades on this car are 24 in driver / 19 in passenger on a <b>narrow push-button</b> fitting — not the old J-hook. On this generation the blade is replaced as a whole assembly; there is no separate rubber refill. Grey rows are placeholders only — no verified specific listing yet.'
+},
+{
+partId: 'spare-tire', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Compact Spare Tire — 2023–2025 Honda CR-V (1.5L Turbo — T155/90D17 at 60 psi)',
+oemBrand: 'Honda spec', oemPart: 'T155/90D17 112M — compact spare, 17 x 4T wheel, 60 psi',
+rows: [
+{ brand: 'Honda spec', part: 'T155/90D17 112M', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'T155/90D17 112M', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the gas CR-V\'s owner manual Specifications (2024 book, techinfo.honda.com) list the compact spare as <b>T155/90D17 112M on a 17 x 4T wheel at 60 psi (420 kPa)</b>. No Honda spare-tire part number is printed in the manual, so the size IS the specification: match it exactly, and torque the wheel nuts to <b>80 lbf·ft</b> (see the lug-nuts entry). <b>Hybrid trap:</b> the CR-V Hybrid has NO spare at all — it carries a tire repair kit (see the tire-repair-kit entry in this batch); do not assume a Hybrid has a spare well with a tire in it. A compact spare is a get-to-a-tire-shop tire, not a rotation tire. Grey rows are placeholders only.'
+},
+{
+partId: 'tire-repair-kit', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Tire Repair Kit (TRK) — 2023–2025 Honda CR-V Hybrid (NO Spare Tire Fitted)',
+oemBrand: 'Honda spec', oemPart: 'NONE — no spare tire; temporary tire repair kit only (kit number HELD)',
+rows: [
+{ brand: 'Honda spec', part: 'Tire repair kit (no spare fitted)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tire repair kit (no spare fitted)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>the Hybrid carries no spare tire.</b> Honda\'s own Hybrid manual (2023 book, techinfo.honda.com, \'If a Tire Goes Flat\') gives the car a <b>temporary tire repair kit</b> — sealant + compressor, stored on the left side of the cargo area — and the Maintenance Minder B service includes <b>checking the sealant bottle\'s expiration date</b>. The kit\'s stated limits, from the same manual: do NOT use it if the puncture or cut is <b>larger than 3/16 in (4 mm)</b>, the sidewall is damaged, the bead is unseated, the rim is damaged, more than one tire is punctured, or the sealant has expired — those are tow situations. Inflate to the placard pressures for your tire size (235/60R18: 35 front / 32 rear psi; 235/55R19: 33 / 33 psi). The Honda kit part number was not verified this pass, so none is printed. Grey rows are placeholders only.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'TPMS Sensor — 2023–2025 Honda CR-V (1.5L Turbo — NONE: Indirect TPMS, No In-Wheel Sensor)',
+oemBrand: 'Honda spec', oemPart: 'NONE — indirect TPMS, no in-wheel sensor fitted',
+rows: [
+{ brand: 'Honda spec', part: 'TPMS sensor — none fitted (see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'TPMS sensor — none fitted (see note)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>there is no TPMS sensor to buy for the gas car either.</b> Honda\'s manual language for this system: instead of directly measuring pressure in each tire, the TPMS <b>monitors and compares the rolling radius and rotational characteristics of each wheel</b> — an indirect system run off the wheel-speed sensors, calibrated from the touchscreen (the matching Hybrid entry in this catalog quotes the Hybrid book saying the same). Calibration takes about <b>30 minutes of cumulative driving at 30–65 mph</b> and must be restarted after any pressure adjustment, rotation or tire replacement; it cannot be calibrated with the compact spare fitted. Every 42753-… sensor sold \'for Honda\' belongs to older direct-TPMS cars. If the light comes on: gauge all four tires, inflate to the doorjamb placard, then calibrate. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-tank', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Fuel Tank / Fuel Spec — 2023–2025 Honda CR-V (14 US gal, 87 Octane — Tank Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'HELD — see companion (capacity and fuel grade verified)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Capacity verified, number held:</b> both owner manuals\' Specifications (2024 gas and Hybrid books, techinfo.honda.com) agree — <b>fuel tank capacity 14 US gal (53 L)</b>, fuel <b>unleaded gasoline, pump octane 87 or higher</b>, for BOTH the 1.5L Turbo and the 2.0L Hybrid. No Honda catalog line pinning a fuel tank part number to the 2023–2025 CR-V was verified this pass, so none is printed. A tank is a VIN-and-drivetrain part (2WD vs AWD saddle/pump arrangement can differ) — confirm by VIN at a Honda dealer, and never order a 2017–2022 tank for this car on \'CR-V\' name alone. Grey rows are placeholders only.'
+},
+{
+partId: 'wheel-rim', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Wheels / Rims — 2023–2025 Honda CR-V (17 / 18 in Gas, 18 / 19 in Hybrid — Wheel Numbers HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion (sizes verified)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Sizes verified, numbers held:</b> the manuals\' Specifications pair the tires with <b>17 x 7 1/2J wheels (gas, 235/65R17) and 18 x 7 1/2J (235/60R18)</b>, and the Hybrid adds a <b>19 x 7 1/2J wheel (235/55R19, Sport Touring)</b> — see the tire entry in this catalog; the gas car\'s compact spare rides on a <b>17 x 4T</b> wheel. No Honda catalog line pinning a wheel part number, offset or bolt-pattern figure to this car was verified this pass, so none is printed: match the size and markings stamped on the wheel coming off and confirm a replacement by VIN. Wheel nuts torque to <b>80 lbf·ft (108 N·m)</b> in a star sequence (see the lug-nuts entry). Grey rows are placeholders only.'
+},
+{
+partId: 'ac-compressor', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'A/C Compressor — 2023–2025 Honda CR-V (R-1234yf — Compressor Number HELD, Oil Splits by Engine)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda DreamShop/dealer catalog line pinning an A/C compressor number to the 2023–2025 CR-V was verified this pass, so none is headlined — compressor numbers circulating for older CR-Vs (the 2015–2022 car\'s unit among them) are NOT this car\'s part. <b>System context (verified from both manuals):</b> refrigerant is <b>R-1234yf, charge 17.1–18.9 oz (485–535 g)</b> on both cars, but the compressor OIL splits by engine — <b>gas: RB100EV-01 (POE), 110–123 cm3; Hybrid: ND-OIL 11 (POE), 120–135 cm3</b> — and the two must never be cross-filled (see the A/C refrigerant entries). A compressor quoted without its oil spec risks arriving set up for the wrong car. A/C work is recovery-and-weighed-charge work for a certified technician. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Brake Calipers — 2023–2025 Honda CR-V (Electric Parking Brake at Rear — Caliper Numbers HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a front or rear caliper number to the 2023–2025 CR-V was verified this pass, so none is printed — calipers are side-, axle- and bracket-specific, and the 2017–2022 car\'s caliper numbers in circulation are the old generation\'s parts. <b>Verified context:</b> the rear calipers carry the <b>electric parking brake</b> — Honda\'s manual describes the EPB motor operating from the rear wheel area — so rear caliper/pad service needs the EPB placed in service (maintenance) mode with the correct procedure or a scan tool; never force the pistons back. The system runs <b>Honda Heavy Duty Brake Fluid DOT 3</b> (see the brake-fluid entry). Confirm by VIN and side at a Honda dealer, and compare the EPB connector on a rear unit against the old caliper before fitting. Grey rows are placeholders only.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Electric Parking Brake (EPB) Actuator — 2023–2025 Honda CR-V (Rear-Caliper Motor — Number HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning an EPB actuator/motor number to the 2023–2025 CR-V was verified this pass, so none is printed. <b>Verified context (owner manual):</b> the electric parking brake can be applied <b>any time the vehicle has 12-volt battery power</b>, regardless of power mode; you may hear the EPB motor operating <b>from the rear wheel area</b> on apply/release, which is normal; and the automatic parking brake feature applies it when the power mode is set to VEHICLE OFF (it can be deactivated for conveyor car washes and towing). An EPB that will not release is a 12V-battery check first, not an actuator order. Whether the motor is serviced separately from the rear caliper on this car is a VIN-level catalog question — confirm at a Honda dealer before ordering either piece. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Drive Shafts / CV Axles — 2023–2025 Honda CR-V (Front; AWD Adds Rear Driveline) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a half-shaft / CV axle number to the 2023–2025 CR-V was verified this pass, so none is printed. <b>Verified context:</b> the Maintenance Minder B inspection on both cars includes the <b>driveshaft boots</b> — a torn boot found there is the usual start of a CV complaint. Layout: 2WD cars drive the front wheels only; AWD cars add the rear driveline fed from the transfer assembly, and the rear differential takes <b>Honda DPSF-II, change 1.32 US qt</b> (see the differential-fluid entry). Shafts are side-, drivetrain- and engine-specific — the Hybrid\'s e-CVT driveline is not the gas CVT\'s. <b>Trap:</b> 2017–2022 CR-V shafts belong to the old platform. Confirm by VIN, drivetrain and side at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'front-control-arm', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Front Lower Control Arms — 2023–2025 Honda CR-V — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog or suspension-maker (Moog / Mevotech) line pinning a front lower control arm number to the 2023–2025 CR-V was verified this pass, so none is headlined. <b>Verified context:</b> suspension components are on the Maintenance Minder B inspection list in both manuals, and any arm replacement ends with a <b>wheel alignment</b> and a TPMS calibration check (the indirect TPMS relearns rolling radius — see the tpms-sensor entry). Arms are side-specific and the ball joint / bushing serviceability question (separate vs arm-only) is a catalog question for THIS car — do not assume the 2017–2022 car\'s arrangement carries over. Confirm by VIN and side at a Honda dealer, and compare bushing and ball-joint positions against the old arm before fitting. Grey rows are placeholders only.'
+},
+{
+partId: 'sway-bar-link', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Sway Bar (Stabilizer) Links — 2023–2025 Honda CR-V — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog or maker-catalog line pinning a stabilizer link number (front or rear) to the 2023–2025 CR-V was verified this pass, so none is printed. A clunk over low-speed bumps is the classic worn-link complaint on this platform family, but link length, stud size and clocking are generation-specific — a link borrowed from the 2017–2022 CR-V or from a Civic/Accord chart is unverified here even where the engines match. Links are normally replaced in axle pairs. Confirm by VIN and axle at a Honda dealer and compare the new link\'s length and stud orientation against the old one before fitting. Grey rows are placeholders only.'
+},
+{
+partId: 'tie-rod-end', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Tie Rod Ends (Steering) — 2023–2025 Honda CR-V (Electric Power Steering) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning an outer (or inner) tie rod number to the 2023–2025 CR-V was verified this pass, so none is headlined. <b>Verified context:</b> <b>tie rod ends, the steering gearbox and its boots are named inspection items</b> in the Maintenance Minder B service in both owner manuals — play found there is the order trigger, not a mileage. Steering is electric (see the power-steering-fluid entry: there is no PS fluid on this car), so a heavy-steering complaint is electrical diagnosis, not a fluid top-up. Any tie rod replacement ends with a <b>toe alignment</b>. Ends are side-specific; count and record the exposed threads before removal to get the new end close. Confirm by VIN and side at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'ABS Wheel Speed Sensors — 2023–2025 Honda CR-V (Also Feed the Indirect TPMS) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a wheel speed sensor number to the 2023–2025 CR-V was verified this pass, so none is printed — sensors are corner-specific (harness length and connector differ by position). <b>Verified context:</b> these sensors do double duty on this car — beyond ABS/VSA, the <b>indirect TPMS compares rolling radius and rotational characteristics wheel-to-wheel</b> (see the tpms-sensor entry), so a failing sensor can light the TPMS, ABS and VSA lamps together; diagnose which corner with a scan tool before ordering anything. The manual also notes those indicators may come on together after a 12V battery reconnect and should clear after a short drive above 12 mph — check that before condemning a sensor. Confirm by VIN and corner at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Timing Chain — 2023–2025 Honda CR-V (Chain-Driven, NO Timing Belt — Chain Number HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion (chain drive verified, no belt exists)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Drive type verified, number held:</b> BOTH engines in this car are <b>timing-CHAIN driven — there is no timing belt and no belt interval</b>: neither owner manual schedules any timing belt or chain replacement, and Honda parts catalogs list chain, guides and tensioner for this generation, not a belt kit. Any \'timing belt kit\' sold for a 2023–2025 CR-V is the wrong part, full stop. No Honda catalog line pinning the chain / guide / tensioner numbers to this car was verified this pass, so none is printed — chain work is diagnosis-driven (rattle, stretch codes), not scheduled maintenance, and oil discipline is the chain\'s service life: <b>0W-20, gas 3.7 qt with filter / Hybrid 4.2 qt with filter</b> (see the engine-oil entries). Confirm component numbers by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'turbocharger', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Turbocharger — 2023–2025 Honda CR-V (1.5L Turbo — Turbo Number HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a turbocharger number to the 2023–2025 CR-V 1.5L was verified this pass, so none is headlined. <b>Verified context:</b> the gas manual carries a dedicated <b>Turbo Engine Vehicle</b> care section — the turbo lives and dies on its oil supply, and this engine\'s oil spec is <b>Honda 0W-20, 3.7 US qt with filter</b> (see the engine-oil entry); a turbo quoted for a Civic or Accord 1.5L is NOT verified for this car even though the engine family matches — exhaust manifold, calibration and part suffixes are application-specific. Diagnose boost complaints (underboost codes, oil in the intake tract, shaft play) before ordering a turbo; the part is expensive and often innocent. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pump', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Fuel Pump (In-Tank Module) — 2023–2025 Honda CR-V — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning an in-tank fuel pump module number to the 2023–2025 CR-V was verified this pass, so none is printed. <b>Verified context:</b> the tank both pumps sit in holds <b>14 US gal (53 L)</b> and the fuel spec is <b>87 octane or higher</b> for both engines (see the fuel-tank entry). The in-tank filter is part of the module story on modern Hondas — see this catalog\'s fuel-filter entry before assuming a serviceable external filter exists. Pump modules differ by drivetrain and engine, and recall/service-bulletin coverage on late-model Honda pumps makes a <b>VIN check for open campaigns the first step</b> before paying for a pump out of pocket. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-mount', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Engine / Transmission Mounts — 2023–2025 Honda CR-V — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning any engine or transmission mount number to the 2023–2025 CR-V was verified this pass, so none is printed. Mounts are position-specific (front / side / transmission / torque rod) and engine-specific — the Hybrid\'s powertrain (2.0L Atkinson + two-motor e-CVT) hangs differently from the 1.5L Turbo + CVT car, so a mount verified for one powertrain says nothing about the other. <b>Trap:</b> mount numbers for the 2017–2022 CR-V and for Civic/Accord 1.5L cars circulate widely; none is verified here. Diagnose by inspection (torn rubber, fluid-filled mount leakage, excessive powertrain rock on a brake-torque check) and confirm the exact position by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'headlight-assembly', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Headlight Assemblies — 2023–2025 Honda CR-V (Full LED — Assembly Numbers HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion (LED system verified)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>System verified, numbers held:</b> both manuals\' Light Bulbs tables list <b>low beam, high beam, front turn/parking/DRL and front side markers all as LED</b> (see the exterior-light-bulbs entry) — there is no bulb to buy for a dead headlight on this car; the repair is an LED module / lamp-assembly diagnosis. No Honda catalog line pinning a left or right headlight assembly number to the 2023–2025 CR-V was verified this pass, so none is printed. Assemblies are side- and trim-specific (aiming and DRL signature equipment vary), and a replacement needs its aim checked after fitting. <b>Trap:</b> the only conventional exterior bulb on this whole car is the rear turn signal, 21 W amber. Confirm by VIN, side and trim at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2023, y1: 2025,
+title: 'Radiator / Condenser Cooling Fan Module — 2023–2025 Honda CR-V — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a cooling fan motor / shroud / module number to the 2023–2025 CR-V was verified this pass, so none is printed. <b>Verified context:</b> the cooling system the fan serves takes <b>Honda Long Life Antifreeze/Coolant Type 2 (50/50)</b> — change capacity <b>1.56 US gal gas / 1.51 US gal Hybrid</b> (see the coolant entries) — and an overheating complaint on this car starts with fan operation, coolant level in the reserve tank and the radiator/condenser faces (see the radiator and A/C condenser entries) before any fan order. Fan configuration can differ between the turbo gas car (charge-air cooling load) and the Hybrid, so do not cross-order between them. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Engine Oil — 2023–2025 Honda CR-V (1.5L Turbo, 0W-20, 3.7 qt with filter)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 — 3.7 US qt (3.5 L) with filter / 3.4 US qt (3.2 L) without',
+rows: [
+{ brand: 'Honda spec', part: 'Engine oil (0W-20, 3.7 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Engine oil (0W-20, 3.7 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — Honda\'s own 2024 CR-V Specifications (techinfo.honda.com, gas book) verify: <b>recommended Honda Genuine Motor Oil 0W-20, or API service SN or higher grade 0W-20</b>; <b>capacity change 3.4 US qt (3.2 L), change including filter 3.7 US qt (3.5 L)</b> for the 1,498 cm3 turbo engine. The 2023 book prints the same figures. <b>Trap:</b> the CR-V Hybrid\'s 2.0L takes 4.2 qt — that is a different engine and a different model entry; do not fill this car to the hybrid figure. Check the dipstick after refilling — the printed figure is the change capacity, the stick is the authority. Pair with the oil-filter entry (15400-PLM-A02, already in this catalog for 2023–2026). No verified specific listing — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Engine Coolant — 2023–2025 Honda CR-V (1.5L Turbo, Honda Type 2, 1.56 gal change)',
+oemBrand: 'Honda spec', oemPart: 'Honda Long Life Antifreeze/Coolant Type 2 — 1.56 US gal (5.91 L) change incl. reserve',
+rows: [
+{ brand: 'Honda spec', part: 'Coolant (Honda Type 2)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Coolant (Honda Type 2)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Specifications verify <b>Honda Long Life Antifreeze/Coolant Type 2, ratio 50/50 with distilled water</b>, capacity <b>1.56 US gal (5.91 L) for a change, including the remaining 0.16 US gal (0.61 L) in the reserve tank</b>. That is a CHANGE capacity, not total dry-fill. <b>Trap:</b> the Hybrid prints 1.51 gal (5.75 L) including 0.19 gal in reserve — close, but it is the hybrid\'s number, not this car\'s. Use only Type 2 or the manual\'s stated equivalent; never plain water alone. No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'CVT Fluid — 2023–2025 Honda CR-V (1.5L Turbo, Honda HCF-2, 3.7 qt 2WD / 4.1 qt AWD)',
+oemBrand: 'Honda spec', oemPart: 'Honda HCF-2 — change 3.7 US qt (3.5 L) 2WD / 4.1 US qt (3.9 L) AWD',
+rows: [
+{ brand: 'Honda spec', part: 'CVT fluid (Honda HCF-2)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CVT fluid (Honda HCF-2)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Specifications verify <b>specified fluid Honda HCF-2</b>, change capacity <b>3.7 US qt (3.5 L) on 2WD models and 4.1 US qt (3.9 L) on AWD models</b> (the page\'s *1 / *2 footnotes). The quart bottle 08200-HCF2 is already verified in this catalog for the Accord CVT. <b>Traps:</b> ATF DW-1 is the older 5-speed automatic\'s fluid and Honda HEVF-Type 1 is the Hybrid\'s — neither goes in this CVT. Level is set by the factory check procedure, not a dipstick. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Brake Fluid — 2023–2025 Honda CR-V (1.5L Turbo, Honda Heavy Duty DOT 3)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Brake fluid (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Brake fluid (DOT 3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Specifications print one line: <b>specified brake fluid Honda Heavy Duty Brake Fluid DOT 3</b>. No capacity is printed, so none is stated. <b>Trap:</b> non-U.S. CR-V books print DOT 3 or DOT 4 wording — the U.S. book for this car specifies Honda Heavy Duty DOT 3, and DOT 5 silicone never belongs in this system. Honda\'s Maintenance Minder sub item 7 covers brake-fluid replacement, with a 3-year backstop in Honda\'s schedule guidance. No verified specific listing — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Rear Differential Fluid (AWD) — 2023–2025 Honda CR-V (1.5L Turbo, Honda DPSF-II, 1.32 qt)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda DPSF-II — change 1.32 US qt (1.247 L), AWD only',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear differential fluid (DPSF-II)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear differential fluid (DPSF-II)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — AWD models only. The 2024 Specifications verify <b>specified fluid Honda DPSF-II, change capacity 1.32 US qt (1.247 L)</b>. Maintenance Minder sub item 6 is the rear-differential service. <b>Trap:</b> secondary compilations print ~1.9–2.0 qt for this axle — the Honda book\'s own figure is 1.32 qt; overfilling from a secondary table is the error this entry exists to prevent. 2WD cars have no rear differential and no such service. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Fuel — 2023–2025 Honda CR-V (1.5L Turbo, Unleaded 87+, 14 gal)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane 87 or higher — 14 US gal (53 L) tank',
+rows: [
+{ brand: 'Honda spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Specifications verify <b>fuel type unleaded gasoline, pump octane number 87 or higher</b> and <b>fuel tank capacity 14 US gal (53 L)</b>. Regular 87 is the factory specification for the 1.5L Turbo; no premium requirement is printed for this engine in the U.S. book. <b>Trap:</b> non-U.S. books for this generation print RON 95 / E10 wording and a 57 L tank — those are other-market figures, not the U.S. car\'s. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Tires — 2023–2025 Honda CR-V (1.5L Turbo, 235/65R17 or 235/60R18)',
+oemBrand: 'Honda spec', oemPart: '235/65R17 104H (33/32 psi) / 235/60R18 103H (35/32 psi)',
+rows: [
+{ brand: 'Honda spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Specifications print two factory fitments: <b>235/65R17 104H on 17 x 7 1/2J, cold pressure 33 psi front / 32 psi rear</b>, and <b>235/60R18 103H on 18 x 7 1/2J, 35 psi front / 32 psi rear</b>. Compact spare is T155/90D17 112M at 60 psi (see the spare-tire-kit entry). The authority for YOUR car is the Tire and Loading Information label on the driver\'s doorjamb — the size follows the trim, not the engine. No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Lug Nuts / Wheel Nuts — 2023–2025 Honda CR-V (1.5L Turbo, 80 lbf·ft)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m)',
+rows: [
+{ brand: 'Honda spec', part: 'Wheel nuts (torque 80 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wheel nuts (torque 80 lbf·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — Honda\'s 2024 CR-V flat-tire procedure (techinfo.honda.com) states it directly: <b>wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m)</b>, tightened in the order shown in the manual, going around two to three times, with an explicit warning not to over-tighten with foot or pipe leverage. This engine-scoped entry restates that verified figure for the 1.5L Turbo scope; the wheel nut\'s own Honda part number is not printed in the owner manual, so none is stated — match thread and seat to the nut coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Key Fob Battery — 2023–2025 Honda CR-V (1.5L Turbo, CR2032)',
+oemBrand: 'Honda spec', oemPart: 'CR2032 lithium coin cell',
+rows: [
+{ brand: 'Honda spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — Honda\'s CR-V owner-manual remote-battery procedure specifies <b>battery type CR2032</b> for this generation\'s keyless remote (the 2025 CR-V book\'s Replacing the Remote Battery page prints CR2032; the same cell is listed for 2023–2024). Expected life is about two years per the manual, varying with use and strong radio-wave exposure. A CR2032 is 20 mm x 3.2 mm; the thinner CR2025 shares the diameter but is NOT the specified cell. <b>Always read the old cell before buying.</b> No verified specific listing — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Exterior Light Bulbs — 2023–2025 Honda CR-V (1.5L Turbo, LED except rear turn 21 W)',
+oemBrand: 'Honda spec', oemPart: 'LED assemblies throughout; rear turn signal 21 W (amber) — only serviceable exterior bulb',
+rows: [
+{ brand: 'Honda spec', part: 'Bulb (rear turn signal 21 W amber; rest LED)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Bulb (rear turn signal 21 W amber; rest LED)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Specifications Light Bulbs table is almost entirely <b>LED</b>: low and high beam headlights, front turn / parking / DRL, front and rear side markers, mirror turn signals, brake lights, taillights, back-up lights, high-mount brake light and license plate light are all LED assemblies, not bulb swaps. The one serviceable exterior bulb printed is the <b>rear turn signal, 21 W (amber)</b>. Interior: map, ceiling, cargo and console lights LED; vanity mirror lights 1.4 W where fitted. A failed LED position is an assembly diagnosis, not a bulb purchase. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'A/C Refrigerant — 2023–2025 Honda CR-V (1.5L Turbo, R-1234yf, 17.1–18.9 oz)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 17.1–18.9 oz (485–535 g); lubricant RB100EV-01 (POE)',
+rows: [
+{ brand: 'Honda spec', part: 'A/C refrigerant (R-1234yf)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'A/C refrigerant (R-1234yf)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Specifications Air Conditioning table verifies <b>refrigerant type HFO-1234yf (R-1234yf), charge quantity 17.1–18.9 oz (485–535 g)</b>, with <b>lubricant type RB100EV-01 (POE), quantity 6.71–7.50 cu-in (110–123 cm3)</b>. This engine-scoped entry restates those figures for the 1.5L Turbo scope (an unscoped entry for the same figures already exists). <b>Never</b> substitute R-134a, and recover / recharge by weight with equipment rated for R-1234yf. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Windshield Washer Fluid — 2023–2025 Honda CR-V (1.5L Turbo, tank 1.6 US qt U.S.)',
+oemBrand: 'Honda spec', oemPart: 'Washer fluid — tank 1.6 US qt (1.5 L) U.S. / 4.8 US qt (4.5 L) Canada',
+rows: [
+{ brand: 'Honda spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Specifications verify the washer reservoir at <b>1.6 US qt (1.5 L) on U.S. models and 4.8 US qt (4.5 L) on Canadian models</b> — the Canadian car gets the large tank. Honda prints no proprietary washer-fluid part number for this car, so none is stated; any quality ready-to-use washer fluid is the fill. Do not judge a U.S. car\'s low-fluid warning against the Canadian capacity. No verified specific listing — grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Power Steering Fluid — 2023–2025 Honda CR-V (1.5L Turbo, none — electric steering)',
+oemBrand: 'Honda spec', oemPart: 'None — electric power steering (no power steering fluid)',
+rows: [
+{ brand: 'Honda spec', part: 'No fluid — electric power steering', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'No fluid — electric power steering', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — there is <b>no power steering fluid to buy for this car</b>: Honda\'s 2024 Specifications list every service fluid this CR-V takes — engine oil, coolant, brake fluid, CVT fluid and rear differential fluid — and power steering fluid is not among them, because the steering is electric. A steering-effort or warning complaint on this car is an EPS diagnosis, not a fluid top-up, and there is no reservoir to find. Do not pour ATF or generic power steering fluid anywhere for steering on this car. No verified specific listing — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Transfer Case Fluid — 2023–2025 Honda CR-V (1.5L Turbo AWD, no separate fluid)',
+oemBrand: 'Honda spec', oemPart: 'No separate transfer fluid — see CVT fluid (Honda HCF-2)',
+rows: [
+{ brand: 'Honda spec', part: 'No separate fluid (HCF-2 in the CVT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'No separate fluid (HCF-2 in the CVT)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — there is <b>no separate transfer-case fill to buy or change on this car</b>: Honda\'s Specifications and Maintenance Minder list a CVT fluid (HCF-2) and a rear differential fluid (DPSF-II) and no transfer-case fluid or transfer service item at all — the AWD coupling\'s service fluids are exactly those two entries. Anyone quoting a third gear oil for this CR-V is quoting a different vehicle\'s layout. No verified specific listing — grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Spare Tire Kit — 2023–2025 Honda CR-V (1.5L Turbo, T155/90D17 compact spare at 60 psi)',
+oemBrand: 'Honda spec', oemPart: 'T155/90D17 112M compact spare — 17 x 4T wheel, 60 psi (420 kPa)',
+rows: [
+{ brand: 'Honda spec', part: 'Spare tire (T155/90D17 112M)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Spare tire (T155/90D17 112M)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Specifications verify the compact spare as <b>T155/90D17 112M on a 17 x 4T wheel at 60 psi (420 kPa [4.2 kgf/cm2])</b>. (The partId spare-tire already exists engine-scoped in this catalog; this kit entry covers the spare as a kit — tire, wheel and inflation spec together.) A compact spare is speed- and distance-limited per the manual\'s flat-tire procedure; check its pressure whenever the road tires are serviced, because a spare stored at 60 psi that has leaked down is not a spare. Wheel nut torque is the same <b>80 lbf·ft</b> (see the lug-nuts entry). No Honda spare part number is printed in the manual, so none is stated. No verified specific listing — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Spark Plugs — 2023–2025 Honda CR-V (1.5L Turbo, NGK DILKAR8P8SY)',
+oemBrand: 'Honda (OEM)', oemPart: 'NGK DILKAR8P8SY',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Spark plugs (NGK DILKAR8P8SY)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Spark plugs (NGK DILKAR8P8SY)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Specifications Engine table verifies the plug for the 1,498 cm3 turbo engine as <b>NGK DILKAR8P8SY</b>, and Maintenance Minder sub item 4 is the spark-plug replacement (with valve-clearance inspection) — Honda publishes no fixed mileage for it. <b>Traps:</b> the Hybrid\'s 2.0L plug (NGK ILZKAR7E11S in non-U.S. books / its own U.S. entry) and the previous generation\'s 12290-6A0-A01 plug are different parts; do not carry either onto this car. No plug gap is printed on the Specifications page, so none is stated here. No verified specific listing — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Wiper Blades — 2023–2025 Honda CR-V (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the U.S. CR-V owner manual prints <b>no wiper blade lengths and no blade part numbers</b> in its Specifications, so no size or number is stated in this engine-scoped entry rather than borrowed from a blade-maker fitment chart (the existing unscoped catalog entry carries the generation-split fitment discussion). <b>Verified context:</b> the manual\'s DIY procedure covers changing the front wiper blade RUBBER using the maintenance position (hold the wiper switch in MIST while cycling power), and warns not to drop the arm onto the windshield. Measure the blades coming off and match the connector before buying. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: '12V Battery — 2023–2025 Honda CR-V (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly for the group size:</b> the U.S. CR-V owner manual\'s Specifications print <b>no 12V battery group, capacity or CCA</b> for the 2023–2025 car (unlike its fluid tables), and no Honda primary catalog battery line for this scope was verified this pass, so none is stated (the existing unscoped 2023–2025 battery entry is likewise held). <b>Verified context:</b> this car has idle-stop, so the replacement class matters as much as the case — match group size, terminal orientation, CCA and the battery type on the label of the battery coming out, and confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Drive Belt (Serpentine Belt) — 2023–2025 Honda CR-V (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda primary source pinning a drive belt part number or length to the 2023–2025 1.5L Turbo CR-V was verified this pass, so none is printed. <b>Verified context:</b> the belt drives the accessories on the 1,498 cm3 turbo engine whose service specs are verified in this batch (oil 3.7 qt, coolant Type 2); photograph YOUR car\'s belt routing before removal and match the number printed on the old belt before ordering — a chirp is a tensioner / pulley diagnosis as well as a belt. Confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Water Pump — 2023–2025 Honda CR-V (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda primary catalog line pinning a water pump number to the 2023–2025 1.5L Turbo CR-V was verified this pass, so none is printed. <b>Verified context:</b> the system the pump serves is <b>Honda Long Life Antifreeze/Coolant Type 2, 50/50, change capacity 1.56 US gal including the reserve tank</b> (2024 Specifications; see the coolant entry) — refill only with Type 2 or the manual\'s stated equivalent after pump work. Diagnose a coolant loss to the pump weep hole / bearing before ordering; pressure-test the whole system first. Confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+// Batch 528: Honda CR-V 2017-2022 1.5L Turbo depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Engine Oil — 2017–2022 Honda CR-V (1.5L Turbo: SAE 0W-20 — 3.7 US qt)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Genuine Honda Motor Oil 0W-20 or API Premium-grade 0W-20 detergent oil) — 3.7 US qt (3.5 L) with filter',
+rows: [
+{ brand: 'Honda spec', part: 'Engine oil (0W-20)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Engine oil (0W-20)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — verified from the CR-V\'s own books (2017 manual Specifications p.164; identical figures across the scope): the 1.5L turbo takes <b>SAE 0W-20</b> — Genuine Honda Motor Oil 0W-20, or an <b>API Premium-grade 0W-20 detergent oil</b> — with capacity <b>3.7 US qt (3.5 L) change including filter</b>, 3.4 US qt (3.2 L) without filter replacement. <b>2.4L trap:</b> the 2017–2019 LX\'s 2.4L sits in the same table at 4.4 / 4.7 US qt — a bigger fill for a different engine; a guide quoting \'4.4 qt\' for \'the CR-V\' is quoting the 2.4L\'s without-filter figure. Honda specifies no oil additives. No verified specific listing — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Engine Coolant — 2017–2022 Honda CR-V (1.5L Turbo: Honda Type 2 — Change Capacity Splits by Year)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda Long Life Antifreeze/Coolant Type 2 (OL999-9011), 50/50 — change 1.62 US gal (6.14 L) per 2017 book / 1.64 US gal (6.19 L) per 2020 book, incl. reserve tank',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Coolant (Type 2, OL999-9011)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Coolant (Type 2, OL999-9011)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every book read specifies <b>Honda Long Life Antifreeze/Coolant Type 2</b>, used at a <b>50/50 ratio with distilled water</b> (the Honda bottle is sold pre-mixed — never add plain water as a substitute). The gallon bottle number <b>OL999-9011</b> is Honda\'s Type 2 bottle, named in Honda Service Bulletins and carried across this catalog\'s Honda entries; the owner manuals name the Type 2 specification, not the bottle. <b>Capacity conflict disclosed — Honda\'s own books move inside this scope:</b> the <b>2017</b> U.S. book prints the 1.5L change at <b>1.62 US gal (6.14 L)</b> including the 0.2 US gal remaining in the reserve tank; the <b>2020</b> book\'s table prints <b>1.64 US gal (6.19 L)</b> including 0.75 L in the reserve. Read YOUR year\'s figure, and let the reserve tank\'s MAX mark govern the final fill. <b>2.4L trap:</b> the LX engine\'s 1.65 US gal (6.24 L) line is a different engine\'s figure. No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'CVT Transmission Fluid — 2017–2022 Honda CR-V (1.5L Turbo: Honda HCF-2 — 3.9 qt 2WD / 4.5 qt AWD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda HCF-2 CVT fluid (quart bottle 08200-HCF2) — change 3.9 US qt (3.7 L) 2WD / 4.5 US qt (4.3 L) AWD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'CVT fluid (HCF-2, 08200-HCF2)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'CVT fluid (HCF-2, 08200-HCF2)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Fluids table in every book read specifies <b>Honda HCF-2</b> for this car\'s CVT, and HCF-2 only: never substitute a generic CVT fluid or Honda\'s older HCF / ATF DW-1, and never mix fluids. The quart bottle is <b>08200-HCF2</b>, named in Honda Service Bulletin 20-125. <b>Change capacities split by drivetrain:</b> <b>2WD 3.9 US qt (3.7 L), AWD 4.5 US qt (4.3 L)</b> — these are drain-and-fill change amounts, not the transmission\'s total capacity. <b>Generation trap:</b> the 2023+ car\'s change figures (3.7 / 4.1 qt) are smaller — do not carry them back to this car. Service is by the Maintenance Minder sub item; level is set by the check procedure, not a dipstick. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Brake Fluid — 2017–2022 Honda CR-V (1.5L Turbo: Honda Heavy Duty DOT 3)',
+oemBrand: 'Honda spec', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda spec', part: 'Brake fluid (DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Brake fluid (DOT 3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the U.S. books read for this scope (2017 manual Specifications p.165 and the scope\'s other U.S. books) specify <b>Honda Heavy Duty Brake Fluid DOT 3</b>, with no capacity printed — the system is filled to the reservoir\'s MAX mark by the bleed procedure, not by volume. <b>Market trap:</b> non-U.S. editions of these same manuals print \'DOT 3 or DOT 4\' — that is not the U.S. specification, and the U.S. book controls for a U.S. car. Never use DOT 5 silicone. Use a fresh sealed bottle — brake fluid absorbs moisture. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'A/C Refrigerant — 2017–2022 Honda CR-V (1.5L Turbo: R-1234yf — Charge Splits by Book Year)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g) for the 1.5L per 2018–2022 books (2017 book prints an unsplit 675–725 g — see companion); lubricant RL85HM (POE)',
+rows: [
+{ brand: 'Honda spec', part: 'A/C refrigerant (R-1234yf — match underhood label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'A/C refrigerant (R-1234yf — match underhood label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the TYPE is settled for the whole scope: every book read specifies <b>HFO-1234yf (R-1234yf)</b>; the CR-V switched at the 2017 redesign, so R-134a belongs to the 2016-and-earlier car, not to any year here. <b>Charge conflict disclosed — Honda\'s own books disagree inside the scope:</b> the <b>2017</b> U.S. book prints a single unsplit charge of <b>23.8–25.6 oz (675–725 g)</b>; the <b>2018–2022</b> books split the line by engine and give the <b>1.5L 15.3–17.1 oz (435–485 g)</b> (the 2.4L line in the same table is 415–465 g). The figures are printed as Honda printed them and are never averaged here. Compressor lubricant for the 1.5L is <b>RL85HM (POE)</b> per the 2018 book. <b>The authority for YOUR car is its underhood A/C label</b> — read the type and gram charge there before any service, never charge the other refrigerant, and never charge by pressure guesswork: A/C charging is weighed, licensed work. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Fuel — 2017–2022 Honda CR-V (1.5L Turbo: Unleaded 87 or Higher — 14.0 US gal Tank)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane number of 87 or higher — tank capacity 14.0 US gal (53 L)',
+rows: [
+{ brand: 'Honda spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Fuel line in the manuals\' Engine and Fuel table (2017 book p.164; consistent across the scope) specifies <b>unleaded gasoline at a pump octane number of 87 or higher</b> for this engine — regular fuel is the specification, and premium is permitted by the \'or higher\' wording but is not required by the turbo. <b>Tank capacity: 14.0 US gal (53 L)</b>, one figure for the whole scope and both drivetrains. <b>Market trap:</b> non-U.S. editions print a 57 L tank line and RON-based fuel wording — those are other-market lines, not the U.S. car. Top Tier detergent gasoline is Honda\'s recommendation in the fuel section; no fuel-system additives beyond it. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Tires — 2017–2022 Honda CR-V (1.5L Turbo: 235/65R17 / 235/60R18 / 235/55R19 — Pressure Splits by Wheel Size)',
+oemBrand: 'Honda spec', oemPart: '235/65R17 104H — 32 psi front / 30 psi rear; 235/60R18 103H — 33 / 30 psi; 235/55R19 — 33 / 33 psi (2020–2022 Touring), cold',
+rows: [
+{ brand: 'Honda spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Tires table (2017 book p.164; 2020 book for the 19-in line) prints the factory fitments and their cold pressures, and the split is by <b>WHEEL SIZE, not trim name</b>: <b>235/65R17 104H at 32 psi front / 30 psi rear</b> (17 × 7½J wheel), <b>235/60R18 103H at 33 / 30 psi</b> (18 × 7½J), and — 2020–2022 Touring cars only — <b>235/55R19 at 33 / 33 psi</b>. Note the front/rear split on the 17- and 18-in cars: setting all four to one figure is wrong on most of these CR-Vs. <b>Generation trap:</b> the 2023+ car runs the same sizes at different pressures — a size carrying over does not carry its pressure with it. The authority for YOUR car is the tire placard on the driver\'s door jamb. This car\'s TPMS is indirect (no in-wheel sensors). Spare and wheel torque have their own entries. No verified specific listing — grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Spare Tire Kit — 2017–2022 Honda CR-V (1.5L Turbo: Compact Spare T155/90D17 — 60 psi)',
+oemBrand: 'Honda spec', oemPart: 'Compact spare T155/90D17 112M on 17 x 4T wheel — 60 psi (420 kPa) cold; jack and tools under the cargo floor (no Honda kit part number printed)',
+rows: [
+{ brand: 'Honda spec', part: 'Spare tire kit (T155/90D17 spare + jack/tools)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Spare tire kit (T155/90D17 spare + jack/tools)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every gas CR-V in this scope carries a real compact spare (unlike the 2020–2022 Hybrid sold in some markets and the 2023+ Hybrid, which carry a sealant kit instead): the Tires table (2017 book p.164, identical fitment in the 2022 book) lists the <b>compact spare T155/90D17 112M on a 17 × 4T wheel at 60 psi (420 kPa)</b> — double the road tires\' pressure, which is normal for a temporary spare and the figure most often gotten wrong. The spare, jack and tools live under the cargo-area floor. The manuals print <b>no Honda part number for the spare or a \'kit\'</b>, so none is stated — a replacement spare must match the T155/90D17 size and the 17 × 4T wheel. Temporary use only: observe the spare\'s speed limit (50 mph per the manual\'s flat-tire section) and check its pressure periodically. Wheel nut torque when fitting it is 80 lbf·ft (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Lug Nuts / Wheel Nuts — 2017–2022 Honda CR-V (1.5L Turbo: Torque 80 lbf·ft / 108 N·m)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m) — a single value, per manual',
+rows: [
+{ brand: 'Honda spec', part: 'Wheel lug nuts (torque 80 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wheel lug nuts (torque 80 lbf·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the flat-tire section of the manuals (2019 book p.623; the same line on Honda\'s own manual site for this generation) states the wheel nut torque as a <b>SINGLE value: 80 lbf·ft (108 N·m, 11 kgf·m)</b> — unlike some makes\' ranges, there is no range to interpret. Tighten in the manual\'s printed order, going around two to three times, with a calibrated torque wrench; the manual warns explicitly against extra torque from a foot or a pipe on the wrench. The lug nut\'s own Honda part number is not published in the owner manuals, so none is printed — match thread, seat style and wrench size to the nut coming off YOUR car. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Key Fob (Remote Transmitter) Battery — 2017–2022 Honda CR-V (1.5L Turbo: CR2032)',
+oemBrand: 'Honda spec', oemPart: 'CR2032 (remote transmitter battery)',
+rows: [
+{ brand: 'Honda spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Remote Transmitter Care pages in the U.S. manuals state \'Battery type: <b>CR2032</b>\' for this car\'s remotes, in every year of the scope. <b>Conflict disclosed (and already settled in this catalog\'s broader CR-V fob entry):</b> a secondary key-fob guide claims CR1620 for the 2017–2022 remote — it is not supported by the U.S. manual pages and is not printed here; the manual controls. If the cell in your fob reads differently, trust the cell in your hand. A battery swap does not unpair the remote; a dead fob still starts the car by holding it against the start button per the manual. No verified specific listing — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Exterior Light Bulbs — 2017–2022 Honda CR-V (1.5L Turbo: H11 / HB3 Halogen Type or LED — Back-Up W16W)',
+oemBrand: 'Honda spec', oemPart: 'Low beam 55 W (H11) halogen type or LED; high beam 60 W (HB3) halogen type or LED; fog lights 35 W (H8) if equipped; back-up lights W16W (16 W); all turn, marker, tail/brake, high-mount brake and license plate lamps LED',
+rows: [
+{ brand: 'Honda spec', part: 'Bulb / lamp (match chart for your car)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Bulb / lamp (match chart for your car)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Light Bulbs chart (2017 book p.165; 2018 book p.652, same chart) is this car\'s bulb authority, and its headline fact is the TRIM SPLIT: headlights are printed as <b>55 W (H11) low beam and 60 W (HB3) high beam on halogen-type cars, or LED on LED-type cars</b> — confirm which headlight YOUR trim has before buying anything (the bulb-replacement section gives the same two lines). Fog lights, if equipped: <b>35 W (H8)</b>. Everything else outside is LED with no wattage and no bulb to buy: front turn signal / front side marker, daytime running / parking, side turn (mirror), tail and brake / rear turn / rear side marker, taillights and the high-mount brake light and license plate light. The one remaining serviceable bulb is the <b>back-up light: W16W, 16 W</b>. A dead LED lamp is a lamp/module diagnosis, not a bulb swap. No verified specific listing — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Engine Specifications — 2017–2022 Honda CR-V (1.5L Turbo L15BE — 1,498 cc / 10.3:1)',
+oemBrand: 'Honda spec', oemPart: '1.5L DOHC turbocharged in-line 4 — bore × stroke 73.0 × 89.5 mm (2.87 × 3.52 in), displacement 1,498 cc (91.38 cu-in), compression ratio 10.3:1; specified plug NGK ILZKAR8J8SY',
+rows: [
+{ brand: 'Honda spec', part: 'Engine specifications (1.5L Turbo)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Engine specifications (1.5L Turbo)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Engine Specifications table is consistent in the books read (2017 book p.164; 2020 book): <b>DOHC turbocharged in-line 4, bore × stroke 73.0 × 89.5 mm (2.87 × 3.52 in), displacement 1,498 cc (91.38 cu-in), compression ratio 10.3:1</b>, with the specified spark plug printed in the same table (NGK ILZKAR8J8SY — see the spark-plugs entry). This is the L15BE-family engine the whole batch is written for; the manuals identify it only as the \'1.5 L engine models\' line. <b>Contrast in the same table:</b> the 2017–2019 LX\'s 2.4L is a larger 2,356 cc unit with different plugs and capacities — same book, different engine. <b>Honest sourcing on output:</b> the owner manuals print no power figures — Honda\'s own published ratings for this engine in this car are <b>190 hp @ 5,600 rpm and 179 lb-ft @ 2,000–5,000 rpm</b>. The engine drives the CVT only in this scope (no manual gearbox was sold in the U.S. car), and timing is by chain — there is no timing belt service. Use this entry to confirm WHICH engine a car has before ordering from any other entry. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Windshield Washer Fluid — 2017–2022 Honda CR-V (1.5L Turbo: Tank 2.6 US qt U.S. / 4.8 US qt Canada)',
+oemBrand: 'Honda spec', oemPart: 'Windshield washer fluid — tank capacity U.S.: 2.6 US qt (2.5 L), Canada: 4.8 US qt (4.5 L); no Honda part number printed',
+rows: [
+{ brand: 'Honda spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Washer Fluid line in the Specifications chapter (2018 U.S. book p.652) prints the tank capacity outright: <b>U.S.: 2.6 US qt (2.5 L); Canada: 4.8 US qt (4.5 L)</b> — the Canadian car\'s bigger tank pairs with its low-washer-fluid warning, which U.S. cars do not have. <b>Generation trap:</b> the 2023+ CR-V\'s book prints a U.S. tank of 1.6 US qt — a different car\'s figure that must not be carried back to this one. The manuals print no Honda washer-fluid part number, so none is stated. Use a winter-rated washer fluid where temperatures freeze, keep the reservoir topped up, and never run the washers dry against a frozen windshield. No verified specific listing — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Wiper Blades — 2017–2022 Honda CR-V (1.5L Turbo: 26 in Driver / 17 in Passenger / 12 in Rear)',
+oemBrand: 'Honda (OEM)', oemPart: 'Driver 76620-TLA-A02 (26 in), passenger 76630-TLA-A02 (17 in), rear 76730-TRN-H01 (12 in) — fitment-catalog numbers/sizes, see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Wiper blades (26 / 17 / 12 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Wiper blades (26 / 17 / 12 in)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — with its sourcing stated plainly: <b>the CR-V owner\'s manuals print no wiper blade sizes or numbers</b> (they cover blade replacement procedure only), so these are <b>fitment-catalog data — Trico\'s maker catalogue OE crosses, agreeing with the Honda parts-catalogue data and carried in this catalog\'s broader CR-V wiper entry: driver 76620-TLA-A02 (26 in), passenger 76630-TLA-A02 (17 in), rear 76730-TRN-H01 (12 in), J-hook fitting</b>, unchanged across this scope. <b>Conflict held out:</b> one secondary size site lists the passenger blade at 16 in and the rear at 13 in — against Trico and the majority data, so those sizes are not printed; measure the blade coming off YOUR car if in doubt. <b>Generation trap:</b> the 2023+ car takes shorter blades (24 / 19 / 10 in) on a different push-button fitting — do not fit them here. No verified specific listing — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Spark Plugs — 2017–2022 Honda CR-V (1.5L Turbo: NGK ILZKAR8J8SY — Honda 12290-5PA-A01)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-5PA-A01 (NGK ILZKAR8J8SY — NGK 95660), set of 4',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Spark plug (12290-5PA-A01 / ILZKAR8J8SY)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Spark plug (12290-5PA-A01 / ILZKAR8J8SY)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — VERIFIED, because the owner manuals print the specified plug in the Engine Specifications table itself: for the 1.5L, <b>NGK ILZKAR8J8SY</b> (2017 book p.164; 2018 and 2020 books identical). The Honda box number <b>12290-5PA-A01</b> and the NGK stock number <b>95660</b> for that same plug are carried from this catalog\'s existing CR-V plug verification. Set of 4, iridium plugs — do not clean them with a wire brush, and replace as a set. <b>Two traps in the same manual table:</b> the 2.4L LX\'s plugs (NGK DILKAR7H11GS / DENSO DXE22HQR-D11S) are a different plug for a different engine, and the 2023+ 1.5T car\'s DILKAR8P8SY is a different plug again — \'the 1.5T CR-V plug\' is not one part across generations. No verified specific listing — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Oil Filter — 2017–2022 Honda CR-V (1.5L Turbo: Honda 15400-PLM-A02)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02 (spin-on oil filter)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Oil filter (15400-PLM-A02)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Oil filter (15400-PLM-A02)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified entry — with its sourcing stated plainly: the owner manuals print <b>no oil filter part number</b> (the filter appears only inside the oil capacity line — the 3.7 US qt figure in the engine-oil entry is \'change including filter\'), so the number here is the <b>Honda parts-catalogue number 15400-PLM-A02</b>, the spin-on filter this catalog already verifies for this exact car in its broader CR-V entry — the same filter Honda uses across most of its 4-cylinder engines, this 1.5L turbo included. Changed at every oil service. <b>Scope note:</b> the number is shared with the 2.4L LX car as well — that sharing is Honda\'s, verified in the catalog data, not an assumption carried across engines. Fit a new drain-plug washer with it (the washer is its own catalog entry). No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Engine Air Filter — 2017–2022 Honda CR-V (1.5L Turbo: Honda 17220-5AA-A00)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-5AA-A00 (engine air filter element)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Engine air filter (17220-5AA-A00)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Engine air filter (17220-5AA-A00)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified entry — with its sourcing stated plainly: the owner manuals print <b>no engine air filter part number</b> (the element appears only as a Maintenance Minder sub item 2 service), so the number here is the <b>Honda parts-catalogue number 17220-5AA-A00</b> for this car\'s airbox, carried from this catalog\'s existing verification for the 2017–2022 CR-V. The element is a flat panel in the engine-bay airbox — a hand service with no tools beyond the housing clips. <b>Cross-model trap:</b> the same engine in the Civic and Accord takes different airbox elements with different numbers — a shared engine does not share its air filter, so never order \'the 1.5T Honda filter\' without the CR-V number. Replace on the Minder schedule and sooner in dusty use; a clogged element costs turbo response and fuel economy. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Cabin Air Filter — 2017–2022 Honda CR-V (1.5L Turbo: 80291-T5R-A01 — Replaced by 80291-TF3-E01)',
+oemBrand: 'Honda (OEM)', oemPart: '80291-T5R-A01 (original 2017–2022 number), replaced by 80291-TF3-E01; cars may also carry 80292-TBA-A11 — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Cabin air filter (match number on old filter)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Cabin air filter (match number on old filter)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified entry — <b>both designs presented, because this filter\'s number genuinely moves:</b> Honda\'s parts catalogue lists <b>80291-T5R-A01</b> as the 2017–2022 CR-V\'s dust-and-pollen filter, <b>replaced by 80291-TF3-E01</b> (the number the 2023 car also uses), and cars in this scope may carry <b>80292-TBA-A11</b> from the factory — all three are the same element in the same slot behind the glove box, and any of the three numbers on the filter coming out of YOUR car confirms the fit. Sourcing stated plainly: the owner manuals print no cabin filter number; this chain is Honda parts-catalogue data as reported by two independent sources this pass, and it corrects this catalog\'s older broad entry, which carried an aftermarket cross number (80292-TF0-G01) in the Honda slot. Fit with the AIR FLOW arrow pointing <b>DOWN</b>, per the filter\'s own marking. Replaced on Maintenance Minder sub item 2 and sooner in dusty use. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: '12V Battery — 2017–2022 Honda CR-V (1.5L Turbo) — HELD (Two Group Sizes Fitted in Scope)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the U.S. CR-V owner manuals print <b>no Honda battery part number, no BCI group size and no CCA rating</b> for this car, so none is stated as a manual figure in this entry. <b>Verified context:</b> this catalog\'s broader CR-V battery entry documents that Honda genuinely fitted <b>BOTH group 51R and group H5 (47)</b> batteries across 2017–2022 (Interstate\'s application data lists both in the same range; later cars take the H5 case, often as an EFB) — the two are different shapes and do <b>not</b> interchange, which is exactly why no single size is printed here. Honda\'s published build data for the 2020 car lists a 410 CCA battery, but a CCA figure without the group size does not settle an order. The label on YOUR car\'s battery governs: match its group size, rating and terminal layout to the battery coming out, and confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2017, y1: 2022,
+title: 'Front Brake Pads — 2017–2022 Honda CR-V (1.5L Turbo: Honda 45022-TLA-A01)',
+oemBrand: 'Honda (OEM)', oemPart: '45022-TLA-A01 (front brake pad set, FMSI D2036 shape)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front brake pads (45022-TLA-A01)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front brake pads (45022-TLA-A01)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified entry — with its sourcing stated plainly: the owner manuals print no brake pad numbers (brakes appear in them only as the DOT 3 fluid specification and inspection items), so the number here rests on <b>maker-catalogue verification already carried in this catalog: Brembo\'s own catalogue crosses its P 28 098 to Honda OE 45022-TLA-A01, and Bosch\'s own data assigns its BC2036 (FMSI D2036) to the 2017–2023 CR-V</b> — two makers agreeing on the shape and the OE number for THIS generation\'s car. Match the pad shape, wear-sensor arrangement and hardware against the pads coming off YOUR car before ordering, and measure the rotor before ordering any friction parts. The system\'s fluid spec is in the brake-fluid entry (Honda Heavy Duty DOT 3); the rear axle uses an electric parking brake, so rear service follows its own procedure. No verified specific listing in this entry — grey rows.'
+},
+// Batch 768: Honda CR-V 2025 — built 2026-12-11.
+{
+partId: 'engine-specs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Honda CR-V 1.5L Turbo (LX/EX/EX-L Only)',
+oemBrand: 'Honda spec', oemPart: '1,498 cm3 turbo DOHC VTEC (exhaust), Dual VTC',
+rows: [
+{ brand: 'Honda spec', part: '1,498 cm3 turbo DOHC VTEC (exhaust), Dual VTC', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '1,498 cm3 turbo DOHC VTEC (exhaust), Dual VTC', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Honda 2025 CR-V Owners Manual A3A02525IOM (Honda TechInfo, GAS book — hybrid is a separate manual), Specifications topic: <b>91.38 cu-in (1,498 cm3), NGK DILKAR8P8SY</b> (live plug entry). Honda Info Center 2025 specs: <b>190 hp @6,000, 179 lb-ft @1,700-5,000, 73.0 x 89.5 mm, 10.3:1, 16-valve DOHC VTEC (exhaust) Dual VTC, direct injection, redline 6,600</b>; LX/EX/EX-L only. <b>Fence:</b> 1,993 cm3, 13.9:1, DILZKAR7G11Y and ND-OIL 11 are HYBRID figures that circulate labelled plain CR-V. Engine code not printed in manual, HELD; other-year/Civic/Accord interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Fuel Filler — 2025 Honda CR-V (Capless — No Fuel Cap)',
+oemBrand: 'Honda spec', oemPart: 'Capless filler system — nothing to buy as a cap',
+rows: [
+{ brand: 'Honda spec', part: 'Capless filler system — nothing to buy as a cap', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Capless filler system — nothing to buy as a cap', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual How to Refuel topic: <b>your fuel tank is not equipped with a fuel filler cap; the tank seals itself again when you pull out the nozzle</b>. Minimum add <b>1.3 US gal (5 L)</b> if not filling full, repeated smaller fills may light the malfunction lamp; smaller siphon tubes can damage the filler opening. Specifications: <b>unleaded 87 octane or higher, 14 US gal (53 L)</b> — a dealer page claiming 91 recommended contradicts Honda. A catalog gas cap is a wrong part; filler/door hardware HELD. Grey rows.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'A/C Compressor Oil — 2025 Honda CR-V 1.5L (RB100EV-01 POE, Not PAG)',
+oemBrand: 'Honda spec', oemPart: 'RB100EV-01 (POE), 110-123 cm3 system quantity',
+rows: [
+{ brand: 'Honda spec', part: 'RB100EV-01 (POE), 110-123 cm3 system quantity', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'RB100EV-01 (POE), 110-123 cm3 system quantity', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Specifications topic: <b>HFO-1234yf 17.1-18.9 oz (485-535 g), lubricant RB100EV-01 (POE), 6.71-7.50 cu-in (110-123 cm3)</b>. <b>Trap:</b> POE on a gas car, and NOT the hybrid ND-OIL 11 (120-135 cm3) — same refrigerant charge range makes the oils easy to conflate. Per-component oil amounts HELD; never substitute generic PAG by habit. Grey rows.'
+},
+{
+partId: 'washer-reservoir', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Washer Reservoir — 2025 Honda CR-V (US 1.5 L vs Canada 4.5 L)',
+oemBrand: 'Honda spec', oemPart: 'Washer tank (each, by market/VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Washer tank (each, by market/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Washer tank (each, by market/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Specifications topic: <b>U.S. 1.6 US qt (1.5 L), Canada 4.8 US qt (4.5 L)</b> — triple, so market decides the tank and a Canadian-built US car is still US spec by VIN, not by plant. Pump, level sensor and hose integration HELD. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'CVT Transmission — 2025 Honda CR-V 1.5L (2WD And AWD)',
+oemBrand: 'Honda spec', oemPart: 'CVT assembly (each, by VIN/drivetrain) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'CVT assembly (each, by VIN/drivetrain) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CVT assembly (each, by VIN/drivetrain) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Specifications: <b>Honda HCF-2, change 3.7 US qt (3.5 L) / 4.1 US qt (3.9 L) by drivetrain footnote</b> (live fluid entry); Info Center ratio <b>2.645-0.405, reverse 2.645-1.800, final drive 5.64</b>, idle-stop. Hybrid two-motor unit (HEVF-Type 1, 4.438) is a different transmission entirely. Code, torque converter and AWD transfer integration HELD; interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'catalytic-converter', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Catalytic Converter — 2025 Honda CR-V 1.5L (2WD SULEV30 vs AWD ULEV50)',
+oemBrand: 'Honda spec', oemPart: 'Catalyst (each, by VIN/drivetrain) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Catalyst (each, by VIN/drivetrain) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Catalyst (each, by VIN/drivetrain) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Honda Info Center: <b>CARB LEV3-SULEV30 (2WD), ULEV50 (AWD)</b> for the same 1.5L — drivetrain is an emissions split, so one catalyst listing for all gas CR-Vs is unproven. Count/positions, turbo integration, gaskets and hardware HELD by VIN; hybrid catalyst never assumed. Grey rows.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Stabilizer Bar Bushings — 2025 Honda CR-V (Bar Diameters Split 2WD/AWD)',
+oemBrand: 'Honda spec', oemPart: 'Bushings (pair, by axle/drivetrain) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Bushings (pair, by axle/drivetrain) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Bushings (pair, by axle/drivetrain) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Info Center gas bars: <b>2WD 26.6 mm tubular front / 17.2 mm solid rear; AWD 26.0 / 12.5 mm</b>. Rear bushing bore cannot be shared across drivetrains, and hybrid bars (27.0/17.7, 26.6/13.0) differ again. Links are live separately; brackets and hardware in audit, numbers HELD. Grey rows.'
+},
+{
+partId: 'steering-rack', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Steering Rack (Electric, Variable Ratio) — 2025 Honda CR-V',
+oemBrand: 'Honda spec', oemPart: 'EPS rack (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'EPS rack (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'EPS rack (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Info Center: <b>variable ratio electric power-assisted rack-and-pinion, 2.4 turns lock-to-lock, ratio 12.4:1 2WD / 12.3:1 AWD</b>, 37.3 ft turning. No pump or fluid (live EPS-fluid note). Motor/module integration and drivetrain split HELD; alignment and calibration with job. Grey rows.'
+},
+{
+partId: 'front-suspension-strut', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Front Struts — 2025 Honda CR-V (MacPherson, By Side)',
+oemBrand: 'Honda spec', oemPart: 'Front strut (each / pair, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Front strut (each / pair, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Front strut (each / pair, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Info Center <b>MacPherson strut front, multi-link rear</b>; ground clearance <b>7.8 in 2WD / 8.2 in AWD</b> and curb weights 3,472-3,635 lb gas warn against one damping/spring claim. Mounts, bearings, boots, bump stops and one-time hardware audited; numbers HELD, hybrid fit <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'brake-hose', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Brake Hoses and Lines — 2025 Honda CR-V',
+oemBrand: 'Honda spec', oemPart: 'Brake hose (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Brake hose (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Brake hose (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Info Center <b>ventilated front 12.3 in / solid rear 12.2 in discs, ABS/EBD/assist, electric parking brake</b>. Manual Brake Fluid topic: <b>Honda Heavy Duty DOT 3; DOT 5 is not compatible and can cause extensive damage</b>. Corner lengths, brackets and washers HELD. Grey rows.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Brake Master Cylinder — 2025 Honda CR-V',
+oemBrand: 'Honda spec', oemPart: 'Master cylinder (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Master cylinder (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Master cylinder (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'DOT 3 only per Brake Fluid topic (DOT 3/4 sealed container temporary only, flush to Honda DOT 3 ASAP; level between MIN/MAX on reserve tank). Honda Sensing CMBS/low-speed braking (EX-L) equipment may split booster/master hardware — <b>NEEDS CONFIRMATION</b>, reservoir integration HELD. Grey rows.'
+},
+{
+partId: 'brake-booster', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Brake Booster — 2025 Honda CR-V',
+oemBrand: 'Honda spec', oemPart: 'Booster (each, by VIN/equipment) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Booster (each, by VIN/equipment) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Booster (each, by VIN/equipment) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Power-assisted discs with CMBS standard and Low-Speed Braking Control EX-L only (Info Center). Vacuum vs electric assist design is not stated in sources read — HELD, never sold by habit from an older CR-V. Seals and check valve in audit. Grey rows.'
+},
+{
+partId: 'radiator-cap', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Radiator Cap — 2025 Honda CR-V 1.5L',
+oemBrand: 'Honda spec', oemPart: 'Radiator cap (each) — number/pressure HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Radiator cap (each) — number/pressure HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Radiator cap (each) — number/pressure HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Specifications: <b>Honda Long Life Type 2, 50/50, 1.56 US gal (5.91 L) including 0.16 gal in reserve tank</b> (hybrid 1.51/0.19 differs). Cap pressure and number not printed in topics read, HELD — no generic pressure guessed. Grey rows.'
+},
+{
+partId: 'coolant-reservoir', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Coolant Reserve Tank — 2025 Honda CR-V 1.5L',
+oemBrand: 'Honda spec', oemPart: 'Reserve tank (each) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Reserve tank (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Reserve tank (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Reserve holds <b>0.16 US gal (0.61 L)</b> of the 1.56 gal change capacity, Specifications topic. Cap, hose and sensor integration HELD; hybrid tank <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'radiator-hoses', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Radiator Hoses — 2025 Honda CR-V 1.5L Turbo',
+oemBrand: 'Honda spec', oemPart: 'Coolant hoses (each, by position) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Coolant hoses (each, by position) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Coolant hoses (each, by position) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Type 2 50/50 system, 1.56 US gal (Specifications). Turbo coolant lines, heater hoses, clamps and seals belong in a complete hose audit — a radiator pair alone is incomplete. All numbers HELD by VIN. Grey rows.'
+},
+{
+partId: 'heater-hose', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Heater Hoses — 2025 Honda CR-V 1.5L',
+oemBrand: 'Honda spec', oemPart: 'Heater hose (each, by position) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Heater hose (each, by position) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Heater hose (each, by position) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Same Type 2 circuit; routing, connectors and any control valve not diagrammed in owner sources read. HELD by VIN, clamps/seals listed with job. Grey rows.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Valve Cover Gasket — 2025 Honda CR-V 1.5L (DOHC VTEC Exhaust)',
+oemBrand: 'Honda spec', oemPart: 'Valve cover gasket/seals (set) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Valve cover gasket/seals (set) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Valve cover gasket/seals (set) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '16-valve DOHC VTEC (exhaust) Dual VTC (Info Center). Plug-tube seals and every disturbed seal are line items if cover comes off; molded gasket vs sealant vs cover assembly HELD. Grey rows.'
+},
+{
+partId: 'head-gasket-set', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Head Gasket Set — 2025 Honda CR-V 1.5L Turbo',
+oemBrand: 'Honda spec', oemPart: 'Head gasket set (set, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Head gasket set (set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Head gasket set (set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '1,498 cm3, 10.3:1, 73.0 mm bore. Set contents, head bolts (one-time-use status), turbo/intake/exhaust seals must be itemized before any set is called complete — all HELD, no overlapping sets. Grey rows.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Intake Manifold Gaskets — 2025 Honda CR-V 1.5L Direct Injection',
+oemBrand: 'Honda spec', oemPart: 'Intake gaskets/seals (set) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Intake gaskets/seals (set) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Intake gaskets/seals (set) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Direct injection (Info Center) — injector seals disturbed by manifold/rail work are separate line items, never reused by assumption. Numbers HELD. Grey rows.'
+},
+{
+partId: 'fuel-injector', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Fuel Injectors — 2025 Honda CR-V 1.5L (Direct, Set Of 4)',
+oemBrand: 'Honda spec', oemPart: 'Direct injector (each / set of 4) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Direct injector (each / set of 4) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Direct injector (each / set of 4) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Direct injection, 4 cylinders; hybrid is multi-stage high-pressure DI with different hardware assumed until proven. Seals, clips and rail hardware in audit; flow/number HELD, counterfeit floor by seller evidence when hunted. Grey rows.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'High-Pressure Fuel Pump — 2025 Honda CR-V 1.5L',
+oemBrand: 'Honda spec', oemPart: 'HPFP (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'HPFP (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HPFP (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Direct injection proves a high-pressure side exists; in-tank pump is live separately. Drive, seals and one-time lines HELD for Honda service info — never reuse high-pressure seals by habit. Grey rows.'
+},
+{
+partId: 'fuel-filter', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Fuel Filter — 2025 Honda CR-V 1.5L (No Owner Service Item Found)',
+oemBrand: 'Honda spec', oemPart: 'Fuel filter — location/number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Fuel filter — location/number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuel filter — location/number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Owner topics read name no replaceable inline filter or interval; capless filler and 14 gal tank only. In-tank integration <b>NEEDS CONFIRMATION</b> from Honda parts diagram before selling any canister. Grey rows.'
+},
+{
+partId: 'evap-canister', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'EVAP Canister / Vapor System — 2025 Honda CR-V',
+oemBrand: 'Honda spec', oemPart: 'Canister/valves (by VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Canister/valves (by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Canister/valves (by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Capless system (How to Refuel): nozzle clicking off early may be pump vapor recovery — try another pump before condemning car parts. Canister, purge and close valve layout HELD; no cap-seal diagnosis exists. Grey rows.'
+},
+{
+partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Exhaust Pipes — 2025 Honda CR-V 1.5L (2WD/AWD)',
+oemBrand: 'Honda spec', oemPart: 'Exhaust sections (each, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Exhaust sections (each, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Exhaust sections (each, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Emissions split 2WD SULEV30 / AWD ULEV50 plus AWD rear differential packaging — routing sameness <b>NEEDS CONFIRMATION</b>. Gaskets, hangers, hardware audited. Grey rows.'
+},
+{
+partId: 'muffler', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Muffler — 2025 Honda CR-V 1.5L',
+oemBrand: 'Honda spec', oemPart: 'Muffler (each, by VIN/trim) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Muffler (each, by VIN/trim) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Muffler (each, by VIN/trim) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Trim tip/finisher and drivetrain splits not tabulated in sources read. Hangers and gasket with job, HELD. Grey rows.'
+},
+{
+partId: 'belt-tensioner', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Drive Belt Tensioner — 2025 Honda CR-V 1.5L',
+oemBrand: 'Honda spec', oemPart: 'Tensioner (each) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Tensioner (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tensioner (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Belt is live separately; tensioner/idler count and automatic design not in owner specs read. Inspect pulleys with belt job, numbers HELD — do not sell a kit whose contents are unitemized. Grey rows.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Timing Chain Tensioner / Guides — 2025 Honda CR-V 1.5L',
+oemBrand: 'Honda spec', oemPart: 'Tensioner/guides (set, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Tensioner/guides (set, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tensioner/guides (set, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Chain entry live; Dual VTC actuators, guides, seals and cover sealant must be audited as a whole job. No interval claimed from owner manual; numbers HELD. Grey rows.'
+},
+{
+partId: 'tail-light-assembly', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Tail Lamp Assemblies — 2025 Honda CR-V (LED, 21W Turn Only)',
+oemBrand: 'Honda spec', oemPart: 'Rear lamp (each, by side/position) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Rear lamp (each, by side/position) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear lamp (each, by side/position) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Specifications bulbs: <b>brake, rear side marker, tail, back-up, high-mount, plate all LED; rear turn signal 21 W amber is the only serviceable exterior bulb listed</b>. Body vs tailgate pieces and sides HELD. Grey rows.'
+},
+{
+partId: 'side-mirror', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Door Mirrors — 2025 Honda CR-V (LED Turn, BSI By Trim)',
+oemBrand: 'Honda spec', oemPart: 'Mirror (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Mirror (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Mirror (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Side turn signals on door mirrors LED (Specifications); Blind Spot Information EX/EX-L, not LX (Info Center) — glass/assembly splits by equipment. Heat, camera and cap details HELD. Grey rows.'
+},
+{
+partId: 'windshield', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Windshield — 2025 Honda CR-V (Honda Sensing Standard)',
+oemBrand: 'Honda spec', oemPart: 'Windshield (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Windshield (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Windshield (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Honda Sensing standard all gas trims, auto high-beam standard; rain sensor/acoustic/deicer variants not tabulated in sources read. Camera calibration with job, variants <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Tailgate Struts / Power Tailgate — 2025 Honda CR-V (Power EX-L Gas Only)',
+oemBrand: 'Honda spec', oemPart: 'Strut or power drive (each, by equipment) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Strut or power drive (each, by equipment) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Strut or power drive (each, by equipment) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Info Center: <b>power tailgate with programmable height EX-L among gas trims; LX/EX manual; hands-free is hybrid Sport Touring, not gas</b>. Manual and power struts never assumed same; sides/sensors HELD. Grey rows.'
+},
+{
+partId: 'key-fob', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Keyless Remote — 2025 Honda CR-V (Remote Start EX/EX-L)',
+oemBrand: 'Honda spec', oemPart: 'Remote (each, by VIN/equipment) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Remote (each, by VIN/equipment) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Remote (each, by VIN/equipment) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Remote engine start EX/EX-L, power tailgate button EX-L logic (Info Center equipment) — button count splits remotes. Battery live separately; frequency, built-in key and programming HELD. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Fuses and Relays — 2025 Honda CR-V Gas (Ratings By Gas Book Only)',
+oemBrand: 'Honda spec', oemPart: 'Fuses/relays (each, by position) — ratings HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Fuses/relays (each, by position) — ratings HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuses/relays (each, by position) — ratings HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Trap:</b> fuse charts circulating as 2025 CR-V (175 A main, ECOMP/PCU EWP circuits) are the HYBRID book. Gas A3A02525IOM fuse ratings were not in topics read this pass, so none printed — read covers/gas chart. HELD. Grey rows.'
+},
+{
+partId: 'washer-pump', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
+title: 'Washer Pump — 2025 Honda CR-V',
+oemBrand: 'Honda spec', oemPart: 'Washer pump (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Washer pump (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Washer pump (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'US 1.5 L vs Canada 4.5 L tank (Specifications) may split pump/tank assemblies — <b>NEEDS CONFIRMATION</b>. Front/rear pump count and seals HELD. Grey rows.'
+},
+// Batch 867: Honda CR-V 2026 depth — built 2026-12-12.
+{
+partId: 'engine-specs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Honda CR-V 1.5L Turbo (LX, EX, EX-L — 190 hp)',
+oemBrand: 'Honda spec', oemPart: '1.5L DOHC VTEC Turbo I-4, 1,498 cc, 73.0 x 89.5 mm, 10.6:1, 190 hp at 6,000 rpm, 179 lb-ft at 1,700-5,000 rpm',
+rows: [
+{ brand: 'Honda spec', part: '1.5L DOHC VTEC Turbo I-4, 1,498 cc, 73.0 x 89.5 mm, 190 hp, 179 lb-ft', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '1.5L DOHC VTEC Turbo I-4, 1,498 cc, 73.0 x 89.5 mm, 190 hp, 179 lb-ft', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2026 from Honda\'s official 2026 CR-V specifications (Honda Canada specifications sheet and Honda Newsroom data, read first-hand this run) and the 2026 CR-V owner\'s manual as transcribed from the genuine US book: <b>1.5-litre inline 4-cylinder with turbocharger, displacement 1,498 cc, bore x stroke 73.0 x 89.5 mm, 190 hp at 6,000 rpm, 179 lb-ft at 1,700-5,000 rpm, redline 6,600 rpm, CVT, front-wheel drive or Real Time AWD</b>. Trims for 2026: LX, EX and EX-L only — every other 2026 CR-V trim is the hybrid (own entry). <b>Conflicts disclosed:</b> one secondary table prints 176 lb-ft of torque — Honda\'s own figure is 179 and wins; the compression ratio printed in Honda\'s 2026 specification data is 10.6:1 — do not carry the 2017-2022 car\'s 10.3:1 forward, the earlier engine is a different tune. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Honda CR-V 1.5L Turbo (0W-20, 3.7 US qt With Filter — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: 'Honda Genuine Motor Oil 0W-20 or API SN or higher 0W-20 — 3.7 US qt (3.5 L) with filter, 3.4 US qt (3.2 L) without',
+rows: [
+{ brand: 'Honda spec', part: '0W-20 motor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '0W-20 motor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V owner\'s manual (US book, read first-hand this run via a full transcription of the genuine book): Honda Genuine Motor Oil 0W-20, or an API service SN or higher grade 0W-20; change capacity 3.7 US qt (3.5 L) with filter, 3.4 US qt (3.2 L) without.</b> Service is by Maintenance Minder main code A (oil) or B (oil and filter plus inspections) — Honda publishes no fixed mileage; if no Minder message appears within 12 months of the last reset, change the oil anyway. The manual warns to replace the filter when the Minder calls for it because the turbocharger is lubricated and cooled by engine oil. <b>Trap:</b> the hybrid in the same showroom takes MORE oil (4.2 US qt) — never fill this car to the hybrid figure. No oil additives. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Honda CR-V 1.5L Turbo (Honda 15400-PLM-A02 — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Honda', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda', part: '15400-PLM-A02', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026: the 2026 CR-V owner\'s manual transcription names Honda oil filter 15400-PLM-A02 for the 1.5L turbo</b> — the same spin-on filter this catalog already carries on its live 2023-2026 CR-V entry, here confirmed against the 2026 book itself rather than carried on assumption. Changed with the oil at Maintenance Minder code B. The hybrid takes the same filter number (own entry). Confirm by VIN. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Honda CR-V 1.5L Turbo (Honda 17220-64A-A00 — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Honda', oemPart: '17220-64A-A00',
+rows: [
+{ brand: 'Honda', part: '17220-64A-A00', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '17220-64A-A00', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026: the 2026 CR-V owner\'s manual transcription names Honda air cleaner element 17220-64A-A00 for the 1.5L turbo.</b> Replaced at Maintenance Minder sub item 2 (with the cabin filter and a drive-belt inspection); in dusty conditions the manual\'s footnote shortens replacement to every 15,000 miles. <b>Trap:</b> the 2026 hybrid takes a different element, 17220-6MA-J01 — the two do not interchange. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter (Dust and Pollen Filter) — 2026 Honda CR-V 1.5L Turbo (Honda 80291-TF3-E01 — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Honda', oemPart: '80291-TF3-E01',
+rows: [
+{ brand: 'Honda', part: '80291-TF3-E01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '80291-TF3-E01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026: the 2026 CR-V owner\'s manual transcription names Honda dust and pollen filter 80291-TF3-E01.</b> Replaced at Maintenance Minder sub item 2; in mainly urban driving with heavy soot the manual\'s footnote shortens replacement to every 15,000 miles. The hybrid takes the same cabin filter number (own entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Honda CR-V 1.5L Turbo (Set of 4 — NGK DILKAR8P8SY, Honda 12290-6A0-A01 — Verified in the 2026 Owner\'s Manual; Gap HELD)',
+oemBrand: 'Honda', oemPart: '12290-6A0-A01 (NGK DILKAR8P8SY), set of 4',
+rows: [
+{ brand: 'Honda', part: '12290-6A0-A01 (NGK DILKAR8P8SY), set of 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '12290-6A0-A01 (NGK DILKAR8P8SY), set of 4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Verified for 2026: the 2026 CR-V owner\'s manual names NGK DILKAR8P8SY, Honda 12290-6A0-A01</b> — the same number this catalog carries on its live 2023-2026 CR-V spark-plug entry, here confirmed for the 2026 car. Replaced at Maintenance Minder sub item 4, together with a valve-clearance inspection; Honda publishes no fixed mileage. <b>Gap held honestly:</b> the 2026 book lists the plug only, with no gap — the plugs are pre-gapped and none is headlined. <b>Trap:</b> the 2017-2022 car\'s ILZKAR8J8SY / 12290-5PA-A01 is a different plug. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Honda CR-V 1.5L Turbo (Honda Long Life Type 2, 1.56 US gal Change — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: 'Honda Long Life Antifreeze/Coolant Type 2, 50/50 — 1.56 US gal (5.91 L) change incl. 0.16 US gal (0.61 L) in reserve tank',
+rows: [
+{ brand: 'Honda spec', part: 'Honda Long Life Antifreeze/Coolant Type 2, 50/50', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Honda Long Life Antifreeze/Coolant Type 2, 50/50', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V owner\'s manual: Honda Long Life Antifreeze/Coolant Type 2 (50/50 premix), change capacity 1.56 US gal (5.91 L) including 0.16 US gal (0.61 L) in the reserve tank.</b> Replaced at Maintenance Minder sub item 5. Keep the reserve tank between its marks and never add rust inhibitors or other additives, per the book. The hybrid\'s engine loop takes a slightly different change volume (own entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Honda CR-V 1.5L Turbo (CVT, Honda HCF-2 — 3.7 US qt 2WD / 4.1 US qt AWD, Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: 'Honda HCF-2 CVT fluid — change 3.7 US qt (3.5 L) 2WD / 4.1 US qt (3.9 L) AWD',
+rows: [
+{ brand: 'Honda spec', part: 'Honda HCF-2 CVT fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Honda HCF-2 CVT fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V owner\'s manual: the CVT takes Honda HCF-2 only, change capacity 3.7 US qt (3.5 L) on 2WD cars and 4.1 US qt (3.9 L) on AWD cars.</b> Replaced at Maintenance Minder sub item 3; the manual\'s footnote shortens the interval to every 25,000 miles if the car regularly tows a trailer or drives at very low speeds in mountainous areas. Honda says owners should not check or change CVT fluid themselves. <b>Trap:</b> the hybrid\'s Direct Drive Unit takes a completely different fluid, HEVF-Type 1 — never cross-fill. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Rear Differential Fluid — 2026 Honda CR-V 1.5L Turbo AWD (Honda DPSF-II, 1.32 US qt — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: 'Honda DPSF-II (Dual Pump Fluid II) — 1.32 US qt (1.247 L), AWD only',
+rows: [
+{ brand: 'Honda spec', part: 'Honda DPSF-II (Dual Pump Fluid II) — 1.32 US qt (1.247 L), AWD only', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Honda DPSF-II (Dual Pump Fluid II) — 1.32 US qt (1.247 L), AWD only', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V owner\'s manual: AWD cars\' rear differential takes Honda DPSF-II, 1.32 US qt (1.247 L).</b> Replaced at Maintenance Minder sub item 6, AWD models only — front-wheel-drive cars have no rear differential. The AWD hybrid takes the same fluid and volume (own entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Honda CR-V 1.5L Turbo (Honda Heavy Duty DOT 3, 3-Year Rule — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda spec', part: 'Honda Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Honda Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V owner\'s manual: Honda Heavy Duty Brake Fluid DOT 3.</b> Replaced at Maintenance Minder sub item 7, and every 3 years regardless of the display. DOT 5 is NOT compatible. Check the level monthly and keep it between MIN and MAX; a falling level points to a leak or worn pads. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Honda CR-V 1.5L Turbo (Regular Unleaded 87 or Higher, 14 US gal Tank — Verified)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane 87 or higher — 14.0 US gal (53 L) tank',
+rows: [
+{ brand: 'Honda spec', part: 'Unleaded gasoline, pump octane 87 or higher', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Unleaded gasoline, pump octane 87 or higher', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026: the owner\'s manual specifies unleaded gasoline with a pump octane number of 87 or higher, and Honda\'s 2026 specifications sheet lists regular unleaded as the recommended fuel with a 14.0 US gal (53 L) tank</b> — no premium requirement for 2026 (a 2025 sheet\'s 91-octane recommendation does not carry into the 2026 book). Towing is rated at 1,500 lb with the accessory towing equipment. Grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Honda CR-V 1.5L Turbo (235/65R17 104H or 235/60R18 103H — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: '235/65R17 104H (33 psi front / 32 psi rear) or 235/60R18 103H (35 psi front / 32 psi rear), cold',
+rows: [
+{ brand: 'Honda spec', part: '235/65R17 104H or 235/60R18 103H', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '235/65R17 104H or 235/60R18 103H', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V owner\'s manual: 17-inch cars wear 235/65R17 104H at 33 psi front / 32 psi rear cold; 18-inch cars wear 235/60R18 103H at 35 psi front / 32 psi rear cold.</b> Check pressures monthly when cold; the door-jamb label is the final word for an individual car. Rotate at Maintenance Minder sub item 1. The hybrid\'s sizes and pressures differ by trim (own entry) — including the TrailSport\'s all-terrain fitment. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Spare Tire — 2026 Honda CR-V 1.5L Turbo (Compact Spare T155/90D17, 60 psi — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: 'Compact spare T155/90D17 — 60 psi cold',
+rows: [
+{ brand: 'Honda spec', part: 'Compact spare T155/90D17 — 60 psi cold', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Compact spare T155/90D17 — 60 psi cold', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V owner\'s manual: gas cars carry a compact spare, T155/90D17, inflated to 60 psi cold.</b> Temporary use only, at spare-tire speed limits. <b>Split:</b> the hybrid carries NO spare at all — it uses a tire repair kit instead (own entry), so a hybrid owner shopping this entry has the wrong car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Honda CR-V 1.5L Turbo (R-1234yf, Charge Carried from the Live Catalog\'s 2023-2025 Entry)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf), charge 17.1-18.9 oz (485-535 g); lubricant RB100EV-01 (POE) — carried, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf); lubricant RB100EV-01 (POE)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf); lubricant RB100EV-01 (POE)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the 2026 owner\'s manual material read first-hand this run prints no A/C charge, so the charge is carried from this catalog\'s live 2023-2025 CR-V entry for the same sixth-generation car: <b>R-1234yf, 17.1-18.9 oz (485-535 g), with RB100EV-01 POE lubricant</b> — labelled carried, not 2026-book-verified. The underhood A/C label on the individual car governs any recharge. Never retrofit R-134a. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Honda CR-V Hybrid 2.0L (Sport, TrailSport, Sport-L, Sport Touring — 204 hp Combined)',
+oemBrand: 'Honda spec', oemPart: '2.0L DOHC Dual-VTC Atkinson-cycle I-4, 1,993 cc, 81.0 x 96.7 mm, 13.9:1, plus two-motor hybrid system, 204 hp / 247 lb-ft combined',
+rows: [
+{ brand: 'Honda spec', part: '2.0L Atkinson-cycle I-4, 1,993 cc, 81.0 x 96.7 mm, two-motor hybrid, 204 hp combined', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '2.0L Atkinson-cycle I-4, 1,993 cc, 81.0 x 96.7 mm, two-motor hybrid, 204 hp combined', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2026 from Honda\'s official 2026 CR-V specifications (read first-hand this run) and the 2026 CR-V Hybrid owner\'s manual: <b>2.0-litre Atkinson-cycle inline 4, displacement 1,993 cc, bore x stroke 81.0 x 96.7 mm, compression ratio 13.9:1; gasoline engine 145 hp at 6,100 rpm / 138 lb-ft at 4,500 rpm; AC synchronous permanent-magnet traction motor 181 hp at 5,000-8,000 rpm / 247 lb-ft at 0-2,000 rpm; total system output 204 hp / 247 lb-ft; Direct Drive (no belt-and-pulley CVT)</b>. 2026 hybrid trims: Sport Hybrid, TrailSport Hybrid (NEW for 2026, AWD standard, all-terrain tires), Sport-L Hybrid and Sport Touring Hybrid (AWD standard). EPA per Honda: FWD Sport/Sport-L 43/36/40 mpg, AWD 40/34/37, TrailSport AWD 38/33/35. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Honda CR-V Hybrid 2.0L (0W-20, 4.2 US qt With Filter — Verified in the 2026 Hybrid Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: 'Honda Genuine Motor Oil 0W-20 or API SN or higher 0W-20 — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without',
+rows: [
+{ brand: 'Honda spec', part: '0W-20 motor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '0W-20 motor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V Hybrid owner\'s manual (US book, read first-hand this run via a full transcription of the genuine book): Honda Genuine Motor Oil 0W-20, or an API service SN or higher 0W-20 with the API Certification Seal (synthetic allowed if API-certified); change capacity 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without; drain bolt 30 lbf-ft with a new washer.</b> Service is by Maintenance Minder codes A/B with the same 12-month backstop as the gas car. <b>Trap:</b> the hybrid takes half a quart MORE than the 1.5L turbo (3.7 US qt) — the two fills are not interchangeable. No oil additives. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Honda CR-V Hybrid 2.0L (Honda 15400-PLM-A02 — Verified in the 2026 Hybrid Owner\'s Manual)',
+oemBrand: 'Honda', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda', part: '15400-PLM-A02', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026: the 2026 CR-V Hybrid owner\'s manual transcription names Honda oil filter 15400-PLM-A02</b> — the same spin-on filter as the gas car, confirmed against the 2026 hybrid book itself. Changed with the oil at Maintenance Minder code B. Confirm by VIN. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Honda CR-V Hybrid 2.0L (Honda 17220-6MA-J01 — Verified in the 2026 Hybrid Owner\'s Manual)',
+oemBrand: 'Honda', oemPart: '17220-6MA-J01',
+rows: [
+{ brand: 'Honda', part: '17220-6MA-J01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '17220-6MA-J01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026: the 2026 CR-V Hybrid owner\'s manual transcription names Honda 17220-6MA-J01 (Element Assembly, Air Cleaner) for the 2.0L hybrid.</b> Replaced at Maintenance Minder sub item 2; every 15,000 miles in dusty conditions. <b>Trap:</b> this is NOT the gas car\'s element — the 1.5L turbo takes 17220-64A-A00, and the two do not interchange. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter (Dust and Pollen Filter) — 2026 Honda CR-V Hybrid 2.0L (Honda 80291-TF3-E01 — Verified in the 2026 Hybrid Owner\'s Manual)',
+oemBrand: 'Honda', oemPart: '80291-TF3-E01',
+rows: [
+{ brand: 'Honda', part: '80291-TF3-E01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '80291-TF3-E01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026: the 2026 CR-V Hybrid owner\'s manual transcription names Honda 80291-TF3-E01, the dust and pollen filter.</b> Replaced at Maintenance Minder sub item 2; every 15,000 miles in high-soot urban driving. Same number as the gas car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Honda CR-V Hybrid 2.0L (Set of 4 — NGK DILZKAR7G11Y, Honda 12290-6MA-J01 — Verified in the 2026 Hybrid Owner\'s Manual; Gap HELD)',
+oemBrand: 'Honda', oemPart: '12290-6MA-J01 (NGK DILZKAR7G11Y), set of 4',
+rows: [
+{ brand: 'Honda', part: '12290-6MA-J01 (NGK DILZKAR7G11Y), set of 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '12290-6MA-J01 (NGK DILZKAR7G11Y), set of 4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Verified for 2026: the 2026 CR-V Hybrid owner\'s manual names NGK DILZKAR7G11Y, Honda 12290-6MA-J01.</b> Replaced at Maintenance Minder sub item 4 — on the hybrid that code is plugs only, with no valve-clearance inspection line. Honda publishes no fixed mileage. <b>Gap held honestly:</b> no gap is printed for the 2026 car in the material read this run, so none is headlined; the plugs are pre-gapped. <b>Trap:</b> the gas car\'s DILKAR8P8SY is a different plug. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Coolant — 2026 Honda CR-V Hybrid 2.0L (Honda Long Life Type 2, 1.51 US gal Change — Verified in the 2026 Hybrid Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: 'Honda Long Life Antifreeze/Coolant Type 2, 50/50 — 1.51 US gal (5.75 L) change incl. 0.19 US gal (0.72 L) in reserve tank',
+rows: [
+{ brand: 'Honda spec', part: 'Honda Long Life Antifreeze/Coolant Type 2, 50/50', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Honda Long Life Antifreeze/Coolant Type 2, 50/50', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V Hybrid owner\'s manual: the ENGINE loop takes Honda Long Life Antifreeze/Coolant Type 2 (50/50 premix), change capacity 1.51 US gal (5.75 L) including 0.19 US gal (0.72 L) in the reserve tank.</b> Replaced at Maintenance Minder sub item 5. This is the engine circuit only — the High Voltage System has its own separate loop and tank (own entry), and the two are never serviced as one system. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ev-system-coolant', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'High Voltage System Coolant — 2026 Honda CR-V Hybrid 2.0L (Dealer-Only Refill; Type, Capacity and Interval HELD by the Manual Itself)',
+oemBrand: 'Honda spec', oemPart: 'High Voltage System coolant — type, capacity and interval not stated in the 2026 manual; dealer refill only',
+rows: [
+{ brand: 'Honda spec', part: 'High Voltage System coolant — dealer service only, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'High Voltage System coolant — dealer service only, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified system, honestly held figures:</b> the 2026 CR-V Hybrid owner\'s manual gives the High Voltage System (inverter and motor loop) its own under-hood tank, checked by the owner between MIN and MAX — but <b>refilling and leak checks are dealer-only (\'only a properly trained technician can refill the coolant\'), and the manual states no coolant type, no capacity and no replacement interval for this loop</b>, so none is headlined here. If the level is below MIN, the book says to have a dealer refill it — the owner must not refill it. Never substitute the engine loop\'s coolant on assumption. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Honda CR-V Hybrid 2.0L (Direct Drive Unit, Honda HEVF-Type 1 — 2.5 US qt 2WD / 3.0 US qt AWD, Verified; Dealer-Only Service)',
+oemBrand: 'Honda spec', oemPart: 'Honda HEVF-Type 1 (Direct Drive Unit fluid) — change 2.5 US qt (2.4 L) 2WD / 3.0 US qt (2.8 L) AWD',
+rows: [
+{ brand: 'Honda spec', part: 'Honda HEVF-Type 1 (Direct Drive Unit fluid)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Honda HEVF-Type 1 (Direct Drive Unit fluid)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V Hybrid owner\'s manual: the two-motor Direct Drive Unit takes Honda HEVF-Type 1, change capacity 2.5 US qt (2.4 L) on 2WD cars and 3.0 US qt (2.8 L) on AWD cars.</b> Replaced at Maintenance Minder sub item 3; regular very-low-speed mountain driving shortens the interval to every 47,500 miles or 3 years. The book is explicit: <b>do not attempt to check or change this fluid yourself, and do not mix it with other fluids</b>. <b>Trap:</b> this is NOT the gas car\'s HCF-2 CVT fluid — the hybrid has no belt-and-pulley CVT at all. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Rear Differential Fluid — 2026 Honda CR-V Hybrid 2.0L AWD (Honda DPSF-II, 1.32 US qt — Verified in the 2026 Hybrid Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: 'Honda DPSF-II (Dual Pump Fluid II) — 1.32 US qt (1.247 L), AWD only',
+rows: [
+{ brand: 'Honda spec', part: 'Honda DPSF-II (Dual Pump Fluid II) — 1.32 US qt (1.247 L), AWD only', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Honda DPSF-II (Dual Pump Fluid II) — 1.32 US qt (1.247 L), AWD only', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V Hybrid owner\'s manual: AWD hybrids keep a conventional rear differential taking Honda DPSF-II, 1.32 US qt (1.247 L)</b>, replaced at Maintenance Minder sub item 6. AWD models only — TrailSport and Sport Touring Hybrids are AWD standard; front-wheel-drive hybrids have no rear differential. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Honda CR-V Hybrid 2.0L (Honda Heavy Duty DOT 3, 3-Year Rule — Verified in the 2026 Hybrid Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda spec', part: 'Honda Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Honda Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V Hybrid owner\'s manual: Honda Heavy Duty Brake Fluid DOT 3</b>, replaced at Maintenance Minder sub item 7 and every 3 years regardless of mileage. DOT 3 or DOT 4 from a sealed container is acceptable as a temporary substitute per the book; DOT 5 is NOT compatible. Check the level monthly. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Honda CR-V Hybrid 2.0L (Regular Unleaded, 14 US gal Tank — Verified)',
+oemBrand: 'Honda spec', oemPart: 'Regular unleaded gasoline — 14.0 US gal (53 L) tank',
+rows: [
+{ brand: 'Honda spec', part: 'Regular unleaded gasoline', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Regular unleaded gasoline', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026: Honda\'s 2026 specifications list regular unleaded for the hybrid and a 14.0 US gal (53 L) fuel tank, the same capacity as the gas car.</b> EPA per Honda: 43 city / 36 highway / 40 combined mpg on FWD Sport and Sport-L, 40/34/37 AWD, and 38/33/35 on the TrailSport Hybrid. Hybrid towing is rated at 1,000 lb with the accessory towing equipment — well under the gas car\'s 1,500 lb. Grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Honda CR-V Hybrid 2.0L (235/60R18 or 235/55R19 by Trim; TrailSport All-Terrain 235/60R18 107V — Verified in the 2026 Hybrid Owner\'s Manual)',
+oemBrand: 'Honda spec', oemPart: '235/60R18 103H (35/32 psi); TrailSport 235/60R18 107V all-terrain (35/33 psi); Sport Touring 235/55R19 101H (33/33 psi), cold',
+rows: [
+{ brand: 'Honda spec', part: '235/60R18 103H, 235/60R18 107V all-terrain, or 235/55R19 101H by trim', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '235/60R18 103H, 235/60R18 107V all-terrain, or 235/55R19 101H by trim', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V Hybrid owner\'s manual: Sport Hybrid and Sport-L Hybrid wear 235/60R18 103H at 35 psi front / 32 psi rear cold; the TrailSport Hybrid wears 235/60R18 107V all-terrain tires at 35 front / 33 rear; the Sport Touring Hybrid wears 235/55R19 101H at 33 psi front and rear.</b> Check pressures monthly when cold; the door-jamb label is the final word. Rotate at Maintenance Minder sub item 1. There is no spare on any hybrid (own tire-repair-kit entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: '12V Battery — 2026 Honda CR-V Hybrid 2.0L (Honda 31500-SB2-100M, Group 51, 500 CCA — Verified in the 2026 Hybrid Owner\'s Manual)',
+oemBrand: 'Honda', oemPart: '31500-SB2-100M (Battery Assembly 51/500amp85) — BCI Group 51, 500 CCA',
+rows: [
+{ brand: 'Honda', part: '31500-SB2-100M — BCI Group 51, 500 CCA', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '31500-SB2-100M — BCI Group 51, 500 CCA', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V Hybrid owner\'s manual: the 12-volt battery is Honda 31500-SB2-100M, printed in the book as \'Battery Assembly (51/500amp85)\' — BCI Group 51, 500 CCA — and the manual says any replacement must be of the same specifications.</b> Battery condition is monitored by a sensor on the negative terminal; check the terminals for corrosion monthly. <b>Scope note:</b> this verified number is the HYBRID car\'s battery — no equivalent 2026-book number was verified for the gas car this run, so none is stated for it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Honda CR-V (CR2032 — Carried from the Live Catalog)',
+oemBrand: 'Honda', oemPart: 'CR2032 lithium coin cell',
+rows: [
+{ brand: 'Honda', part: 'CR2032 lithium coin cell', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'CR2032 lithium coin cell', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the 2026 manual material read first-hand this run does not print the smart-key battery type, so <b>CR2032</b> is carried from this catalog\'s live CR-V entries, where it is the verified remote transmitter battery across the 2017-2026 CR-V scopes — labelled carried for this engine-scoped 2026 entry, not 2026-book-verified. One cell per remote. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Wheel Lug Nuts — 2026 Honda CR-V (Torque 80 lbf-ft — Carried from the Live Catalog\'s 2023-2025 Entry)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf-ft (108 N-m, 11 kgf-m) — nut part number held',
+rows: [
+{ brand: 'Honda spec', part: 'Wheel nut torque 80 lbf-ft (108 N-m, 11 kgf-m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wheel nut torque 80 lbf-ft (108 N-m, 11 kgf-m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the 2026 manual transcriptions read this run print tire sizes and pressures but no lug torque, so the torque is carried from this catalog\'s live 2023-2025 CR-V entries for the same sixth-generation car: <b>80 lbf-ft (108 N-m, 11 kgf-m)</b> — labelled carried, not 2026-book-verified. The wheel-nut part number itself was held in the live entries and stays held here. Torque in a star pattern and re-check after fitting a spare. Grey rows.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Oil Drain Plug Gasket (Washer) — 2026 Honda CR-V (94109-14000 — Carried from the Live Catalog)',
+oemBrand: 'Honda', oemPart: '94109-14000',
+rows: [
+{ brand: 'Honda', part: '94109-14000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '94109-14000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> <b>94109-14000</b> is carried from this catalog\'s live 2017-2026 CR-V drain-plug-gasket entry — labelled carried for this engine-scoped 2026 entry. What the 2026 books do verify: the hybrid manual specifies a NEW washer at every oil change with the drain bolt torqued to 30 lbf-ft, and a fresh sealing washer is the correct practice on the gas car as well. Fit a new washer at every oil change; never stack or reuse a crushed washer. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Windshield Washer Fluid — 2026 Honda CR-V (Reservoir Capacity Carried from the Live Catalog\'s 2023-2025 Entry)',
+oemBrand: 'Honda spec', oemPart: 'Washer fluid — reservoir 1.6 US qt (1.5 L) U.S. / 4.8 US qt (4.5 L) Canada, carried',
+rows: [
+{ brand: 'Honda spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the reservoir capacity is carried from this catalog\'s live 2023-2025 CR-V entries for the same sixth-generation car: <b>1.6 US qt (1.5 L) on U.S. cars, 4.8 US qt (4.5 L) on Canadian cars</b> — labelled carried; the 2026 transcriptions read this run do not print the capacity. Use a commercial windshield washer fluid; in cold weather use a winter-rated fluid and never plain water in freezing conditions. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Exterior Light Bulbs — 2026 Honda CR-V (LED Throughout; Rear Turn Signal 21 W the Only Serviceable Bulb — Carried from the Live Catalog)',
+oemBrand: 'Honda spec', oemPart: 'LED assemblies throughout; rear turn signal 21 W (amber) — only serviceable exterior bulb, carried',
+rows: [
+{ brand: 'Honda spec', part: 'LED assemblies; rear turn signal 21 W (amber)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'LED assemblies; rear turn signal 21 W (amber)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> this entry carries the live catalog\'s verified 2023-2025 CR-V lighting finding for the same sixth-generation car: <b>LED assemblies throughout, with the 21 W amber rear turn-signal bulb the only serviceable exterior bulb</b> — labelled carried; the 2026 manual material read this run confirms monthly exterior-light checks but prints no bulb table. A failed LED lamp is an assembly replacement, not a bulb swap. Check exterior lights monthly per the book. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Power Steering Fluid — 2026 Honda CR-V (None — Electric Power Steering)',
+oemBrand: 'Honda spec', oemPart: 'None — electric power steering (no power steering fluid)',
+rows: [
+{ brand: 'Honda spec', part: 'None — electric power steering', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'None — electric power steering', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>System finding, carried from the live catalog\'s verified 2023-2025 CR-V entries and consistent with the 2026 books, which list no power steering fluid anywhere:</b> the sixth-generation CR-V uses electric power steering — there is no power steering pump, reservoir or fluid to buy or change. Any listing selling power steering fluid for this car is selling a fluid the car does not use. Grey rows mark the honest absence.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Transfer Case Fluid — 2026 Honda CR-V 1.5L Turbo AWD (No Separate Transfer Fluid — Carried from the Live Catalog)',
+oemBrand: 'Honda spec', oemPart: 'No separate transfer fluid — lubricated from the CVT (Honda HCF-2, see Transmission Fluid entry), carried',
+rows: [
+{ brand: 'Honda spec', part: 'No separate transfer fluid — see CVT fluid entry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'No separate transfer fluid — see CVT fluid entry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried system finding from the live catalog\'s 2023-2025 CR-V entries for the same sixth-generation car:</b> the AWD gas CR-V has no separately serviced transfer case — it is lubricated from the CVT, so the fluid that matters is Honda HCF-2 (own transmission-fluid entry, verified for 2026). Do not buy a transfer-case fluid for this car. The AWD hardware\'s separately serviced oil is the rear differential\'s DPSF-II (own entry). Grey rows mark the honest absence.'
+},
+{
+partId: 'timing-chain', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Timing Chain — 2026 Honda CR-V (Chain Drive on Both Engines, No Timing Belt — Verified in the 2026 Manuals)',
+oemBrand: 'Honda spec', oemPart: 'Timing chain — no timing belt, no scheduled belt replacement on either engine',
+rows: [
+{ brand: 'Honda spec', part: 'Timing chain — no timing belt fitted', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Timing chain — no timing belt fitted', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in both 2026 owner\'s manuals: both the 1.5L turbo and the 2.0L hybrid are chain-driven, and the Maintenance Minder lists no timing-belt item and no scheduled chain replacement on either car.</b> One genuine split hides here: the gas car\'s drive belt is INSPECTED at Maintenance Minder sub item 2, while the hybrid\'s sub item 2 has no belt-inspection line at all because the two-motor system has no accessory serpentine belt (own serpentine-belt entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Battery Pack — 2026 Honda CR-V Hybrid 2.0L (Lithium-Ion, No Scheduled Service — Verified in the 2026 Hybrid Owner\'s Manual; Service Numbers HELD)',
+oemBrand: 'Honda spec', oemPart: 'High-voltage lithium-ion battery pack — no scheduled service item; service numbers held, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'High-voltage lithium-ion battery pack — no scheduled service', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'High-voltage lithium-ion battery pack — no scheduled service', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V Hybrid owner\'s manual: the high-voltage lithium-ion battery has NO scheduled service item at all.</b> The book\'s care rules are the service: the pack self-discharges, so if the car sits for an extended period, drive it more than 30 minutes at least once every three months, and park in shade in summer because extended heat and low charge shorten battery life. <b>Held honestly:</b> no pack part number, capacity figure or replacement procedure is printed in the material read this run, so none is headlined. Pack work is high-voltage dealer work. Grey rows.'
+},
+{
+partId: 'tire-repair-kit', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Tire Repair Kit — 2026 Honda CR-V Hybrid 2.0L (No Spare Tire Fitted — Verified in the 2026 Hybrid Owner\'s Manual; Kit Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'Temporary tire repair kit only — no spare tire; kit number held, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Temporary tire repair kit — no spare fitted', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Temporary tire repair kit — no spare fitted', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 CR-V Hybrid owner\'s manual: the hybrid carries NO spare tire — a temporary tire repair kit is fitted instead, and every B service includes checking the expiration date of the kit\'s sealant bottle.</b> <b>Held honestly:</b> the kit\'s Honda part number was held in this catalog\'s live 2023-2025 hybrid entry and no 2026 number was verified this run, so none is headlined. An expired sealant bottle is replaced, not trusted. <b>Split:</b> gas cars carry a real compact spare (own entry). Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Honda CR-V (HELD — No 2026 Number Verified This Run)',
+oemBrand: 'Honda', oemPart: 'Front brake pad set (by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Honda', part: 'Front brake pad set (by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front brake pad set (by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no front brake pad number was verified from a Honda primary source for the 2026 car this run, so none is headlined. Brakes are INSPECTED at every Maintenance Minder B service on both powertrains — that much the 2026 books verify. <b>Why the earlier number is not carried:</b> this catalog\'s 45022-TLA-A01 belongs to the 2017-2025 scopes, and an unconfirmed secondary report this run claimed larger front rotors on the 2026 hybrids — until a Honda source settles the 2026 fitment, carrying the old number forward would risk selling the wrong pads. Confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Honda CR-V (HELD — No 2026 Number Verified This Run)',
+oemBrand: 'Honda', oemPart: 'Rear brake pad set (by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Honda', part: 'Rear brake pad set (by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear brake pad set (by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear brake pad number was verified from a Honda primary source for the 2026 car this run, so none is headlined — this catalog\'s live 2023-2025 CR-V rear-pad entry held its Honda box number too (an FMSI shape alone is not a Honda number). Rear brakes are inspected at every Maintenance Minder B service, and the rear brakes carry the electric parking brake, whose service mode must be set before pad work. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo / 2.0L Hybrid', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Honda CR-V (HELD — No 2026 Sizes or Numbers Verified This Run)',
+oemBrand: 'Honda', oemPart: 'Wiper blades (set, by VIN) — sizes and numbers HELD, see companion',
+rows: [
+{ brand: 'Honda', part: 'Wiper blades (set, by VIN) — sizes and numbers HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper blades (set, by VIN) — sizes and numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no wiper sizes or Honda blade numbers were verified from a Honda primary source for the 2026 car this run, so none are headlined — this catalog\'s live 2023-2025 CR-V wiper entry held its numbers as well, and the 2017-2022 blades belong to the previous generation. What the 2026 books verify is the care rule: check the wiper blades at least every six months (hybrid book) and replace them when they streak or chatter. Measure the blades on the car or confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Drive (Serpentine) Belt — 2026 Honda CR-V 1.5L Turbo (Inspected at Sub Item 2 — Verified; Belt Number HELD)',
+oemBrand: 'Honda', oemPart: 'Drive belt (each) — number HELD, see companion',
+rows: [
+{ brand: 'Honda', part: 'Drive belt (each) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Drive belt (each) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified schedule, held number:</b> the 2026 gas owner\'s manual inspects the drive belt at Maintenance Minder sub item 2, with the air and cabin filters — that inspection duty is verified for 2026. <b>The belt\'s Honda part number is held honestly:</b> none was verified from a Honda primary source for the 2026 car this run, and this catalog\'s live 2023-2025 entry held it too. <b>Split:</b> the hybrid has no accessory serpentine belt at all — do not sell a hybrid owner this entry. Confirm by VIN. Grey rows are placeholders only.'
+},
+// Batches 1369-1372: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 — built 2026-12-17.
+{
+partId: 'oil-filter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Filter — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda', part: '15400-PLM-A02', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda parts catalog:</b> spin-on oil filter <b>15400-PLM-A02</b>, superseding 15400-PLM-A01 and 15400-RTA-003. Same filter on every 2016 CR-V trim, FWD and AWD. The owners manual prints no filter number; the catalog number above governs. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Engine Air Filter — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '17220-5LA-A00',
+rows: [
+{ brand: 'Honda', part: '17220-5LA-A00', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '17220-5LA-A00', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda parts catalog:</b> air cleaner element <b>17220-5LA-A00</b> for the 2015-2016 2.4L. Design splits: 2012-2014 CR-V takes 17220-R5A-A00 (different, does not carry over); 2017-2022 1.5L Turbo takes 17220-5AA-A00 and the 2017-2019 LX 2.4L takes 17220-5PH-A00 — neither fits this car. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Cabin Air Filter — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '80292-SDA-407',
+rows: [
+{ brand: 'Honda', part: '80292-SDA-407', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '80292-SDA-407', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda dealer catalog:</b> dust and pollen filter, current catalog number <b>80292-SDA-407</b>, which supersedes the as-fitted <b>80292-T0G-A01</b> among others. Trap: the 2017 and later CR-V takes 80291-TF3-E01 — a different size that does not fit this car. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Spark Plugs — 2016 Honda CR-V 2.4L K24W9 (Honda number HELD)',
+oemBrand: 'Honda', oemPart: 'Spark plug types NGK DILKAR7H11GS / DILKAR7G11GS, DENSO DXE22HQR-D11S — Honda part number HELD',
+rows: [
+{ brand: 'Honda', part: 'Spark plug types NGK DILKAR7H11GS / DILKAR7G11GS, DENSO DXE22HQR-D11S — Honda part number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Spark plug types NGK DILKAR7H11GS / DILKAR7G11GS, DENSO DXE22HQR-D11S — Honda part number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual specifications:</b> this direct-injection engine takes iridium plugs, type <b>NGK DILKAR7H11GS</b> or <b>DILKAR7G11GS</b>, or <b>DENSO DXE22HQR-D11S</b>, four required. The Honda part number is HELD — no Honda catalog page tying one number to the 2016 CR-V was read in this build. Traps: ILZKR7B-11S is the 2012-2014 port-injection plug and ILZKAR8J8SY is the 2017 and later 1.5L Turbo plug — neither fits this engine. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Engine Oil — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Honda Genuine Motor Oil 0W-20 (or API Premium-grade 0W-20) — 4.4 US qt change, 4.6 US qt with filter',
+rows: [
+{ brand: 'Honda', part: 'Honda Genuine Motor Oil 0W-20 (or API Premium-grade 0W-20) — 4.4 US qt change, 4.6 US qt with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Honda Genuine Motor Oil 0W-20 (or API Premium-grade 0W-20) — 4.4 US qt change, 4.6 US qt with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual:</b> <b>0W-20</b> only — Honda Genuine Motor Oil 0W-20 or an API Premium-grade 0W-20 detergent oil. Capacity <b>4.4 US qt (4.2 L)</b> for an oil change, <b>4.6 US qt (4.4 L)</b> including the filter. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Coolant / Antifreeze — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Honda Long Life Antifreeze/Coolant Type 2 (blue), 50/50',
+rows: [
+{ brand: 'Honda', part: 'Honda Long Life Antifreeze/Coolant Type 2 (blue), 50/50', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Honda Long Life Antifreeze/Coolant Type 2 (blue), 50/50', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual:</b> <b>Honda Long Life Antifreeze/Coolant Type 2</b>, used 50/50 with distilled water. Change capacity <b>1.66 US gal (6.3 L)</b> including the 0.16 US gal remaining in the reserve tank. Do not substitute generic green coolant. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transmission Fluid (CVT) — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Honda HCF-2 CVT Fluid — 08200-HCF2',
+rows: [
+{ brand: 'Honda', part: 'Honda HCF-2 CVT Fluid — 08200-HCF2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Honda HCF-2 CVT Fluid — 08200-HCF2', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual and Honda service bulletins:</b> this second-generation CVT takes <b>Honda HCF-2</b> only, quart bottle <b>08200-HCF2</b>. Change capacity <b>3.9 US qt (3.7 L)</b> 2WD, <b>4.5 US qt (4.3 L)</b> AWD. Traps: HCF-2 is not the earlier Honda CVT fluid 08200-9006 and not DW-1 ATF — neither goes in this transmission. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Brake Fluid — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3 — 08798-9008',
+rows: [
+{ brand: 'Honda', part: 'Honda Heavy Duty Brake Fluid DOT 3 — 08798-9008', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Honda Heavy Duty Brake Fluid DOT 3 — 08798-9008', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual and Honda service bulletins:</b> <b>Honda Heavy Duty Brake Fluid DOT 3</b>, part number <b>08798-9008</b>. The manual specifies DOT 3 for this car. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Engine Specifications — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '2,356 cc (144 cu in) — 185 hp at 6,400 rpm, 181 lb-ft at 3,900 rpm (SAE net)',
+rows: [
+{ brand: 'Honda', part: '2,356 cc (144 cu in) — 185 hp at 6,400 rpm, 181 lb-ft at 3,900 rpm (SAE net)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '2,356 cc (144 cu in) — 185 hp at 6,400 rpm, 181 lb-ft at 3,900 rpm (SAE net)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual and the Honda Newsroom 2016 CR-V specifications:</b> the K24W9 Earth Dreams direct-injection 2.4L displaces <b>2,356 cc</b> and is rated <b>185 hp at 6,400 rpm</b> and <b>181 lb-ft at 3,900 rpm</b> (SAE net), all trims. Naturally aspirated — there is no turbo version of this car in 2016. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel (Spec) — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Unleaded gasoline, pump octane 87 or higher — tank 15.3 US gal (58 L)',
+rows: [
+{ brand: 'Honda', part: 'Unleaded gasoline, pump octane 87 or higher — tank 15.3 US gal (58 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Unleaded gasoline, pump octane 87 or higher — tank 15.3 US gal (58 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual specifications:</b> unleaded gasoline, pump octane number <b>87 or higher</b>; fuel tank capacity <b>15.3 US gal (58 L)</b>. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Tire — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '215/70R16 (LX) · 225/65R17 (SE/EX/EX-L) · P225/60R18 (Touring) — see pressures',
+rows: [
+{ brand: 'Honda', part: '215/70R16 (LX) · 225/65R17 (SE/EX/EX-L) · P225/60R18 (Touring) — see pressures', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '215/70R16 (LX) · 225/65R17 (SE/EX/EX-L) · P225/60R18 (Touring) — see pressures', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual specifications (by wheel size) and the Honda-published trim sheet:</b> <b>215/70R16 100S</b> on 16x6.5J (LX) at <b>32 psi</b> front and rear; <b>225/65R17 102T</b> on 17x7J (SE, EX, EX-L) at <b>33 psi</b> front and rear; <b>P225/60R18 99H</b> on 18x7J (Touring) at <b>32 psi front / 30 psi rear</b>. The door-jamb tire placard on the car governs over any table. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Spare Tire — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Compact spare T155/90D17 101M — 60 psi (420 kPa), wheel 17x4T',
+rows: [
+{ brand: 'Honda', part: 'Compact spare T155/90D17 101M — 60 psi (420 kPa), wheel 17x4T', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Compact spare T155/90D17 101M — 60 psi (420 kPa), wheel 17x4T', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual specifications:</b> compact spare <b>T155/90D17 101M</b> on a 17x4T wheel, inflated to <b>60 psi (420 kPa)</b>. Trap: the 2015 manual lists T165/80D17 — that is not the 2016 size. There is no full-size spare on this car. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Lug Nuts — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Wheel nut torque 80 lb-ft (108 N-m, 11 kgf-m) — thread size HELD',
+rows: [
+{ brand: 'Honda', part: 'Wheel nut torque 80 lb-ft (108 N-m, 11 kgf-m) — thread size HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wheel nut torque 80 lb-ft (108 N-m, 11 kgf-m) — thread size HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual flat-tire procedure:</b> wheel nut tightening torque <b>80 lb-ft (108 N-m, 11 kgf-m)</b>, tightened in the shown cross order in 2-3 passes. No primary source read in this build states the lug thread size, so no thread figure is printed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: '12V Car Battery — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Group 51R — Honda 31500-SR1-100M (51R/500Amp85)',
+rows: [
+{ brand: 'Honda', part: 'Group 51R — Honda 31500-SR1-100M (51R/500Amp85)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Group 51R — Honda 31500-SR1-100M (51R/500Amp85)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda parts catalog:</b> the catalog battery for this car is <b>31500-SR1-100M</b>, labeled Battery (51R/500Amp85) — a <b>group 51R</b> battery. The owners manual gives no group size; it requires a replacement of the same specifications. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Key Fob Battery — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'CR1620 (remote transmitter key) · CR2032 (Smart Entry remote)',
+rows: [
+{ brand: 'Honda', part: 'CR1620 (remote transmitter key) · CR2032 (Smart Entry remote)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'CR1620 (remote transmitter key) · CR2032 (Smart Entry remote)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual remote-care pages:</b> this car has TWO remote types and they take different batteries — the master key with built-in remote transmitter takes a <b>CR1620</b>; the Smart Entry remote takes a <b>CR2032</b>. Open your remote and match the battery printed inside before ordering. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Headlight Bulb — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Low beam 55 W (H11) · High beam 60 W (HB3)',
+rows: [
+{ brand: 'Honda', part: 'Low beam 55 W (H11) · High beam 60 W (HB3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Low beam 55 W (H11) · High beam 60 W (HB3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual Light Bulbs table:</b> low beam <b>55 W, type H11</b>; high beam <b>60 W, type HB3</b>. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fog Light — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '35 W (H8), if equipped',
+rows: [
+{ brand: 'Honda', part: '35 W (H8), if equipped', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '35 W (H8), if equipped', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual Light Bulbs table:</b> fog light bulb <b>35 W, type H8</b>, on equipped trims only. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Brake Light Bulb — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Lower rear side marker / brake / taillight 21/5 W',
+rows: [
+{ brand: 'Honda', part: 'Lower rear side marker / brake / taillight 21/5 W', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Lower rear side marker / brake / taillight 21/5 W', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual Light Bulbs table:</b> the lower rear side marker, brake and taillight bulb is <b>21/5 W</b>; the upper rear side marker / taillight is 3 CP, and the high-mount brake light is LED (no replaceable bulb). Honda prints wattages, not trade numbers, in this table. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'License Plate Bulb — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Rear license plate light 3 CP',
+rows: [
+{ brand: 'Honda', part: 'Rear license plate light 3 CP', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear license plate light 3 CP', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual Light Bulbs table:</b> rear license plate light is <b>3 CP</b>. Honda prints the wattage class, not a trade number, in this table. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Wiper Blades — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Driver blade 76620-T0A-A02 (650 mm) · Passenger blade 76630-T0A-A02 (400 mm)',
+rows: [
+{ brand: 'Honda', part: 'Driver blade 76620-T0A-A02 (650 mm) · Passenger blade 76630-T0A-A02 (400 mm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Driver blade 76620-T0A-A02 (650 mm) · Passenger blade 76630-T0A-A02 (400 mm)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda parts catalog:</b> driver-side wiper blade <b>76620-T0A-A02</b>, catalog-named 650 mm (about 26 in), refill rubber 76622-STK-A02; passenger-side blade <b>76630-T0A-A02</b>, 400 mm (about 16 in), refill rubber 76632-STK-A02. The owners manual gives the replacement procedure but no lengths. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Brake Pads — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '45022-T0A-A01',
+rows: [
+{ brand: 'Honda', part: '45022-T0A-A01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '45022-T0A-A01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda parts catalog</b> (Front Brake diagram, 2016 CR-V EX AWD KA CVT): front brake pad set <b>45022-T0A-A01</b>. Note the code is T0A with a zero. Front brakes are power-assisted ventilated discs, 11.7 in (2WD) / 11.8 in (AWD) per the Honda Newsroom specifications. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Brake Pads — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '43022-T0G-A01',
+rows: [
+{ brand: 'Honda', part: '43022-T0G-A01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '43022-T0G-A01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda parts catalog</b> (Rear Brake diagram, 2016 CR-V EX AWD KA CVT): rear brake pad set <b>43022-T0G-A01</b>. Trap: 43022-S9A-010 appears in aftermarket cross-reference tables only — it is NOT the 2016 catalog number. Rear brakes are solid discs, 12.0 in. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Brake Shoes — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Rear Brake Shoes (service brakes) — NOT EQUIPPED',
+rows: [
+{ brand: 'Honda', part: 'Rear Brake Shoes (service brakes) — NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Brake Shoes (service brakes) — NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative for the SERVICE brakes:</b> the Honda Newsroom specifications list solid rear DISC brakes — the rear service brakes are pads and calipers, with no drum and no service shoes. Caution, a different part: the parking brake on this car is a drum-in-hat design inside the rear disc and DOES use parking brake shoes — do not confuse the two. <b>Verified negative:</b> this part type is NOT EQUIPPED on the 2016 CR-V 2.4L — it counts as covered in the whole-car build because the car does not have it. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-belt-kit', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Timing Belt Kit — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Timing Belt Kit — NOT EQUIPPED (timing chain)',
+rows: [
+{ brand: 'Honda', part: 'Timing Belt Kit — NOT EQUIPPED (timing chain)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Belt Kit — NOT EQUIPPED (timing chain)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the K24W9 runs a timing <b>chain</b> — the factory service literature for this engine is a Timing Chains chapter, and no Honda schedule lists a timing belt service for this car. There is no timing belt and no belt kit to buy. <b>Verified negative:</b> this part type is NOT EQUIPPED on the 2016 CR-V 2.4L — it counts as covered in the whole-car build because the car does not have it. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Turbocharger — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Turbocharger — NOT EQUIPPED (naturally aspirated)',
+rows: [
+{ brand: 'Honda', part: 'Turbocharger — NOT EQUIPPED (naturally aspirated)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbocharger — NOT EQUIPPED (naturally aspirated)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the 2016 CR-V 2.4L is <b>naturally aspirated</b> per the Honda Newsroom specifications — the turbo CR-V (1.5L Turbo) did not exist until 2017. No turbocharger, and no intercooler either. <b>Verified negative:</b> this part type is NOT EQUIPPED on the 2016 CR-V 2.4L — it counts as covered in the whole-car build because the car does not have it. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Spark Plug Wire Set — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Spark Plug Wire Set — NOT EQUIPPED (coil-on-plug)',
+rows: [
+{ brand: 'Honda', part: 'Spark Plug Wire Set — NOT EQUIPPED (coil-on-plug)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Spark Plug Wire Set — NOT EQUIPPED (coil-on-plug)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the Honda Newsroom specifications list a Direct Ignition System — one coil-on-plug unit per cylinder, distributorless. There is no plug wire set on this car. <b>Verified negative:</b> this part type is NOT EQUIPPED on the 2016 CR-V 2.4L — it counts as covered in the whole-car build because the car does not have it. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Distributor Cap & Rotor — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Distributor Cap & Rotor — NOT EQUIPPED (distributorless)',
+rows: [
+{ brand: 'Honda', part: 'Distributor Cap & Rotor — NOT EQUIPPED (distributorless)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Distributor Cap & Rotor — NOT EQUIPPED (distributorless)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> distributorless direct ignition (see the plug-wire entry) — this car has no distributor, no cap and no rotor. <b>Verified negative:</b> this part type is NOT EQUIPPED on the 2016 CR-V 2.4L — it counts as covered in the whole-car build because the car does not have it. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Clutch Kit — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Clutch Kit — NOT EQUIPPED (CVT only)',
+rows: [
+{ brand: 'Honda', part: 'Clutch Kit — NOT EQUIPPED (CVT only)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Clutch Kit — NOT EQUIPPED (CVT only)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> every 2016 CR-V trim (LX through Touring) was sold with a Continuously Variable Transmission only, per the Honda Newsroom specifications — no manual gearbox was offered, so no clutch disc, pressure plate or release bearing kit exists for this car. <b>Verified negative:</b> this part type is NOT EQUIPPED on the 2016 CR-V 2.4L — it counts as covered in the whole-car build because the car does not have it. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Hybrid Battery Pack — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Hybrid Battery Pack — NOT EQUIPPED (no hybrid CR-V in 2016)',
+rows: [
+{ brand: 'Honda', part: 'Hybrid Battery Pack — NOT EQUIPPED (no hybrid CR-V in 2016)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Hybrid Battery Pack — NOT EQUIPPED (no hybrid CR-V in 2016)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> no hybrid CR-V was sold in the US for 2016 — the first US CR-V Hybrid is the 2020 model. This car has no hybrid battery pack, no inverter and no hybrid cooling parts. <b>Verified negative:</b> this part type is NOT EQUIPPED on the 2016 CR-V 2.4L — it counts as covered in the whole-car build because the car does not have it. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Power Steering Pump — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Power Steering Pump — NOT EQUIPPED (electric power steering)',
+rows: [
+{ brand: 'Honda', part: 'Power Steering Pump — NOT EQUIPPED (electric power steering)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Power Steering Pump — NOT EQUIPPED (electric power steering)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the Honda Newsroom specifications list Motion-Adaptive Electric Power-Assisted Rack-and-Pinion Steering (EPS) on every trim. There is no hydraulic pump and no power steering fluid circuit on this car. <b>Verified negative:</b> this part type is NOT EQUIPPED on the 2016 CR-V 2.4L — it counts as covered in the whole-car build because the car does not have it. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Serpentine Belt — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '31110-5LA-A02',
+rows: [
+{ brand: 'Honda', part: '31110-5LA-A02', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '31110-5LA-A02', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from American Honda Service Bulletin 17-063</b> (parts table, hosted on NHTSA): drive belt for the 2015-16 CR-V is <b>31110-5LA-A02</b>. Trap in the same table: 31110-5A2-A01 is the Accord CVT belt — not this car, despite secondary sites attaching 5A2 numbers to the CR-V. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Water Pump — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '19200-5A2-A01',
+rows: [
+{ brand: 'Honda', part: '19200-5A2-A01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '19200-5A2-A01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from American Honda Service Bulletin 17-063</b> (parts table): water pump for the 2015-16 CR-V is <b>19200-5A2-A01</b>; its gasket is 19222-5LA-A01 per the Honda dealer catalog. Split: the 2013-14 CR-V takes the different 19200-R5A-A01. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Thermostat — 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Thermostat — number HELD',
+rows: [
+{ brand: 'Honda', part: 'Thermostat — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Thermostat — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Fitted, number held:</b> a thermostat IS equipped — factory test data puts the start-to-open range at 169-176 F, fully open at 194 F. But no Honda catalog page read in this build pins the K24W9 CR-V thermostat number, and the candidates circulating in aftermarket sources conflict (numbers traced to older Honda engines). Held honestly: no number for this part was verified in a primary Honda source read in this build, so none is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Alternator — 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Alternator — number HELD',
+rows: [
+{ brand: 'Honda', part: 'Alternator — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Alternator — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Fitted, number held:</b> an alternator IS equipped, but no Honda catalog page for it was read in this build. Supplier cross-references point to a Denso-built 135A unit, and the Accord 2.4L alternator numbers sometimes attached to this car are not catalog-verified for the CR-V — supplier crosses alone do not verify an OE number here. Held honestly: no number for this part was verified in a primary Honda source read in this build, so none is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Starter Motor — 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Starter Motor — number HELD',
+rows: [
+{ brand: 'Honda', part: 'Starter Motor — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Starter Motor — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Fitted, number held:</b> a starter motor IS equipped, but no Honda catalog page for it was read in this build. Supplier listings consistently cross one Mitsuba-built CVT starter to the 2015-2016 CR-V 2.4L, but that is supplier evidence only, not a Honda catalog read. Held honestly: no number for this part was verified in a primary Honda source read in this build, so none is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'A/C Refrigerant — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'HFC-134a (R-134a) — charge 13.6-15.4 oz (385-435 g), lubricant SP-10',
+rows: [
+{ brand: 'Honda', part: 'HFC-134a (R-134a) — charge 13.6-15.4 oz (385-435 g), lubricant SP-10', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'HFC-134a (R-134a) — charge 13.6-15.4 oz (385-435 g), lubricant SP-10', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual specifications, Air Conditioning section:</b> refrigerant <b>HFC-134a (R-134a)</b>, charge <b>13.6-15.4 oz (385-435 g)</b>, compressor lubricant <b>SP-10</b>. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Wiper Blade — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Rear blade 76730-T0A-003, refill 76732-T0A-003 — length HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear blade 76730-T0A-003, refill 76732-T0A-003 — length HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear blade 76730-T0A-003, refill 76732-T0A-003 — length HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda parts catalog:</b> rear wiper blade <b>76730-T0A-003</b> and refill rubber <b>76732-T0A-003</b>. The catalog pages read in this build do not state the blade length, so no length is printed — secondary sources claim a length that was not verified here. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transfer Case Fluid — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Transfer Case Fluid — NOT EQUIPPED (no standalone transfer case)',
+rows: [
+{ brand: 'Honda', part: 'Transfer Case Fluid — NOT EQUIPPED (no standalone transfer case)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transfer Case Fluid — NOT EQUIPPED (no standalone transfer case)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this car has no separate, selectable transfer case. AWD models (Real Time AWD, optional — FWD cars have none of this hardware) use a transfer assembly bolted to the transaxle, a propeller shaft and a rear differential with the coupling built into it. There is no transfer-case fluid service of the truck kind on this car. <b>Verified negative:</b> this part type is NOT EQUIPPED on the 2016 CR-V 2.4L — it counts as covered in the whole-car build because the car does not have it. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-water-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Inverter Water Pump — 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Inverter Water Pump — NOT EQUIPPED (no hybrid system)',
+rows: [
+{ brand: 'Honda', part: 'Inverter Water Pump — NOT EQUIPPED (no hybrid system)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Inverter Water Pump — NOT EQUIPPED (no hybrid system)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> no hybrid system exists on the 2016 US CR-V (see the hybrid battery entry), so there is no inverter, no inverter radiator and no inverter water pump. Do not confuse these with the regular engine radiator and electric cooling fans, which the car does have. <b>Verified negative:</b> this part type is NOT EQUIPPED on the 2016 CR-V 2.4L — it counts as covered in the whole-car build because the car does not have it. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'EVAP Canister — 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'EVAP Canister — number HELD',
+rows: [
+{ brand: 'Honda', part: 'EVAP Canister — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'EVAP Canister — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Equipped, number held:</b> the 2016 CR-V Owners Manual Emissions Parts List explicitly lists an Evaporative Emissions Canister under the Evaporative and Refueling Emissions Control System, so the part IS fitted. No Honda catalog page read in this build gives its part number. Held honestly: no number for this part was verified in a primary Honda source read in this build, so none is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Timing Chain - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this engine is chain-timed - the K24W9 runs a timing chain, not a belt (the timing-belt-kit part type was recorded NOT EQUIPPED in batch 1371). A chain IS fitted and is normally a life-of-engine part, replaced for stretch/noise with its tensioner and guides, not on a mileage interval. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Timing Chain Kit - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Honda sells the timing chain, tensioner and guides as separate parts for this engine - no Honda one-box timing chain kit number was read in a primary source in this build. Aftermarket kits exist; their contents and numbers are not Honda numbers and none is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Timing Chain Tensioner - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a chain tensioner IS fitted on the K24W9. It is serviced with the chain (previous entries) when stretch or rattle on cold start is diagnosed - confirm the diagnosis before teardown, it is a front-of-engine job. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Engine Mount - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted - and this part type is plural in reality: this car has several distinct mounts (right hydraulic side mount, front mount, and transmission/rear mounts), each a different Honda part. No single mount number was verified in a primary source read in this build, and printing one number for all mounts would be wrong - confirm which mount by position and VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Valve Cover Gasket - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a valve cover gasket IS fitted on the K24W9 rocker cover and is renewed when the cover comes off (spark plug tube seals ride with it on this engine family). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Camshaft Position Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted - TWO of them, Sensor A and Sensor B, per Honda service information for this engine, and both appear in the Owners Manual emissions parts list. A and B are different positions; do not order a single sensor without knowing which one the code names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Crankshaft Position Sensor - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '37500-R60-U01 (with O-ring 91333-PNC-006)',
+rows: [
+{ brand: 'Honda', part: '37500-R60-U01 (with O-ring 91333-PNC-006)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '37500-R60-U01 (with O-ring 91333-PNC-006)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from Honda Service Bulletin 16-011</b> (American Honda, Mar 18, 2016; NHTSA ID 10087906): Parts Information lists <b>Crank Sensor 37500-R60-U01</b>, quantity 1, with O-ring <b>91333-PNC-006</b>. Affected Vehicles explicitly include the 2015 and 2016 CR-V, 2WD and AWD - one number for both drivetrains. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Crankshaft Position Sensor - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '37500-R60-U01 (same sensor as the crankshaft-position-sensor part type - one sensor, two catalog names)',
+rows: [
+{ brand: 'Honda', part: '37500-R60-U01 (same sensor as the crankshaft-position-sensor part type - one sensor, two catalog names)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '37500-R60-U01 (same sensor as the crankshaft-position-sensor part type - one sensor, two catalog names)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Stated plainly:</b> this part type and crankshaft-position-sensor are the SAME single crank sensor under two catalog names - <b>37500-R60-U01</b> per Honda Service Bulletin 16-011 (see the companion entry in this batch). The car takes one, not two. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'PCV Valve - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted - the Owners Manual crankcase-control (emissions) list includes it for this car. It is a cheap, often-overlooked service part on the K24; oil consumption and idle complaints are checked here early. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Knock Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a knock sensor IS fitted, block-mounted, and appears in the Owners Manual emissions parts list for this car. Aftermarket cross-references for it conflict between K24 families, which is exactly why no number is printed from them. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Radiator - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted. Non-US Honda catalog numbers for the 2.0L CR-V sold elsewhere do NOT apply to this US K24W9 car and were deliberately not carried over; confirm by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Radiator Cap - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator (cooling system pressure) cap IS fitted. Candidate numbers in circulation conflict between cap generations for this car, and none was read on a US primary source in this build - the cap pressure rating is printed on the cap on the car; match it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Coolant Reservoir - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reserve tank IS fitted - the Owners Manual describes checking it at its MIN/MAX marks, and the coolant change capacity in batch 1369 (1.66 US gal) includes 0.16 US gal remaining in this reserve tank. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Upper Radiator Hose - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted, engine to radiator. Inlet and outlet hoses are different moulded hoses - do not assume they interchange. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Lower Radiator Hose - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted, radiator return to the engine. See the upper-hose entry in this batch - the pair do not interchange. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Radiator Hoses - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> stated plainly: this part type is the upper + lower radiator hose pair covered individually in this batch - one car, two different moulded hoses, not a third hose and not a universal cut-to-fit hose. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Pump - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '17045-T1W-A01 - Fuel Pump Module Set (in-tank, low-pressure)',
+rows: [
+{ brand: 'Honda', part: '17045-T1W-A01 - Fuel Pump Module Set (in-tank, low-pressure)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '17045-T1W-A01 - Fuel Pump Module Set (in-tank, low-pressure)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from Honda Service Bulletin 24-073</b> (American Honda, 2024), Parts Information: the in-tank fuel pump module set for 2015-2016 models is <b>17045-T1W-A01</b>, quantity 1. Trap: the 2013-2014 set is 17045-T0A-020 - it does not apply to this car. This direct-injection engine ALSO has an engine-mounted high-pressure pump (its own part type); that number was not read in a primary source in this build and stays held there. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuel Filter - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Fuel Filter - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Fuel Filter - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Fuel Filter - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate serviceable inline fuel filter on this car. Fuel filtration is in-tank, integrated with the fuel pump module / fuel tank unit (the module verified in this batch, 17045-T1W-A01, Honda SB 24-073) - the filter is serviced with that unit, not as a standalone filter. An inline filter sold for this car has nowhere to go. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'egr-valve', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'EGR Valve - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'EGR Valve - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'EGR Valve - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'EGR Valve - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no external EGR valve on this car. The 2016 CR-V Owners Manual emissions-controls section lists three exhaust-emission systems only - PGM-FI, ignition timing control, and the three-way catalytic converter - with no EGR system; this K24 handles EGR internally through VTC valve overlap. Generic emissions-warranty boilerplate listing an EGR valve carries Hondas own may-not-be-equipped caveat and does not override the cars own emissions section. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Ignition Coils - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition coils ARE fitted - one coil-on-plug per cylinder, four total, over the iridium plugs verified in batch 1369 (NGK DILKAR7H11GS / DILKAR7G11GS or DENSO DXE22HQR-D11S types). Buy the quantity the job needs: a full set is four. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Brake Rotors - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front brake rotors ARE fitted - ventilated discs, 11.7 in (2WD) / 11.8 in (AWD) per the Honda Newsroom specifications (batch 1371 front-pads entry). That size split is exactly why no rotor number is printed from aftermarket cross-references alone: confirm drivetrain and measure the rotor on the car before ordering. Pads are 45022-T0A-A01 (batch 1371); rotors are priced per axle pair for the job. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Brake Rotors - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake rotors ARE fitted - solid discs, 12.0 in (batch 1371 rear-pads entry, pads 43022-T0G-A01). The parking brake is a drum-in-hat inside these rotors (see the rear-brake-shoes entry, batch 1371). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Brake Caliper - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted at all four corners, and left and right - and front and rear - are different parts. General-market catalog pages for this generation list multiple left-front options alone, with no US-market selection confirmed in this build, so no caliper number is printed; confirm corner and side by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Brake Master Cylinder - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted. Brake fluid for the system is verified in batch 1369: Honda Heavy Duty Brake Fluid DOT 3, 08798-9008. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'ABS Wheel Speed Sensor - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Front right 57450-T1E-G01 - other corners HELD',
+rows: [
+{ brand: 'Honda', part: 'Front right 57450-T1E-G01 - other corners HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front right 57450-T1E-G01 - other corners HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda dealer catalog</b> (AutoNation Parts, Honda OEM page read in this build): <b>ABS Wheel Speed Sensor, CR-V, Right - 57450-T1E-G01</b> (front right). The other three corners were NOT read on a dealer page in this build and stay held - do not mirror this number to the left side or the rear. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Electric Parking Brake Actuator - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Electric Parking Brake Actuator - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Electric Parking Brake Actuator - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Electric Parking Brake Actuator - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no electric parking brake on this car. The 2016 CR-V Owners Manual (Braking / Parking Brake, p.405) applies the parking brake by depressing a foot pedal and releases it the same way - a manual foot-operated parking brake acting on the rear drum-in-hat. The electric parking brake arrived on the 2017-and-later CR-V generation; an EPB actuator sold for a 2016 has nothing to bolt to. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-suspension-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Suspension Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front suspension struts ARE fitted (MacPherson struts), left and right are different parts and FWD/AWD listings conflict in general-market catalogs - no US number was confirmed in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Shock Absorber - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock absorbers ARE fitted on the multi-link rear suspension, serviced as a pair for the job. Only non-US catalog numbers were read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Control Arm - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Front lower, left 51360-T1W-A55 - right side HELD',
+rows: [
+{ brand: 'Honda', part: 'Front lower, left 51360-T1W-A55 - right side HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front lower, left 51360-T1W-A55 - right side HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda dealer catalog</b> (AutoNation Parts, Honda OEM page read in this build): <b>Suspension Control Arm, CR-V, Left - 51360-T1W-A55</b> (front lower, left). The right-side arm was seen only in aftermarket cross-references in this build and stays held - do not mirror this number to the right side. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Differential Fluid - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Honda Dual Pump Fluid II - 08200-9007; change 1.32 US qt (AWD only)',
+rows: [
+{ brand: 'Honda', part: 'Honda Dual Pump Fluid II - 08200-9007; change 1.32 US qt (AWD only)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Honda Dual Pump Fluid II - 08200-9007; change 1.32 US qt (AWD only)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual specifications and Honda Service Bulletin 11-053:</b> AWD cars only - the rear differential takes <b>Honda Dual Pump Fluid II</b>, bottle <b>08200-9007</b>; change capacity <b>1.32 US qt (1.247 L)</b>, total 1.57 US qt (1.488 L). FWD cars have no rear differential and nothing to fill. This is a Honda-specific fluid - do not substitute generic gear oil. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Tie Rod End - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Right outer 53540-T1W-A01 - left outer HELD',
+rows: [
+{ brand: 'Honda', part: 'Right outer 53540-T1W-A01 - left outer HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Right outer 53540-T1W-A01 - left outer HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda dealer catalog</b> (AutoNation Parts, Honda OEM page read in this build): <b>Steering Tie Rod End, CR-V, Right - 53540-T1W-A01</b> (right outer). The left outer end was not read on a dealer page in this build and stays held. An alignment follows any tie-rod-end replacement. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Front Control Arm - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Front lower, left 51360-T1W-A55 (same arm as the control-arm part type) - right side HELD',
+rows: [
+{ brand: 'Honda', part: 'Front lower, left 51360-T1W-A55 (same arm as the control-arm part type) - right side HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front lower, left 51360-T1W-A55 (same arm as the control-arm part type) - right side HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Stated plainly:</b> this part type is the same front lower control arm as the control-arm entry in batch 1375 - <b>51360-T1W-A55</b>, left, verified from the Honda dealer catalog there - under the taxonomy second name for it. One arm per side, not two different arms; the right side stays held (see batch 1375). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'CV Axle - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> CV axles ARE fitted - front drive axles, left and right different, and FWD vs AWD applications must be separated before ordering. Candidate numbers in this build came only from aftermarket cross-references, so none is printed; count splines / measure off the axle on the car and confirm by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transmission Filter - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> stated honestly: this CVT has NO user-serviceable external transmission filter. Filtration is an internal strainer inside the transaxle, serviced only when the unit is opened. The filter number commonly listed for Honda CVTs (25420-5LJ-003) belongs to the later 1.5T CVT generation in the sources read - it was NOT verified for this 2015-2016 2.4L CVT in a primary Honda source, so it is not printed as this cars filter. The service item is the fluid: HCF-2, 08200-HCF2 (batch 1369). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Torque Converter - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted - Honda service information describes this CVT as an electronically controlled automatic transmission with a torque converter, drive and driven pulleys and a steel belt. The converter is normally serviced with the transaxle, not as a first-line separate part. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Turn Signal Bulb - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Front turn/side marker/parking 28/8W amber - Rear turn 21W amber - Mirror side turn LED (Owners Manual specifications)',
+rows: [
+{ brand: 'Honda', part: 'Front turn/side marker/parking 28/8W amber - Rear turn 21W amber - Mirror side turn LED (Owners Manual specifications)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front turn/side marker/parking 28/8W amber - Rear turn 21W amber - Mirror side turn LED (Owners Manual specifications)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual specifications (Light Bulbs table, p.510):</b> front turn signal / side marker / parking <b>28/8W (amber)</b>; rear turn signal <b>21W (amber)</b>; the side turn signal in the door mirrors is <b>LED</b> (no bulb). The manual states wattages, not a 744x trade number - no trade number is printed here rather than converted from retailer listings. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'TPMS Sensor - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'TPMS Sensor - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'TPMS Sensor - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'TPMS Sensor - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no wheel-mounted TPMS sensor on this car. The 2015-2016 CR-V uses INDIRECT TPMS - the Owners Manual (pp.408-411) calibrates it from the TPMS button / Vehicle Settings TPMS Calibration, driving about 30 cumulative minutes at 30-60 mph, and the system compares ABS wheel speeds to spot a low tire. Direct wheel sensors from earlier CR-V years do not apply; a sensor sold for this car has nothing to pair to. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'fuses-relays', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Fuses & Relays - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Main fuse 120A - Injector fuse 20A - IG Coil fuse 15A - Fuel Pump fuse 15A (Owners Manual fuse tables; relay numbers HELD)',
+rows: [
+{ brand: 'Honda', part: 'Main fuse 120A - Injector fuse 20A - IG Coil fuse 15A - Fuel Pump fuse 15A (Owners Manual fuse tables; relay numbers HELD)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Main fuse 120A - Injector fuse 20A - IG Coil fuse 15A - Fuel Pump fuse 15A (Owners Manual fuse tables; relay numbers HELD)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual / Owners Guide fuse tables:</b> under-hood <b>Main Fuse 120A</b>, Fuse Box Main 60A x2, <b>#12 Injector 20A</b>, <b>#17 IG Coil 15A</b>, Hazard 10A, Backup 10A; interior <b>#4 Fuel Pump 15A</b>, #2 ACG 10A, #3 SRS 10A, #5 Meter 10A, #28 Washer 15A, door-lock motor fuses 15A. The manual prints fuse ratings, not relay part numbers - relay numbers stay held. Check the fuse named for the dead circuit before any part is condemned. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'A/C Compressor Oil - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'SP-10 (Owners Manual specifications, p.510)',
+rows: [
+{ brand: 'Honda', part: 'SP-10 (Owners Manual specifications, p.510)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'SP-10 (Owners Manual specifications, p.510)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the 2016 CR-V Owners Manual specifications (p.510):</b> A/C lubricant type is <b>SP-10</b>, with refrigerant HFC-134a (R-134a) at 13.6-15.4 oz (385-435 g) charge (refrigerant entry, batch 1372). Honda service information lists SP-10 as 38897-P13-A01AH (120 mL) / 38899-P13-A01 (40 mL). A secondary source claiming PAG 46 for this car contradicts the manual - the manual governs. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'A/C Desiccant / Receiver-Drier - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a receiver/dryer desiccant IS fitted - inside the A/C condenser on this car, per Honda service information: it is renewed by removing the cap from the bottom of the condenser, the O-ring and the desiccant (Receiver/Dryer Desiccant Replacement). Honda service information also gives the SP-10 add amounts: condenser including dryer desiccant 50 mL; desiccant alone 10 mL. No separate desiccant part number was read in a primary source in this build, so none is printed - and there is no separate receiver-drier canister to order. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Engine Valve Springs - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted - 16 valves on this DOHC engine, intake and exhaust springs are catalogued separately on K-series engines. Candidates in circulation belong to other K24 variants (K24Z-family numbers) and were explicitly not K24W fitment in the sources read, so none is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Coolant Temperature Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ECT sensors ARE fitted - Honda service information for this car names ECT Sensor 1 (engine) and a radiator ECT Sensor 2. Aftermarket cross lists group three different Honda numbers as interchangeable for this sensor family, which is exactly why none is printed from them; the two positions are not assumed to share a number. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Mass Air Flow Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a MAF/MAP sensor IS fitted - the 2016 Owners Manual emissions parts list includes the Mass Airflow Sensor for this car, so this is not a speed-density-only car with nothing to buy. Candidates in circulation are for the earlier CR-V generation or the later 1.5T car, not this 2.4L. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Timing Cover Gasket - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the timing chain case IS fitted and sealed at the factory. No Honda physical timing-cover gasket number was found in any primary source in this build - K-series chain cases are normally liquid-gasket sealed, but no CR-V-specific primary statement was read, so this stays held rather than called not equipped. An aftermarket gasket set existing for this car is not a Honda number. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Pan Gasket - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Oil Pan Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Oil Pan Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Pan Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no physical Honda oil pan gasket for this car - the pan is sealed with liquid gasket. American Honda TSB 99-030 (Recommended Materials) lists Ultra Flange II 08718-0009 as the recommended product for sealing GASKETLESS oil pans, and Honda oil-pan procedures instruct removing the old liquid gasket and applying liquid gasket to the pan mating surface. Aftermarket cut pan gaskets sold for this car are not a Honda part. The sealant itself is its own part type (oil-pan-sealant entry, batch 1379). Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'head-gasket-set', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Head Gasket Set - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Head gasket (single) 12251-5A2-A01 verified - Honda one-box SET number HELD',
+rows: [
+{ brand: 'Honda', part: 'Head gasket (single) 12251-5A2-A01 verified - Honda one-box SET number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Head gasket (single) 12251-5A2-A01 verified - Honda one-box SET number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from the Honda dealer catalog</b> (AutoNation Parts, read in this build): the cylinder head gasket itself is <b>12251-5A2-A01</b> - \'Engine Cylinder Head Gasket, Accord, CR-V... Fits CR-V and Accord.\' Stated plainly: that is the SINGLE head gasket. No Honda one-box head gasket SET number (a 06110-5A2-xxx) was found in any primary source in this build, so no set number is printed - a head job on this engine is priced as the verified single gasket plus the separate gaskets/seals the job needs, each under its own part type. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Intake Manifold Gasket - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an intake manifold gasket set IS fitted (four runner seals on this engine family). Trap stated: 17105-5AA-004 is listed in American Honda Bulletin 26-016 for the 2017-22 CR-V 1.5T - a different engine - and is NOT carried to this 2.4L car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Purge Control Valve - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the EVAP canister purge valve/solenoid IS fitted - the Owners Manual lists the evaporative emissions valves for this car. Two conflicting numbers circulate in non-primary sources for this valve on this generation and neither was read on a Honda dealer catalog page for the 2016 CR-V, so none is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Canister Close Valve - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the EVAP canister vent shut (close) valve IS fitted, on the canister under the vehicle - Honda DTC P2422 (EVAP Canister Vent Shut Valve Stuck Closed) is documented for this CR-V generation/engine. No primary part number was read in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'PCV Hose - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV hose IS fitted - the Owners Manual lists the PCV/crankcase system for this car and Honda TSB 13-050s index concerns the 2015-16 CR-V PCV hose. Hose candidates in circulation belong to the older K24A or the later 1.5T car. Note the PCV VALVE itself is its own part type (batch 1373, held there too) - the hose is not the valve. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Camshaft Position Sensor - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Same sensors as the camshaft-position-sensor part type - numbers HELD there and here',
+rows: [
+{ brand: 'Honda', part: 'Same sensors as the camshaft-position-sensor part type - numbers HELD there and here', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Same sensors as the camshaft-position-sensor part type - numbers HELD there and here', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Stated plainly:</b> this part type is the same CMP Sensor A (intake) / Sensor B (exhaust) pair as the camshaft-position-sensor entry in batch 1373 - one pair of sensors under two catalog names, not a second pair. The numbers stay HELD for the reason given there; a secondary-source candidate (37510-5A2-A01) recurs for this engine family but was never read on a primary Honda page for the 2016 CR-V, so it is not printed as verified. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Throttle Body Gasket - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket IS fitted (the throttle body is listed in the Owners Manual for this car). No dealer-catalog number for it was read in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Filter Bracket Gasket - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> stated honestly: no separate oil-filter bracket/adapter gasket was verified for this engine in any primary source in this build - no dealer listing was retrieved, and a separate bracket gasket is not assumed to exist. The oil FILTER itself is verified: 15400-PLM-A02 (batch 1369). An aftermarket filter-adapter seal set existing for this car is not a Honda number. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Cooler Gasket - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Oil Cooler Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Oil Cooler Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Cooler Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no engine oil cooler on the US K24W9 CR-V, so there is no oil cooler gasket to buy. The coolant-to-oil cooler design belongs to other K-series applications. Do not confuse this with an aftermarket oil-filter adapter seal set - a different thing, and not an oil cooler. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Crankshaft Front Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted, behind the crank pulley. The candidate in circulation is an earlier-K24 seal whose dealer page shows no 2015-16/K24W year fitment, and no 5A2-family seal number was read in a primary source - insufficient to print. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Main Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main (crankshaft, transmission-side) seal IS fitted. Candidates appear only in aftermarket cross lists that group several Honda seal numbers together generically across 2001-2018 CR-Vs - no dealer-catalog primary for the 2016 K24W9 was read. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Cam Adjuster Magnet Seal - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Cam Adjuster Magnet Seal - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Cam Adjuster Magnet Seal - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Cam Adjuster Magnet Seal - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no cam adjuster magnet on this engine, so there is no magnet seal. \'Cam adjuster magnet\' is BMW/Mercedes VANOS terminology. Hondas VTC system here is hydraulic - a VTC actuator on the intake cam driven by oil pressure through a VTC oil-control solenoid - and Honda service information for this car describes VTC actuator inspection/replacement with no magnet or magnet seal anywhere. Do not substitute a VTC actuator or solenoid gasket number for this part type. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Vacuum Pump Gasket - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Vacuum Pump Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Vacuum Pump Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Vacuum Pump Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no engine-mounted vacuum pump on this US naturally-aspirated gasoline car, so there is no vacuum pump gasket. Brake booster vacuum comes straight from the intake manifold by hose on this generation. Vacuum pumps on Hondas belong to diesel/turbo/hybrid applications. A generic repair-estimate menu listing a \'brake vacuum pump\' for this car is not a Honda catalog part. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Dipstick Tube O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the engine oil dipstick IS fitted (the Owners Manual describes inserting it fully into its guide). No primary Honda number for a dipstick tube/guide O-ring was read in this build. Trap stated: 91301-R40-A01 is identified in Honda SB 12-089 as the OIL PUMP O-ring for 2010-11 CR-Vs - it is not carried here as a dipstick O-ring. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Drain Plug & Washer - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Drain plug washer 94109-14000 (14 mm) verified - plug number HELD; torque 29 lb-ft',
+rows: [
+{ brand: 'Honda', part: 'Drain plug washer 94109-14000 (14 mm) verified - plug number HELD; torque 29 lb-ft', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Drain plug washer 94109-14000 (14 mm) verified - plug number HELD; torque 29 lb-ft', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from American Honda service bulletins:</b> the drain plug washer is <b>94109-14000 (14 mm)</b> - Parts Information in Honda Bulletins 18-114 / 19-032 lists \'Drain Plug Washer (14 mm) - 94109-14000, Qty 1\' for the CR-V, and Bulletin 12-089 lists the same number for the CR-V. Caveat stated: no bulletin naming the 2016 model year specifically was read - the verification is Honda-bulletin/CR-V for the same 14 mm washer. The 2016 Owners Manual confirms the service facts: drain bolt + a NEW washer at every oil change, torqued to <b>29 lb-ft (39 Nm)</b>. The plug itself was not primary-verified (aftermarket crosses group three plug numbers), so no plug number is printed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Drain Plug Gasket - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: '94109-14000 (14 mm) - same verified washer as the oil-drain-plug entry',
+rows: [
+{ brand: 'Honda', part: '94109-14000 (14 mm) - same verified washer as the oil-drain-plug entry', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '94109-14000 (14 mm) - same verified washer as the oil-drain-plug entry', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Stated plainly:</b> this part type is the same single-use drain plug washer as the oil-drain-plug entry in batch 1378 - <b>94109-14000 (14 mm)</b>, verified from American Honda Bulletins 18-114 / 19-032 / 12-089 there - under the taxonomy second name for it. One washer per oil change, torqued with the plug to 29 lb-ft per the Owners Manual; the car takes one, not two. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Oil Pan Sealant - 2016 Honda CR-V 2.4L K24W9',
+oemBrand: 'Honda', oemPart: 'Hondabond HT 08718-0004 verified product - Ultra Flange II 08718-0009 is Hondas preferred gasketless-pan sealant (TSB 99-030)',
+rows: [
+{ brand: 'Honda', part: 'Hondabond HT 08718-0004 verified product - Ultra Flange II 08718-0009 is Hondas preferred gasketless-pan sealant (TSB 99-030)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Hondabond HT 08718-0004 verified product - Ultra Flange II 08718-0009 is Hondas preferred gasketless-pan sealant (TSB 99-030)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from American Honda TSB 99-030 (Recommended Materials):</b> <b>Hondabond HT Silicone Gasket is 08718-0004</b>, and Honda bulletins specify Hondabond HT P/N 08718-0004 as the liquid gasket applied to oil-pan mating surfaces. Stated plainly: TSB 99-030 calls <b>Ultra Flange II 08718-0009</b> - not HT - the preferred sealant for GASKETLESS oil pans like this cars (see the oil-pan-gasket entry, batch 1377: this pan has no physical gasket). Caveat: no 2016-CR-V-specific service text naming the pan sealant was read, so the product numbers are verified Honda materials and the exact pan application follows Hondas gasketless-pan guidance, not a CR-V page. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'diverter-valve', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Diverter Valve (Turbo Bypass) - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> Honda Newsroom 2016 CR-V Specifications & Features lists exactly ONE engine for every 2016 US CR-V trim (LX/SE/EX/EX-L/Touring): the 2.4L (2356 cc) DOHC i-VTEC direct-injection four, naturally aspirated, CVT only. No turbocharger and no hybrid system exists on this car. A diverter/bypass valve only exists on a turbo car to vent boost - there is no turbo and no boost to vent. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Turbo Oil Feed O-Ring - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> Honda Newsroom 2016 CR-V Specifications & Features lists exactly ONE engine for every 2016 US CR-V trim (LX/SE/EX/EX-L/Touring): the 2.4L (2356 cc) DOHC i-VTEC direct-injection four, naturally aspirated, CVT only. No turbocharger and no hybrid system exists on this car. No turbo means no turbo oil feed line and no feed O-ring. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Turbo Banjo Washer (12 mm) - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> Honda Newsroom 2016 CR-V Specifications & Features lists exactly ONE engine for every 2016 US CR-V trim (LX/SE/EX/EX-L/Touring): the 2.4L (2356 cc) DOHC i-VTEC direct-injection four, naturally aspirated, CVT only. No turbocharger and no hybrid system exists on this car. No turbo means no turbo banjo fitting and no 12 mm banjo washer. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Turbo Coolant Banjo Washer (14 mm) - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> Honda Newsroom 2016 CR-V Specifications & Features lists exactly ONE engine for every 2016 US CR-V trim (LX/SE/EX/EX-L/Touring): the 2.4L (2356 cc) DOHC i-VTEC direct-injection four, naturally aspirated, CVT only. No turbocharger and no hybrid system exists on this car. No turbo means no turbo coolant feed/return and no 14 mm banjo washer. Do not import numbers from the 2018+ CR-V 1.5L turbo car - a different engine. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Turbo Oil Return Gasket - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> Honda Newsroom 2016 CR-V Specifications & Features lists exactly ONE engine for every 2016 US CR-V trim (LX/SE/EX/EX-L/Touring): the 2.4L (2356 cc) DOHC i-VTEC direct-injection four, naturally aspirated, CVT only. No turbocharger and no hybrid system exists on this car. No turbo means no turbo oil return line and no return gasket. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Turbo Outlet Pipe O-Ring - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> Honda Newsroom 2016 CR-V Specifications & Features lists exactly ONE engine for every 2016 US CR-V trim (LX/SE/EX/EX-L/Touring): the 2.4L (2356 cc) DOHC i-VTEC direct-injection four, naturally aspirated, CVT only. No turbocharger and no hybrid system exists on this car. No turbo means no turbo outlet pipe and no outlet O-ring. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Breather Tube Flange Gasket - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a breather (oil/air separator) cover IS fitted on this engine and seals with an O-ring. SOURCE CONFLICT FLAGGED: the one attribution found for that O-ring (91207-5LJ-003, in a trade article on this exact car) does not check out - independent listings identify 91207-5LJ-003 as a CVT torque-converter-side front oil seal, not a breather-cover O-ring. Because the only source conflicts with the numbers verified identity, the number is NOT printed and this stays held until a Honda catalog page settles it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Hybrid Inverter Radiator - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid inverter on this car, so there is no inverter radiator. Honda Newsroom 2016 CR-V Specifications & Features lists exactly ONE engine for every 2016 US CR-V trim (LX/SE/EX/EX-L/Touring): the 2.4L (2356 cc) DOHC i-VTEC direct-injection four, naturally aspirated, CVT only. No turbocharger and no hybrid system exists on this car. CR-V Hybrid inverter cooling belongs to the 2020-and-later CR-V Hybrid - a different vehicle. The Owners Manual for this car describes a single engine-coolant system (Honda Long Life Antifreeze/Coolant Type 2, 1.66 US gal including the reserve tank). Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Auxiliary Water Pump - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Auxiliary Water Pump - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no electric auxiliary water pump on this car. Honda service procedure for this CR-V shows the ONLY water pump is the mechanical, belt-driven pump (verified 19200-5A2-A01, batch 1369) - remove the drive belt, turn the water pump pulley, six bolts. No auxiliary pump procedure or part exists for it. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Intercooler Water Pump - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Intercooler Water Pump - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> Honda Newsroom 2016 CR-V Specifications & Features lists exactly ONE engine for every 2016 US CR-V trim (LX/SE/EX/EX-L/Touring): the 2.4L (2356 cc) DOHC i-VTEC direct-injection four, naturally aspirated, CVT only. No turbocharger and no hybrid system exists on this car. No turbo means no intercooler and no intercooler coolant circuit or pump. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Intercooler Coolant - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Intercooler Coolant - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Intercooler Coolant - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Intercooler Coolant - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> Honda Newsroom 2016 CR-V Specifications & Features lists exactly ONE engine for every 2016 US CR-V trim (LX/SE/EX/EX-L/Touring): the 2.4L (2356 cc) DOHC i-VTEC direct-injection four, naturally aspirated, CVT only. No turbocharger and no hybrid system exists on this car. The Owners Manual specifies exactly one coolant for this car - Honda Long Life Antifreeze/Coolant Type 2 for the engine circuit (batch 1369). There is no separate intercooler coolant. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Inverter Coolant Hoses - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no inverter on this car, so there are no inverter coolant hoses or inverter reserve tank. Honda Newsroom 2016 CR-V Specifications & Features lists exactly ONE engine for every 2016 US CR-V trim (LX/SE/EX/EX-L/Touring): the 2.4L (2356 cc) DOHC i-VTEC direct-injection four, naturally aspirated, CVT only. No turbocharger and no hybrid system exists on this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Cooling Fan - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> cooling fans ARE fitted - TWO electric fans (radiator fan and A/C condenser fan), each a motor + shroud assembly, per Honda service information for this car (fan motor test / fan, motor and shroud removal procedures). Secondary cross sources conflict and mix the two sides assemblies, and no Honda dealer catalog page confirming one number for the 2016 car was read in this build, so no fan number is printed - confirm which fan (radiator vs condenser) before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-core-support', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Radiator Core Support - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted - in Honda terminology it is the FRONT BULKHEAD structure at the front of the car. Guessed bulkhead numbers in circulation were for the HR-V, not this CR-V, and no primary Honda confirmation for this car was read - none is printed. This is a body-structure part: confirm by VIN after any front-end damage. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Coolant Flange - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> stated in Honda terminology: Honda does not catalogue a part called a \'coolant flange\' for this car. The coolant outlet/inlet castings are the WATER PASSAGE and the thermostat housing (water inlet, at the lower radiator hose) in Honda service information, which has a distinct Water Passage Replacement procedure. No number for either casting was read on a primary Honda page in this build, so none is printed under this name. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Coolant Flange O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no separate coolant-flange O-ring was verified for this car - see the coolant-flange entry in this batch: Honda catalogues the castings as Water Passage / thermostat housing, and no O-ring number tying to those castings on the 2016 CR-V was read in a primary source in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Coolant Pipe - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipes/hoses ARE fitted (the water passage, heater pipes and the radiator hoses verified as part types in batch 1374). A claim found in a non-Honda article presenting a later-generation water-pipe number as this cars pipe is not primary-Honda-verified and is not carried. No specific PIPE COMP. number for the US 2016 K24W9 was read on a Honda dealer page in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Coolant Temp Sensor Seal & Clip - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the ECT sensors themselves are covered (held) under coolant-temperature-sensor in batch 1377. No separate seal-and-clip number for those sensors on this car was read in a primary Honda source in this build - a sensor seal is not assumed to be a separate Honda part; on many Honda sensors the seal rides with the sensor. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [29,30,44,46,141,423,424,425,426,4113,4114,4115,4116,4117,4118,4119,4120,4121,4122,4334,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,5501,5502,5503,5504,5505,5506,5507,5508,5509,5510,6811,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,7430,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7900,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,13518,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,17053,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,26261,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380]);

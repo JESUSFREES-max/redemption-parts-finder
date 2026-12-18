@@ -1,0 +1,745 @@
+RPF_REGISTER("g|65", [
+{
+partId: 'engine-air-filter', make: 'Mazda', model: 'CX-5', y0: 2017, y1: 2022,
+title: 'Engine Air Filter — 2017–2022 Mazda CX-5 (2.5L Non-Turbo)',
+oemBrand: 'Mazda (OEM)', oemPart: 'PE07-13-3A0A',
+rows: [
+{ brand: 'FRAM', part: 'CA11259', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00J5ZL42O?tag=redemptionm06-20' },
+{ brand: 'Mazda (OEM)', part: 'PE07-13-3A0A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE07-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '49247', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49247+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter in the engine airbox. One element serves the whole 2017–2022 non-turbo 2.5L run (FRAM\'s catalog scopes CA11259 to the CX-5 2.5L through 2022). The 2.5L Turbo takes a different element.'
+},
+{
+partId: 'engine-air-filter', make: 'Mazda', model: 'Mazda3', y0: 2014, y1: 2018,
+title: 'Engine Air Filter — 2014–2018 Mazda Mazda3 (2.0L / 2.5L SkyActiv)',
+oemBrand: 'Mazda (OEM)', oemPart: 'PE07-13-3A0A',
+rows: [
+{ brand: 'FRAM', part: 'CA11259', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00J5ZL42O?tag=redemptionm06-20' },
+{ brand: 'Mazda (OEM)', part: 'PE07-13-3A0A', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE07-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '49247', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49247+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter in the engine airbox. Mazda <b>PE07-13-3A0A</b>; FRAM\'s own application data lists the CA11259 for the Mazda3 2.0L (2012–2018) and 2.5L (2014–2018) — the same filter this catalog verifies for the CX-5.'
+},
+{
+partId: 'engine-air-filter', make: 'Mazda', model: 'Mazda6', y0: 2014, y1: 2018,
+title: 'Engine Air Filter — 2014–2018 Mazda Mazda6 (2.5L SkyActiv-G, Non-Turbo)',
+oemBrand: 'Mazda (OEM)', oemPart: 'PE07-13-3A0A',
+rows: [
+{ brand: 'FRAM', part: 'CA11259', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00J5ZL42O?tag=redemptionm06-20' },
+{ brand: 'Mazda (OEM)', part: 'PE07-13-3A0A', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PE07-13-3A0A+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MAHLE', part: 'LX 4143', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+LX+4143+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+],
+companion: 'Panel filter in the engine airbox. FRAM’s own application data lists the CA11259 for the Mazda6 2.5L (2014–2021); MAHLE’s catalog crosses its LX 4143 to Mazda <b>PE07-13-3A0A</b> — the same filter verified for the CX-5 and Mazda3. Non-turbo cars only.'
+},
+{
+partId: 'engine-air-filter', make: 'Mazda', model: 'CX-5', engine: '2.5L', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Mazda CX-5 (2.5L Non-Turbo)',
+oemBrand: 'Mazda (OEM)', oemPart: 'PE07-13-3A0A',
+rows: [
+{ brand: 'FRAM', part: 'CA11259', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00J5ZL42O?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CA11259', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: '49247', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Mazda (OEM)', part: 'PE07-13-3A0A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter in the engine airbox — the KF airbox and its <b>PE07-13-3A0A</b> element are unchanged through the end of the KF run (the 2017–2022 entry above is the same element; this entry extends it to the facelift cars). FRAM CA11259 / WIX 49247 are the maker crosses. <b>Trap:</b> the 2.5T takes PY8W-13-3A0, and the 2026-on new-generation CX-5 takes a different element again. No verified specific listing yet — grey rows.'
+}
+], [171,245,263,2806]);
+RPF_REGISTER("g|235", [
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Express', engine: '4.3L V6', y0: 2019, y1: 2020,
+title: 'Engine Air Filter — 2019–2020 Chevrolet Express (4.3L V6)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
+rows: [
+{ brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'the 2020 Chevrolet Express owner\'s manual (GMNA 13882570), read directly — its Maintenance Replacement Parts table lists the 4.3L V6 engine air filter as GM <b>84065602</b> / ACDelco <b>A3228C</b>. <b>Trap:</b> the 6.0L V8 takes A3221C — a different element.'
+},
+{
+partId: 'engine-air-filter', make: 'GMC', model: 'Savana', engine: '4.3L V6', y0: 2019, y1: 2020,
+title: 'Engine Air Filter — 2019–2020 GMC Savana (4.3L V6)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
+rows: [
+{ brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'the 2019 GMC Savana owner\'s manual (GMNA 12146167), read directly — its Maintenance Replacement Parts table lists the 4.3L V6 engine air filter as GM <b>84065602</b> / ACDelco <b>A3228C</b>. <b>Trap:</b> the 6.0L V8 takes A3221C — a different element.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Express', engine: '4.3L V6', y0: 2021, y1: 2022,
+title: 'Engine Air Filter — 2021–2022 Chevrolet Express (4.3L V6)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
+rows: [
+{ brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The 2022 Express owner’s manual, read directly, lists GM <b>84065602</b> / ACDelco <b>A3228C</b> for the 4.3L V6 (2021 corroborated — the 2021 manuals’ separate eight-screw 4.3L airbox procedure matches this split). <b>Trap:</b> the 6.6L V8 takes A3221C in these years — a different element in a different housing.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Express', y0: 2023, y1: 2024,
+title: 'Engine Air Filter — 2023–2024 Chevrolet Express (4.3L V6 / 6.6L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
+rows: [
+{ brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "GM (OEM)", part: "84612001", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84612001+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'One element for BOTH engines — the 2023 and 2024 Express owner’s manuals, read directly, print a single air-filter row: GM <b>84612001</b> / ACDelco <b>A3228C</b>, and the 2023 manual’s single six-screw procedure for both engines confirms the housings unified. <b>Trap:</b> do not back-apply this row to 2021–2022, when the 6.6L took A3221C.'
+},
+{
+partId: 'engine-air-filter', make: 'GMC', model: 'Savana', engine: '4.3L V6', y0: 2021, y1: 2022,
+title: 'Engine Air Filter — 2021–2022 GMC Savana (4.3L V6)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
+rows: [
+{ brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "GM (OEM)", part: "84065602", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84065602+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The 2022 Savana owner’s manual, read directly, lists GM <b>84065602</b> / ACDelco <b>A3228C</b> for the 4.3L V6 (2021 corroborated — the 2021 manuals’ separate eight-screw 4.3L airbox procedure matches this split). <b>Trap:</b> the 6.6L V8 takes A3221C in these years — a different element in a different housing.'
+},
+{
+partId: 'engine-air-filter', make: 'GMC', model: 'Savana', y0: 2023, y1: 2024,
+title: 'Engine Air Filter — 2023–2024 GMC Savana (4.3L V6 / 6.6L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3228C',
+rows: [
+{ brand: "ACDelco", part: "A3228C", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3228C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "GM (OEM)", part: "84612001", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84612001+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'One element for BOTH engines — the 2023 and 2024 Savana owner’s manuals, read directly, print a single air-filter row: GM <b>84612001</b> / ACDelco <b>A3228C</b>, and the 2023 manual’s single six-screw procedure for both engines confirms the housings unified. <b>Trap:</b> do not back-apply this row to 2021–2022, when the 6.6L took A3221C.'
+}
+], [1030,1036,1049,1051,1055,1057]);
+RPF_REGISTER("g|505", [
+{
+partId: 'washer-fluid', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Windshield Washer Fluid — 2022–2025 GMC Hummer EV Pickup (spec)',
+oemBrand: 'GM spec', oemPart: 'Automotive windshield washer fluid (regional freeze protection)',
+rows: [
+{ brand: 'GM spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Hummer EV manual\'s Recommended Fluids table specifies <b>automotive windshield washer fluid that meets regional freeze protection requirements</b> — with THREE wipers sweeping a wide, upright windshield, this truck works its washer system hard, and plain water is not a substitute (it freezes and cleans poorly). GM publishes no washer-fluid part number in the manual, so none is printed here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2025,
+title: 'Windshield Washer Fluid — 2021–2025 Chevrolet Tahoe (T1XX)',
+oemBrand: 'Chevrolet spec', oemPart: 'Automotive windshield washer fluid (regional freeze protection)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Tahoe/Suburban manuals\' Recommended Fluids tables ask for <b>\'Automotive windshield washer fluid that meets regional freeze protection requirements\'</b> (2025 book, read directly; same wording family in the earlier T1XX books). Fill the underhood reservoir until full; in cold climates use a winter-rated fluid rather than plain water, which can freeze in the lines and crack the reservoir. No verified specific listing yet — grey rows.'
+}
+], [3069,5894]);
+RPF_REGISTER("g|555", [
+{
+partId: 'coolant-antifreeze', make: 'Lucid', model: 'Gravity', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Coolant — 2025 Lucid Gravity (liquid-cooled battery — coolant type + capacity held)',
+oemBrand: 'Lucid spec', oemPart: 'Coolant (type + capacity held)',
+rows: [
+{ brand: 'Lucid spec', part: 'Coolant (spec held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lucid spec', part: 'Coolant (spec held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: neither a coolant type nor a capacity is printed for this SUV yet.</b> What the Lucid Gravity Owner\'s Manual\'s Technical Data verifies: the high-voltage battery is <b>lithium-ion and liquid-cooled</b> — so this SUV does have a coolant circuit serving its thermal system, and it is not an owner-service fill in the literature retrieved. No Lucid source retrieved this pass publishes the coolant chemistry, a product name, or a system capacity for the Gravity, and third-party \'glycol-based, OEM only\' summaries are not a Lucid specification, so nothing is printed here as this car\'s fluid. <b>Trap:</b> do not pour a coolant chosen from the Lucid Air\'s book or from a generic EV coolant guide into this SUV on platform logic — if the level is low or a coolant warning appears, that is a Lucid Service Center job until Lucid publishes the Gravity\'s own spec. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'BMW', model: 'i4', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Coolant — 2022–2025 BMW i4 Gran Coupe (maintenance-free system — type + capacity held)',
+oemBrand: 'BMW spec', oemPart: 'Coolant (type + capacity held)',
+rows: [
+{ brand: 'BMW spec', part: 'Coolant (spec held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'Coolant (spec held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: neither a coolant type nor a capacity is printed for this car yet.</b> The i4 Owner\'s Manual\'s Operating materials section says it plainly: \' <b>The cooling system is maintenance-free. Have coolant topped up by an authorized service center</b> or another qualified service center or repair shop\', and a <b>Check Control message is displayed when the coolant level is low</b>. No BMW owner\'s source retrieved this pass publishes the coolant chemistry or a system capacity for the i4, so nothing is printed here as this car\'s fill. (For the shop\'s reference only, a BMW service bulletin for a G26 i4 drive-unit replacement lists HT-12 antifreeze among its bulk materials — recorded in this batch\'s research file; it is not an owner-facing spec and no capacity comes with it.) If the level is low, that is a service-center top-up, not a guess-a-jug fill. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'BMW', model: 'iX', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Coolant — 2022–2025 BMW iX (maintenance-free system — type + capacity held)',
+oemBrand: 'BMW spec', oemPart: 'Coolant (type + capacity held)',
+rows: [
+{ brand: 'BMW spec', part: 'Coolant (spec held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'Coolant (spec held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: neither a coolant type nor a capacity is printed for this SUV yet.</b> The iX Owner\'s Manual\'s Operating materials section states: \' <b>The cooling system is maintenance-free. Have coolant topped up by a dealer\'s service center</b> or another qualified service center or repair shop\', and a <b>Check Control message is displayed when the coolant level is low</b>. No BMW source retrieved this pass publishes the coolant chemistry or a system capacity for the iX, so nothing is printed here as this SUV\'s fill. <b>Trap:</b> BMW service literature for the i4 (G26) names HT-12 antifreeze for that car\'s jobs — that figure belongs to the i4\'s file and was NOT carried across to this SUV. If the level is low, that is a service-center top-up until BMW publishes the iX\'s own spec. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Porsche', model: 'Macan EV', motor: 'Electric', y0: 2024, y1: 2025,
+title: 'Coolant — 2024–2025 Porsche Macan EV (liquid-cooled battery — coolant type + capacity held)',
+oemBrand: 'Porsche spec', oemPart: 'Coolant (type + capacity held)',
+rows: [
+{ brand: 'Porsche spec', part: 'Coolant (spec held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche spec', part: 'Coolant (spec held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: neither a coolant type nor a capacity is printed for this SUV yet.</b> What Porsche verifies for the Macan Electric: the Performance Battery Plus is a <b>100 kWh (gross) / 95 kWh (net) lithium-ion pack on an 800 V architecture</b> with liquid thermal management, so this SUV does have coolant circuits serving its battery and motors — and they are not an owner-service fill in the literature retrieved. No Porsche source retrieved this pass publishes the coolant chemistry, a product name, or a system capacity for the Macan Electric, and no PPE-platform or Taycan coolant was carried across on platform logic. If the level is low or a coolant warning appears, that is a Porsche Center job until Porsche publishes the Macan Electric\'s own spec. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'MINI', model: 'Countryman SE', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Coolant — 2025 MINI Countryman SE ALL4 (level checked at CBS — coolant type + capacity held)',
+oemBrand: 'MINI spec', oemPart: 'Coolant (type + capacity held)',
+rows: [
+{ brand: 'MINI spec', part: 'Coolant (spec held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MINI spec', part: 'Coolant (spec held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: no coolant type name or system capacity is printed for this car yet.</b> What the Countryman SE\'s own manual and MINI\'s SE maintenance data verify: the SE has a coolant circuit (its manual carries a Coolant section under Operating fluids, p.376, with an under-hood overview), and the <b>coolant level is checked</b> as part of service — on an EV this circuit also serves the battery and drive motors, so it matters more, not less, than on a gas car. <b>Trap:</b> the gas U25 Countryman\'s coolant story (and the older F-series G48 vs HT-12 split in this catalog) was NOT carried across to the SE — its thermal system is a different layout, and no SE-naming source retrieved this pass prints the fluid name or a litre capacity. If the level is low, that is a leak to diagnose at a MINI service centre, not a top-up to guess at. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'BMW', model: 'iX', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Coolant — 2026 BMW iX (Maintenance-Free System — Type + Capacity HELD For 2026, Held In The Live Layer Too)',
+oemBrand: 'BMW spec', oemPart: 'Coolant (type + capacity held)',
+rows: [
+{ brand: 'BMW spec', part: 'Coolant (type + capacity held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'Coolant (type + capacity held)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly for 2026</b> — neither a coolant type nor a capacity is printed for this SUV, exactly as the live prior-year layer holds both. No primary source read this run publishes the coolant chemistry or a system capacity for the 2026 iX, and no 2026 owner\'s manual was read, so nothing is printed here as this SUV\'s fill. Carried context, labelled: the live 2022–2025 iX entry records from the iX Owner\'s Manual\'s Operating materials section: \' <b>The cooling system is maintenance-free. Have coolant topped up by a dealer\'s service center</b> or another qualified service center or repair shop\', with a Check Control message displayed when the coolant level is low. <b>Trap, recorded in the live iX entry itself:</b> BMW service literature for the i4 (G26) names HT-12 antifreeze for that car\'s jobs — that figure belongs to the i4\'s file and was NOT carried across to this SUV, for 2026 any more than before. If the level is low, that is a service-center top-up until BMW publishes the iX\'s own spec. Grey rows are placeholders only.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Porsche', model: 'Macan EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Coolant — 2026 Porsche Macan EV (Coolant Type + Capacity HELD For 2026)',
+oemBrand: 'Porsche spec', oemPart: 'Coolant (type + capacity held)',
+rows: [
+{ brand: 'Porsche spec', part: 'Coolant (type + capacity held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche spec', part: 'Coolant (type + capacity held)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly for 2026: neither a coolant type nor a capacity is printed.</b> Carried context, labelled — carried from the live 2024–2025 Macan EV layer, not 2026 verification: Porsche verifies there that the Performance Battery Plus is a <b>100 kWh (gross) / 95 kWh (net) lithium-ion pack on an 800 V architecture</b> with liquid thermal management, so this SUV does have coolant circuits serving its battery and motors — and they are not an owner-service fill in the literature retrieved. The 100 kWh battery figure itself is confirmed for 2026 by the Porsche Newsroom US GTS release read this run. No Porsche source in either pass publishes the coolant chemistry, a product name, or a system capacity for the Macan Electric, and no PPE-platform, Taycan or gas-Macan coolant was carried across on platform logic. If the level is low or a coolant warning appears, that is a Porsche Center job until Porsche publishes the Macan Electric\'s own spec. Grey rows are placeholders only.'
+}
+], [3337,3346,3355,3391,3472,23945,23955]);
+RPF_REGISTER("g|599", [
+{
+partId: 'transmission-fluid', make: 'Ford', model: 'Ranger', y0: 2019, y1: 2023,
+title: 'Transmission Fluid — 2019–2023 Ford Ranger (10R80 10-speed automatic)',
+oemBrand: 'Motorcraft (Ford OEM spec)', oemPart: 'MERCON ULV — XT-12-QULV (spec WSS-M2C949-A)',
+rows: [
+{ brand: 'Motorcraft', part: 'XT-12-QULV (MERCON ULV)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XT-12-QULV (MERCON ULV)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — every 2019–2023 Ranger owner\'s manual prescribes exactly one fluid for the 10R80: <b>Motorcraft MERCON ULV, XT-12-QULV</b>, spec <b>WSS-M2C949-A</b>. Total capacity is <b>12.8 qt (12.1 L)</b> dry fill — a service drain-and-fill takes far less. <b>Warning:</b> MERCON <b>ULV</b> is NOT MERCON LV (LV is this truck\'s transfer-case fluid) and the two do not substitute — Ford warns any other fluid can damage the transmission. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Ford', model: 'Ranger', y0: 2024, y1: 2025,
+title: 'Transmission Fluid — 2024–2025 Ford Ranger (10-Speed Automatic — MERCON ULV XT-12-QULV)',
+oemBrand: 'Motorcraft spec', oemPart: 'MERCON ULV — XT-12-QULV, spec WSS-M2C949-A',
+rows: [
+{ brand: 'Motorcraft', part: 'XT-12-QULV MERCON ULV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XT-12-QULV MERCON ULV', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — both books\' Automatic Transmission Fluid sections specify <b>Motorcraft MERCON ULV, XT-12-QULV, spec WSS-M2C949-A</b> for the 10-speed automatic, with the warning that only fluid conforming to the specification may be used. The books print no fill capacity in this section, so none is claimed here. <b>Name trap:</b> MERCON <b>ULV</b> goes in the transmission; MERCON <b>LV</b> (XT-10-QLVC) goes in the transfer case — the two are not interchangeable however similar the bottles look. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2024,
+title: 'Transmission Fluid — 2021–2024 Ford Bronco Sport (8F24 / 8F35, Motorcraft MERCON ULV XT-12-QULV)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'MERCON ULV XT-12-QULV (spec WSS-M2C949-A)',
+rows: [
+{ brand: 'Motorcraft', part: 'XT-12-QULV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'XT-12-QULV', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 1.5L pairs with the 8F24 and the 2.0L with the 8F35 8-speed automatic, and Ford\'s workshop procedure for this car specifies <b>Motorcraft MERCON ULV, XT-12-QULV, spec WSS-M2C949-A</b> — level is set at the leveling plug with the fluid at operating temperature. <b>Not MERCON LV and not MERCON V</b> — ULV is a thinner fluid and the wrong one can damage the unit. <b>Capacity honesty:</b> the Bronco Sport owner\'s manuals read for this entry print no dry-fill capacity for this car, so none is claimed — the platform-mate Escape\'s dry-fill figures belong to the Escape and are not borrowed here; a service drain-and-fill takes far less than a dry fill in any case. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Lincoln', model: 'Corsair', y0: 2025, y1: 2025,
+title: 'Transmission Fluid — 2025 Lincoln Corsair (MERCON ULV, XT-12-QULV)',
+oemBrand: 'Motorcraft', oemPart: 'MERCON ULV, XT-12-QULV, spec WSS-M2C949-A',
+rows: [
+{ brand: 'Motorcraft', part: 'MERCON ULV, XT-12-QULV, spec WSS-M2C949-A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'MERCON ULV, XT-12-QULV, spec WSS-M2C949-A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 2025 Corsair Owner Manual (CTF, Edition 202407) p.247, Automatic Transmission Fluid Capacity and Specification: <b>Motorcraft MERCON ULV, XT-12-QULV (U.S. and Canada), spec WSS-M2C949-A</b>, with the warning to use only fluid conforming to the specification. Scheduled change <b>every 150,000 mi (240,000 km)</b>, severe service earlier, p.533. A total fill capacity is not printed in the pages read, so none is claimed. <b>Flag:</b> whether the Grand Touring eCVT takes this same fluid is not stated in the pages read — <b>NEEDS CONFIRMATION</b> by VIN before a hybrid transmission service. Grey rows.'
+}
+], [3637,5174,5643,14728]);
+RPF_REGISTER("g|614", [
+{
+partId: 'coolant-antifreeze', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+title: 'Coolant / Antifreeze — 2015–2024 Nissan Murano (Long Life Blue)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Long Life Antifreeze/Coolant (blue, pre-diluted) — product number held',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Long Life Blue coolant (pre-diluted)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Long Life Blue coolant (pre-diluted)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Murano manuals specify <b>pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue)</b> or equivalent; system capacity <b>8.7 L (2-1/4 US gal) with reservoir</b>, factory-fill life 105,000 mi / 7 years per the 2023 manual. <b>Held:</b> the gallon product number — neither 999MP-LB020P nor 999MP-L25500P could be verified on a Nissan primary/dealer page this pass, so no number is printed. Do not mix with green coolant. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+title: 'Coolant / Antifreeze — 2016–2023 Nissan Maxima (Long Life Blue)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Genuine Nissan Long Life Antifreeze/Coolant (blue, pre-diluted) — product number held',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Long Life Blue coolant (pre-diluted)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Long Life Blue coolant (pre-diluted)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Maxima manuals specify <b>pre-diluted Genuine Nissan Long Life Antifreeze/Coolant (blue)</b> or equivalent; capacity <b>9.2 L (2-3/8 US gal) with reservoir</b>, factory-fill life 105,000 mi / 7 years. <b>Held:</b> the gallon product number (999MP-LB20P) could not be verified on a Nissan primary page this pass, so no number is printed. Do not mix with green coolant. No verified specific listing yet — grey rows.'
+}
+], [3731,3741]);
+RPF_REGISTER("g|918", [
+{
+partId: 'head-gasket-set', make: 'Dodge', model: 'Journey', engine: '3.6L V6', y0: 2011, y1: 2019,
+title: 'Head Gasket Set — 2011–2019 Dodge Journey (3.6L V6)',
+oemBrand: 'FEL-PRO', oemPart: 'HS 26541 PT',
+rows: [
+{ brand: 'FEL-PRO', part: 'HS 26541 PT', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FEL-PRO', part: 'HS 26541 PT', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Fel-Pro', part: 'HS 26541 PT (set — verify contents and head bolts before ordering)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fhead-gasket-set%2Ffelpro%2Ffphs26541pt' }
+],
+companion: 'DRiV/FEL-PRO lists <b>HS 26541 PT, Journey 2011–2019, 3.6L V6, qty 1 set</b>. Head bolts are separate (DRiV ES 72467, qty 2 sets, no picker slot) — one-time-use hardware must be planned, heads checked for flatness, and the overheating cause fixed first. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'head-gasket-set', make: 'Dodge', model: 'Challenger', engine: '3.6L V6', y0: 2015, y1: 2020,
+title: 'Cylinder Head Gasket Set — 2015–2020 Dodge Challenger 3.6L V6',
+oemBrand: 'FEL-PRO', oemPart: 'HS 26541 PT',
+rows: [
+{ brand: 'FEL-PRO', part: 'HS 26541 PT', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FEL-PRO', part: 'HS 26541 PT', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Fel-Pro', part: 'HS 26541 PT (set — verify contents and head bolts before ordering)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fhead-gasket-set%2Ffelpro%2Ffphs26541pt' }
+],
+companion: 'DRiV/FEL-PRO lists <b>HS 26541 PT, Challenger 2011–2020 3.6L V6</b>, qty 1 set. <b>2021–2023 not claimed; head bolts not verified included</b> (third-party bundles differ). Diagnose the Pentastar failure first — oil-cooler/filter-housing leaks and rocker/cam wear mimic or accompany head-gasket jobs; check heads for flatness. No verified specific listing yet — grey rows.'
+}
+], [9401,9484]);
+RPF_REGISTER("g|950", [
+{
+partId: 'washer-fluid', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Washer Fluid — 2025 Cadillac Lyriq (No Water-Repellent Coating Fluid)',
+oemBrand: 'GM spec', oemPart: 'Automotive washer fluid, regional freeze protection — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 manual pp.268-269 and fluids table p.322: <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>. <b>Traps printed by GM:</b> no washer fluid with <b>any type of water repellent coating</b> (blade chatter/skip), no antifreeze, do not dilute ready-to-use, and fill only <b>three-quarters full when very cold</b>. Low-level DIC message if equipped. Reservoir capacity not printed and HELD. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Chevrolet', model: 'Blazer EV', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Washer Fluid — 2025 Chevrolet Blazer EV (No Water-Repellent Coating; 3/4 Full When Very Cold)',
+oemBrand: 'GM spec', oemPart: 'Automotive washer fluid, regional freeze protection — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 manual pp.272-273 and p.331: <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>; <b>do not use fluid with any water repellent coating</b> (chatter/skip), no coolant, do not dilute ready-to-use, and <b>fill only three-quarters full when very cold</b> for freeze expansion. Capacity HELD. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Washer Fluid — 2026 GMC Hummer EV Pickup (No Water Repellent; 3/4 Full When Very Cold)',
+oemBrand: 'GM spec', oemPart: 'Automotive washer fluid, regional freeze protection — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2026 manual p.312 and fluids p.387: automotive washer fluid meeting regional freeze requirements; <b>no water-repellent coating</b> (chatter/skip), no coolant, do not mix water into ready-to-use, <b>fill only three-quarters full when very cold</b> for expansion. Reservoir capacity not in p.389 table — HELD. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Chevrolet', model: 'Bolt EUV', motor: 'Electric', y0: 2023, y1: 2023,
+title: 'Washer Fluid — 2023 Chevrolet Bolt EUV (No Water-Repellent Coating Fluid)',
+oemBrand: 'GM spec', oemPart: 'Automotive washer fluid, regional freeze protection — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fluids p.295: <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>. P.241 cautions: <b>do not use fluid containing any type of water repellent coating</b> (blade chatter/skip), no engine coolant, do not mix water with ready-to-use fluid, follow concentrate instructions, fill only three-quarters when very cold for expansion. Reservoir capacity not printed p.299 — HELD. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Washer Fluid — 2026 Cadillac Lyriq (No Water-Repellent Coating Fluid — Carried, Verified for 2025 Lyriq Only)',
+oemBrand: 'GM spec', oemPart: 'Automotive washer fluid, regional freeze protection — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried — verified for the 2025 Lyriq only, NOT verified for 2026:</b> the 2025 manual (pp.268-269, fluids table p.322) specifies <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>. <b>Traps printed by GM:</b> no washer fluid with <b>any type of water repellent coating</b> (blade chatter/skip), no antifreeze, do not dilute ready-to-use fluid, and fill only <b>three-quarters full when very cold</b>. Reservoir capacity was not printed for 2025 and stays HELD. Grey rows are placeholders only.'
+}
+], [10774,10891,11024,11199,21575]);
+RPF_REGISTER("g|969", [
+// Batch 676: Chevrolet Silverado EV depth — built 2026-12-10.
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2024, y1: 2024,
+title: 'Electric Drive Unit Fluid — 2024 Chevrolet Silverado EV (DEXRON ULV; Severe 45,000 Miles)',
+oemBrand: 'GM spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON ULV drive unit fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON ULV drive unit fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2024 GM US manual (16702912C) fluids table p.399: <b>Electric Drive Unit — DEXRON ULV Automatic Transmission Fluid</b>; schedule p.396 severe service: <b>change every 72,000 km (45,000 mi)</b> (heavy city/hot, hills, frequent towing, high speed, taxi/police/delivery). <b>Traps:</b> no normal-service drive-fluid mileage was printed in the schedule read, so none invented; DEXRON ULV is not generic DEXRON VI, and there is no gas-Silverado transmission/transfer-case/axle fluid set to copy. Front/rear capacities, drain/fill hardware and any filter HELD. Grey rows.'
+},
+// Batch 678: Cadillac Escalade IQ depth — built 2026-12-10.
+{
+partId: 'transmission-fluid', make: 'Cadillac', model: 'Escalade IQ', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Electric Drive Unit Fluid — 2025 Cadillac Escalade IQ (DEXRON ULV; Severe 45,000 Miles)',
+oemBrand: 'GM spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON ULV drive unit fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON ULV drive unit fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 GM manual (17925216E) fluids table p.394: <b>Electric Drive Unit — DEXRON ULV Automatic Transmission Fluid</b>; schedule p.391 severe service (heavy city/hot, hills, frequent towing, high speed/competitive, taxi/police/delivery): <b>change electric drive unit fluid every 72,000 km (45,000 mi)</b>. <b>Traps:</b> no normal-service mileage printed in schedule read, so none invented; ULV is not generic DEXRON VI; no ICE Escalade transmission/transfer/axle set copied. Capacities, drain/fill hardware, filter HELD. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Chevrolet Silverado 2500HD Duramax (DEXRON ULV, Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GM spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026 in the diesel book itself</b>: the genuine 2026 Duramax supplement\'s fluids table (p.61) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> — verified in the supplement, not carried over from the gas truck\'s table. The supplement\'s schedule (p.60) points to the owner\'s manual for other services, so no diesel-specific fluid interval is claimed here. Capacity, filter number and unit code HELD. Transfer case remains DEXRON-VI. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Chevrolet Silverado 3500HD Duramax (DEXRON ULV, Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GM spec', oemPart: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON ULV Automatic Transmission Fluid — capacity/filter HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026 in the diesel book itself</b>: the genuine 2026 Duramax supplement\'s fluids table (p.61) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> — verified in the supplement, not carried over from the gas truck\'s table. The supplement\'s schedule (p.60) points to the owner\'s manual for other services, so no diesel-specific fluid interval is claimed here. Capacity, filter number and unit code HELD. Transfer case remains DEXRON-VI. Grey rows.'
+}
+], [11000,11044,19612,19780]);
+RPF_REGISTER("g|1027", [
+{
+partId: 'cabin-air-filter', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Lexus IS 500 (Glove Box, UP Marks; Number HELD)',
+oemBrand: 'Lexus spec', oemPart: 'Air conditioning filter — number HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'Cabin air filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'Cabin air filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.313: behind the glove box — disconnect the stay, partition out horizontally, tabs for cover and case, <b>UP marks on filter and case pointing up</b>; inspect per schedule, earlier in dusty or heavy-traffic use; deodorizing function is weakened by fragrances; never run the system without a filter. <b>Held honestly:</b> the manual prints no part number and the catalog number on file ends at 2024, so no 2025 number is carried over on faith. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Lexus', model: 'LS', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Lexus LS 500h (Always Installed; Number HELD)',
+oemBrand: 'Lexus spec', oemPart: 'Air conditioning filter — number HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'Cabin air filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'Cabin air filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.579: <b>a filter must always be installed</b> — running A/C without one may damage the system; do not apply excessive force to the filter-cover claws when releasing the fitting. Frequent/heavy-traffic/dusty use may need more regular attention per Warranty and Service Guide. Filter number, size and interval were not on pages retrieved and are HELD — not borrowed from ES/RX. Rear filter is separate, next entry. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Lexus LC 500 (Glove Box Panel, UP Marks; Number HELD)',
+oemBrand: 'Lexus spec', oemPart: 'Air conditioning filter — number HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'Cabin air filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'Cabin air filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.366-367: switch off, glove box open, panel out, unlock cover from its claws, filter case out, <b>UP marks on filter and case pointing up</b>; earlier in dusty/heavy-traffic use; deodorizing weakened by fragrances; never run without a filter. No part number printed and the file entry ends 2024 held — no number carried over. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Toyota Tundra Gas (Glove Box Panel, UP Marks; Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Air conditioning filter — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Cabin air filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Cabin air filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.499-500: switch off, glove box open, panel out, unlock cover claws, filter case out, <b>UP marks on filter and case pointing up</b>; earlier in dusty/heavy-traffic use; never run the system without a filter. No part number printed and the file entry ends 2024 — no number carried over. Grey rows.'
+}
+], [11620,11780,11858,11885]);
+RPF_REGISTER("g|1054", [
+{
+partId: 'fuses-relays', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
+title: 'Fuses — 2024 Ford F-350 (Under-Hood + Interior; Gas/Diesel Ratings Differ)',
+oemBrand: 'Ford spec', oemPart: 'Micro2/3, Mini, Maxi, M/J Case — match chart',
+rows: [
+{ brand: 'Ford spec', part: 'Fuse assortment (match chart)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Fuse assortment (match chart)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.429-438: under-hood and interior boxes; types Micro 2, Micro 3, Maxi, Mini, M Case, J Case, J Case Low Profile, Slotted M Case. Gas/diesel traps e.g. vehicle power 2 <b>20 A gas / 10 A diesel</b>, power 5 10 A gas / 20 A diesel; DEF heaters 15 A, glow plug/dosing 15 A. Never higher amperage; disconnect battery for high-current fuses. Relay numbers HELD. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Ford', model: 'F-250 Super Duty', y0: 2024, y1: 2024,
+title: 'Fuses — 2024 Ford F-250 (Under-Hood + Interior; Gas/Diesel Ratings Differ)',
+oemBrand: 'Ford spec', oemPart: 'Micro2/3, Mini, Maxi, M/J Case — match chart',
+rows: [
+{ brand: 'Ford spec', part: 'Fuse assortment (match chart)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Fuse assortment (match chart)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.429-438 shared Super Duty fuse charts: under-hood and interior boxes; types Micro 2, Micro 3, Maxi, Mini, M Case, J Case, J Case Low Profile, Slotted M Case. Engine traps e.g. vehicle power 2 <b>20 A gas / 10 A diesel</b>, power 5 10 A gas / 20 A diesel; DEF tank/line heaters 15 A each, glow plug/dosing 15 A. Equipment-dependent slots may be absent on your F-250 — match your box. Never higher amperage; disconnect battery for high-current fuses. Relay numbers HELD. Grey rows.'
+}
+], [11720,11768]);
+RPF_REGISTER("g|1110", [
+{
+partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Front Brake Pads — 2025 Subaru Forester 2.5L (Axle Set; Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Front pads — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Front brake pads (axle set, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Front brake pads (axle set, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.536 brake disc: usage-limit value and measuring method — <b>consult SUBARU dealer</b>; no pad number, compound or thickness in pages read. Price an axle set with hardware audit. Redesign caliper/pad interchange with 2019-2024 <b>NEEDS CONFIRMATION</b>; electric brake booster is noted by Subaru for this generation, so do not diagnose by vacuum-booster habit. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Toyota Camry Hybrid (Visual 5,000 mi, Thickness 30,000; Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Front pads — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Front brake pads (axle set, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Front brake pads (axle set, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide footnote 2 pp.41/42/45: brake linings/pads/discs <b>visually inspect every 5,000 miles, inspect thickness and disc runout every 30,000 miles</b>. P.46: pads for excessive wear, discs for runout, excessive wear and fluid leakage. Hybrid regenerative braking does not remove friction-brake inspection. Pad shape, hardware, wear sensor and trim/wheel split HELD by VIN; price an axle set. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Ford', model: 'Transit', y0: 2025, y1: 2025,
+title: 'Front Brake Pads — 2025 Ford Transit (12.1 in Rotors; Pad Set HELD)',
+oemBrand: 'Ford spec', oemPart: 'Front pads — number HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Front brake pads (axle set, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Front brake pads (axle set, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford 2025 brake table: <b>power anti-lock disc, 12.1 in outer / 6.5 in inner rotor, caliper configuration printed as two calipers 1.89 in diameter, 163 sq in axle swept area</b> — wording reproduced as Ford prints it, piston count not reinterpreted. T-150 through 350HD, standard vs heavy-duty front axle, SRW/DRW: no pad number headlined. Axle set, HELD by VIN. Primary 2025 owner-manual specification and Motorcraft table pages were NOT obtained in this pass despite Ford owner-manuals pages and manual mirrors (mirrors expose the 2024 TTH book and a 2026 book, no 2025 book), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2026, Transit Connect or secondary summaries. Grey rows, hunts owed.'
+},
+{
+partId: 'front-brake-pads', make: 'Ford', model: 'Transit', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Ford Transit (12.1 in Rotors; Wear Indicators New for 2026; Pad Set HELD)',
+oemBrand: 'Ford spec', oemPart: 'Front pads — number HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Front pads — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Front pads — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford 2026 brake table (Technical Specifications): <b>power anti-lock disc, 12.1 in outer / 6.5 in inner rotor, caliper configuration printed as two calipers 1.89 in diameter, 163 sq in axle swept area</b> — wording reproduced as Ford prints it, piston count not reinterpreted. The Order Guide adds two 2026 changes: <b>brake pad wear indicators are now included</b> (they warn on the cluster) and Ford claims pad life up to 50 percent improved depending on habits and configuration. T-150 through 350HD, standard vs heavy-duty front axle, SRW/DRW: no pad number headlined — this catalog has never verified a Transit pad number at any scope. Axle set, HELD by VIN. Grey rows, hunts owed.'
+}
+], [12082,12167,12335,22713]);
+RPF_REGISTER("g|1116", [
+{
+partId: 'coolant-antifreeze', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Coolant — 2025 GMC Terrain (DEX-COOL GMW3420, 6.4 qt)',
+oemBrand: 'GM spec', oemPart: 'DEX-COOL 50/50, GMW3420 — system 6.4 qt (6.1 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 6.4 qt (6.1 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 6.4 qt (6.1 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.230: only a <b>50/50 mix of DEX-COOL meeting GM Standard GMW3420</b> and clean drinkable water; p.291 repeats DEX-COOL only; p.294, entire cooling system <b>6.4 qt (6.1 L)</b> for the LSD, no FWD/AWD split printed for coolant (unlike oil). P.288: drain and fill <b>every 150,000 mi or every six years</b>, whichever first — no conflicting 5-year line was found in the pages read here. Pp.231-232: surge tank driver side, fill to the top rib/mark, specific fill procedure or it can overheat; if coolant is not visible in the tank, contact the dealer. Cap and bottle numbers HELD. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Equinox', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Coolant — 2025 Chevrolet Equinox 1.5L Turbo (DEX-COOL GMW3420, 6.4 qt)',
+oemBrand: 'GM spec', oemPart: 'DEX-COOL 50/50, GMW3420 — system 6.4 qt (6.1 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 6.4 qt (6.1 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 6.4 qt (6.1 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.243: only <b>50/50 DEX-COOL meeting GM Standard GMW3420</b> and clean drinkable water (-34 F / 265 F protection); p.307, <b>one 6.4 qt (6.1 L) system capacity, no FWD/AWD split</b> unlike the oil. Pp.244-245: level at the top rib on the middle of the surge tank, conventional cap-off fill until the upper hose gets hot, and <b>if coolant is not visible in the tank, contact your dealer</b>. P.300: drain and fill every 150,000 mi or six years. Bottle number HELD. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Coolant — 2026 GMC Terrain (DEX-COOL GMW3420, 6.4 qt — Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'DEX-COOL 50/50, GMW3420 — system 6.4 qt (6.1 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 6.4 qt (6.1 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 6.4 qt (6.1 L)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual (Cooling System pp.223-224) allows <b>only a mix of DEX-COOL coolant meeting GM Standard GMW3420 and clean, drinkable water</b> — anything else can damage the system and void coverage — and Capacities (p.288) prints the entire cooling system at <b>6.4 qt (6.1 L)</b> for the LSD, with no FWD/AWD split for coolant (unlike oil). The schedule (p.282) drains and fills <b>every 150,000 mi or every six years</b>, whichever first. The surge tank sits on the driver side; fill to the mark following the book\'s specific fill procedure or the engine can overheat; if coolant is not visible in the tank, contact the dealer. Cap and bottle numbers HELD. Grey rows.'
+}
+], [12224,12734,20441]);
+RPF_REGISTER("g|1173", [
+{
+partId: 'coolant-reservoir', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
+title: 'Coolant Surge Tank — 2025 Buick Envista (Level Mark; No Coolant Visible Means Dealer)',
+oemBrand: 'GM spec', oemPart: 'Coolant surge tank (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Coolant surge tank (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Coolant surge tank (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.198-200: surge tank and pressure cap shown for the LIH view, level checked on a level surface, coolant moving in the upper hose return line while running is normal. <b>If no coolant is visible in the surge tank, contact your dealer</b> (p.200) — not a top-off-and-drive. System 6.3 L (6.7 qt) p.261, one capacity; tank interchange LBP/LIH still <b>NEEDS CONFIRMATION</b>. Number, hoses and seals HELD. Grey rows.'
+},
+{
+partId: 'coolant-reservoir', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
+title: 'Coolant Surge Tank — 2025 GMC Yukon (Driver Side)',
+oemBrand: 'GM spec', oemPart: 'Coolant surge tank (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Coolant surge tank (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Coolant surge tank (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.331: the coolant surge tank is in the engine compartment on the <b>driver side</b>; check the level on a level surface. Tank, cap seal and hose connections are one job audit — numbers HELD by VIN, and the tank is not assumed shared with the 5.3/6.2 other engine or with Tahoe/Suburban. Grey rows.'
+},
+{
+partId: 'coolant-reservoir', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
+title: 'Coolant Surge Tank — 2025 Chevrolet Blazer — HELD',
+oemBrand: 'GM spec', oemPart: 'Coolant surge tank (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Coolant surge tank (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Coolant surge tank (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Chevrolet Blazer Owner Manual 87844715 B p.261: the coolant surge tank is in the engine compartment on the driver side, coolant must be visible in it, and the level is filled to the indicated mark with 50/50 DEX-COOL; capacities are 11.0 qt (2.0L) and 13.7 qt (V6) p.330 and <b>include the surge tank as part of the system</b>. Tank, cap and hose numbers HELD by VIN. Grey rows.'
+}
+], [12555,14326,14554]);
+RPF_REGISTER("g|1435", [
+{
+partId: 'engine-oil', make: 'Audi', model: 'A4', engine: '2.0L TFSI 40', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Audi A4 40 TFSI (VW 508 00, SAE 0W-20, 5.2 L With Filter)',
+oemBrand: 'Audi spec', oemPart: 'Oil meeting VW 508 00, SAE 0W-20, 5.2 L (5.5 qt) with filter',
+rows: [
+{ brand: 'Audi spec', part: 'VW 508 00 0W-20 motor oil (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'VW 508 00 0W-20 motor oil (each bottle)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The oil split on this car is by engine, and Audi\'s own maintenance chart draws it: the <b>B-cycle 2.0 TFSI (the 40 TFSI) takes VW 508 00 oil, listed as 0W-20</b>, while the 45 TFSI takes VW 504 00 — Audi Service Intervals chart for this generation, capacity <b>5.2 L (5.5 qt) with filter change</b> for the 2.0 TFSI. The 2025 Audi A4 Owner\'s Manual (Engine oil section, read first-hand this run via the autouserguide mirror) adds the standing rules: use the standard on the <b>sticker in the front of the engine compartment</b>, check the level in the MMI, consumption may be up to <b>0.5 qt per 600 miles</b>, and in an emergency at most <b>0.5 qt</b> of a VW 504 00 / ACEA C3 / ACEA C4 / API SP / ILSAC GF-6A oil may be added once. <b>Trap:</b> a generic 0W-20 without the VW 508 00 approval is NOT this oil. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Audi', model: 'Q5', engine: '2.0L Turbo (EA888)', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Audi Q5 40 / 45 TFSI + 55 TFSI e, FY Car (VW 508 00, SAE 0W-20, 5.2 L With Filter)',
+oemBrand: 'Audi spec', oemPart: 'Oil meeting VW 508 00, SAE 0W-20, 5.2 L (5.5 qt) with filter',
+rows: [
+{ brand: 'Audi spec', part: 'VW 508 00 0W-20 motor oil (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'VW 508 00 0W-20 motor oil (each bottle)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'FY CAR. Carried forward from this catalog\'s live Q5 verification with disclosure: Audi\'s own 2021 service / fluid-capacity data for the Q5 (FY) lists the 2.0L at <b>VW 508 00 (0W-20), 5.2 L (5.5 qt) with filter</b>, and the live 2021-2025 Q5 entry already scopes that spec to 2025 — the facelift B-cycle engine is built around this oil, and the <b>55 TFSI e plug-in hybrid uses the same 2.0L and the same spec</b>. The 2025 sources read this run confirm the FY powertrains carry over unchanged. <b>Traps:</b> do NOT substitute the pre-facelift VW 502 00 5W-40; a generic 0W-20 without the VW 508 00 approval is NOT this oil; one secondary guide prints 5.9 qt — Audi\'s table says 5.2 L and the table governs. The underhood approval sticker is the final word. Grey rows.'
+}
+], [15319,15580]);
+RPF_REGISTER("g|1523", [
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Kia Sorento 2.5L (8-Speed Automatic — ATF SP4M-1, 6.5 L — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.87 US qt (6.5 L)',
+rows: [
+{ brand: 'Kia spec', part: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.87 US qt (6.5 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.87 US qt (6.5 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Sorento gas Owner Manual (MQ4A), Recommended lubricants and capacities table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: automatic transmission fluid 6.87 US qt (6.5 L) — SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1, or Kia Genuine ATF SP4M-1.</b> The book warns that a non-specified fluid, even one marked compatible, can cause shift-quality deterioration, vibration and transmission failure. Schedule: the normal chart reads <b>No service required</b> for this gearbox; the severe chart calls for replacement at <b>56,000 miles</b> when conditions A, C, F, G, H, I, J or K apply. This is the NA car\'s conventional 8-speed only — the Turbo\'s wet DCT takes two completely different fluids (own entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sportage', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Kia Sportage 2.5L (8-Speed Automatic — ATF SP4M-1, 6.5 L — Carried from the NQ5 Manual Table)',
+oemBrand: 'Kia spec', oemPart: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.87 US qt (6.5 L)',
+rows: [
+{ brand: 'Kia spec', part: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.87 US qt (6.5 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.87 US qt (6.5 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the 8-speed automatic’s fluid — <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1, 6.87 US qt (6.5 L)</b> total fill — is carried from this catalog’s live 2023–2025 Sportage entry (NQ5 manual table; the same fluid family and 6.5 L appear in Kia’s NQ5 webhelp table read this run). The printed figure is a total fill, not a drain amount. The book warns a non-specified fluid, even one marked compatible, can cause shift deterioration and transmission failure. SP-IV fluid from the older Sportage is a different spec. Grey rows.'
+}
+], [16935,17019]);
+RPF_REGISTER("g|1777", [
+{
+partId: 'brake-caliper', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Calipers — 2026 Hyundai Ioniq 5 (Number HELD)',
+oemBrand: 'Hyundai spec', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> Hyundai USA (read this run) verifies the system — <b>4-wheel disc brakes with regenerative braking on every trim</b> — but prints no caliper number, piston count or trim split. Caliper numbers HELD by VIN; XRT/Limited equipment differences make a single assumed number unsafe, and the IONIQ 5 N caliper is a different model\'s part. Seal/hardware audit owed with any caliper listing. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Calipers — 2026 Subaru Solterra Electric AWD (Number HELD — No Subaru Catalog Line Verified)',
+oemBrand: 'Subaru spec', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Subaru catalog line pinning caliper numbers to the 2026 Solterra was verified this run. The brake fluid spec is verified (DOT 3 / DOT 4, see the master-cylinder entry), but calipers are bought by corner and VIN on this new-platform car; full seal and hardware audit owed with any caliper listing.'
+},
+{
+partId: 'brake-caliper', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Calipers — 2026 Cadillac Optiq (Numbers HELD — Disc/Disc System Verified on Cadillac Pressroom)',
+oemBrand: 'GM spec', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Brake caliper (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Brake caliper (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> Cadillac Pressroom\'s 2026 specifications verify the system the calipers belong to — <b>disc/disc brakes, 17 in (432 mm) rotors front and rear</b> — but no GM source read this run prints a caliper number, piston count or variant split for the 2026 Optiq, and the 2026 book also covers the OPTIQ-V variant, whose brake hardware is not assumed to be the standard car\'s. Rear calipers integrate the electric parking brake. Buy by corner and VIN from GM service data; a Lyriq or Equinox EV caliper is <b>NEEDS CONFIRMATION</b>, never an Ultium-platform assumption. Full seal and hardware audit owed with any caliper listing. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Calipers — 2026 Toyota bZ4X (Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Toyota primary source read this run prints a caliper number, piston count or grade split for the 2026 car. Caliper numbers HELD by VIN; FWD and the much more powerful 2026 AWD car are not assumed to share calipers, and a Solterra caliper is a different car\'s part until Toyota service data proves otherwise. Seal/hardware audit owed with any caliper listing. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Brake Calipers — 2026 Toyota Crown Signia (2.5L Hybrid)',
+oemBrand: 'Toyota spec', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'System verified first-hand this run from Toyota Canada 2026 Crown Signia Product Information: <b>power-assisted VENTILATED discs front (328 mm / 12.9 in.) and rear (318 mm / 12.5 in.), with an Electronic Parking Brake</b> — rear calipers carry the EPB, so rear service follows the EPB service procedure, never forced pistons. Caliper numbers are not printed in the Toyota document: HELD by VIN. <b>Trap:</b> secondary sources calling the rear discs solid conflict with the Toyota document — ventilated is what Toyota prints for 2026. Grey rows.'
+},
+{
+partId: 'brake-caliper', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Calipers — 2026 Chevrolet Equinox EV',
+oemBrand: 'GM spec', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no GM source read this run prints a caliper number for the 2026 car. Verified system context (Chevrolet Canada, read this run): <b>4-wheel antilock disc brakes, DuraLife rotors, non-asbestos organic brake lining</b>. Rear calipers on an EV of this architecture integrate the parking brake function — confirm the exact arrangement by VIN before ordering. Buy by corner and VIN from GM service data. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Calipers — 2026 Ford Mustang Mach-E (Brembo GT/Rally; 55R trap for 2026)',
+oemBrand: 'Ford spec', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford 2026 Mustang Mach-E Order Guide (Ford media site, dated 04/01/26, read first-hand this run): <b>GT carries Brembo branded front brakes with red painted front and rear calipers</b>, and Rally takes Brembo front calipers per ford.com. <b>2026 TRAP:</b> the same guide states <b>Red Painted Brake Calipers are no longer included in the Sport Appearance Package (55R)</b> — the 2025 rule (55R Premium = Brembo car, verified in the existing 2025 entry) does NOT carry into 2026. Identify the caliper on the car (Brembo name, no slide pins) and confirm by VIN. Caliper numbers HELD. Grey rows.'
+},
+{
+partId: 'brake-caliper', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Calipers — 2026 Genesis Electrified GV70 (White calipers on 20-in. trims; numbers HELD)',
+oemBrand: 'Genesis spec', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Genesis spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis spec', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'genesis.com 2026 Electrified GV70 page (read first-hand this run): the newly available <b>20-in. diamond-cut alloy wheels come with white brake calipers</b> — caliper finish and spec split by wheel/trim on the 2026 car. Caliper numbers HELD; identify the caliper on the car and confirm by VIN before quoting. Grey rows.'
+},
+{
+partId: 'brake-caliper', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Brake Calipers — 2025 Toyota bZ4X (Electric — Numbers HELD)',
+oemBrand: 'Toyota', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part on this same basis and does not assume the FWD and AWD cars share calipers — carried as corroboration only, never as a 2025 source; the same caution applies between the 2025 FWD (201 hp) and AWD (214 hp) cars until Toyota service data proves otherwise. Confirm by position and VIN; seal/hardware audit owed with any caliper listing. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Brake Calipers — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis, and the live 2025 layer\'s brake-pads entry records the 2025 book\'s rules — <b>pads always as complete axle sets</b>, a Brake Pad Life system estimating front and rear percentage, and aftermarket pads without wear sensors forcing that system off — carried as service context only, never as a 2025 caliper source. Calipers split by position, side, SRW vs DRW and brake package; confirm by VIN, and a seal/hardware audit is owed with any caliper listing. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'GMC', model: 'Sierra 3500HD', y0: 2025, y1: 2025,
+title: 'Brake Caliper — 2025 GMC Sierra 3500HD (HELD — No Caliper Number Verified for 2025)',
+oemBrand: 'GMC', oemPart: 'Front / rear brake caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GMC', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC', part: 'Front / rear brake caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
+}
+], [22046,22097,22130,22209,22292,22409,22495,22535,25704,25746,25766]);

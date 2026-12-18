@@ -1,0 +1,826 @@
+RPF_REGISTER("g|71", [
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Tucson', y0: 2016, y1: 2021,
+title: 'Cabin Air Filter — 2016–2021 Hyundai Tucson',
+oemBrand: 'Hyundai (OEM)', oemPart: '97133-D1000',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '97133-D1000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188030033311?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ECOGARD', part: 'XC10490', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01N7K57CS?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CF12160', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box. Maker catalogs list Hyundai <b>97133-D1000</b> (with D3000 / D3200 as equivalent references) for this filter across all 2016–2021 Tucsons. Do not confuse it with the prior generations 97133-1R000.'
+},
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Kona', engine: '2.0L', y0: 2018, y1: 2023,
+title: 'Cabin Air Filter — 2018–2023 Hyundai Kona',
+oemBrand: 'Hyundai (OEM)', oemPart: '97133-D1000',
+rows: [
+{ brand: 'FRAM', part: 'CF12160', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12160+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Hyundai (OEM)', part: '97133-D1000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-D1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP10265', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP10265+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box — Hyundai <b>97133-D1000</b>, verified FOR THE KONA by name in the CF12160 fit lists (97133-1R000 is an equivalent reference for the same element). <b>Trap:</b> 97133-L1000 belongs to other Hyundai/Kia cars, not this Kona. No ECOGARD row: its two candidate numbers conflict in cross lists, so that row is held.'
+},
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2020, y1: 2025,
+title: 'Cabin Air Filter — 2020–2025 Hyundai Venue 1.6L',
+oemBrand: 'Hyundai (OEM)', oemPart: '97133-D1000',
+rows: [
+{ brand: 'ECOGARD', part: 'XC10490', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01N7K57CS?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CF12160', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12160+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Hyundai (OEM)', part: '97133-D1000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-D1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box — Hyundai <b>97133-D1000</b>, the Venue\'s own number for this element. ECOGARD\'s own listing names the Venue 2020–2025 for XC10490 and states it replaces this OE number — that row leads. <b>Traps:</b> 97133-L1000 is a different, later filter (Sonata/K5) — listings that bundle the two numbers together are mixing filters. No WIX row: three different WIX numbers circulate for this element and no WIX catalog source settles one for the Venue, so that row is held. Spark plugs for this car are not published yet — no primary source names the Venue\'s plug, and retailer claims conflict, so plugs are held rather than guessed.'
+},
+{
+partId: 'cabin-air-filter', make: 'Kia', model: 'Rio', y0: 2018, y1: 2023,
+title: 'Cabin Air Filter — 2018–2023 Kia Rio',
+oemBrand: 'Kia (OEM)', oemPart: '97133-D1000',
+rows: [
+{ brand: 'FRAM', part: 'CFA12160', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FRAM', part: 'CFA12160', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Kia (OEM)', part: '97133-D1000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box, about 224 × 201 × 28 mm. DENSO\'s own cabin-filter range data lists the Rio IV against the OE group <b>97133-D1000 / 97133-D3000 / 97133-D3200 / 97133-J9000</b> — one filter family for the whole 2018–2023 run (the cabin filter follows the body, not the engine, so the 2020 engine change does not change it). Purflux (FRAM\'s maker) catalog data crosses it to <b>CFA12160</b>; MANN\'s cross is CUK 23019/1. <b>Traps:</b> 97133-H9000 exists in no source found, and 97133-1R000 is the PRIOR generation\'s filter. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Kona', engine: '1.6L Turbo', y0: 2018, y1: 2023,
+title: 'Cabin Air Filter — 2018–2023 Hyundai Kona (1.6L Turbo: 97133-D1000)',
+oemBrand: 'Hyundai (OEM)', oemPart: '97133-D1000',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '97133-D1000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '97133-D1000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for the 1.6L Turbo car specifically — Premium Guard\'s maker fit list names <b>“2018-23 Hyundai Kona, 1.6L”</b> for the element that replaces Hyundai 97133-D1000 (FRAM CF12160 and WIX WP10265 are the established crosses from the 2.0L entry already in this catalog). Behind the glove box; Hyundai calls it the climate control air filter, and the maintenance schedules replace it on a time/mileage interval (15,000 miles or 12 months on the 2.0 schedule, 12,000 miles or 12 months on the Gamma schedule). This entry adds the 1.6L Turbo scope; the 2.0L scope (97133-D1000, 2018–2023) is already cataloged and is not duplicated here. <b>Trap:</b> 97133-L1000 belongs to the 2024+ car and other Hyundai/Kia models, not this Kona. No verified specific listing in this entry — grey rows.'
+}
+], [180,555,646,3548,8055]);
+RPF_REGISTER("g|85", [
+{
+partId: 'timing-chain-kit', make: 'Infiniti', model: 'Q50', y0: 2016, y1: 2021,
+title: 'Timing Chain Kit — 2016–2021 Infiniti Q50 (3.0L VR30DDTT Twin-Turbo V6)',
+oemBrand: 'Nissan (OEM reference)', oemPart: '13028-5CA0A',
+rows: [
+{ brand: 'DNJ', part: 'TK4485WP', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DNJ', part: 'TK4485WP', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'DNJ', part: 'TK4485', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DNJ', part: 'TK4485', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'TSU / Camellia', part: 'W0133-2793356', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'TSU / Camellia', part: 'W0133-2793356', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'For the <b>3.0L twin-turbo (VR30DDTT)</b> engine only — it does <b>not</b> fit the 2.0L turbo Q50 (a Mercedes-built engine) or the older 3.5L / 3.7L VQ cars, and the timing kits sold for those VQ engines (Cloyes, Melling and others) do <b>not</b> fit this engine. <b>DNJ is the only quality aftermarket kit made for the VR30</b> — first pick is the <b>TK4485WP</b>, the full kit with the water pump; the <b>TK4485</b> is the same kit without the pump. The TSU / Camellia row is the camshaft chain by itself (Japanese-made; the engine uses two, one per bank). The Nissan number above (<b>13028-5CA0A</b>, the cam chain) is the factory fitment reference. <b>One thing no kit includes, from any brand: the gaskets and seals for this job.</b> There is no formed front-cover gasket for this engine — the cover is sealed with liquid gasket (RTV) from the factory — and the valve cover gaskets and front crank seal this job disturbs are not bundled in any kit, so plan on those separately. The kits also leave out the VVT cam gears and solenoids, which are inspected and reused unless worn. Amazon and eBay do not carry these kits, so the store slots show <b>No Listing Yet</b> instead of a link — the kits are sold through regular parts catalogs.'
+},
+{
+partId: 'timing-chain-kit', make: 'Infiniti', model: 'Q60', y0: 2017, y1: 2021,
+title: 'Timing Chain Kit — 2017–2021 Infiniti Q60 (3.0L VR30DDTT Twin-Turbo V6)',
+oemBrand: 'Nissan (OEM reference)', oemPart: '13028-5CA0A',
+rows: [
+{ brand: 'DNJ', part: 'TK4485WP', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DNJ', part: 'TK4485WP', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'DNJ', part: 'TK4485', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DNJ', part: 'TK4485', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'TSU / Camellia', part: 'W0133-2793356', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'TSU / Camellia', part: 'W0133-2793356', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'For the <b>3.0L twin-turbo (VR30DDTT)</b> engine only — it does <b>not</b> fit the 2.0L turbo Q60 (a Mercedes-built engine) or the older 3.5L / 3.7L VQ cars, and the timing kits sold for those VQ engines (Cloyes, Melling and others) do <b>not</b> fit this engine. <b>DNJ is the only quality aftermarket kit made for the VR30</b> — first pick is the <b>TK4485WP</b>, the full kit with the water pump; the <b>TK4485</b> is the same kit without the pump. The TSU / Camellia row is the camshaft chain by itself (Japanese-made; the engine uses two, one per bank). The Nissan number above (<b>13028-5CA0A</b>, the cam chain) is the factory fitment reference. <b>One thing no kit includes, from any brand: the gaskets and seals for this job.</b> There is no formed front-cover gasket for this engine — the cover is sealed with liquid gasket (RTV) from the factory — and the valve cover gaskets and front crank seal this job disturbs are not bundled in any kit, so plan on those separately. The kits also leave out the VVT cam gears and solenoids, which are inspected and reused unless worn. Amazon and eBay do not carry these kits, so the store slots show <b>No Listing Yet</b> instead of a link — the kits are sold through regular parts catalogs.'
+}
+], [201,202]);
+RPF_REGISTER("g|180", [
+{
+partId: 'cabin-air-filter', make: 'Dodge', model: 'Charger', y0: 2015, y1: 2023,
+title: 'Cabin Air Filter — 2015–2023 Dodge Charger (3.6L V6)',
+oemBrand: 'Mopar (OEM)', oemPart: '68071668AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68071668AA', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68071668AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '24048', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24048+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11668', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11668+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'This filter lives under the hood at the cowl (passenger side), not behind the glove box. Mopar <b>68071668AA</b>, with WIX 24048 and FRAM CF11668 as the maker crosses named for the Charger. <b>Trap:</b> 05058693AA is the Avenger/Caliber/Journey cabin filter — it does NOT fit this car, and Ram cabin numbers do not transfer either.'
+},
+{
+partId: 'cabin-air-filter', make: 'Dodge', model: 'Challenger', y0: 2015, y1: 2023,
+title: 'Cabin Air Filter — 2015–2023 Dodge Challenger (3.6L V6)',
+oemBrand: 'Mopar (OEM)', oemPart: '68071668AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68071668AA', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68071668AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '24048', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24048+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11668', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11668+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'This filter lives under the hood at the cowl (passenger side), not behind the glove box. Mopar <b>68071668AA</b>, with WIX 24048 and FRAM CF11668 as the maker crosses named for the Challenger. <b>Trap:</b> 05058693AA is the Avenger/Caliber/Journey cabin filter — it does NOT fit this car, and Ram cabin numbers do not transfer either.'
+}
+], [670,674]);
+RPF_REGISTER("g|404", [
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2017, y1: 2023,
+title: 'Brake Fluid — 2017–2023 Subaru Impreza (DOT 3 or DOT 4)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SOA868V9221 (DOT 3 / DOT 4, 12 oz)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'SOA868V9221', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'SOA868V9221', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Impreza owner manuals (2017 and 2022, Fluids table) specify <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid — never DOT 5 silicone, and do not mix DOT 3 and DOT 4. Bottle <b>SOA868V9221</b> (12 oz) is Subaru Genuine Brake Fluid per Service Bulletin 01-167-08R. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Legacy', y0: 2020, y1: 2025,
+title: 'Brake Fluid — 2020–2025 Subaru Legacy (DOT 3 or DOT 4)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SOA868V9221 (DOT 3 / DOT 4, 12 oz)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'SOA868V9221', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'SOA868V9221', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Legacy owner manuals\' Fluids table specifies <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid — never DOT 5 silicone, and Subaru warns against mixing DOT 3 and DOT 4 even of the same brand. Bottle <b>SOA868V9221</b> (12 oz) is Subaru Genuine Brake Fluid per Bulletin 01-167-08R. <b>Note:</b> a claimed supersession to SOA906V9222 is retailer-only and is not published. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
+title: 'Brake Fluid — 2020–2025 Subaru Outback (DOT 3 or DOT 4)',
+oemBrand: 'Subaru (OEM)', oemPart: 'SOA868V9221 (DOT 3 / DOT 4, 12 oz)',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'SOA868V9221', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'SOA868V9221', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Outback manuals\' Fluids table specifies <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid — never DOT 5 silicone, and Subaru warns against mixing DOT 3 and DOT 4 even of the same brand. Bottle <b>SOA868V9221</b> (12 oz) is Subaru Genuine Brake Fluid per Bulletin 01-167-08R. Use a fresh sealed bottle — brake fluid absorbs water from the air. No verified specific listing yet — grey rows.'
+}
+], [2306,2313,4639]);
+RPF_REGISTER("g|530", [
+// Batch 291 — built 2026-12-08.
+{
+partId: 'key-fob-battery', make: 'Volkswagen', model: 'ID. Buzz', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Vehicle Key Button Cell — 2025 Volkswagen ID. Buzz (cell type held — read the old cell)',
+oemBrand: 'Volkswagen spec', oemPart: 'Button cell (type held — match the old cell)',
+rows: [
+{ brand: 'Volkswagen spec', part: 'Vehicle key button cell (match old cell)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'Vehicle key button cell (match old cell)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: no cell type is printed for this van yet.</b> The ID. Buzz Owner\'s Manual has a full \'Changing the button cell\' procedure (remove the spare/manual key, lever off the cover, lever the button cell out of its compartment, press the new one in, refit the cover) — but the manual text retrieved this pass <b>never names the cell type</b>. <b>Trap:</b> VW dealer guides say \'most newer VW keys take a CR2032\', and the ID.4 (this van\'s MEB platform-mate) is widely listed with one — neither is a source naming the ID. Buzz, so CR2032 is NOT printed here as this van\'s fitment. Read the code stamped on the cell that comes out of YOUR key and match voltage, size and specification exactly. If the cell is weak or discharged the key may not be recognised — the manual\'s emergency start is to hold the key against the lower section of the centre console and press the brake pedal or starter button. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Audi', model: 'Q4 e-tron', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Vehicle Key Button Cell — 2022–2025 Audi Q4 e-tron (cell type held — read the old cell)',
+oemBrand: 'Audi spec', oemPart: 'Button cell (type held — match the old cell)',
+rows: [
+{ brand: 'Audi spec', part: 'Vehicle key button cell (match old cell)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Vehicle key button cell (match old cell)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: no cell type is printed for this car yet.</b> The Q4 e-tron Owner\'s Manual covers replacing the vehicle-key battery, but the manual text retrieved this pass <b>never names the cell type</b>. <b>Trap:</b> third-party key guides converge on CR2032 for the modern Audi flat key family and name the Q4 e-tron among its users — that is a key-family claim, not a source naming this car\'s specification, so CR2032 is NOT printed here as this car\'s fitment. Read the code stamped on the cell that comes out of YOUR key and match voltage, size and specification exactly. A weak key battery shows up as a message in the instrument cluster; the manual\'s backup start procedure uses the key at the reader location marked in the car when the key is not recognised. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Audi', model: 'Q8 e-tron', motor: 'Electric', y0: 2024, y1: 2025,
+title: 'Vehicle Key Button Cell — 2024–2025 Audi Q8 e-tron (cell type held — read the old cell)',
+oemBrand: 'Audi spec', oemPart: 'Button cell (type held — match the old cell)',
+rows: [
+{ brand: 'Audi spec', part: 'Vehicle key button cell (match old cell)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Vehicle key button cell (match old cell)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: no cell type is printed for this car yet.</b> The Q8 e-tron Owner\'s Manual covers replacing the vehicle-key battery, but the manual text retrieved this pass <b>never names the cell type</b>. <b>Trap:</b> third-party key guides converge on CR2032 for the modern Audi flat key family and name the Q8 / e-tron among its users — that is a key-family claim, not a source naming this car\'s specification, so CR2032 is NOT printed here as this car\'s fitment. Read the code stamped on the cell that comes out of YOUR key and match voltage, size and specification exactly. A weak key battery shows up as a message in the instrument cluster; with a discharged key the manual\'s backup procedure is to hold the key at the reader location marked in the car to start it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Audi', model: 'Q4 e-tron', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Vehicle Key Button Cell — 2026 Audi Q4 e-tron (Cell Type HELD For 2026 — Held In The Live Layer Too; Read The Old Cell)',
+oemBrand: 'Audi spec', oemPart: 'Button cell (type held — match the old cell)',
+rows: [
+{ brand: 'Audi spec', part: 'Button cell (type held — match the old cell)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Button cell (type held — match the old cell)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'HELD honestly for 2026 — the headline itself is held, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2022–2025 Audi Q4 e-tron entry records that the Q4 e-tron Owner\'s Manual covers replacing the vehicle-key battery but the manual text retrieved there <b>never names the cell type</b>. No 2026 primary source read this run names one either. <b>Trap:</b> third-party key guides converge on CR2032 for the modern Audi flat key family and name the Q4 e-tron among its users — that is a key-family claim, not a source naming this car\'s specification, so CR2032 is NOT printed here as this car\'s fitment. Read the code stamped on the cell that comes out of YOUR key and match voltage, size and specification exactly. A weak key battery shows up as a message in the instrument cluster. Grey rows are placeholders only.'
+}
+], [3218,3272,3281,24013]);
+RPF_REGISTER("g|552", [
+{
+partId: 'cabin-air-filter', make: 'Lexus', model: 'RZ', motor: 'Electric', y0: 2023, y1: 2025,
+title: 'Cabin Air Filter (Air Conditioning Filter) — 2023–2025 Lexus RZ (part number held)',
+oemBrand: 'Lexus spec', oemPart: 'Air conditioning filter (part number held)',
+rows: [
+{ brand: 'Lexus spec', part: 'Cabin / air conditioning filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'Cabin / air conditioning filter', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: no cabin filter part number is printed for this car yet.</b> The RZ Owner\'s Manual gives the owner the full replacement procedure: power off with the charging connector disconnected and Remote Air Conditioning off, open the front passenger door, release the passenger-side panel and its connector, unlock the filter cover, and split the case into <b>upper and lower filter cases</b> — the new filter installs with its <b>arrow pointing to the rear of the vehicle</b>. Inspect and replace per the maintenance schedule, earlier in dusty or heavy-traffic areas; a dramatic drop in vent airflow means a clogged filter, and air fresheners shorten the deodorizing filter\'s life. The filter is replaceable, not washable — never clean it with water or an air gun, and never run the system without a filter installed. There is no engine air filter on this car (no combustion engine). No Lexus source retrieved this pass publishes the filter\'s part number, so none is printed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Lexus', model: 'LC 500', y0: 2018, y1: 2024,
+title: 'Cabin Air Filter (Air Conditioning Filter) — 2018–2024 Lexus LC 500 5.0L V8 (part number held)',
+oemBrand: 'Lexus spec', oemPart: 'Air conditioning filter (part number held)',
+rows: [
+{ brand: 'Lexus spec', part: 'Cabin / air conditioning filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'Cabin / air conditioning filter', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: no cabin filter part number is printed for this car yet.</b> Scoped to the <b>5.0L V8 LC 500 only</b>. What the LC 500 manual verifies is the full procedure (§6-4, Air conditioning filter): turn the engine switch off, open the glove box, remove the panel, unlock and pull the filter cover, remove the filter case, and fit the new filter with the <b>\'UP\' marks pointing up</b> — plus the standing instruction that \' <b>The air conditioning filter must be changed regularly to maintain air conditioning efficiency</b>\'. No Lexus source retrieved this pass publishes the filter\'s part number for the LC, so none is printed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Lexus', model: 'RZ', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter (Air Conditioning Filter) — 2026 Lexus RZ (Procedure Verified for 2026 in OM46161U; Part Number HELD)',
+oemBrand: 'Lexus spec', oemPart: 'Air conditioning filter — part number HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'Air conditioning filter — part number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'Air conditioning filter — part number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry, <b>verified for 2026</b> on the part and its service: OM46161U (pp.598–601) gives the full 2026 procedure — power off with the charging connector disconnected and Remote Air Conditioning off, open the front passenger door, release the passenger-side panel and its connector, unlock the filter cover, split the case into <b>upper and lower filter cases</b>, and install the new filter with its <b>arrow pointing to the rear of the vehicle</b>. Inspect and replace per the maintenance schedule, earlier in dusty or heavy-traffic areas; a dramatic drop in vent airflow means a clogged filter, and air fresheners shorten the deodorizing filter\'s life. The filter is replaceable, not washable — never clean it with water or an air gun, and never run the system without a filter installed. <b>No part number is printed in the 2026 owner\'s literature read this run, so the number stays HELD.</b> There is no engine air filter on this car (no combustion engine). Grey rows are placeholders only.'
+}
+], [3331,3509,21639]);
+RPF_REGISTER("g|564", [
+// Batch 300: Audi e-tron GT + Porsche Macan EV (18) — built 2026-12-08.
+{
+partId: 'key-fob-battery', make: 'Audi', model: 'e-tron GT', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Key Fob Battery — 2022–2025 Audi e-tron GT (cell type held — sources conflict)',
+oemBrand: 'Audi spec', oemPart: 'Key fob cell (type held — see note)',
+rows: [
+{ brand: 'Audi spec', part: 'Key fob coin cell (type held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Key fob coin cell (type held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: no fob cell type is printed for this car yet.</b> Third-party fob guides conflict on this exact car — most say CR2032, at least one says newer e-tron GT fobs take the thicker CR2450 — and no Audi e-tron GT owner\'s-manual text retrieved this pass names the cell, so the conflict is stated here instead of resolved by guessing. The reliable check is the cell coming out of your fob: its type is stamped on its face, and the replacement must match it exactly (a thinner cell sits loose and makes poor contact). <b>Trap:</b> do not settle this from the Porsche Taycan\'s fob — the Taycan is this car\'s J1 platform-mate, but its key is not evidence for this Audi\'s key. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Porsche', model: 'Macan EV', motor: 'Electric', y0: 2024, y1: 2025,
+title: 'Key Fob Battery — 2024–2025 Porsche Macan EV (cell type held — ICE Macan cell NOT carried across)',
+oemBrand: 'Porsche spec', oemPart: 'Key fob cell (type held — see note)',
+rows: [
+{ brand: 'Porsche spec', part: 'Key fob coin cell (type held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche spec', part: 'Key fob coin cell (type held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly: no fob cell type is printed for this SUV yet.</b> Every \'Macan key takes a CR2032\' guide retrieved this pass is written for the ICE Macan (Type 95B) or for Porsche keys in general — the Macan EV is a different vehicle on a different platform (PPE), and no Porsche Macan Electric owner\'s source retrieved this pass names its fob cell, so the ICE car\'s cell was NOT carried across to this SUV. The reliable check is the cell coming out of your fob: its type is stamped on its face, and the replacement must match it exactly. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Porsche', model: 'Macan EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Porsche Macan EV (Cell Type HELD For 2026 — ICE Macan Cell NOT Carried Across)',
+oemBrand: 'Porsche spec', oemPart: 'Key fob cell (type held — see note)',
+rows: [
+{ brand: 'Porsche spec', part: 'Key fob cell (type held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche spec', part: 'Key fob cell (type held — see note)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly for 2026</b> — the headline itself is held, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2024–2025 Macan EV entry records that every \'Macan key takes a CR2032\' guide retrieved there is written for the ICE Macan (Type 95B) or for Porsche keys in general — the Macan EV is a different vehicle on a different platform (PPE) — and no Porsche Macan Electric owner\'s source names its fob cell, so the ICE car\'s cell was NOT carried across. Verified for 2026, from Porsche Newsroom US: the new <b>Porsche Digital Key complements the physical car key</b> for 2026, so a physical fob still exists on this car — but no 2026 primary source read this run names its cell either. The reliable check is the cell coming out of your fob: its type is stamped on its face, and the replacement must match it exactly. Grey rows are placeholders only.'
+},
+{
+partId: 'key-fob-battery', make: 'Audi', model: 'e-tron GT', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Vehicle Key Button Cell — 2026 Audi e-tron GT (Cell Type HELD For 2026 — Sources Conflict, As In The Live Layer)',
+oemBrand: 'Audi spec', oemPart: 'Key fob cell (type held — see note)',
+rows: [
+{ brand: 'Audi spec', part: 'Key fob cell (type held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Key fob cell (type held — see note)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'HELD honestly for 2026 — the headline itself is held, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2022–2025 Audi e-tron GT entry records that third-party fob guides <b>conflict on this exact car — most say CR2032, at least one says newer e-tron GT fobs take the thicker CR2450</b> — and no Audi e-tron GT owner\'s-manual text retrieved there names the cell. No 2026 primary source read this run names one either, so the conflict is stated here instead of resolved by guessing. The reliable check is the cell coming out of your fob: its type is stamped on its face, and the replacement must match it exactly (a thinner cell sits loose and makes poor contact). <b>Trap:</b> do not settle this from the Porsche Taycan\'s fob — the Taycan is this car\'s J1 platform-mate, but its key is not evidence for this Audi\'s key. Grey rows are placeholders only.'
+}
+], [3380,3389,23953,24043]);
+RPF_REGISTER("g|566", [
+{
+partId: 'lug-nuts', make: 'Audi', model: 'e-tron GT', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Wheel Bolts / Lug Torque — 2022–2025 Audi e-tron GT (120 ft-lbs / 160 Nm)',
+oemBrand: 'Audi spec', oemPart: 'Wheel bolt torque 120 ft-lbs (160 Nm)',
+rows: [
+{ brand: 'Audi spec', part: 'Wheel bolts (torque 160 Nm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Wheel bolts (torque 160 Nm)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — this car uses wheel BOLTS, not lug nuts. The Audi e-tron GT Owner\'s Manual\'s wheel-change procedure states it plainly: tighten the wheel bolts in a diagonal pattern, and \' <b>The wheel bolts must be tightened to 120 ft lbs (160 Nm)</b>. Have them checked as soon as possible with a torque wrench\' — the bolts must be clean and turn easily, and the wheel and hub contact surfaces must be clean before fitting. Check the tire pressure on the fitted wheel as soon as possible and store it in the MMI. <b>Trap:</b> this figure is from the GT\'s own manual — it was not borrowed from the Taycan, whatever the shared J1 platform suggests. The bolt\'s own Audi part number is not published in the owner\'s literature retrieved this pass, so none is printed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Audi', model: 'Q6 e-tron', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Bolts — 2025 Audi Q6 e-tron (120 ft-lbs / 160 Nm)',
+oemBrand: 'Audi spec', oemPart: 'Wheel bolt torque 120 ft lbs (160 Nm)',
+rows: [
+{ brand: 'Audi spec', part: 'Wheel bolts (torque 160 Nm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Wheel bolts (torque 160 Nm)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — from the Q6 e-tron book\'s wheel-change procedure: \' <b>The wheel bolts must be tightened to 120 ft lbs (160 Nm). Have them checked as soon as possible with a torque wrench</b>\', tightened \' <b>in a diagonal pattern</b>\' after lowering the car, with the bolts and hub threads clean, easy to loosen/tighten, and free of oil and grease — and only wheel bolts that fit the rim may be used. The car also monitors for loose wheel bolts and will warn in the instrument cluster. The book does NOT publish a thread pitch or a socket size, so neither is printed here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Audi', model: 'e-tron GT', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Wheel Bolts / Lug Torque — 2026 Audi e-tron GT (120 ft-lbs / 160 Nm — CARRIED From The Live 2022–2025 Layer)',
+oemBrand: 'Audi spec', oemPart: 'Wheel bolt torque 120 ft-lbs (160 Nm)',
+rows: [
+{ brand: 'Audi spec', part: 'Wheel bolt torque 120 ft-lbs (160 Nm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Wheel bolt torque 120 ft-lbs (160 Nm)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi e-tron GT manual was read this run, so this torque is carried from the live 2022–2025 Audi e-tron GT layer, where the Audi e-tron GT Owner\'s Manual\'s wheel-change procedure states it plainly: tighten the wheel bolts in a diagonal pattern, and \'<b>The wheel bolts must be tightened to 120 ft lbs (160 Nm)</b>. Have them checked as soon as possible with a torque wrench\' — the bolts must be clean and turn easily, and the wheel and hub contact surfaces must be clean before fitting. This car uses wheel BOLTS, not lug nuts. Check the tire pressure on the fitted wheel as soon as possible and store it in the MMI. <b>Trap:</b> this figure is from the GT\'s own manual as cited in the live layer — it was not borrowed from the Taycan, whatever the shared J1 platform suggests. The bolt\'s own Audi part number is not published in the owner\'s literature behind the live layer, so none is printed. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Audi', model: 'Q6 e-tron', motor: 'Electric', y0: 2027, y1: 2027,
+title: 'Lug Nuts / Wheel Bolts — 2027 Audi Q6 e-tron (120 ft-lbs / 160 Nm — CARRIED From The Live 2025 Layer, Book-Verified There)',
+oemBrand: 'Audi spec', oemPart: 'Wheel bolt torque 120 ft lbs (160 Nm)',
+rows: [
+{ brand: 'Audi spec', part: 'Wheel bolt torque 120 ft lbs (160 Nm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Wheel bolt torque 120 ft lbs (160 Nm)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2027 verification. Carried from the live 2025 Audi Q6 e-tron layer, where the Q6\'s own book wheel-change procedure verifies: <b>the wheel bolts must be tightened to 120 ft lbs (160 Nm)</b>, in a diagonal pattern, checked with a torque wrench. <b>Held, as in the live layer:</b> no thread pitch or socket size is published, so neither is printed. No 2027 manual was read this run. Grey rows.'
+}
+], [3387,3487,24050,24221]);
+RPF_REGISTER("g|674", [
+{
+partId: 'pcv-valve', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+title: 'PCV Valve — 2023–2026 Toyota Prius (number HELD — see note)',
+oemBrand: 'Toyota (OEM)', oemPart: 'PCV valve number HELD (see note)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'PCV valve (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'PCV valve (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — the M20A-FXS ventilation valve sits in the 12204 part family, but <b>no Toyota primary page naming the Gen5 Prius valve\'s full number was retrieved</b>, so none is printed as verified. The Gen4 Prius number is NOT carried over — the 2.0L engine is a different design. Confirm by VIN at a Toyota dealer. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'pcv-valve', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2023, y1: 2026,
+title: 'PCV Valve — 2023–2026 Toyota Prius Prime (number HELD — see note)',
+oemBrand: 'Toyota (OEM)', oemPart: 'PCV valve number HELD (see note)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'PCV valve (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'PCV valve (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — same position as the liftback\'s PCV entry: the M20A-FXS ventilation valve is in the 12204 family, but <b>no Toyota primary page naming the Prime\'s full number was retrieved</b>, and the liftback\'s (equally held) number is not assumed to be shared. Confirm by VIN at a Toyota dealer. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'pcv-valve', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2020, y1: 2025,
+title: 'PCV Valve — 2020–2025 Kia Telluride (3.8L V6 — OEM Number HELD, See Note)',
+oemBrand: 'Kia (OEM)', oemPart: 'PCV valve number HELD (see note)',
+rows: [
+{ brand: 'Kia (OEM)', part: 'PCV valve (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'PCV valve (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no PCV valve number is printed yet, on purpose:</b> no Kia parts-catalog page for the Telluride 3.8L PCV valve was retrieved this pass (the twin Hyundai Palisade\'s PCV is held in this catalog for the same reason — the two cars share the engine, but a shared engine is not a verified number). On a GDI engine a clogged PCV valve shows up as oil consumption, rough idle and crankcase-pressure leaks, so the part matters — it is held for lack of a primary number, not for lack of importance. <b>Confirm by VIN at a Kia parts counter.</b> No verified specific listing yet — grey rows.'
+},
+{
+"partId": "pcv-valve",
+"make": "Honda",
+"model": "Civic Si",
+"y0": 2022,
+"y1": 2025,
+"title": "PCV Valve — 2022–2025 Honda Civic Si (1.5L Turbo — OEM Number HELD, See Note)",
+"oemBrand": "Honda (OEM)",
+"oemPart": "PCV valve number HELD (see note)",
+"rows": [
+{
+"brand": "Honda (OEM)",
+"part": "PCV valve (number held — confirm by VIN)",
+"price": "—",
+"where": "Amazon",
+"nolisting": true
+},
+{
+"brand": "Honda (OEM)",
+"part": "PCV valve (number held — confirm by VIN)",
+"price": "—",
+"where": "eBay",
+"nolisting": true
+}
+],
+"companion": "Held-spec entry — <b>no PCV valve number is printed yet, on purpose:</b> Honda's 2022 Civic emissions parts list names a <b>Positive Crankcase Ventilation (PCV) Valve</b> in the Si models' own section, so the part exists as an Si-specific service item — but no Honda catalog page tying a number to the L15CA was retrieved this pass. On a turbo GDI engine a clogged PCV shows up as oil consumption, rough idle and crankcase-pressure leaks, so the part matters; it is held for lack of a primary number, not importance. <b>Confirm by VIN at a Honda parts counter.</b> No verified specific listing yet — grey rows."
+},
+{
+partId: 'pcv-valve', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'PCV Valve — 2023–2025 Honda CR-V (1.5L Turbo — Honda Number HELD, Lead in Note)',
+oemBrand: 'Honda (OEM)', oemPart: 'PCV valve number HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'PCV valve (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'PCV valve (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> a lead exists — retailer listings for a genuine Honda PCV valve <b>17130-59B-003</b> name the <b>2023–2025 CR-V 1.5L Turbo</b> in their compatibility tables, and the number fits the L15 turbo family — but no Honda DreamShop / dealer catalog page for this car was retrieved this pass, so the lead is <b>not</b> printed as the verified number. Do not substitute the older Honda PCV numbers (17130-5A2-A01, 17130-PND-A01) on family resemblance. <b>Match the number on the old valve or confirm by VIN before ordering.</b> Grey rows are placeholders only.'
+}
+], [4244,4255,4424,4560,5502]);
+RPF_REGISTER("g|770", [
+{
+partId: 'transmission-fluid', make: 'Mercedes-Benz', model: 'E-Class', y0: 2017, y1: 2023,
+title: 'Transmission Fluid — 2017–2023 Mercedes-Benz E-Class (W213 — 9G-Tronic 725.0, MB 236.17)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'ATF to MB-Approval 236.17 (9G-Tronic 725.0)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'ATF to MB 236.17', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'ATF to MB 236.17', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Every US W213 runs the <b>725.0 9G-Tronic</b>, whose fluid spec is <b>MB 236.17</b> — a specific low-viscosity FE fluid. <b>Do not substitute</b> the 236.14/236.15 fluids of the older 722.9 7G-Tronic. <b>Conflict disclosed:</b> secondary sources disagree on this fluid\'s dye colour (gold vs blue) and one guide prints a superseded-format bottle number, so neither colour nor bottle number is printed here — <b>the 236.17 approval on the label is the ordering key</b>. Level is set by overflow at a scanner-read fluid temperature; there is no dipstick. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Mercedes-Benz', model: 'GLE', y0: 2020, y1: 2025,
+title: 'Transmission Fluid — 2020–2025 Mercedes-Benz GLE (W167/V167 — 9G-Tronic 725.0, MB 236.17)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'ATF to MB-Approval 236.17 (9G-Tronic 725.0)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'ATF to MB 236.17', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'ATF to MB 236.17', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Every US V167 GLE runs the <b>725.0 9G-Tronic</b>, whose fluid spec is <b>MB 236.17</b> — a specific low-viscosity FE fluid. <b>Do not substitute</b> the 236.14/236.15 fluids of the older 722.9 7G-Tronic. Level is set by overflow at a scanner-read fluid temperature; there is no dipstick. No verified specific listing yet — grey rows.'
+}
+], [5368,5429]);
+RPF_REGISTER("g|779", [
+// Batch 406: Chevrolet Suburban depth — built 2026-12-08.
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Suburban', engine: '5.3L + 6.2L V8', y0: 2015, y1: 2020,
+title: 'Engine Oil — 2015–2020 Chevrolet Suburban (K2XX 5.3L L83 / 6.2L L86 — dexos1 0W-20, 8.0 US qt)',
+oemBrand: 'Chevrolet spec', oemPart: 'dexos1 SAE 0W-20 full synthetic',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Engine oil dexos1 0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine oil dexos1 0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The K2XX V8s take <b>dexos1 full-synthetic SAE 0W-20, 8.0 US qt (7.6 L) with filter</b> — both the 5.3L and the 6.2L, per the GM Tahoe/Suburban owner\'s-manual fluid tables. <b>Trap:</b> older Suburbans (2014 and earlier) took 5W-30 — do not carry that grade forward to a 2015+ truck. The oil filter (ACDelco PF63 family, 22 psi bypass — see the 6.2L oil-filter entry in this batch) is a separate entry in this catalog. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Suburban', engine: '5.3L + 6.2L V8', y0: 2021, y1: 2025,
+title: 'Engine Oil — 2021–2025 Chevrolet Suburban (T1XX 5.3L L84 / 6.2L L87 — dexos1 0W-20, 8.0 US qt)',
+oemBrand: 'Chevrolet spec', oemPart: 'dexos1 SAE 0W-20 full synthetic',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Engine oil dexos1 0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine oil dexos1 0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The 2021 Tahoe/Suburban manual\'s Capacities table gives <b>engine oil with filter 8.0 US qt (7.6 L)</b> for the gas V8s, to the <b>dexos1 SAE 0W-20</b> specification, and the same spec/capacity is still printed for the 2025–2026 cars. <b>6.2L caution:</b> a 6.2L (L87) that has been through GM\'s L87 recall remedy may have been switched to a higher-viscosity oil with a new fill cap — <b>the grade printed on your oil fill cap governs your truck</b>, not this entry. The diesel takes a different oil entirely (dexosD entry below). No verified specific listing yet — grey rows.'
+},
+// Batch 426: Chevrolet Tahoe 2021-2025 depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Tahoe', engine: '5.3L + 6.2L V8', y0: 2021, y1: 2025,
+title: 'Engine Oil — 2021–2025 Chevrolet Tahoe (T1XX 5.3L L84 / 6.2L L87 — dexos1 0W-20, 8.0 US qt)',
+oemBrand: 'Chevrolet spec', oemPart: 'dexos1 SAE 0W-20 full synthetic',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Engine oil dexos1 0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine oil dexos1 0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The gas V8s take <b>dexos1 full-synthetic SAE 0W-20, 8.0 US qt (7.6 L) with filter</b> — the Capacities table of the joint Tahoe/Suburban manual (read directly for 2021 and for 2025, which still prints \'Use SAE 0W-20 viscosity grade engine oil\' and the same 8.0 qt). <b>6.2L caution:</b> a 6.2L (L87) that has been through GM\'s L87 recall remedy may have been switched to a higher-viscosity oil with a new fill cap — <b>the grade printed on your oil fill cap governs your truck</b>, not this entry. The diesel takes a different oil entirely (dexosD entry below). No verified specific listing yet — grey rows.'
+},
+// Batch 437: GMC Yukon T1XX depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2021, y1: 2025,
+title: 'Engine Oil — 2021–2025 GMC Yukon (T1XX 5.3L L84 / 6.2L L87 — dexos1 0W-20, 8.0 US qt)',
+oemBrand: 'GMC spec', oemPart: 'dexos1 SAE 0W-20 full synthetic',
+rows: [
+{ brand: 'GMC spec', part: 'Engine oil dexos1 0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'Engine oil dexos1 0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The gas V8s take <b>dexos1 full-synthetic SAE 0W-20, 8.0 US qt (7.6 L) with filter</b> — the Capacities table of the Yukon\'s own manual, identical in the 2021 book (GMNA 13690468) and the 2025 book (GMNA 17942154), and the 2023 book\'s Recommended Fluids line (\'Engine oil meeting the dexos1 specification… ACDelco dexos1 full synthetic is recommended\'). <b>6.2L caution:</b> a 6.2L (L87) that has been through GM\'s L87 recall remedy may have been switched to a higher-viscosity oil with a new fill cap — <b>the grade printed on your oil fill cap governs your truck</b>, not this entry. The diesel takes a different oil entirely (dexosD entry below). No verified specific listing yet — grey rows.'
+}
+], [5481,5482,5880,6107]);
+RPF_REGISTER("g|786", [
+{
+partId: 'lug-nuts', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
+title: 'Wheel Lug Nuts — 2020–2025 Ford Escape (M12 x 1.5, Torque 100 lb-ft / 135 Nm)',
+oemBrand: 'Ford spec', oemPart: 'M12 x 1.5 wheel nuts — torque 100 lb-ft (135 Nm)',
+rows: [
+{ brand: 'Ford spec', part: 'M12 x 1.5 lug nuts', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'M12 x 1.5 lug nuts', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry from the Ford Escape owner\'s manual\'s Wheel Lug Nut Torque Specifications table (2020 First Printing, confirmed in the 2021 manual): <b>bolt size M12 x 1.5, torque 100 lb-ft (135 Nm)</b>, on threads free of dirt and rust, using only Ford-recommended replacement fasteners — and <b>retighten within 100 mi (160 km) after any wheel disturbance</b> (rotation, flat change, wheel removal). <b>Conflict warning:</b> secondary web tables claim 150 lb-ft, 73 lb-ft and 100–120 lb-ft for this car — all three contradict the Ford manual; the manual figure is the one printed here. The manual gives the thread size, not a socket size, so no socket size is published. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'Escape', engine: '2.0L EcoBoost', y0: 2020, y1: 2024,
+title: 'Lug Nuts / Wheel Nuts — 2020–2024 Ford Escape (2.0L EcoBoost, M12 x 1.5, 100 lb-ft)',
+oemBrand: 'Ford spec', oemPart: 'M12 x 1.5 wheel nuts — torque 100 lb-ft (135 Nm)',
+rows: [
+{ brand: 'Ford spec', part: 'M12 x 1.5 lug nuts (torque 100 lb-ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'M12 x 1.5 lug nuts (torque 100 lb-ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — from the Ford Escape owner\'s manual\'s Wheel Lug Nut Torque Specifications table (2020 First Printing, confirmed in the 2021 manual; existing unscoped entry): <b>bolt size M12 x 1.5, torque 100 lb-ft (135 Nm)</b>, on threads free of dirt and rust, using only Ford-recommended replacement fasteners — and <b>retighten within 100 mi (160 km) after any wheel disturbance</b> (rotation, flat change, wheel removal). <b>Conflict warning carried from the existing entry:</b> secondary web tables claim 150 lb-ft, 73 lb-ft and 100–120 lb-ft for this car — all three contradict the Ford manual; the manual figure is the one printed here. The manual gives the thread size, not a socket size, so no socket size is published. The wheel nut\'s own Ford part number is not published in the owner manual, so none is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'Bronco Sport', engine: '1.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Lug Nuts / Wheel Nuts — 2021–2024 Ford Bronco Sport (1.5L EcoBoost, M12 x 1.5, 100 lb-ft)',
+oemBrand: 'Ford spec', oemPart: 'M12 x 1.5 wheel nuts — torque 100 lb-ft (135 Nm)',
+rows: [
+{ brand: 'Ford spec', part: 'M12 x 1.5 lug nuts (torque 100 lb-ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'M12 x 1.5 lug nuts (torque 100 lb-ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — from the manuals\' Wheel Lug Nut Torque Specifications table (2022 and 2023 manuals agree; existing unscoped entry): <b>bolt size M12 x 1.5, torque 100 lb-ft (135 Nm)</b>, on threads free of dirt and rust, and <b>retighten within 100 mi (160 km) after any wheel disturbance</b> (rotation, flat change, wheel removal). The manual gives the thread size, not a socket size, so no socket size is published. The wheel nut\'s own Ford part number is not published in the owner manual, so none is printed — match thread, seat and length against the nuts on the car. No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'Escape', y0: 2026, y1: 2026,
+title: 'Wheel Lug Nuts — 2026 Ford Escape (M12 x 1.5, Torque 100 lb-ft / 135 Nm — Carried from the Live Catalog Escape Entry)',
+oemBrand: 'Ford spec', oemPart: 'M12 x 1.5 wheel nuts — torque 100 lb-ft (135 Nm)',
+rows: [
+{ brand: 'Ford spec', part: 'M12 x 1.5 wheel nuts — torque 100 lb-ft (135 Nm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'M12 x 1.5 wheel nuts — torque 100 lb-ft (135 Nm)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried, stated plainly:</b> <b>M12 x 1.5, torque 100 lb-ft (135 Nm)</b>, carried from this catalog\'s live 2020-2025 Escape entries, where the Escape owner\'s manuals print it, and labelled carried for 2026 — the 2026 book\'s wheel-nut page was not read first-hand this run, though a secondary torque reference checked this run cites the same 100 lb-ft (135 Nm) figure to the 2026 manual. Star pattern, clean dry threads, and recheck within 100 miles of any wheel disturbance. Grey rows.'
+}
+], [5615,7456,7621,18760]);
+RPF_REGISTER("g|965", [
+{
+partId: 'ac-compressor', make: 'Chevrolet', model: 'Blazer EV', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'A/C Compressor — 2025 Chevrolet Blazer EV (Also Cools the HV Battery)',
+oemBrand: 'GM spec', oemPart: 'Electric A/C compressor — number/oil HELD',
+rows: [
+{ brand: 'GM spec', part: 'A/C compressor (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C compressor (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 manual p.270: if HV battery temperature rises above range, <b>the battery cooling system turns on the air conditioning compressor to regulate the temperature</b>; a high-voltage heater outside the battery on a cradle heats coolant when cold. <b>Trap:</b> this is not a belt-driven gas-Blazer compressor and A/C faults can be battery-thermal faults. Number, oil and charge HELD. Grey rows.'
+},
+{
+partId: 'ac-compressor', make: 'Cadillac', model: 'Escalade IQ', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'A/C Compressor (Battery Cooling Too) — 2025 Cadillac Escalade IQ (HV Heater + Compressor Loop)',
+oemBrand: 'GM spec', oemPart: 'Electric A/C compressor — number/oil HELD',
+rows: [
+{ brand: 'GM spec', part: 'A/C compressor (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C compressor (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 manual p.330: if HV battery temperature rises above normal, <b>battery cooling turns on the air conditioning compressor</b> to regulate temperature; if too cold, a <b>high voltage heater outside the battery on a cradle</b> heats coolant. Fuse table p.344 names F06 ACEC/CCCP air conditioning electric compressor. A/C faults can be battery-thermal faults. Compressor/heater numbers, oil, charge HELD (label p.397). Grey rows.'
+}
+], [10895,11063]);
+RPF_REGISTER("g|1019", [
+{
+partId: 'exterior-light-bulbs', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'Exterior Lights \u2014 2025 NX 350h (LED Except Bulb-Type Front Turn Signal)',
+oemBrand: 'Lexus spec', oemPart: 'LED assemblies \u2014 numbers HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'LED light assembly (by VIN)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'LED light assembly (by VIN)', price: '\u2014', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.722-724: lights other than front turn signal (bulb type) <b>each consist of LEDs</b>; headlight, DRL, LED turn, side marker, fog, cornering, stop/tail, backup, rear turn, high-mount, license are dealer replacement. Temporary condensation alone is not malfunction. Assembly numbers HELD. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Lexus', model: 'RX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'Exterior Lights — 2025 RX 350h (LED Except Bulb-Type Front Turn Signal)',
+oemBrand: 'Lexus spec', oemPart: 'LED assemblies — numbers HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'LED light assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'LED light assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.503: lights other than front turn signal lights (bulb type) <b>each consist of a number of LEDs</b>; if any LED burns out, dealer replacement. P.500: genuine designed-for-vehicle products recommended, overload-prevention circuits may make non-genuine parts unusable. Assembly numbers/wattages HELD. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
+title: 'Exterior Lights — 2025 Lexus IS 500 (LED Except Turn Signals)',
+oemBrand: 'Lexus spec', oemPart: 'LED assemblies — numbers HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'LED light assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'LED light assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.320: lights other than the front turn signal (bulb type) and rear turn signal <b>each consist of a number of LEDs</b> — headlight, parking/DRL, LED front turn, side marker, side turn, stop/tail, tail, backup, high-mounted stop and license are dealer replacement if burnt out. Temporary lens condensation alone is not a malfunction; large drops or standing water are. P.383: bulbs not in the chart are LED. Assembly numbers HELD. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
+title: 'Exterior and Interior Lights — 2026 Genesis G90 (LED Every Line, No Bulbs)',
+oemBrand: 'Genesis spec', oemPart: 'LED assemblies — numbers HELD',
+rows: [
+{ brand: 'Genesis spec', part: 'LED light assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis spec', part: 'LED light assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.2-10 light source table is <b>LED on every line</b>: headlight low/high, turn, parking, DRL, side marker, puddle, side repeater, stop, tail, reverse, license, high-mount, and the interior lamps too. There is <b>no replaceable bulb chart to sell from</b> — pp.9-63 to 9-66 are LED assembly replacement. Assembly numbers and coding/calibration needs HELD by VIN. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
+title: 'Exterior Lights — 2025 Lexus LC 500 (All LED; Only Vanity Bulb in Chart)',
+oemBrand: 'Lexus spec', oemPart: 'LED assemblies — numbers HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'LED light assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'LED light assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.374: headlights, parking/DRL, front side marker, front and side turn, cornering, tail, stop, rear side marker, rear turn, backup, high-mounted stop and license <b>all consist of a number of LEDs</b>, dealer replacement if burnt out — there is no turn-signal bulb to sell on this car. P.446 bulb chart lists only vanity lights, 2 W double-end (number not legible, HELD). Temporary condensation alone is not a malfunction. Assembly numbers HELD. Grey rows.'
+}
+], [11574,11590,11621,11696,11859]);
+RPF_REGISTER("g|1039", [
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
+title: 'Coolant — 2024 Ford F-350 (Yellow VC-13DL-G; Gas 22.5 qt, Diesel Dual Systems)',
+oemBrand: 'Ford spec', oemPart: 'Motorcraft Yellow VC-13DL-G WSS-M97B57-A2',
+rows: [
+{ brand: 'Ford spec', part: 'Motorcraft VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Motorcraft VC-13DL-G', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.532-534: all <b>Motorcraft Yellow Prediluted VC-13DL-G, WSS-M97B57-A2</b>. Gas 6.8/7.3 <b>22.5 qt (21.3 L)</b>. Diesel primary <b>31.7 qt, 33.3 with auxiliary radiator</b>; secondary <b>8.2 qt urea-injector cooling, 10.0 with cooled compressor</b> — two systems, do not quote one total blindly. No mixing colors/types. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'F-250 Super Duty', y0: 2024, y1: 2024,
+title: 'Coolant — 2024 Ford F-250 (Yellow VC-13DL-G; Gas 22.5 qt, Diesel Dual Systems)',
+oemBrand: 'Ford spec', oemPart: 'Motorcraft Yellow VC-13DL-G WSS-M97B57-A2',
+rows: [
+{ brand: 'Ford spec', part: 'Motorcraft VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Motorcraft VC-13DL-G', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Cooling System sections by stated engine: all <b>Motorcraft Yellow Prediluted VC-13DL-G, WSS-M97B57-A2</b>. Gas 6.8/7.3 <b>22.5 qt (21.3 L), variant All</b>. Diesel primary <b>31.7 qt, 33.3 with auxiliary radiator</b>; secondary <b>8.2 qt urea-injector cooling, 10.0 with cooled compressor</b> — two systems, do not quote one total blindly. Grey rows.'
+}
+], [11701,11749]);
+RPF_REGISTER("g|1132", [
+{
+partId: 'transmission-filter', make: 'Chevrolet', model: 'Trailblazer', y0: 2025, y1: 2025,
+title: 'Transmission Filter — 2025 Chevrolet Trailblazer (CVT Filter At Severe Service; 9-Speed Fluid Only)',
+oemBrand: 'GM spec', oemPart: 'CVT filter (each, MRG by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'CVT filter (each, MRG by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'CVT filter (each, MRG by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.283 severe service every 45,000 mi: <b>FWD CVT (MRG) change fluid and filter</b>, while <b>AWD 9 Speed (M3F) change fluid only</b> — do not sell a routine 9-speed filter job from this book. Filter, gasket/seal numbers and capacity HELD for GM catalog/service data; seal audit owed. Grey rows.'
+},
+{
+partId: 'transmission-filter', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
+title: 'Transmission Filter — 2026 Chevrolet Trailblazer (CVT Filter at Severe Service Verified for 2026 — Number HELD; 9-Speed Fluid Only)',
+oemBrand: 'GM spec', oemPart: 'CVT filter (each, MRG by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'CVT filter (each, MRG by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'CVT filter (each, MRG by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Service split <b>verified for 2026, number held</b>: the 2026 schedule\'s Severe Service table (p.277) orders, every 45,000 mi, <b>FWD CVT (MRG) — change transmission fluid and filter</b>, while <b>AWD 9-Speed (M3F) — change fluid only</b>. Do not sell a routine 9-speed filter job off this book. Filter, gasket and seal numbers and fluid capacity are HELD for GM catalog/service data — a seal audit is owed with the job. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'Buick', model: 'Encore GX', y0: 2026, y1: 2026,
+title: 'Transmission Filter — 2026 Buick Encore GX (CVT Filter at Severe Service Verified for 2026 — Number HELD; 9-Speed Fluid Only)',
+oemBrand: 'GM spec', oemPart: 'CVT filter (each, MRG by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'CVT filter (each, MRG by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'CVT filter (each, MRG by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Service split <b>verified for 2026, number held</b>: the 2026 schedule\'s Severe Service table (p.290) orders, every 45,000 mi, <b>CVT transmission (MRG) — change transmission fluid and filter</b>, while <b>9-Speed Automatic (M3F) — change fluid only</b>. Do not sell a routine 9-speed filter job off this book. Filter, gasket and seal numbers and fluid capacity are HELD for GM catalog/service data — a seal audit is owed with the job. Grey rows are placeholders only.'
+}
+], [12267,20537,20622]);
+RPF_REGISTER("g|1248", [
+{
+partId: 'complete-transmission', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
+title: 'Transmission — 2025 Hyundai Palisade (8-Speed Automatic, Button Shift, 2WD/AWD)',
+oemBrand: 'Hyundai spec', oemPart: 'Automatic transmission assembly (each, by VIN/drive) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.6-14: <b>eight forward speeds and one reverse</b>, shift-by-button, paddle manual mode, auto-shift to P pp.6-15-6-17 (stay-in-N procedure p.6-17). P.2-13 ATF SP4M-1 7.39 US qt (7.0 L) is the live fluid entry; p.9-15 level not checked in normal use, dealer change; normal schedule inspect only p.9-11, <b>severe replace every 60,000 mi</b> p.9-12 — inspect-only is not lifetime. 2WD/AWD cases differ by VIN; Telluride/earlier interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Transmission — 2025 Hyundai Tucson Gas (8-Speed Automatic, Lever Or Rotary Dial)',
+oemBrand: 'Hyundai spec', oemPart: 'Automatic transmission assembly (each, by VIN/drive) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.6-12-6-21: <b>eight forward speeds and one reverse</b>, in BOTH shift-lever and rotary gear shift dial types (dial p.6-17), paddle manual mode, stay-in-N p.6-15. P.10-7 ATF <b>SP4M-1, 6.87 US qt (6.5 L)</b> — note the live 2022-2025 fluid entry says SP-IV for gas, flagged for correction, not repeated here. Normal schedule ch.9: <b>no check, no service required; severe replace every 60,000 mi</b> — no-service is not lifetime. Hybrid 6-speed and DCT/manual global boxes never apply. 2WD/4WD by VIN; interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Transmission — 2025 Kia Sportage Gas (8-Speed Automatic, Shift Lever)',
+oemBrand: 'Kia spec', oemPart: 'Automatic transmission assembly (each, by VIN/drive) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.5-11: <b>8 forward speeds and one reverse, shift lever</b>, manual gate and paddle shifters if equipped p.5-14. P.9-7 ATF <b>Kia Genuine ATF SP4-M1 (SP4M-1), 6.87 US qt (6.5 L)</b>, specified genuine fluid only. Schedule ch.8: <b>normal no service required; severe replace every 56,000 mi</b> — no-service is not lifetime, and 56,000 differs from other Hyundai-Kia books. Submerged = change. Hybrid 6-speed never applies. FWD/AWD by VIN; interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
+title: 'Transmission — 2025 Honda Pilot (10-Speed Automatic, Shift Buttons)',
+oemBrand: 'Honda spec', oemPart: 'Automatic transmission assembly (each, by VIN/drive) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.523: Drive changes <b>between 1st and 10th automatically</b>, S position 1st-8th (8th only at high speed); shift buttons, no lever; p.530 paddle sequential mode 1st-10th. P.706/p.781: <b>Honda ATF-TYPE 2.0 only, do not mix; change 3.9 US qt (3.7 L) 2WD / 4.4 US qt (4.2 L) AWD</b>, dealer check/replace wording. Mirror-site blurbs calling this a nine-speed are wrong against the book. DW-1 and Type 3.1 Pilots are earlier generations. 2WD/AWD, cooler and hitch equipment by VIN; interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Nissan', model: 'Pathfinder', motor: 'Gas', engine: '3.5L V6', y0: 2025, y1: 2025,
+title: 'Transmission — 2025 Nissan Pathfinder (9-Speed Automatic, Not A CVT)',
+oemBrand: 'Nissan spec', oemPart: 'Automatic transmission assembly (each, by VIN/drive) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.333-341: electronically controlled automatic, electronic home-position shift lever with Park button, paddle manual mode <b>1M through 9M</b>. P.551 in plain words: <b>do not use CVT fluid or manual transmission fluid in this transmission</b>; p.607 Genuine NISSAN Matic R ATF only, do not mix, <b>no ATF capacity printed</b>. Schedule: replace automatic transmission fluid at <b>90,000 mi / 108 months</b> standard (p.599) — severe columns read did not print an earlier ATF replacement, stated as printed, not a lifetime claim. <b>Flag:</b> transmission code GE9F01A on the live fluid entry is not in this U1 text, so it is not re-asserted here. FWD vs 4WD, tow-package cooling (p.629 additional powertrain cooling) and Rock Creek splits <b>NEEDS CONFIRMATION</b>. Number HELD. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Nissan', model: 'Pathfinder', motor: 'Gas', engine: '3.5L V6', y0: 2026, y1: 2026,
+title: 'Transmission — 2026 Nissan Pathfinder (9-Speed Automatic, Not A CVT; Assembly Number HELD)',
+oemBrand: 'Nissan spec', oemPart: 'Automatic transmission assembly (each, by VIN/drive) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2026 lineup read this run is a <b>9-speed automatic</b> on every grade (paddle manual mode), fluid Genuine NISSAN Matic R only (p.660, verified — own entry), ATF replacement at 90,000 mi standard (p.650). Assembly number, FWD vs 4WD and tow-package cooling splits are <b>HELD / NEEDS CONFIRMATION</b> by VIN. <b>Trap:</b> R52 Pathfinder transmissions are CVT-era parts; CVT fluid must never go in this box. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Kia', model: 'Sportage', engine: '2.5L', motor: 'Gas', y0: 2024, y1: 2024,
+title: 'Transmission — 2024 Kia Sportage Gas (8-Speed Automatic — VERIFIED For 2024; Assembly Number HELD)',
+oemBrand: 'Kia spec', oemPart: 'Automatic transmission assembly (each, by VIN/drive) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Automatic transmission assembly (each, by VIN/drive) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>the transmission type and fluid are verified for 2024:</b> EPA FuelEconomy.gov lists every 2024 gas Sportage as <b>Automatic (S8)</b> — 8 speeds — and the 2024 Owner Manual lubricants table read first-hand this run specifies <b>ATF 6.87 US qt (6.5 L), SK ATF SP4-M1, MICHANG ATF SP4-M1, S-OIL ATF SP4-M1 or Kia Genuine ATF SP4-M1</b> (the 2024 book prints the name with a hyphen, SP4-M1), genuine fluid only. <b>Carried details, labelled:</b> the live 2025 Sportage entry records the 2025 book for this same-generation car — shift lever with manual gate and paddle shifters if equipped (p.5-11/5-14), and the schedule (ch.8): normal use no service required, severe use replace ATF every 56,000 mi, submerged = change — carried across to the 2024 car and labelled carried; <b>no 2024-book schedule page was read first-hand this run</b>. The hybrid 6-speed never applies. <b>Held honestly:</b> the transmission assembly part number stays HELD — no Kia catalog line pinning one to the 2024 car was verified this run. FWD/AWD by VIN; interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+}
+], [13387,13688,13722,13756,13823,18350,25545]);
+RPF_REGISTER("g|1279", [
+{
+partId: 'control-arm', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
+title: 'Control Arms — 2025 Toyota RAV4 Gas (By Corner)',
+oemBrand: 'Toyota spec', oemPart: 'Control arm (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Control arm (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Control arm (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'No suspension diagram in owner book; tread/uneven wear check p.406 and steering/brake pull checks p.390 are the owner-level evidence. Front/rear, side, bushing and ball-joint integration, Adventure/AWD splits HELD by VIN. One-time-use hardware confirmed in service info, never assumed reusable. Grey rows.'
+},
+{
+partId: 'control-arm', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2025, y1: 2025,
+title: 'Control Arms — 2025 GMC Yukon (5.3L / 6.2L V8 — Numbers HELD)',
+oemBrand: 'GM Genuine Parts', oemPart: 'Control arm (each, by corner/VIN) — numbers HELD',
+rows: [
+{ brand: 'GM Genuine Parts', part: 'Control arm (each, by corner/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine Parts', part: 'Control arm (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no control-arm, bushing or ball-joint part number for the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. Arms are corner- and suspension-system-specific: confirm by corner, suspension system and VIN, and align after replacement. <b>VERIFIED for 2025 context:</b> the genuine 2025 Owner Manual (GMNA-17942154, p.411), read first-hand this run, gives the wheel-off figure this work ends with — <b>wheel nut torque 140 lb ft</b>. The book prints no suspension design specification, so none is claimed for 2025 here. <b>Carried, labelled:</b> the live 2026 Yukon layer verifies independent suspension front and rear for 2026 from GMC Pressroom 2026 specifications and holds these same arm numbers on that basis — that design verification is a 2026 fact, carried as corroboration only and NOT asserted for the 2025 truck on this entry. Grey rows are placeholders only.'
+}
+], [13575,25628]);
+RPF_REGISTER("g|1439", [
+{
+partId: 'transmission-fluid', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
+title: 'Transmission Fluid — 2025 Volvo XC90 8-Speed Geartronic (SPLIT: B5/B6 AW-2 vs T8 AW-1)',
+oemBrand: 'Volvo spec', oemPart: 'B5/B6: AW-2 — T8: AW-1 (identify by powertrain, both book-printed)',
+rows: [
+{ brand: 'Volvo spec', part: 'Volvo AW-2 or AW-1 ATF by powertrain', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo spec', part: 'Volvo AW-2 or AW-1 ATF by powertrain', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The two 2025 books SPLIT the fluid, each read first-hand this run: mild hybrid book printed p.412 — <b>prescribed transmission fluid AW-2</b>; plug-in hybrid book printed p.440 — <b>prescribed transmission fluid AW-1</b>. Both books add that under normal driving conditions the fluid does not need to be changed during the service life of the gearbox, though adverse conditions may require it. <b>Both fluids shown on purpose:</b> AW-1 and AW-2 are not interchangeable on a guess — the powertrain on the badge decides, and the live 2016-2024 transmission entry\'s code-based warning stands. No capacity or bottle number is printed in either book, so both stay held. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Volvo', model: 'XC60', y0: 2025, y1: 2025,
+title: 'Transmission Fluid — 2025 Volvo XC60 8-Speed Geartronic (SPLIT: B5/B6 AW-2 vs T8 AW-1)',
+oemBrand: 'Volvo spec', oemPart: 'B5/B6: AW-2 — T8: AW-1 (identify by powertrain, both book-printed)',
+rows: [
+{ brand: 'Volvo spec', part: 'Volvo AW-2 or AW-1 ATF by powertrain', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo spec', part: 'Volvo AW-2 or AW-1 ATF by powertrain', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The two 2025 books SPLIT the fluid, each read first-hand this run: mild hybrid book printed p.386 — <b>prescribed transmission fluid AW-2</b>; plug-in hybrid book printed p.409 — <b>prescribed transmission fluid AW-1</b>. Both books add that under normal driving conditions the fluid does not need to be changed during the service life of the transmission, though adverse conditions may require it. <b>Both fluids shown on purpose:</b> AW-1 and AW-2 are not interchangeable on a guess — the powertrain on the badge decides, matching the gearbox split already carried in the live 2018-2024 transmission entry (TG-81SC / AW-1 vs AWF8G45 / AW-2). No capacity or bottle number is printed in either 2025 book, so both stay held. Grey rows.'
+}
+], [15362,15541]);
+RPF_REGISTER("g|1445", [
+{
+partId: 'ac-desiccant', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'A/C Desiccant Bag — 2025 Tesla Model 3 (Heat Pump Car — Bag Number HELD)',
+oemBrand: 'Tesla spec', oemPart: 'Desiccant bag, heat pump system — bag part number HELD',
+rows: [
+{ brand: 'Tesla spec', part: 'Desiccant bag (number held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla spec', part: 'Desiccant bag (number held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Carried with disclosure from this catalogs Model 3-by-name verification (Tesla A/C recovery and recharge procedure in the live 2017-2023 entry): replace the desiccant bag when refrigerant is extracted if it has not been done within the heat-pump interval (<b>4 years</b> on heat-pump cars), and also whenever the system was left open to the environment for an extended time; weigh the old bag per the Tesla procedure to account for trapped oil. The 2025 car is a heat-pump car, so the 6-year non-heat-pump interval never applies to it. Bag number held — no Tesla page read this run prints the Highland bag number. Grey rows.'
+},
+{
+partId: 'ac-desiccant', make: 'Tesla', model: 'Model Y', y0: 2025, y1: 2025, motor: 'Electric',
+title: 'A/C Desiccant Bag — 2025 Tesla Model Y (Heat Pump — Bag Number HELD)',
+oemBrand: 'Tesla spec', oemPart: 'Desiccant bag, heat pump system — bag part number HELD',
+rows: [
+{ brand: 'Tesla spec', part: 'Desiccant bag, heat pump system — bag part number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla spec', part: 'Desiccant bag, heat pump system — bag part number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly: no Tesla page read this run prints the desiccant bag\'s own part number for the Model Y, in any year. <b>Verified 2025 service context (Tesla Model Y Service Manual procedures, read first-hand):</b> the bag lives in the <b>accumulator</b>, is removed and replaced as its own Desiccant (Remove and Replace) procedure, and a <b>new desiccant is installed as part of compressor replacement and of an A/C system flush for unknown oil quantity</b> — treat a compressor failure or an opened/contaminated system as a bag job too, not a compressor-only job. Weigh the old bag per Tesla procedure to account for trapped oil. No replacement interval is headlined here: no 2025 Model Y primary page read this run prints one, and the Model 3 interval is not imported across models. Order by VIN. Grey rows.'
+}
+], [15424,25478]);
+RPF_REGISTER("g|1624", [
+{
+partId: 'cabin-air-filter', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Ram 2500 (Replace Every 12,000 Miles, Behind the Glove Box — Number HELD, Interval Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Mopar spec', oemPart: 'Cabin air filter — number HELD (see companion)',
+rows: [
+{ brand: 'Mopar spec', part: 'Cabin air filter — number HELD (see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Cabin air filter — number HELD (see companion)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Service fact <b>verified for 2026, number held</b>: BOTH Maintenance Plans of the genuine 2026 manual (gas p.289, diesel p.293 area) carry <b>\'Replace the cabin air filter — to be replaced every 12,000 miles (19,000 km)\'</b>, and the replacement procedure (pp.302-303) places it <b>behind the glove compartment</b>. The 2026 book prints <b>no cabin-filter part number</b>, so the 2019-2024 number in this catalog (68406048AA) is NOT carried into 2026 scope — confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ram', model: '3500', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Ram 3500 (Replace Every 12,000 Miles, Behind the Glove Box — Number HELD, Interval Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Mopar spec', oemPart: 'Cabin air filter — number HELD (see companion)',
+rows: [
+{ brand: 'Mopar spec', part: 'Cabin air filter — number HELD (see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Cabin air filter — number HELD (see companion)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Service fact <b>verified for 2026, number held</b>: BOTH Maintenance Plans of the genuine 2026 manual (gas p.289, diesel p.293 area) carry <b>\'Replace the cabin air filter — to be replaced every 12,000 miles (19,000 km)\'</b>, and the replacement procedure (pp.302-303) places it <b>behind the glove compartment</b>, arrow pointing toward the floor, never removed with the blower running. The 2026 book prints <b>no cabin-filter part number</b>, so the 2019-2024 number in this catalog (68406048AA) is NOT carried into 2026 scope — confirm by VIN. Grey rows are placeholders only.'
+}
+], [19537,19580]);
+RPF_REGISTER("g|1651", [
+{
+partId: 'fuel-filler-cap', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Fuel and DEF Fillers — 2026 GMC Sierra 2500HD Duramax (Capped Diesel Filler, Blue DEF Cap Behind the Fuel/DEF Door — Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GMC spec', oemPart: 'Diesel filler cap plus blue DEF cap behind the fuel/DEF door — numbers HELD',
+rows: [
+{ brand: 'GMC spec', part: 'Diesel filler cap plus blue DEF cap behind the fuel/DEF door — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'Diesel filler cap plus blue DEF cap behind the fuel/DEF door — numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified for 2026</b>: the genuine 2026 Duramax supplement\'s DEF section (p.15) states <b>the blue DEF cap is behind the fuel/DEF door</b> and warns <b>do not remove the fuel and DEF caps at the same time</b> — the diesel truck HAS caps, and putting DEF in the fuel tank or diesel in the DEF tank is a costly error the shared door invites. <b>Split against the gasoline truck:</b> the L8T pickup is capless (live gasoline entry); the Duramax filler arrangement is this capped one. Cap numbers HELD by VIN. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'GMC', model: 'Sierra 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Fuel and DEF Fillers — 2026 GMC Sierra 3500HD Duramax (Capped Diesel Filler, Blue DEF Cap Behind the Fuel/DEF Door — Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GMC spec', oemPart: 'Diesel filler cap plus blue DEF cap behind the fuel/DEF door — numbers HELD',
+rows: [
+{ brand: 'GMC spec', part: 'Diesel filler cap plus blue DEF cap behind the fuel/DEF door — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'Diesel filler cap plus blue DEF cap behind the fuel/DEF door — numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified for 2026</b>: the genuine 2026 Duramax supplement\'s DEF section (p.15) states <b>the blue DEF cap is behind the fuel/DEF door</b> and warns <b>do not remove the fuel and DEF caps at the same time</b> — the diesel truck HAS caps, and putting DEF in the fuel tank or diesel in the DEF tank is a costly error the shared door invites. <b>Split against the gasoline truck:</b> the L8T pickup is capless (own entry); chassis-cab and box-delete diesel trucks follow the supplement together with the manual\'s chassis-cab filling section. Cap numbers HELD by VIN. Grey rows.'
+}
+], [19652,19826]);
+RPF_REGISTER("g|1826", [
+{
+partId: 'radiator', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
+title: 'Radiator — 2026 Volvo XC40 B4 / B5 — HELD (No Primary Number Verified)',
+oemBrand: 'Volvo spec', oemPart: 'Radiator (by VIN) — 2026 number HELD',
+rows: [
+{ brand: 'Volvo spec', part: 'Radiator (by VIN) — 2026 number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo spec', part: 'Radiator (by VIN) — 2026 number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Volvo primary source read this run pins a radiator part number to the 2026 XC40. No number is printed rather than guessed; confirm by VIN, and note the mild-hybrid car\'s charge-air and low-temperature cooling hardware are separate parts again from the main radiator. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
+title: 'Radiator — 2026 Subaru BRZ — HELD (No Primary Number Verified)',
+oemBrand: 'Subaru spec', oemPart: 'Radiator (by VIN) — 2026 number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Radiator (by VIN) — 2026 number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Radiator (by VIN) — 2026 number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
+}
+], [22748,22797]);

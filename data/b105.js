@@ -1,0 +1,760 @@
+RPF_REGISTER("g|34", [
+{
+partId: 'cabin-air-filter', make: 'Jeep', model: 'Grand Cherokee', y0: 2014, y1: 2020,
+title: 'Cabin Air Filter — 2014–2020 Jeep Grand Cherokee',
+oemBrand: 'Mopar (OEM)', oemPart: '68079487AB',
+rows: [
+{ brand: 'Mopar', part: '68079487AB', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/133695937081?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'A-Premium', part: '68079487AB', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BQVVBPS3?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '24017', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407349469668?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The current number supersedes 68079487AA. The filter sits behind the glove box and swaps out in minutes with no tools.'
+},
+{
+partId: 'cabin-air-filter', make: 'Dodge', model: 'Durango', y0: 2014, y1: 2020,
+title: 'Cabin Air Filter — 2014–2020 Dodge Durango (3.6L V6)',
+oemBrand: 'Mopar (OEM)', oemPart: '68079487AB',
+rows: [
+{ brand: 'Mopar', part: '68079487AB', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68079487AB+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'A-Premium', part: '68079487AB', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BQVVBPS3?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '24017', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24017+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MANN-FILTER', part: 'CU 27 008', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+27+008+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The current number is <b>68079487AB</b> (supersedes 68079487AA) — WIX and MANN-FILTER cross data both name the Durango for it. The filter sits behind the glove box and swaps out in minutes with no tools.'
+},
+{
+partId: 'cabin-air-filter', make: 'Dodge', model: 'Durango', engine: '3.6L V6', y0: 2021, y1: 2024,
+title: 'Cabin Air Filter — 2021–2024 Dodge Durango 3.6L V6 (Mopar 68079487AB)',
+oemBrand: 'Mopar (OEM)', oemPart: '68079487AB',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68079487AB', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: '68079487AB', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The filter sits behind the glove box and swaps in minutes with no tools; the 2022 manual warns not to remove it with the vehicle running or the ignition in ACC / ON/RUN. <b>68079487AB</b> (supersedes 68079487AA) is carried from this catalog\'s existing verified Durango cabin-filter entry (2014–2020 scope); WIX and MANN-FILTER cross data in that entry name the Durango for it, and OE-reference data read this pass lists the 68079487 family for Durango 2011–2025. Confirm by the number on the old filter before ordering. No verified specific listing yet — grey rows.'
+}
+], [52,373,8641]);
+RPF_REGISTER("g|89", [
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'Edge', y0: 2015, y1: 2016,
+title: 'Engine Air Filter — 2015–2016 Ford Edge (2.0L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1912', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter in the engine airbox. Ford\'s 2015–2016 manual tables list Motorcraft <b>FA-1912</b> (no "A") for the 2.0L. No aftermarket number for this filter is verified from a maker catalog yet, so only the genuine row is shown. The 2019+ cars take the revised FA-1912A — see that entry.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'Fusion', engine: '1.5L EcoBoost', y0: 2017, y1: 2018,
+title: 'Engine Air Filter — 2017–2018 Ford Fusion (1.5L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1912', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter in the engine airbox. Ford\'s 2017 and 2018 Fusion manuals list Motorcraft <b>FA-1912</b> (no \'A\') for the 1.5L EcoBoost. The 2019–2020 cars take the revised FA-1912A — see that entry. No aftermarket number is verified from a maker catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'Fusion', engine: '2.5L', y0: 2018, y1: 2018,
+title: 'Engine Air Filter — 2018 Ford Fusion (2.5L)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1912',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1912', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1912+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter in the engine airbox. Ford\'s 2018 Fusion manual lists Motorcraft <b>FA-1912</b> (no \'A\') for the 2.5L. The 2019–2020 cars take the revised FA-1912A — see that entry. <b>Hybrid warning:</b> the Fusion Hybrid takes FA-1911, a different filter — this entry is the gasoline 2.5L only.'
+}
+], [229,314,320]);
+RPF_REGISTER("g|236", [
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Express', engine: '6.0L V8', y0: 2019, y1: 2020,
+title: 'Engine Air Filter — 2019–2020 Chevrolet Express (6.0L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3221C',
+rows: [
+{ brand: "ACDelco", part: "A3221C", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'the 2020 Chevrolet Express owner\'s manual (GMNA 13882570), read directly — its Maintenance Replacement Parts table lists the 6.0L V8 engine air filter as GM <b>84000015</b> / ACDelco <b>A3221C</b>. <b>Trap:</b> the 4.3L V6 takes A3228C — a different element.'
+},
+{
+partId: 'engine-air-filter', make: 'GMC', model: 'Savana', engine: '6.0L V8', y0: 2019, y1: 2020,
+title: 'Engine Air Filter — 2019–2020 GMC Savana (6.0L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3221C',
+rows: [
+{ brand: "ACDelco", part: "A3221C", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'the 2019 GMC Savana owner\'s manual (GMNA 12146167), read directly — its Maintenance Replacement Parts table lists the 6.0L V8 engine air filter as GM <b>84000015</b> / ACDelco <b>A3221C</b>. <b>Trap:</b> the 4.3L V6 takes A3228C — a different element.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Express', engine: '6.6L V8', y0: 2021, y1: 2022,
+title: 'Engine Air Filter — 2021–2022 Chevrolet Express (6.6L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3221C',
+rows: [
+{ brand: "ACDelco", part: "A3221C", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The 2022 Express owner’s manual, read directly, lists GM <b>84000015</b> / ACDelco <b>A3221C</b> for the 6.6L V8 — the one part carried over from the old 6.0L, whose six-screw housing the 6.6L kept for 2021–2022. <b>Trap:</b> from 2023 the 6.6L converges on A3228C — do not carry A3221C past 2022.'
+},
+{
+partId: 'engine-air-filter', make: 'GMC', model: 'Savana', engine: '6.6L V8', y0: 2021, y1: 2022,
+title: 'Engine Air Filter — 2021–2022 GMC Savana (6.6L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3221C',
+rows: [
+{ brand: "ACDelco", part: "A3221C", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+A3221C+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "GM (OEM)", part: "84000015", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+(OEM)+84000015+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WA10836", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA10836+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The 2022 Savana owner’s manual, read directly, lists GM <b>84000015</b> / ACDelco <b>A3221C</b> for the 6.6L V8 — the one part carried over from the old 6.0L, whose six-screw housing the 6.6L kept for 2021–2022. <b>Trap:</b> from 2023 the 6.6L converges on A3228C — do not carry A3221C past 2022.'
+}
+], [1031,1037,1050,1056]);
+RPF_REGISTER("g|363", [
+// Batch 220 — built 2026-12-07 (see batch220-entries.txt).
+{
+partId: 'oil-filter', make: 'Genesis', model: 'GV80', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Oil Filter — 2021–2025 Genesis GV80 (2.5L Turbo)',
+oemBrand: 'Hyundai/Genesis (OEM)', oemPart: '26350-2T000',
+rows: [
+{ brand: 'Hyundai/Genesis (OEM)', part: '26350-2T000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai/Genesis (OEM)', part: '26350-2T000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cartridge service kit for the longitudinal 2.5T — Genesis <b>26350-2T000</b>, named for the GV80 in Smartstream FR service coverage. Engine oil: <b>0W-30 API SP / ILSAC GF-6, 6.5 qt</b> per the GV80 manual. <b>Rejected:</b> 26320-2R000 — its manufacturer cross proves it only for the transverse Santa Fe/Sorento 2.5T, not this car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Genesis', model: 'GV70', engine: '2.5L Turbo', y0: 2022, y1: 2025,
+title: 'Oil Filter — 2022–2025 Genesis GV70 (2.5L Turbo)',
+oemBrand: 'Hyundai/Genesis (OEM)', oemPart: '26350-2T000',
+rows: [
+{ brand: 'Hyundai/Genesis (OEM)', part: '26350-2T000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai/Genesis (OEM)', part: '26350-2T000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cartridge service kit — Genesis <b>26350-2T000</b>, named for the GV70 2.5T in GV70-specific fitment coverage (Go-Parts GV70 2.5L G4KR coverage and 2021–2025 G80/GV80/GV70 Smartstream FR coverage), and already catalogued in this Finder for the longitudinal GV80 2.5T from Smartstream FR service coverage. Engine oil: <b>0W-30 full synthetic, 6.5 qt</b> per the GV70 owner manual. <b>Trap:</b> the transverse 26350-2S000 does NOT fit this longitudinal car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Genesis', model: 'GV80', engine: '2.5L Turbo', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Genesis GV80 (2.5L Turbo — Carried, Verified for 2021–2025 GV80 Only)',
+oemBrand: 'Hyundai/Genesis (OEM)', oemPart: '26350-2T000',
+rows: [
+{ brand: 'Hyundai/Genesis (OEM)', part: '26350-2T000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai/Genesis (OEM)', part: '26350-2T000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> cartridge service kit for the longitudinal 2.5T — Genesis <b>26350-2T000</b>, named for the GV80 in Smartstream FR service coverage in this catalog. <b>Rejected, as before:</b> 26320-2R000 — its manufacturer cross proves it only for the transverse Santa Fe/Sorento 2.5T, not this car. Grey rows are placeholders only.'
+}
+], [2114,2343,21533]);
+RPF_REGISTER("g|413", [
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2019,
+title: 'Transmission Fluid (ATF-Type 3.1) — 2018–2019 Honda Odyssey (3.5L V6, 9-Speed — LX / EX / EX-L only)',
+oemBrand: 'Honda (OEM)', oemPart: '08200-9017 (ATF-Type 3.1)',
+rows: [
+{ brand: 'Honda (OEM)', part: '08200-9017', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '08200-9017', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>BOTH-DESIGNS / TRIM NOTE — 2018–2019 LX / EX / EX-L ONLY:</b> those trims have the <b>ZF 9HP 9-speed</b> and take <b>Honda ATF-Type 3.1</b>, quart <b>08200-9017</b> (bottle catalog-verified on the Passport / Pilot 9-speed entries). The fluid follows the gearbox, not the model year: 2018–2019 <b>Touring and Elite</b> have the 10-speed and take ATF-Type 2.0 (08200-9015, separate entry), and every 2020–2025 Odyssey is 10-speed / Type 2.0. The two fluids are <b>NOT interchangeable</b> and must never be mixed. <b>Warning:</b> one secondary source found in this pass swapped that mapping — the manual-based mapping here is the one that matches Honda\'s own Pilot / Passport documentation already in this catalog. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Acura', model: 'MDX', y0: 2016, y1: 2020,
+title: 'Automatic Transmission Fluid — 2016–2020 Acura MDX (9-Speed, ATF-Type 3.1)',
+oemBrand: 'Acura (OEM)', oemPart: '08200-9017 (ATF-Type 3.1)',
+rows: [
+{ brand: 'Acura (OEM)', part: '08200-9017', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM)', part: '08200-9017', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Each year manual read individually, 2016 through 2020: <b>Acura ATF-TYPE 3.1 or higher, change 3.5 US qt (3.3 L)</b>; the Type 3.1 bottle is <b>08200-9017</b>, already catalog-verified in this Finder. Manuals warn mixing or a lower-spec fluid can damage the transmission. <b>Traps:</b> DW-1 is the 2014-2015 6-speed fluid, ATF-Type 2.0 is the 2022+ 10-speed fluid — neither goes in this 9-speed. Sport Hybrid has no conventional automatic and is not covered. No verified specific listing yet — grey rows.'
+}
+], [2377,9369]);
+RPF_REGISTER("g|424", [
+{
+partId: 'rear-brake-rotors', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+title: 'Rear Brake Rotors — 2017–2024 Volvo S90',
+oemBrand: 'Volvo (OEM)', oemPart: '31423721 (302 mm) / 31400778 (320 mm) — pick your disc size below',
+rows: [
+{ brand: 'Brembo', part: '08.D249.11 (302 mm solid)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: '08.D249.11 (302 mm solid)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Volvo (OEM)', part: '31423721', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which rear discs does your S90 have? (disc size)',
+helpText: 'The S90 rear brake comes in two sizes that do NOT interchange: a 302 mm SOLID disc and a 320 mm VENTED disc. Measure the rear disc diameter across the face — about 302 mm or about 320 mm settles it; vented-vs-solid is visible through the wheel. The rear PADS come in two families either way (see the rear pads entry); the discs are not interchangeable.',
+options: [
+{ label: '302 mm solid disc', useEntry: true },
+{ label: '320 mm vented disc', oemBrand: 'Volvo (OEM)', oemPart: '31400778',
+rows: [
+{ brand: 'Brembo', part: '09.C938.11', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: '09.C938.11', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Volvo (OEM)', part: '31400778', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Brembo', part: '09.C938.11 (rear rotor, sold each — order 2 for both sides; 320 mm, 2.0L entries only)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-disc%2Fbrembo%2Fbr09c93811' }
+],
+note: 'The 320 × 20 mm VENTED rear disc (minimum thickness 17.5 mm), OE <b>31400778</b> (family 31471816) — Brembo catalog data ties those OE numbers to its <b>09.C938.11</b> and fits it to the S90 II by name. <b>Warning:</b> the XC60\'s 320 mm rear disc is 31400779 / Brembo 09.C939.11 — a DIFFERENT disc; do not copy the XC60 number across.' }
+]
+},
+companion: 'The <b>302 × 12 mm SOLID</b> rear disc, OE <b>31423721</b> — Brembo catalog data heads its <b>08.D249.11</b> with exactly that OE number and fits it to the <b>S90 II</b> by name. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+title: 'Rear Brake Rotors — 2017–2024 Volvo V90 / V90 Cross Country',
+oemBrand: 'Volvo (OEM)', oemPart: '31423721 (302 mm) / 31400778 (320 mm) — pick your disc size below',
+rows: [
+{ brand: 'Brembo', part: '08.D249.11 (302 mm solid)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: '08.D249.11 (302 mm solid)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Volvo (OEM)', part: '31423721', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which rear discs does your V90 have? (disc size)',
+helpText: 'The V90 rear brake comes in two sizes that do NOT interchange: a 302 mm SOLID disc and a 320 mm VENTED disc. Measure the rear disc diameter across the face — about 302 mm or about 320 mm settles it; vented-vs-solid is visible through the wheel. The rear PADS come in two families either way (see the rear pads entry); the discs are not interchangeable.',
+options: [
+{ label: '302 mm solid disc', useEntry: true },
+{ label: '320 mm vented disc', oemBrand: 'Volvo (OEM)', oemPart: '31400778',
+rows: [
+{ brand: 'Brembo', part: '09.C938.11', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: '09.C938.11', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Volvo (OEM)', part: '31400778', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Brembo', part: '09.C938.11 (rear rotor, sold each — order 2 for both sides; 320 mm, 2.0L entries only)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-disc%2Fbrembo%2Fbr09c93811' }
+],
+note: 'The 320 × 20 mm VENTED rear disc (minimum thickness 17.5 mm), OE <b>31400778</b> — Brembo catalog data ties that OE number to its <b>09.C938.11</b> and fits it to the V90 II Estate by name. <b>Warning:</b> the XC60\'s 320 mm rear disc is 31400779 / Brembo 09.C939.11 — a DIFFERENT disc; do not copy the XC60 number across.' }
+]
+},
+companion: 'The <b>302 × 12 mm SOLID</b> rear disc, OE <b>31423721</b> — Brembo catalog data heads its <b>08.D249.11</b> with exactly that OE number and fits it to the <b>V90 II Estate</b> by name. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+}
+], [2467,2512]);
+RPF_REGISTER("g|450", [
+{
+partId: 'brake-fluid', make: 'Alfa Romeo', model: 'Giulia', y0: 2017, y1: 2024,
+title: 'Brake Fluid — 2017–2024 Alfa Romeo Giulia (DOT 4, MS.90039)',
+oemBrand: 'Alfa Romeo spec', oemPart: 'DOT 4 MS.90039',
+rows: [
+{ brand: 'Alfa Romeo spec', part: 'DOT 4 MS.90039', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Alfa Romeo spec', part: 'DOT 4 MS.90039', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>DOT 4, MS.90039</b>, from the owner\'s-manual chassis-fluids tables (identical for the 2.0 and 2.9). Hydraulic circuit ~0.9 qt. <b>Note:</b> performance shops recommend DOT 4 LV — the manual says DOT 4 MS.90039, and the manual governs here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Alfa Romeo', model: 'Stelvio', y0: 2018, y1: 2024,
+title: 'Brake Fluid — 2018–2024 Alfa Romeo Stelvio (DOT 4, MS.90039)',
+oemBrand: 'Alfa Romeo spec', oemPart: 'DOT 4 MS.90039',
+rows: [
+{ brand: 'Alfa Romeo spec', part: 'DOT 4 MS.90039', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Alfa Romeo spec', part: 'DOT 4 MS.90039', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>DOT 4, MS.90039</b>, from the owner\'s-manual chassis-fluids tables (identical for the 2.0 and 2.9). Hydraulic circuit ~0.9 qt. <b>Note:</b> performance shops recommend DOT 4 LV — the manual says DOT 4 MS.90039, and the manual governs here. No verified specific listing yet — grey rows.'
+}
+], [2591,2592]);
+RPF_REGISTER("g|474", [
+{
+partId: 'transfer-case-fluid', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2025,
+title: 'Transfer Case Fluid — 2022–2025 Nissan Frontier 4WD (ATF D3M, 1.5 L)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN ATF D3M',
+rows: [
+{ brand: 'Nissan spec', part: 'ATF D3M', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'ATF D3M', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — 4WD trucks only: the transfer case takes <b>Genuine NISSAN ATF D3M</b> or equivalent, <b>1.5 L / 1-5/8 qt</b>, per the 2022 Owner\'s Manual, which warns other fluids may reduce transfer durability and cause internal damage. It is an ATF fill, NOT gear oil — do not use the differential oils above here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Nissan', model: 'Titan', y0: 2017, y1: 2024,
+title: 'Transfer Case Fluid — 2017–2024 Nissan Titan 4WD (ATF D3M, 1.5 L)',
+oemBrand: 'Nissan spec', oemPart: 'Genuine NISSAN ATF D3M',
+rows: [
+{ brand: 'Nissan spec', part: 'ATF D3M', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'ATF D3M', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — 4WD trucks only: the transfer case takes <b>Genuine NISSAN ATF D3M</b> or equivalent, <b>1.5 L / 1-5/8 qt</b> for the regular Titan (Titan XD 1.8 L / 1-7/8 qt), per the 2017, 2020 and 2023 Owner\'s Manuals. It is an ATF fill, NOT gear oil — do not use the differential oil here, and ignore any listing claiming this case takes Matic S; three manuals say D3M. No verified specific listing yet — grey rows.'
+}
+], [2835,2850]);
+RPF_REGISTER("g|584", [
+{
+partId: 'brake-fluid', make: 'Acura', model: 'ADX', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Acura ADX (Acura Heavy Duty DOT 3 specified — DOT 4 is temporary-only)',
+oemBrand: 'Acura spec', oemPart: 'Acura Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Acura spec', part: 'DOT 3 brake fluid (Acura Heavy Duty)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura spec', part: 'DOT 3 brake fluid (Acura Heavy Duty)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>read the split carefully: DOT 3 is the specified fluid on this car, not one of two equals.</b> The ADX Owner\'s Manual (p. 374) states: \' <b>Specified fluid: Acura Heavy Duty Brake Fluid DOT 3. If the specified brake fluid is not available, you should use only DOT 3 or DOT 4 fluid from a sealed container as a temporary replacement</b>\', and \' <b>Brake fluid marked DOT 5 is not compatible with your vehicle\'s braking system</b>\'. So DOT 4 is a temporary top-up allowance, not the fill spec — flush and fill with DOT 3. Service timing: the Maintenance Minder flags brake fluid (item 7), and if no message appears within 36 months of a reset, the manual says to <b>change the brake fluid every 3 years</b>. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'Brake Fluid — 2015–2020 Acura TLX (DOT 3)',
+oemBrand: 'Acura spec', oemPart: 'Acura Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Acura spec', part: 'DOT 3 brake fluid (Acura Heavy Duty)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura spec', part: 'DOT 3 brake fluid (Acura Heavy Duty)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the TLX manual\'s Specifications list the specified brake fluid as <b>Acura Heavy Duty Brake Fluid DOT 3</b>. It is DOT 3, not DOT 4 — listings presenting DOT 4 as this car\'s factory spec are not verified here. The 2021–2025 brake-fluid spec is <b>held</b> with the rest of that manual\'s fluid table. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Acura', model: 'Integra', y0: 2023, y1: 2025,
+title: 'Brake Fluid — 2023–2025 Acura Integra (Acura Heavy Duty DOT 3)',
+oemBrand: 'Acura (OEM spec)', oemPart: 'Acura Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Acura (OEM spec)', part: 'Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM spec)', part: 'Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Integra\'s Specifications name <b>Acura Heavy Duty Brake Fluid DOT 3</b> as the specified brake/clutch fluid; on manual cars the same reservoir serves the clutch. The manual allows DOT 3 or DOT 4 from a sealed container only as a temporary replacement and says to flush and refill with Acura Heavy Duty DOT 3 as soon as possible, because non-Acura fluid can corrode the system. <b>DOT 5 is never compatible</b> with this braking system. If a Maintenance Minder display for brake fluid does not appear within 36 months, the manual says to change the fluid every 3 years. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Acura', model: 'ILX', y0: 2016, y1: 2022,
+title: 'Brake Fluid — 2016–2022 Acura ILX (DOT 3)',
+oemBrand: 'Acura (OEM)', oemPart: 'Acura Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Acura (OEM)', part: 'Heavy Duty DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM)', part: 'Heavy Duty DOT 3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The ILX manuals specify <b>Acura Heavy Duty Brake Fluid DOT 3</b>; DOT 3 or DOT 4 from a sealed container is allowed only as a temporary substitute, never DOT 5. Replace every 3 years regardless of the Maintenance Minder. No verified specific listing yet — grey rows.'
+},
+{
+"partId": "brake-fluid",
+"make": "Acura",
+"model": "Integra Type S",
+"y0": 2024,
+"y1": 2025,
+"title": "Brake Fluid — 2024–2025 Acura Integra Type S (2.0L Turbo)",
+"oemBrand": "Acura spec",
+"oemPart": "Acura Heavy Duty Brake Fluid DOT 3",
+"rows": [
+{
+"brand": "Acura Heavy Duty",
+"part": "Brake Fluid DOT 3",
+"price": "—",
+"where": "Amazon",
+"nolisting": true
+},
+{
+"brand": "Acura Heavy Duty",
+"part": "Brake Fluid DOT 3",
+"price": "—",
+"where": "eBay",
+"nolisting": true
+}
+],
+"companion": "Verified in the Acura owner manual specifications: specified brake and clutch fluid is Acura Heavy Duty Brake Fluid DOT 3. Buy the Acura-labelled DOT 3, not a generic DOT 4 or DOT 5 product, unless the manual temporary-substitute wording is followed and the system is refilled with the specified fluid afterwards. No verified specific listing yet — grey rows."
+},
+{
+partId: 'brake-fluid', make: 'Acura', model: 'RDX', engine: '3.5L V6', y0: 2013, y1: 2018,
+title: 'Brake Fluid — 2013–2018 Acura RDX (Acura Heavy Duty DOT 3)',
+oemBrand: 'Acura', oemPart: 'Acura Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Acura', part: 'DOT 3 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura', part: 'DOT 3 brake fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Specified in every manual read. DOT 5 silicone is never a substitute. No capacity printed in specifications — none invented here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Acura', model: 'Integra Type S', y0: 2024, y1: 2024,
+title: 'Brake Fluid — 2024 Acura Integra Type S (Acura DOT 3, Never DOT 5)',
+oemBrand: 'Acura spec', oemPart: 'Acura Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Acura spec', part: 'Acura Heavy Duty DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura spec', part: 'Acura Heavy Duty DOT 3', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Specifications and Brake/Clutch section: <b>Acura Heavy Duty Brake Fluid DOT 3</b>. <b>DOT 5 is not compatible and can cause extensive damage.</b> If specified fluid is unavailable, only DOT 3 or DOT 4 from a sealed container as a temporary replacement, then flush and refill with Acura DOT 3 as soon as possible. Level at/below MIN means dealer inspection for leaks or worn pads. A 3-year replacement line was seen only in other-model search results this run, so no interval is printed here. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Acura', model: 'RDX', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Acura RDX (Acura Heavy Duty Brake Fluid DOT 3)',
+oemBrand: 'Acura (OEM)', oemPart: 'Acura Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Acura (OEM)', part: 'Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura (OEM)', part: 'Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 RDX Owner Manual pp.597 and 689, read first-hand: specified fluid is <b>Acura Heavy Duty Brake Fluid DOT 3</b>; level sits between the <b>MIN and MAX marks</b> on the reserve tank, and a level at or below MIN means dealer inspection for leaks or worn pads. P.597 notice: <b>DOT 5 is not compatible</b> and can cause extensive damage; if the specified fluid is unavailable, <b>DOT 3 or DOT 4 from a sealed container is a temporary replacement only</b>, with a flush and refill to the specified fluid as soon as possible. P.583: Maintenance Minder sub item 7 replaces brake fluid, and if that message has not appeared within 36 months of the last reset, change it <b>every 3 years</b>. Bottle number not printed — HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Acura', model: 'RDX', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Acura RDX (DOT 3 Verified for 2026 in the 2026 Owner\'s Manual; No Quantity Printed)',
+oemBrand: 'Acura', oemPart: 'Acura Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Acura', part: 'Acura Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura', part: 'Acura Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fluid <b>verified for 2026</b>: the 2026 owner\'s manual reproduction read this run specifies <b>Acura Heavy Duty Brake Fluid, a DOT 3 fluid</b>. <b>No quantity is printed here</b> — the reproduction\'s quantity line for this item was garbled (it repeated an engine-oil figure), so none is headlined rather than guessed. Honda service information names the DOT 3 bottle as 08798-9008 elsewhere in this catalog. DOT 4 from a sealed container is a temporary top-up only per the earlier manuals; never DOT 5 silicone. Grey rows.'
+}
+], [3520,3765,3967,4172,4447,9762,11387,14929,20319]);
+RPF_REGISTER("g|852", [
+{
+partId: 'power-steering-fluid', make: 'GMC', model: 'Terrain', y0: 2018, y1: 2024,
+title: 'Power Steering — Electric (No Hydraulic Fluid) — 2018–2024 GMC Terrain',
+oemBrand: 'GM spec', oemPart: 'Electric power steering — no power steering fluid',
+rows: [
+{ brand: 'GM spec', part: 'Electric power steering (no fluid)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Electric power steering (no fluid)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this Terrain steers with <b>electric power steering</b>: there is <b>no hydraulic power steering fluid, reservoir or pump to service</b> on the 2018–2024 car, and no steering-fluid line appears in the manuals\' Recommended Fluids tables. Heavy steering, a steering warning or assist that comes and goes is an electrical diagnosis (12V battery health first — a weak battery upsets assist on stop-start cars — then the EPS system), not a fluid top-up. <b>Trap:</b> do not add power steering fluid anywhere on this car, and do not order a pump from a previous-generation Terrain listing. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Equinox', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Power Steering — 2018–2022 Chevrolet Equinox (1.5L Turbo, Electric — No Fluid)',
+oemBrand: 'GM spec', oemPart: 'Electric power steering — no power steering fluid',
+rows: [
+{ brand: 'GM spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — there is nothing to buy, and the manual says so. The 2020 Equinox manual’s steering section states it directly: <b>“The vehicle has electric power steering. It does not have power steering fluid. Regular maintenance is not required.”</b> There is no reservoir, no fluid spec and no service number for this car — any listing selling power steering fluid for a 2018–2022 Equinox is selling a part this car does not use. Steering effort or noise complaints on this car are an electric-assist diagnosis, not a fluid top-off. Grey rows are placeholders only — no listing exists to verify.'
+}
+], [7101,7604]);
+RPF_REGISTER("g|897", [
+{
+partId: 'spark-plugs', make: 'Buick', model: 'Encore', engine: '1.4L Turbo (LE2)', y0: 2022, y1: 2022,
+title: 'Spark Plugs — 2022 Buick Encore (1.4L Turbo LE2 — ACDelco 41-156)',
+oemBrand: 'ACDelco (OEM)', oemPart: '41-156 (GM 12683541) — gap 0.60–0.70 mm (0.024–0.028 in), preset',
+rows: [
+{ brand: 'ACDelco (OEM)', part: '41-156 (GM 12683541)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (OEM)', part: '41-156 (GM 12683541)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'From this car\'s own book: the 2022 Encore manual (GMNA 15498924) lists <b>Spark Plugs 12683541 / 41-156</b>, LE2 VIN M only, gap <b>0.60–0.70 mm (0.024–0.028 in)</b>, preset — re-gapping is not recommended. <b>Flag/trap:</b> not the LUV 41-121 and not the 2016–2019 LE2 year-split plugs (41-123 / 41-153 / 41-157, already cataloged); the same 41-156 number appearing in an Encore GX book is a coincidence verified here from the original Encore\'s own manual, not an import. Four plugs. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2024, y1: 2024,
+title: 'Spark Plugs — 2024 Chevrolet Malibu 1.5L Turbo (GM 12683541 / 41-156)',
+oemBrand: 'ACDelco', oemPart: '41-156 — GM 12683541, gap 0.60-0.70 mm (0.024-0.028 in), preset',
+rows: [
+{ brand: 'ACDelco', part: '41-156', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: '41-156', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2024 manual pp.298,301: LFV VIN code T, <b>re-gapping not recommended</b>. This does NOT settle held 2022 dual-listing or unread 2023. No verified specific listing yet — grey rows.'
+}
+], [8965,9725]);
+RPF_REGISTER("g|1072", [
+{
+partId: 'engine-air-filter', make: 'Subaru', model: 'WRX', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Subaru WRX (Dry Element, Genuine; Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Air cleaner element — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Engine air filter (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Engine air filter (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.428: <b>dry type, do not clean or wash</b>; genuine SUBARU element, more often in extreme dust, never run with element removed (backfire flame stop). No number printed; 2022-2024 catalog number not carried into 2025. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Ridgeline', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Honda Ridgeline (Code 2; 15,000 mi Dusty; Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'Air cleaner element — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Air cleaner element (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Air cleaner element (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.471: Maintenance Minder <b>code 2 — replace air cleaner element, replace dust and pollen filter, inspect drive belt</b>; <b>dusty conditions: air cleaner every 15,000 miles (24,000 km)</b>. No element number on pages read and file entry ends 2023, so number HELD by VIN, not borrowed. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Subaru Forester 2.5L (UPR Faces Up; Number HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Air cleaner element — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Air cleaner element (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Air cleaner element (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.500-501: unsnap clips, pull cover rearward while lifting, clean case front and rear with damp cloth, projections into slits; <b>surface with UPR printed faces upward</b>. No element number printed; 2019-2024 element interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+}
+], [11971,12003,12077]);
+RPF_REGISTER("g|1171", [
+{
+partId: 'lug-nuts', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
+title: 'Lug Nuts — 2025 Mazda3 (80-108 ft-lbf Printed Range)',
+oemBrand: 'Mazda spec', oemPart: 'Lug nuts (set, by VIN) — thread/number HELD',
+rows: [
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — thread/number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — thread/number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.10-70: <b>108-147 N m (80-108 ft-lbf)</b> — Mazda prints a wide range, not one torque; use Mazda service guidance/consistent calibrated torque within it, never a generic 140. Rotation every 10,000 mi p.9-7, spare never in rotation pp.9-40/9-41. Thread, seat, wheel (16x6.5J vs 18x7J deck) and nut number HELD. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Mazda', model: 'CX-30', y0: 2025, y1: 2025,
+title: 'Lug Nuts — 2025 Mazda CX-30 (Torque RANGE 108-147 N·m / 80-108 ft·lbf)',
+oemBrand: 'Mazda spec', oemPart: 'Lug nuts (set, by VIN) — thread/number HELD',
+rows: [
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — thread/number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — thread/number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Tires 70070800: <b>108-147 N·m (12-14 kgf·m, 80-108 ft·lbf)</b>, one range for the car, no turbo-specific figure despite its higher front pressure. Mazda prints a RANGE — a lone chart number inside it may be usable but is not the book specification, and one outside it is wrong. Thread, seat and number HELD. Grey rows.'
+}
+], [12511,12857]);
+RPF_REGISTER("g|1208", [
+{
+partId: 'lug-nuts', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Nuts — 2025 Buick Enclave (140 lb ft / 190 Nm)',
+oemBrand: 'GM spec', oemPart: 'Wheel nuts (each / set) — thread/seat HELD',
+rows: [
+{ brand: 'GM spec', part: 'Wheel nuts (each / set) — thread/seat HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wheel nuts (each / set) — thread/seat HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.333: <b>wheel nut torque 140 lb ft (190 Nm)</b>; p.270 even tightening in proper sequence helps prevent brake pulsation; crisscross on spare installation p.308 area. Thread, seat and count-per-wheel not stated in pages read — HELD, do not import old-generation hardware. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Hyundai', model: 'Sonata', engine: '2.5L / 2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Nuts — 2025 Hyundai Sonata (79-94 lbf-ft / 107-127 Nm)',
+oemBrand: 'Hyundai spec', oemPart: 'Wheel nuts (each / set) — thread/seat HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Wheel nuts (each / set) — thread/seat HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Wheel nuts (each / set) — thread/seat HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.2-13: <b>wheel nut torque 79-94 lbf-ft (11-13 kgf-m, 107-127 N-m)</b> all printed sizes. Thread, seat, hex and count not stated in pages read — HELD, do not import fitment-site bolt pattern claims. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Nuts — 2025 Nissan Sentra (83 ft-lb / 113 Nm)',
+oemBrand: 'Nissan spec', oemPart: 'Wheel nuts (each / set) — thread/seat HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Wheel nuts (each / set) — thread/seat HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Wheel nuts (each / set) — thread/seat HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual flat-tire and wheels sections: <b>83 ft-lb (113 N·m)</b>. Thread, seat and steel-vs-aluminum nut split not stated in pages read — HELD; steel 16 in and aluminum cars both exist p.524, confirm by VIN. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Nuts — 2025 Cadillac Escalade (140 lb ft / 190 Nm)',
+oemBrand: 'GM spec', oemPart: 'Wheel nuts (each / set) — thread/seat HELD',
+rows: [
+{ brand: 'GM spec', part: 'Wheel nuts (each / set) — thread/seat HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wheel nuts (each / set) — thread/seat HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.420: <b>wheel nut torque 140 lb ft (190 Nm)</b>; p.343 even tightening in proper sequence helps prevent brake pulsation. Thread, seat and count not stated in pages read — HELD. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Cadillac', model: 'Escalade', y0: 2026, y1: 2026,
+title: 'Lug Nuts / Wheel Nuts — 2026 Cadillac Escalade (140 lb-ft / 190 Nm — Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'Wheel nuts (each / set) — thread/seat HELD',
+rows: [
+{ brand: 'GM spec', part: 'Wheel nuts (each / set) — thread/seat HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wheel nuts (each / set) — thread/seat HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.399) prints <b>wheel nut torque 190 Nm / 140 lb-ft</b>; tighten evenly in the proper sequence (also helps prevent brake pulsation). Thread, seat and count are not stated in the pages read — HELD. Grey rows.'
+}
+], [12985,13249,13283,13316,19427]);
+RPF_REGISTER("g|1305", [
+{
+partId: 'rear-shock-absorber', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Suspension bolts ch.9; 4WD rear driveline and different ride height p.10-2 mean 2WD/4WD shocks are not assumed same. No electronic suspension claimed for the US gas car in this book (that section appears in the hybrid book). Mounts and hardware audited, numbers HELD. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Toyota Corolla Gas Sedan',
+oemBrand: 'Toyota spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Sedan, 106.3 in wheelbase, 860 lb capacity weight p.386; rear suspension design not printed in this book, so no torsion-beam vs multilink claim made from memory. Grade/wheel splits and mounts HELD by VIN; hatchback interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Jeep', model: 'Compass', engine: '2.0L Turbo', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Jeep Compass',
+oemBrand: 'Mopar spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Mopar spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'RDM if equipped p.267; 200 lb tongue p.123 is the 4WD towing row only; chassis inspection pp.216-217. Damping, height and driveline/trailer/trim splits not printed, HELD by VIN. Mounts and hardware audited. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Subaru Crosstrek 2.5L (Double Wishbone)',
+oemBrand: 'Subaru spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Subaru specifications: <b>rear double wishbone, coil springs, dampers, stabilizer bar</b>. Wilderness height and tuning split applies at the rear too — <b>NEEDS CONFIRMATION</b> by trim/VIN. Mounts and hardware audited. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Subaru Crosstrek 2.0L Base (Double Wishbone)',
+oemBrand: 'Subaru spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Subaru specifications: <b>rear double wishbone, coil springs, dampers, stabilizer bar</b>. Standard-height Base only in this scope; Wilderness height/tuning parts are 2.5L-only and fenced. Mounts and hardware audited. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Honda Civic 2.0L',
+oemBrand: 'Honda spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Suspension inspection is Minder item 9 (p.653). Rear damper design, body-style and trim splits are not printed — <b>NEEDS CONFIRMATION</b> by VIN/body. Mounts and hardware audited. Grey rows. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Hyundai', model: 'Elantra', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Hyundai Elantra 2.0L (Coupled Torsion Beam)',
+oemBrand: 'Hyundai spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Hyundai USA 2025 specifications: the 2.0L cars use a <b>coupled torsion beam axle</b> at the rear — <b>the multi-link rear suspension is N Line only</b>, so a multi-link shock/link hardware sale on a 2.0L car is a wrong-part trap. Shock design and numbers are not printed and are HELD by VIN. Mounts and hardware audited. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Trax', motor: 'Gas', engine: '1.2L Turbo', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Chevrolet Trax 1.2L Turbo',
+oemBrand: 'GM spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'MPVI shock and strut inspection p.289; no rear suspension design or damping split is printed in the owner pages read. Numbers HELD by VIN and trim. Mounts and hardware audited with the pair. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Nissan', model: 'Altima', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Nissan Altima 2.5L (Numbers Held)',
+oemBrand: 'Nissan spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Axle and suspension parts are inspected per pp.492 and 495-507. Rear shock design, numbers and trim splits are not printed — HELD by VIN. FWD and AWD rear hardware sameness is <b>NEEDS CONFIRMATION</b>, never assumed across the drivetrain split. Mounts and hardware audited; replace in pairs. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Chevrolet Equinox 1.5L Turbo LSD (Number Held)',
+oemBrand: 'GM spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Rear suspension design and shock numbers are <b>not printed</b> in the owner book — HELD by VIN, with FWD vs AWD rear hardware sameness flagged <b>NEEDS CONFIRMATION</b> (AWD adds rear drive hardware, pp.300-301). Mounts and hardware audited. Pre-2025 shocks are a different generation and are never extended here. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Rear Shocks — 2025 Kia Sportage Gas (Number Held)',
+oemBrand: 'Kia spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Rear suspension design and shock numbers are <b>not printed</b> in the owner book — HELD by VIN, with FWD vs AWD rear hardware sameness flagged <b>NEEDS CONFIRMATION</b> (AWD adds the transfer case and rear drive, pp.9-7 fluids). Mounts and hardware audited. Pre-2025 shocks are a different generation fitment question and are never extended here on habit. Grey rows.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Kia', model: 'Sportage', engine: '2.5L', motor: 'Gas', y0: 2024, y1: 2024,
+title: 'Rear Shocks — 2024 Kia Sportage Gas (Number Held — CARRIED)',
+oemBrand: 'Kia spec', oemPart: 'Rear shock absorber (each / pair, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Rear shock absorber (each / pair, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — rear suspension design and shock numbers are <b>not printed</b> in the 2025 owner book — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book shock page was read first-hand this run</b>. FWD vs AWD rear hardware sameness is flagged <b>NEEDS CONFIRMATION</b> (AWD adds the transfer case, propeller shaft and rear drive). Mounts and hardware audited with the job. Pre-2023 (QL) shocks are a different generation and are never extended here on habit. Numbers HELD by drive and VIN. Grey rows.'
+}
+], [13714,13813,13882,13917,13951,13985,14008,14053,14154,14175,14203,25588]);
+RPF_REGISTER("g|1341", [
+{
+partId: 'engine-specs', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Mazda CX-5 2.5L Turbo (SKYACTIV-G 2.5T)',
+oemBrand: 'Mazda spec', oemPart: 'SKYACTIV-G 2.5T, 2,488.5 cc, 89.0 x 100.0 mm, 10.5:1',
+rows: [
+{ brand: 'Mazda spec', part: 'SKYACTIV-G 2.5T, 2,488.5 cc, 89.0 x 100.0 mm, 10.5:1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'SKYACTIV-G 2.5T, 2,488.5 cc, 89.0 x 100.0 mm, 10.5:1', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 CX-5 Owner Manual CX-5_8MR5-EA-24G Edition 2 (683 pp.; genuine US book via disclosed manua.ls mirror, Mazda USA direct PDF not retrieved) p.9-5: <b>SKYACTIV-G 2.5T — DOHC-16V in-line 4-cylinder, bore x stroke 89.0 x 100.0 mm (3.50 x 3.94 in), displacement 2,488.5 cc, compression ratio 10.5</b>. Same displacement and bore/stroke as the non-turbo engine, lower compression for boost — shared dimensions never make internal or boosted hardware interchangeable. Output figures are not printed in the owner book pages read and are not headlined here. <b>Fence:</b> the 13.0:1 non-turbo engine and Mexico-market rules are different scopes. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Mazda', model: 'CX-50', motor: 'Gas', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Mazda CX-50 2.5L Turbo (SKYACTIV-G 2.5T)',
+oemBrand: 'Mazda spec', oemPart: 'SKYACTIV-G 2.5T, 2,488.5 cc, 89.0 x 100.0 mm, 10.5:1',
+rows: [
+{ brand: 'Mazda spec', part: 'SKYACTIV-G 2.5T, 2,488.5 cc, 89.0 x 100.0 mm, 10.5:1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'SKYACTIV-G 2.5T, 2,488.5 cc, 89.0 x 100.0 mm, 10.5:1', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 CX-50 Owner Manual CX-50_8MW6-EA-24B Edition 1 (617 pp.; genuine US book via disclosed manua.ls mirror) p.10-62: <b>SKYACTIV-G 2.5T — DOHC-16V in-line 4-cylinder, bore x stroke 89.0 x 100.0 mm (3.50 x 3.94 in), displacement 2,488.5 cc, compression ratio 10.5</b>. Same displacement and bore/stroke as the non-turbo engine, lower compression for boost — shared dimensions never make internal or boosted hardware interchangeable. Output figures are not printed in the owner book and are not headlined here. <b>Fence:</b> the 13.0:1 non-turbo engine and the CX-50 Hybrid are different scopes. Grey rows.'
+}
+], [14109,14246]);
+RPF_REGISTER("g|1685", [
+{
+partId: 'drive-belt', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
+title: 'Drive Belt — 2026 Toyota Sequoia (Automatic Tension Verified for 2026 in the 2026 Owner\'s Manual; Belt Number HELD)',
+oemBrand: 'Toyota', oemPart: 'HELD — see companion (automatic tension verified for 2026)',
+rows: [
+{ brand: 'Toyota', part: 'HELD — see companion (automatic tension verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'HELD — see companion (automatic tension verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly, with the routing fact verified:</b> the genuine 2026 owner\'s manual\'s Engine table (OM0C087U, printed p.695, read first-hand this run) verifies <b>drive belt tension: automatic adjustment</b> on the V35A-FTS, but the manual prints <b>no belt part number and no routing diagram</b>, and no Toyota primary source read this run pinned a belt number to the 2026 Sequoia — so none is printed rather than guessed or borrowed from the Tundra. Confirm by VIN at a Toyota dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Toyota', model: 'Tundra', engine: '3.4L Twin-Turbo V6', motor: 'Gas', y0: 2026, y1: 2026,
+title: 'Drive Belt — 2026 Toyota Tundra Gas (Automatic Tension Verified for 2026 in the 2026 Owner\'s Manual; Belt Number HELD)',
+oemBrand: 'Toyota', oemPart: 'HELD — see companion (automatic tension verified for 2026)',
+rows: [
+{ brand: 'Toyota', part: 'HELD — see companion (automatic tension verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'HELD — see companion (automatic tension verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly, with the routing fact verified:</b> the genuine 2026 gas owner\'s manual\'s Engine table (OM0C084U, printed p.557, read first-hand this run) verifies <b>drive belt tension: automatic adjustment</b> on the V35A-FTS, but the manual prints <b>no belt part number and no routing diagram</b>, and no Toyota primary source read this run pinned a belt number to the 2026 gas Tundra — so none is printed rather than guessed. Confirm by VIN at a Toyota dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Toyota', model: 'Tundra', engine: '3.4L Twin-Turbo V6', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Drive Belt — 2026 Toyota Tundra Hybrid (Automatic Tension Verified for 2026 in the 2026 Owner\'s Manual; Belt Number HELD)',
+oemBrand: 'Toyota', oemPart: 'HELD — see companion (automatic tension verified for 2026)',
+rows: [
+{ brand: 'Toyota', part: 'HELD — see companion (automatic tension verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'HELD — see companion (automatic tension verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly, with the routing fact verified:</b> the genuine 2026 hybrid owner\'s manual\'s Engine table (OM0C085U, printed p.569, read first-hand this run) verifies <b>drive belt tension: automatic adjustment</b> on the V35A-FTS, but prints <b>no belt part number and no routing diagram</b>, and no Toyota primary source read this run pinned a belt number to the 2026 hybrid Tundra — the hybrid\'s belt is not assumed identical to the gas truck\'s. Confirm by VIN at a Toyota dealer. Grey rows are placeholders only.'
+}
+], [19882,19979,19980]);
+RPF_REGISTER("g|1746", [
+{
+partId: 'rear-brake-rotors', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Kia EV9 (13.6 in Vented Disc — Rotor Number HELD)',
+oemBrand: 'Kia Genuine Parts', oemPart: 'Rear brake rotor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia Genuine Parts', part: 'Rear brake rotor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia Genuine Parts', part: 'Rear brake rotor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no Kia catalog or rotor-maker line pinning a rear rotor number or thickness to the US EV9 was verified in any year. Verified context only: a <b>13.6 in vented rear disc</b> (≈345 mm) — note the rear is VENTED here, unlike the EV6\'s solid 325 mm rear disc, so EV6 rear hardware is not a visual match either. Confirm the EPB arrangement against the old rotor and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Honda Prologue — HELD (No Number Verified for 2026)',
+oemBrand: 'Honda Genuine Parts', oemPart: 'Rear brake rotor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda Genuine Parts', part: 'Rear brake rotor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda Genuine Parts', part: 'Rear brake rotor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no Honda catalog or rotor-maker line pinning a rear rotor number or thickness to the US Prologue was verified in any year. Confirm the EPB arrangement against the old rotor and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Rear Brake Rotors — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Rear brake rotor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Rear brake rotor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Rear brake rotor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or thickness naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns not to assume the rear disc matches the front, with dual-rear-wheel rear rotors differing again, and the live 2025 layer\'s brake-pads entry records <b>SRW/DRW pad and rotor numbers HELD by VIN</b> — carried as context only, never as a 2025 rotor source, and no figure is borrowed from the Silverado 1500 or any sibling. Confirm by VIN/RPO, SRW vs DRW, and measure the rotor removed. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'GMC', model: 'Sierra 3500HD', y0: 2025, y1: 2025,
+title: 'Rear Brake Rotors — 2025 GMC Sierra 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'GMC spec', oemPart: 'Rear brake rotor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GMC spec', part: 'Rear brake rotor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'Rear brake rotor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed — no dimension is borrowed from the 2026 layer, the Silverado, or any other year. <b>Carried, labelled:</b> the live 2026 layer records that its manual prints no rear rotor diameter, thickness or part number, that rear rotors differ SRW vs DRW, and the related wheel-nut torque of <b>140 lb ft</b> with a warning that uneven wheel-nut torque causes pulsation and rotor damage; the live 2025 layer\'s brake-fluid entry records the system fluid as <b>GM approved DOT 4 only</b>. Both carried as context only, never as a 2025 rotor source. Rotors are replaced in axle pairs with pads as a set; confirm by axle, SRW/DRW and VIN, and measure the rotor coming off. Grey rows are placeholders only.'
+}
+], [21046,21218,25791,25809]);

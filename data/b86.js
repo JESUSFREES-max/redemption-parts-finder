@@ -1,0 +1,620 @@
+RPF_REGISTER("g|130", [
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Elantra', y0: 2017, y1: 2020,
+title: 'Cabin Air Filter — 2017–2020 Hyundai Elantra (2.0L)',
+oemBrand: 'Hyundai (OEM)', oemPart: '97133-F2000',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '97133-F2000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-F2000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Hyundai <b>97133-F2000</b>, verified for the Elantra AD in WIX catalog data across 2017, 2019 and 2020. The filter sits behind the glove box. Only the genuine row is shown — the aftermarket crosses (WIX WP10319, FRAM CF12058) appear only in retailer lists so far, and we never publish a number a maker catalog has not confirmed.'
+},
+{
+partId: 'cabin-air-filter', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 Kia Forte (2.0L)',
+oemBrand: 'Kia (OEM)', oemPart: '97133-F2000',
+rows: [
+{ brand: 'Kia (OEM)', part: '97133-F2000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-F2000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Kia <b>97133-F2000</b> — verified for the Forte BD specifically in WIX catalog data (the Elantra AD uses the same number; each was checked separately). The filter sits behind the glove box. Only the genuine row is shown until a maker catalog confirms an aftermarket cross.'
+}
+], [389,393]);
+RPF_REGISTER("g|169", [
+{
+partId: 'spark-plugs', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
+title: 'Spark Plugs — 2015–2024 Nissan Murano (3.5L V6)',
+oemBrand: 'Nissan (OEM)', oemPart: 'FXE22HR-11 (DENSO type — Nissan box number held)',
+rows: [
+{ brand: 'DENSO', part: '3442 (FXE22HR11)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3442+FXE22HR11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'DENSO', part: '3442 (FXE22HR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3442' }
+],
+companion: 'Set of 6, iridium, gap 0.043 in. (1.1 mm). The Murano owner\'s manual specifies plug type <b>FXE22HR-11</b> for the VQ35DE, and DENSO\'s own catalog lists <b>FXE22HR11 (stock 3442)</b> for this engine family; the Nissan boxed number is held rather than guessed, and no NGK row is published until an NGK finder read verifies one for this car. <b>Warning:</b> NGK ILKAR7B11 / 4912 is a Toyota plug — it does NOT fit this Nissan.'
+},
+{
+partId: 'spark-plugs', make: 'Nissan', model: 'Maxima', y0: 2016, y1: 2023,
+title: 'Spark Plugs — 2016–2023 Nissan Maxima (3.5L V6)',
+oemBrand: 'Nissan (OEM)', oemPart: 'FXE22HR-11 (DENSO type — Nissan box number held)',
+rows: [
+{ brand: 'DENSO', part: '3442 (FXE22HR11)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+3442+FXE22HR11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'DENSO', part: 'FXE22HR-11', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+FXE22HR-11+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'DENSO', part: '3442 (FXE22HR11) (each — spark plug sold individually; buy 6 for the V6 job)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3442' }
+],
+companion: 'Set of 6, iridium, gap 0.043 in. (1.1 mm), 105,000-mile interval. The Maxima owner\'s manual (2017 and 2023 read directly) specifies plug type <b>FXE22HR11</b> for the VQ35DE across the whole run, and DENSO\'s catalog pairs it with stock <b>3442</b>; the Nissan boxed number is held rather than guessed, and no NGK row is published until an NGK finder read verifies one for this car. <b>Traps:</b> FXE24HR11 is a different heat range, and 22401-1LA1C / DILKAR7B11 is the Armada/Titan V8 plug — neither fits this car.'
+},
+{
+partId: 'spark-plugs', make: 'Nissan', model: 'Murano', engine: '3.5L', y0: 2021, y1: 2024,
+title: 'Spark Plugs — 2021–2024 Nissan Murano 3.5L V6 (FXE22HR-11 — Gap 0.043 in)',
+oemBrand: 'Nissan (OEM)', oemPart: 'FXE22HR-11 (DENSO type — Nissan box number held)',
+rows: [
+{ brand: 'DENSO', part: 'FXE22HR11 (3442)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DENSO', part: 'FXE22HR11 (3442)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 6 — the manuals\' Engine specification table (2022 book family, Specifications p.10-9) prints spark plug <b>FXE22HR-11</b> and nominal gap <b>1.1 mm (0.043 in)</b> for the VQ35DE, and DENSO\'s catalog lists <b>FXE22HR11 (stock 3442)</b> for this engine family, both carried from this catalog\'s existing verified Murano plug entry. The Nissan boxed number is held rather than guessed, and no NGK row is published without an NGK finder read for this car. <b>Warning:</b> NGK ILKAR7B11 / 4912 is a Toyota plug — it does NOT fit this Nissan. No verified specific listing in this batch — grey rows.'
+}
+], [598,711,8682]);
+RPF_REGISTER("g|431", [
+{
+partId: 'coolant-antifreeze', make: 'Porsche', model: 'Macan', y0: 2015, y1: 2024,
+title: 'Coolant / Antifreeze — 2015–2024 Porsche Macan (G13 spec, bottle number held)',
+oemBrand: 'Porsche spec', oemPart: 'G13 (VW TL 774 J), pink — genuine bottle number held',
+rows: [
+{ brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Macan\'s cooling system takes <b>G13 (VW TL 774 J)</b> pink/violet coolant, concentrate mixed 50/50 with distilled water (G12++ is the earlier approved fill and is miscible). <b>Never</b> mix with conventional green coolant — silicate gel risk. <b>Held:</b> the genuine Porsche bottle number was not confirmed against a Porsche/PET source this pass, so none is published. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Porsche', model: 'Panamera', y0: 2017, y1: 2024,
+title: 'Coolant / Antifreeze — 2017–2024 Porsche Panamera (971, G13 spec, bottle number held)',
+oemBrand: 'Porsche spec', oemPart: 'G13 (VW TL 774 J), pink — genuine bottle number held',
+rows: [
+{ brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 971\'s cooling system takes <b>G13 (VW TL 774 J)</b> pink/violet coolant, concentrate mixed 50/50 with distilled water (G12++ is the earlier approved fill and is miscible; the later G12evo / TL 774 L fill replaces G13 only on a full system service). <b>Never</b> mix with conventional green coolant — silicate gel risk. <b>Held:</b> the genuine Porsche bottle number was not confirmed against a Porsche/PET source this pass, so none is published. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Porsche', model: '911', y0: 2020, y1: 2024,
+title: 'Coolant / Antifreeze — 2020–2024 Porsche 911 (992, G13 spec, bottle number held)',
+oemBrand: 'Porsche spec', oemPart: 'G13 (VW TL 774 J), pink — genuine bottle number held',
+rows: [
+{ brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche spec', part: 'G13 / TL 774 J coolant', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 992\'s cooling system takes <b>G13 (VW TL 774 J)</b> pink/violet coolant, concentrate mixed 50/50 with distilled water (G12++ is the earlier approved fill and is miscible) — the same spec verified for the Macan and Panamera entries in this catalog. <b>Never</b> mix with conventional green coolant — silicate gel risk. <b>Held:</b> the genuine Porsche bottle number was not confirmed against a Porsche/PET source this pass, so none is published. No verified specific listing yet — grey rows.'
+}
+], [2523,2912,3087]);
+RPF_REGISTER("g|925", [
+{
+partId: 'engine-oil', make: 'Cadillac', model: 'XT5', engine: '3.6L V6', y0: 2021, y1: 2022,
+title: 'Engine Oil — 2021–2022 Cadillac XT5 3.6L V6 (Full-Synthetic dexos1 5W-30, 6.0 qt)',
+oemBrand: 'GM spec', oemPart: 'Full-synthetic dexos1 SAE 5W-30 — 5.7 L (6.0 qt) with filter',
+rows: [
+{ brand: 'GM spec', part: 'dexos1 5W-30 full synthetic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'dexos1 5W-30 full synthetic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2021-2022 genuine manuals: <b>3.6L V6 (LGX) SAE 5W-30, 5.7 L/6.0 qt</b>, full-synthetic dexos1. Cooling capacity these years 10.6 L/11.2 qt (10.5/11.1 heavy-duty) — different from 2017-19 and 2024 books, see research notes. Not 2.0L 0W-20. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Cadillac', model: 'XT5', engine: '3.6L V6', y0: 2024, y1: 2024,
+title: 'Engine Oil — 2024 Cadillac XT5 3.6L V6 (Full-Synthetic dexos1 5W-30, 6.0 qt)',
+oemBrand: 'GM spec', oemPart: 'Full-synthetic dexos1 SAE 5W-30 — 5.7 L (6.0 qt) with filter',
+rows: [
+{ brand: 'GM spec', part: 'dexos1 5W-30 full synthetic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'dexos1 5W-30 full synthetic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2024 manual GMNA 17375406: <b>3.6L SAE 5W-30, 5.7 L/6.0 qt</b>; 0W-30 below -29C/-20F. <b>Change flagged:</b> 2024 cooling capacity 11.4 L/12.0 qt with no heavy-duty split (2021-22: 10.6/11.2, HD 10.5/11.1). Existing catalog coolant entry should be checked against this. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Cadillac', model: 'XT6', engine: '3.6L V6', y0: 2020, y1: 2024,
+title: 'Engine Oil — 2020–2024 Cadillac XT6 3.6L LGX (dexos1 5W-30, 6.0 qt)',
+oemBrand: 'ACDelco (OEM spec)', oemPart: 'Full synthetic dexos1 SAE 5W-30 — 5.7 L (6.0 qt) with filter',
+rows: [
+{ brand: 'ACDelco (OEM spec)', part: 'dexos1 5W-30 full synthetic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (OEM spec)', part: 'dexos1 5W-30 full synthetic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2024 GMNA 17373255 p.287 viscosity, p.359 capacity; 2020 p.343 6.0 qt. <b>0W-30 only below -29 C (-20 F)</b> cold operation, not a normal alternative. Full synthetic dexos1 logo oil, ACDelco dexos1 recommended p.354; oil life system, at least yearly, accidental reset means change within 3,000 mi (p.288). UPF63R filter catalogued separately — plain PF63 forbidden by GM 19-NA-020. No verified specific listing yet — grey rows.'
+}
+], [9562,9564,10108]);
+RPF_REGISTER("g|1008", [
+{
+partId: 'tpms-sensor', make: 'GMC', model: 'Sierra 2500HD', y0: 2026, y1: 2026,
+title: 'TPMS Sensors — 2026 Sierra 2500HD (Sensors in Road Wheels, Excluding Spare; GM OE Replacements)',
+oemBrand: 'GMC spec', oemPart: 'TPMS sensors — number/frequency HELD',
+rows: [
+{ brand: 'GMC spec', part: 'TPMS sensor (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'TPMS sensor (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.326-330: TPMS sensors are mounted onto each tire and wheel assembly <b>excluding the spare</b>, monitor pressure and transmit to the vehicle; reset the system after rotation and set pressures to the label. Wheel Replacement p.336: replace wheels, wheel bolts, wheel nuts or <b>TPMS sensors with new GM original equipment parts</b>. Sensor part number and frequency are not printed and are HELD — do not borrow a Sierra 1500 sensor by platform logic. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'GMC', model: 'Sierra 3500HD', y0: 2025, y1: 2025,
+title: 'TPMS Sensors — 2025 Sierra 3500HD (Dual-Wheel Relearn Includes Outer Rear Tires)',
+oemBrand: 'GMC spec', oemPart: 'TPMS sensors — number/frequency HELD',
+rows: [
+{ brand: 'GMC spec', part: 'TPMS sensor (by VIN, SRW/DRW)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'TPMS sensor (by VIN, SRW/DRW)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.353-358: TPMS with tire fill alert (overinflated more than 5 psi sounds horn multiple times); sensor relearn procedure proceeds to the <b>driver side outer rear tire</b> on duals, activation tool referenced. Missing/damaged sensors set malfunction light; non-GM sensors could be damaged/not covered p.353. Single- vs dual-rear-wheel sensor count/positions by equipment — confirm yours (count not asserted from pages read); sensor number/frequency HELD. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
+title: 'TPMS Sensors — 2026 GMC Sierra 3500HD (Dual-Wheel Relearn Includes the Outer Rear Tires — Sensor Number and Frequency HELD)',
+oemBrand: 'GMC spec', oemPart: 'TPMS sensors — number/frequency HELD',
+rows: [
+{ brand: 'GMC spec', part: 'TPMS sensors — number/frequency HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'TPMS sensors — number/frequency HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 manual carries a <b>dedicated TPMS sensor matching process for vehicles equipped with dual rear wheels</b> — each sensor\'s identification code is matched to a new tire/wheel position after rotation or replacement, proceeding through the outer rear tires on a dually — alongside the standard SRW process and the tire fill alert. <b>3500-specific:</b> a DRW truck has six sensor positions, an SRW truck four; count YOUR truck before ordering. Sensor part number and frequency are not printed in the book and are HELD by VIN. Grey rows.'
+}
+], [11472,11740,19845]);
+RPF_REGISTER("g|1023", [
+{
+partId: 'engine-oil', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Lexus IS 500 (5W-30 ILSAC GF-6A, 9.1 qt With Filter)',
+oemBrand: 'Lexus spec', oemPart: 'SAE 5W-30 GF-6A, 9.1 qt (8.6 L) with filter',
+rows: [
+{ brand: 'Lexus spec', part: '5W-30 ILSAC GF-6A motor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: '5W-30 ILSAC GF-6A motor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.375-376, IS500 by name: <b>ILSAC GF-6A, SAE 5W-30</b> recommended; <b>9.1 qt. (8.6 L) with filter, 8.3 qt. (7.9 L) without</b>, reference — warm up, off, wait about 5 minutes, dipstick. 10W-30 may be used if 5W-30 unavailable but should be replaced with 5W-30 next change. P.296: low to refill-upper is 1.6 qt. <b>Trap:</b> the V6 and turbo-four in this same book take 0W-20 — that is NOT the V8 spec. Filter number for 2025 HELD (existing catalog entry ends 2024). Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Lexus LC 500 (5W-30 ILSAC GF-6A, 9.1 qt With Filter)',
+oemBrand: 'Lexus spec', oemPart: 'SAE 5W-30 GF-6A, 9.1 qt (8.6 L) with filter',
+rows: [
+{ brand: 'Lexus spec', part: '5W-30 ILSAC GF-6A motor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: '5W-30 ILSAC GF-6A motor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.441, LC500 by name: <b>ILSAC GF-6A, SAE 5W-30</b>; <b>9.1 qt. (8.6 L) with filter, 8.4 qt. (7.9 L) without</b>, reference — warm up, off, wait about 5 minutes, dipstick. 10W-30 only if 5W-30 unavailable, replaced with 5W-30 next change. <b>Trap:</b> the LC500h on the next page takes 0W-20 and 6.0 qt. — wrong oil and wrong quantity for the V8, whatever a generic LC listing says. Grey rows.'
+}
+], [11602,11839]);
+RPF_REGISTER("g|1050", [
+{
+partId: 'lug-nuts', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
+title: 'Wheel Nuts — 2024 Ford F-350 (M14 x 1.5, 150 lb-ft; DRW Retorque Twice)',
+oemBrand: 'Ford spec', oemPart: 'M14 x 1.5, 150 lb-ft (204 Nm)',
+rows: [
+{ brand: 'Ford spec', part: 'Wheel nuts M14 x 1.5 (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Wheel nuts M14 x 1.5 (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.518 Wheel Nuts: sole bolt size printed <b>M14 x 1.5, 150 lb-ft (204 Nm)</b>, clean dry threads, recommended replacements only. Retighten within 100 mi after disturbance; <b>dual rear wheels again at 500 mi</b>. Seat/flange and SRW-vs-DRW nut number HELD by VIN — torque alone does not identify nut. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Ford', model: 'F-250 Super Duty', y0: 2024, y1: 2024,
+title: 'Wheel Nuts — 2024 Ford F-250 (M14 x 1.5, 150 lb-ft; Retorque Within 100 mi)',
+oemBrand: 'Ford spec', oemPart: 'M14 x 1.5, 150 lb-ft (204 Nm)',
+rows: [
+{ brand: 'Ford spec', part: 'Wheel nuts M14 x 1.5 (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Wheel nuts M14 x 1.5 (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.518 Wheel Nuts: sole bolt size printed <b>M14 x 1.5, 150 lb-ft (204 Nm)</b>, threads free of dirt/rust, recommended replacements only. Retighten within <b>100 mi</b> after any wheel disturbance; the extra 500-mi step in the shared book is stated for dual rear wheels and is NOT claimed for the F-250. Nut seat/number HELD by VIN. Grey rows.'
+}
+], [11715,11763]);
+RPF_REGISTER("g|1165", [
+{
+partId: 'front-brake-rotors', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
+title: 'Front Brake Rotors — 2025 Cadillac CT5 (J57 Blackwing Carbon Ceramic Are WEIGHED, Not Thickness-Measured)',
+oemBrand: 'GM spec', oemPart: 'Front rotors (pair, by brake option/VIN) — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Front rotors (pair, by brake option/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Front rotors (pair, by brake option/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.306-307: <b>the V-Series Blackwing with J57 has carbon ceramic brake rotors</b> — visually inspected whenever pads are replaced and <b>weighed before pads are replaced to confirm rotor mass is greater than the wear-out mass printed on the rotor</b>; above the limit, the rotor can be reused, methods in the service manual. That is a different part, price class and wear test from every iron rotor on the car, and the book warns the Blackwing burnish procedure on a base brake system can damage it (p.307). Job label is the front <b>pair</b> by brake option; diameters, iron-versus-J57 fitment and numbers HELD by VIN, interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Cadillac', model: 'CT4', y0: 2025, y1: 2025,
+title: 'Front Brake Rotors — 2025 Cadillac CT4 (J57 Blackwing Carbon Ceramic Are WEIGHED)',
+oemBrand: 'GM spec', oemPart: 'Front rotors (pair, by brake option/VIN) — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Front rotors (pair, by brake option/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Front rotors (pair, by brake option/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.312: <b>Blackwing with J57 carbon ceramic rotors</b> visually inspected whenever pads replaced and <b>weighed before pads replaced; mass must exceed wear-out mass printed on rotor</b>, reusable above limit, methods in service manual. Burnish procedure on base brakes can damage them. Front <b>pair</b> by option; diameters/fitment/numbers HELD, <b>NEEDS CONFIRMATION</b>. Grey rows.'
+}
+], [12451,12601]);
+RPF_REGISTER("g|1174", [
+{
+partId: 'radiator-cap', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
+title: 'Coolant Pressure Cap — 2025 Buick Envista (Surge-Tank Cap, Quarter-Turn Vent)',
+oemBrand: 'GM spec', oemPart: 'Surge tank pressure cap (each) — rating/number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Surge tank pressure cap (each) — rating/number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Surge tank pressure cap (each) — rating/number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.200 fill procedure: only when cool, turn the pressure cap <b>slowly counterclockwise about one-quarter turn</b>, wait for any hiss to stop, then remove; fill to the mark, run cap-off until the upper radiator hose is hot, top to the mark, <b>replace the cap tightly</b>, verify cold and repeat steps 1-6 if needed. Failure to follow the specific procedure could overheat the engine. Cap pressure rating is not printed: HELD, never guessed from siblings. Grey rows.'
+},
+{
+partId: 'radiator-cap', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
+title: 'Coolant Pressure Cap — 2025 GMC Yukon (Surge Tank Cap, Rating By Label)',
+oemBrand: 'GM spec', oemPart: 'Surge tank pressure cap (each) — rating/number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Surge tank pressure cap (each) — rating/number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Surge tank pressure cap (each) — rating/number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The engine compartment overview lists the <b>coolant surge tank and pressure cap</b> together p.326 — the pressure cap lives on the surge tank, not on the radiator. This book prints no cap pressure rating, so none is claimed; match the rating on the original cap by VIN. Number HELD. Grey rows.'
+}
+], [12556,14327]);
+RPF_REGISTER("g|1245", [
+{
+partId: 'turbocharger', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
+title: 'Turbocharger / Intercooler Circuit — 2025 Jeep Grand Cherokee 2.0L (Gas and Hybrid By VIN)',
+oemBrand: 'Mopar spec', oemPart: 'Turbocharger assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Mopar spec', part: 'Turbocharger assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Turbocharger assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The book proves the charge-air side only through its coolant circuits: gas intercooler <b>4.4 qt p.417</b>, hybrid intercooler/power electronics <b>5.5 qt p.418</b>, Mopar OAT MS.90032 pp.418-419, reservoirs pp.328-329. No turbo, wastegate, pump, hose or seal number printed — all HELD by VIN; gas/hybrid turbo interchange <b>NEEDS CONFIRMATION</b>. Do not sell a Wrangler/Alfa 2.0L turbo by displacement. Grey rows.'
+},
+{
+partId: 'turbocharger', make: 'Hyundai', model: 'Palisade', engine: '2.5L Turbo Hybrid', y0: 2026, y1: 2026,
+title: 'Turbocharger — 2026 Hyundai Palisade Hybrid 2.5L Turbo (Assembly Number HELD)',
+oemBrand: 'Hyundai', oemPart: 'Turbocharger assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Turbocharger assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Turbocharger assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> The turbo is what makes this powertrain new: the <b>2.5L turbocharged GDI four makes 258 hp / 260 lb-ft before the hybrid motors lift the system to 329 hp / 339 lb-ft</b> (Hyundai USA specifications, read first-hand this run). Turbo assembly, cartridge and actuator numbers are catalog data not verified this run; oil feed/return seals are renewed with any turbo job. No Hyundai parts-catalog number for this LX3 part was verified from a primary source this run, so the number is HELD by VIN — no 2020–2025 (LX2) number is carried across the generation line. Grey rows are placeholders only.'
+}
+], [13365,17638]);
+RPF_REGISTER("g|1281", [
+{
+partId: 'fog-light', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
+title: 'Fog Lights — 2025 Toyota RAV4 Gas (If Equipped, LED Dealer)',
+oemBrand: 'Toyota spec', oemPart: 'Fog light assembly (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Fog light assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fog light assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fog light switch p.226; pp.433-434 fog lights if equipped are in the dealer/LED list with no bulb number in p.507 table. A catalog fog bulb for 2025 is unproven. Equipment, bumper/Adventure splits HELD. Grey rows.'
+},
+{
+partId: 'fog-light', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
+title: 'Fog Lights — 2025 Honda Pilot (LED, Not All Models)',
+oemBrand: 'Honda spec', oemPart: 'Fog light assembly (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Fog light assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fog light assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.780 lists fog lights as <b>LED with the not-available-on-all-models mark</b> — equipment by VIN first, and no serviceable fog bulb is printed. Bumper, trim and TrailSport front-end splits HELD; 2023-2024 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+}
+], [13585,13771]);
+RPF_REGISTER("g|1299", [
+{
+partId: 'starter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Hyundai Tucson 2.5L Gas (ISG Restarts)',
+oemBrand: 'Hyundai spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine Start/Stop button p.6-6, ISG restart conditions pp.6-49-6-54, vehicle auto-shut off p.6-10. An ISG car cycles its starter far more than a key-start car; starter design/rating not printed and HELD — never a generic 2.5L starter by engine code alone. Battery sensor calibration after battery work p.6-53. Grey rows.'
+},
+{
+partId: 'starter', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Kia Sportage 2.5L Gas (ISG Restarts)',
+oemBrand: 'Kia spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'ENGINE START/STOP p.5-8, ISG auto stop/start ch.5 (restarts on brake release, low vacuum, weak battery, about 5 minutes). An ISG car cycles its starter far more than a plain car; design/rating not printed and HELD — never a generic 2.5L starter by engine alone. Grey rows.'
+},
+{
+partId: 'starter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Toyota Corolla 2.0L Gas (Key Or Smart Key)',
+oemBrand: 'Toyota spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine switch without smart key p.142, with smart key p.143; no-start p.373. <b>No idle stop-start system in this book</b>, so no stop-start starter claim. Rating/design HELD by VIN, never by engine code alone. Grey rows.'
+},
+{
+partId: 'starter', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Subaru Crosstrek 2.5L (Auto Start Stop)',
+oemBrand: 'Subaru spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Starting and stopping pp.313-315, Auto Start Stop in the book (setting p.357). A stop-start car cycles starting hardware far more than an old key-start Subaru; starter rating/design not printed and HELD — never a generic FB25 starter by engine code. Battery type (LN2/Q-85) checked first. Grey rows.'
+},
+{
+partId: 'starter', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Subaru Crosstrek 2.0L Base (Auto Start Stop)',
+oemBrand: 'Subaru spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Starting and stopping pp.313-315, Auto Start Stop in the book (setting p.357). A stop-start car cycles starting hardware far more than an old key-start Subaru; starter rating/design not printed and HELD — never a generic FB20 starter by engine code (older FB20 cars differ). Battery type (LN2/Q-85) checked first. Grey rows.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Honda Civic 2.0L (ST Magnetic Switch 30 A)',
+oemBrand: 'Honda spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fuse table p.750 lists <b>ST MAGNETIC SW 30 A</b> and IG MAIN 30 A. Starter rating and design are not printed and are HELD by VIN — check the 12V battery and the switch circuit before condemning the motor. Grey rows. Grey rows.'
+},
+{
+partId: 'starter', make: 'Chevrolet', model: 'Trax', motor: 'Gas', engine: '1.2L Turbo', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Chevrolet Trax 1.2L Turbo (Stop/Start)',
+oemBrand: 'GM spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Stop/Start system p.178 and the starter switch check p.235 (the car should start only in P or N). A stop-start car cycles starting hardware far more than an old key-start Trax; starter rating and design are not printed and are HELD. AGM battery state p.234 is checked first — a weak battery imitates a bad starter. Grey rows.'
+},
+{
+partId: 'starter', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Chevrolet Equinox 1.5L Turbo LSD (Stop/Start Duty)',
+oemBrand: 'GM spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Stop/Start system p.248 and p.168 shuts the engine off to conserve fuel, so the starter is a stop/start-duty unit — never substitute a conventional-duty starter on price. Engine compartment fuse block p.255 lists <b>F1 STRTR MTR — Starter Motor</b>, confirming the circuit, not a part number. Starter number, tooth count and mounting are <b>not printed</b> — HELD by VIN. Grey rows.'
+},
+{
+partId: 'starter', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
+title: 'Starter Motor — 2025 Toyota Highlander 2.4L Turbo (Diagnosis Tree P.457; Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.457 gives the no-start tree this entry follows: <b>starter operates normally</b> points to fuel or flooding; <b>starter does not turn over</b> points to the starting system, a depleted electronic key battery or a blown fuse, with the p.458 emergency hold-the-switch start as an interim measure only; <b>starter turns slowly with dim lights</b> points to a discharged battery (p.462) or loose/corroded terminals (p.389). Starter number, rating and Stop & Start duty split HELD by VIN. Grey rows.'
+},
+{
+partId: 'starter', make: 'Hyundai', model: 'Santa Fe', y0: 2025, y1: 2025,
+title: 'Starter Motor — 2025 Hyundai Santa Fe (By VIN — Number HELD)',
+oemBrand: 'Hyundai spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'This book prints no starter part number, rating or replacement procedure — starting is covered only as the Engine Start/Stop button operation and the smart key immobilizer behaviour p.5-13. Starter, mounting hardware and any one-time-use fasteners are one job audit by VIN; nothing is borrowed from the TM car. Grey rows.'
+},
+{
+partId: 'starter', make: 'Subaru', model: 'Ascent', engine: '2.4L Turbo', y0: 2025, y1: 2025,
+title: 'Starter — 2025 Subaru Ascent (2.4L Turbo) — HELD',
+oemBrand: 'Subaru spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Subaru Ascent Owner Manual (model A3260BE-A), Specifications chapter, Electrical system: <b>battery type LN2, alternator 12 V - 190 A</b>. The book prints no starter motor number or rating in the pages read — HELD by VIN. Test battery, cables and grounds before condemning a starter. Grey rows.'
+},
+{
+partId: 'starter', make: 'Subaru', model: 'Ascent', engine: '2.4L Turbo', y0: 2026, y1: 2026,
+title: 'Starter — 2026 Subaru Ascent (2.4L Turbo) — HELD',
+oemBrand: 'Subaru spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no starter motor number or rating was verified for 2026 this run, mirroring the held live 2025 entry. Test battery (LN2, own entry), cables and grounds before condemning a starter. Held by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
+title: 'Starter Motor — 2026 Chevrolet Trax — HELD (No Number Verified for 2026)',
+oemBrand: 'GM Genuine Parts', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM Genuine Parts', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine Parts', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> No starter number naming the 2026 Trax was verified this run. This car is Stop/Start-equipped with an AGM battery — use only stop/start-duty hardware confirmed by VIN, and rule out the battery, cables and grounds first. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Acura', model: 'MDX', engine: '3.5L V6', y0: 2026, y1: 2026,
+title: 'Starter Motor — 2026 Acura MDX 3.5L — HELD (No Number Verified for 2026)',
+oemBrand: 'Acura spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Acura spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> Both 2026 engines have idle stop (Fact Sheet pp.8–9) — starter duty is stop/start duty. No starter number was verified this run; rule out the 12V battery, cables and grounds first, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Acura', model: 'MDX', engine: '3.0L Turbo V6 (Type S)', y0: 2026, y1: 2026,
+title: 'Starter Motor — 2026 Acura MDX Type S — HELD (No Number Verified for 2026)',
+oemBrand: 'Acura spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Acura spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> Both 2026 engines have idle stop (Fact Sheet pp.8–9) — starter duty is stop/start duty. No starter number was verified this run; rule out the 12V battery, cables and grounds first, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
+title: 'Starter Motor — 2026 GMC Yukon — HELD (No Number Verified for 2026)',
+oemBrand: 'GM Genuine Parts', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM Genuine Parts', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine Parts', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> No starter number naming the 2026 Yukon was verified this run. This truck is Stop/Start-equipped — use only stop/start-duty hardware confirmed by VIN, and rule out the battery, cables and grounds first. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
+title: 'Starter — 2026 Infiniti QX80 — HELD (No Number Verified for 2026)',
+oemBrand: 'Infiniti Genuine Parts', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Infiniti Genuine Parts', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti Genuine Parts', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no starter number naming the 2026 QX80 was verified in a primary source this run. This twin-turbo car\'s stop/start duty makes the starter its own part — do not substitute an old V8 QX80 or Armada starter on platform kinship. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Acura', model: 'Integra', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Starter Motor — 2026 Acura Integra 1.5T — HELD (No Number Verified in Any Year)',
+oemBrand: 'Honda/Acura (OEM)', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda/Acura (OEM)', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda/Acura (OEM)', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly — new partId for the Integra in this batch:</b> <b>no Honda/Acura starter motor part number was primary-verified for the Integra in any pass</b>, so no number is printed. CVT and 6MT cars may not share a starter — confirm by VIN and transmission before ordering, and never borrow a Civic Si starter number on platform sharing alone (twin trap, disclosed). Diagnose the 12V battery (see the held battery entry), cables, grounds and the start/stop switch circuit before condemning the starter. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
+title: 'Starter Motor — 2026 Toyota Tacoma 2.4L Turbo (Number HELD — No Toyota Catalog Line Verified)',
+oemBrand: 'Toyota spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> the 2026 owner book\'s electrical specifications (OM04051U p.623, via this catalog\'s Batch 886 read) cover battery test figures, not a starter number, and no Toyota catalog starter line for this truck was verified this run. Stop-start equipment can split starter specs on modern trucks — confirm by VIN / old-unit label, and do not borrow a 2016-2023 Tacoma or Tundra starter. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Kia', model: 'Sportage', engine: '2.5L', motor: 'Gas', y0: 2024, y1: 2024,
+title: 'Starter — 2024 Kia Sportage 2.5L (ISG Restarts; Number HELD — CARRIED)',
+oemBrand: 'Kia spec', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — ENGINE START/STOP and the ISG auto stop/start system (restarts on brake release, low vacuum, weak battery, about 5 minutes) — across to the 2024 car and labelled carried; EPA read this run confirms <b>Stop-Start Technology: Yes</b> for the 2024 2.5L, so an ISG car cycles its starter far more than a plain car. <b>Wide-range note:</b> a wide-range 2023-2024 starter entry already exists in this catalog (number held; no-crank diagnosis starts with the 12V battery, cables and grounds) — consistent with this entry, not repeated as a new verification. <b>Held honestly:</b> the starter design/rating and part number stay HELD — no primary source read this run prints them for the 2024 car. Never a generic 2.5L starter by engine alone. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2025, y1: 2025,
+title: 'Starter Motor — 2025 GMC Yukon (5.3L / 6.2L V8 — Number HELD)',
+oemBrand: 'GM Genuine Parts', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM Genuine Parts', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine Parts', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no starter part number naming the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same starter on this same basis and records the caution carried here — this truck is Stop/Start-equipped, so use only stop/start-duty hardware confirmed by VIN, and rule out the battery, cables and grounds first. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov lists both 2025 gasoline Yukon engines (5.3L Regular, 6.2L Premium) with the 10-speed automatic, read first-hand this run — cranking complaints on this truck are diagnosed against that powertrain, not an earlier generation\'s. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Ford', model: 'Expedition', y0: 2025, y1: 2025,
+title: 'Starter Motor — 2025 Ford Expedition (3.5L EcoBoost — Number HELD)',
+oemBrand: 'Motorcraft', oemPart: 'Starter motor (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Motorcraft', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'Starter motor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no starter part number naming the 2025 Expedition was verified in a primary source read first-hand this run, so none is printed. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 truck\'s only powertrain as the 3.5 L 6-cyl with the Automatic (S10) — cranking complaints are diagnosed against that powertrain and the 12-volt system first (battery, cables, grounds; the live 2025 car-battery-12v entry carries the battery hold and the BMS-reset rule from the 2025 book, p.416). <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same starter on this same basis; carried as corroboration only. No F-150 starter number is carried over on engine-family resemblance. Confirm by VIN. Grey rows are placeholders only.'
+}
+], [13697,13731,13798,13899,13933,13968,14033,14167,14374,14463,14491,18190,20583,20797,20798,20826,20970,21314,22018,25555,25616,25651]);
+RPF_REGISTER("g|1366", [
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'TPMS — 2025 Honda HR-V (2.0L, Calibration In Book) — HELD',
+oemBrand: 'Honda spec', oemPart: 'TPMS service (by VIN) — sensor detail HELD',
+rows: [
+{ brand: 'Honda spec', part: 'TPMS service (by VIN) — sensor detail HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'TPMS service (by VIN) — sensor detail HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Honda HR-V Owner Manual (book 313V062) covers TPMS calibration in the Driver Assist/TPMS sections (calibration via the driver information interface; see the book index, TPMS p.428 in the customizable-features table read this run). The pages read print no sensor part number or frequency, so none is claimed — HELD by VIN. Road pressures are 33 psi front / 32 psi rear p.629 in the live tire entry. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
+title: 'TPMS — 2025 Mazda3 (Sensor Detail Not Printed) — HELD',
+oemBrand: 'Mazda spec', oemPart: 'TPMS service (by VIN) — sensor detail HELD',
+rows: [
+{ brand: 'Mazda spec', part: 'TPMS service (by VIN) — sensor detail HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'TPMS service (by VIN) — sensor detail HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Mazda3 Owner Manual (8MS8-EA-24E) p.9-42 warns a wrong-sized wheel can affect the <b>Tire Pressure Monitoring System</b>, and pressures are verified on p.10-70 in the live tire entry. The pages read print no sensor part number or frequency, so none is claimed — HELD by VIN. A genuine Mazda tire valve cap is required per p.9-40. Grey rows.'
+}
+], [14356,14594]);
+RPF_REGISTER("g|1456", [
+{
+partId: 'tire-mobility-kit', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
+title: 'Tire Mobility Kit — 2025 Porsche Macan (Sealant and Compressor — Kit Number HELD)',
+oemBrand: 'Porsche spec', oemPart: 'Tire mobility kit (sealant + compressor) — kit part number held',
+rows: [
+{ brand: 'Porsche spec', part: 'Tire mobility kit', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche spec', part: 'Tire mobility kit', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'US specification data for the 2025 car, read this run, lists a <b>tire mobility kit</b> among the car\'s equipment alongside the collapsible spare — sealant and a compressor for a temporary repair to reach a tire shop, not a permanent fix. <b>Held:</b> the Porsche kit number — no source read this run prints one, so none is published; check the sealant bottle\'s expiry date whenever the spare is checked, and replace an expired or used bottle by VIN at a Porsche Center. A car fitted with the collapsible spare still carries the compressor the spare needs for inflation. Grey rows.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Porsche', model: 'Cayenne', y0: 2025, y1: 2025,
+title: 'Tire Mobility Kit — 2025 Porsche Cayenne (Sealant and Compressor — Kit Number HELD)',
+oemBrand: 'Porsche spec', oemPart: 'Tire mobility kit (sealant + compressor) — kit part number held',
+rows: [
+{ brand: 'Porsche spec', part: 'Tire mobility kit', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche spec', part: 'Tire mobility kit', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'US specification data for the 2025 car, read this run, lists a <b>tire mobility kit</b> among the car\'s equipment alongside the collapsible spare — sealant and a compressor for a temporary repair to reach a tire shop, not a permanent fix. <b>Held:</b> the Porsche kit number — no source read this run prints one, so none is published; check the sealant bottle\'s expiry date whenever the spare is checked, and replace an expired or used bottle by VIN at a Porsche Center. A car fitted with the collapsible spare still carries the compressor the spare needs for inflation. Grey rows.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Porsche', model: 'Macan', y0: 2026, y1: 2026,
+title: 'Tire Mobility Kit — 2026 Porsche Macan (Sealant and Compressor — Kit Number HELD)',
+oemBrand: 'Porsche spec', oemPart: 'Tire mobility kit (sealant + compressor) — kit part number held',
+rows: [
+{ brand: 'Porsche spec', part: 'Tire mobility kit (sealant + compressor) — kit part number held', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Porsche spec', part: 'Tire mobility kit (sealant + compressor) — kit part number held', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> the Porsche kit number — no Porsche primary source read this run prints one for 2026, so none is published. Carried context from the 2025 layer, labelled as such: US specification data there lists a <b>tire mobility kit</b> among the car\'s equipment alongside the collapsible spare — sealant and a compressor for a temporary repair to reach a tire shop, not a permanent fix. Check the sealant bottle\'s expiry date whenever the spare is checked, and replace an expired or used bottle by VIN at a Porsche Center. Grey rows are placeholders only.'
+}
+], [15464,15537,23114]);
+RPF_REGISTER("g|1896", [
+{
+partId: 'brake-fluid', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
+title: 'Brake Fluid (DOT 4 LV) — 2026 Audi SQ7 (4M — B 000750M3 — CARRIED From The Live 2020–2024 Layer)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3 — CARRIED from the live 2020-2024 layer, not 2026-verified',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3 — CARRIED from the live 2020-2024 layer, not 2026-verified', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3 — CARRIED from the live 2020-2024 layer, not 2026-verified', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi SQ7 manual was read this run, so this spec is carried from the live 2020–2024 Audi SQ7 entry (the live SQ7 layer has no separate 2025 brake-fluid entry under this model), where the record states: spec <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), fallback FMVSS 116 DOT 4 Class 6 — Audi owner\'s-manual wording across this range, stated honestly in the live entry as not from an SQ7-titled manual page. The genuine 1-litre bottle is <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number. Plain non-LV DOT 4 does NOT meet it — the LV fluid matters for the ABS/ESP pump, especially in the cold. Audi\'s schedule in the live layer: replace every <b>2 years</b> (carried, not 2026-verified). Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
+title: 'Brake Fluid (DOT 4 LV) — 2026 Audi SQ8 (4M — B 000750M3 — CARRIED From The Live 2020–2024 Layer)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3 — CARRIED from the live 2020-2024 layer, not 2026-verified',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3 — CARRIED from the live 2020-2024 layer, not 2026-verified', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3 — CARRIED from the live 2020-2024 layer, not 2026-verified', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi SQ8 manual was read this run, so this spec is carried from the live 2020–2024 Audi SQ8 layer, where the record states: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual with Audi\'s all-model 501 14 wording behind it; genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number; change every <b>2 years</b> (carried, not 2026-verified). Plain non-LV DOT 4 does NOT meet it — the LV fluid matters for the ABS/ESP pump, especially in the cold. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Audi', model: 'RS Q8', y0: 2026, y1: 2026,
+title: 'Brake Fluid (DOT 4 LV) — 2026 Audi RS Q8 (4M — B 000750M3 — CARRIED From The Live 2020–2024 Layer)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3 — CARRIED from the live 2020-2024 layer, not 2026-verified',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3 — CARRIED from the live 2020-2024 layer, not 2026-verified', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3 — CARRIED from the live 2020-2024 layer, not 2026-verified', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual with Audi\'s all-model 501 14 wording behind it; genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number; change every <b>2 years</b> (carried, not 2026-verified). Plain non-LV DOT 4 does NOT meet it — the LV fluid matters for the ABS/ESP pump, especially in the cold. Grey rows.'
+}
+], [24128,24138,24168]);
+RPF_REGISTER("g|2011", [
+{
+partId: 'transmission-axle-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Transmission Axle Seal (Front Diff) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Transmission Axle Seal (Front Diff) — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Transmission Axle Seal (Front Diff) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Transmission Axle Seal (Front Diff) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no front-differential axle seal number was verified in a primary Ford source read in this build, so none is printed. 4x4 only — a 4x2 truck has no front differential. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Transmission Axle Seal (Front Diff) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Transmission Axle Seal (Front Diff) — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Transmission Axle Seal (Front Diff) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Transmission Axle Seal (Front Diff) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted — one at each side of the front transaxle where the CV axles enter, keeping the transaxle fluid in when an axle is removed. The sources read in this build print no part numbers for them, and the seals split by side and by transmission (A6GF1 vs M6CF3-1) — confirm side and transmission by VIN before ordering. A transaxle fluid leak at an axle is this seal until proven otherwise. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+}
+], [26014,26197]);

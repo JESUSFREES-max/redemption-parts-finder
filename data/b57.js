@@ -1,0 +1,822 @@
+RPF_REGISTER("g|43", [
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 Toyota Corolla (2.0L)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'ECOGARD', part: 'XC10621C', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B076PQ3DZD?tag=redemptionm06-20' }
+],
+companion: 'Toyota\'s catalog number for this car\'s cabin filter is <b>87139-58010</b>. It sits behind the glove box and swaps out in minutes with no tools.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 Toyota Highlander (gas)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box. CORRECTED 2026-12-07: the factory element for the 2020+ Highlander (gas AND hybrid) is the deodorant filter <b>87139-58010</b> (service replacement 87139-YZZ93) — verified by Toyota\'s FMPC cabin chart and the PartSouq EPC cooler-unit diagram, which list 58010 as the only filter for this car. This entry originally headlined 87139-0E040, which is the North-America-built Camry-family filter — that was backwards. The FRAM CF12157 Amazon row is first pick: same verified filter housing fit, faster shipping. The old CF10285 does NOT fit this generation.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2025,
+title: 'Cabin Air Filter — 2024–2025 Toyota Grand Highlander',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box — Toyota\'s own Fast Moving Parts chart for the GRAND Highlander names charcoal <b>87139-58010</b> (pollen version 87139-0R030, same housing) for both powertrains, and FRAM <b>CF12157</b> names the Grand Highlander 2024–2025 in FRAM application data. FRAM Amazon row first. <b>Warnings:</b> 87139-0E040 is the REGULAR Highlander\'s number — it only circulates for this car inside aftermarket cross lists; 87139-07020 / CF10285 is the old size and does NOT fit.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2024, y1: 2025,
+title: 'Cabin Air Filter — 2024–2025 Toyota Grand Highlander Hybrid',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12157+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box — Toyota\'s own Fast Moving Parts chart for the GRAND Highlander names charcoal <b>87139-58010</b> (pollen version 87139-0R030, same housing) for both powertrains, and FRAM <b>CF12157</b> names the Grand Highlander 2024–2025 in FRAM application data. FRAM Amazon row first. <b>Warnings:</b> 87139-0E040 is the REGULAR Highlander\'s number — it only circulates for this car inside aftermarket cross lists; 87139-07020 / CF10285 is the old size and does NOT fit.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2026,
+title: 'Cabin Air Filter — 2021–2026 Toyota Sienna (Hybrid 2.5L)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: "FRAM", part: "CF12157", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20" },
+{ brand: "Toyota (OEM)", part: "87139-58010", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-58010+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box — Toyota <b>87139-58010</b> charcoal element (premium replacement 87139-YZZ93) is the Sienna\'s headline number in Toyota\'s Fast Moving Parts Catalog (2021–); FRAM fitment names the Sienna 2021–2026 for CF12157. FRAM Amazon row first. <b>Traps:</b> Toyota lists NO pollen row for this van — do not copy the RAV4\'s 87139-0R030 across — and the old van\'s 87139-YZZ10 / CF10285 does NOT fit.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'GR Corolla', y0: 2023, y1: 2025,
+title: 'Cabin Air Filter — 2023–2025 Toyota GR Corolla (1.6L Turbo, G16E-GTS)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+{ brand: 'ECOGARD', part: 'XC10621C', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B076PQ3DZD?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WP10322', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — the headline service part is the <b>activated-charcoal</b> Toyota <b>87139-58010</b> (the plain pollen version is 87139-0R030), verified FOR THE GR COROLLA BY NAME in Toyota\'s own FMPC cabin chart: its COROLLA GR row names both numbers for EGTS16G from 2023, and maker cabin data names "2023–2025 GR Corolla 1.6L" with crosses <b>FRAM CF12157</b> and <b>WIX WP10322</b>. Same headline as the regular Corolla entry — the GR is Japan-built and 58010 is the Japan-built charcoal element. <b>Note:</b> 87139-0E040 is the Corolla Cross headline, NOT the GR\'s — Toyota\'s GR row names 58010.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2016, y1: 2022,
+title: 'Cabin Air Filter — 2016–2022 Toyota Prius (1.8L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The charcoal (high-performance) cabin filter per Toyota TSB T-SB-0142-13 for the 2016–2017 Prius, carried through 2022 in Toyota\'s catalog data. Behind the glove box. No verified listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius Prime', motor: 'Plug-In Hybrid', y0: 2017, y1: 2022,
+title: 'Cabin Air Filter — 2017–2022 Toyota Prius Prime (1.8L Plug-In Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The charcoal cabin filter — aftermarket application data (FRAM CF12157 class) names the Prius Prime 2017–2022 in this same 87139-58010 family as the liftback. Behind the glove box. <b>Trap:</b> the older Plug-In\'s CF10285-size filter does not fit the Prime. No verified listing yet — grey rows.'
+},
+// Batch 195 (Toyota Highlander Hybrid 2020-24 DEPTH x9 = 9 entries + a check-rotation CORRECTION to the live gas Highlander cabin entry; research batch195-research-highlander-hybrid.md — Toyota Highlander HV owner manuals, Toyota FMPC charts (cabin 2024, brake pads 2024, TrueStart batteries 2024, wiper blades 2023), PartSouq EPC AXUH cooler-unit diagram, Toyota T-SB-0021-26. Cabin 87139-58010 verified by TWO primary sources (FMPC + EPC) — this RELEASES the Batch 192 hold, with a different number than the held retailer-sourced draft (87139-0E040 would have been WRONG). CORRECTION in the same merge: the live 2020-24 gas Highlander cabin entry headline changes 87139-0E040 -> 87139-58010 (FMPC + EPC show 58010 is the factory element for GSU7# gas and AXUH7# hybrid alike; its 0E040 eBay search row becomes a grey row, so the catalog eBay search-link count drops by one). LIVE ROW REUSE ONLY: coolant pair, brake-fluid Amazon B00AKYP15A, H5/LN2 battery rows, FRAM CF12157 Amazon B07B155581 — copied exactly for the same numbers/groups. HELD: Highlander Hybrid water pump (16032-25010 vs 16032-F0011 date split unverified — do not print a clean single number), Akebono/ADVICS pad crosses, factory wiper assembly numbers, 2023-24 factory battery number, 2024 rear wiper size (entry scoped 2020-2023 for wipers)) built 2026-12-07.
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2020, y1: 2024,
+title: 'Cabin Air Filter — 2020–2024 Toyota Highlander Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — the factory element is the deodorant filter <b>87139-58010</b> (Toyota service replacement 87139-YZZ93), verified by TWO Toyota primary sources: the FMPC cabin-filter chart (Highlander gas AND hybrid rows, 2020–2022 and 2023–, both 58010) and the PartSouq EPC cooler-unit diagram for AXUH (58010 is the only filter in every production split). FRAM <b>CF12157</b> fits this housing. <b>Trap:</b> 87139-0E040 is the North-America-built Camry-family filter — it is NOT the Highlander\'s factory number, whatever combo listings say.'
+},
+{
+partId: 'cabin-air-filter', make: 'Lexus', model: 'TX 350', y0: 2024, y1: 2026,
+title: 'Cabin Air Filter — 2024–2026 Lexus TX 350 (87139-58010)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — charcoal element <b>87139-58010</b> (pollen version 87139-0R030, same housing): Service Pro cabin applications name the <b>2024–2025 Lexus TX350 2.4L Gas</b> verbatim and cross 87139-58010 / 87139-0E040 / FRAM <b>CF12157</b> for it, TX350-named filter kits list 87139-58010, and Toyota\'s FMPC names 58010 the headline for the platform twin. The FRAM Amazon row reuses the verified CF12157 listing already carried in this catalog. <b>Warning:</b> 87139-07020 / CF10285 is the old size and does NOT fit. No verified specific eBay listing for 58010 yet — grey row.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Toyota Grand Highlander Hybrid MAX (Toyota 87139-58010)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Behind the glove box — Toyota\'s Fast Moving Parts chart for the GRAND Highlander names charcoal <b>87139-58010</b> (pollen version 87139-0R030, same housing) across the range, Hybrid MAX included; FRAM <b>CF12157</b> names the Grand Highlander 2024–2025 in FRAM application data. <b>Warnings:</b> 87139-0E040 is the REGULAR Highlander\'s number and only circulates for this car inside aftermarket cross lists; 87139-07020 / CF10285 is the old size and does NOT fit. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Toyota Grand Highlander (Toyota 87139-58010)',
+oemBrand: 'Toyota', oemPart: '87139-58010',
+rows: [
+{ brand: 'Toyota', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: '87139-58010', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Toyota <b>87139-58010</b> — already verified for the Grand Highlander by name in this catalog (live 2024-2025 entry, from the Grand\'s own FMPC rows). The 2025 book prints no cabin filter number (disclosed). <b>Trap:</b> the regular Highlander 87139-0E040 headline does not carry to this car. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Highlander', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Toyota Highlander, Both Powertrains (Toyota 87139-58010 — Carried from the Live Entries)',
+oemBrand: 'Toyota', oemPart: '87139-58010',
+rows: [
+{ brand: 'Toyota', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Behind the glove box. <b>87139-58010 is carried</b> from this catalog\'s live 2020-2024 Highlander entries (printed there for BOTH the gas and the Hybrid car — the cabin filter is shared across powertrains); neither 2026 owner\'s manual prints an element number, so it is labelled carried, confirm by VIN, and mind the UP marks on fitting. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Corolla', engine: '2.0L', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Toyota Corolla (2.0L: 87139-58010 — Carried from the Live Catalog\'s 2020–2024 Entry)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-58010',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> cabin (air conditioning) filter <b>87139-58010</b>, carried from this catalog\'s live 2020–2024 Corolla entry — labelled carried for 2026, confirm by VIN. <b>Split:</b> this catalog\'s live hybrid entries carry a different number (87139-0R030, own entry), so the two powertrains are kept separate here rather than merged. Note the airflow direction on the old filter before fitting the new one. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Grand Highlander', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Toyota Grand Highlander (Toyota 87139-58010 — Carried from the Live Catalog 2024–2025 Entry)',
+oemBrand: 'Toyota', oemPart: '87139-58010',
+rows: [
+{ brand: 'Toyota', part: '87139-58010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: '87139-58010', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> Toyota <b>87139-58010</b> (charcoal; pollen version 87139-0R030, same housing, in the live entry), carried from this catalog live 2024–2025 Grand Highlander entry, from the Grand Highlander own Fast Moving Parts rows — labelled carried for 2026, confirm by VIN. Behind the glove box. <b>Trap:</b> 87139-0E040 is the REGULAR Highlander headline and does not carry to this car; 87139-07020 is the old size and does not fit. Grey rows.'
+}
+], [76,447,610,614,859,1479,1827,1843,1919,5622,6502,15247,17331,18006,18287]);
+RPF_REGISTER("g|56", [
+{
+partId: 'engine-air-filter', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Engine Air Filter — 2010–2024 Toyota 4Runner (4.0L V6)',
+oemBrand: 'Toyota (OEM)', oemPart: '17801-38051',
+rows: [
+{ brand: 'Toyota (OEM)', part: '17801-38051', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B007OW62J0?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '17801-38051', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/298425840257?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA10835', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B007RW2WWS?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '49350', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/257814755463?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter. <b>17801-38051</b> serves the 4.0L V6 (Toyota\'s service version is 17801-YZZ13). Not for the rare 2010 2.7L 4-cylinder. The 2025 4Runner is a new generation and takes a different filter.'
+},
+{
+partId: 'engine-air-filter', make: 'Lexus', model: 'GX 460', y0: 2014, y1: 2023,
+title: 'Engine Air Filter — 2014–2023 Lexus GX 460 (4.6L V8)',
+oemBrand: 'Lexus (OEM)', oemPart: '17801-38051',
+rows: [
+{ brand: "Lexus (OEM)", part: "17801-38051", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B007OW62J0?tag=redemptionm06-20" },
+{ brand: "FRAM", part: "CA10835", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B007RW2WWS?tag=redemptionm06-20" },
+{ brand: "EPAuto", part: "GP835", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B0DFS18F84?tag=redemptionm06-20" },
+{ brand: "WIX", part: "49350", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+49350+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter. Lexus <b>17801-38051</b> (factory number; service 17801-38050) verified for the GX 460 by name, with FRAM CA10835, EPAuto GP835 and WIX 49350 as the maker crosses naming the GX 460.'
+}
+], [118,898]);
+RPF_REGISTER("g|159", [
+{
+partId: 'oil-filter', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
+title: 'Oil Filter — 2022–2024 Subaru BRZ (2.4L FA24)',
+oemBrand: 'Subaru (OEM)', oemPart: '15208AA170',
+rows: [
+{ brand: 'Subaru (OEM)', part: '15208AA170', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+15208AA170+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '57055', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/374839725567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter on top of the engine — Subaru <b>15208AA170</b>, the gen-2 BRZ number (genuine Subaru listing data names the 2022–2026 BRZ for this exact filter). <b>Traps:</b> gen-1 15208AA130 does NOT carry over, and the turbo-FA24 cars\' 15208AA21A family is NOT this filter. FRAM rows omitted on purpose (~13 psi 7317-family bypass vs Subaru\'s ~23 psi spec); WIX 57055 (~27 psi) is the closest aftermarket match. Change the crush washer 803916010 with the filter. <b>Careful:</b> 15208AA170 (oil) vs 16546AA170 (air) — same suffix, different parts.'
+},
+{
+partId: 'oil-filter', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
+title: 'Oil Filter — 2022–2024 Subaru WRX (2.4L FA24 Turbo)',
+oemBrand: 'Subaru (OEM)', oemPart: '15208AA170',
+rows: [
+{ brand: 'Subaru (OEM)', part: '15208AA170', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Subaru+15208AA170+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '57055', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/374839725567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — Subaru <b>15208AA170</b>: genuine Subaru fitment data names the WRX for this filter, and Subaru\'s service-kit table assigns it to the FA20/FA24 turbo WRX. <b>Traps:</b> the Outback/Ascent turbo cars take the 15208AA21A family — NOT this filter — and gen-1 BRZ AA130 / EJ-engine AA100 are different filters. FRAM rows omitted on purpose (~13 psi 7317-family bypass vs Subaru\'s ~23 psi spec); WIX 57055 (~27 psi) is the closest aftermarket match.'
+},
+{
+partId: 'oil-filter', make: 'Subaru', model: 'BRZ', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Subaru BRZ (Subaru 15208AA170 — Carried From Live Gen-2 Verification)',
+oemBrand: 'Subaru (OEM)', oemPart: '15208AA170',
+rows: [
+{ brand: 'Subaru (OEM)', part: '15208AA170', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: '15208AA170', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter on top of the engine. Disclosure: <b>Subaru 15208AA170</b> is carried from this catalog live 2022-2024 BRZ oil-filter entry, where genuine Subaru listing data names the 2022-2026 BRZ for this exact filter — the carry into 2025 is stated plainly, and the 2025 car is an unchanged FA24 carryover. <b>Traps, carried:</b> gen-1 15208AA130 does NOT carry over, and the turbo-FA24 cars 15208AA21A family is NOT this filter. Change the crush washer 803916010 with the filter. <b>Careful:</b> 15208AA170 (oil) vs 16546AA170 (air) — same suffix, different parts. Grey rows.'
+}
+], [506,510,16300]);
+RPF_REGISTER("g|765", [
+{
+partId: 'rear-brake-pads', make: 'Mercedes-Benz', model: 'C-Class', y0: 2015, y1: 2021,
+title: 'Rear Brake Pads — 2015–2021 Mercedes-Benz C-Class (W205 — Shape HELD)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'Rear pad shape HELD — see note',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Rear brake pads (shape held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Rear brake pads (shape held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-shape entry — <b>no rear pad number is printed here, on purpose:</b> no primary Mercedes EPC or brake-maker catalog page naming the W205 rear pad set by OE number could be verified this pass, and the rear fitment splits by brake package and parking-brake type. The rear brakes work with the <b>electronic parking brake — put it in service mode before pushing the pistons back</b>. Match against your old pads and confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'BMW', model: '5 Series', y0: 2018, y1: 2023,
+title: 'Rear Brake Pads — 2018–2023 BMW 5 Series (G30 — Shape HELD)',
+oemBrand: 'BMW spec', oemPart: 'Rear pad shape HELD — see note',
+rows: [
+{ brand: 'BMW spec', part: 'Rear brake pads (shape held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'Rear brake pads (shape held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-shape entry — the G30 was sold with <b>more than one rear brake specification</b> (standard and M Sport cars differ, and the parking brake is electric on all of them), and no Brembo / maker catalog page naming a single G30 rear shape by OE number could be verified this pass, so <b>no shape is printed rather than borrowing the front-pad data or a smaller BMW\'s rear shape</b>. Compare any rear set against YOUR old pads, confirm by VIN, and plan on the electric parking brake being put in service mode before the rear pistons are touched. Grey rows are placeholders only.'
+}
+], [5304,5352]);
+RPF_REGISTER("g|873", [
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'Ridgeline', engine: '3.5L V6', y0: 2017, y1: 2025,
+title: 'Power Steering Fluid — 2017–2025 Honda Ridgeline (3.5L V6: NONE — Electric Power Steering)',
+oemBrand: 'Honda spec', oemPart: 'NONE — electric power steering (EPS); no power steering fluid, reservoir or pump',
+rows: [
+{ brand: 'Honda spec', part: 'No PS fluid (EPS)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'No PS fluid (EPS)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the answer is that there is nothing to buy: <b>every 2017–2025 Ridgeline steers electrically</b> (Honda\'s published specifications list electric power-assist speed-sensing steering for this truck), the manuals\' fluid tables carry <b>no power steering fluid specification, no reservoir and no pump</b>, and the accessory drive has no PS pump to turn. <b>Why this entry exists:</b> Honda power steering fluid is a real, correct product for OLDER Hondas — a parts counter or a generic maintenance list that sells it for this truck is working from the wrong generation. Heavy, notchy or intermittent steering on this truck is an EPS diagnosis (power supply, grounds, steering rack / motor, alignment), never a fluid top-up. No verified specific listing — grey rows, correctly.'
+},
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'Ridgeline', engine: '3.5L V6', y0: 2025, y1: 2025,
+title: 'Power Steering Fluid — 2025 Honda Ridgeline (NONE — Electric Power Steering)',
+oemBrand: 'Honda spec', oemPart: 'NONE — electric power steering (EPS); no power steering fluid, reservoir or pump',
+rows: [
+{ brand: 'Honda spec', part: 'No power steering fluid fitted', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'No power steering fluid fitted', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry, carried from the live 2017-2025 Ridgeline entry and consistent with the 2025 book read this run, which contains <b>no power steering fluid specification, reservoir or pump</b>: this truck\'s steering is electric (EPS). There is no fluid to buy, top up or flush — a \'low power steering fluid\' diagnosis on a 2025 Ridgeline is a wrong diagnosis; steering complaints are electrical/rack diagnosis. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'Ridgeline', engine: '3.5L V6', y0: 2026, y1: 2026,
+title: 'Power Steering Fluid — 2026 Honda Ridgeline (NONE — Electric Power Steering, Carried and Consistent With the 2026 Book)',
+oemBrand: 'Honda spec', oemPart: 'NONE — electric power steering (EPS); no power steering fluid, reservoir or pump',
+rows: [
+{ brand: 'Honda spec', part: 'NONE — electric power steering (EPS); no power steering fluid, reservoir or pump', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'NONE — electric power steering (EPS); no power steering fluid, reservoir or pump', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry, <b>carried</b> from the live 2017-2025 Ridgeline entry and consistent with the 2026 book read this run, which contains <b>no power steering fluid specification, reservoir or pump</b>: this truck\'s steering is electric (EPS). There is no fluid to buy, top up or flush — a \'low power steering fluid\' diagnosis on a 2026 Ridgeline is a wrong diagnosis; steering complaints are electrical/rack diagnosis. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2026, y1: 2026,
+title: 'Power Steering Fluid — 2026 Toyota 4Runner (NONE — Electric Power Steering, Verified for 2026)',
+oemBrand: 'Toyota spec', oemPart: 'NONE — electric power steering (EPS); no power steering fluid, reservoir or pump',
+rows: [
+{ brand: 'Toyota spec', part: 'NONE — electric power steering (EPS); no power steering fluid, reservoir or pump', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'NONE — electric power steering (EPS); no power steering fluid, reservoir or pump', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: Toyota USA Newsroom’s 2026 release states <b>Electric Power Steering (EPS) enhances steering feel and supports advanced safety features across the lineup</b>, and no steering fluid appears anywhere in OM35C07U’s section 8-1 fluid tables (pp.618-619 — its Steering line gives free play only, less than 1.2 in.). There is no fluid to buy, top up or flush — a low-power-steering-fluid diagnosis on a 2026 4Runner is a wrong diagnosis; heavy steering is EPS electrical/mechanical diagnosis. <b>Trap:</b> the ATF DEXRON-type entry in this catalog belongs to the 2010-2024 hydraulic truck only. Rack and motor numbers HELD. Grey rows mark honest absence.'
+}
+], [8012,15205,18547,18909]);
+RPF_REGISTER("g|914", [
+{
+partId: 'intake-manifold-gasket', make: 'Dodge', model: 'Charger', engine: '5.7L V8', y0: 2015, y1: 2020,
+title: 'Lower Intake Manifold Gasket Set — 2015–2020 Dodge Charger 5.7L Hemi V8',
+oemBrand: 'FEL-PRO', oemPart: 'MS 97089 — lower',
+rows: [
+{ brand: 'FEL-PRO', part: 'MS 97089', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FEL-PRO', part: 'MS 97089', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'DRiV/FEL-PRO lists <b>MS 97089, Charger 2009–2020, intake manifold gasket set, lower, 5.7L V8</b>, qty 1. <b>2021–2023 5.7L not claimed</b> (the 6.4L line runs longer; do not borrow it). Inspect the plastic manifold for warpage and the MDS/PCV seals disturbed by the job. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Dodge', model: 'Challenger', engine: '5.7L V8', y0: 2015, y1: 2020,
+title: 'Lower Intake Manifold Gasket Set — 2015–2020 Dodge Challenger 5.7L Hemi V8',
+oemBrand: 'FEL-PRO', oemPart: 'MS 97089 — lower',
+rows: [
+{ brand: 'FEL-PRO', part: 'MS 97089', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FEL-PRO', part: 'MS 97089', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'DRiV/FEL-PRO lists <b>MS 97089 Challenger lower: 5.7L 2009–2020, 6.4L 2011–2021</b>, qty 1 — this 5.7L entry stops at <b>2020</b>; do not borrow the 6.4L end year, and no 6.2L line was read. Lower only, not upper-and-lower. Inspect plastic manifold warpage and MDS/PCV seals disturbed. No verified specific listing yet — grey rows.'
+}
+], [9325,9486]);
+RPF_REGISTER("g|1136", [
+{
+partId: 'engine-oil', make: 'Buick', model: 'Envision', engine: '2.0L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Buick Envision (Full-Synthetic dexos1 SAE 0W-20, 5.3 qt)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.234-235: <b>full synthetic meeting dexos1, SAE 0W-20</b>; p.300, ACDelco dexos1 full synthetic recommended; p.304, <b>5.3 qt (5.0 L) with filter</b> — five quarts alone leaves it short, so the job quantity is the full 5.3 qt fill. Pp.234-236 and 296: accurate dipstick reading after two hours off (15 min warm / 30 min not-warm minimums), oil-life system, change within 600 mi of the CHANGE ENGINE OIL SOON message and at least yearly, accidental reset means service within 3,000 mi, no additives or flushes. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Chevrolet Blazer 2.0L Turbo (Full-Synthetic dexos1 0W-20, 5.3 qt)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.255: full synthetic meeting dexos1, <b>SAE 0W-20 for the 2.0L</b> (the V6 takes 5W-30); p.327, ACDelco dexos1 full synthetic recommended; p.330, <b>5.3 qt (5.0 L) with filter</b> — five quarts alone is short. Pp.254-256: accurate reading after two hours off (15 min warm / 30 min not-warm minimums), oil-life system, within 600 mi of CHANGE ENGINE OIL SOON and at least yearly, accidental reset 3,000 mi, no additives/flushes. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Cadillac', model: 'CT5', engine: '2.0L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Cadillac CT5 2.0L LSY (dexos1 0W-20, 5.3 qt)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.293-295: <b>full synthetic meeting dexos1, SAE 0W-20 for the 2.0L L4 Turbo (LSY)</b>; p.371, ACDelco dexos1 full synthetic recommended; pp.376-377, <b>5.3 qt (5.0 L) with filter</b> — a five-quart jug alone is short. Three engines, three oils in this car: the LGY takes 5W-30 dexos1 and the LT4 takes 0W-40 dexosR, so CT5 on the work order settles nothing. Pp.295-296 and 366-367: oil-life system, within 600 mi of CHANGE ENGINE OIL SOON, at least yearly, accidental reset means service within 3,000 mi, no additives or flushes. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Cadillac', model: 'CT4', engine: '2.0L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Cadillac CT4 2.0L LSY (dexos1 0W-20, 5.3 qt)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.300: <b>full synthetic meeting dexos1; LSY 2.0L uses SAE 0W-20</b>; p.375 ACDelco dexos1 full synthetic recommended; p.379 <b>5.3 qt (5.0 L) with filter</b> — five-quart jug alone is short. Other CT4 engines take 5W-30, so model name settles nothing. P.371: oil life, within 600 mi of CHANGE ENGINE OIL SOON, at least yearly, accidental reset service within 3,000 mi. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Cadillac', model: 'XT5', engine: '2.0L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Cadillac XT5 2.0L Turbo (Full-Synthetic dexos1 0W-20, 5.3 qt)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.266: full synthetic meeting dexos1, <b>SAE 0W-20 for the 2.0L</b> (V6 takes 5W-30); p.336 ACDelco dexos1 full synthetic recommended; p.339 <b>5.3 qt (5.0 L) with filter</b>. Pp.265-267: accurate reading after two hours off (15 min warm / 30 min not-warm minimums), check every 400 mi, oil-life system within 600 mi of CHANGE ENGINE OIL SOON and at least yearly, accidental reset 3,000 mi, no additives/flushes. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Cadillac', model: 'XT6', engine: '2.0L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Cadillac XT6 2.0L Turbo (Full-Synthetic dexos1 0W-20, 5.3 qt)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.291: <b>full synthetic meeting dexos1; 2.0L L4 turbo use SAE 0W-20</b>; p.365, <b>5.3 qt (5.0 L) with filter</b>; p.361 ACDelco dexos1 full synthetic recommended. Pp.292/357: oil-life system, within 600 mi of CHANGE ENGINE OIL SOON, at least yearly, accidental reset 3,000 mi, no additives or flushes. Do not use the 3.6L 5W-30 grade here. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Buick', model: 'Envision', engine: '2.0L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Buick Envision (Full-Synthetic dexos1 SAE 0W-20, 5.3 qt — Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec <b>verified for 2026</b>: the 2026 manual states <b>Use SAE 0W-20 viscosity grade engine oil</b>, its Recommended Fluids table (p.291) specifies <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b>, and Capacities (p.295) print <b>engine oil with filter 5.0 L / 5.3 qt</b>. Change on the Oil Life System, at least once a year. Five quarts alone leaves it short. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Chevrolet Blazer 2.0L Turbo (Full-Synthetic dexos1 0W-20, 5.3 qt)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 5.3 qt (5.0 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.252: use <b>SAE 0W-20</b> viscosity grade for the 2.0L L4 engine, full synthetic meeting the <b>dexos1</b> specification (ACDelco dexos1 full synthetic recommended, p.324); p.327: <b>5.3 qt (5.0 L) with filter</b> — five quarts alone is short. Pp.252-253: oil-life system, change within 600 mi of CHANGE ENGINE OIL SOON and at least once a year, accidental reset means service within 3,000 mi, no additives or flushes. <b>Engine trap:</b> the 3.6L V6 takes 5W-30, not this grade. Grey rows.'
+}
+], [12338,12369,12428,12578,12641,12863,20480,22800]);
+RPF_REGISTER("g|1164", [
+{
+partId: 'rear-brake-pads', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Cadillac CT5 (Axle Set, Electric Parking Brake)',
+oemBrand: 'GM spec', oemPart: 'Rear pads (axle set, by brake option/VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear pads (axle set, by brake option/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear pads (axle set, by brake option/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.306-308: complete axle sets, audible indicators except J57 carbon ceramic, Blackwing electronic wear sensors replaced with the pads, pad-life reset per axle if equipped. The car has an <b>electric parking brake</b> (switch and section referenced pp.5, 208), so rear caliper service mode must come from GM service information before the calipers are touched — not printed in the owner book pages read, never forced. Pad, sensor, caliper and actuator numbers by brake option/VIN HELD. Grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Cadillac', model: 'CT4', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Cadillac CT4 (Axle Set, Electric Parking Brake)',
+oemBrand: 'GM spec', oemPart: 'Rear pads (axle set, by brake option/VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear pads (axle set, by brake option/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear pads (axle set, by brake option/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.311-314: axle sets, audible except J57, Blackwing sensors with pads, pad-life reset. Electric parking brake referenced in book (service light/sections); caliper service mode must come from GM service info, not printed here, never forced. Numbers by option/VIN HELD. Grey rows.'
+}
+], [12450,12600]);
+RPF_REGISTER("g|1339", [
+{
+partId: 'lug-nuts', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Torque — 2025 Mazda CX-5 2.5L (80-108 Ft-Lbf)',
+oemBrand: 'Mazda spec', oemPart: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD',
+rows: [
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.9-13: <b>when installing a tire, tighten the lug nut to 108-147 N-m (12-14 kgf-m, 80-108 ft-lbf)</b> — one torque range for the whole 2025 gas range, printed once, not per engine. Thread, seat and nut count are not printed in the pages read and are HELD by VIN — match the hardware on the car. Retorque after a wheel change per good practice; the book figure above is the only torque published here. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Torque — 2025 Mazda CX-5 2.5L Turbo (80-108 Ft-Lbf)',
+oemBrand: 'Mazda spec', oemPart: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD',
+rows: [
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.9-13: <b>tighten the lug nut to 108-147 N-m (12-14 kgf-m, 80-108 ft-lbf)</b> — the single printed range for the 2025 gas range. Thread, seat and nut count are not printed and are HELD by VIN; match the hardware on the car, and note the turbo car carries the larger temporary spare (separate entry) on the same torque. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Mazda', model: 'CX-50', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Torque — 2025 Mazda CX-50 2.5L (80-108 Ft-Lbf)',
+oemBrand: 'Mazda spec', oemPart: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD',
+rows: [
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.10-70: <b>when installing a tire, tighten the lug nut to 108-147 N-m (12-14 kgf-m, 80-108 ft-lbf)</b> — one torque range for the whole 2025 gas range, printed once, not per engine. Thread, seat and nut count are not printed in the pages read and are HELD by VIN — match the hardware on the car. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Mazda', model: 'CX-50', motor: 'Gas', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Torque — 2025 Mazda CX-50 2.5L Turbo (80-108 Ft-Lbf)',
+oemBrand: 'Mazda spec', oemPart: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD',
+rows: [
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.10-70: <b>tighten the lug nut to 108-147 N-m (12-14 kgf-m, 80-108 ft-lbf)</b> — the single printed range for the 2025 gas range. Thread, seat and nut count are not printed and are HELD by VIN; match the hardware on the car. The turbo car rides on the same torque with any of the three road-tire fitments and the shared T155/90D17 spare (separate entries). Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Mazda', model: 'CX-50', y0: 2026, y1: 2026,
+title: 'Lug Nuts / Wheel Torque — 2026 Mazda CX-50 (80-108 Ft-Lbf — Carried From the Book\'s Tire Table, Disclosed)',
+oemBrand: 'Mazda spec', oemPart: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD',
+rows: [
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'Lug nuts (set, by VIN) — torque 108-147 N-m (80-108 ft-lbf); numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The CX-50 book\'s tire table prints: <b>when installing a tire, tighten the lug nut to 108-147 N-m (12-14 kgf-m, 80-108 ft-lbf)</b> — one torque range for the whole gas range, verified first-hand in the 2025 book and carried to 2026 with the carry disclosed. Thread, seat and nut count are not printed in the book and are HELD by VIN — match the hardware on the car. The Hybrid book\'s tire section carries the same spare and pressure discipline; confirm Hybrid hardware by VIN as well. Grey rows.'
+}
+], [14100,14117,14236,14254,16717]);
+RPF_REGISTER("g|1363", [
+{
+partId: 'abs-wheel-speed-sensor', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'ABS Wheel Speed Sensors — 2025 Honda HR-V (2.0L, By Corner) — HELD',
+oemBrand: 'Honda spec', oemPart: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Honda HR-V Owner Manual (book 313V062) p.548 names ABS/VSA brake lines in the B-service inspection list; the book prints no sensor number, corner split or resistance figure — all HELD by VIN and corner. Diagnose by scan data and wiring check before replacing a sensor. Grey rows.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Subaru', model: 'Ascent', engine: '2.4L Turbo', y0: 2025, y1: 2025,
+title: 'ABS Wheel Speed Sensors — 2025 Subaru Ascent (2.4L Turbo) — HELD',
+oemBrand: 'Subaru spec', oemPart: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Subaru Ascent Owner Manual (model A3260BE-A) prints no ABS wheel speed sensor number, corner split or resistance figure in the pages read, so none is claimed — HELD by VIN and corner. The braking context the book does print is DOT 3 or DOT 4 fluid and the pad wear limits in the Specifications chapter. Diagnose by scan data and wiring check before replacing a sensor. Grey rows.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
+title: 'ABS Wheel Speed Sensors — 2025 Nissan Versa (1.6L, By Corner) — HELD',
+oemBrand: 'Nissan spec', oemPart: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Nissan Versa Owner Manual (book OM25EM 0N18U1) pp.342-343: the ABS <b>detects the rotation speed at each wheel</b> and varies brake fluid pressure to prevent lock-up, with electronic sensors, electric pumps, hydraulic solenoids and a computer, and a self-test at every start. The book prints no sensor number, corner split or resistance figure — all HELD by VIN and corner. Diagnose by scan data and wiring check first. Grey rows.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
+title: 'ABS Wheel Speed Sensors — 2025 Chevrolet Blazer (By Corner) — HELD',
+oemBrand: 'GM spec', oemPart: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Chevrolet Blazer Owner Manual 87844715 B p.305: with the compact spare installed the AWD, ABS and Traction Control systems may engage until the spare is recognized — the ABS reads wheel speed at the corners. The book prints no sensor number, corner split or resistance figure — all HELD by VIN and corner. Diagnose by scan data and wiring check before replacing a sensor. Grey rows.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
+title: 'ABS Wheel Speed Sensors — 2025 Mazda3 (By Corner) — HELD',
+oemBrand: 'Mazda spec', oemPart: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD',
+rows: [
+{ brand: 'Mazda spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Mazda3 Owner Manual (8MS8-EA-24E) pp.9-30/9-31 fuse tables protect the ABS/DSC system twice (F23 30 A and F35 50 A), but the book prints no sensor number, corner split or resistance figure — all HELD by VIN and corner. Diagnose by scan data and wiring check before replacing a sensor. Grey rows.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'ABS Wheel Speed Sensors — 2025 Volkswagen ID.4 (By Corner; Also Feed The Tire-Pressure Monitoring) — HELD',
+oemBrand: 'Volkswagen spec', oemPart: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD',
+rows: [
+{ brand: 'Volkswagen spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 ID.4 Owner Manual prints no wheel speed sensor number, corner split or resistance figure — HELD by VIN and corner. Diagnose by scan data and wiring first: on the earlier ID.4 books the tire-pressure monitoring reads wheel speed through these sensors, so one dead sensor can light both ABS and tire warnings; whether the 2025 U.S. car keeps that indirect system is flagged in the tpms-sensor entry and is <b>NEEDS CONFIRMATION</b> for 2025. Grey rows.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Nissan', model: 'Armada', y0: 2025, y1: 2025,
+title: 'ABS Wheel Speed Sensors — 2025 Nissan Armada (By Corner) — HELD',
+oemBrand: 'Nissan spec', oemPart: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Armada Owner Manual pages read print <b>no wheel speed sensor number, corner split or test figure</b> — HELD by VIN and corner. Diagnose by scan data and harness inspection first: a chafed lead or a damaged tone ring imitates a dead sensor, and on this truck an ABS fault can cascade into the driver-assistance warnings. No figure was borrowed from the Y62 car or the Titan. Grey rows.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'Venza', engine: '2.5L', motor: 'Hybrid', y0: 2024, y1: 2024,
+title: 'ABS Wheel Speed Sensors — 2024 Toyota Venza (By Corner) — HELD',
+oemBrand: 'Toyota spec', oemPart: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2024 Venza Owner Manual prints <b>no wheel speed sensor number, corner split or resistance figure</b> — HELD by VIN and corner. Diagnose by scan data and harness inspection first; on an AWD hybrid a single dead sensor can light ABS, traction and AWD warnings together. Grey rows.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Subaru', model: 'Ascent', engine: '2.4L Turbo', y0: 2026, y1: 2026,
+title: 'ABS Wheel Speed Sensors — 2026 Subaru Ascent (2.4L Turbo) — HELD',
+oemBrand: 'Subaru spec', oemPart: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no sensor number, corner split or resistance figure was verified for 2026 this run, mirroring the held live 2025 entry. Diagnose by scan data and a wiring check before replacing a sensor. Held by VIN and corner. Grey rows are placeholders only.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'ABS Wheel Speed Sensors — 2026 Chevrolet Equinox EV',
+oemBrand: 'GM spec', oemPart: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'ABS wheel speed sensor (each, by corner/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no GM source read this run prints a wheel-speed-sensor number for the 2026 car. Chevrolet Canada verifies the system exists — <b>4-wheel antilock brakes</b>, with StabiliTrak-class stability functions depending on these sensors — so a sensor is bought by corner and VIN, and its harness/connector is part of the audit. A gas-Equinox sensor is not EV verification. Grey rows.'
+}
+], [14337,14472,14507,14552,14582,14615,14807,14838,18177,22415]);
+RPF_REGISTER("g|1364", [
+{
+partId: 'oxygen-sensor', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Oxygen Sensors — 2025 Honda HR-V (2.0L, By Position) — HELD',
+oemBrand: 'Honda spec', oemPart: 'Oxygen sensor (each, by position/VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Honda HR-V Owner Manual (book 313V062) p.612: the malfunction indicator covers the engine emissions control system and blinking means misfire is detected. The book prints no oxygen sensor number and no upstream/downstream split — HELD by VIN and position. Diagnose with scan data before replacing a sensor. Grey rows.'
+},
+{
+partId: 'oxygen-sensor', make: 'Subaru', model: 'Ascent', engine: '2.4L Turbo', y0: 2025, y1: 2025,
+title: 'Oxygen Sensors — 2025 Subaru Ascent (2.4L Turbo) — HELD',
+oemBrand: 'Subaru spec', oemPart: 'Oxygen sensor (each, by position/VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Subaru Ascent Owner Manual (model A3260BE-A), Specifications chapter: the engine is the <b>FA24 (2.4 L, DOHC, turbo)</b> direct-injection gasoline engine. The book prints no oxygen sensor number and no upstream/downstream split — HELD by VIN and position. Diagnose with scan data before replacing a sensor. Grey rows.'
+},
+{
+partId: 'oxygen-sensor', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
+title: 'Oxygen Sensors — 2025 Nissan Versa (1.6L, By Position) — HELD',
+oemBrand: 'Nissan spec', oemPart: 'Oxygen sensor (each, by position/VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Nissan Versa Owner Manual (book OM25EM 0N18U1) prints no oxygen sensor number and no upstream/downstream split in the pages read — HELD by VIN and position. The book ties the malfunction indicator to the emission control system and warns that leaded gasoline damages the three-way catalyst (p.445). Diagnose with scan data before replacing a sensor. Grey rows.'
+},
+{
+partId: 'oxygen-sensor', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
+title: 'Oxygen Sensors — 2025 Chevrolet Blazer (By Position) — HELD',
+oemBrand: 'GM spec', oemPart: 'Oxygen sensor (each, by position/VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Chevrolet Blazer Owner Manual 87844715 B p.325: the Multi-Point Vehicle Inspection checks the fuel system and the evaporative control system. The book prints no oxygen sensor number and no upstream/downstream split for either engine — HELD by VIN, position and engine. Diagnose with scan data before replacing a sensor; 2.0L and V6 sensor interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'oxygen-sensor', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
+title: 'Oxygen Sensors — 2025 Mazda3 (By Position) — HELD',
+oemBrand: 'Mazda spec', oemPart: 'Oxygen sensor (each, by position/VIN) — number HELD',
+rows: [
+{ brand: 'Mazda spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Mazda3 Owner Manual (8MS8-EA-24E) covers the engine emissions system in its warning-light sections but prints no oxygen sensor number and no upstream/downstream split in the pages read — HELD by VIN and position. NA vs Turbo sensor interchange <b>NEEDS CONFIRMATION</b>. Diagnose with scan data before replacing a sensor. Grey rows.'
+},
+{
+partId: 'oxygen-sensor', make: 'Subaru', model: 'Ascent', engine: '2.4L Turbo', y0: 2026, y1: 2026,
+title: 'Oxygen Sensors — 2026 Subaru Ascent (2.4L Turbo) — HELD',
+oemBrand: 'Subaru spec', oemPart: 'Oxygen sensor (each, by position/VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Oxygen sensor (each, by position/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no oxygen sensor number and no upstream/downstream split was verified for 2026 this run, mirroring the held live 2025 entry. Diagnose with scan data before replacing a sensor. Held by VIN and position. Grey rows are placeholders only.'
+}
+], [14345,14480,14514,14558,14588,18183]);
+RPF_REGISTER("g|1466", [
+{
+partId: 'coolant-antifreeze', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
+title: 'Coolant / Antifreeze — 2025 BMW X7 (BMW LC-18 / HT-12 Green, 50:50 — Canister 83192468442)',
+oemBrand: 'BMW (OEM)', oemPart: '83192468442 (LC-18 / HT-12 Green concentrate, 1 gal)',
+rows: [
+{ brand: 'BMW (OEM)', part: '83192468442 (HT-12 Green, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '83192468442 (HT-12 Green, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2025 Owner\'s Manual, printed p.385, read first-hand this run (mirror — see batch header): <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b> — and p.386 puts the level at the max mark in the reservoir filler neck, checked cold. The LC-18 fill for this car is the green HT-12: the canister number <b>83192468442</b> and the HT-12 identification stand on this catalog\'s earlier X7-BY-NAME verification (live 2019-2024 coolant entry: BMW LC-18 — Frostox HT-12, GREEN, US 1-gallon canister 83192468442, Valvoline/Zerex HT-12 named in BMW service literature); the 2025 book confirms the LC-18 spec itself. <b>Rule, unchanged:</b> blue G48 (82141467704) must NOT be added to an HT-12-filled car. <b>Held:</b> total system capacity — the book prints none, so none is published. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'BMW', model: 'X6', y0: 2025, y1: 2025,
+title: 'Coolant / Antifreeze — 2025 BMW X6 (BMW LC-18 / HT-12 Green, 50:50 — Canister 83192468442)',
+oemBrand: 'BMW (OEM)', oemPart: '83192468442 (LC-18 / HT-12 Green concentrate, 1 gal)',
+rows: [
+{ brand: 'BMW (OEM)', part: '83192468442 (HT-12 Green, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '83192468442 (HT-12 Green, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2025 Owner\'s Manual, printed p.369, read first-hand this run (mirror — see batch header): <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b> — and p.370 puts the level just below the max mark in the reservoir filler neck, checked cold. The LC-18 fill for this car is the green HT-12: the canister number <b>83192468442</b> and the HT-12 identification stand on this catalog\'s earlier X6-BY-NAME verification (live 2020-2024 coolant entry: BMW LC-18 — Frostox HT-12, GREEN, US 1-gallon canister 83192468442, Valvoline/Zerex HT-12 named in BMW service literature; the live X6 M60i entry carries the same canister); the 2025 book confirms the LC-18 spec itself. <b>Rule, unchanged:</b> blue G48 (82141467704) must NOT be added to an HT-12-filled car. <b>Held:</b> total system capacity — the book prints none, so none is published. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'BMW', model: '7 Series', y0: 2025, y1: 2025,
+title: 'Coolant / Antifreeze — 2025 BMW 7 Series (BMW LC-18 / HT-12 Green, 50:50 — Canister 83192468442)',
+oemBrand: 'BMW (OEM)', oemPart: '83192468442 (LC-18 / HT-12 Green concentrate, 1 gal)',
+rows: [
+{ brand: 'BMW (OEM)', part: '83192468442 (LC-18 / HT-12 Green concentrate, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW (OEM)', part: '83192468442 (LC-18 / HT-12 Green concentrate, 1 gal)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Owner\'s Manual, printed pp.369-370, read first-hand this run (mirror — see batch header): <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b> — and the level is correct when it is just below the max mark in the reservoir filler neck, checked cold, with <b>up to two coolant reservoirs depending on the drive variant</b> (the 750e\'s system is the two-reservoir case — check both). The LC-18 fill is the green HT-12: the canister number <b>83192468442</b> stands on this catalog\'s earlier BY-NAME verification (live X7 and 5 Series coolant entries: BMW service literature names this HT-12 canister for the LC-18 spec); the 2025 book confirms the LC-18 spec itself for this car. <b>Rule, unchanged:</b> blue G48 must NOT be added to an HT-12-filled car. <b>Held:</b> total system capacity — the book prints none, so none is published. Grey rows.'
+}
+], [15477,15698,16575]);
+RPF_REGISTER("g|1613", [
+{
+partId: 'fuel-tank', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
+title: 'Fuel Tank — 2026 Ram 2500 6.4L HEMI (31 gal Shortbed / 32 gal Longbed / 50 gal Crew Longbed If Equipped, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Ram spec', oemPart: '31 gal shortbed / 32 gal longbed / 50 gal Crew Cab longbed if equipped — tank and pump numbers HELD',
+rows: [
+{ brand: 'Ram spec', part: '31 gal shortbed / 32 gal longbed / 50 gal Crew Cab longbed if equipped — tank and pump numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ram spec', part: '31 gal shortbed / 32 gal longbed / 50 gal Crew Cab longbed if equipped — tank and pump numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Capacity <b>verified for 2026</b>: the genuine 2026 manual\'s Capacities table (p.353) prints, for the gasoline specifications, <b>2500/3500 Shortbed 31 gal, Longbed 32 gal, Crew Cab Longbed — If Equipped 50 gal</b>. The book is a combined 2500/3500 book — these rows are shared HD rows, headlined here because the 2500 takes these same three tanks in the 2025 layer of this catalog; tank, pump module and sender numbers HELD by VIN and cab/bed. Grey rows.'
+},
+{
+partId: 'fuel-tank', make: 'Ram', model: '3500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
+title: 'Fuel Tank — 2026 Ram 3500 6.4L HEMI (31 gal Shortbed / 32 gal Longbed / 50 gal Crew Longbed If Equipped, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Ram spec', oemPart: '31 gal shortbed / 32 gal longbed / 50 gal Crew Cab longbed if equipped — tank and pump numbers HELD',
+rows: [
+{ brand: 'Ram spec', part: '31 gal shortbed / 32 gal longbed / 50 gal Crew Cab longbed if equipped — tank and pump numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ram spec', part: '31 gal shortbed / 32 gal longbed / 50 gal Crew Cab longbed if equipped — tank and pump numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Capacity <b>verified for 2026</b>: the genuine 2026 manual\'s Capacities table (p.353) prints, for the gasoline specifications, <b>2500/3500 Shortbed 31 gal, Longbed 32 gal, Crew Cab Longbed — If Equipped 50 gal</b>. The book is a combined 2500/3500 book — these rows are shared HD rows, headlined here because the 3500 takes these same three tanks in the 2025 layer of this catalog; Ram\'s 2026 3500 material also names the available 50 gal tank on Crew Cab models with the 8-foot bed. Tank, pump module and sender numbers HELD by VIN and cab/bed. Grey rows.'
+}
+], [19520,19562]);
+RPF_REGISTER("g|1639", [
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
+title: 'Transfer Case Fluid — 2026 Chevrolet Silverado 2500HD 4WD (DEXRON-VI, 2.4 qt, Verified for 2026 in Both 2026 Books)',
+oemBrand: 'GM spec', oemPart: 'DEXRON-VI Automatic Transmission Fluid — 2.4 qt (2.3 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON-VI Automatic Transmission Fluid — 2.4 qt (2.3 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON-VI Automatic Transmission Fluid — 2.4 qt (2.3 L)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.369) specifies <b>DEXRON-VI Automatic Transmission Fluid</b> for the transfer case (four-wheel drive), its Capacities table (p.372) prints <b>2.3 L / 2.4 qt</b>, and the 2026 Duramax supplement repeats 2.4 qt (p.64) — so both engines are covered, which is why this entry is unscoped, following the live 2025 convention. Normal Service changes it at <b>50,000 miles</b> (p.365); Severe Service at <b>25,000 miles</b> (p.366). Never power-wash the transfer case or axle output seals. <b>Trap:</b> the transmission takes ULV, the transfer case takes VI. 2WD trucks have no transfer case. Grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2026, y1: 2026,
+title: 'Transfer Case Fluid — 2026 Chevrolet Silverado 3500HD 4WD (DEXRON-VI, 2.4 qt, Verified for 2026 in Both 2026 Books)',
+oemBrand: 'GM spec', oemPart: 'DEXRON-VI Automatic Transmission Fluid — 2.4 qt (2.3 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON-VI Automatic Transmission Fluid — 2.4 qt (2.3 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON-VI Automatic Transmission Fluid — 2.4 qt (2.3 L)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.369) specifies <b>DEXRON-VI Automatic Transmission Fluid</b> for the transfer case (four-wheel drive), its Capacities table (p.372) prints <b>2.3 L / 2.4 qt</b>, and the 2026 Duramax supplement repeats 2.4 qt (p.64) — so both engines are covered, which is why this entry is unscoped, following the Batch 931 convention. Normal Service changes it at <b>50,000 miles</b> (p.365); Severe Service at <b>25,000 miles</b> (p.366). Never power-wash the transfer case or axle output seals. <b>Trap:</b> the transmission takes ULV, the transfer case takes VI. 2WD trucks (including most chassis cabs) have no transfer case. Grey rows.'
+}
+], [19613,19781]);
+RPF_REGISTER("g|1710", [
+{
+partId: 'rear-axle-fluid', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
+title: 'Rear Axle Fluid — 2026 Chevrolet Trailblazer AWD (See Dealer; 150k Normal / 75k Severe, Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'Rear axle fluid — grade and capacity HELD (dealer)',
+rows: [
+{ brand: 'GM spec', part: 'Rear axle fluid — grade and capacity HELD (dealer)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear axle fluid — grade and capacity HELD (dealer)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Deferral and intervals <b>verified for 2026</b>: Recommended Fluids (p.280) say <b>Rear Axle (All-Wheel Drive) — see your dealer</b>, with no viscosity, spec or capacity printed, so no gear oil is claimed from habit; the schedule prints the service points — <b>150,000 mi Normal, 75,000 mi Severe</b> (pp.276-277) — and the no-power-wash warning for the output seals. Additive/locker needs by VIN are <b>NEEDS CONFIRMATION</b> before anything is drained. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Buick', model: 'Encore GX', y0: 2026, y1: 2026,
+title: 'Rear Axle Fluid — 2026 Buick Encore GX AWD (See Dealer; 150k Normal / 75k Severe, Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'Rear axle fluid — grade and capacity HELD (dealer)',
+rows: [
+{ brand: 'GM spec', part: 'Rear axle fluid — grade and capacity HELD (dealer)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear axle fluid — grade and capacity HELD (dealer)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Deferral and intervals <b>verified for 2026</b>: Recommended Fluids (p.293) say <b>Rear Axle (All-Wheel Drive) — see your dealer</b>, with no viscosity, spec or capacity printed, so no gear oil is claimed from habit; the schedule prints the service points — <b>150,000 mi Normal (p.289), 75,000 mi Severe (p.290)</b> — and the no-direct-power-wash warning for the output seals. Additive/locker needs by VIN are <b>NEEDS CONFIRMATION</b> before anything is drained. AWD means the 1.3L 9-speed car; FWD CVT cars have no rear axle fluid. Grey rows are placeholders only.'
+}
+], [20539,20624]);
+RPF_REGISTER("g|1773", [
+{
+partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
+title: 'ABS Wheel Speed Sensors — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',
+oemBrand: 'Toyota spec', oemPart: 'ABS wheel speed sensor (each corner, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Toyota catalog line pinning a wheel speed sensor number to the 2026 Tacoma was verified this run. Sensors split by corner and by 2WD/4WD; harness length and connector are part of the fitment, so confirm from the old sensor or by VIN. A sensor code is a circuit diagnosis first — tone ring / hub condition included — not an automatic sensor sale. Grey rows are placeholders only.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'ABS Wheel Speed Sensors — 2026 Hyundai Ioniq 5 (Number HELD)',
+oemBrand: 'Hyundai spec', oemPart: 'ABS wheel speed sensor (each corner, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a wheel-speed-sensor number for the 2026 Ioniq 5. The systems reading it are verified standard (ABS with ESC/Traction Control and Brake Assist — Hyundai USA, read this run). A sensor code is a circuit diagnosis first — tone ring/hub condition included — not an automatic sensor sale. Grey rows are placeholders only.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'ABS Wheel Speed Sensors — 2026 Subaru Solterra Electric AWD (Number HELD — No Subaru Catalog Line Verified)',
+oemBrand: 'Subaru spec', oemPart: 'ABS wheel speed sensor (each corner, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Subaru catalog line pinning a wheel speed sensor number to the 2026 Solterra was verified this run. Sensors split by corner; harness length and connector are part of the fitment, so confirm from the old sensor or by VIN. A sensor code is a circuit diagnosis first — hub/tone-ring condition included — not an automatic sensor sale.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'ABS Wheel Speed Sensors — 2026 Cadillac Optiq (Numbers HELD — No GM Catalog Line Verified)',
+oemBrand: 'GM spec', oemPart: 'ABS wheel speed sensor (each corner, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'ABS wheel speed sensor (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'ABS wheel speed sensor (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no GM catalog line pinning a wheel speed sensor number to the 2026 Optiq was verified this run. Sensors split by corner and by drive layout — and 2026 adds a single-motor RWD car alongside the dual-motor AWD, so front sensors on a RWD car serve a non-driven axle. Harness length and connector are part of the fitment; confirm from the old sensor or by VIN. A sensor code is a circuit diagnosis first — tone ring / hub condition included — not an automatic sensor sale. Grey rows are placeholders only.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
+title: 'ABS Wheel Speed Sensors — 2026 Chrysler Pacifica 3.6L V6 Gas (Numbers HELD — No Primary Source Verified)',
+oemBrand: 'Mopar spec', oemPart: 'ABS wheel speed sensor (each corner, by VIN) — number HELD',
+rows: [
+{ brand: 'Mopar spec', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Mopar catalog line pinning a wheel speed sensor number to the 2026 Pacifica was verified this run. Sensors split by corner and drivetrain; harness length and connector are part of the fitment, so confirm from the old sensor or by VIN. A sensor code is a circuit diagnosis first — hub/tone-ring condition included — not an automatic sensor sale. Grey rows are placeholders only.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'ABS Wheel Speed Sensors — 2026 Cadillac Vistiq',
+oemBrand: 'GM spec', oemPart: 'ABS wheel speed sensor (each corner, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no GM source read this run prints a sensor number. A sensor code is a circuit diagnosis first — tone ring/hub condition included — not an automatic sensor sale. Sensors split by corner and by Active Rear Steer equipment; HELD by VIN. Grey rows.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
+title: 'ABS Wheel Speed Sensors — 2026 Genesis GV70 (Number HELD)',
+oemBrand: 'Hyundai/Genesis (OEM)', oemPart: 'ABS wheel speed sensor (each corner, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai/Genesis (OEM)', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai/Genesis (OEM)', part: 'ABS wheel speed sensor (each corner, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a wheel-speed-sensor number. Sensors split by corner and are HELD by VIN; the Genesis US window sticker read this run verifies only the driver-assist context these sensors feed (Forward Collision-Avoidance Assist, Blind-Spot Collision Avoidance-Assist, Parking Distance Warning). Grey rows are placeholders only.'
+}
+], [22026,22059,22100,22135,22183,22323,22372]);

@@ -1,0 +1,1604 @@
+RPF_REGISTER("chevrolet|silverado 1500", [
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2014, y1: 2019,
+title: 'Oil Filter — 2014–2018 Chevrolet Silverado 1500 (5.3L V8), plus 2019 Silverado 1500 LD only',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63',
+rows: [
+{ brand: 'ACDelco', part: 'PF63', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/236489362072?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: 'PF63', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF63E', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/157874307270?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'GM part number <b>89017525</b>. The <b>PF63E</b> is the same filter in GM\'s current E-core version — either fits. <b>2019 owners:</b> this entry covers the 2019 Silverado 1500 <b>LD</b> (the previous-generation carryover) only — not the new-body 2019.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2014, y1: 2019,
+title: 'Engine Air Filter — 2014–2018 Chevrolet Silverado 1500 (5.3L V8), plus 2019 Silverado 1500 LD only',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3181C',
+rows: [
+{ brand: 'ACDelco', part: 'A3181C', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/326484815766?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: 'A3181C', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00PM374FO?tag=redemptionm06-20' },
+{ brand: 'GM (OEM)', part: '22845992', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/176391366059?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'ACDelco A3181C is GM part number <b>22845992</b> — the same filter two ways. <b>2019 owners:</b> this entry covers the 2019 Silverado 1500 <b>LD</b> (the previous-generation carryover) only — the new-body 2019 takes a different filter.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', y0: 2014, y1: 2019,
+title: 'Spark Plugs — 2014–2019 Chevrolet Silverado 1500 (5.3L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-114',
+rows: [
+{ brand: 'ACDelco', part: '41-114', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407351963198?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ACDelco', part: '41-114 (ONE plug — buy 8)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
+{ brand: 'GM (OEM)', part: '12622441 (8-pack — whole job)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/227166129087?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Iridium plug — ACDelco 41-114 is GM part number <b>12622441</b>, the same plug two ways. <b>This job takes 8 plugs</b> — the Amazon row is ONE plug and the GM eBay row was an 8-pack when checked 2026-12-10; confirm the quantity on the listing before you pay. Factory gap: 0.040 in. GM lists this same plug for the 6.2L V8 as well. <b>Fitment conflict, disclosed (2026-12-10):</b> some current guides claim 2014–2018 trucks take <b>41-168</b> and 41-114 is 2019+, while others call 41-168 a supersession / heat-range change — our audit could not settle it from GM catalog data that night, so <b>verify the plug against your VIN (or the plug that comes out of the engine) before ordering</b>, especially on a 2014–2018 truck. 8-packs of this plug are also a classic counterfeit format: check the seller, packaging and plug markings.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2014, y1: 2019,
+title: 'Cabin Air Filter — 2014–2018 Chevrolet Silverado 1500, plus 2019 Silverado 1500 LD only',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF188',
+rows: [
+{ brand: 'ACDelco', part: 'CF188', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/265129511375?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'GM (OEM)', part: '22808781', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco CF188 is GM part number <b>22808781</b> — the same filter two ways. <b>2019 owners:</b> this entry covers the 2019 Silverado 1500 <b>LD</b> only — the new-body 2019 uses a different filter (ACDelco CF185, GM 13508023).'
+},
+{
+partId: 'car-battery-12v', make: 'Chevrolet', model: 'Silverado 1500', y0: 2014, y1: 2019,
+title: '12V Battery — 2014–2019 Chevrolet Silverado 1500 (5.3L)',
+oemBrand: 'BCI Group', oemPart: 'H6 (48)',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 48 (H6)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BXSQDNVZ?tag=redemptionm06-20' },
+{ brand: 'ACDelco (OEM)', part: '48AGM', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/177422070659?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Interstate', part: 'MTX-48/H6', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/186489583686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+qualifier: {
+question: 'What group size is printed on your current battery\'s label?',
+helpText: 'GM built these trucks with both battery sizes depending on equipment — the catalogs list "Group 94R (H7) or 48 (H6)" for the 5.3L. The two are different lengths with different terminal layouts, so they don\'t swap; the label on the battery in the truck is the decider.',
+options: [
+{ label: 'Group 48 (H6)', useEntry: true },
+{ label: 'Group 94R (H7)', oemBrand: 'BCI Group', oemPart: '94R (H7)',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 94R (H7)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0CBQ4GR6T?tag=redemptionm06-20' },
+{ brand: 'ACDelco (OEM)', part: '94RAGM', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/177422051200?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Interstate', part: 'MTX-94R-H7', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188138619852?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+] }
+]
+},
+companion: 'ACDelco is GM\'s own brand — the 48AGM (GM 88864541) and 94RAGM are the factory-line batteries in each size.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Gas', engine: '5.3L V8', y0: 2019, y1: 2021,
+title: 'Oil Filter — 2019–2021 Chevrolet Silverado 1500 (5.3L V8, New Body)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63E',
+rows: [
+{ brand: 'ACDelco', part: 'PF63E', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: 'PF63E', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — ACDelco <b>PF63E</b> from the new-body Silverado\'s own GM manual tables (GM 19330000 in the 2019 book; GM 12690385 in the 2020–2021 books — same PF63E). <b>PF66 is the 2.7L four-cylinder\'s filter, never the 5.3L\'s.</b> The 2022–2024 trucks changed to PF63 (see that entry). This entry is the 2019 NEW BODY truck — the 2019 Silverado 1500 LD (old body) is covered by the 2014–2019 entry.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Gas', engine: '5.3L V8', y0: 2022, y1: 2024,
+title: 'Oil Filter — 2022–2024 Chevrolet Silverado 1500 (5.3L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63',
+rows: [
+{ brand: 'ACDelco', part: 'PF63 (GM 12707246)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF63 (GM 12707246)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — ACDelco <b>PF63</b> (GM 12707246) from the 2022–2024 Silverado manuals; the 2019–2021 trucks take PF63E instead (see that entry), and the old truck\'s GM 89017525 number does not extend to this generation. <b>PF66 is the 2.7L four-cylinder\'s filter, never the 5.3L\'s.</b>'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Engine Air Filter — 2019–2024 Chevrolet Silverado 1500 (All Gas Engines)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3244C',
+rows: [
+{ brand: 'ACDelco', part: 'A3244C (GM 84121219)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07J5LR4XV?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'A3244C (GM 84121219)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Does your truck have the high-capacity air cleaner?',
+helpText: 'GM\'s Silverado tables split this filter by air-cleaner option for the whole 2019–2024 run: WITH the high-capacity air cleaner the filter is ACDelco A3244C (GM 84121219); WITHOUT it, A3246C (GM 84121217). Compare the old element\'s number before ordering — the two are not interchangeable. Not sure? Both are shown below.',
+options: [
+{ label: 'With high-capacity air cleaner — A3244C', useEntry: true },
+{ label: 'Without high-capacity air cleaner — A3246C', oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3246C',
+rows: [
+{ brand: 'ACDelco', part: 'A3246C (GM 84121217)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07JBBDFSV?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'A3246C (GM 84121217)', price: '—', where: 'eBay', nolisting: true }
+] }
+]
+},
+companion: 'Panel filter in the engine airbox. GM\'s Silverado 1500 tables list TWO filters by air-cleaner option — <b>A3244C</b> (high-capacity) and <b>A3246C</b> (standard) — so this entry asks which your truck has. This filter pair is shared by ALL the gas engines (2.7L Turbo, 5.3L V8 and 6.2L V8) — the qualifier is by air-cleaner option, NOT by engine. The old truck\'s A3181C does NOT fit this generation, and the 6.6L HD Duramax\'s A3248C does not fit this truck (the 3.0L diesel in this 1500 takes A3244C — see the diesel entry).'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 Chevrolet Silverado 1500 (All Engines)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF185',
+rows: [
+{ brand: 'ACDelco', part: 'CF185 (GM 13508023)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'CF185 (GM 13508023)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — ACDelco <b>CF185</b> (GM 13508023), unchanged across the whole 2019–2024 run in the Silverado\'s own manual tables, and shared by ALL engines — the gas engines (2.7L Turbo, 5.3L V8 and 6.2L V8) and the 3.0L Duramax diesel (the diesel supplements list no cabin filter of their own, so this main-manual CF185 line governs the diesel too). The old truck\'s CF188 does NOT fit, and the Tahoe\'s 2022 CF206C split does NOT apply to the pickup — the 2024 Silverado table still prints CF185.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Gas', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Spark Plugs — 2019–2024 Chevrolet Silverado 1500 (5.3L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-114',
+rows: [
+{ brand: 'ACDelco', part: '41-114 (ONE plug — buy 8)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: '41-114 (GM 12622441)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 8 — ACDelco <b>41-114</b> (GM 12622441), unchanged 2019–2024 in the Silverado\'s manual tables. Gap 0.037–0.043 in (0.95–1.10 mm), preset — the manuals say do not re-gap. No aftermarket cross was verified from a maker catalog this pass, so only genuine rows are shown.'
+},
+{
+// Batch 113 (Silverado 1500 + Sierra 1500 2019-24, 2.7L Turbo + 6.2L V8 x5 EACH = 10 new engine-scoped entries; every number verified in each truck's OWN owner's-manual tables — Silverado GMNA 11698642/13337620/14632303/15664196/15883541/16515119/17382604, Sierra GMNA 11698638/13337776/14632426/15664242/15883563/16515120/17382743; air + cabin stay SHARED unscoped entries retitled '(All Gas Engines)'; 5.3L oil/plugs retro-scoped engine:'5.3L V8'; eBay rows grey nolisting under the 2026-12-02 item rule) merged 2026-12-03, DEPLOY PENDING.
+// Batch 115 (Ford Super Duty 2025: F-250/F-350/F-450/F-550 — every 2023-24 entry EXTENDED to 2025 on the genuine 2025 manual (Ford (c)2024, PN -202409-20240913181442, Edition 202409, Motorcraft tables pp.486-488 read in full text) where its numbers are identical: gas FL-820-S / FA-1950 / SP-589, diesel FL-2124-S / FA-2031+FA-1952 / FD-4625AA; ONE NUMBER CHANGED: cabin went BACK to FP-92 for 2025 after one year of FP-119 in 2024, so cabin is a NEW 2025 FP-92 entry x4 and the 2024 FP-119 entries stay scoped 2024 only; ENGINE_LINEUPS extended to 2025 for all four trucks; an autouserguide.com '2025 specifications' page printing FP-119 was REJECTED as a copy of the 2024 tables against the genuine manual) merged 2026-12-03, DEPLOY PENDING.
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Gas', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Oil Filter — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF66',
+rows: [
+{ brand: 'ACDelco', part: 'PF66', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WL10351', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'PH12447', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FRAM', part: 'PH12447', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'ACDelco', part: 'PF66', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0F4WSV2J1?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WL10351', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07RCNV9J7?tag=redemptionm06-20' }
+],
+companion: 'Spin-on filter — ACDelco <b>PF66</b> from the Chevrolet\'s own GM manual tables (GMNA 11698642 / 13337620 / 14632303 / 15664196 / 15883541 / 16515119 / 17382604). The ACDelco label never changes, but the GM number under it churns: <b>55495105 for 2019, 55495106 for 2020 only, 55495105 again for 2021–2023, and 12727115 for 2024</b> — order by the number for your year. Oil: 5W-30 dexos1, 6.0 qt with filter (NOT the V8s\' 0W-20). The 2024 truck badges this same L3B engine \'TurboMax\' — same engine, same filter. <b>Traps: PF66 threads 1-16 — the look-alike PF64 threads M22 and will NOT thread on. PF63/PF63E are the V8 filters and never fit the 2.7L; PF66 never fits a V8.</b> WIX WL10351 and FRAM PH12447 are the maker-verified PF66 interchanges for this truck. No verified Amazon listing for PF66 was found, so the store slots are shown grey.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Gas', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Spark Plugs — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-106-IP',
+rows: [
+{ brand: 'ACDelco', part: '41-106-IP (GM 12688094)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: '41-106-IP (GM 12688094)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'NGK', part: '94956 (ILNFR9B7G)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: '94956 (ILNFR9B7G)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4 — ACDelco <b>41-106-IP</b> (GM 12688094), unchanged 2019–2024 in the Chevrolet\'s own manual tables (GMNA 11698642 / 13337620 / 14632303 / 15664196 / 15883541 / 16515119 / 17382604). Gap 0.026–0.030 in (0.65–0.75 mm), preset — do not re-gap; 60,000-mile replacement interval (much shorter than the V8s\'). NGK 94956 (ILNFR9B7G) is the maker-catalog cross for this identical GM plug on this same L3B engine (verified in-catalog on the Colorado/Canyon 2.7L entries). The 2024 truck badges this engine \'TurboMax\' — same L3B, same plug. <b>Traps: plain 41-106 (no -IP) is a DIFFERENT plug, and its NGK 92085 cross does not fit here either; 41-114 is the V8 plug, never the 2.7L\'s.</b> No verified Amazon listing for either plug was found, so the store slots are shown grey.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Gas', engine: '6.2L V8', y0: 2019, y1: 2021,
+title: 'Oil Filter — 2019–2021 Chevrolet Silverado 1500 (6.2L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63E',
+rows: [
+{ brand: 'ACDelco', part: 'PF63E', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: 'PF63E', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — ACDelco <b>PF63E</b> from the Chevrolet\'s own GM manual tables (GMNA 11698642 / 13337620 / 14632303 / 15664196 / 15883541 / 16515119 / 17382604): GM 19330000 in the 2019 book (printed on the shared \'5.3L V8; 6.2L V8\' line), GM 12690385 in the 2020–2021 books — same PF63E. Oil: 0W-20 dexos1, 8.0 qt with filter. <b>PF66 is the 2.7L four-cylinder\'s filter, never the 6.2L\'s.</b> The 2022–2024 trucks changed to PF63 (see that entry). This entry is the 2019 NEW BODY truck — the 2019 Silverado 1500 LD (old body) is covered by the earlier entry.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Gas', engine: '6.2L V8', y0: 2022, y1: 2024,
+title: 'Oil Filter — 2022–2024 Chevrolet Silverado 1500 (6.2L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF63',
+rows: [
+{ brand: 'ACDelco', part: 'PF63 (GM 12707246)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF63 (GM 12707246)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — ACDelco <b>PF63</b> (GM 12707246) from the 2022–2024 Chevrolet manuals (GMNA 11698642 / 13337620 / 14632303 / 15664196 / 15883541 / 16515119 / 17382604); the 2019–2021 trucks take PF63E instead (see that entry). Oil: 0W-20 dexos1, 8.0 qt with filter. <b>PF66 is the 2.7L four-cylinder\'s filter, never the 6.2L\'s</b>, and the HD trucks\' splits do NOT apply to the 1500.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Gas', engine: '6.2L V8', y0: 2019, y1: 2024,
+title: 'Spark Plugs — 2019–2024 Chevrolet Silverado 1500 (6.2L V8)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-114',
+rows: [
+{ brand: 'ACDelco', part: '41-114 (ONE plug — buy 8)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: '41-114 (GM 12622441)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 8 — ACDelco <b>41-114</b> (GM 12622441), unchanged 2019–2024 in the Chevrolet\'s own manual tables (GMNA 11698642 / 13337620 / 14632303 / 15664196 / 15883541 / 16515119 / 17382604) — the 6.2L has NO plug number of its own; it is 41-114 exactly, and older-generation V8 plugs (41-162 / 41-110) do not apply. Gap 0.037–0.043 in (0.95–1.10 mm), preset — do not re-gap. <b>41-106-IP is the 2.7L\'s plug, never the 6.2L\'s.</b> Retailer notes about a later plug superseding 12622441 are NOT what any Chevrolet manual through 2024 prints — the manual number is the headline here.'
+},
+// Batch 114 (Silverado 1500 + Sierra 1500 2020-24, 3.0L Duramax diesel LM2/LZ0 x3 EACH = 6 new engine-scoped entries; every number verified in the Chevrolet/GMC 3.0L Duramax diesel supplements GMNA 13336148/13811215/15664254/16417414/17382976, which are JOINT Chevrolet/GMC books — no separate Sierra supplement exists, and the tables are identical for both trucks; cabin CF185 stays a SHARED unscoped entry retitled '(All Engines)' because the supplements list no cabin filter and the main manuals' CF185 line carries no engine restriction; eBay rows grey nolisting under the 2026-12-02 item rule) merged 2026-12-03, DEPLOY PENDING.
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Diesel', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Oil Filter — 2020–2024 Chevrolet Silverado 1500 (3.0L Diesel)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF66',
+rows: [
+{ brand: 'ACDelco', part: 'PF66', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0F4WSV2J1?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF66', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WL10351', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07RCNV9J7?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WL10351', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'PH12447', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FRAM', part: 'PH12447', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — ACDelco <b>PF66</b> from the Chevrolet/GMC 3.0L Duramax diesel supplements (GMNA 13336148 for 2020 / 13811215 for 2021 / 15664254 for 2022 / 16417414 for 2023 / 17382976 for 2024). The diesel\'s own GM-number progression is <b>55495105 for 2020–2022 and 12727115 for 2023–2024</b> — it does NOT follow the 2.7L gas truck\'s year-by-year churn (no 55495106 year on the diesel). Oil: <b>dexosD 0W-20, 7.0 qt with filter</b> — dexosD is the diesel-specific spec; do NOT use the gas engines\' dexos1 oil. The engine is the <b>LM2 for 2020–2022 and the updated LZ0 for 2023–2024</b> — same filter both. There was NO 3.0L diesel in the 2019 truck. <b>Traps: PF63/PF63E are the V8 filters and never fit the diesel; the look-alike PF64 threads M22 and will NOT thread on (PF66 threads 1-16).</b> WIX WL10351 and FRAM PH12447 are the maker-verified PF66 interchanges. No verified Amazon listing for PF66 was found, so the store slots are shown grey.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Diesel', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Engine Air Filter — 2020–2024 Chevrolet Silverado 1500 (3.0L Diesel)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A3244C',
+rows: [
+{ brand: 'ACDelco', part: 'A3244C (GM 84121219)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07J5LR4XV?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'A3244C (GM 84121219)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter in the engine airbox — ACDelco <b>A3244C</b> (GM 84121219) in EVERY 3.0L Duramax diesel supplement, 2020–2024 (the Chevrolet/GMC 3.0L Duramax diesel supplements (GMNA 13336148 for 2020 / 13811215 for 2021 / 15664254 for 2022 / 16417414 for 2023 / 17382976 for 2024)). The diesel takes ONLY this element: there is no air-cleaner qualifier question on the diesel — the gas trucks\' standard-cleaner <b>A3246C does NOT fit the diesel</b>, and the 6.6L HD Duramax\'s A3248C belongs to the heavy-duty trucks, not this 1500. LM2 (2020–2022) and LZ0 (2023–2024) use the same filter.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Diesel', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Fuel Filter — 2020–2024 Chevrolet Silverado 1500 (3.0L Diesel)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'TP1015',
+rows: [
+{ brand: 'ACDelco', part: 'TP1015', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01MTYKPJF?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'TP1015', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WF10451', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'WIX', part: 'WF10451', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cartridge fuel filter on the frame rail — ACDelco <b>TP1015</b> from the Chevrolet/GMC 3.0L Duramax diesel supplements (GMNA 13336148 for 2020 / 13811215 for 2021 / 15664254 for 2022 / 16417414 for 2023 / 17382976 for 2024): the supplements print <b>GM 23304096 for 2020–2022</b> and <b>GM 13539108 for 2023–2024</b> (the 2023–2024 books leave the ACDelco column blank; 13539108 is the current GM number for this same TP1015 cartridge — it supersedes 23304096 in GM\'s dealer catalog, and WIX\'s own lookup resolves both GM numbers to its WF10451 cross). Change it when the CHANGE FUEL FILTER message shows, or every two years, whichever comes first, and reset the fuel filter life monitor afterwards. The gas engines have no serviceable fuel filter like this — this part is diesel-only. <b>Trap: the older 6.6L spin-on TP3018 does not fit this housing.</b> No verified Amazon listing for TP1015 was found, so the store slots are shown grey.'
+},
+// Batch 491: Chevrolet Silverado 1500 2019-2024 5.3L depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Engine Oil — 2019–2024 Chevrolet Silverado 1500 (5.3L V8)',
+oemBrand: 'Chevrolet spec', oemPart: 'SAE 0W-20 dexos1 — 8.0 qt (7.6 L) with filter',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Engine oil (0W-20 dexos1, 8.0 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine oil (0W-20 dexos1, 8.0 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 owner manual (GMNA 17382604) verifies all three figures for the 5.3L V8: <b>viscosity SAE 0W-20</b> (Engine Oil section: “For the 5.3L V8 engine, use SAE 0W-20”), oil meeting the <b>dexos1 specification</b> (Recommended Fluids, p.436; ACDelco dexos1 full synthetic recommended), and <b>capacity 8.0 qt (7.6 L) with filter</b> (Capacities, p.442). The same 8.0 qt figure is in the 2019–2021 books read for Batch 111. Change by the Oil Life System, not a fixed mileage. Pair with the oil-filter entry for your year split (PF63E 2019–2021 / PF63 2022–2024). No verified specific listing — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Engine Coolant — 2019–2024 Chevrolet Silverado 1500 (5.3L V8, L84)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEX-COOL 50/50 — 13.8 qt (13.1 L) system (L84)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Coolant (DEX-COOL 50/50)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Coolant (DEX-COOL 50/50)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 owner manual verifies: coolant is <b>DEX-COOL only, as a 50/50 mixture of clean drinkable water and DEX-COOL</b> (Recommended Fluids, p.436), factory fill is designed to remain <b>5 years or 240,000 km (150,000 mi)</b>, and the <b>5.3L V8 (L84) cooling-system capacity is 13.1 L (13.8 qt)</b> for the entire system and its components (Capacities, p.442). <b>Trap:</b> the 6.2L (13.3 qt) and 2.7L (12.4 qt) capacities in the same table are different engines — do not use them. Never mix DEX-COOL with a different coolant family. No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Transmission Fluid — 2019–2024 Chevrolet Silverado 1500 (5.3L V8)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEXRON ULV (10-speed) / DEXRON-HP (8-speed)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Transmission fluid (match gearbox)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Transmission fluid (match gearbox)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 owner manual\'s Recommended Fluids table (p.436) splits this truck\'s automatics by gearbox, and the split is the whole entry: <b>10-speed automatic — DEXRON ULV</b>; <b>8-speed automatic — DEXRON-HP</b>. The two fluids are NOT interchangeable — read YOUR truck\'s gearbox from the build / RPO information before buying. Severe-service schedule in the same book: change automatic transmission fluid and filter every <b>72,000 km (45,000 mi)</b>. No total fill capacity is printed in the owner manual, so none is stated here. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Brake Fluid — 2019–2024 Chevrolet Silverado 1500 (5.3L V8)',
+oemBrand: 'Chevrolet spec', oemPart: 'DOT 4 hydraulic brake fluid',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Brake fluid (DOT 4)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Brake fluid (DOT 4)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 owner manual verifies <b>DOT 4 hydraulic brake fluid</b> for this truck (Recommended Fluids, p.437: “Hydraulic Brake System — DOT 4 Hydraulic Brake Fluid”), to be added only from a clean, sealed container (Brake Fluid section), and the maintenance schedule calls for <b>brake fluid replacement every five years</b>. Do not substitute DOT 3 or a silicone DOT 5. No capacity is printed in the owner manual, so none is stated. No verified specific listing — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Transfer Case Fluid (4WD) — 2019–2024 Chevrolet Silverado 1500 (5.3L V8)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEXRON-VI ATF — 1.6 qt (1.5 L)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Transfer case fluid (DEXRON-VI)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Transfer case fluid (DEXRON-VI)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 4WD trucks only. The 2024 owner manual verifies <b>DEXRON-VI automatic transmission fluid</b> for the transfer case (Recommended Fluids, p.437) and a <b>transfer case capacity of 1.5 L (1.6 qt)</b> (Capacities, p.443). Severe-service schedule: change transfer case fluid every <b>80,500 km (50,000 mi)</b> if equipped with 4WD, and do not power-wash the transfer case or axle output seals. 2WD trucks have no transfer case — this entry does not apply. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Fuel — 2019–2024 Chevrolet Silverado 1500 (5.3L V8)',
+oemBrand: 'Chevrolet spec', oemPart: 'Regular unleaded 87+ — 24.0 gal (90.8 L) std/short box; 28.3 gal (107.1 L) long box',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Fuel (regular unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Fuel (regular unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 owner manual verifies both halves. Fuel (p.304, “Recommended Fuel (2.7L L4 and 5.3L V8 Engines)”): <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater is recommended</b>; do not use fuel below 87; <b>TOP TIER Detergent Gasoline is recommended</b> (p.303). Tank (Capacities, p.442): <b>Standard and Short Box 90.8 L (24.0 gal)</b>; <b>Long Box 107.1 L (28.3 gal)</b> — the tank figure depends on YOUR box, so match it before quoting range. <b>E85 trap:</b> E85 / FlexFuel may be used ONLY on a 5.3L truck with the yellow sticker on the fuel door (E85-capable 5.3L only, p.305); a truck without the yellow sticker must not use gasoline over 15% ethanol. <b>Trap:</b> premium 91+ is the 6.2L\'s recommendation in the adjacent column — it is NOT the 5.3L\'s. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Tires — 2019–2024 Chevrolet Silverado 1500 (5.3L V8)',
+oemBrand: 'Chevrolet spec', oemPart: 'Sizes by fitment — pressures on Tire and Loading Information label',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 owner manual\'s Tire Chains section (pp.400–401) names this generation\'s factory fitments in its no-chains / chains lists: <b>275/50R22, 275/60R20, LT265/60R20, LT265/70R17, LT275/65R18 and LT275/70R18</b> — and warns that tire chains must NOT be used on those sizes for lack of clearance. That list is not exhaustive for every trim and year, so the authority for YOUR truck is the <b>Tire and Loading Information label</b> (size and cold pressures) plus the tire coming off: match size, load index / LT rating and speed rating to them. Pressures are read off that label, not printed here, because they vary by size and load. No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Lug Nuts / Wheel Nuts — 2019–2024 Chevrolet Silverado 1500 (5.3L V8)',
+oemBrand: 'Chevrolet spec', oemPart: 'Wheel nut torque 190 N·m (140 lb-ft)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Wheel nuts (torque 140 lb-ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Wheel nuts (torque 140 lb-ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 owner manual\'s Capacities and Specifications (p.443) prints <b>Wheel Nut Torque 190 N·m / 140 lb-ft</b> for this truck, and its wheel sections repeat the discipline: tighten evenly in the proper sequence with a torque wrench after any wheel refit, because improperly tightened nuts can loosen and uneven tightening leads to brake pulsation and rotor damage. The wheel nut\'s own GM part number is not published in the owner manual, so none is printed — match thread and seat style to the nut and wheel coming off (steel vs alloy). No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Key Fob Battery — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — SPLIT BY REFRESH',
+oemBrand: 'Chevrolet spec', oemPart: 'CR2032 (2019–2021 + 2022 LTD) / CR2450 (refreshed 2022–2024)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Key fob battery (read the old cell)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Key fob battery (read the old cell)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this generation has a genuine fob split, verified at both ends from the trucks\' own manuals, and the two cells do NOT interchange (CR2032 is 20 mm × 3.2 mm; CR2450 is 24.5 mm × 5.0 mm). <b>Pre-refresh trucks (2019–2021, and the 2022 LTD carryover): CR2032</b> — the 2020 manual (GMNA 13337620) and 2021 manual (GMNA 14632303) Battery Replacement steps both read “Replace with a CR2032 or equivalent battery.” <b>Refreshed trucks (2022 refresh–2024): CR2450</b> — the 2023 manual (GMNA 16515119, Keys p.18) and the 2024 manual (GMNA 17382604, Battery Replacement step 6) both read “Replace with a CR2450 Lithium or equivalent battery,” positive side facing up, with the seal reseated in its groove or the key loses its seal. Replace when the DIC displays REPLACE BATTERY IN REMOTE KEY; with a weak key, place the fob in the remote key pocket to start the truck. <b>Always read the old cell before buying</b> — a 2022 truck can be either fob. No verified specific listing — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Front Brake Pads — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM or pad-maker catalog line pinning a front pad number or FMSI shape to the 2019–2024 5.3L truck was verified this pass, so none is printed. <b>Verified context:</b> wheel work on this truck torques to <b>140 lb-ft</b> (2024 manual p.443; see the lug-nuts entry), and pads are replaced as complete axle sets. Brake options vary by trim / GVWR on this generation — match the pad shape and hardware to the pads coming off and confirm by VIN at a GM parts counter. Anchors verified in this catalog for this truck: oil filter PF63E (2019–2021, GM 19330000 / 12690385) then PF63 (2022–2024, GM 12707246); spark plugs ACDelco 41-114 / GM 12622441, gap 0.95–1.10 mm preset, do not re-gap; engine air A3244C / A3246C by air-cleaner option; cabin CF185 / GM 13508023. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Rear Brake Pads — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM or pad-maker catalog line pinning a rear pad number to the 2019–2024 5.3L truck was verified this pass, so none is printed. <b>Verified context:</b> this generation uses an <b>electric parking brake</b> — put the EPB in service mode before compressing rear pistons, and replace pads as complete axle sets. Wheel nut torque is <b>140 lb-ft</b> (2024 manual p.443). Confirm by VIN at a GM parts counter and match the pads coming off. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Front Brake Rotors — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM catalog line pinning a front rotor number, diameter or minimum thickness to the 2019–2024 5.3L truck was verified this pass, so none is printed. <b>Verified context:</b> rotor size follows the truck\'s brake / GVWR option, so measure diameter and thickness on the rotor coming off and replace rotors as an axle pair; uneven wheel-nut tightening is a named cause of rotor damage and pulsation in the manual, and the torque is <b>140 lb-ft</b> (2024 manual p.443). Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Rear Brake Rotors — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM catalog line pinning a rear rotor number or dimensions to the 2019–2024 5.3L truck was verified this pass, so none is printed. <b>Verified context:</b> the rear brakes work with the electric parking brake (service mode before work — see the rear-pads entry), and rotors are replaced as an axle pair matched to the rotors coming off. Wheel nut torque is <b>140 lb-ft</b> (2024 manual p.443). Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Drive Belt (Serpentine Belt) — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM or belt-maker catalog line pinning a drive belt number or length to the 2019–2024 5.3L (L84) truck was verified this pass, so none is printed. <b>Verified context:</b> the 2024 owner manual prints an <b>Engine Drive Belt Routing diagram for the 5.3L (L84) and 6.2L (L87) engines (p.444)</b> — route the new belt by that diagram and photograph YOUR truck\'s routing before removal. The 2.7L routing in the same book is a different engine and does not apply. A chirp or belt dust is a tensioner / pulley diagnosis as well as a belt (see the belt-tensioner entry). Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'belt-tensioner', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Drive Belt Tensioner — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM catalog line pinning a belt tensioner number to the 2019–2024 5.3L (L84) truck was verified this pass, so none is printed. <b>Verified context:</b> belt routing for this engine is the 5.3L (L84) / 6.2L (L87) diagram in the 2024 manual (p.444; see the serpentine-belt entry). Check tensioner bearing play and pulley alignment with the belt off; a weak tensioner kills a new belt early. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'alternator', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Alternator — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM catalog line pinning an alternator number or a single amperage to the 2019–2024 5.3L truck was verified this pass, so neither is printed — output varies by option content on this generation. <b>Verified context:</b> test the 12V battery and charging voltage before condemning the alternator, and match the unit coming out by connector, pulley and mounting. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Starter Motor — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM catalog line pinning a starter number to the 2019–2024 5.3L truck was verified this pass, so none is printed. <b>Verified context:</b> this is a stop/start-era truck — a no-crank or slow-crank complaint starts with the 12V battery, cables and grounds before a starter order. Match the connector and mounting on the starter coming out and confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Water Pump — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM catalog line pinning a water pump number to the 2019–2024 5.3L (L84) truck was verified this pass, so none is printed. <b>Verified context:</b> the system it serves is <b>DEX-COOL 50/50, 13.8 qt (13.1 L) total for the L84</b> (2024 manual pp.436, 442; see the coolant entry) — refill only with DEX-COOL mixture after pump work. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Ignition Coils — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM catalog line pinning an ignition coil number to the 2019–2024 5.3L truck was verified this pass, so none is printed. <b>Verified context:</b> the plugs under the coils are already verified in this catalog as <b>ACDelco 41-114 / GM 12622441, gap 0.95–1.10 mm (0.037–0.043 in), preset — re-gapping is not recommended</b> (2024 manual, Engine Specifications p.443). Swap a suspect coil to another cylinder and see whether the misfire follows before ordering, and inspect that cylinder\'s plug first. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
+title: 'Wiper Blades — 2019–2024 Chevrolet Silverado 1500 (5.3L V8) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly for 2019–2023:</b> the one blade number verified this pass comes from the <b>2024</b> manual only, so it is not extended across the whole run. <b>Verified context (2024 only):</b> the 2024 Maintenance Replacement Parts table (pp.438–439) lists <b>both sides at 55 cm (21.7 in), GM 84578275, no ACDelco number published</b> — driver and passenger are the same part on the 2024 truck. For a 2019–2023 truck, match blade length and connector to the blades coming off and confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+// Batch 550: Chevrolet Silverado 1500 2019-2024 2.7L Turbo depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Engine Oil — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B: SAE 5W-30 dexos1 — 6.0 qt With Filter)',
+oemBrand: 'Chevrolet spec', oemPart: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter',
+rows: [
+{ brand: 'Castrol', part: 'EDGE Extended Performance 5W-30 — 5-quart jug', dePick: true, price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00IPS3GMI?tag=redemptionm06-20' },
+{ brand: 'Castrol', part: 'EDGE Extended Performance 5W-30 — 5-quart jug', dePick: true, price: '—', where: 'CarParts.com', nolisting: true },
+{ brand: 'Castrol', part: 'EDGE Extended Performance 5W-30 — 5-quart jug', dePick: true, price: '—', where: 'ECS Tuning', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine oil (5W-30 dexos1, 6.0 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine oil (5W-30 dexos1, 6.0 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this four-cylinder is the grade exception in the lineup, so read before buying: the manuals require <b>SAE 5W-30 engine oil meeting the dexos1 specification</b> (ACDelco dexos1 full synthetic recommended; 2024 manual, Engine Oil section and Recommended Fluids p.436), capacity <b>6.0 qt (5.7 L) changing the oil and filter</b> (2019 and 2024 Capacities tables agree). In extreme cold below −29 °C (−20 °F), SAE 0W-30 may be used. <b>Traps:</b> the V8s in this same truck take 0W-20 dexos1 and the 3.0L diesel takes 0W-20 dexosD — neither grade belongs in this engine, whatever a roundup chart says. The current dexos1 generation is Gen 3, which supersedes the earlier generations these trucks were built under. <b>Capacity disclosure:</b> GM TechLink service charts are reported to split this fill by oil pan — 5.5 qt with the aluminum pan, 6.0 qt with the plastic pan — while the owner manuals print 6.0 qt flat; that split was not verified from a TechLink page this pass, so fill toward the manual figure and let the dipstick decide. Change the PF66 filter with the oil (see the oil-filter entry). <b>Filter discipline (GM Bulletin 17-NA-157):</b> these engines use oil-pump control systems that need the specified filter — a substitute with a bypass opening pressure of 15 PSI or less can circulate debris and damage bearings; the bulletin\'s 22 PSI figure belongs to the PF63/PF64 family (the V8s\' filters) and is NOT printed as a PF66 spec here, because the bulletin does not name the PF66 — use the specified PF66 and a maker cross built for it. <b>De\'s Pick:</b> Castrol EDGE Extended Performance 5W-30 is the oil De prefers to install — the Amazon row above is the verified 5-quart jug. Castrol rates it up to 25,000 miles; that 25,000-mile figure is Castrol\'s claim, and De\'s interval is 6,000 miles. At the book\'s 6.0 qt fill the 5-quart jug needs an extra quart of the same oil — check the dipstick, per the pan note above. Rows with no verified specific listing pinned stay grey.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Engine Coolant — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B: DEX-COOL 50/50 — 11.8 L System)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEX-COOL 50/50 with clean drinkable water — 11.8 L (12.4 qt) total system capacity',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DEX-COOL coolant (50/50)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DEX-COOL coolant (50/50)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Recommended Fluids table specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b> (2024 manual p.436), meeting GM Standard GMW3420; anything else can damage the system and void coverage. Total system capacity for the L3B is <b>11.8 L</b> (2024 Capacities p.442; a drain-and-fill takes less). <b>Figure drift disclosed:</b> the 2019 manual prints the same 11.8 L as 12.5 qt while the 2024 manual prints it as 12.4 qt — the metric figure never changed. The factory fill is designed to remain in service <b>5 years or 150,000 mi</b>. Note the L3B has its own coolant-fill procedure in the manual (the \'Automatic Coolant Service Fill Instructions (L3B Engine)\' section) — this turbo four does not fill exactly like the V8s, so follow that section after any cooling-system work. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Transmission Fluid — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B, 8-Speed Only: DEXRON-HP)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEXRON-HP automatic transmission fluid (8-speed transmission)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DEXRON-HP ATF (8-speed)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DEXRON-HP ATF (8-speed)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — read this before buying any bottle: in this truck line the 2.7L is paired <b>only with the 8-speed automatic</b> in every year of this scope (Chevrolet\'s own specification pages list \'8-speed automatic (2.7L)\' against \'10-speed automatic\' for the diesel and V8s), and the manual\'s fluids table (2024, p.436) specifies <b>DEXRON-HP for the 8-speed</b> and <b>DEXRON ULV for the 10-speed</b> — two different fluids that are NOT interchangeable. So every truck in this entry takes <b>DEXRON-HP</b>; a \'Silverado = 10-speed = ULV\' assumption is wrong for this engine and is the expensive mistake this entry exists to prevent. The manuals print no total transmission capacity (a pan-drop service takes far less than a dry fill regardless). Under the severe-service schedule the fluid and filter are serviced at 45,000-mile intervals (schedule verified in the Batch 491 pass on this truck). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Brake Fluid — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B: DOT 4)',
+oemBrand: 'Chevrolet spec', oemPart: 'DOT 4 hydraulic brake fluid',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manual\'s Recommended Fluids table specifies <b>DOT 4 hydraulic brake fluid</b> for this truck (2024 manual p.437), no capacity printed — fill to the reservoir marks. GM\'s maintenance schedule for this generation replaces the brake fluid every five years (verified in the Batch 491 pass on this same truck). DOT 4 absorbs moisture in service, which is why the interval is time-based, not mileage-based. <b>DOT 5 silicone fluid must never go in this truck.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Transfer Case Fluid (4WD) — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B: DEXRON-VI — 1.6 qt)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEXRON-VI automatic transmission fluid — 1.6 qt (1.5 L)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DEXRON-VI ATF (transfer case, 1.6 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DEXRON-VI ATF (transfer case, 1.6 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 4WD trucks only: the manual\'s fluids table specifies <b>DEXRON-VI automatic transmission fluid</b> for the transfer case (2024 manual p.437) at <b>1.6 qt (1.5 L)</b> capacity (Capacities p.443) — fill to the plug level; the figure is approximate. Note this is DEXRON-VI, not the DEXRON-HP the 8-speed gearbox itself takes (see the transmission-fluid entry) — same truck, two different Dexron specs in two different cases. Under the severe-service schedule the transfer case fluid is serviced at 50,000-mile intervals (verified in the Batch 491 pass on this truck). 2WD trucks have no transfer case and skip this entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Fuel — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B: Regular Unleaded 87+ — 24.0 / 28.3 gal Tank)',
+oemBrand: 'Chevrolet spec', oemPart: 'Regular unleaded gasoline, 87 (R+M)/2 or higher — 24.0 gal (90.8 L) std/short box; 28.3 gal (107.1 L) long box',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Fuel (regular unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Fuel (regular unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 manual groups this engine under \'Recommended Fuel (2.7L L4 and 5.3L V8 Engines)\' (p.304): <b>regular unleaded gasoline, ASTM D4814, posted octane (R+M)/2 of 87 or greater</b>, with TOP TIER detergent gasoline recommended. <b>Traps:</b> the premium 91+ recommendation printed beside it is the <b>6.2L V8\'s</b> column, not this engine\'s — the turbo four is a regular-fuel engine across this whole scope, in both its 348 and 430 lb-ft ratings. Tank capacity follows the box, not the engine: <b>24.0 gal (90.8 L)</b> standard/short box, <b>28.3 gal (107.1 L)</b> long box (Capacities p.442) — never quote one figure for the whole run. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Tires — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B: Fitments by Trim — Pressure From the Door Label)',
+oemBrand: 'Chevrolet spec', oemPart: 'Factory fitments incl. 265/70R17, 265/65R18, 275/60R20, 275/50R22 families — pressure from the Tire and Loading Information label',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Tire (match size + pressure on door label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Tire (match size + pressure on door label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this truck was sold on many factory fitments across WT through Trail Boss trims; the manual\'s no-chains list names <b>275/50R22, 275/60R20, LT265/60R20, LT265/70R17, LT275/65R18 and LT275/70R18</b> (verified in the Batch 491 pass on this truck), and Chevrolet\'s own specification pages add the P265/70R17, P265/65R18 and P275/60R20 all-season fitments — the 2.7L takes the same wheel/tire program as the rest of the line; nothing about the tire spec is engine-specific. <b>There is no single Silverado pressure:</b> cold pressures are printed on YOUR truck\'s Tire and Loading Information label on the driver door jamb, and they follow the size and load rating fitted. Tire chains are prohibited on the manual-listed fitments above. Wheel nut torque is 190 N·m (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Lug Nuts / Wheel Nuts — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B: Torque 190 N·m / 140 lb-ft)',
+oemBrand: 'Chevrolet spec', oemPart: 'Wheel nut torque 190 N·m (140 lb-ft)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Lug nuts (torque 190 N·m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Lug nuts (torque 190 N·m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 manual\'s Capacities and Specifications table prints this truck\'s wheel nut torque as a single figure: <b>190 N·m (140 lb-ft)</b> (p.443) — the same figure the 2019 book carries for this generation, and the same for the road wheels and the spare. Tighten evenly in a star sequence and re-check torque after the first miles, especially after any wheel-off service. The lug nut\'s own GM part number is not published in the owner manuals, so none is printed — match thread, seat style and length to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Key Fob Battery — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B) — SPLIT BY REFRESH: CR2032 / CR2450',
+oemBrand: 'Chevrolet spec', oemPart: 'CR2032 (2019–2021 + 2022 LTD) / CR2450 (refreshed 2022–2024)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Key fob battery (read the old cell)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Key fob battery (read the old cell)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the fob is a truck-level part, so this generation\'s genuine fob split applies to the 2.7L trucks exactly as it does to the V8 trucks (verified for this truck family in the Batch 491 pass, and at the refreshed end again in the 2024 book this pass). The two cells do NOT interchange (CR2032 is 20 mm × 3.2 mm; CR2450 is 24.5 mm × 5.0 mm). <b>Pre-refresh trucks (2019–2021, and the 2022 LTD carryover): CR2032</b> — the 2020 and 2021 manuals\' Battery Replacement steps both read \'Replace with a CR2032 or equivalent battery.\' <b>Refreshed trucks (2022 refresh–2024): CR2450</b> — the 2023 and 2024 manuals read \'Replace with a CR2450 Lithium or equivalent battery,\' positive side facing up, with the seal reseated in its groove or the key loses its seal. <b>Always read the old cell before buying</b> — a 2022 truck can be either fob, because 2022 is two trucks. No verified specific listing — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Engine Specifications — 2019–2024 Chevrolet Silverado 1500 (L3B 2.7L Turbo: VIN K — Torque Splits at the 2022 Refresh)',
+oemBrand: 'Chevrolet spec', oemPart: 'L3B — turbo DOHC DI inline-4, bore × stroke 92.25 × 102 mm, VIN code K, plug gap 0.65–0.75 mm (0.026–0.030 in) preset',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Engine specifications (L3B)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine specifications (L3B)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — use this entry to confirm WHICH 2.7L a Silverado has before ordering from any other entry. From the manuals\' Engine Specifications table (2024, p.443): <b>2.7L L4 (L3B), VIN code K</b> (the eighth VIN character), <b>spark plug gap 0.65–0.75 mm (0.026–0.030 in)</b>, preset — re-gapping is not recommended and can damage the plug. From Chevrolet\'s own specification pages: turbocharged DOHC direct-injected inline-four with Active Fuel Management and stop/start, <b>bore × stroke 92.25 × 102 mm (3.63 × 4.01 in)</b>. <b>THE OUTPUT SPLIT, stated honestly:</b> the owner manuals print no horsepower or torque; GM\'s published ratings are <b>310 hp @ 5,600 rpm</b> for the whole scope, with torque at <b>348 lb-ft for 2019–2021 trucks and the carryover 2022 LTD</b>, rising to <b>430 lb-ft @ 3,000 rpm for the refreshed 2022–2024 truck</b> — Chevrolet\'s 2022 spec page renames that version \'2.7L Turbo High-Output.\' Same RPO, two ratings: a single torque figure for \'the L3B\' is always wrong for half the run. <b>Not this engine:</b> the lower-output 2.7L <b>L2R</b> (237 hp) belongs to the 2023+ Colorado/Canyon — no Silverado 1500 in this scope uses it — and the \'TurboMax\' name (2024+) is this same L3B rebranded, not a new engine. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Windshield Washer Fluid — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B: Washer Fluid; No Capacity in Owner Manuals)',
+oemBrand: 'Chevrolet spec', oemPart: 'Automotive windshield washer fluid meeting regional freeze protection requirements (manuals print no reservoir capacity)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manual\'s fluids table (2024, p.437) specifies only \'automotive windshield washer fluid that meets regional freeze protection requirements\' and prints <b>no reservoir capacity and no GM part number</b>, so none is stated here — fill to the neck of YOUR truck\'s reservoir. Use a winter-rated fluid where temperatures freeze, keep the reservoir topped up before trips, and never run the washers dry against a frozen windshield. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'A/C Refrigerant — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B) — HELD (Type and Charge on Underhood Label Only)',
+oemBrand: 'Chevrolet spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no refrigerant type or charge is printed for this truck, on purpose: both owner manuals read this pass (2019 GMNA 11698642 and 2024 GMNA 17382604, Capacities sections) print the same instruction — <b>\'For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood\'</b> — and publish neither figure themselves. <b>The underhood label on your truck is the authority</b> for both type and charge weight; do not take either from a roundup for a different GM vehicle. A/C service is certified-technician work — recover and recharge by weight, never top off by pressure guesswork. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Differential / Axle Fluid — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B) — HELD (Manual Says \'See Your Dealer\')',
+oemBrand: 'Chevrolet spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry exists so the blank is visible instead of filled with a guess: the 2024 manual\'s Recommended Fluids table (p.437) lists <b>\'Front Axle (Four-Wheel Drive) and Rear Axle — See your dealer\'</b> and prints no gear-oil viscosity, spec or capacity for either axle on this truck. The 75W-90 GL-5 figures on retailer and roundup pages for this generation were not verified against a GM primary source this pass, so none is printed. Axle ratio and locker content vary by trim and option on this generation, which is exactly why the spec belongs to a VIN-level GM lookup: confirm by VIN at a GM parts counter before draining either axle. (The transfer case is a different fill with a printed spec — DEXRON-VI, see its entry.) Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: '12V Battery — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B) — HELD (No Group Size Verified From a Primary Source)',
+oemBrand: 'Chevrolet spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no battery group size, cold-cranking rating or GM/ACDelco battery number for this truck was verified from a primary GM source this pass — the owner manuals read this pass print no battery specification table — so none is headlined rather than borrowed from a retailer fitment chart. <b>Verified context:</b> this is a stop/start truck (the L3B carries GM\'s stop/start system), so the replacement must be a battery sold for stop/start duty in the group and terminal layout of the battery coming out — match the label on YOUR old battery and confirm by VIN at a GM parts counter. A weak 12V battery is also the first check for fob, starting and electrical-gremlin complaints on this generation before any module is condemned. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Front Brake Pads — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM/ACDelco front pad number for the 2019–2024 Silverado 1500 was verified from a primary GM catalog source this pass, so none is printed — the same discipline Batch 491 applied at the 5.3L scope. <b>Verified context:</b> brake content on this generation varies by trim and brake package, so a pad bought by year and model alone can be the wrong shape; match the pad and hardware coming off the truck, measure the rotor, and confirm by VIN at a GM parts counter. The brake fluid in this truck is DOT 4 (see its entry). Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Rear Brake Pads — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM/ACDelco rear pad number for the 2019–2024 Silverado 1500 was verified from a primary GM catalog source this pass, so none is printed. <b>Verified context:</b> this generation uses an electric parking brake — rear pad service needs the parking brake put into service mode with a scan tool before the pistons are retracted; forcing them back damages the actuators. Match the pads and hardware coming off, and confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Drive Belt (Serpentine Belt) — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM/ACDelco belt number or belt length for the L3B was verified from a primary catalog source this pass, so none is printed. <b>Verified context:</b> the manual\'s Engine Drive Belt Routing section (2024, p.444) prints a <b>separate routing diagram for the 2.7L (L3B)</b> — the V8 routing figure beside it is a different diagram for different engines, so route this engine by its own figure and photograph the routing before the old belt comes off. Match rib count and length against the belt coming out, spin every pulley by hand while the belt is off, and confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Water Pump — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM/ACDelco water pump number naming the Silverado\'s 2.7L L3B was verified from a primary catalog source this pass, so none is printed rather than guessed. <b>Verified context:</b> the L3B is a turbo four with its own cooling layout and its own manual coolant-fill procedure (see the coolant entry) — do not borrow a pump from a V8 truck or assume a Colorado L3B pump crosses without a GM catalog tie for THIS truck. Confirm by VIN at a GM parts counter; refill with DEX-COOL 50/50 only. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Ignition Coils — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM/ACDelco coil number for the L3B was verified from a primary catalog source this pass, so none is printed. <b>Verified context:</b> this engine is coil-on-plug with a set of <b>four</b> coils (one per cylinder — not the eight of the V8 trucks), firing the 41-106-IP plugs already in this catalog at a preset gap of <b>0.65–0.75 mm</b> (2024 manual, Engine Specifications). Diagnose a misfire by swapping the suspect coil to another cylinder and watching whether the code follows it before ordering a set. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Wiper Blades — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B) — HELD (GM Figure Verified for 2024 Only)',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held for the full run, verified for 2024:</b> the 2024 owner manual\'s Maintenance Replacement Parts table (p.439) lists this truck\'s wiper blades as <b>both sides 55 cm (21.7 in), GM 84578275</b>, with no ACDelco number — that figure is verified for the 2024 book only and is NOT extended backward to 2019–2023 in this entry, because no earlier manual\'s blade table was read this pass (the same discipline Batch 491 applied to the same evidence). A nominal 22 in aftermarket blade is the shelf equivalent of the 55 cm size; match the arm connector against the blade coming off, and confirm the earlier years by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+// Batch 551: Chevrolet Silverado 1500 2020-2024 3.0L Diesel depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Engine Oil — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel: SAE 0W-20 dexosD — 7.0 qt With Filter)',
+oemBrand: 'Chevrolet spec', oemPart: 'SAE 0W-20 dexosD full synthetic — 7.0 qt (6.6 L) with filter',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Engine oil (0W-20 dexosD, 7.0 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine oil (0W-20 dexosD, 7.0 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the diesel supplement\'s fluids table requires <b>engine oil meeting the dexosD specification, SAE 0W-20</b> (ACDelco dexosD recommended; 2021 supplement p.46), capacity <b>7.0 qt (6.6 L) changing the oil and filter</b> (Capacities p.50; all five supplements 2020–2024 agree). <b>The trap in this truck line:</b> dexosD is the DIESEL spec — the V8s take 0W-20 <b>dexos1</b> and the 2.7L gas four takes 5W-30 dexos1, so a shelf bottle in the right viscosity can still be the wrong oil for this engine; the dexosD mark on the bottle is the check. Change the <b>PF66</b> filter with the oil (see the oil-filter entry — GM 55495105 for 2020–2022, 12727115 for 2023–2024) and service at least once a year or by the Oil Life System. This engine also runs its oil pump on a scheduled in-oil belt at the rear of the engine (see the serpentine-belt entry) — clean, correct oil is part of that belt\'s life. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Engine Coolant — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel: DEX-COOL 50/50 — 19.4 L Pickup System)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEX-COOL 50/50 with clean drinkable water — 19.4 L (20.5 qt) total system capacity, pickup',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DEX-COOL coolant (50/50)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DEX-COOL coolant (50/50)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the diesel supplement\'s fluids table specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b> (2021 supplement p.46). Total system capacity for the PICKUP is <b>19.4 L (20.5 qt)</b> (Capacities p.50 — the same table prints 20.7 L / 21.9 qt for the SUV bodies on this engine, so do not borrow an SUV figure). <b>Disclosure:</b> secondary reproductions of GM service data cite about 20.2 qt for this engine; the supplement\'s own pickup figure is the one printed here. A drain-and-fill takes far less than the system total regardless. <b>Diesel-specific:</b> this engine has TWO cooling circuits in the supplement — engine cooling and charge-air cooling — each with its own check/fill procedure, and its capacity is its own: never carry the 2.7L\'s 11.8 L or a V8 figure into this truck. The schedule drains and fills the system at 150,000 mi or every five years. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Transmission Fluid — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel, 10-Speed Only: DEXRON ULV)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEXRON ULV automatic transmission fluid (10-speed transmission)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DEXRON ULV ATF (10-speed)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DEXRON ULV ATF (10-speed)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — in this truck line the 3.0L diesel is paired <b>only with the 10-speed automatic (10L80)</b> in every year of this scope, LM2 and LZ0 alike, and the diesel supplement\'s fluids table specifies <b>DEXRON ULV automatic transmission fluid</b> (2021 supplement p.46). So every truck in this entry takes ULV. <b>Traps:</b> DEXRON-HP is the 8-speed fluid (the 2.7L\'s gearbox) and DEXRON-VI on this truck belongs to the transfer case — three Dexron specs, three different homes, none interchangeable. The supplement prints no total transmission capacity (a pan-drop service takes far less than a dry fill regardless). Under the severe-service schedule the fluid and filter are serviced at 45,000-mile intervals (main-manual schedule, verified in the Batch 491 pass on this truck; the supplement\'s severe schedule likewise lists the transmission fluid and filter change). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Brake Fluid — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel: DOT 4)',
+oemBrand: 'Chevrolet spec', oemPart: 'DOT 4 hydraulic brake fluid',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — brake fluid is a truck-level spec (the diesel supplement defers fluids it does not list to the owner\'s manual), and the main manual\'s Recommended Fluids table specifies <b>DOT 4 hydraulic brake fluid</b> for this truck (2024 manual p.437, verified in the Batch 491 pass), no capacity printed — fill to the reservoir marks. GM\'s maintenance schedule for this generation replaces the brake fluid every five years. DOT 4 absorbs moisture in service, which is why the interval is time-based, not mileage-based. <b>DOT 5 silicone fluid must never go in this truck.</b> Diesel note: the supplement documents an exhaust brake that works through the transmission and turbocharger in Tow/Haul — it supplements the service brakes, it does not change the fluid spec. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Transfer Case Fluid (4WD) — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel: DEXRON-VI — 1.6 qt)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEXRON-VI automatic transmission fluid — 1.6 qt (1.5 L)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DEXRON-VI ATF (transfer case, 1.6 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DEXRON-VI ATF (transfer case, 1.6 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 4WD trucks only: a truck-level fill the diesel supplement leaves to the main manual, whose fluids table specifies <b>DEXRON-VI automatic transmission fluid</b> for the transfer case (2024 manual p.437) at <b>1.6 qt (1.5 L)</b> capacity (Capacities p.443) — fill to the plug level; the figure is approximate (figures verified in the Batch 491 pass on this truck). Note this is DEXRON-VI, not the DEXRON ULV the 10-speed gearbox itself takes (see the transmission-fluid entry) — same truck, two different Dexron specs in two different cases. Under the severe-service schedule the transfer case fluid is serviced at 50,000-mile intervals (Batch 491 pass). 2WD trucks have no transfer case and skip this entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Fuel + DEF — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel: Ultra-Low-Sulfur Diesel, B20 Max — DEF Tank 5.3 gal)',
+oemBrand: 'Chevrolet spec', oemPart: 'Ultra-Low-Sulfur diesel (max 15 ppm sulfur), biodiesel blends to B20 — tank 24.0 gal (90.8 L) std/short box; 28.3 gal (107.1 L) long box. DEF: ISO 22241 / API-certified, tank 20.3 L (5.3 gal)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Fuel (ULSD, B20 max) + DEF (ISO 22241)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Fuel (ULSD, B20 max) + DEF (ISO 22241)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the diesel supplement\'s Fuel for Diesel Engines section (2021 supplement pp.15–16) governs: <b>Ultra-Low-Sulfur diesel only — do not use fuel with more than 15 ppm sulfur</b>, and <b>do not use a blend with more than 20% biodiesel</b> (B20 max; below 0 °C / 32 °F avoid blends above B5 — they plug filters and gel). <b>TOP TIER Detergent Diesel is recommended</b>; if it is unavailable GM recommends ACDelco Diesel Fuel Conditioner, and GM does not recommend other aftermarket diesel additives. <b>Gasoline in the tank means stop:</b> do not keep driving — have the truck towed and the fuel system flushed with ULSD. A WATER IN FUEL message means drain the frame-rail fuel filter immediately (the supplement\'s procedure). Tank capacity follows the box, not the engine: <b>24.0 gal (90.8 L)</b> standard/short box, <b>28.3 gal (107.1 L)</b> long box (main-manual Capacities). <b>DEF (no separate def-fluid partId exists in the picker, so it rides here):</b> use only DEF meeting <b>ISO 22241</b> or displaying the <b>API Diesel Exhaust Fluid Certification Mark</b> (supplement fluids table p.46); tank <b>20.3 L (5.3 gal)</b>, do not overfill (Capacities p.50 — later GM books print 5.4 gal for newer trucks, outside this scope). DEF is not a fuel additive, it freezes below −11 °C (12 °F), and running it dry brings progressive speed limitation. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Tires — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel: Fitments by Trim — Pressure From the Door Label)',
+oemBrand: 'Chevrolet spec', oemPart: 'Factory fitments incl. 265/70R17, 265/65R18, 275/60R20, 275/50R22 families — pressure from the Tire and Loading Information label',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Tire (match size + pressure on door label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Tire (match size + pressure on door label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this truck was sold on many factory fitments across WT through Trail Boss and High Country trims; the manual\'s no-chains list names <b>275/50R22, 275/60R20, LT265/60R20, LT265/70R17, LT275/65R18 and LT275/70R18</b> (verified in the Batch 491 pass on this truck), and Chevrolet\'s own specification pages add the P265/70R17, P265/65R18 and P275/60R20 all-season fitments — the diesel takes the same wheel/tire program as the rest of the line; nothing about the tire spec is engine-specific. <b>There is no single Silverado pressure:</b> cold pressures are printed on YOUR truck\'s Tire and Loading Information label on the driver door jamb, and they follow the size and load rating fitted. Tire chains are prohibited on the manual-listed fitments above. Wheel nut torque is 190 N·m (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Lug Nuts / Wheel Nuts — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel: Torque 190 N·m / 140 lb-ft)',
+oemBrand: 'Chevrolet spec', oemPart: 'Wheel nut torque 190 N·m (140 lb-ft)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Lug nuts (torque 190 N·m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Lug nuts (torque 190 N·m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the main manual\'s Capacities and Specifications table prints this truck\'s wheel nut torque as a single figure: <b>190 N·m (140 lb-ft)</b> (2024 manual p.443, verified in the Batch 491 pass) — the same for the road wheels and the spare, and unchanged for the diesel. Tighten evenly in a star sequence and re-check torque after the first miles, especially after any wheel-off service. The lug nut\'s own GM part number is not published in the owner manuals, so none is printed — match thread, seat style and length to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Key Fob Battery — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel) — SPLIT BY REFRESH: CR2032 / CR2450',
+oemBrand: 'Chevrolet spec', oemPart: 'CR2032 (2020–2021 + 2022 LTD) / CR2450 (refreshed 2022–2024)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Key fob battery (read the old cell)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Key fob battery (read the old cell)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the fob is a truck-level part, so this generation\'s genuine fob split applies to the diesel trucks exactly as it does to the gas trucks (verified for this truck family in the Batch 491 pass, and at the refreshed end again in the 2024 book). The two cells do NOT interchange (CR2032 is 20 mm × 3.2 mm; CR2450 is 24.5 mm × 5.0 mm). <b>Pre-refresh trucks (2020–2021, and the 2022 LTD carryover): CR2032</b> — the 2020 and 2021 manuals\' Battery Replacement steps both read \'Replace with a CR2032 or equivalent battery.\' <b>Refreshed trucks (2022 refresh–2024): CR2450</b> — the 2023 and 2024 manuals read \'Replace with a CR2450 Lithium or equivalent battery,\' positive side facing up, with the seal reseated in its groove or the key loses its seal. <b>Always read the old cell before buying</b> — a 2022 truck can be either fob, because 2022 is two trucks (and a 2022 diesel is an LM2 either way — the fob split follows the body, not the engine). No verified specific listing — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Engine Specifications — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel: LM2 VIN T / LZ0 VIN 8 — Output Splits at 2023)',
+oemBrand: 'Chevrolet spec', oemPart: 'LM2 (2020–2022, VIN code T) 277 hp / 460 lb-ft — LZ0 (2023–2024, VIN code 8) 305 hp / 495 lb-ft; both turbo diesel inline-6, 10-speed only',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Engine specifications (LM2 / LZ0)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine specifications (LM2 / LZ0)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — use this entry to confirm WHICH 3.0L diesel a Silverado has before ordering from any other entry. From the supplement\'s Engine Specifications table (2021, p.50): <b>3.0L L6 Turbo Diesel (LM2), VIN code T</b> (the eighth VIN character), inline 6-cylinder; the 2023–2024 supplements list the pickup engine as the <b>LZ0, VIN code 8</b>. Both are turbocharged direct-injected inline-sixes paired only with the 10-speed automatic. <b>THE OUTPUT SPLIT, stated honestly:</b> the manuals and supplements print no horsepower or torque; GM\'s published ratings are <b>LM2: 277 hp @ 3,750 rpm / 460 lb-ft @ 1,500 rpm</b> and <b>LZ0: 305 hp @ 3,750 rpm / 495 lb-ft @ 2,750 rpm</b> — the LZ0\'s gains come from new steel pistons with a revised combustion bowl, a retuned turbo compressor, new fuel injectors and improved temperature control (GM\'s 2023 announcement). <b>Roundups quoting 495 lb-ft for \'the 3.0L Duramax\' are wrong for every 2020–2022 truck.</b> The two engines share this scope\'s filters and fluids (PF66, A3244C, TP1015, dexosD 0W-20, DEXRON ULV — see their entries); the scheduled oil-pump belt interval differs (150,000 mi LM2 / a reported 200,000 mi LZ0 — see the serpentine-belt entry). DEF tank is 20.3 L (5.3 gal) on both (see the fuel entry). No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Windshield Washer Fluid — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel: Washer Fluid; No Capacity in Owner Manuals)',
+oemBrand: 'Chevrolet spec', oemPart: 'Automotive windshield washer fluid meeting regional freeze protection requirements (manuals print no reservoir capacity)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — a truck-level fill the diesel supplement leaves to the main manual, whose fluids table (2024, p.437) specifies only \'automotive windshield washer fluid that meets regional freeze protection requirements\' and prints <b>no reservoir capacity and no GM part number</b>, so none is stated here — fill to the neck of YOUR truck\'s reservoir. Use a winter-rated fluid where temperatures freeze, keep the reservoir topped up before trips, and never run the washers dry against a frozen windshield. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'A/C Refrigerant — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel) — HELD (Type and Charge on Underhood Label Only)',
+oemBrand: 'Chevrolet spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no refrigerant type or charge is printed for this truck, on purpose: the main owner manuals read for this truck family (2019 GMNA 11698642 and 2024 GMNA 17382604, Capacities sections, via the Batch 491/550 passes) print the same instruction — <b>\'For the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood\'</b> — and publish neither figure themselves, and the diesel supplement does not add one. <b>The underhood label on your truck is the authority</b> for both type and charge weight; do not take either from a roundup for a different GM vehicle. A/C service is certified-technician work — recover and recharge by weight, never top off by pressure guesswork. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Differential / Axle Fluid — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel) — HELD (Manual Says \'See Your Dealer\')',
+oemBrand: 'Chevrolet spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry exists so the blank is visible instead of filled with a guess: the main manual\'s Recommended Fluids table (2024, p.437) lists <b>\'Front Axle (Four-Wheel Drive) and Rear Axle — See your dealer\'</b> and prints no gear-oil viscosity, spec or capacity for either axle on this truck, and the diesel supplement lists no axle fluid either. The 75W-90 GL-5 figures on retailer and roundup pages for this generation were not verified against a GM primary source this pass, so none is printed. Axle ratio and locker content vary by trim and option on this generation, which is exactly why the spec belongs to a VIN-level GM lookup: confirm by VIN at a GM parts counter before draining either axle. (The transfer case is a different fill with a printed spec — DEXRON-VI, see its entry.) Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: '12V Battery — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel) — HELD (No Group Size Verified From a Primary Source)',
+oemBrand: 'Chevrolet spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no battery group size, cold-cranking rating or GM/ACDelco battery number for this truck was verified from a primary GM source this pass — the owner manuals and the diesel supplement print no battery specification table — so none is headlined rather than borrowed from a retailer fitment chart. <b>Verified context:</b> this diesel cranks a high-compression inline-six and runs a glow-plug system, and the supplement\'s own starting procedure leans on a healthy 12V battery (wait-to-start delay, extended cold cranking) — a weak battery shows up first as long cranks and glow/DEF-system warnings on this engine before it shows up as a no-start. Match the label on YOUR old battery (group, terminal layout, rating) and confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Front Brake Pads — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM/ACDelco front pad number for the 2020–2024 Silverado 1500 was verified from a primary GM catalog source this pass, so none is printed — the same discipline Batches 491 and 550 applied at the gas scopes. <b>Verified context:</b> brake content on this generation varies by trim and brake package, so a pad bought by year and model alone can be the wrong shape; match the pad and hardware coming off the truck, measure the rotor, and confirm by VIN at a GM parts counter. The brake fluid in this truck is DOT 4 (see its entry). Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Rear Brake Pads — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM/ACDelco rear pad number for the 2020–2024 Silverado 1500 was verified from a primary GM catalog source this pass, so none is printed. <b>Verified context:</b> this generation uses an electric parking brake — rear pad service needs the parking brake put into service mode with a scan tool before the pistons are retracted; forcing them back damages the actuators. Match the pads and hardware coming off, and confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Drive Belts (Serpentine Belt + Oil Pump Belt) — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM/ACDelco belt number or belt length for this diesel was verified from a primary catalog source this pass, so none is printed. <b>Verified context — this engine has TWO belts and they are not the same job:</b> (1) the front <b>accessory drive belt</b> — the supplement prints this diesel\'s own Engine Drive Belt Routing diagram (2021 supplement p.51), different from the gas engines\' figures; the schedule has it visually inspected at 150,000 mi or every 10 years and replaced on condition. Photograph the routing before the old belt comes off. (2) the <b>oil pump drive belt</b> — a wet belt running in oil at the REAR of the engine that drives the oil pump, and the one with a scheduled replacement: the supplement schedule lists \'Replace oil pump belt\' at <b>150,000 mi or every 15 years</b> for the LM2 (read directly from the 2021 book); LZ0 coverage consistently reports the interval extended to <b>200,000 mi</b> for 2023–2024. That job is transmission-out work — budget it as a major service, never confuse it with the front belt. Confirm both numbers by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Water Pump — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM/ACDelco water pump number naming this 3.0L diesel was verified from a primary catalog source this pass, so none is printed rather than guessed. <b>Verified context:</b> this engine\'s cooling system is its own design with two circuits in the supplement (engine cooling and charge-air cooling, 19.4 L total for the pickup — see the coolant entry) — do not borrow a pump from a gas truck in this line or from the 6.6L HD Duramax, and follow the supplement\'s circuit-specific fill procedures after any cooling-system work. Confirm by VIN at a GM parts counter; refill with DEX-COOL 50/50 only. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Glow Plugs (Diesel — No Spark Plugs) — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel) — HELD',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this diesel has <b>no spark plugs and no ignition coils</b> — it starts on compression heat assisted by <b>glow plugs</b>, and no glow-plug part number is printed here because none could be verified: the diesel supplement\'s Maintenance Replacement Parts table (2021, p.47) lists ONLY the engine air filter, fuel filter and oil filter, and no supplement read for this engine (2020–2024, Batch 114 pass) publishes a glow-plug number. LM2 and LZ0 numbers may differ — confirm by VIN and engine at a GM parts counter before ordering a set of six. <b>Verified context:</b> the supplement\'s Wait-to-Start light is the glow system working — \'If the wait-to-start light comes on, the glow plug system is required and operating. Wait until the light turns off before starting the engine. This light may not come on in warm temperatures.\' Slow cold starts on this engine are diagnosed at the glow system and the 12V battery first, not at a starter by default. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Wiper Blades — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel) — HELD (GM Figure Verified for 2024 Only)',
+oemBrand: 'Chevrolet (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held for the full run, verified for 2024:</b> the 2024 main manual\'s Maintenance Replacement Parts table (p.439, via the Batch 550 pass) lists this truck\'s wiper blades as <b>both sides 55 cm (21.7 in), GM 84578275</b>, with no ACDelco number — that figure is verified for the 2024 book only and is NOT extended backward to 2020–2023 in this entry, because no earlier manual\'s blade table was read for it. A nominal 22 in aftermarket blade is the shelf equivalent of the 55 cm size; match the arm connector against the blade coming off, and confirm the earlier years by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+// Batch 720: Chevrolet Silverado 1500 2025 — built 2026-12-11.
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (2.7L L4 L3B Turbo, VIN K)',
+oemBrand: 'GM spec', oemPart: '2.7L L4 (L3B), VIN code K — output HELD',
+rows: [
+{ brand: 'GM spec', part: '2.7L L4 (L3B), VIN code K — output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '2.7L L4 (L3B), VIN code K — output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 GM Silverado 1500 Owner Manual 87855274 A (GMNA 18321584; mirror of the GM book, disclosed) p.436: <b>2.7L L4 (L3B), VIN code K</b>, plug gap 0.65-0.75 mm; p.434, the eighth VIN character is the engine code. P.428 calls it the 2.7L L4 Turbo; p.359, Stop/Start equipped; p.352, its own automatic coolant service-fill/air-removal procedure. <b>Design split:</b> 5.3L L84 (D), 6.2L L87 (L) and the Duramax diesel are different engines — interchange <b>NEEDS CONFIRMATION</b> by VIN, never assumed. Horsepower/torque HELD, not printed in pages read. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (5.3L V8 L84, VIN D)',
+oemBrand: 'GM spec', oemPart: '5.3L V8 (L84), VIN code D — output HELD',
+rows: [
+{ brand: 'GM spec', part: '5.3L V8 (L84), VIN code D — output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '5.3L V8 (L84), VIN code D — output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual 87855274 A p.436: <b>5.3L V8 (L84), VIN code D</b> (eighth VIN character, p.434), plug gap 0.95-1.10 mm; p.359, Stop/Start; p.437, drive-belt routing shown with the 6.2L, separate from the 2.7L diagram. P.301: E85 capability is <b>only</b> an E85-capable 5.3L with the yellow fuel-door sticker — not every 5.3L. Same displacement family does not prove parts interchange with the 6.2L L87: <b>NEEDS CONFIRMATION</b> by VIN. Output HELD. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (6.2L V8 L87, VIN L, Premium Fuel)',
+oemBrand: 'GM spec', oemPart: '6.2L V8 (L87), VIN code L — output HELD',
+rows: [
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.436: <b>6.2L V8 (L87), VIN code L</b>, plug gap 0.95-1.10 mm; p.300, premium 91+ recommended and no E85; p.435, cooling 13.3 qt versus the 5.3L at 13.8 qt, so even capacities split inside the V8s. Stop/Start, p.359. Interchange with 5.3L L84 parts <b>NEEDS CONFIRMATION</b> by VIN in GM catalog data, not claimed from the shared belt diagram (p.437). Output HELD. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Diesel', engine: '3.0L Diesel', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (Duramax Diesel — Supplement HELD)',
+oemBrand: 'GM spec', oemPart: 'Duramax diesel — code/output HELD',
+rows: [
+{ brand: 'GM spec', part: 'Duramax diesel — code/output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Duramax diesel — code/output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main manual 87855274 A p.2 and throughout (pp.300, 350, 431, 435, 437) sends every diesel engine, fuel, cooling, fluid, capacity and belt question to the <b>separate Duramax diesel supplement, which was not obtained this session</b> — so engine code, displacement confirmation, output, oil, filters, DEF and capacities are <b>HELD</b>, never borrowed from 2020-2024 entries, Sierra, HD trucks or dealer pages. What the main book does prove, p.435: standard/short box <b>2WD diesel fuel tank 22.0 gal</b>, versus 24.0 gal except 2WD diesel; long box 28.3 gal, p.436. The 3.0L Diesel label here is the existing catalog engine string; supplement confirmation <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Chevrolet Silverado 1500 (2.7L Turbo, SAE 5W-30 dexos1, 6.0 qt)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 5W-30 — 6.0 qt (5.7 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 5W-30 — 6.0 qt (5.7 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 5W-30 — 6.0 qt (5.7 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.346: full synthetic meeting <b>dexos1</b>, <b>SAE 5W-30</b> for this engine; p.431, ACDelco dexos1 full synthetic recommended; p.435, <b>6.0 qt (5.7 L) with filter</b>. P.346 cold-temperature note: below -29 C (-20 F) an SAE 0W-30 may be used. <b>Not the V8 0W-20.</b> Pp.345-347: check every 400 mi, accurate reading after at least two hours off (15 min warm / 30 min not warm minimums), oil-life system, change within 600 mi of the message and at least yearly, no additives or flushes. Oil filter number is not printed in pages read and is HELD — no filter entry invented. Grey rows, quantity is the full fill above.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Chevrolet Silverado 1500 (5.3L V8, SAE 0W-20 dexos1, 8.0 qt)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 0W-20 — 8.0 qt (7.6 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 8.0 qt (7.6 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 8.0 qt (7.6 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.346: full synthetic meeting <b>dexos1</b>, <b>SAE 0W-20</b> for this engine; p.431, ACDelco dexos1 full synthetic recommended; p.435, <b>8.0 qt (7.6 L) with filter</b>. <b>Not the 2.7L 5W-30.</b> Pp.345-347: check every 400 mi, accurate reading after at least two hours off (15 min warm / 30 min not warm minimums), oil-life system, change within 600 mi of the message and at least yearly, no additives or flushes. Oil filter number is not printed in pages read and is HELD — no filter entry invented. Grey rows, quantity is the full fill above.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Chevrolet Silverado 1500 (6.2L V8, SAE 0W-20 dexos1, 8.0 qt)',
+oemBrand: 'GM spec', oemPart: 'Full synthetic dexos1 SAE 0W-20 — 8.0 qt (7.6 L) with filter',
+rows: [
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 8.0 qt (7.6 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Full synthetic dexos1 SAE 0W-20 — 8.0 qt (7.6 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.346: full synthetic meeting <b>dexos1</b>, <b>SAE 0W-20</b> for this engine; p.431, ACDelco dexos1 full synthetic recommended; p.435, <b>8.0 qt (7.6 L) with filter</b>. <b>Not the 2.7L 5W-30;</b> same oil grade and capacity as the 5.3L in this book does not prove filter or engine-parts interchange — <b>NEEDS CONFIRMATION</b>. Pp.345-347: check every 400 mi, accurate reading after at least two hours off (15 min warm / 30 min not warm minimums), oil-life system, change within 600 mi of the message and at least yearly, no additives or flushes. Oil filter number is not printed in pages read and is HELD — no filter entry invented. Grey rows, quantity is the full fill above.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Chevrolet Silverado 1500 (2.7L Turbo, Set of 4, Gap 0.65-0.75 mm)',
+oemBrand: 'GM spec', oemPart: 'Spark plugs, set of 4 — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Spark plugs, set of 4 — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Spark plugs, set of 4 — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.436: gap <b>0.65-0.75 mm (0.026-0.030 in)</b>, preset by the manufacturer — <b>regapping is not recommended</b> and can damage the plug. P.428: replace plugs and inspect wires and/or boots <b>every 60,000 mi, 2.7L L4 Turbo only</b>; extreme service may need them sooner (p.428 footnote). Job quantity is a <b>set of 4</b>; a single plug is never the headline row. ACDelco/GM plug number not printed in pages read, HELD rather than carried over from 2019-2024 entries; V8-to-V8 plug interchange <b>NEEDS CONFIRMATION</b> in GM catalog data. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Chevrolet Silverado 1500 (5.3L V8, Set of 8, Gap 0.95-1.10 mm)',
+oemBrand: 'GM spec', oemPart: 'Spark plugs, set of 8 — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Spark plugs, set of 8 — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Spark plugs, set of 8 — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.436: gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, preset by the manufacturer — <b>regapping is not recommended</b> and can damage the plug. P.428: replace plugs and inspect wires and/or boots <b>every 97,500 mi, 5.3L and 6.2L V8 only</b>; extreme service may need them sooner (p.428 footnote). Job quantity is a <b>set of 8</b>; a single plug is never the headline row. ACDelco/GM plug number not printed in pages read, HELD rather than carried over from 2019-2024 entries; V8-to-V8 plug interchange <b>NEEDS CONFIRMATION</b> in GM catalog data. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Chevrolet Silverado 1500 (6.2L V8, Set of 8, Gap 0.95-1.10 mm)',
+oemBrand: 'GM spec', oemPart: 'Spark plugs, set of 8 — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Spark plugs, set of 8 — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Spark plugs, set of 8 — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.436: gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, preset by the manufacturer — <b>regapping is not recommended</b> and can damage the plug. P.428: replace plugs and inspect wires and/or boots <b>every 97,500 mi, 5.3L and 6.2L V8 only</b>; extreme service may need them sooner (p.428 footnote). Job quantity is a <b>set of 8</b>; a single plug is never the headline row. ACDelco/GM plug number not printed in pages read, HELD rather than carried over from 2019-2024 entries; V8-to-V8 plug interchange <b>NEEDS CONFIRMATION</b> in GM catalog data. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+title: 'Coolant — 2025 Chevrolet Silverado 1500 (2.7L Turbo, DEX-COOL, 12.4 qt)',
+oemBrand: 'GM spec', oemPart: 'DEX-COOL 50/50, GMW3420 — system 12.4 qt (11.8 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 12.4 qt (11.8 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 12.4 qt (11.8 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.351: only a <b>50/50 mix of DEX-COOL meeting GM Standard GMW3420</b> and clean drinkable water; p.431 repeats DEX-COOL only; p.435, entire cooling system <b>12.4 qt (11.8 L)</b>. P.352: the L3B has its <b>own automatic coolant service-fill and air-removal procedure</b> (battery charger, service mode, accelerator-plus-brake, about 15 minutes) — not the V8 fill routine. P.354: the 2.7L shuts down automatically on ENGINE OVERHEATED STOP ENGINE. <b>Interval conflict inside the book, disclosed:</b> p.351 says the coolant is designed to remain 5 years or 150,000 mi, while the p.428 schedule says drain and fill every 150,000 mi <b>or every six years</b> — follow the schedule/dealer guidance, do not silently pick one. Surge tank driver side, p.351; cap and bottle numbers HELD. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
+title: 'Coolant — 2025 Chevrolet Silverado 1500 (5.3L V8, DEX-COOL, 13.8 qt)',
+oemBrand: 'GM spec', oemPart: 'DEX-COOL 50/50, GMW3420 — system 13.8 qt (13.1 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 13.8 qt (13.1 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 13.8 qt (13.1 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.351: only a <b>50/50 mix of DEX-COOL meeting GM Standard GMW3420</b> and clean drinkable water; p.431 repeats DEX-COOL only; p.435, entire cooling system <b>13.8 qt (13.1 L)</b>. Pp.352-353: gasoline-except-L3B fill procedure, run to about 90 C (195 F), recheck cold. Largest of the three gas cooling capacities. <b>Interval conflict inside the book, disclosed:</b> p.351 says the coolant is designed to remain 5 years or 150,000 mi, while the p.428 schedule says drain and fill every 150,000 mi <b>or every six years</b> — follow the schedule/dealer guidance, do not silently pick one. Surge tank driver side, p.351; cap and bottle numbers HELD. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
+title: 'Coolant — 2025 Chevrolet Silverado 1500 (6.2L V8, DEX-COOL, 13.3 qt)',
+oemBrand: 'GM spec', oemPart: 'DEX-COOL 50/50, GMW3420 — system 13.3 qt (12.6 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 13.3 qt (12.6 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEX-COOL 50/50, GMW3420 — system 13.3 qt (12.6 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.351: only a <b>50/50 mix of DEX-COOL meeting GM Standard GMW3420</b> and clean drinkable water; p.431 repeats DEX-COOL only; p.435, entire cooling system <b>13.3 qt (12.6 L)</b>. Pp.352-353: gasoline-except-L3B fill procedure. <b>Less than the 5.3L</b> despite the bigger engine — do not copy the 5.3L figure. <b>Interval conflict inside the book, disclosed:</b> p.351 says the coolant is designed to remain 5 years or 150,000 mi, while the p.428 schedule says drain and fill every 150,000 mi <b>or every six years</b> — follow the schedule/dealer guidance, do not silently pick one. Surge tank driver side, p.351; cap and bottle numbers HELD. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Chevrolet Silverado 1500 (2.7L Turbo, 87 Octane, No E85 Sticker Rule)',
+oemBrand: 'GM spec', oemPart: 'Regular unleaded 87+ (ASTM D4814)',
+rows: [
+{ brand: 'GM spec', part: 'Regular unleaded 87+ (ASTM D4814)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Regular unleaded 87+ (ASTM D4814)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.300 (2.7L L4 and 5.3L V8): <b>regular unleaded, ASTM D4814, posted octane 87 or greater</b>; below 87 reduces performance/driveability. Without a yellow fuel-door sticker, no gasoline over 15% ethanol; p.301 prohibited fuels include over-15% ethanol for non-FlexFuel, methanol, MMT. TOP TIER recommended, p.300. Tank p.435-436: standard/short box 24.0 gal (except 2WD diesel), long box 28.3 gal. Diesel fuel rules are in the unobtained supplement, HELD. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Chevrolet Silverado 1500 (5.3L V8, 87; E85 Only If Yellow Sticker)',
+oemBrand: 'GM spec', oemPart: 'Regular 87+; E85 only on E85-capable 5.3L',
+rows: [
+{ brand: 'GM spec', part: 'Regular 87+; E85 only on E85-capable 5.3L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Regular 87+; E85 only on E85-capable 5.3L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.300: 87 or greater regular unleaded (ASTM D4814). Pp.300-302: <b>E85/FlexFuel only if the yellow sticker is on the fuel door</b> and only the E85-capable 5.3L — up to 85% ethanol, ASTM D5798, unsuitable below -18 C (0 F), fill with up to E15 after one or two E85 tanks, only GM-approved additive ACDelco Fuel System Treatment Plus-FlexFuel. No sticker means 15% ethanol maximum. Verify the sticker on the exact truck; equipment by VIN <b>NEEDS CONFIRMATION</b>. Tank 24.0 / 28.3 gal by box, pp.435-436. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Chevrolet Silverado 1500 (6.2L V8, Premium 91+, No E85)',
+oemBrand: 'GM spec', oemPart: 'Premium unleaded 91+ (ASTM D4814)',
+rows: [
+{ brand: 'GM spec', part: 'Premium unleaded 91+ (ASTM D4814)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Premium unleaded 91+ (ASTM D4814)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.300, 6.2L only: <b>premium unleaded 91 or greater recommended</b>; 87 may be used if premium is unavailable, with reduced performance and driveability; heavy knocking on 91+ means the engine needs service. <b>Do not use E85/FlexFuel</b> or over 15% ethanol — the 5.3L yellow-sticker rule does not transfer. Tank 24.0 gal standard/short, 28.3 long box, pp.435-436. Grey rows.'
+},
+{
+partId: 'turbocharger', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
+title: 'Turbocharger — 2025 Chevrolet Silverado 1500 (2.7L L4 L3B Turbo Only)',
+oemBrand: 'GM spec', oemPart: 'Turbocharger (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Turbocharger (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Turbocharger (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.428 names this engine the <b>2.7L L4 Turbo</b> and gives it the shorter 60,000-mi plug interval; p.346, its own 5W-30 oil; p.352, its own coolant fill procedure. Turbo, lines, gaskets, seals and boost figures are not in the owner book pages read and are HELD for GM catalog/service data by VIN (L3B, VIN K, p.436) — nothing borrowed from Colorado/Canyon or earlier 2.7L years, interchange <b>NEEDS CONFIRMATION</b>. Seal audit owed with any future hunt. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Chevrolet Silverado 1500 (Gas, Filter-Life System; Performance Intake Split)',
+oemBrand: 'GM spec', oemPart: 'Engine air filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Engine air filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Engine air filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.348-350: engine air filter life system if equipped — replace at the next oil change or soon per the DIC message, then reset; <b>Performance Air Intake System trucks do not use the cleanliness monitor</b> and follow the schedule instead. Do not clean the filter with water or compressed air; never drive with it off. Three screws on the housing cover in the procedure shown. Whether one element serves L3B, L84 and L87 is not proven in this book — <b>NEEDS CONFIRMATION</b> by VIN, number HELD, diesel in the supplement. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Chevrolet Silverado 1500 (22,500 mi / 24 Months, Gas Schedule)',
+oemBrand: 'GM spec', oemPart: 'Passenger compartment air filter (each) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Passenger compartment air filter (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Passenger compartment air filter (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.428: replace the passenger compartment air filter <b>every 22,500 mi or every 24 months</b>, sooner with heavy traffic, poor air, dust, allergens, reduced airflow, fogging or odors; location section p.193. That schedule section is the gasoline maintenance section (p.431 sends diesel to the supplement), so diesel interval/fitment <b>NEEDS CONFIRMATION</b>. Filter number not printed in pages read, HELD rather than carried from 2019-2024. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Transmission Fluid — 2025 Chevrolet Silverado 1500 (8-Speed DEXRON-HP vs 10-Speed DEXRON ULV)',
+oemBrand: 'GM spec', oemPart: 'DEXRON-HP (8-speed) or DEXRON ULV (10-speed) — verify gearbox',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON-HP (8-speed) or DEXRON ULV (10-speed) — verify gearbox', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON-HP (8-speed) or DEXRON ULV (10-speed) — verify gearbox', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.431, the trap in one table: <b>8-speed automatic takes DEXRON-HP; 10-speed automatic takes DEXRON ULV</b> — and the transfer case takes a third fluid, DEXRON-VI (p.432). The pages read do <b>not</b> print which engine gets which gearbox, so engine-to-gearbox pairing <b>NEEDS CONFIRMATION</b> by VIN/RPO before ordering; do not fill from habit. P.348: no dipstick, special check/change procedure, dealer work, wrong fluid may damage the vehicle. P.429 severe service: fluid <b>and filter</b> every 45,000 mi. Capacities and filter number HELD. Grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Transfer Case Fluid — 2025 Chevrolet Silverado 1500 4WD (DEXRON-VI, 1.6 qt)',
+oemBrand: 'GM spec', oemPart: 'DEXRON-VI ATF — 1.6 qt (1.5 L)',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON-VI ATF — 1.6 qt (1.5 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON-VI ATF — 1.6 qt (1.5 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.432: transfer case (four-wheel drive) <b>DEXRON-VI</b> — not the DEXRON-HP or DEXRON ULV in the automatic itself (p.431); p.436, <b>1.6 qt (1.5 L)</b>. P.361: level surface, fill to the bottom of the fill-plug hole, do not overtighten. P.429 severe service is <b>every 50,000 mi</b>; the normal-service column layout on p.428 did not read cleanly enough to print a normal interval here, so that figure is HELD rather than guessed. Do not directly power wash transfer case or axle output seals. 2WD trucks have no transfer case; case type by VIN <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Axle / Differential Fluid — 2025 Chevrolet Silverado 1500 (See Your Dealer — Grade HELD)',
+oemBrand: 'GM spec', oemPart: 'Front/rear axle fluid — grade and capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Front/rear axle fluid — grade and capacity HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Front/rear axle fluid — grade and capacity HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.432 lists front axle (4WD), rear axle and driveshaft splines all as <b>See your dealer</b> — no viscosity, specification or capacity is printed, so <b>no 75W-90 or any other gear oil is claimed here</b> from habit or earlier Silverado entries. Pp.361-362: no regular check unless a leak is suspected or unusual noise is heard; do not power wash output seals. Axle ratio, locker/limited-slip equipment and additive needs by VIN <b>NEEDS CONFIRMATION</b> in GM service information before draining anything. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Chevrolet Silverado 1500 (DOT 4, Every Five Years, Do Not Top Off)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.358-359 and p.432: <b>GM approved DOT 4</b> from a clean sealed container, as indicated on the reservoir cap. <b>Do not top off</b> — level falls with lining wear or a leak; add or remove only when hydraulic work is done. P.429: <b>replace brake fluid every five years</b>. Reservoir quantity HELD. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Front Brake Pads — 2025 Chevrolet Silverado 1500 (Axle Set, Wear Sensors, Pad-Life System)',
+oemBrand: 'GM spec', oemPart: 'Front pads with wear sensors (axle set) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Front pads with wear sensors (axle set) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Front pads with wear sensors (axle set) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.356-358: disc linings with built-in wear indicators plus a <b>brake pad life system</b> estimating front and rear percentage separately; it auto-detects new pads <b>and wear sensors</b>, or can be reset/disabled — disabling may be necessary if aftermarket pads <b>without wear sensors</b> are installed, which is exactly the cheap-pad trap. Pads always as <b>complete axle sets</b>; properly torqued wheel nuts help prevent pulsation (140 lb ft, p.436). Brake option/rotor size by VIN and pad number HELD; front is never the rear set. Grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Chevrolet Silverado 1500 (Axle Set, Wear Sensors, Electric Parking Brake)',
+oemBrand: 'GM spec', oemPart: 'Rear pads with wear sensors (axle set) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear pads with wear sensors (axle set) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear pads with wear sensors (axle set) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.357-358: rear pad life is tracked as its own percentage, reset per axle, wear sensors part of the job, complete axle sets only. The truck has an <b>electric parking brake</b> (p.238) — rear brake service mode/procedure is not in the owner book pages read and must come from GM service information before the calipers are touched, never forced. Pad, sensor and caliper numbers and brake option by VIN HELD; interchange across brake options <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: '12V Battery — 2025 Chevrolet Silverado 1500 (AGM on Stop/Start Gas, Battery Sensor)',
+oemBrand: 'GM spec', oemPart: 'AGM 12-volt battery (each, by label) — group HELD',
+rows: [
+{ brand: 'GM spec', part: 'AGM 12-volt battery (each, by label) — group HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'AGM 12-volt battery (each, by label) — group HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.359: 2.7L L3B, 5.3L L84 and 6.2L L87 have Stop/Start and an <b>Absorbed Glass Mat (AGM) 12-volt battery</b>; a standard battery means reduced life; use the charger AGM setting, limit 14.8 volts. Maintenance-free, do not add fluid; <b>refer to the replacement number on the original battery label</b>. Pp.360-361: negative cable goes to a <b>battery sensor stud</b> on Stop/Start trucks — original nut only, hand tool only, no paints/lubricants/corrosion inhibitors on that nut; disconnecting with ignition/RAP on can permanently discharge the OnStar backup battery. Group/CCA and diesel battery HELD. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Wheel Nuts — 2025 Chevrolet Silverado 1500 (140 lb ft, Sequence Matters)',
+oemBrand: 'GM spec', oemPart: 'Wheel nuts (set, by VIN) — thread/number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Wheel nuts (set, by VIN) — thread/number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wheel nuts (set, by VIN) — thread/number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.436: <b>wheel nut torque 140 lb ft (190 N m)</b>. P.357: properly torqued wheel nuts help prevent brake pulsation — at rotation, inspect linings and evenly tighten in the proper sequence to specification. P.427: rotation and required services every 7,500 mi. Thread, seat, count per wheel and nut number are not in pages read and are HELD rather than borrowed from HD trucks or earlier years. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant and Desiccant — 2025 Chevrolet Silverado 1500 (Label Under Hood; Desiccant 7 Years)',
+oemBrand: 'GM spec', oemPart: 'Refrigerant type/charge HELD — read underhood label',
+rows: [
+{ brand: 'GM spec', part: 'Refrigerant type/charge HELD — read underhood label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Refrigerant type/charge HELD — read underhood label', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.435: for refrigerant <b>type and charge amount, see the refrigerant label under the hood</b> — so neither is claimed here from Sierra, HD or earlier Silverado data. P.429: <b>replace the air conditioning desiccant every seven years</b>, complex service, dealer. Compressor oil, desiccant and seal numbers HELD; read the exact truck label before ordering. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Fuel Filler — 2025 Chevrolet Silverado 1500 (Pickup Capless vs Chassis Cab Locking Cap)',
+oemBrand: 'GM spec', oemPart: 'Capless system (pickup) / locking cap (chassis cab) — verify body',
+rows: [
+{ brand: 'GM spec', part: 'Capless system (pickup) / locking cap (chassis cab) — verify body', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Capless system (pickup) / locking cap (chassis cab) — verify body', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.302-304, both designs: the <b>pickup is capless — there is no fuel cap to sell</b>, and portable-container fueling needs the capless funnel adapter or it may spill and damage the system; overfilling past three nozzle clicks can cause stalling and fuel-system damage. The <b>chassis cab has a key-locked fuel cap</b>, turned clockwise until it clicks, and a replacement must be the right type from the dealer. Verify body style first; cap/funnel numbers HELD, diesel filler in the supplement. Grey rows.'
+},
+{
+partId: 'serpentine-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Drive Belt — 2025 Chevrolet Silverado 1500 (Two Routings: 2.7L vs 5.3L/6.2L)',
+oemBrand: 'GM spec', oemPart: 'Drive belt (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Drive belt (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Drive belt (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.437 prints <b>two engine drive belt routings</b>: 5.3L (L84) and 6.2L (L87) together, and the 2.7L (L3B) separately; diesel routing is in the supplement. A shared V8 diagram does not prove one belt, tensioner or idler set — interchange <b>NEEDS CONFIRMATION</b> by VIN in GM catalog data. Belt, tensioner and pulley numbers and a replacement interval are not in pages read, HELD. Grey rows.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Electric Parking Brake — 2025 Chevrolet Silverado 1500 (EPB, Service Procedure HELD)',
+oemBrand: 'GM spec', oemPart: 'EPB actuator/caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.238: <b>electric parking brake</b>, with its own warning and service lights (pp.122-123); it may apply automatically in some parking/towing situations described in the book. Rear pad work (pp.357-358) therefore needs the GM service procedure, which the owner book does not print — HELD, never improvised from another GM truck. Actuator, caliper and switch numbers by VIN HELD. Grey rows.'
+},
+// Batch 878: Chevrolet Silverado 1500 2026 depth — built 2026-12-12.
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Chevrolet Silverado 1500 (2.7L TurboMax L4 L3B, VIN K — 310 hp / 430 lb-ft, 8-Speed Automatic)',
+oemBrand: 'GM spec', oemPart: '2.7L L4 TurboMax (L3B), VIN code K — 310 hp, 430 lb-ft, 8-speed automatic',
+rows: [
+{ brand: 'GM spec', part: '2.7L L4 TurboMax (L3B), VIN code K — 310 hp, 430 lb-ft, 8-speed automatic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '2.7L L4 TurboMax (L3B), VIN code K — 310 hp, 430 lb-ft, 8-speed automatic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026:</b> Chevrolet.com\'s official 2026 Silverado 1500 page lists the <b>TurboMax engine standard on WT, Custom, Custom Trail Boss, LT, RST and LT Trail Boss — 310 horsepower, 430 lb-ft of torque, Active Fuel Management and Automatic Stop/Start, 8-speed automatic</b>; GM\'s own 2026 TurboMax engine sheet (GM Envolve, July 2025) confirms <b>310 hp at 5,600 rpm</b> for the L3B. The 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156), Engine Specifications table (p.402) names it <b>2.7L L4 (L3B), VIN code K</b> — the eighth VIN character is the engine code (p.400). Plug gap for this engine is in the spark-plug entry. <b>Design split:</b> the 5.3L L84, 6.2L L87 and the Duramax diesel are different engines — interchange <b>NEEDS CONFIRMATION</b> by VIN, never assumed. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Chevrolet Silverado 1500 (5.3L V8 L84, VIN D — 355 hp / 383 lb-ft, 10-Speed Automatic)',
+oemBrand: 'GM spec', oemPart: '5.3L V8 (L84), VIN code D — 355 hp, 383 lb-ft, 10-speed automatic',
+rows: [
+{ brand: 'GM spec', part: '5.3L V8 (L84), VIN code D — 355 hp, 383 lb-ft, 10-speed automatic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '5.3L V8 (L84), VIN code D — 355 hp, 383 lb-ft, 10-speed automatic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026:</b> Chevrolet.com\'s official 2026 Silverado 1500 page lists the <b>5.3L EcoTec3 V8 standard on LTZ and High Country, available on WT Double Cab and Crew Cab, Custom Trail Boss, LT, RST and LT Trail Boss — 355 horsepower, 383 lb-ft of torque, Dynamic Fuel Management and Automatic Stop/Start, 10-speed automatic</b>. The 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156), Engine Specifications table (p.402) names it <b>5.3L V8 (L84), VIN code D</b> — the eighth VIN character is the engine code (p.400). <b>Design split:</b> the 2.7L L3B, 6.2L L87 and the Duramax diesel are different engines — interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Chevrolet Silverado 1500 (6.2L V8 L87, VIN L — 420 hp / 460 lb-ft, 10-Speed Automatic)',
+oemBrand: 'GM spec', oemPart: '6.2L V8 (L87), VIN code L — 420 hp, 460 lb-ft, 10-speed automatic',
+rows: [
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — 420 hp, 460 lb-ft, 10-speed automatic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '6.2L V8 (L87), VIN code L — 420 hp, 460 lb-ft, 10-speed automatic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026:</b> Chevrolet.com\'s official 2026 Silverado 1500 page lists the <b>6.2L EcoTec3 V8 available on RST (Crew Cab 4x4), LT Trail Boss, LTZ (4x4), ZR2 and High Country (4x4) — 420 horsepower, 460 lb-ft of torque, Dynamic Fuel Management and Automatic Stop/Start, 10-speed automatic</b>. The 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156), Engine Specifications table (p.402) names it <b>6.2L V8 (L87), VIN code L</b> — the eighth VIN character is the engine code (p.400). This engine takes premium fuel (see the fuel entry) and holds LESS coolant than the 5.3L — never borrow 5.3L figures. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Chevrolet Silverado 1500 (3.0L Duramax Turbo-Diesel — 305 hp / 495 lb-ft Verified; Engine Code HELD, Supplement Not Obtained)',
+oemBrand: 'GM spec', oemPart: '3.0L Duramax turbo-diesel inline-6 — 305 hp, 495 lb-ft, 10-speed automatic (engine code HELD)',
+rows: [
+{ brand: 'GM spec', part: '3.0L Duramax turbo-diesel inline-6 — 305 hp, 495 lb-ft, 10-speed automatic (engine code HELD)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: '3.0L Duramax turbo-diesel inline-6 — 305 hp, 495 lb-ft, 10-speed automatic (engine code HELD)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Output verified for 2026:</b> Chevrolet.com\'s official Duramax page lists the 2026 Silverado 1500 Duramax at <b>305 horsepower, 495 lb-ft of torque, 28 MPG highway and 13,300 lb max available towing</b>, and its 2026 Silverado page lists the diesel <b>standard on ZR2, available on Custom Trail Boss, LT, RST, LT Trail Boss, LTZ and High Country</b>, with a 10-speed automatic. <b>Engine code HELD:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) carries no diesel engine-specifications table — it sends diesel readers to the <b>Duramax diesel supplement</b>, which was NOT obtained from a GM source this run, so no code is printed here. <b>Carried, labelled carried:</b> the live catalog\'s 2023-2024 entries call this engine LZ0 — carried provenance only, not verified for 2026. Diesel-specific service in this batch is held or carried for the same reason. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Chevrolet Silverado 1500 2.7L Turbo (SAE 5W-30 dexos1 Full Synthetic, 6.0 qt With Filter — 2026 Manual Spec)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'SAE 5W-30 full synthetic meeting the dexos1 specification — 6.0 US qt (5.7 L) with filter',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'SAE 5W-30 full synthetic meeting the dexos1 specification — 6.0 US qt (5.7 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'SAE 5W-30 full synthetic meeting the dexos1 specification — 6.0 US qt (5.7 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) read first-hand this run: the Engine Oil pages direct <b>SAE 5W-30 for the 2.7L L4</b> (SAE 0W-30 may be used below -20 degrees F), the Recommended Fluids table (p.397) requires <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b>, and Capacities (p.401) gives <b>6.0 qt (5.7 L) with filter</b>. Service is by the Engine Oil Life System: change oil and filter within 600 mi of the CHANGE ENGINE OIL SOON message and <b>at least once a year</b> (schedule p.394). <b>Trap:</b> the V8s take 0W-20 at 8.0 qt — a different grade and a different fill. The matching filter number is HELD in the oil-filter entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Chevrolet Silverado 1500 5.3L V8 (SAE 0W-20 dexos1 Full Synthetic, 8.0 qt With Filter — 2026 Manual Spec)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'SAE 0W-20 full synthetic meeting the dexos1 specification — 8.0 US qt (7.6 L) with filter',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'SAE 0W-20 full synthetic meeting the dexos1 specification — 8.0 US qt (7.6 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'SAE 0W-20 full synthetic meeting the dexos1 specification — 8.0 US qt (7.6 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): the Engine Oil pages direct <b>SAE 0W-20 for the 5.3L and 6.2L V8 engines</b>, the Recommended Fluids table (p.397) requires <b>dexos1, ACDelco dexos1 full synthetic recommended</b>, and Capacities (p.401) gives <b>8.0 qt (7.6 L) with filter</b>. Service is by the Engine Oil Life System: change within 600 mi of the CHANGE ENGINE OIL SOON message and <b>at least once a year</b> (p.394). <b>Trap:</b> the 2.7L takes 5W-30 at 6.0 qt — never cross the grades or the fills. The matching filter number is HELD in the oil-filter entry. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Chevrolet Silverado 1500 6.2L V8 (SAE 0W-20 dexos1 Full Synthetic, 8.0 qt With Filter — 2026 Manual Spec)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'SAE 0W-20 full synthetic meeting the dexos1 specification — 8.0 US qt (7.6 L) with filter',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'SAE 0W-20 full synthetic meeting the dexos1 specification — 8.0 US qt (7.6 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'SAE 0W-20 full synthetic meeting the dexos1 specification — 8.0 US qt (7.6 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): <b>SAE 0W-20 for the 5.3L and 6.2L V8 engines</b>, <b>dexos1</b> per the Recommended Fluids table (p.397), and <b>8.0 qt (7.6 L) with filter</b> per Capacities (p.401) — the same oil fill as the 5.3L, even though this engine\'s coolant capacity differs (see the coolant entry). Oil-life service, at least once a year (p.394). The matching filter number is HELD in the oil-filter entry. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Chevrolet Silverado 1500 3.0L Duramax Diesel — HELD (2026 Duramax Supplement Not Obtained; dexosD Figure Carried Only)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion (supplement not obtained for 2026)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (supplement not obtained for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (supplement not obtained for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) states plainly that its maintenance section applies to gasoline engines and that diesel fluids live in the <b>Duramax diesel supplement</b> (p.397) — that supplement was NOT obtained from a GM source this run, so no diesel oil grade or capacity is headlined for 2026. <b>Carried, labelled carried:</b> the live catalog\'s 2020-2024 diesel entries carry <b>SAE 0W-20 dexosD full synthetic, 7.0 qt with filter</b> for this engine family — carried provenance only. <b>Conflict disclosed:</b> secondary 2026 dealer pages disagree with each other on this engine\'s oil capacity (7.0 qt in their tables, about 10 qt in one page\'s own text) — exactly why nothing secondary is headlined. Confirm grade and fill from YOUR truck\'s supplement and filler cap before service. Grey rows are placeholders only.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Coolant — 2026 Chevrolet Silverado 1500 2.7L Turbo (DEX-COOL 50/50 — System 12.4 qt (11.8 L), 2026 Manual Spec; Drain and Fill 150,000 mi / 6 Years)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'DEX-COOL coolant, 50/50 with clean drinkable water — system 12.4 qt (11.8 L)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'DEX-COOL coolant, 50/50 with clean drinkable water — system 12.4 qt (11.8 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'DEX-COOL coolant, 50/50 with clean drinkable water — system 12.4 qt (11.8 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): the Recommended Fluids table (p.397) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, Capacities (p.401) gives this engine\'s cooling system at <b>12.4 qt (11.8 L)</b>, and the maintenance schedule (p.394) sets <b>drain and fill every 150,000 mi or six years, whichever comes first</b>. The three gas engines hold three different amounts (12.4 / 13.8 / 13.3 qt) — the 6.2L holds LESS than the 5.3L, so never borrow a fill across engines. <b>Carried note:</b> the live 2025 entry also carries the GMW3420 coolant specification wording — carried, not re-verified in the 2026 book this run. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
+title: 'Coolant — 2026 Chevrolet Silverado 1500 5.3L V8 (DEX-COOL 50/50 — System 13.8 qt (13.1 L), 2026 Manual Spec; Drain and Fill 150,000 mi / 6 Years)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'DEX-COOL coolant, 50/50 with clean drinkable water — system 13.8 qt (13.1 L)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'DEX-COOL coolant, 50/50 with clean drinkable water — system 13.8 qt (13.1 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'DEX-COOL coolant, 50/50 with clean drinkable water — system 13.8 qt (13.1 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): the Recommended Fluids table (p.397) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, Capacities (p.401) gives this engine\'s cooling system at <b>13.8 qt (13.1 L)</b>, and the maintenance schedule (p.394) sets <b>drain and fill every 150,000 mi or six years, whichever comes first</b>. The three gas engines hold three different amounts (12.4 / 13.8 / 13.3 qt) — the 6.2L holds LESS than the 5.3L, so never borrow a fill across engines. <b>Carried note:</b> the live 2025 entry also carries the GMW3420 coolant specification wording — carried, not re-verified in the 2026 book this run. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2026, y1: 2026,
+title: 'Coolant — 2026 Chevrolet Silverado 1500 6.2L V8 (DEX-COOL 50/50 — System 13.3 qt (12.6 L), 2026 Manual Spec; Drain and Fill 150,000 mi / 6 Years)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'DEX-COOL coolant, 50/50 with clean drinkable water — system 13.3 qt (12.6 L)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'DEX-COOL coolant, 50/50 with clean drinkable water — system 13.3 qt (12.6 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'DEX-COOL coolant, 50/50 with clean drinkable water — system 13.3 qt (12.6 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): the Recommended Fluids table (p.397) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, Capacities (p.401) gives this engine\'s cooling system at <b>13.3 qt (12.6 L)</b>, and the maintenance schedule (p.394) sets <b>drain and fill every 150,000 mi or six years, whichever comes first</b>. The three gas engines hold three different amounts (12.4 / 13.8 / 13.3 qt) — the 6.2L holds LESS than the 5.3L, so never borrow a fill across engines. <b>Carried note:</b> the live 2025 entry also carries the GMW3420 coolant specification wording — carried, not re-verified in the 2026 book this run. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2026, y1: 2026,
+title: 'Coolant — 2026 Chevrolet Silverado 1500 3.0L Duramax Diesel — HELD (Capacity in the Unobtained Supplement; DEX-COOL Carried Only)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion (diesel capacity not printed in the 2026 main book)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (diesel capacity not printed in the 2026 main book)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (diesel capacity not printed in the 2026 main book)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Capacities table (pp.401-402) prints cooling-system figures for the three gasoline engines only and sends diesel readers to the <b>Duramax diesel supplement</b>, which was NOT obtained from a GM source this run — so no diesel coolant capacity is printed here. <b>Carried, labelled carried:</b> the live catalog\'s 2020-2024 diesel entries carry DEX-COOL 50/50 at 20.5 qt for the pickup — a figure from the older LM2-era books that must NOT be assumed for the current engine. The gasoline schedule item verified for 2026 (drain and fill 150,000 mi / 6 years, p.394) is printed in the gas entries; whether the diesel schedule matches is supplement business. Confirm by VIN and the supplement. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Chevrolet Silverado 1500 2.7L Turbo (Set of 4 — Gap 0.026-0.030 in and 60,000-Mile Interval Verified for 2026; Plug Number HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion (gap 0.026-0.030 in verified for 2026)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (gap 0.026-0.030 in verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (gap 0.026-0.030 in verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — the quantity the job needs. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Engine Specifications table (p.402) gives the L3B plug gap as <b>0.65-0.75 mm (0.026-0.030 in), preset — re-gapping is not recommended and can damage the plug</b>, and the schedule (p.394) sets <b>replacement every 60,000 mi</b> for the 2.7L L4 Turbo only, inspecting wires and/or boots. <b>Number HELD, exactly as the live 2025 entry holds it:</b> no GM or ACDelco catalog line naming a plug number for the 2026 car was verified this run. <b>Carried, labelled carried:</b> the live 2019-2024 entry publishes ACDelco 41-106-IP for this engine — carried provenance, not re-verified for 2026, and not headlined. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Confirm by VIN. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Chevrolet Silverado 1500 5.3L V8 (Set of 8 — Gap 0.037-0.043 in and 97,500-Mile Interval Verified for 2026; Plug Number HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion (gap 0.037-0.043 in verified for 2026)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (gap 0.037-0.043 in verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (gap 0.037-0.043 in verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 8 — the quantity the job needs. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Engine Specifications table (p.402) gives the V8 plug gap as <b>0.95-1.10 mm (0.037-0.043 in), preset — re-gapping is not recommended</b>, and the schedule (p.394) sets <b>replacement every 97,500 mi</b> for the 5.3L and 6.2L V8 engines only, inspecting wires and/or boots. <b>Number HELD, exactly as the live 2025 entry holds it:</b> no GM or ACDelco catalog line naming a 2026 plug number was verified this run. <b>Carried, labelled carried:</b> the live 2019-2024 V8 entries publish ACDelco 41-114 — carried provenance, not re-verified for 2026, and not headlined. <b>Trap:</b> the 2.7L\'s tighter gap and 60,000-mile interval do NOT apply to the V8s. Buy genuine plugs from a reputable seller — counterfeit risk is judged on seller and listing evidence, never price alone. Confirm by VIN. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Chevrolet Silverado 1500 6.2L V8 (Set of 8 — Gap 0.037-0.043 in and 97,500-Mile Interval Verified for 2026; Plug Number HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion (gap 0.037-0.043 in verified for 2026)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (gap 0.037-0.043 in verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (gap 0.037-0.043 in verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 8 — the quantity the job needs. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Engine Specifications table (p.402) gives the V8 plug gap as <b>0.95-1.10 mm (0.037-0.043 in), preset — re-gapping is not recommended</b>, and the schedule (p.394) sets <b>replacement every 97,500 mi</b> for the 5.3L and 6.2L V8 engines only, inspecting wires and/or boots. <b>Number HELD, exactly as the live 2025 entry holds it:</b> no GM or ACDelco catalog line naming a 2026 plug number was verified this run. <b>Carried, labelled carried:</b> the live 2019-2024 V8 entries publish ACDelco 41-114 — carried provenance, not re-verified for 2026, and not headlined. <b>Trap:</b> the 2.7L\'s tighter gap and 60,000-mile interval do NOT apply to the V8s. Buy genuine plugs from a reputable seller — counterfeit risk is judged on seller and listing evidence, never price alone. Confirm by VIN. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Chevrolet Silverado 1500 2.7L Turbo (Regular Unleaded 87 Octane — Tank 24.0 gal Standard/Short Box, 28.3 gal Long Box, Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'Regular unleaded gasoline, posted octane (R+M)/2 of 87 or greater — tank 24.0 US gal standard/short box, 28.3 US gal long box',
+rows: [
+{ brand: 'GM spec', part: 'Regular unleaded gasoline, posted octane (R+M)/2 of 87 or greater — tank 24.0 US gal standard/short box, 28.3 US gal long box', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Regular unleaded gasoline, posted octane (R+M)/2 of 87 or greater — tank 24.0 US gal standard/short box, 28.3 US gal long box', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) read first-hand this run: Recommended Fuel (p.295) calls for <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating of 87 or greater</b>, GM recommends TOP TIER Approved Gasoline, and Capacities (pp.401-402) splits the tank — <b>24.0 gal standard and short box, 28.3 gal long box</b>. Ethanol above 15 percent by volume is prohibited on a non-FlexFuel truck, and E85 belongs only to the E85-capable 5.3L (own entry). Grey rows are placeholders only — there is nothing to buy here.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Chevrolet Silverado 1500 5.3L V8 (Regular Unleaded 87 Octane; E85 Only on Yellow-Sticker E85-Capable Trucks — Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'Regular unleaded gasoline, posted octane (R+M)/2 of 87 or greater — E85 only if the fuel door carries the yellow sticker',
+rows: [
+{ brand: 'GM spec', part: 'Regular unleaded gasoline, posted octane (R+M)/2 of 87 or greater — E85 only if the fuel door carries the yellow sticker', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Regular unleaded gasoline, posted octane (R+M)/2 of 87 or greater — E85 only if the fuel door carries the yellow sticker', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): the 5.3L shares the 2.7L\'s Recommended Fuel page (p.295) — <b>regular unleaded ASTM D4814, 87 or greater</b>, TOP TIER recommended — and the book\'s E85 section (p.296) is headed <b>E85 Capable 5.3L Engine Only</b>: <b>only a truck with the yellow sticker on the fuel door may use E85 or FlexFuel</b> (up to 85 percent ethanol, ASTM D5798); every other truck uses unleaded gasoline only, and E85 is unsuitable below 0 degrees F. Tanks are the truck figures in the 2.7L fuel entry (24.0 / 28.3 gal, pp.401-402). Check YOUR fuel door before assuming flex-fuel capability. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Chevrolet Silverado 1500 6.2L V8 (Premium Unleaded 91 Octane Recommended — 87 Fallback With Reduced Performance, Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'Premium unleaded gasoline, posted octane (R+M)/2 of 91 or greater recommended — 87 fallback only',
+rows: [
+{ brand: 'GM spec', part: 'Premium unleaded gasoline, posted octane (R+M)/2 of 91 or greater recommended — 87 fallback only', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Premium unleaded gasoline, posted octane (R+M)/2 of 91 or greater recommended — 87 fallback only', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): Recommended Fuel (6.2L V8 Engine) (p.295) states <b>premium unleaded gasoline meeting ASTM D4814 with a posted octane rating of 91 or greater is recommended</b>; if unavailable, 87 may be used but <b>will result in reduced performance and driveability</b>, and heavy knocking on 91 or greater means the engine needs service. <b>Do not use any fuel labeled E85 or FlexFuel, and no gasoline above 15 percent ethanol</b> in this engine. Tanks are the truck figures in the 2.7L fuel entry (24.0 / 28.3 gal). <b>Trap:</b> the 87-octane regular-fuel rule of the 2.7L and 5.3L does NOT carry to the 6.2L. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2026, y1: 2026,
+title: 'Fuel and DEF — 2026 Chevrolet Silverado 1500 3.0L Duramax Diesel — HELD (Supplement Not Obtained; ULSD / B20 / DEF Figures Carried Only; 22.0 gal 2WD Diesel Tank Verified)',
+oemBrand: 'GM spec', oemPart: 'HELD — see companion (one tank figure verified for 2026 in the main book)',
+rows: [
+{ brand: 'GM spec', part: 'HELD — see companion (one tank figure verified for 2026 in the main book)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — see companion (one tank figure verified for 2026 in the main book)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Partial entry. <b>Verified for 2026 in the main book:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Capacities table (p.401) prints a diesel-specific tank split — <b>standard and short box 22.0 gal on the 2WD diesel, against 24.0 gal for the other trucks</b> (long box 28.3 gal, p.402) — and the book sends every other diesel fuel question to the <b>Duramax diesel supplement</b>, NOT obtained from a GM source this run. <b>Carried, labelled carried:</b> the live catalog\'s 2020-2024 diesel entries carry <b>ultra-low-sulfur diesel (max 15 ppm sulfur), biodiesel blends to B20, and ISO 22241 / API-certified DEF with a 5.3 gal DEF tank</b> — carried provenance only, none of it re-verified for 2026, and the DEF figure in particular must be confirmed in the supplement. Never put gasoline in a diesel truck. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Chevrolet Silverado 1500 2.7L Turbo (DEXRON-HP — 8-Speed Automatic, Verified for 2026; Severe Service 45,000 mi)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'DEXRON-HP automatic transmission fluid (8-speed automatic)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'DEXRON-HP automatic transmission fluid (8-speed automatic)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'DEXRON-HP automatic transmission fluid (8-speed automatic)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): the Recommended Fluids table (p.397) assigns <b>DEXRON-HP to the 8-speed automatic</b>, and Chevrolet.com\'s 2026 Silverado page pairs the TurboMax engine with the <b>8-speed automatic</b> — the pairing the 2025 book left unprinted is confirmed for 2026 on Chevrolet\'s own page. The schedule\'s <b>severe-service item changes automatic transmission fluid and filter every 45,000 mi</b> (p.395); no normal-service change interval is printed in the pages read. <b>Trap:</b> DEXRON-HP and DEXRON ULV are different fluids for different gearboxes — never substitute one for the other. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Chevrolet Silverado 1500 5.3L V8 (DEXRON ULV — 10-Speed Automatic, Verified for 2026; Severe Service 45,000 mi)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'DEXRON ULV automatic transmission fluid (10-speed automatic)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'DEXRON ULV automatic transmission fluid (10-speed automatic)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'DEXRON ULV automatic transmission fluid (10-speed automatic)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): the Recommended Fluids table (p.397) assigns <b>DEXRON ULV to the 10-speed automatic</b>, and Chevrolet.com\'s 2026 Silverado page pairs this V8 with the <b>10-speed automatic</b>. <b>Severe service: change fluid and filter every 45,000 mi</b> (p.395); no normal-service interval is printed in the pages read. <b>Trap:</b> the 2.7L truck\'s 8-speed takes DEXRON-HP, a different fluid — the two are never interchangeable, and the transfer case takes a third fluid (DEXRON-VI, own entry). Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Chevrolet Silverado 1500 6.2L V8 (DEXRON ULV — 10-Speed Automatic, Verified for 2026; Severe Service 45,000 mi)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'DEXRON ULV automatic transmission fluid (10-speed automatic)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'DEXRON ULV automatic transmission fluid (10-speed automatic)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'DEXRON ULV automatic transmission fluid (10-speed automatic)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): the Recommended Fluids table (p.397) assigns <b>DEXRON ULV to the 10-speed automatic</b>, and Chevrolet.com\'s 2026 Silverado page pairs this V8 with the <b>10-speed automatic</b>. <b>Severe service: change fluid and filter every 45,000 mi</b> (p.395); no normal-service interval is printed in the pages read. <b>Trap:</b> the 2.7L truck\'s 8-speed takes DEXRON-HP, a different fluid — the two are never interchangeable, and the transfer case takes a third fluid (DEXRON-VI, own entry). Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Chevrolet Silverado 1500 3.0L Duramax Diesel — HELD (Pairing Verified, Fluid Carried Only)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion (10-speed pairing verified for 2026; fluid carried)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (10-speed pairing verified for 2026; fluid carried)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (10-speed pairing verified for 2026; fluid carried)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Partial entry. <b>Verified for 2026:</b> Chevrolet.com\'s official pages pair the Duramax diesel with the <b>10-speed automatic</b>, and the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) assigns <b>DEXRON ULV to the 10-speed automatic</b> in its gasoline-book fluids table (p.397) while stating that diesel fluids live in the supplement. <b>Carried, labelled carried:</b> the live catalog\'s 2020-2024 diesel entries carry DEXRON ULV for this engine\'s 10-speed — consistent with the pairing, but the diesel fluid line itself is <b>held</b> until the 2026 supplement is read, because the main book explicitly defers diesel fluids to it. Severe-service 45,000-mile fluid-and-filter item is a gasoline-schedule figure (p.395) and is not asserted for the diesel. Grey rows are placeholders only.'
+},
+{
+partId: 'turbocharger', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Turbocharger — 2026 Chevrolet Silverado 1500 2.7L Turbo (TurboMax L3B) — HELD (Carried Hold)',
+oemBrand: 'GM spec', oemPart: 'Turbocharger (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Turbocharger (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Turbocharger (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly — carried hold, stated plainly:</b> the 2.7L TurboMax is a turbocharged engine (310 hp / 430 lb-ft verified for 2026 in the engine-specs entry), but no GM or turbo-maker catalog line pinning a turbocharger number to the 2026 truck was verified this run — the same hold as the live 2025 entry. A turbo job audits its oil feed and return seals, coolant lines and gaskets as one job, and a failed turbo is diagnosed (boost, shaft play, oil in the intake tract) before it is condemned. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2026, y1: 2026,
+title: 'Ignition Coils — 2026 Chevrolet Silverado 1500 5.3L V8 (Coil On Plug, Set of 8 — Number HELD, Carried)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly — carried, stated plainly:</b> coil-on-plug ignition is the live 2019-2024 entry\'s context for the L84, but no GM or ACDelco catalog line pinning a coil number to the 2026 truck was verified this run — the same discipline as the live entries — so none is printed. Set of 8, one per cylinder; the plugs underneath are due every 97,500 mi per the 2026 schedule (own entry), and boots and seals are audited with any coil job. 2019-2024-to-2026 coil interchange <b>NEEDS CONFIRMATION</b> by VIN; match the coil coming off YOUR engine. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2026, y1: 2026,
+title: 'Fuel Filter — 2026 Chevrolet Silverado 1500 3.0L Duramax Diesel — HELD (Supplement Not Obtained; TP1015 and Interval Carried Only)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion (number and interval carried, not verified for 2026)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (number and interval carried, not verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (number and interval carried, not verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> diesel fuel filtration lives in the <b>Duramax diesel supplement</b>, which was NOT obtained from a GM source this run, so neither a filter number nor an interval is headlined for 2026. <b>Carried, labelled carried:</b> the live catalog\'s 2020-2024 diesel entries carry the <b>ACDelco TP1015</b> fuel filter for this engine family — carried provenance only. Secondary dealer summaries of the 2026 supplement print a 30,000-mile / 2-year / DIC-message fuel-filter interval — disclosed here as an unverified secondary claim, NOT headlined. A diesel fuel filter is a scheduled wear item, not a lifetime part; confirm number and interval in YOUR truck\'s supplement. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Chevrolet Silverado 1500 (All Engines — Filter Numbers HELD; PF63 / PF66 Split Carried Only)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion (numbers carried, not verified for 2026)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (numbers carried, not verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (numbers carried, not verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) prints oil grades and capacities (see the engine-oil entries) but no oil-filter part number, and no ACDelco catalog line for the 2026 truck was verified this run — so no filter number is headlined, exactly as the live 2025 batch held every filter number. <b>Carried, labelled carried:</b> the live catalog\'s earlier entries carry <b>PF63 for the 5.3L and 6.2L V8s and PF66 for the 2.7L and the 3.0L diesel</b> — carried provenance only, and the V8 figure also appears in the live book as the superseded PF63E for 2019-2021, so the exact current suffix matters. Spin-on filters are engine-specific: confirm by VIN and engine code (K / D / L on the gas trucks) before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Transfer Case Fluid — 2026 Chevrolet Silverado 1500 4WD (DEXRON-VI, 1.6 qt — Normal Service 22,500 mi / Severe 50,000 mi, Verified for 2026)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'DEXRON-VI automatic transmission fluid — 1.6 US qt (1.5 L)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'DEXRON-VI automatic transmission fluid — 1.6 US qt (1.5 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'DEXRON-VI automatic transmission fluid — 1.6 US qt (1.5 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) read first-hand this run: the Recommended Fluids table (p.398) assigns <b>DEXRON-VI to the transfer case (four-wheel drive)</b>, Capacities (p.402) gives <b>1.6 qt (1.5 L)</b>, and the schedule (p.394) prints the normal-service item the 2025 book\'s scrambled layout left held — <b>change transfer case fluid every 22,500 mi</b> on 4WD trucks, with <b>severe service at 50,000 mi</b> (p.395). Do not power-wash the transfer case or axle output seals — high-pressure water can contaminate the fluid. <b>Trap:</b> the transfer case fluid is neither of the two transmission fluids (DEXRON-HP / DEXRON ULV). Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Chevrolet Silverado 1500 (DOT 4 — Replace Every Five Years, Verified for 2026)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'DOT 4 hydraulic brake fluid',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'DOT 4 hydraulic brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'DOT 4 hydraulic brake fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156): the Recommended Fluids table (p.398) specifies <b>DOT 4 hydraulic brake fluid</b> (the book\'s brake-fluid pages direct GM approved DOT 4 from a sealed container), and the schedule\'s Owner Checks (p.395) sets <b>replace brake fluid every five years</b>. Brake fluid is hygroscopic — age, not just mileage, is the service trigger. The 2026 book\'s battery section pairs this with the AGM note in the battery entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Chevrolet Silverado 1500 (Replace 22,500 mi / 24 Months — Verified for 2026; Filter Number HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Passenger compartment air filter (each) — number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Passenger compartment air filter (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Passenger compartment air filter (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Interval verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) schedule (p.394) directs <b>replace the passenger compartment air filter every 22,500 mi or every 24 months, whichever comes first</b> — more often in heavy traffic, poor air quality, high dust or allergen country, and whenever airflow drops, windows fog or odors appear. <b>Number HELD:</b> no ACDelco or GM catalog line pinning a cabin filter number to the 2026 truck was verified this run, so none is printed. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Chevrolet Silverado 1500 (Air-Filter-Life System — Verified for 2026; Filter Number HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM or ACDelco catalog line naming an engine air filter number for the 2026 truck was verified this run, so none is printed. <b>Verified for 2026:</b> the service regime is in the book — the truck has an <b>Engine Air Filter Life System</b>, and the schedule (p.394) directs replacing the filter when the REPLACE AT NEXT OIL CHANGE message displays, or at the earliest convenience when REPLACE ENGINE AIR FILTER SOON displays, resetting the system afterwards. Filters differ by engine and intake — confirm by VIN and engine code before ordering, and never extend another GM truck\'s filter listing on resemblance. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Axle Fluid — 2026 Chevrolet Silverado 1500 (Front and Rear Axle: See Your Dealer — Verified as Held for 2026)',
+oemBrand: 'GM spec', oemPart: 'HELD — 2026 manual lists front and rear axle fluid as See your dealer',
+rows: [
+{ brand: 'GM spec', part: 'HELD — 2026 manual lists front and rear axle fluid as See your dealer', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — 2026 manual lists front and rear axle fluid as See your dealer', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held, because GM holds it — verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Recommended Fluids table (p.398), read first-hand this run, lists <b>Front Axle (Four-Wheel Drive) and Rear Axle: See your dealer</b>, and the driveshaft splines the same way — no gear-oil grade, weight or additive is printed, so none is claimed here, exactly as the live 2025 entry holds it. <b>Trap:</b> the 75W-90 / 75W-85 figures circulating for Silverados trace to older books and other axles — a locking-differential truck\'s axle service is not a generic gear-oil fill. Confirm the fluid by VIN and axle code at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant and Desiccant — 2026 Chevrolet Silverado 1500 (Type + Charge HELD, Underhood Label Governs; Desiccant Every 7 Years Verified)',
+oemBrand: 'GM spec', oemPart: 'HELD — see the refrigerant label under the hood (desiccant interval verified for 2026)',
+rows: [
+{ brand: 'GM spec', part: 'HELD — see the refrigerant label under the hood (desiccant interval verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'HELD — see the refrigerant label under the hood (desiccant interval verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held-spec entry — <b>verified as held for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Capacities table (p.401) says only <b>for the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood</b> — no type or charge is printed here, on purpose; a wrong-refrigerant charge is an expensive mistake, and the label under YOUR truck\'s hood governs. <b>Interval verified for 2026:</b> the schedule (p.395) directs <b>replace the air conditioning desiccant every seven years</b> — a scheduled service item, not a lifetime part; its part number is likewise HELD (no catalog line verified this run). A/C service is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Chevrolet Silverado 1500 (Axle Set, Brake Pad Life System — Number HELD, Carried)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly — carried, stated plainly:</b> no ACDelco or GM catalog line pinning a front pad shape to the 2026 truck was verified this run — the same hold as the live 2025 and 2019-2024 entries. <b>Verified context for 2026:</b> the truck carries a <b>Brake Pad Life System</b> (manual p.323) displaying front and rear pad life per axle — pads are replaced in <b>complete axle sets</b>, the system is reset after replacement, and it must be disabled if pads without wear sensors are installed (all in the 2026 book, read first-hand this run). Rotors are measured at the same time, and hardware and clips are audited as one job. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Chevrolet Silverado 1500 (Axle Set, Brake Pad Life System, Electric Parking Brake — Number HELD, Carried)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly — carried, stated plainly:</b> rear pad number HELD by VIN, exactly as the live entries hold it — no GM primary page for 2026 rear pads was verified this run. <b>Verified context for 2026:</b> the <b>Brake Pad Life System</b> (p.323) covers the rear axle as its own set, and the truck\'s <b>electric parking brake</b> (instrument-panel overview, p.6) means the rear calipers are serviced per GM service information — never force a piston back against an EPB actuator. Axle set, hardware audited as one job, rotors measured at the same time. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Wheel Lug Nuts and Torque — 2026 Chevrolet Silverado 1500 (140 lb-ft / 190 Nm — Verified in the 2026 Manual; Thread Size Not Printed)',
+oemBrand: 'GM spec', oemPart: 'Wheel nut torque 140 lb-ft (190 Nm) — thread size not printed in the manual',
+rows: [
+{ brand: 'GM spec', part: 'Wheel nut torque 140 lb-ft (190 Nm) — thread size not printed in the manual', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wheel nut torque 140 lb-ft (190 Nm) — thread size not printed in the manual', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Capacities table (p.402) prints <b>wheel nut torque 190 Nm / 140 lb-ft</b>, and its rotation service (p.393) requires evenly tightening the nuts in the proper sequence to that specification — re-verified in THIS book rather than assumed from 2025. The manual does <b>not</b> print the nut thread size or hex, so neither is claimed here — match the nuts on the truck before ordering replacements. Grey rows are placeholders only.'
+},
+{
+partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Chevrolet Silverado 1500 (CR2450 Lithium — Verified in the 2026 Manual)',
+oemBrand: 'Lithium coin cell', oemPart: 'CR2450 Lithium (one, 3V)',
+rows: [
+{ brand: 'Lithium coin cell', part: 'CR2450 Lithium (one, 3V)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lithium coin cell', part: 'CR2450 Lithium (one, 3V)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) remote-key battery replacement procedure, read first-hand this run: <b>replace with a CR2450 Lithium or equivalent battery</b>, positive side facing up. Replace the cell when the Driver Information Center displays REPLACE BATTERY IN REMOTE KEY. <b>Trap — carried from the live entries:</b> pre-refresh trucks (2019-2021 and the 2022 LTD) take a CR2032; the refreshed truck\'s larger CR2450 does not substitute backwards. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: '12-Volt Battery — 2026 Chevrolet Silverado 1500 (AGM — Verified for 2026; Group Size and CCA HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion (AGM type verified for 2026)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (AGM type verified for 2026)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion (AGM type verified for 2026)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Type verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) battery section (Vehicle Care) specifies an <b>Absorbed Glass Mat (AGM) 12-volt battery</b> and directs charging only on a charger with an AGM setting, which limits the charge voltage — re-verified in the 2026 book this run, matching the live 2025 entry\'s AGM finding for the stop/start gas trucks. <b>Group size and CCA HELD:</b> no GM or ACDelco catalog line pinning a battery group or rating to the 2026 truck was verified this run, so neither is printed — a diesel or high-electrical-load truck may spec differently. Match the label on YOUR battery and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'tire', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Chevrolet Silverado 1500 (Sizes and Pressures HELD to the Tire Label; Rotation Every 7,500 mi Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'Tires (set of 4, by tire label) — sizes HELD, see companion',
+rows: [
+{ brand: 'GM spec', part: 'Tires (set of 4, by tire label) — sizes HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Tires (set of 4, by tire label) — sizes HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly on sizes:</b> no GM primary page read this run prints the 2026 truck\'s tire sizes or cold pressures, so neither is headlined — <b>read YOUR Tire and Loading Information label on the driver\'s door frame before inflating or ordering</b>; it is the final authority, the same discipline as the live entries. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) schedule (p.393) sets <b>tire rotation and required services every 7,500 mi</b>, the first rotation being the most important, with pressure and damage checked at every rotation. <b>Carried, labelled carried:</b> the live 2019-2024 entries carry the factory fitment families (265/70R17, 265/65R18, 275/60R20, 275/50R22) — carried provenance only, varying by trim and cab. Keep a 4WD truck\'s set matched in size and wear. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Windshield Washer Fluid — 2026 Chevrolet Silverado 1500 (Fill As Required — Verified in the 2026 Manual)',
+oemBrand: 'GM spec', oemPart: 'Automotive windshield washer fluid meeting regional freeze protection requirements',
+rows: [
+{ brand: 'GM spec', part: 'Automotive windshield washer fluid meeting regional freeze protection requirements', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Automotive windshield washer fluid meeting regional freeze protection requirements', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Recommended Fluids table (p.398) specifies <b>automotive windshield washer fluid that meets regional freeze protection requirements</b> — the same wording the live entries verified. <b>No reservoir capacity is printed in the 2026 book, so none is claimed.</b> Never put engine coolant in the washer reservoir. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Power Steering Fluid — 2026 Chevrolet Silverado 1500 (NONE: Electric Power Steering — Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'No power steering fluid — nothing to buy',
+rows: [
+{ brand: 'GM spec', part: 'No power steering fluid — nothing to buy', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'No power steering fluid — nothing to buy', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'There is <b>no power steering fluid to buy or top up</b> on this truck. <b>Verified for 2026 two ways:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) has an <b>Electric Power Steering</b> section in Driving and Operating, and its Recommended Fluids table (pp.397-398) lists no steering fluid of any kind — there is no steering reservoir under the hood. <b>Trap:</b> any page selling power steering fluid for a 2026 Silverado 1500 is working from an old-truck chart. Heavy steering on this truck is an electrical diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy here.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Electric Parking Brake — 2026 Chevrolet Silverado 1500 (EPB Verified for 2026; Actuator Number HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Electric parking brake actuator (each, by VIN) — number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM or ACDelco catalog line pinning an EPB actuator number to the 2026 truck was verified this run, so none is printed. <b>Verified context for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) instrument-panel overview lists the <b>Electric Parking Brake</b> (p.6, procedure at p.236) — the rear calipers carry the EPB actuators, which is why rear pad service (own entry) follows GM service information and never forces a piston back. An EPB fault is an electrical diagnosis first: switch, wiring and actuator command before any part is condemned. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Serpentine (Drive) Belt — 2026 Chevrolet Silverado 1500 (Routing Diagrams Printed in the 2026 Manual; Belt Number HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held on the number:</b> no ACDelco or GM catalog line pinning an accessory drive belt number to the 2026 truck was verified this run — the same hold as the live entries. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Technical Data (p.403) prints <b>two Engine Drive Belt Routing diagrams — one for the 5.3L (L84) and 6.2L (L87) engines, one for the 2.7L (L3B)</b> — photograph YOUR routing before removal regardless, release the tensioner rather than prying the belt off, and note the diesel routing lives in the unobtained supplement. Belts differ by engine: confirm by VIN and engine code. Grey rows are placeholders only.'
+}
+], [35,36,37,38,148,1176,1177,1178,1179,1180,1181,1182,1183,1184,1185,1196,1197,1198,7172,7173,7174,7175,7176,7177,7178,7179,7180,7181,7182,7183,7184,7185,7186,7187,7188,7189,7190,7191,8331,8332,8333,8334,8335,8336,8337,8338,8339,8340,8341,8342,8343,8344,8345,8346,8347,8348,8349,8350,8351,8352,8353,8354,8355,8356,8357,8358,8359,8360,8361,8362,8363,8364,8365,8366,8367,8368,8369,8370,12044,12045,12046,12047,12048,12049,12050,12051,12052,12053,12054,12055,12056,12057,12058,12059,12060,12061,12062,12063,12064,12065,12066,12067,12068,12069,12070,12071,12072,12073,12074,17470,17471,17472,17473,17474,17475,17476,17477,17478,17479,17480,17481,17482,17483,17484,17485,17486,17487,17488,17489,17490,17491,17492,17493,17494,17495,17496,17497,17498,17499,17500,17501,17502,17503,17504,17505,17506,17507,17508,17509,17510,17511,17512]);

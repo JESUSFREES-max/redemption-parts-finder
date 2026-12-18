@@ -1,0 +1,1058 @@
+RPF_REGISTER("g|27", [
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'RAV4', y0: 2013, y1: 2018,
+title: 'Cabin Air Filter — 2013–2018 Toyota RAV4 (2.5L)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-07020',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-07020', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/174137138296?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' }
+],
+companion: 'The filter sits behind the glove box and swaps out in minutes with no tools. Toyota\'s catalog also lists 87139-50100 for this application — either is a correct OE filter.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Highlander', y0: 2014, y1: 2019,
+title: 'Cabin Air Filter — 2014–2019 Toyota Highlander (3.5L V6)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-07020',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-07020', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/174137138296?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/277787237133?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '24483', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/168044034239?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'It sits behind the glove box and swaps out in minutes with no tools.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Tundra', y0: 2014, y1: 2021,
+title: 'Cabin Air Filter — 2014–2021 Toyota Tundra (5.7L V8)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-07020',
+rows: [
+{ brand: 'FRAM', part: 'CF10285', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-07020', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Toyota+87139-07020+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. The 2014–2021 Tundra takes <b>87139-07020</b> (service number 87139-YZZ20) — the same element this catalog verifies for the RAV4 and Highlander; FRAM’s own application list includes the 2007–2021 Tundra 5.7L for CF10285. <b>Do NOT order 87139-0C010</b> — that is the 2022+ Tundra filter.'
+},
+{
+partId: 'cabin-air-filter', make: 'Lexus', model: 'RX 450h', motor: 'Hybrid', y0: 2010, y1: 2015,
+title: 'Cabin Air Filter — 2010–2015 Lexus RX 450h (3.5L V6 Hybrid)',
+oemBrand: 'Lexus (OEM)', oemPart: '87139-07020',
+rows: [
+{ brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/277787237133?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Lexus (OEM)', part: '87139-07020', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: '87139-07020', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: '24483', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'WIX', part: '24483', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/168044034239?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'DENSO', part: '453-1019', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DENSO', part: '453-1019', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 1919', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'CU 1919', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — swaps in minutes, no tools. This car takes the <b>CF10285 size family</b>: FRAM <b>CF10285</b> first (its Amazon listing is verified live for this exact filter; the Fresh Breeze carbon version of the same number is the better-material option), then the Lexus element <b>87139-07020</b> and the verified crosses. <b>Family note, disclosed:</b> the CF10285 family cross-maps to three WIX numbers across sources (24483 / 24488 / 24511); the RX-named evidence points to <b>24483</b> (24488 is its carbon sibling) — 24511 belongs to other applications. <b>Trap:</b> FRAM CF12157 / 87139-0E040 (2016–2022 RX) does NOT fit this car.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius c', motor: 'Hybrid', y0: 2012, y1: 2019,
+title: 'Cabin Air Filter — 2012–2019 Toyota Prius c (1.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-07020',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-07020', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/174137138296?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '24511', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The filter sits behind the glove box. Service numbers <b>87139-52040 / 87139-YZZ20</b> are the same filter family. <b>Trap:</b> the 2016+ liftback cabin filter (87139-58010) does not fit the Prius c.'
+}
+], [45,91,274,1288,1813]);
+RPF_REGISTER("g|125", [
+{
+partId: 'spark-plugs', make: 'Ford', model: 'Mustang', engine: '5.0L V8', y0: 2022, y1: 2023,
+title: 'Spark Plugs — 2022–2023 Ford Mustang (5.0L V8)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-589', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8, iridium, factory gap 0.049–0.053 in. The Ford Mustang manuals list Motorcraft <b>SP-589</b> for the 5.0L in 2022 and 2023; the Mach 1 takes this same plug. The 2021 plug is held (not confirmed from a manual yet) — if your car is a 2021, text De the VIN and he will confirm the exact plug.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-250 Super Duty', motor: 'Gas', engine: '7.3L V8', y0: 2022, y1: 2022,
+title: 'Spark Plugs — 2022 Ford F-250/F-350 Super Duty (7.3L V8)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
+rows: [
+{ brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8, gap 0.049–0.053 in. (1.25–1.35 mm). The 2022 manual\'s 7.3L table lists <b>SP-589</b> — a change from the 2020–2021 SP-586, published as printed; no Ford supersession covering the earlier trucks was verified.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-250 Super Duty', y0: 2023, y1: 2025,
+title: 'Spark Plugs — 2023–2025 Ford F-250/F-350 Super Duty (6.8L & 7.3L V8 Gas)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
+rows: [
+{ brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8. Both gas V8s in all three manuals (2023, 2024, 2025) take <b>SP-589</b> — the 6.2L and its SP-526 are gone, and the old 7.3L SP-586/SP-589 split does not carry over. Gap: 7.3L 0.049–0.053 in. per all three manuals; the 6.8L gap (0.051 in.) is printed in the corrected 2024 and 2025 manuals — the 2023 book\'s 6.8L spec page mistakenly describes the old V10 and must not be used. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-350 Super Duty', y0: 2023, y1: 2025,
+title: 'Spark Plugs — 2023–2025 Ford F-350 Super Duty (6.8L & 7.3L V8 Gas)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
+rows: [
+{ brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8. Both gas V8s in all three manuals (2023, 2024, 2025) take <b>SP-589</b> — the 6.2L and its SP-526 are gone, and the old 7.3L SP-586/SP-589 split does not carry over. Gap: 7.3L 0.049–0.053 in. per all three manuals; the 6.8L gap (0.051 in.) is printed in the corrected 2024 and 2025 manuals — the 2023 book\'s 6.8L spec page mistakenly describes the old V10 and must not be used. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-350 Super Duty', motor: 'Gas', engine: '7.3L V8', y0: 2022, y1: 2022,
+title: 'Spark Plugs — 2022 Ford F-250/F-350 Super Duty (7.3L V8)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
+rows: [
+{ brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8, gap 0.049–0.053 in. (1.25–1.35 mm). The 2022 manual\'s 7.3L table lists <b>SP-589</b> — a change from the 2020–2021 SP-586, published as printed; no Ford supersession covering the earlier trucks was verified.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-450 Super Duty', motor: 'Gas', engine: '7.3L V8', y0: 2023, y1: 2025,
+title: 'Spark Plugs — 2023–2025 Ford F-450 Super Duty (7.3L V8 Gas, Chassis Cab)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
+rows: [
+{ brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8, gap 0.049–0.053 in. All three manuals\' (2023, 2024, 2025) 7.3L tables list <b>SP-589</b>. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-450 in its own pages and its Motorcraft tables are keyed by engine with no F-450 exception, so these are the F-450\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. Chassis cab only — there is no gas F-450 pickup, and no 6.8L F-450 at all. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-550 Super Duty', motor: 'Gas', engine: '7.3L V8', y0: 2023, y1: 2025,
+title: 'Spark Plugs — 2023–2025 Ford F-550 Super Duty (7.3L V8 Gas, Chassis Cab)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
+rows: [
+{ brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 8, gap 0.049–0.053 in. All three manuals\' (2023, 2024, 2025) 7.3L tables list <b>SP-589</b>. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. Every F-550 is a chassis cab, and there is no 6.8L F-550 at all. No NGK equivalent was verified from NGK\'s own catalog yet, so only the genuine row is shown.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'Transit', engine: '3.5L V6', y0: 2024, y1: 2024,
+title: 'Spark Plugs — 2024 Ford Transit (3.5L V6 PFDi)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-589',
+rows: [
+{ brand: "Motorcraft", part: "SP-589", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-589+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 6. The 2024 Transit manual’s 3.5L Duratec (PFDi) Motorcraft table, read directly, lists <b>SP-589</b> — a real change from the SP-520 the 2020–2022 manuals print. Do not back-apply SP-589 to the earlier vans. No aftermarket cross was verified from a maker catalog.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'Mustang', engine: '5.0L V8', y0: 2024, y1: 2025,
+title: 'Spark Plugs — 2024–2025 Ford Mustang (S650, 5.0L V8 GT / Dark Horse — Motorcraft SP-589, Gap 0.049–0.053 in)',
+oemBrand: 'Motorcraft', oemPart: 'SP-589',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-589', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-589', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 8 — <b>Motorcraft SP-589</b>, printed in the 5.0L Motorcraft Parts table of the 2025 Mustang manual (read directly), gap <b>0.049–0.053 in (1.25–1.35 mm)</b> from the same manual\'s 5.0L Engine Specifications page. This is the one plug that carried over from the late S550 (2022–2023 entry in this catalog) — GT and Dark Horse share it, and the Gen-4 Coyote kept the Gen-3 gap. Due at 100,000 miles normal / 60,000 severe on Ford\'s schedule. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'Mustang', engine: '5.0L V8', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Ford Mustang (5.0L V8 GT / Dark Horse, Motorcraft SP-589, Gap 0.049-0.053 in)',
+oemBrand: 'Motorcraft', oemPart: 'SP-589',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-589', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-589', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 8. Ford Mustang Owner Manual (CZJ, Edition 202407), read first-hand this run: <b>spark plugs SP-589</b> in the 5.0L Motorcraft Parts table (printed p.312), gap <b>0.049 in (1.25 mm) - 0.053 in (1.35 mm)</b> from the 5.0L Engine Specifications page (printed p.310). One plug for GT and Dark Horse — the book gives the Dark Horse no separate plug. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'Mustang', engine: '5.0L V8', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Ford Mustang (5.0L V8 GT / Dark Horse, Motorcraft SP-589 Carried, Gap 0.049-0.053 in)',
+oemBrand: 'Motorcraft', oemPart: 'SP-589',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-589', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-589', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft SP-589, set of 8</b>, carried from this catalog\'s verified 2025 Mustang layer (2025 book Motorcraft Parts - 5.0L; gap <b>0.049 in (1.25 mm) - 0.053 in (1.35 mm)</b>). One plug for GT and Dark Horse — the book gives the Dark Horse no separate plug. <b>Dark Horse SC trap:</b> secondary sources report the SC\'s 5.2L takes SP-581-X — that is the GTD-book plug family, belongs to a car not scoped in this layer, and is not printed here as a 2026 Mustang plug. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Ford F-250 Super Duty Gas V8 (Motorcraft SP-589 Both Gas Engines, Verified for 2026 in the 2026 Owner\'s Manual; Gaps Differ By Engine)',
+oemBrand: 'Motorcraft', oemPart: 'SP-589',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-589', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-589', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Number <b>verified for 2026</b>: <b>Motorcraft SP-589</b> is printed in BOTH gasoline Motorcraft Parts tables of the genuine 2026 owner\'s manual (6.8L p.492, 7.3L p.493) — set of 8 per engine. The GAPS differ and are printed on the book\'s Engine Specifications pages: <b>6.8L 0.051 in (1.3 mm)</b> (coil-on-plug) and <b>7.3L 0.049 in (1.25 mm) - 0.053 in (1.35 mm)</b> (coil-near-plug with plug wires) — gap to YOUR engine, not to the plug box. The diesel has no spark plugs. Unscoped following the live catalog\'s 2023-2025 gas convention. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'F-350 Super Duty', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Ford F-350 Super Duty Gas V8 (Motorcraft SP-589 Both Gas Engines, Verified for 2026 in the 2026 Owner\'s Manual; Gaps Differ By Engine)',
+oemBrand: 'Motorcraft', oemPart: 'SP-589',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-589', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'SP-589', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Number <b>verified for 2026</b>: <b>Motorcraft SP-589</b> is printed in BOTH gasoline Motorcraft Parts tables of the genuine 2026 owner\'s manual (6.8L p.492, 7.3L p.493) — set of 8 per engine. The GAPS differ and are printed on the book\'s Engine Specifications pages: <b>6.8L 0.051 in (1.3 mm)</b> (coil-on-plug) and <b>7.3L 0.049 in (1.25 mm) - 0.053 in (1.35 mm)</b> (coil-near-plug with plug wires) — gap to YOUR engine, not to the plug box. The diesel has no spark plugs. Unscoped following the live catalog\'s 2023-2025 gas convention. Grey rows.'
+}
+], [370,912,951,992,1006,1012,1021,1044,5931,15106,19448,19710,19752]);
+RPF_REGISTER("g|128", [
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Sonata', y0: 2015, y1: 2019,
+title: 'Cabin Air Filter — 2015–2019 Hyundai Sonata (2.4L GDI)',
+oemBrand: 'Hyundai (OEM)', oemPart: '97133-C1000',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '97133-C1000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-C1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12159', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12159+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MANN-FILTER', part: 'CU 26 019', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+019+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Hyundai <b>97133-C1000</b> (service variant -C1010, same housing), confirmed in maker catalogs (JS Filters and Purflux cross data name this number for the LF Sonata). <b>Do not confuse it with 97133-D1000</b> — that is the Tucson\'s filter. The filter sits behind the glove box.'
+},
+{
+partId: 'cabin-air-filter', make: 'Kia', model: 'Optima', y0: 2016, y1: 2020,
+title: 'Cabin Air Filter — 2016–2020 Kia Optima (2.4L GDI)',
+oemBrand: 'Kia (OEM)', oemPart: '97133-C1000',
+rows: [
+{ brand: 'Kia (OEM)', part: '97133-C1000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-C1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12159', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12159+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MANN-FILTER', part: 'CU 26 019', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+26+019+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Kia <b>97133-C1000</b> (service variant -C1010) — maker cross data for the Optima JF lists this number together with the MANN CUK 26 019 and FRAM CF12159. <b>Do not confuse it with 97133-D3000</b> — that is the Sportage\'s filter. The filter sits behind the glove box.'
+}
+], [383,386]);
+RPF_REGISTER("g|329", [
+{
+partId: 'brake-fluid', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+title: 'Brake Fluid (DOT 4 LV) — 2023–2025 Hyundai Palisade (3.8L V6)',
+oemBrand: 'Hyundai (OEM spec)', oemPart: 'DOT 4 LV (SAE J1704 / ISO 4925 Class-6)',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2023, 2024 and 2025 Palisade manuals\' fluids tables all call for <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — the low-viscosity DOT 4 the ABS/ESC system is tuned for. Earlier Palisades (2020–2022) take plain DOT 4 — do not carry the old spec forward. Hyundai\'s footnote: use genuine-spec fluid to maintain the best braking and ABS/ESC performance. Reservoir cap is the final check; never DOT 5 silicone.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'Telluride', y0: 2022, y1: 2025,
+title: 'Brake Fluid (DOT 4 LV) — 2022–2025 Kia Telluride (3.8L V6)',
+oemBrand: 'Kia (OEM spec)', oemPart: 'DOT 4 LV (SAE J1704 / ISO 4925 Class-6)',
+rows: [
+{ brand: 'Kia (OEM)', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2022 Telluride manual\'s fluids table (read directly) calls for <b>SAE J1704 DOT-4 LV, ISO 4925 CLASS-6, FMVSS 116 DOT-4</b>, reservoir 0.44–0.48 L, and the 2023–2025 manuals print the same spec — the low-viscosity DOT 4 the ABS/ESC system is tuned for. Note the split year: the Telluride moved to DOT 4 LV in <b>2022</b>, a year before the Palisade did — do not copy the twin\'s years. Kia\'s footnote: use genuine-spec fluid for the best brake and ABS/ESC performance. Reservoir cap is the final check; never DOT 5 silicone.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'Carnival', engine: '3.5L V6', y0: 2022, y1: 2025,
+title: 'Brake Fluid — 2022–2025 Kia Carnival (3.5L V6)',
+oemBrand: 'Kia (OEM spec)', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)',
+rows: [
+{ brand: 'Kia (OEM spec)', part: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM spec)', part: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Carnival owner manual specifies brake fluid to <b>SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO 4925 CLASS-6</b> — the low-viscosity DOT-4 the ABS/ESC system is calibrated for. Plain DOT 3 is NOT the spec for this van, and never use DOT 5 silicone. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
+title: 'Brake Fluid — 2022–2026 Hyundai Ioniq 5 (DOT-4 LV)',
+oemBrand: 'Hyundai spec', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)',
+rows: [
+{ brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Ioniq 5 owner manual Recommended Lubricants table specifies <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — the low-viscosity DOT-4 LV, not plain DOT 3 and never DOT 5 silicone. Hyundai US schedule: inspect regularly, replace every 60,000 miles / 48 months. Regenerative braking does not make the fluid last longer — it still absorbs water. No Hyundai bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2026,
+title: 'Brake Fluid — 2022–2026 Kia EV6 (DOT-4 LV)',
+oemBrand: 'Kia spec', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)',
+rows: [
+{ brand: 'Kia spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The EV6 owner manual Recommended Lubricants table and the Kia brake-system specification both state <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — low-viscosity DOT-4 LV only; never DOT 5 silicone, and keep mineral oil away from the system entirely. Kia schedule: replace every 24 months / 30,000 km in the global manual (US dealers commonly run 48,000 miles / 4 years). Reservoir capacity is about 500 cc. No Kia bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2023, y1: 2025,
+title: 'Brake Fluid — 2023–2025 Hyundai Ioniq 6 (DOT-4 LV)',
+oemBrand: 'Hyundai spec', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)',
+rows: [
+{ brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Ioniq 6 owner manual Recommended Lubricants table specifies <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — the low-viscosity DOT-4 LV, not plain DOT 3 and never DOT 5 silicone. Regenerative braking does not make the fluid last longer — it still absorbs water. No Hyundai bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2025,
+title: 'Brake Fluid — 2024–2025 Kia EV9 (DOT-4 LV)',
+oemBrand: 'Kia spec', oemPart: 'DOT-4 LV (SAE J1704 / ISO 4925 Class-6)',
+rows: [
+{ brand: 'Kia spec', part: 'DOT-4 LV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'DOT-4 LV', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The EV9 owner manual Recommended Lubricants table specifies <b>SAE J1704 DOT-4 LV, FMVSS 116 DOT-4, ISO 4925 CLASS-6</b> — low-viscosity DOT-4 LV only; never DOT 5 silicone. Kia schedule: inspect every 8,000 miles / 12 months, replace every <b>48,000 miles / 48 months</b> (EV9 owner manual maintenance schedule). Regenerative braking does not make the fluid last longer — it still absorbs water. No Kia bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'Stinger', y0: 2022, y1: 2023,
+title: 'Brake Fluid (DOT 4 LV) — 2022–2023 Kia Stinger',
+oemBrand: 'Kia (OEM spec)', oemPart: 'DOT 4 LV (SAE J1704 / ISO 4925 Class-6)',
+rows: [
+{ brand: 'Kia (OEM)', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2022–2023 Stinger manual tightens the brake-fluid spec to <b>SAE J1704 DOT-4 LV, ISO 4925 Class-6, FMVSS116 DOT-4</b> (reservoir about 0.395 L) — the low-viscosity DOT 4 the ABS/ESC system is tuned for. The 2018–2021 cars\' DOT 3-or-4 wording does NOT carry forward to these years. Check the reservoir cap — it is the final word. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
+}
+], [1959,1964,2180,2276,2285,2406,2414,3573]);
+RPF_REGISTER("g|558", [
+// Batch 299: Mercedes-Benz EQS SUV + EQE SUV (18) — built 2026-12-08.
+{
+partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2023, y1: 2025,
+title: 'Key Fob Battery — 2023–2025 Mercedes-Benz EQS SUV (CR2032 3 V)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'CR 2032 3 V (one cell)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'CR2032 3 V coin cell', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'CR2032 3 V coin cell', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The EQS SUV Operator\'s Manual\'s \'Replacing the key battery\' section is explicit in its Requirements: \' <b>You require a CR 2032 3 V cell battery</b>\' — remove the emergency key, press it into the opening to lift the cover, tap the old cell out against your palm, and \' <b>insert the new battery with the positive pole facing upwards</b>\' using a lint-free cloth, keeping the cell surface free of lint, grease and other impurities. Mercedes-Benz recommends having the battery replaced at a qualified specialist workshop, and warns in the strongest terms that button cells are a fatal swallowing hazard for children — keep them out of reach and seek medical attention immediately if one is swallowed. A weak cell shows up as the key no longer locking or unlocking the vehicle; check it with the key\'s indicator lamp first. <b>Trap:</b> this cell is printed from the EQS SUV\'s own manual (X296) — the EQS sedan is a different book and was not used for any figure in this entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQE SUV', motor: 'Electric', y0: 2023, y1: 2025,
+title: 'Key Fob Battery — 2023–2025 Mercedes-Benz EQE SUV (CR2032 3 V)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'CR 2032 3 V (one cell)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'CR2032 3 V coin cell', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'CR2032 3 V coin cell', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The EQE SUV Operator\'s Manual\'s \'Replacing the key battery\' section states its Requirements plainly: \' <b>You require a CR 2032 3 V cell battery</b>\' — remove the emergency key, use it to open the cover, tap the old cell out, and fit the new cell with the <b>positive pole facing upwards</b>, handled with a lint-free cloth. Mercedes-Benz recommends replacement at a qualified specialist workshop, and the manual\'s danger warning is not decoration: a swallowed button cell can cause severe internal burns within two hours — keep cells away from children and get medical help immediately if one is swallowed. <b>Trap:</b> this cell was verified in the EQE SUV\'s own manual (X294) — the EQE sedan is a different book, and the fact that this SUV happens to share the cell with its bigger EQS SUV brother was confirmed in each SUV\'s own manual, not assumed from either. No verified specific listing yet — grey rows.'
+}
+], [3362,3371]);
+RPF_REGISTER("g|677", [
+{
+partId: 'alternator', make: 'Mazda', model: 'CX-5', y0: 2017, y1: 2024,
+title: 'Alternator — 2017–2024 Mazda CX-5 (OEM number HELD — see note)',
+oemBrand: 'Mazda (OEM)', oemPart: 'Alternator number HELD (see note)',
+rows: [
+{ brand: 'Mazda (OEM)', part: 'Alternator (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM)', part: 'Alternator (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — Mazda\'s 2022 CX-5 specification sheet lists 12V alternators in this family but its table does not cleanly separate the non-turbo and Turbo ratings (100 A / 150 A lines), and <b>no OEM alternator number (18-300 family) was primary-verified this pass — retailer crosses disagree on which revision fits which year</b>. Match the number and amperage on your old unit\'s label and confirm by VIN before ordering. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Alternator — 2023–2025 Honda CR-V (1.5L Turbo — Honda Number HELD, No Candidate Verified)',
+oemBrand: 'Honda (OEM)', oemPart: 'Alternator number HELD — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Alternator (number held — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Alternator (number held — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no alternator number for the 2023–2025 CR-V surfaced on any source this pass, primary or retailer — so none is printed, and none is guessed from the 64A numbering pattern other parts on this car use. <b>Trap:</b> <b>31100-5PA-A02 is explicitly a 2020 (prior-generation) CR-V alternator</b> — do not carry it over to this generation. <b>Read the number off the old alternator or confirm by VIN at a Honda dealer before ordering</b>, and test the charging system and the 12V battery first — a no-charge complaint on this car is not automatically the alternator. Grey rows are placeholders only.'
+}
+], [4276,5508]);
+RPF_REGISTER("g|705", [
+{
+"partId": "ac-refrigerant",
+"make": "Toyota",
+"model": "Crown Signia",
+"y0": 2025,
+"y1": 2025,
+"title": "A/C Refrigerant — HELD — 2025 Toyota Crown Signia",
+"oemBrand": "Toyota spec",
+"oemPart": "HELD — not verified in a primary manual excerpt",
+"rows": [
+{
+"brand": "HELD",
+"part": "Held — see companion note",
+"price": "—",
+"where": "Amazon",
+"nolisting": true
+},
+{
+"brand": "HELD",
+"part": "Held — see companion note",
+"price": "—",
+"where": "eBay",
+"nolisting": true
+}
+],
+"companion": "HELD: R-1234yf and an approximate charge appear only in a secondary guide; the charge is printed on the under-hood label and was not verified from a primary source in this run. Read the under-hood A/C label before buying refrigerant — the hybrid electric compressor also requires the correct compressor oil. No verified specific listing yet — grey rows."
+},
+{
+"partId": "ac-refrigerant",
+"make": "Toyota",
+"model": "Grand Highlander Hybrid",
+"motor": "Hybrid",
+"y0": 2024,
+"y1": 2025,
+"title": "A/C Refrigerant — HELD — 2024–2025 Toyota Grand Highlander Hybrid (2.5L Hybrid)",
+"oemBrand": "Toyota spec",
+"oemPart": "HELD — not verified in a primary manual excerpt",
+"rows": [
+{
+"brand": "HELD",
+"part": "Held — see companion note",
+"price": "—",
+"where": "Amazon",
+"nolisting": true
+},
+{
+"brand": "HELD",
+"part": "Held — see companion note",
+"price": "—",
+"where": "eBay",
+"nolisting": true
+}
+],
+"companion": "HELD: R-1234yf for this car appears only in secondary guides; the refrigerant type and charge amount are printed on the under-hood A/C label and were not verified from a primary source in this run. Read the under-hood label before buying refrigerant — the hybrid electric compressor also requires the correct compressor oil. No verified specific listing yet — grey rows."
+},
+{
+"partId": "ac-refrigerant",
+"make": "Toyota",
+"model": "Corolla Cross Hybrid",
+"motor": "Hybrid",
+"y0": 2023,
+"y1": 2025,
+"title": "A/C Refrigerant — HELD — 2023–2025 Toyota Corolla Cross Hybrid (2.0L Hybrid)",
+"oemBrand": "Toyota spec",
+"oemPart": "HELD — not verified in a primary manual excerpt",
+"rows": [
+{
+"brand": "HELD",
+"part": "Held — see companion note",
+"price": "—",
+"where": "Amazon",
+"nolisting": true
+},
+{
+"brand": "HELD",
+"part": "Held — see companion note",
+"price": "—",
+"where": "eBay",
+"nolisting": true
+}
+],
+"companion": "HELD: R-1234yf and approximate charge figures for this car appear only in secondary guides; the refrigerant type and charge amount are printed on the under-hood A/C label and were not verified from a primary source in this run. Read the under-hood label before buying refrigerant — the hybrid electric compressor also requires the correct compressor oil. No verified specific listing yet — grey rows."
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — HELD — 2025 Toyota Grand Highlander Hybrid MAX',
+oemBrand: 'Toyota spec', oemPart: 'HELD — not verified in a primary manual excerpt',
+rows: [
+{ brand: 'HELD', part: 'Held — see companion note', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'HELD', part: 'Held — see companion note', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD:</b> R-1234yf for this car appears only in secondary guides; the refrigerant type and charge amount are printed on the under-hood A/C specification label and were not verified from a primary source in this pass — the same hold this catalog carries on the 2.5L hybrid\'s refrigerant entry. Read the under-hood label before buying refrigerant — the MAX\'s electric A/C compressor also requires the correct (non-conductive) compressor oil, and the wrong oil can damage the hybrid system. No verified specific listing yet — grey rows.'
+}
+], [4476,4534,4546,6516]);
+RPF_REGISTER("g|727", [
+{
+partId: 'lug-nuts', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2025,
+title: 'Wheel Nuts — 2021–2025 Hyundai Santa Fe (Torque 79–94 lbf·ft / 107–127 N·m)',
+oemBrand: 'Hyundai spec', oemPart: 'Wheel lug nut torque 79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Wheel lug nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Wheel lug nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — every book for this nameplate prints the same range: the TM gas manual, the TM Hybrid manual and the MX5 manual\'s tire tables all give the wheel lug nut torque as <b>79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)</b>, tightened in the star order shown in the manual — so this entry runs the full 2021–2025 span, both generations, gas and hybrid. The manuals print the torque, not the nut\'s thread size or seat — match the nuts on the car before ordering replacements. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Wheel Nuts — 2021–2025 Kia Sorento MQ4 (Torque 79–94 lbf·ft / 107–127 N·m)',
+oemBrand: 'Kia spec', oemPart: 'Wheel lug nut torque 79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Wheel lug nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Wheel lug nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — Kia\'s Sorento manuals print the same wheel lug nut torque in every book for this generation, gas and hybrid: <b>79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)</b>, tightened in a star pattern and re-checked after a wheel change. The manuals print the torque, not the nut\'s thread size or seat — match the nuts on the car before ordering replacements, and never grease or oil the studs. No verified specific listing yet — grey rows.'
+}
+], [4597,4605]);
+RPF_REGISTER("g|846", [
+{
+partId: 'lug-nuts', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2025,
+title: 'Lug Nuts / Wheel Torque — 2024–2025 Kia EV9 (79–94 lbf·ft / 107–127 N·m)',
+oemBrand: 'Kia spec', oemPart: 'Wheel lug nut torque 79–94 lbf-ft (107–127 Nm, 11–13 kgf-m)',
+rows: [
+{ brand: 'Kia spec', part: '79–94 lbf-ft', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '79–94 lbf-ft', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the EV9 owner manual\'s Tires and wheels table prints the wheel lug nut torque as a RANGE: <b>11–13 kgf·m (79–94 lbf·ft, 107–127 N·m)</b> — any setting inside the range is in spec; the same figure prints in the 2024 and 2025 manuals. Tighten in a star pattern with a torque wrench, in stages, and re-check after the first short drive, especially after a rotation (due every 8,000 miles — see the tire entry). <b>Trap:</b> do not borrow a single-value torque from a Telluride or EV6 chart — this car\'s book figure is the range above. Grey rows are placeholders only — there is nothing to buy here.'
+},
+// Batch 470: Hyundai Palisade 2023-2025 depth — built 2026-12-09.
+{
+partId: 'lug-nuts', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
+title: 'Lug Nuts / Wheel Torque — 2023–2025 Hyundai Palisade (79–94 lbf·ft / 107–127 N·m)',
+oemBrand: 'Hyundai spec', oemPart: 'Wheel lug nut torque 79–94 lbf-ft (107–127 Nm, 11–13 kgf-m)',
+rows: [
+{ brand: 'Hyundai spec', part: '79–94 lbf-ft', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: '79–94 lbf-ft', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the facelift owner manual\'s Tires and wheels table prints the wheel lug nut torque as a RANGE: <b>79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)</b> — any setting inside the range is in spec, and the same range prints in the tire-changing procedure with a re-check after 30 miles (50 km) and again after 600 miles (1,000 km). Tighten in a star pattern with a torque wrench, in stages. This entry renews the torque at facelift scope — the earlier entry in this catalog stops at 2022. <b>Trap:</b> a single 89 lb-ft figure on generic torque charts is just the middle of this range, not a different spec. Grey rows are placeholders only — there is nothing to buy here.'
+},
+{
+partId: 'lug-nuts', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2023, y1: 2025,
+title: 'Lug Nuts / Wheel Torque — 2023–2025 Kia Telluride Facelift (79–94 lbf·ft / 107–127 N·m)',
+oemBrand: 'Kia spec', oemPart: 'Wheel lug nut torque 79–94 lbf-ft (107–127 Nm, 11–13 kgf-m)',
+rows: [
+{ brand: 'Kia spec', part: '79–94 lbf-ft', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '79–94 lbf-ft', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry, facelift scope — the 2024 Telluride manual\'s Tires and wheels table prints the wheel lug nut torque as the same RANGE as the earlier cars: <b>11–13 kgf·m (79–94 lbf·ft, 107–127 N·m)</b> — any setting inside the range is in spec, on the road wheels and on the compact spare. Tighten in a star pattern with a torque wrench, in stages, and re-check after the first short drive, especially after a rotation. <b>Traps:</b> a single-value torque from a Palisade chart or a generic SUV chart is not this car\'s book figure, and the facelift\'s new wheel designs change nothing about the torque. No lug-nut part number or thread size is headlined — the 2025 entry in this catalog holds those for the same reason. Grey rows are placeholders only — there is nothing to buy here.'
+},
+{
+partId: 'lug-nuts', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2020, y1: 2024,
+title: 'Lug Nuts / Wheel Lug Nuts — 2020–2024 Kia Telluride (3.8L V6: Torque 79–94 lbf·ft / 107–127 N·m)',
+oemBrand: 'Kia spec', oemPart: 'Wheel lug nut torque 79–94 lbf·ft (107–127 N·m, 11–13 kgf·m)',
+rows: [
+{ brand: 'Kia spec', part: 'Wheel lug nuts (torque 79–94 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Wheel lug nuts (torque 79–94 lbf·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manual\'s Tires and Wheels table prints <b>wheel lug nut torque 79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)</b> for this car, in the same table as the tire sizes and pressures. Tighten evenly in a crisscross sequence with a torque wrench after any wheel refit and re-check after the first miles. <b>Trap:</b> secondary torque charts collapse this RANGE to a single 80 lbf·ft figure — 80 is (below) the bottom of Kia\'s range, not Kia\'s figure, and torquing to it leaves up to 14 lbf·ft of the book\'s spec unused. The lug nut\'s own Kia part number is not published in the owner manuals, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+}
+], [6673,6751,6773,7640]);
+RPF_REGISTER("g|954", [
+// Batch 670: Honda Prologue depth — built 2026-12-10.
+{
+partId: 'liftgate-support-strut', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2024,
+title: 'Hood / Body Lift Gas Struts — 2024 Honda Prologue (100,000 Miles or 10 Years)',
+oemBrand: 'Honda spec', oemPart: 'Hood and/or body lift support gas struts, every 161,000 km (100,000 mi) or 10 years — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Gas struts (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Gas struts (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2024 US manual Maintenance Schedule p.290: <b>every 161,000 km (100,000 mi), replace the hood and/or body lift support gas struts, or every 10 years, whichever comes first</b> (Gas Strut(s) p.245). <b>Trap:</b> this is a scheduled replacement, not wait-until-it-drops, and hood and liftgate/body struts are not assumed identical. Length, force and numbers not in owner book — HELD; no shared-platform GM strut borrowed. Grey rows.'
+},
+// Batch 673: Acura ZDX depth — built 2026-12-10.
+{
+partId: 'liftgate-support-strut', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
+title: 'Hood / Body Lift Gas Struts — 2024 Acura ZDX (100,000 Miles or 10 Years)',
+oemBrand: 'Acura spec', oemPart: 'Hood and/or body lift support gas struts, every 161,000 km (100,000 mi) or 10 years — numbers HELD',
+rows: [
+{ brand: 'Acura spec', part: 'Gas struts (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura spec', part: 'Gas struts (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2024 US manual Maintenance Schedule p.314: <b>every 161,000 km (100,000 mi) replace the hood and/or body lift support gas struts, or every 10 years, whichever comes first</b> (Gas Strut(s) p.268). Scheduled replacement, not wait-until-it-drops; hood and liftgate struts are not assumed identical. Length, force and numbers HELD; no GM platform-mate strut borrowed. Grey rows.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Hood / Body Lift Gas Struts — 2026 Honda Prologue (100,000 Miles or 10 Years — Carried Interval)',
+oemBrand: 'Honda spec', oemPart: 'Hood and/or body lift support gas struts, every 161,000 km (100,000 mi) or 10 years — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Hood and/or body lift support gas struts, every 161,000 km (100,000 mi) or 10 years — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Hood and/or body lift support gas struts, every 161,000 km (100,000 mi) or 10 years — numbers HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Interval <b>carried</b> from the verified 2024–2025 Prologue layer (read in both the 2024 and 2025 US manuals): <b>every 161,000 km (100,000 mi), replace the hood and/or body lift support gas struts, or every 10 years, whichever comes first</b>. <b>Trap:</b> this is a scheduled replacement, not wait-until-it-drops, and hood and liftgate/body struts are not assumed identical. Length, force and part numbers were never in the owner book — HELD; no shared-platform GM strut number is borrowed. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
+}
+], [10865,10933,21202]);
+RPF_REGISTER("g|1103", [
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Chevrolet Silverado 1500 (DOT 4, Every Five Years, Do Not Top Off)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.358-359 and p.432: <b>GM approved DOT 4</b> from a clean sealed container, as indicated on the reservoir cap. <b>Do not top off</b> — level falls with lining wear or a leak; add or remove only when hydraulic work is done. P.429: <b>replace brake fluid every five years</b>. Reservoir quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 GMC Sierra 1500 (DOT 4, Every Five Years, Do Not Top Off)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual 87855280 B pp.360-361, p.432 <b>GM approved DOT 4</b> sealed container, per cap. <b>Do not top off</b>; add/remove only with hydraulic work. P.429 <b>every five years</b>. Quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 GMC Terrain (DOT 4, Every Five Years, Do Not Top Off)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.235-236 and p.291: <b>GM approved DOT 4</b> from a clean sealed container, as indicated on the reservoir cap. <b>Do not top off</b> — level falls with lining wear or a leak; add or remove only when hydraulic work is done. P.289: <b>replace brake fluid every five years</b>. Reservoir quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Trailblazer', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Chevrolet Trailblazer (DOT 4, Every Five Years, Do Not Top Off)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.222-223 and p.286: <b>GM approved DOT 4</b>, clean sealed container, as on reservoir cap. <b>Do not top off</b> — level falls with lining wear or leak; add/remove only during hydraulic work. P.283 replace <b>every five years</b>. Quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Buick Envision (DOT 4, Every Five Years, Do Not Top Off)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.243-244 and p.300: <b>GM approved DOT 4</b> from a clean sealed container, as indicated on the reservoir cap — never DOT 3 on habit. <b>Do not top off</b>: level falls with lining wear or a leak, and fluid is added or removed only when hydraulic work is done. P.297: <b>replace brake fluid every five years</b>. Reservoir quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Chevrolet Blazer (DOT 4, Every Five Years, Do Not Top Off)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.264-265 and 327: <b>GM approved DOT 4</b> from a clean sealed container, as indicated on the cap — never DOT 3 on habit. <b>Do not top off</b>; add or remove only when hydraulic work is done. P.324: <b>replace every five years</b>. Quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Cadillac', model: 'XT5', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Cadillac XT5 (DOT 4, Every Five Years, Do Not Top Off)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.276-277 and 336: <b>GM approved DOT 4</b> as indicated on the cap, clean sealed container — the 2017-2021 XT5 DOT 3 years do not apply here. <b>Do not top off</b>; add/remove only when hydraulic work is done. P.333: <b>replace every five years</b>. Quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'GMC', model: 'Canyon', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 GMC Canyon (DOT 4, Every Five Years, Do Not Top Off)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.274,343: <b>GM approved DOT 4</b> sealed container, as on cap; <b>do not top off</b>, add/remove only with hydraulic work. P.341: <b>replace every five years</b>. Quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Chevrolet Malibu (DOT 4, Every Five Years — Not the Earlier DOT 3)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.239 and 304: <b>GM approved DOT 4</b> from a clean sealed container, as indicated on the cap — a real change from the DOT 3 the 2013-2020 Malibu books in this catalog printed, so never buy by model habit. <b>Do not top off</b>; add or remove only when hydraulic work is done. P.302: <b>replace every five years</b>. Quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Chevrolet Equinox (DOT 4, Every Five Years)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.248-249 and 304: <b>GM approved DOT 4</b> from a clean sealed container, as indicated on the cap. <b>Do not top off</b>; add or remove only when hydraulic work is done. P.301: <b>replace every five years</b>. Quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Cadillac', model: 'XT6', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Cadillac XT6 (DOT 4, Every Five Years)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.300-301 and 361: <b>GM approved DOT 4</b> from a clean sealed container, as indicated on the cap. <b>Do not top off</b>; add or remove only when hydraulic work is done. P.358: <b>replace every five years</b>. Electric brake boost described p.214 for equipped vehicles. Quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Chevrolet Equinox (GM Approved DOT 4 — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 owner\'s manual: Recommended Fluids (p.286) list <b>DOT 4 Hydraulic Brake Fluid</b> for the hydraulic brake system, and the Brake Fluid section directs using only GM approved DOT 4 from a clean, sealed container. <b>Carried, stated plainly:</b> the live 2025 Equinox entry adds do not top off (add or remove only when hydraulic work is done) and replace every five years — carried for 2026, confirm by VIN. Bottle quantity for a full flush is not printed in the pages read, so none is claimed. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 GMC Sierra 1500 (DOT 4, Verified in the 2026 Owner Manual)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Official GM 2026 GMC Sierra/Sierra Denali 1500 Owner Manual 86595943 C (GMNA-Localizing-U.S./Canada/Mexico-19411199), read first-hand this run on GM contentdelivery, Recommended Fluids p.402: <b>DOT 4 Hydraulic Brake Fluid</b>; service schedule: replace brake fluid every five years. Finish from a fresh sealed bottle; do not top off to hide pad wear. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'GMC', model: 'Terrain', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 GMC Terrain (DOT 4, Every Five Years, Do Not Top Off — Verified for 2026)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual specifies <b>DOT 4 Hydraulic Brake Fluid</b> (Recommended Fluids p.285; Brake Fluid p.229) from a clean, sealed container, as indicated on the reservoir cap. <b>Do not top off</b> — the level falls with lining wear or a leak; add or remove only when hydraulic work is done. The schedule (p.283) replaces brake fluid <b>every five years</b>. Reservoir quantity HELD. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2024, y1: 2024,
+title: 'Brake Fluid — 2024 GMC Sierra 1500 (GM Approved DOT 4, Replace Every Five Years)',
+oemBrand: 'GM spec', oemPart: 'GM approved DOT 4 (each bottle)',
+rows: [
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'GM approved DOT 4 (each bottle)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fluids table (p.431) prints <b>Hydraulic Brake System: DOT 4 Hydraulic Brake Fluid</b>, and its Brake Fluid section (p.361) prints <b>use only GM approved DOT 4 brake fluid from a clean, sealed container</b> and <b>do not top off</b> — add or remove fluid only when work is done on the brake hydraulic system. Schedule (p.429): <b>replace brake fluid every five years</b>. This entry is shared across all 2024 Sierra 1500 engines, following the live layers — the book\'s brake-fluid line carries no engine split, and the diesel supplement lists no brake fluid of its own. No capacity is printed; the reservoir is kept between its marks. Grey rows are placeholders only.'
+}
+], [12066,12212,12233,12270,12353,12384,12658,12682,12715,12744,12879,17903,18207,20451,24990]);
+RPF_REGISTER("g|1162", [
+{
+partId: 'rear-axle-fluid', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
+title: 'Rear Axle Fluid — 2025 Cadillac CT5 (Four Differentials, 0.79-1.5 qt; Grade HELD)',
+oemBrand: 'GM spec', oemPart: 'Rear axle fluid (by differential/VIN) — grade HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear axle fluid (by differential/VIN) — grade HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear axle fluid (by differential/VIN) — grade HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.377, four different rear ends: <b>open differential small 0.79 qt (0.75 L), open large 1.0 qt (1.0 L), mechanical limited slip 1.0 qt (1.0 L), electronic limited slip 1.5 qt (1.5 L)</b> — identify the differential before pricing the job, because the eLSD takes nearly double the small open unit. P.371 sends rear/front axle fluid to <b>See your dealer</b>, so no 75W-90 or additive claim is made. Severe service is clear (pp.368-369): <b>45,000 mi with limited slip, 75,000 mi without</b>; the normal list splits rear service by limited-slip equipment across its 45,000 and 150,000 mi lines (pp.367-368) — exact normal assignment <b>NEEDS CONFIRMATION</b> against the printed schedule before quoting it as settled. Do not power wash seals. Grey rows.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Cadillac', model: 'CT4', y0: 2025, y1: 2025,
+title: 'Rear Axle Fluid — 2025 Cadillac CT4 (Four Differentials, 0.79-1.3 qt; Grade HELD)',
+oemBrand: 'GM spec', oemPart: 'Rear axle fluid (by differential/VIN) — grade HELD',
+rows: [
+{ brand: 'GM spec', part: 'Rear axle fluid (by differential/VIN) — grade HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Rear axle fluid (by differential/VIN) — grade HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.380 four rear ends: <b>open small 0.79 qt (0.75 L), open large 1.0 qt, mechanical limited slip 1.0 qt, electronic limited slip (Blackwing) 1.3 qt (1.3 L)</b>. P.375 <b>See your dealer</b>, no 75W-90/additive claim. Intervals clear: normal <b>limited slip 45,000 mi, without 150,000 mi</b> p.371; severe <b>with 45,000, without 75,000</b> pp.372-373. Identify differential first; do not power wash seals. Grey rows.'
+}
+], [12447,12597]);
+RPF_REGISTER("g|1291", [
+{
+partId: 'ev-system-coolant', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2025, y1: 2025,
+title: 'High Voltage System Coolant — 2025 Honda Accord Hybrid (Second Loop, Dealer Refill)',
+oemBrand: 'Honda spec', oemPart: 'HV system coolant — type/capacity HELD, dealer refill',
+rows: [
+{ brand: 'Honda spec', part: 'HV system coolant — type/capacity HELD, dealer refill', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HV system coolant — type/capacity HELD, dealer refill', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.523 and under-hood map p.515: a <b>separate High Voltage System coolant tank</b> beside the engine reserve tank. Owner checks the level only; below MIN, <b>only a properly trained technician refills and leak-checks it</b>, and no rust inhibitors or additives. Type, capacity and interval are NOT printed — do not sell engine Type 2 (live entry, p.599) as this fluid on assumption. HELD. Grey rows.'
+},
+{
+partId: 'ev-system-coolant', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'High Voltage System Coolant — 2026 Honda Accord Hybrid (Second Loop — Type and Capacity HELD, Dealer Refill)',
+oemBrand: 'Honda spec', oemPart: 'HV system coolant — type/capacity HELD, dealer refill',
+rows: [
+{ brand: 'Honda spec', part: 'HV system coolant — type/capacity HELD, dealer refill', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HV system coolant — type/capacity HELD, dealer refill', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2026 Accord Hybrid has a <b>separate High Voltage System coolant loop</b> with its own tank (the 2026 hybrid manual\'s under-hood pages, read first-hand this run, cover its level check and direct owners to a dealer if the level is below MIN) — but the manual does <b>not</b> print its coolant type or capacity, so both are HELD, exactly as in this catalog\'s live 2025 entry. Owner role is level check only; refill and leak work are dealer service. Do NOT top this loop from the engine loop\'s Type 2 bottle on an assumption — the engine coolant is its own entry. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'High Voltage System Coolant — 2026 Honda Civic Hybrid (Second Loop — Type and Capacity HELD, Dealer Refill)',
+oemBrand: 'Honda spec', oemPart: 'HV system coolant — type/capacity HELD, dealer refill',
+rows: [
+{ brand: 'Honda spec', part: 'HV system coolant — type/capacity HELD, dealer refill', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HV system coolant — type/capacity HELD, dealer refill', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2026 Civic Hybrid has a <b>separate High Voltage System coolant loop</b> with its own tank (the 2026 hybrid manual material covers its level check and directs owners to a dealer if the level is below MIN) — but the manual does <b>not</b> print its coolant type or capacity, so both are HELD. Owner role is level check only; refill and leak work are dealer service. Do NOT top this loop from the engine loop\'s Type 2 bottle on an assumption — the engine coolant is its own entry. Grey rows are placeholders only.'
+}
+], [13638,17811,17980]);
+RPF_REGISTER("g|1308", [
+{
+partId: 'tail-light-assembly', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Tail / Rear Lamp Assemblies — 2025 Hyundai Tucson Gas (Type A Bulb Or Type B LED)',
+oemBrand: 'Hyundai spec', oemPart: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.10-3: <b>Type A tail and tail/stop P21/5W, Type B LED; turn PY21W, reverse W16W, side marker PY21W or LED, plate W5W or LED, high-mounted stop LED</b>. Note reverse is <b>W16W for 2025</b> — the live 2022-2025 bulbs entry says P21W, flagged. Glove box lamp prints W5W at 10 W, a book inconsistency left as printed. Body/liftgate positions and type HELD by VIN. Grey rows.'
+},
+{
+partId: 'tail-light-assembly', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Tail / Rear Lamp Assemblies — 2025 Kia Sportage Gas (Type A/B Split)',
+oemBrand: 'Kia spec', oemPart: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.9-5: <b>tail, backup and high-mounted stop lamps are LED</b>; on Type A cars the stop bulb is <b>P28/8W</b> and the rear turn bulb <b>PY27W</b>, while Type B is LED throughout (full chart on the live exterior-light-bulbs entry). Body-side vs liftgate-side lamp sections, type by trim, and numbers are HELD by side, type and VIN — confirm which section failed before selling an assembly. Grey rows.'
+},
+{
+partId: 'tail-light-assembly', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2024, y1: 2024,
+title: 'Tail / Rear Lamp Assemblies — 2024 Kia Sportage Gas (Type A/B Split — VERIFIED For 2024; Numbers HELD)',
+oemBrand: 'Kia spec', oemPart: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Rear lamp assembly (each, by side/type/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Assembly entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Light bulbs pages, read first-hand this run: the rear combination lamp comes in <b>Type A (bulb type: tail, tail/stop/rear turn, back up and side marker positions) and Type B (LED type: tail, tail/stop/rear turn and side marker, with a bulb-type back up lamp)</b>, the <b>high mounted stop lamp is LED Type</b> and the license plate lamp is bulb type; the same LED integrated-unit rule as the headlamp entry applies to every LED position — it is replaced with the unit, never as a bulb. The serviceable Type A bulbs themselves (stop P28/8W, rear turn PY27W, plate W5W) are batch 1303\'s exterior-light-bulbs entry, verified for 2024 there. <b>Held honestly:</b> body-side vs liftgate-side lamp sections, type by trim, and assembly numbers are not printed in the owner book — HELD by side, type and VIN; confirm which section failed before selling an assembly. Grey rows.'
+}
+], [13720,14214,25600]);
+RPF_REGISTER("g|1402", [
+{
+partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'Hybrid Battery Air Intake Vent Filter — 2025 Lexus UX 300h (Clean, Never Run Without The Exclusive Filter)',
+oemBrand: 'Lexus spec', oemPart: 'Traction battery intake vent filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'Traction battery intake vent filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'Traction battery intake vent filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 UX 300h Owner Manual p.389, read first-hand: visually inspect the hybrid battery air intake vent periodically for clogs; if the <b>Maintenance Required for Traction Battery Cooling Parts</b> message displays, clean the vent immediately — continued driving on the message can cause a malfunction or output restriction of the hybrid battery. Rules printed on the same pages: <b>do not use an air blow gun</b>, do not let water or foreign matter enter the vent, reinstall the filter and cover, and <b>install nothing other than the exclusive filter for this vehicle — never use the vehicle without the filter installed</b>. The filter number is not printed — HELD by VIN. Grey rows.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'Hybrid Battery Air Intake Vent Filters — 2025 Toyota Sienna (No Water, No Air Gun; Exclusive Filters Only)',
+oemBrand: 'Toyota spec', oemPart: 'Traction battery intake vent filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Intake vent filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Intake vent filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sienna Owner Manual pp.589-592, read first-hand: visually inspect the traction battery air intake vents periodically for clogs, and clean them at once if <b>Maintenance Required for Traction Battery Cooling Parts</b> is displayed — continued driving on that message can cause a malfunction or output restriction of the hybrid battery. <b>Do not use water or other liquids</b> on the vents and <b>do not use an air blow gun</b>; install nothing other than the <b>exclusive filters for this vehicle</b> and never run without the filters installed; a damaged filter is replaced by the Toyota dealer. Filter number is not printed — HELD by VIN. Grey rows.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Battery Air Intake Vent Filters — 2026 Toyota Sienna — HELD (Number Not Printed)',
+oemBrand: 'Toyota spec', oemPart: 'Traction battery intake vent filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Intake vent filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Intake vent filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the filter number is not printed in any source read this run — HELD by VIN. What the 2026 book does carry (its contents and the 2026 manual Q&A read this run) is the same cleaning regime: inspect the traction battery air intake vents for clogs and clean them at once if <b>Maintenance Required for Traction Battery Cooling Parts</b> is displayed — continued driving on that message can restrict hybrid battery output. The detailed rules carried from the 2025 book (pp.589-592) — <b>no water or other liquids on the vents, no air blow gun, exclusive filters only, never run without the filters</b> — are labelled carried context, not 2026-verified text. Grey rows are placeholders only.'
+}
+], [14766,14972,19000]);
+RPF_REGISTER("g|1442", [
+{
+partId: 'lug-nuts', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
+title: 'Wheel Bolts — 2025 Volvo XC90 (Bolts, Not Lug Nuts; 160 Nm / 118 lb-ft for 2025 — CHANGED from 140 Nm)',
+oemBrand: 'Volvo spec', oemPart: 'Wheel bolts — tighten crosswise to 160 Nm (118 lb-ft), threads dry',
+rows: [
+{ brand: 'Volvo spec', part: 'Volvo wheel bolts', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo spec', part: 'Volvo wheel bolts', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2025 Volvo XC90 User Manual (mild hybrid book), printed pp.353-354, section 13.4.3, read first-hand this run: the wheels are fastened with <b>wheel bolts</b>; fasten <b>crosswise</b> and <b>tighten to 160 Nm (118 lb-ft)</b>, check with a torque wrench, <b>never use lubricant on the threads</b>, and re-check the fasteners a few days after a wheel change. <b>CHANGE FLAGGED:</b> the live 2016-2024 XC90 wheel entry prints 140 Nm (103 ft-lb) from the earlier books — the 2025 book raises it to 160 Nm, so the old figure must not be carried onto a 2025 car. The OE bolt part number, thread, seat and length are not printed in the 2025 book and stay HELD — order by VIN. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Volvo', model: 'XC60', y0: 2025, y1: 2025,
+title: 'Wheel Bolts — 2025 Volvo XC60 (Bolts, Not Lug Nuts; 160 Nm / 118 lb-ft for 2025 — CHANGED from 140 Nm)',
+oemBrand: 'Volvo spec', oemPart: 'Wheel bolts — tighten crosswise to 160 Nm (118 lb-ft), threads dry',
+rows: [
+{ brand: 'Volvo spec', part: 'Volvo wheel bolts', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo spec', part: 'Volvo wheel bolts', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2025 Volvo XC60 User Manual (mild hybrid book), printed pp.330-331, section 13.4.3, read first-hand this run: the wheels are fastened with <b>wheel bolts</b>; fasten <b>crosswise</b> and <b>tighten to 160 Nm (118 lb-ft)</b>, check with a torque wrench, <b>never use lubricant on the threads</b>, and re-check the fasteners a few days after a wheel change; the plug-in hybrid book prints the same 160 Nm figure. <b>CHANGE FLAGGED:</b> the live 2018-2024 XC60 wheel entry prints 140 Nm (103 ft-lb) from the earlier books — the 2025 books raise it to 160 Nm, so the old figure must not be carried onto a 2025 car. The OE bolt part number, thread, seat and length are not printed in the 2025 books and stay HELD — order by VIN. Grey rows.'
+}
+], [15377,15552]);
+RPF_REGISTER("g|1509", [
+{
+partId: 'exterior-light-bulbs', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
+title: 'Exterior Light Bulbs — 2025 Jaguar F-Pace (LED Tail Lights — No Bulb Types Verified; Units by VIN)',
+oemBrand: 'Jaguar spec', oemPart: 'LED exterior lighting — bulb types / unit numbers HELD, see companion',
+rows: [
+{ brand: 'Jaguar spec', part: 'Exterior lamp unit (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Jaguar spec', part: 'Exterior lamp unit (by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Jaguar\'s configurator equipment list for this car, read this run, lists <b>LED tail lights</b> and a rear fog light among the standard exterior features — the rear lamps are LED units, not bulb holders, on the 2025 car. <b>Held honestly:</b> no bulb table for this car was read in any 2025 source this run, so no bulb type (and no lamp unit number) is headlined rather than carried from a pre-facelift car whose rear lamps differed. If a lamp is out, identify the unit fitted and order by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Volkswagen', model: 'Golf GTI', y0: 2025, y1: 2025,
+title: 'Exterior Light Bulbs — 2025 Volkswagen Golf GTI — HELD (LED Exterior Lighting — No Bulb Types Verified; Units by VIN)',
+oemBrand: 'Volkswagen spec', oemPart: 'LED exterior lighting — bulb types / unit numbers HELD, see companion',
+rows: [
+{ brand: 'Volkswagen spec', part: 'Exterior lamp unit (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'Exterior lamp unit (by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the 2025 facelift redesigned the tail lights as well as the headlights (US 2025 coverage, verified this run), so no bulb type or lamp number is carried from a pre-facelift car. No bulb table for this car was read in any 2025 source this run. If a lamp is out, identify the unit fitted and order by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
+title: 'Exterior Light Bulbs — 2026 Volkswagen Golf GTI — HELD (LED Exterior Lighting — No Bulb Types Verified; Units by VIN)',
+oemBrand: 'Volkswagen spec', oemPart: 'LED exterior lighting — bulb types / unit numbers HELD, see companion',
+rows: [
+{ brand: 'Volkswagen spec', part: 'LED exterior lighting — bulb types / unit numbers HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'LED exterior lighting — bulb types / unit numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> the Mk8.5 facelift redesigned the exterior lighting (this catalog\'s 2025 entry), so no bulb type or lamp number is carried from a pre-facelift car, and no bulb table for the 2026 car was read in any source this run. If a lamp is out, identify the unit fitted and order by VIN. Grey rows are placeholders only.'
+}
+], [16049,16167,22664]);
+RPF_REGISTER("g|1542", [
+{
+partId: 'ac-refrigerant', make: 'Subaru', model: 'Outback', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Subaru Outback (Type and Charge HELD — Underhood Label Governs)',
+oemBrand: 'Subaru spec', oemPart: 'Refrigerant type / charge HELD — see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'Refrigerant type / charge HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Refrigerant type / charge HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Subaru owner\'s manuals do not print the refrigerant type or charge — the same hold as this catalog\'s live 2020-2025 entries — and no 2026 primary source stating them was read this run, so neither is printed rather than borrowed from the old car. <b>The underhood A/C label on YOUR car is the authority</b> for type and weighed charge. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Subaru Forester 2.5L (Type and Charge HELD — Underhood Label Governs)',
+oemBrand: 'Subaru spec', oemPart: 'Refrigerant type / charge HELD — see companion',
+rows: [
+{ brand: 'Subaru spec', part: 'Refrigerant type / charge HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Refrigerant type / charge HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Subaru owner\'s manuals do not print the refrigerant type or charge — the same hold as this catalog\'s live entries for the prior cars — and no 2026 primary source stating them was read this run, so neither is printed rather than borrowed from another year. <b>The underhood A/C label on YOUR car is the authority</b> for type and weighed charge. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
+}
+], [17173,17412]);
+RPF_REGISTER("g|1742", [
+{
+partId: 'front-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Infiniti QX80 — HELD (No Number Verified for 2026)',
+oemBrand: 'Infiniti Genuine Parts', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Infiniti Genuine Parts', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti Genuine Parts', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no front rotor number or diameter/thickness specification naming the 2026 QX80 was verified in a primary source this run. Rotors are serviced in <b>axle pairs</b>; measure the rotor removed and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
+oemBrand: 'Hyundai spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Hyundai USA 2026 IONIQ 5 Specifications page (hyundaiusa.com compare-specs, read first-hand this run): <b>4-wheel disc brakes standard on every trim, with regenerative braking and regenerative brake level control paddles</b> — front rotors exist as discs, but diameter/thickness split by trim/drive is service data, HELD by VIN. <b>Trap:</b> the IONIQ 5 N\'s larger brakes are a different model, and EV6 rotors are not Ioniq 5 verification on platform similarity. Job label <b>pair</b> where both sides are replaced. Grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Extension — 2026 Subaru Solterra Electric AWD (Number HELD — No Subaru Catalog Line Verified)',
+oemBrand: 'Subaru spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly for 2026:</b> rotor diameter, thickness and number for the new-platform car were not verified from a Subaru primary source this run, and the 2023-2025 rotor figures are not carried forward. Measure the rotor coming off (diameter and minimum-thickness stamp) or confirm by VIN. Job label <b>pair</b> where both sides are replaced.'
+},
+{
+partId: 'front-brake-rotors', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Cadillac Optiq (17 in / 432 mm — Verified on Cadillac Pressroom; Number HELD)',
+oemBrand: 'GM spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Front brake rotor (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Front brake rotor (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Cadillac Pressroom\'s own 2026 OPTIQ Specifications (read first-hand this run) print the rotor size outright: <b>brake type disc/disc, brake rotor size 17 in (432 mm) front / 17 in rear</b>. The 2026 Owner Manual (p.284) adds the service context: for brake pulsation, <b>inspect rotors, pads and linings for uneven wear — resurface or replace as needed</b> — and properly torqued wheel nuts (190 N-m / 140 lb-ft, this catalog\'s 2026 lug-nuts entry) help prevent pulsation. Rotor part number, minimum thickness and variant splits are not printed — HELD by VIN. Job label <b>pair</b> where both sides are replaced. Grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Chrysler Pacifica 3.6L V6 Gas (330 mm on Select FWD per the Manufacturer Press Kit; Number HELD)',
+oemBrand: 'Mopar spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Mopar spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The manufacturer press kit for the 2026 Pacifica, transcribed in the spec tables read this run, gives the <b>Select FWD front brake diameter as 330 mm</b> — matching the 330 mm (13.0 in) rotor family this catalog carries for the Pacifica. Other trims/drivetrains were not settled by a primary line read this run (a 350 mm figure appeared on a Pinnacle table mixed with Hybrid content and is NOT adopted), so rotors are bought by VIN and measured diameter. Rotor part number HELD. Grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Toyota bZ4X (Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Toyota primary source read this run prints a front rotor number or diameter for the 2026 car. Toyota USA verifies the system context only — <b>Star Safety System with ABS, Electronic Brake-force Distribution and Brake Assist, plus steering-wheel regenerative-braking paddles new for 2026</b> — so rotor dimensions are service data, HELD by VIN. <b>Trap:</b> the heavier, more powerful 2026 AWD car (338 hp) is not assumed to share rotors with a 2023-2025 bZ4X or a Solterra. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Chevrolet Equinox EV',
+oemBrand: 'GM spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no GM primary source read this run prints a front rotor number or diameter for the 2026 car. Chevrolet Canada (read this run) verifies the system context only — <b>4-wheel antilock disc brakes with DuraLife brake rotors (better corrosion resistance)</b>, and Chevrolet.com verifies <b>Regen on Demand and One Pedal Driving</b>, so friction brakes see light use and corrode as often as they wear. Dimensions are service data, HELD by VIN. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Ford Mustang Mach-E (Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Ford primary source read this run prints a front rotor number or diameter for the 2026 car. Verified context only: <b>4-wheel discs, Brembo front calipers on GT/Rally</b> (ford.com chassis table) — GT/Rally front rotors are a different buy from base-car rotors. Dimensions are service data, HELD by VIN. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Genesis Electrified GV70 (Number HELD)',
+oemBrand: 'Genesis spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Genesis spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a front rotor number or diameter for the 2026 car, and secondary-source brake diameters were NOT used as verification. Buy by trim, wheel and VIN. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Volkswagen ID.4 (Number HELD)',
+oemBrand: 'Volkswagen spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Volkswagen spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 front rotor number or diameter; the existing catalog entries are scoped <b>2023</b> and <b>2025</b> only. Dimensions are service data, HELD by VIN — do not borrow an earlier-year ID.4 rotor on name similarity. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Volkswagen Golf GTI (13.4-in. / 340 mm Vented Verified; Number HELD)',
+oemBrand: 'Volkswagen spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Volkswagen spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run): front brakes are <b>13.4-inch (340 mm) vented discs</b> on every 2026 GTI — the diameter is verified, the rotor part number is HELD (no VW source read this run prints one). <b>Golf R trap:</b> the R\'s front disc is 14.1 inches (357 mm) — an R rotor is not a GTI rotor and the R figure is never applied here. Measure the disc on the actual car (diameter and thickness) and confirm by VIN before ordering; rotors are replaced in <b>pairs</b>. Grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Ford', model: 'Transit', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Ford Transit (12.1 in Outer / 6.5 in Inner Verified; Number HELD)',
+oemBrand: 'Ford spec', oemPart: 'Front brake rotor (each / pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Front brake rotor (each / pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford 2026 Technical Specifications: front brakes are <b>power anti-lock discs with 12.1 in outer / 6.5 in inner rotors</b> on the 2026 Transit — the dimensions are verified, the rotor part number is HELD (no Ford source read this run prints one). Measure the disc on the actual van (diameter and thickness) and confirm by VIN before ordering; rotors are replaced in <b>pairs</b>, with pads as an axle set. Grey rows, hunts owed.'
+}
+], [20966,22044,22095,22128,22170,22207,22407,22493,22533,22573,22675,22715]);
+RPF_REGISTER("g|1837", [
+{
+partId: 'engine-oil', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Audi Q3 (2026 Grade and Capacity HELD — Sticker Governs)',
+oemBrand: 'Audi spec', oemPart: 'Engine oil — 2026 VW standard and capacity HELD, see companion',
+rows: [
+{ brand: 'Audi spec', part: 'Engine oil — 2026 VW standard and capacity HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Engine oil — 2026 VW standard and capacity HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity for this all-new car, so none is printed. The 2025 layer\'s VW 508 00 0W-20 and 5.7 L figures stood on a prior-generation carryover that does NOT exist for 2026 — they are pointed at, not stretched. Use only an oil meeting the standard on the sticker in the front of the engine compartment of the actual car, and take capacity from Audi USA maintenance information for the VIN. Verified context (audiusa.com 2026 Audi Q3 inventory vehicle pages (Audi USA, read first-hand this run)): Audi Signature Care covers scheduled maintenance for model year 2026 vehicles for 3 years or 30,000 miles. Grey rows are placeholders only.'
+},
+// Batch 1019: Audi A3 2026 first layer — built 2026-12-14.
+{
+partId: 'engine-oil', make: 'Audi', model: 'A3', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Audi A3 40 TFSI quattro (2026 Grade and Capacity HELD — Sticker Governs)',
+oemBrand: 'Audi spec', oemPart: 'Engine oil — 2026 VW standard and capacity HELD, see companion',
+rows: [
+{ brand: 'Audi spec', part: 'Engine oil — 2026 VW standard and capacity HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Engine oil — 2026 VW standard and capacity HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity for this car, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live earlier A3 layer charts the 2019-2020 A3 40/45 TFSI at <b>VW 508 00, 5.7 L (6.0 qt)</b> from Audi of America\'s MY2020 schedule — confirm the standard on the engine-compartment sticker of the actual 2026 car before buying. <b>Traps:</b> the S3 is a separate model and its VW 504 figure never transfers; A4/A5 oil figures are a different car. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-oil', make: 'Audi', model: 'A6', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Audi A6 Sedan (2026 Standard and Capacity HELD — Label Governs; Carried Context, See Companion)',
+oemBrand: 'Audi spec', oemPart: 'Engine oil — 2026 VW standard and capacity HELD, see companion',
+rows: [
+{ brand: 'Audi spec', part: 'Engine oil — 2026 VW standard and capacity HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Engine oil — 2026 VW standard and capacity HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 layer charts the earlier 3.0L V6 at <b>7.6 L with filter</b>, with Audi\'s table listing VW 508 00 / 504 00 / 511 00 for the family and <b>the standard on the car\'s engine-compartment label governing</b> — the 2026 car is a new generation, so confirm standard and fill on the actual car\'s label/book before buying. An oil meeting the wrong VW standard is the wrong oil even at the right viscosity. Grey rows are placeholders only.'
+}
+], [22839,23177,23250]);

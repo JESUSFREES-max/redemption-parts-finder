@@ -1,0 +1,1589 @@
+RPF_REGISTER("toyota|camry", [
+{
+partId: 'oil-filter', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Oil Filter — 2018–2024 Toyota Camry (2.5L 4-Cylinder)',
+oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+rows: [
+{ brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/265911300657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH4967', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Toyota\'s previous number for this same filter is <b>90915-YZZF2</b> — either number is the right spin-on filter for the 2.5L.'
+},
+{
+partId: 'engine-air-filter', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Engine Air Filter — 2018–2024 Toyota Camry (2.5L 4-Cylinder)',
+oemBrand: 'Toyota (OEM)', oemPart: '17801-F0050',
+rows: [
+{ brand: 'Toyota (OEM)', part: '17801-F0050', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/377542543462?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Capume', part: '17801-F0050', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0C5ZQVHJV?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WA10859', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/286082504748?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+]
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Cabin Air Filter — 2018–2024 Toyota Camry (2.5L 4-Cylinder)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-0E040', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/397181197541?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12157', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07B155581?tag=redemptionm06-20' }
+],
+companion: 'Toyota\'s previous number for this same filter is <b>87139-48050</b> — either number fits.'
+},
+{
+partId: 'spark-plugs', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Spark Plugs — 2018–2024 Toyota Camry (2.5L 4-Cylinder)',
+oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+rows: [
+{ brand: 'DENSO', part: 'FC16HR-Q8 (set of 4)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/237181918164?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Toyota (OEM)', part: '90919-01289', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407349204318?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The factory plug is the <b>DENSO FC16HR-Q8</b> iridium (Toyota 90919-01289 is the same plug in a Toyota box). Set of 4. Factory gap: 0.031 in.'
+},
+{
+partId: 'oil-filter', make: 'Toyota', model: 'Camry', y0: 2012, y1: 2017,
+title: 'Oil Filter (Cartridge) — 2012–2017 Toyota Camry (2.5L)',
+oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA1',
+rows: [
+{ brand: 'Toyota (OEM)', part: '04152-YZZA1', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07Y5MZKTT?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '04152-YZZA1 (4-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/163337477307?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH9972', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/206450866737?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'This is a cartridge element — it goes inside the reusable filter housing on the engine. <b>Do not use 04152-YZZA6</b> — that smaller element is for 1.8L Toyotas and does not fit this housing.'
+},
+{
+partId: 'engine-air-filter', make: 'Toyota', model: 'Camry', y0: 2012, y1: 2017,
+title: 'Engine Air Filter — 2012–2017 Toyota Camry (2.5L)',
+oemBrand: 'Toyota (OEM)', oemPart: '17801-0H050',
+rows: [
+{ brand: 'Toyota (OEM)', part: '17801-0H050', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/155096814150?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA10171', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0010DXYHW?tag=redemptionm06-20' }
+],
+companion: 'Toyota\'s service-box number for this same filter is <b>17801-YZZ02</b>. This is the gasoline 2.5L filter — the Camry Hybrid uses a different, smaller filter.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Camry', y0: 2012, y1: 2017,
+title: 'Cabin Air Filter — 2012–2017 Toyota Camry',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-02090',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-YZZ20', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/820203279632?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Toyota (OEM)', part: '87139-YZZ10', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/800897716349?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' }
+],
+companion: 'The OE number is 87139-02090; the filter Toyota sells over the counter for this car is <b>87139-YZZ20</b> (standard) or <b>87139-YZZ10</b> (charcoal). The filter sits behind the glove box and swaps out in minutes with no tools.'
+},
+{
+partId: 'spark-plugs', make: 'Toyota', model: 'Camry', y0: 2012, y1: 2017,
+title: 'Spark Plugs — 2012–2017 Toyota Camry (2.5L)',
+oemBrand: 'Toyota (OEM)', oemPart: '90919-01233',
+rows: [
+{ brand: 'DENSO', part: 'SK16HR11', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/275341238843?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'DENSO', part: 'SK16HR11', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B002FOF1HG?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '90919-01233', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/147644670638?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The factory plug is the <b>DENSO SK16HR11</b> iridium (DENSO 3417; Toyota 90919-01233 is the same plug in a Toyota box). Set of 4. Factory gap: 0.043 in (1.1 mm). <b>Do not use the 90919-01253 / SC20HR11 plug</b> listed for some Toyotas — it has a smaller 12 mm thread and does not fit this engine.'
+},
+{
+partId: 'car-battery-12v', make: 'Toyota', model: 'Camry', y0: 2012, y1: 2017,
+title: '12V Battery — 2012–2017 Toyota Camry (2.5L)',
+oemBrand: 'BCI Group', oemPart: '24F',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 24F', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0D6Y7KQYN?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '00544-24F60-575 (TrueStart 24F)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Interstate', part: 'MTP-24F', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Factory minimum is 585 CCA. The <b>F</b> in 24F means the terminals are reversed versus a plain Group 24 — a plain 24 will not hook up correctly, so don\'t substitute it.'
+},
+{
+partId: 'car-battery-12v', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2019,
+title: '12V Battery — 2018–2019 Toyota Camry (2.5L)',
+oemBrand: 'BCI Group', oemPart: 'H6 (48)',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 48 (H6)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BXSQDNVZ?tag=redemptionm06-20' },
+{ brand: 'Interstate', part: 'MTX-48/H6', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/186489583686?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Toyota switched the Camry from the 24F case to the H6 (48) case for 2018 — the two do not interchange. Factory minimum 605 CCA.'
+},
+{
+partId: 'car-battery-12v', make: 'Toyota', model: 'Camry', y0: 2020, y1: 2024,
+title: '12V Battery — 2020–2024 Toyota Camry (2.5L)',
+oemBrand: 'BCI Group', oemPart: 'H5 (47)',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 47 (H5)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BXSPTMX2?tag=redemptionm06-20' },
+{ brand: 'Interstate', part: 'MTX-47/H5', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/186489583692?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'For 2020 the Camry moved down a case size to H5 (47) — it is not interchangeable with the H6 in the 2018–2019 cars. Factory minimum 585 CCA.'
+},
+{
+partId: 'engine-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Engine Air Filter — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020',
+rows: [
+{ brand: 'Toyota (OEM)', part: '17801-F0020', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DY8RVBT9?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '17801-F0020', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CA12289', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WA10807', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Hybrid\'s own element per Toyota catalog data — the catalog also shows <b>17801-77050</b> for the same Hybrid application. <b>Trap:</b> the gas 2.5L Camry takes 17801-F0050, a different filter — do not order the gas filter for a Hybrid. No verified listing yet — grey rows.'
+},
+// Batch 238: Camry Hybrid XV70+XV50 (10) — RAV4 Hybrid oil/plugs dropped, covered by extended shared entries — built 2026-12-07.
+{
+partId: 'oil-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Oil Filter — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+rows: [
+{ brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '90915-YZZN1', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on canister filter <b>90915-YZZN1</b> (supersedes 90915-YZZF2 / 90915-10009) — Toyota TSB <b>T-SB-0104-21 Rev. 2</b> lists this filter plus drain-plug gasket <b>90430-12031</b> for Camry HV 2018–2024 with the A25A-FXS hybrid engine. Oil is <b>SAE 0W-16</b> — capacity 4.8 qt with filter (2024 manual: 4.5 qt). The Amazon row is the verified genuine 3-pack with drain washers for this exact number. <b>Trap:</b> the 2012–2017 Camry Hybrid takes a cartridge element (04152-YZZA6), NOT this spin-on — do not cross the generations.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Cabin Air Filter — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF12157', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Deodorizing cabin element <b>87139-0E040</b> per the Toyota catalog for the XV70 Camry, all versions including the Hybrid; maker cross FRAM <b>CF12157</b>. <b>Trap:</b> 87139-07010 is the XV40/XV50 cabin element — it does NOT fit this car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Spark Plugs — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '90919-01289',
+rows: [
+{ brand: 'DENSO', part: 'FC16HR-Q8', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '90919-01289', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4, iridium, 120,000-mile interval. The 2018 Camry Hybrid owner\'s manual (OM06123U, Specifications) specifies <b>DENSO FC16HR-Q8, gap 0.031 in (0.8 mm)</b> — do not adjust the gap. FC16HR-Q8 (DENSO stock 3524) is Toyota <b>90919-01289</b> per Toyota\'s catalog, and Toyota service data for the A25A-FXS confirms it. <b>Rejected:</b> listings claiming 90919-01290 / FK20HR-Q11 for this car conflict with the manual, the service data and the catalog — the manual wins; do not order 01290. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Coolant / Antifreeze — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+rows: [
+{ brand: 'Toyota (OEM)', part: '00272-SLLC2', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0071N5DM4?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Toyota <b>Super Long Life Coolant</b> (pink, 50/50 premix), gallon bottle <b>00272-SLLC2</b> — the Camry Hybrid manuals specify Toyota SLLC for BOTH the engine circuit and the separate inverter / power-control-unit circuit, and both take the same pink coolant. The loops are filled and bled separately. Do not mix with green coolant or the old red Long Life coolant. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Front Brake Pads — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '04465-33480',
+rows: [
+{ brand: 'Akebono', part: 'ACT2076 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '04465-33480', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Akebono', part: 'ACT2076 (ProACT) (front set)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fakebono%2Fakact2076' }
+],
+qualifier: {
+question: 'Where was your Camry built?',
+helpText: 'The ONLY front-pad split on this car is build origin — hybrid and gas take the SAME pads. Check the first character of the VIN: J = Japan-built; 2 or 4 = North America-built. Never order one origin\'s Toyota number for the other origin\'s car.',
+options: [
+{ label: 'Japan-built (VIN starts with J)', useEntry: true },
+{ label: 'North America-built (VIN starts with 2 or 4)', oemBrand: 'Toyota (OEM)', oemPart: '04465-0E060',
+rows: [
+{ brand: 'Akebono', part: 'ACT2076 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '04465-0E060', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Akebono', part: 'ACT2076 (ProACT) (front set)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fakebono%2Fakact2076' }
+],
+note: 'North America-built cars take <b>04465-0E060</b>. The pad SHAPE (Akebono ProACT ACT2076) is shared across both origins — the Toyota compound and hardware are what split by origin, so order your origin\'s Toyota number.' }
+]
+},
+companion: 'Japan-built pad kit <b>04465-33480</b>; North America-built cars take <b>04465-0E060</b> — present BOTH, per Toyota\'s brake-pad application chart pattern for the A25A platform (the chart splits these two numbers only by Japan vs North America production, gas and hybrid same pad; corroborated for the platform sibling RAV4 in this catalog). Maker cross: Akebono ProACT <b>ACT2076</b> / Brembo P83172 cross both numbers for 2018+ Camry including the Hybrid. <b>Check your VIN\'s first character before ordering</b> — neither number is settled for your car until you do. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2012, y1: 2017,
+title: 'Oil Filter (Cartridge) — 2012–2017 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA6',
+rows: [
+{ brand: 'Toyota (OEM)', part: '04152-YZZA6', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0044AZ426?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '04152-YZZA6', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Replaceable CARTRIDGE element <b>04152-YZZA6</b> (04152-37010 family; supersedes 04152-YZZA3) — the XV50 2.5L gas and Hybrid share the 2AR cartridge housing, and the Hybrid\'s 2AR-FXE takes this element. The Amazon row is the verified genuine Toyota element listing for this exact number. <b>Trap:</b> this is a cartridge, NOT the 2018+ XV70 Hybrid\'s spin-on 90915-YZZN1 — do not cross the generations. Evidence note: corroborated by multiple catalogs/listings in the research pass; a direct Toyota catalog-page confirm is flagged for the next verify rotation.'
+},
+{
+partId: 'engine-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2012, y1: 2017,
+title: 'Engine Air Filter — 2012–2017 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '17801-0V020',
+rows: [
+{ brand: 'Toyota (OEM)', part: '17801-0V020', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '17801-0V020', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CA10677', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Hybrid element <b>17801-0V020</b> — fitment named for Camry Hybrid 2012–2017 (also Avalon Hybrid 2013–2018, RAV4 gas 2013–2018, Lexus ES300h); crosses FRAM <b>CA10677</b> / EPAuto GP677, co-crossed Toyota numbers 17801-38010 / 17801-38011. <b>Traps:</b> NOT 17801-F0020 (that is the 2018–2024 XV70 Hybrid element) and NOT the gas XV50\'s 17801-28030 family. No verified specific listing yet — grey rows (an unbranded combo-kit listing seen in research was not pinned).'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2012, y1: 2017,
+title: 'Cabin Air Filter — 2012–2017 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-07010',
+rows: [
+{ brand: 'EPAuto', part: 'CP285 (CF10285)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01AXAB7YE?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '87139-07010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-07010', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Cabin element <b>87139-07010</b> (service number family 87139-YZZ20; FRAM CF10285 cross) for the XV50 Camry including the Hybrid — confirmed by maker catalog fitment naming the 2017 Camry Hybrid against OE 87139-07010, plus ECOGARD/EPAuto crosses. The EPAuto CP285 Amazon row is verified: its OEM cross list includes 87139-07010 and its fitment names Camry 2012–2017. <b>Trap:</b> 87139-0E040 is the 2018+ XV70 element — it does NOT fit this car.'
+},
+{
+partId: 'spark-plugs', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2012, y1: 2017,
+title: 'Spark Plugs — 2012–2017 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '90919-01259',
+rows: [
+{ brand: 'DENSO', part: 'FK16HR-A8', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '90919-01259', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4, iridium, 120,000-mile interval. The 2015 and 2016 Camry Hybrid owner\'s manuals (OM33A87U / OM33C35U) specify <b>DENSO FK16HR-A8, gap 0.031 in (0.8 mm)</b>, and Toyota service data for the 2AR-FXE (02.2012–04.2015 and 04.2015+) confirms FK16HR-A8. FK16HR-A8 is Toyota <b>90919-01259</b>. <b>Trap:</b> the GAS XV50 2.5L takes DENSO SK16HR11 = 90919-01233 — a different plug; do NOT copy the gas entry onto the Hybrid. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2012, y1: 2017,
+title: 'Coolant / Antifreeze — 2012–2017 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '00272-SLLC2',
+rows: [
+{ brand: 'Toyota (OEM)', part: '00272-SLLC2', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0071N5DM4?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '00272-SLLC2', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Toyota <b>Super Long Life Coolant</b> (pink, 50/50 premix), gallon bottle <b>00272-SLLC2</b> — the XV50 Hybrid manuals specify Toyota SLLC for BOTH the engine circuit and the separate inverter circuit, and both take the same pink coolant. The loops are filled and bled separately. Do not mix with green coolant or the old red Long Life coolant. No verified specific listing yet — grey rows.'
+},
+// Batch 360: Toyota Camry Hybrid + Corolla Hybrid depth — built 2026-12-08.
+{
+partId: 'engine-oil', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Engine Oil — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid, 0W-16 — Capacity Splits at 2024)',
+oemBrand: 'Toyota spec', oemPart: '0W-16 — 4.8 US qt with filter (2018–2023); 4.5 US qt with filter (2024)',
+rows: [
+{ brand: 'Toyota Genuine', part: 'Motor Oil 0W-16', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota Genuine', part: 'Motor Oil 0W-16', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — verified from the car\'s own book: the Camry Hybrid owner\'s manual specifies <b>SAE 0W-16</b> (API SN/RC on 2018–2021 cars, ILSAC GF-6B on 2022–2024), capacity <b>4.8 US qt with filter</b> on 2018–2023 cars, dropping to <b>4.5 US qt with filter</b> for 2024 — check your year before you pour, and always finish on the dipstick. 0W-20 is allowed only as a one-change stopgap. <b>Trap:</b> the 2025+ Camry changed to 0W-8 — that spec does NOT run backwards to this car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Rear Brake Pads — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '04466-0E070',
+rows: [
+{ brand: 'Toyota (OEM)', part: '04466-0E070', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '04466-0E070', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Every Camry Hybrid in this run takes the same rear pads, Toyota <b>04466-0E070</b> (pad shape FMSI D1879) — per Toyota\'s catalog fit notes and brake-pad application chart, which assign 0E070 to the Hybrid, AWD, XLE, XSE and V6 cars. <b>Trap:</b> the cheaper 04466-33210 is the front-drive GAS LE/SE pad — do not order it for a Hybrid. These cars have an <b>electronic parking brake</b>: put it in service mode before pushing the rear pistons back, never force them. Regenerative braking does most of the stopping, so rears often outlast fronts — but check the slide pins, because a seized pin eats a pad set early. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Brake Fluid — 2018–2024 Toyota Camry Hybrid (DOT 3)',
+oemBrand: 'Toyota spec', oemPart: 'FMVSS No.116 DOT 3 or SAE J1703',
+rows: [
+{ brand: 'Toyota Genuine', part: 'Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota Genuine', part: 'Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Camry Hybrid manual\'s service text names <b>DOT 3 (SAE J1703)</b> brake fluid (its specifications table also lists DOT 4 / SAE J1704). Always pour from a fresh, sealed bottle — brake fluid pulls moisture out of the air and old fluid boils early. On a hybrid that matters double: the same fluid works the brake actuator that blends regenerative and friction braking. Never DOT 5 (silicone) — it is not specified for this car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Hybrid Transaxle Fluid — 2018–2024 Toyota Camry Hybrid (ATF WS, 4.1 qt)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS — 4.1 US qt (3.9 L) reference capacity',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the hybrid transaxle (P710) is a planetary power-split unit, <b>not a belt CVT</b>, and the manual specifies <b>Toyota Genuine ATF WS</b> only, warning that another fluid may ultimately damage the transmission. Book figure is <b>4.1 qt</b> — a reference capacity, so fill and level-check by the procedure, not by pouring in 4.1 and calling it done. No CVT fluid (TC/FE) and no universal ATF. <b>Trap:</b> the 2025+ Camry changed to e-Transaxle Fluid TE — WS does NOT carry forward. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: '12V Auxiliary Battery — 2018–2024 Toyota Camry Hybrid (Group H5 / LN2, Trunk-Mounted)',
+oemBrand: 'BCI Group', oemPart: 'H5 (LN2) — trunk-mounted, vented',
+rows: [
+{ brand: 'BCI Group H5', part: 'H5 (LN2) battery — read your label first', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BCI Group H5', part: 'H5 (LN2) battery — read your label first', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Fitment entry — per Toyota\'s TrueStart battery application data, the XV70 Camry Hybrid\'s 12V battery is a <b>Group H5 (LN2)</b> mounted in the <b>trunk</b> (the owner\'s manual checks it in the luggage compartment), with a vent tube that must stay connected — a battery in an enclosed trunk has to breathe outside. The Toyota 00544- battery number for this exact car is held this pass, so <b>match the group and rating on the label of the battery in your car</b>. This battery only wakes the computers and runs the accessories — when it gets weak the car throws random electrical codes, so test it before condemning any hybrid parts. This is the 12-volt auxiliary battery, not the hybrid pack. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Key Fob (Smart Key) Battery — 2018–2024 Toyota Camry Hybrid (CR2032)',
+oemBrand: 'Toyota spec', oemPart: 'CR2032 (3V lithium coin)',
+rows: [
+{ brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified from the car\'s own book: the owner\'s manual\'s Electronic Key Battery section specifies a <b>CR2032</b> lithium battery, fitted with the + terminal facing up — the same text runs through the 2018–2024 manuals with no split. Pop the mechanical key out, split the cover with a cloth-wrapped flathead so you don\'t chew the plastic. If the fob dies away from home, hold it against the power switch while pressing the brake and the car will still start. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Tires — 2018–2024 Toyota Camry Hybrid (By Trim — All 35 psi)',
+oemBrand: 'Toyota spec', oemPart: 'LE 205/65R16 95H · XLE 215/55R17 94V · SE/XSE 235/45R18 94V — 35 psi front & rear cold',
+rows: [
+{ brand: 'Toyota spec', part: 'Tire — size by trim (see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Tire — size by trim (see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the manual\'s tire table sizes this car by trim: <b>205/65R16</b> (Hybrid LE, 16 x 6.5J wheel), <b>215/55R17</b> (Hybrid XLE), <b>235/45R18</b> (Hybrid SE / XSE) — and 2021+ XSE cars add a 235/40R19 fitment. Pressure is simple: <b>35 psi front and rear, cold, on every trim</b>; the compact spare (T155/70D17) runs <b>60 psi</b>. The driver\'s door-jamb label is the final authority for your car. Keep pressures honest on a hybrid — a few psi low costs real fuel economy. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'A/C Refrigerant — 2018–2024 Toyota Camry Hybrid (TYPE SPLITS — Read the Underhood Label; Charge 520–580 g)',
+oemBrand: 'Toyota spec', oemPart: 'R-134a OR R-1234yf depending on the car (see note) — charge 520–580 g (18.3–20.4 oz) either way',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C refrigerant (type per underhood label — professional service)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C refrigerant (type per underhood label — professional service)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>do not guess the refrigerant on this one:</b> Toyota\'s own service data for this platform lists the system for <b>BOTH R-134a and R-1234yf</b>, and the owner\'s manual prints no refrigerant data at all — the <b>underhood A/C label on your car</b> is the only authority for which gas it takes. Either way the charge is the same, <b>520–580 g</b>, weighed in, never judged by pressures alone. The two refrigerants do not mix and do not share oils or service equipment. A/C charging is weighed, licensed work — this entry is the spec, not a DIY kit. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Power Steering Fluid — 2018–2024 Toyota Camry Hybrid (NONE: Electric EPS)',
+oemBrand: 'Toyota spec', oemPart: 'No power steering fluid — electric power steering (EPS)',
+rows: [
+{ brand: 'Toyota spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Power steering fluid (none — electric steering)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'There is <b>no power steering fluid to buy or top up</b> on this car: the Camry Hybrid steers with <b>electric power steering</b> — a motor does the work a pump used to do, no steering fluid appears anywhere in the manual\'s maintenance data, and there is no steering reservoir under the hood. Heavy steering or an EPS warning is an electrical diagnosis (12V battery voltage first), never a fluid top-up — and never a power steering flush sale. Grey rows are placeholders only — there is nothing to buy.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Oil Drain Plug Gasket — 2018–2024 Toyota Camry Hybrid (90430-12031)',
+oemBrand: 'Toyota (OEM)', oemPart: '90430-12031',
+rows: [
+{ brand: 'Toyota (OEM)', part: '90430-12031', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '90430-12031', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Toyota <b>90430-12031</b> — Toyota\'s own service bulletin <b>T-SB-0104-21 Rev. 2</b> lists this drain-plug gasket in its oil-service parts list (right beside the 90915-YZZN1 oil filter) with applicability explicitly including <b>2018–2024 Camry HV</b> with the A25A-FXS engine. It is a single-use crush gasket: replace it at every oil change — reusing the old washer is how you get a slow drip and an oil-stained driveway a week later. Buy them by the pack. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2018, y1: 2024,
+title: 'Ignition Coils — 2018–2024 Toyota Camry Hybrid (2.5L Hybrid — 90919-A2010)',
+oemBrand: 'Toyota (OEM)', oemPart: '90919-A2010',
+rows: [
+{ brand: 'Toyota (OEM)', part: '90919-A2010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '90919-A2010', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Sold each — the car takes <b>four</b>, one perched on each plug. Toyota <b>90919-A2010</b> is the Hybrid\'s coil per Toyota catalog data for the A25A-FXS; it supersedes 90919-02277. <b>Trap:</b> the GAS Camry\'s coil is the different <b>90919-A2009</b> — the engines share a block but not a coil, so do not borrow the gas number. Match the number stamped on the coil you are replacing before ordering. The usual diagnosis: swap the suspect coil to another cylinder and see if the misfire code follows it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2025, y1: 2026,
+title: 'Engine Oil — 2025–2026 Toyota Camry (Hybrid Only, 0W-8 — CHANGED Spec)',
+oemBrand: 'Toyota spec', oemPart: '0W-8 (JASO GLV-1) — 4.5 US qt with filter',
+rows: [
+{ brand: 'Toyota Genuine', part: 'Motor Oil 0W-8', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota Genuine', part: 'Motor Oil 0W-8', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2025 Camry is <b>hybrid-only</b>, and its manual (OM06266U) <b>changed the oil spec</b>: <b>SAE 0W-8, JASO GLV-1</b>, capacity <b>4.5 US qt with filter</b> (4.2 without). 0W-16 is allowed for one change only if 0W-8 is unavailable, then it must go back to 0W-8. <b>Trap:</b> the 2018–2024 Camry Hybrid\'s 0W-16 spec does NOT carry forward to this car even though the engine family is the same — read the year before you pour. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2025, y1: 2026,
+title: 'Hybrid Transaxle Fluid — 2025–2026 Toyota Camry (e-Transaxle Fluid TE — CHANGED, Not ATF WS)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine e-Transaxle Fluid TE — 3.88 US qt (3.67 L)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'e-Transaxle Fluid TE', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'e-Transaxle Fluid TE', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>the fluid changed with the new generation:</b> the 2025+ Camry\'s manual specifies <b>Toyota Genuine e-Transaxle Fluid TE</b> at <b>3.88 qt</b> — <b>ATF WS does NOT carry over</b> from the 2018–2024 car, and Toyota\'s fluid supplier confirms TE and WS are not interchangeable. AWD cars take the same TE fluid in the rear unit (1.52 qt). Wrong-fluid damage on a hybrid transaxle is a four-figure mistake — order TE by name for this generation. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2025, y1: 2026,
+title: 'Oil Filter — 2025–2026 Toyota Camry (Hybrid Only)',
+oemBrand: 'Toyota (OEM)', oemPart: '90915-YZZN1',
+rows: [
+{ brand: 'Toyota (OEM)', part: '90915-YZZN1', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '90915-YZZN1', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on canister filter <b>90915-YZZN1</b> — CARRYOVER-VERIFIED for the new generation: Toyota\'s Genuine Parts oil-filter application chart (2025–2026 update) lists this filter for the A25A Camry / Camry Hybrid from 2018 with no end year, and 2025 Camry service references list the same filter. Same drain-plug gasket as before: <b>90430-12031</b>, fresh at every change. Oil for this car is <b>0W-8</b> — see the 2025 engine-oil entry; do not carry the old car\'s 0W-16 forward. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2025, y1: 2026,
+title: 'Engine Air Filter — 2025–2026 Toyota Camry (Hybrid Only — 17801-F0020 Carries Over)',
+oemBrand: 'Toyota (OEM)', oemPart: '17801-F0020',
+rows: [
+{ brand: 'Toyota (OEM)', part: '17801-F0020', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DY8RVBT9?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '17801-F0020', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter — <b>17801-F0020</b> CARRIES OVER to the 2025+ car: FRAM\'s catalog lists its CA12289 (the cross for 17801-F0020 / 17801-77050) for Camry <b>2018–2026</b>, and K&N\'s 33-3080 likewise covers the 2025–2026 Camry — the hybrid element survives the generation change even though the oil and transaxle-fluid specs did not. <b>Trap:</b> the old GAS Camry\'s 17801-F0050 still does not fit — this car is hybrid-only and takes the hybrid element. No verified specific listing yet — grey rows.'
+},
+// Batch 515: built 2026-12-09 (growth run 17:13 PST).
+{
+partId: 'engine-oil', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Engine Oil — 2018–2024 Toyota Camry (2.5L: SAE 0W-16 — 4.8 US qt 2018–2023 / 4.5 US qt 2024, With Filter)',
+oemBrand: 'Toyota spec', oemPart: 'SAE 0W-16 (API SN/RC 2018–2021 / ILSAC GF-6B 2022–2024) — 4.8 US qt (4.5 L) with filter 2018–2023, 4.5 US qt (4.3 L) with filter 2024 gas, drain and refill',
+rows: [
+{ brand: 'Toyota spec', part: 'Engine oil (0W-16, by year capacity)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Engine oil (0W-16, by year capacity)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — verified from the Camry\'s own books across the scope. <b>Grade: SAE 0W-16 in every year</b> — the 2018 book words the grade API SN/RC, the 2022–2024 books word it ILSAC GF-6B; same oil, newer label. <b>The split in this scope is the 2024 GAS capacity:</b> drain and refill with filter is <b>4.8 US qt (4.5 L)</b> in the 2018–2023 manuals (4.4 qt without filter) vs <b>4.5 US qt (4.3 L)</b> in the 2024 gas manual (4.2 qt without filter) — finish at the dipstick either way. <b>Traps:</b> the 2024 HYBRID keeps 4.8 qt, so the smaller figure is gas-only; and if 0W-16 is unavailable the books allow SAE 0W-20 for ONE fill only — it must be replaced with 0W-16 at the next change. 0W-20 as the standing grade and the 5.7 qt capacity both belong to the V6. No verified specific listing — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Engine Coolant — 2018–2024 Toyota Camry (2.5L: Toyota Super Long Life Coolant — 7.3 qt / 6.9 L)',
+oemBrand: 'Toyota spec', oemPart: 'Toyota Super Long Life Coolant (or equivalent HOAT) — 7.3 qt (6.9 L, 6.1 Imp. qt), reference capacity',
+rows: [
+{ brand: 'Toyota spec', part: 'Coolant (Toyota SLLC / HOAT equivalent)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Coolant (Toyota SLLC / HOAT equivalent)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Camry books are identical in every year of this scope (2018, 2020, 2022 and 2024 manuals read this pass): <b>7.3 qt (6.9 L)</b> of <b>Toyota Super Long Life Coolant</b> or a similar high-quality ethylene glycol-based coolant with long-life hybrid organic acid technology — non-silicate, non-amine, non-nitrite, non-borate. US cars: premixed 50/50 with deionized water; Canada: 55/45. Never use plain water alone. <b>Number-theft traps:</b> <b>9.1 qt is the V6\'s figure</b> in the same tables (one secondary compilation transposes it onto this engine — wrong), and <b>6.4 qt is the hybrid\'s</b> engine loop. First change at 100,000 miles / 10 years per the maintenance guide, then every 50,000. No Toyota coolant part number is printed in the owner manuals, so none is stated. No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Transmission Fluid — 2018–2024 Toyota Camry (2.5L 8-Speed Automatic: Toyota Genuine ATF WS — 7.7 qt Reference)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS — 7.7 qt (7.3 L, 6.4 Imp. qt) reference capacity',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission fluid (ATF WS)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission fluid (ATF WS)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this car\'s gearbox is the <b>Direct Shift 8-speed automatic</b>. The manuals (2018, 2020, 2022, 2023 read this pass) print one line in every year: fluid type <b>Toyota Genuine ATF WS</b>, fluid capacity <b>7.7 qt (7.3 L)</b>, with the footnote that the capacity is a reference quantity and replacement goes through the dealer level procedure. Toyota\'s own notice: fluid other than ATF WS may cause abnormal noise or vibration, or damage the transmission. <b>Traps:</b> 7.7 qt is the TOTAL reference capacity — a drain-and-refill returns far less, set by the level-check procedure, never by pouring in 7.7 qt; this is NOT a CVT and takes no CVT fluid; and the hybrid transaxle\'s 4.1 qt ATF WS figure belongs to the A25A-FXS hybrid, a different unit that happens to drink the same fluid family. AWD cars add separate transfer and rear-differential fills (Toyota Genuine Differential Gear Oil LT 75W-85 GL-5) — not this entry. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Brake Fluid — 2018–2024 Toyota Camry (2.5L: FMVSS DOT 3 / SAE J1703 or DOT 4 / SAE J1704)',
+oemBrand: 'Toyota spec', oemPart: 'FMVSS No.116 DOT 3 or SAE J1703 — or FMVSS No.116 DOT 4 or SAE J1704 (both lines printed in the manual)',
+rows: [
+{ brand: 'Toyota spec', part: 'Brake fluid (DOT 3 or DOT 4 per manual)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Brake fluid (DOT 3 or DOT 4 per manual)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — unlike cars whose books split this spec mid-run, the Camry manuals print <b>both fluid lines side by side in every year</b>: the Specifications Brakes table lists <b>FMVSS No.116 DOT 3 or SAE J1703</b> and <b>FMVSS No.116 DOT 4 or SAE J1704</b>, while the Do-It-Yourself section names DOT 3 / SAE J1703 for checking and topping the reservoir. Either book-listed fluid is in spec; the reservoir cap on YOUR car is the final word. <b>Traps:</b> never DOT 5 silicone; brake fluid absorbs moisture from the air, so use only a newly opened bottle (the manual says so in those words); and a falling level usually means worn pads — the manual\'s pad wear limit is 0.04 in (1.0 mm), see the brake-pad entries. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Washer Fluid — 2018–2024 Toyota Camry (2.5L: Water or Washer Fluid With Antifreeze — EPS Car, No Power-Steering Fluid)',
+oemBrand: 'Toyota spec', oemPart: 'Water or washer fluid containing antifreeze (for winter use) — no power-steering fluid exists on this car (electric power steering)',
+rows: [
+{ brand: 'Toyota spec', part: 'Washer fluid (antifreeze type for winter)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Washer fluid (antifreeze type for winter)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this entry stands where a power-steering-fluid entry would sit, because <b>this Camry has ELECTRIC power steering (EPS) and no power-steering fluid at all</b>: the manuals\' Specifications Steering section lists only free play (less than 1.2 in / 30 mm), the engine-compartment diagrams show no PS reservoir, and the Do-It-Yourself item list contains no steering-fluid item. <b>Trap:</b> any listing selling \'power steering fluid for 2018–2024 Camry\' is selling fluid for a system this car does not have — do not go looking for a reservoir that was never fitted. The fluid the manuals DO specify for the washer tank is plain: <b>water, or washer fluid containing antifreeze for winter use</b>, added through the funnel in the DIY table. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'A/C Refrigerant — 2018–2024 Toyota Camry (2.5L: HFO-1234yf (R1234yf), ND-OIL 12 — Charge Per Underhood Label)',
+oemBrand: 'Toyota spec', oemPart: 'HFO-1234yf (R1234yf); compressor oil ND-OIL 12 — charge amount per the underhood label (owner manuals print no refrigerant spec)',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C refrigerant (R-1234yf, per label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C refrigerant (R-1234yf, per label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — stated with its sourcing on its face. <b>The Camry owner manuals print NO refrigerant type and NO charge amount</b> — their Specifications sections end at the light-bulb table — so no gram figure is printed here. What Toyota\'s service information for this XV70 generation does verify: the car\'s HFO-1234yf (R1234yf) system uses <b>ND-OIL 12</b> compressor oil only, its parts and oil are <b>not compatible with an HFC-134a (R134a) system</b>, and Toyota Tech Tip T-TT-0552-19 lists the 2018–2020 Camry among Toyota\'s 1234YF HVAC systems. <b>Conflict disclosed:</b> secondary charge charts disagree for this car (450–500 g in some, 580–640 g in a 2022 service-data compilation) — with the manual silent and the sources split, the <b>underhood refrigerant label on YOUR car is the only authority</b> for both type and weight. Never charge R-134a or ND-OIL 8 into a 1234yf system, and never a sealant-laden DIY can. A/C charging is weighed, licensed work — this entry is the spec, not a DIY kit. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Fuel — 2018–2024 Toyota Camry (2.5L: Unleaded 87+ — Tank 14.5 gal L Grade / 16.0 gal 2WD / 14.4 gal AWD)',
+oemBrand: 'Toyota spec', oemPart: 'Unleaded gasoline 87 AKI (RON 91) or higher — tank (reference): 14.5 gal (55 L) L grade 2018–2020, 16.0 gal (60.6 L) other 2WD, 14.4 gal (54.5 L) AWD 2020–2024',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals verify both halves, and the tank is a <b>three-way split, both sides printed here</b>. Fuel Requirements in every year: <b>unleaded gasoline only, octane 87 AKI (Research Octane Number 91) or higher</b> — regular 87 is the factory specification for the A25A-FKS; do not use methanol-blended fuel or E85. Tank (reference): the 2018–2019 books split by GRADE — <b>L grade 14.5 gal (55 L)</b>, <b>except L grade 16.0 gal (60.6 L)</b> — and the L split runs through 2020; the 2022–2024 books (L discontinued) split by DRIVETRAIN — <b>2WD 16.0 gal, AWD 14.4 gal (54.5 L)</b>, AWD having joined the range in 2020 with this engine. <b>Traps:</b> listings and EPA tables round the big tank to 15.8 gal — that is a rounding of the manual\'s 16.0, not a fourth tank; and the hybrid\'s 13 gal tank belongs to a different car. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Tires — 2018–2024 Toyota Camry (2.5L: 205/65R16 / 215/55R17 / 235/45R18 / 235/40R19 — 35 psi 2WD)',
+oemBrand: 'Toyota spec', oemPart: '205/65R16 95H on 16×6½J / 215/55R17 94V on 17×7½J / 235/45R18 94V on 18×8J / 235/40R19 92V on 19×8J (TRD 235/40R19 96Y on 19×8½J) — 35 psi front and rear 2WD',
+rows: [
+{ brand: 'Toyota spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manual\'s Tires and Wheels tables (2022 book read in full this pass; same fitments across the scope) list the factory fitments by type: <b>205/65R16 95H, 215/55R17 94V, 235/45R18 94V and 235/40R19 92V</b>, cold pressure <b>35 psi (240 kPa)</b> front and rear on 2WD cars. <b>Pressure is NOT one number on this car:</b> the TRD\'s Type F fitment (235/40R19 96Y) runs <b>33 psi</b>, and AWD cars run <b>36 psi</b> — all three figures sit in the same manual, split by trim and drivetrain, so the Tire and Loading Information label on YOUR car\'s door jamb is the authority. The size follows the trim, not the engine: a 2.5L LE and a 2.5L XSE wear different tires. AWD cars need matched tread depth on all four corners. Compact spare and wheel torque have their own entries. No verified specific listing — grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Spare Tire — 2018–2024 Toyota Camry (2.5L: Compact Spare T155/70D17 110M — 60 psi)',
+oemBrand: 'Toyota spec', oemPart: 'Compact spare T155/70D17 110M on 17×4T — 60 psi (420 kPa, 4.2 kgf/cm²)',
+rows: [
+{ brand: 'Toyota spec', part: 'Spare tire (T155/70D17)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Spare tire (T155/70D17)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every tire type in the manual\'s Tires and Wheels tables pairs its road tire with the same spare: a <b>compact spare, T155/70D17 110M on a 17×4T wheel, inflated to 60 psi (420 kPa)</b> — nearly double the road tires\' 35 psi, which is normal for a compact spare and the figure most often gotten wrong at the pump. <b>Traps:</b> some fitment charts print a T155/80D17 for this generation — the manual\'s table for this car says T155/70D17, and the sidewall of the spare actually under YOUR cargo floor settles any doubt; a few cars were delivered with a tire repair kit instead of a spare, so look before you need it. A compact spare is a get-to-a-shop tire: observe the speed and distance limits molded on its sidewall, and check its pressure whenever the road tires are serviced. Wheel nut torque when fitting it is the same <b>76 ft·lbf</b> (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Lug Nuts / Wheel Lug Nuts — 2018–2024 Toyota Camry (2.5L: Torque 76 ft·lbf / 103 N·m)',
+oemBrand: 'Toyota spec', oemPart: 'Wheel nut torque 76 ft·lbf (103 N·m, 10.5 kgf·m)',
+rows: [
+{ brand: 'Toyota spec', part: 'Wheel lug nuts (torque 76 ft·lbf)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Wheel lug nuts (torque 76 ft·lbf)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manual\'s Tires and Wheels tables print <b>wheel nut torque 76 ft·lbf (103 N·m, 10.5 kgf·m)</b> for this car, repeated identically in every tire-type table (2WD and AWD) in the 2022 book and consistent across the scope. Tighten evenly in a crisscross sequence with a torque wrench after any wheel refit and re-check after the first miles. <b>Trap:</b> 76 ft·lbf is a single exact figure, not a range — charts that round it to 77 ft·lbf are converting an older 104 N·m printing; set the wrench to the figure in YOUR year\'s book, 103 N·m / 76 ft·lbf for this scope. The lug nut\'s own Toyota part number is not published in the owner manuals, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Key Fob (Smart Key) Battery — 2018–2024 Toyota Camry (2.5L: CR2032)',
+oemBrand: 'Toyota spec', oemPart: 'CR2032 lithium battery',
+rows: [
+{ brand: 'Toyota spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>no split in this scope:</b> the Do-It-Yourself \'Wireless remote control / electronic key battery\' section names a <b>lithium battery CR2032</b> in every year checked (2021 book read directly this pass), for both the smart key and the plain remote, installed with the + terminal facing up. The cell printed inside YOUR fob still settles it — pop the fob and read the old cell before buying. A battery swap does not unpair the key, and a dead fob still starts the car: hold the fob against the ENGINE START/STOP switch and press the switch with the fob, per the manual. No verified specific listing — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Exterior Light Bulbs — 2018–2024 Toyota Camry (2.5L: LED Lamps + W5W / 7444NA / WY21W / 921 Serviceable Bulbs)',
+oemBrand: 'Toyota spec', oemPart: 'Bulbs not listed in the manual table are LED — bulb-type serviceable: front side marker W5W 5W, front turn/parking 7444NA 28/8W, rear turn WY21W 21W, rear side marker W5W 5W, back-up 921 16W',
+rows: [
+{ brand: 'Toyota spec', part: 'Bulb (match bulb number in table)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Bulb (match bulb number in table)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manual\'s Light Bulbs table (2024 book, p.589, read this pass) opens with the rule that decides most of this car: <b>\'Light bulbs not listed in this table are LED bulbs.\'</b> The headlamps and the main tail lamps are not listed — they are LED, there is no bulb to buy, and a dead one is a lamp-assembly diagnosis. The table\'s serviceable bulb-type exterior bulbs are <b>front side marker W5W (5W), front turn signal/parking 7444NA (28/8W), rear turn signal WY21W (21W), rear side marker W5W (5W) and back-up 921 (16W)</b> — fitted only on bulb-type lamp variants, which is why the DIY section lists exactly those five positions as owner-replaceable. <b>Discipline:</b> match the bulb number printed on the bulb coming out before buying, and do not order bulb numbers from the previous generation\'s entry for this car. No verified specific listing — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Engine Specifications — 2018–2024 Toyota Camry (2.5L A25A-FKS Dynamic Force — 2,487 cc, Published 203 hp / 184 lb-ft)',
+oemBrand: 'Toyota spec', oemPart: 'A25A-FKS — 4-cylinder in line, 4-cycle gasoline, 2,487 cc (151.8 cu in), bore × stroke 87.5 × 103.4 mm (3.44 × 4.07 in), automatic valve clearance and belt tension',
+rows: [
+{ brand: 'Toyota spec', part: 'Engine specifications (A25A-FKS)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Engine specifications (A25A-FKS)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — sourced in two layers, labeled as such. <b>From the owner manuals\' Engine table</b> (identical across the scope): model <b>A25A-FKS, 4-cylinder in line, 4-cycle gasoline, bore and stroke 3.44 × 4.07 in (87.5 × 103.4 mm), displacement 151.8 cu in (2,487 cm³)</b>, valve clearance and drive-belt tension both automatic adjustment. <b>The manuals do NOT print power, torque or compression</b> — Toyota\'s published product ratings for this engine are <b>203 hp @ 6,600 rpm and 184 lb-ft @ 5,000 rpm</b> with 13.0:1 compression, and the dual-exhaust XSE is rated <b>206 hp / 186 lb-ft</b>; treat those as Toyota\'s published ratings, not manual figures. This is the Dynamic Force engine — naturally aspirated, D-4S direct + port injection, paired with the 8-speed automatic in FWD or (from 2020) AWD. Use this entry to confirm WHICH engine a car has before ordering from any other entry: every fluid and spec entry in this batch is written for this engine only — the hybrid\'s A25A-FXS is a different engine with different figures. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Spark Plugs — 2018–2024 Toyota Camry (2.5L) — HELD (DENSO FC16HR-Q8 / 0.031 in Spec in Companion)',
+oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Camry owner manuals print <b>no Toyota spark plug part number</b>, so no Toyota number is printed in this manual-built entry. <b>Verified manual context (2018, 2020, 2022 and 2024 books all agree):</b> the Ignition System table names the plug make for this engine as <b>DENSO FC16HR-Q8</b>, gap <b>0.031 in (0.8 mm)</b>, with the notice in Toyota\'s words — use only iridium-tipped spark plugs, and <b>do not adjust the spark plug gap</b>. Set of 4. <b>Trap:</b> the DENSO FK20HBR8 printed on the next line of the same table belongs to the 3.5L V6 — a V6 plug bought for this four-cylinder is the classic same-manual mix-up. A Toyota-number cross verified by other primary evidence belongs in a catalog entry built from that evidence; it is not re-printed here because this batch is built from owner-manual sources only. Confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-filter', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Oil Filter — 2018–2024 Toyota Camry (2.5L) — HELD',
+oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Camry owner manuals print <b>no oil filter part number</b> — the filter appears only as a scheduled-maintenance item replaced with the oil — so none is printed in this manual-built entry. <b>Why no candidate is promoted:</b> listings for this car circulate BOTH replaceable-cartridge-element and spin-on-canister families under Toyota numbers, and the owner manuals read this pass name neither form nor number, so a manual-built entry cannot settle which box to buy. <b>Discipline:</b> look at the filter actually fitted to YOUR engine (element housing vs spin-on can) before ordering anything, match the form coming off, and confirm by VIN at a Toyota parts counter. The oil itself is settled — SAE 0W-16, capacities by year in the engine-oil entry. Grey rows are placeholders only.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Cabin Air Filter — 2018–2024 Toyota Camry (2.5L) — HELD',
+oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Camry owner manuals print <b>no cabin filter part number and no element dimensions</b>, so none is printed in this manual-built entry. <b>Verified manual context:</b> Toyota calls this part the <b>air conditioning filter</b>; it lives in a filter case behind the glove box, it \'must be changed regularly to maintain air conditioning efficiency\', there may be foreign objects sitting on top of it when the case comes out, and the system must never be run without a filter installed — \'using the air conditioning system without a filter may cause damage to the system\'. The UP mark on the element faces up on refit. Measure the element coming out of YOUR car and confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: '12V Battery — 2018–2024 Toyota Camry (2.5L) — HELD (Group / CCA Not in Owner Manuals; Voltage Spec in Companion)',
+oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Camry owner manuals read this pass print <b>no BCI group size, CCA rating or Toyota battery part number</b> for this car, so none is stated in this manual-built entry. <b>Verified manual context:</b> the Electrical System table\'s battery test is a voltage reading — <b>12.3 V or higher at 68°F (20°C)</b> is the standard value, taken after turning the engine switch off, running the high beams for 30 seconds, then turning them off; below that, charge the battery — and <b>charging rates are 5 A max</b>. The label on YOUR car\'s battery governs any replacement: match group, terminal orientation, technology and CCA to the battery coming out, and confirm by VIN at a Toyota parts counter. A group size verified from a battery maker\'s own application data belongs in a catalog entry built from that evidence, not in this manual-built one. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Front Brake Pads — 2018–2024 Toyota Camry (2.5L) — HELD',
+oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Camry owner manuals print no brake pad numbers, and no Toyota catalog line pinning ONE front pad number to the US 2018–2024 2.5L was verified this pass, so none is printed in this manual-built entry. <b>Verified context:</b> the manuals\' Brakes table gives the service limit that decides replacement — <b>brake pad wear limit 0.04 in (1.0 mm)</b> — with pedal clearance 3.2 in (81 mm, 3.1 in / 79 mm TRD) and free play 0.04–0.24 in (1–6 mm). Compare pad shape, wear-sensor arrangement and hardware against the pads coming off YOUR car, and confirm by VIN at a Toyota parts counter. The system\'s fluid spec is in the brake-fluid entry. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Rear Brake Pads — 2018–2024 Toyota Camry (2.5L) — HELD',
+oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Camry owner manuals print no brake pad numbers, and no Toyota catalog line pinning a rear pad number to the US 2018–2024 2.5L was verified this pass, so none is printed in this manual-built entry. <b>Verified context:</b> the same manual wear limit governs the rear axle — <b>brake pad wear limit 0.04 in (1.0 mm)</b> — and the parking-brake arrangement differs by trim and year in this scope (pedal-type cars carry a parking brake lining wear limit of 0.04 in / 1.0 mm and a 7–12 click pedal travel spec in the same table), so identify YOUR car\'s parking-brake type before ordering rear hardware. Compare the pads coming off and confirm by VIN and side at a Toyota parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Wiper Blades — 2018–2024 Toyota Camry (2.5L: 26 in Driver / 20 in Passenger)',
+oemBrand: 'Toyota spec', oemPart: 'Driver 26 in, passenger 20 in — no rear wiper (sedan)',
+rows: [
+{ brand: 'Toyota spec', part: 'Wiper blades (26 in / 20 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Wiper blades (26 in / 20 in)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — with its sourcing stated plainly: <b>the Camry owner manuals print NO wiper blade lengths</b> — they give the replacement procedure and the wiper service position only. The sizes here, <b>26 in driver / 20 in passenger</b>, are the unanimous application figure for the 2018–2024 car across wiper-maker catalogs (Bosch and Rain-X applications agree), retailer fitment data and a Toyota dealer\'s published size guide — every source checked this pass lands on the same pair, and none lands anywhere else. <b>Traps:</b> the previous generation (2012–2017) pairs the same 26 in driver with an <b>18 in</b> passenger blade — a kit boxed for the older car leaves this windshield\'s passenger corner unswept; and some charts invent a 12 in rear blade for this car — the sedan has <b>no rear wiper</b>. Measure the blades coming off if anything looks non-standard. No verified specific listing — grey rows.'
+},
+// Batch 545: Toyota Camry 2018-2024 3.5L V6 depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Engine Oil — 2018–2024 Toyota Camry (3.5L V6 2GR-FKS: 0W-20 — 5.7 US qt With Filter)',
+oemBrand: 'Toyota spec', oemPart: 'SAE 0W-20, ILSAC GF-6A — 5.7 US qt (5.4 L) with filter / 5.6 US qt (5.3 L) without',
+rows: [
+{ brand: 'Toyota spec', part: 'Engine oil (0W-20, ILSAC GF-6A)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Engine oil (0W-20, ILSAC GF-6A)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the V6 takes a DIFFERENT oil from the four-cylinder car: the manuals\' Lubrication system section specifies <b>SAE 0W-20</b> for the 2GR-FKS (oil grade <b>ILSAC GF-6A</b> in the 2022 print; the 2020 print words the same oil as ILSAC GF-5), capacity <b>5.7 US qt (5.4 L) with filter / 5.6 US qt (5.3 L) without</b> — identical in the 2020 and 2022 manuals. If 0W-20 is unavailable, 5W-20 may be used but must be replaced with 0W-20 at the next oil change. <b>Traps:</b> never use the 2.5L car\'s 0W-16 spec on this engine, and do not carry the old 2012–2017 V6\'s (2GR-FE) 6.4 qt capacity forward — the FKS takes 5.7 qt. Change the cartridge filter (04152-YZZA1 — see its entry) with the oil. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Engine Coolant — 2018–2024 Toyota Camry (3.5L V6 2GR-FKS: Toyota Super Long Life Coolant — 9.1 US qt)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Super Long Life Coolant (00272-SLLC2) — 9.1 US qt (8.6 L) reference capacity',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Super Long Life Coolant (pink, 50/50 premix)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Super Long Life Coolant (pink, 50/50 premix)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Cooling system table specifies <b>Toyota Super Long Life Coolant</b> (or an equivalent high-quality ethylene-glycol HOAT coolant — non-silicate, non-amine, non-nitrite, non-borate) at <b>9.1 US qt (8.6 L)</b> reference capacity for the 2GR-FKS (2020 and 2022 manuals — identical). <b>Trap:</b> the 2.5L car\'s figure in the same table is 7.3 qt — a single \'Camry coolant capacity\' is wrong for one of the engines. US fill is the 50/50 premix (Canada 55/45); never use plain water alone, and never mix in a conventional green coolant. A drain-and-fill takes less than the reference capacity. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Transmission Fluid — 2018–2024 Toyota Camry (3.5L V6, 8-Speed Automatic: Toyota Genuine ATF WS — 7.9 US qt Reference)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS — 7.9 US qt (7.5 L) reference capacity',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every V6 Camry in this run has the UA80E Direct Shift 8-speed automatic, and the manuals\' Automatic transaxle table specifies <b>Toyota Genuine ATF WS</b> at <b>7.9 US qt (7.5 L)</b> for the 2GR-FKS (2020 and 2022 manuals — identical; the 2.5L car\'s figure in the same table is 7.7 qt). That is a TOTAL/reference capacity, NOT a drain-and-fill amount, which takes far less — the manual notes the capacity is a reference quantity and refers replacement to a Toyota dealer, because the level is set by a temperature-checked procedure with no dipstick. The manual\'s own notice: using a fluid other than ATF WS may cause abnormal noise or vibration, or damage the transmission. Never substitute a generic \'universal\' ATF. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Brake Fluid — 2018–2024 Toyota Camry (3.5L V6: FMVSS DOT 3 / SAE J1703 or DOT 4 / SAE J1704)',
+oemBrand: 'Toyota spec', oemPart: 'FMVSS No.116 DOT 3 or SAE J1703 / FMVSS No.116 DOT 4 or SAE J1704 brake fluid',
+rows: [
+{ brand: 'Toyota spec', part: 'DOT 3 / DOT 4 (FMVSS No.116)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'DOT 3 / DOT 4 (FMVSS No.116)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 manual\'s Brakes table prints BOTH fluid lines for this car: <b>FMVSS No.116 DOT 3 or SAE J1703</b> and <b>FMVSS No.116 DOT 4 or SAE J1704</b>; the DIY maintenance section names DOT 3 / SAE J1703 for topping up. No capacity is printed (fill to the reservoir MAX line). The same table gives the brake pad wear limit: <b>0.04 in (1.0 mm)</b>. DOT 3 and DOT 4 mix with each other; <b>DOT 5 silicone fluid must never go in this car</b>. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'A/C Refrigerant — 2018–2024 Toyota Camry (3.5L V6: HFO-1234yf (R1234yf), ND-OIL 12 — Charge Per Underhood Label)',
+oemBrand: 'Toyota spec', oemPart: 'HFO-1234yf (R1234yf) — compressor oil ND-OIL 12 only; charge amount on the underhood label',
+rows: [
+{ brand: 'Toyota spec', part: 'HFO-1234yf (R1234yf)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'HFO-1234yf (R1234yf)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the refrigerant TYPE is verified, the charge is not printed, on purpose: Toyota service information for the XV70 is explicit that this car\'s system is <b>HFO-1234yf (R1234yf)</b> — its parts and oil are NOT compatible with HFC-134a systems, and the only compressor oil is <b>ND-OIL 12</b> (ND-OIL 8 is the R134a oil) — and Toyota Tech Tip T-TT-0552-19 lists the 2018–2020 Camry among Toyota\'s 1234YF HVAC systems. The system is shared across this generation\'s engines, so the type covers the V6. <b>Held honestly on the amount:</b> the owner manuals print NO refrigerant type or charge (their Specifications end at light bulbs), and secondary charge figures CONFLICT (450–500 g charts vs a 580–640 g service-data compilation) — so no gram figure is published here. <b>The underhood A/C label on your car is the authority</b> for the charge weight; A/C service is certified-technician work — recover and recharge by weight, never top off by pressure guesswork. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Fuel — 2018–2024 Toyota Camry (3.5L V6: Unleaded 87+ — 16.0 gal Tank, FWD Only)',
+oemBrand: 'Toyota spec', oemPart: 'Unleaded gasoline, 87 (RON 91) or higher — 16.0 US gal (60.6 L) tank',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuel (87 AKI unleaded)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuel (87 AKI unleaded)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Fuel table requires <b>unleaded gasoline only, octane rating 87 (Research Octane Number 91) or higher</b> — regular unleaded is the specified fuel for this V6; premium is not required. Tank capacity: the V6 was sold <b>front-wheel drive only</b>, so the only figure that applies to it is the 2WD figure, <b>16.0 gal (60.6 L)</b> (2022 manual). <b>Traps:</b> the 14.4 gal (54.5 L) tank in the same table belongs to the four-cylinder AWD cars, and the 14.5 gal L-grade tank (2018–2020 manuals) belongs to a discontinued four-cylinder grade — neither was ever a V6 tank; marketing/EPA listings that round the big tank to 15.8 gal are not the manual figure. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Tires — 2018–2024 Toyota Camry (3.5L V6: 235/45R18 / 235/40R19 — TRD 33 psi, Others 35 psi)',
+oemBrand: 'Toyota spec', oemPart: '235/45R18 94V — 35 psi · 235/40R19 92V — 35 psi · TRD 235/40R19 96Y — 33 psi (front/rear, cold)',
+rows: [
+{ brand: 'Toyota spec', part: 'Tire (match size on tire pressure label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Tire (match size on tire pressure label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manual\'s Tires and wheels (2WD) tables are not split by engine, but the V6 grades (XLE V6, XSE V6, TRD) are the cars that carry its big-wheel types: <b>Type C 235/45R18 94V</b> on 18×8J and <b>Type D 235/40R19 92V</b> on 19×8J, both at <b>35 psi (240 kPa)</b> front and rear cold, and the <b>TRD\'s Type F 235/40R19 96Y</b> on 19×8½J at <b>33 psi (230 kPa)</b> — same size as Type D, different load index and pressure (2022 manual). <b>Honest limit:</b> the manual table does not name which grade takes which type — the tire pressure label on YOUR car governs. The 16-inch and 17-inch types in the same tables belong to four-cylinder grades. The spare is a compact temporary at 60 psi (see the spare-tire-kit entry), and wheel torque has its own entry (lug-nuts). No verified specific listing — grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Spare Tire — 2018–2024 Toyota Camry (3.5L V6: Compact Spare T155/70D17 110M — 60 psi)',
+oemBrand: 'Toyota spec', oemPart: 'T155/70D17 110M compact spare on 17×4T — 60 psi (420 kPa)',
+rows: [
+{ brand: 'Toyota spec', part: 'Spare tire (T155/70D17)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Spare tire (T155/70D17)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every tire type in the 2022 manual\'s 2WD tables pairs its road tire with the same compact spare: <b>T155/70D17 110M</b> on a 17×4T wheel at <b>60 psi (420 kPa)</b> cold — the V6 cars included. <b>Spare pressure is 60 psi</b> — far above the road tires\' 33–35 psi, which is why a \'correct-looking\' 35 psi spare is in fact nearly flat for its job. It is a temporary-use tire for emergency use. Check its pressure and age whenever the road tires are serviced. Wheel nut torque on the spare is the same 76 ft·lbf (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Lug Nuts / Wheel Nuts — 2018–2024 Toyota Camry (3.5L V6: Torque 76 ft·lbf / 103 N·m)',
+oemBrand: 'Toyota spec', oemPart: 'Wheel nut tightening torque 76 ft·lbf (103 N·m, 10.5 kgf·m)',
+rows: [
+{ brand: 'Toyota spec', part: 'Lug nuts (torque 76 ft·lbf)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Lug nuts (torque 76 ft·lbf)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every tire type table in the 2022 manual prints the same wheel nut torque for this car: <b>76 ft·lbf (103 N·m, 10.5 kgf·m)</b>, road wheels and compact spare alike. Tighten evenly in a crisscross sequence and re-check after the first miles. The lug nut\'s own Toyota part number is not published in the owner manuals, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Key Fob (Smart Key) Battery — 2018–2024 Toyota Camry (3.5L V6: CR2032)',
+oemBrand: 'Toyota spec', oemPart: 'Lithium battery CR2032',
+rows: [
+{ brand: 'Toyota spec', part: 'CR2032 lithium battery', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'CR2032 lithium battery', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'From the manuals\' DIY maintenance sections (verified for this generation in this catalog\'s Batch 515 pass): both the smart key and the non-smart-key remote take a <b>lithium battery CR2032</b>, + terminal up — no split in this scope, and the key is shared across this generation\'s engines. Buy the code printed on the cell you take out if yours differs. No reprogramming is needed after a battery swap. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Exterior Light Bulbs — 2018–2024 Toyota Camry (3.5L V6: W5W / 7444NA / WY21W / 921 — Rest LED)',
+oemBrand: 'Toyota spec', oemPart: 'Front side marker W5W (5W), front turn/parking 7444NA (28/8W), rear turn WY21W (21W), rear side marker W5W, back-up 921 (16W)',
+rows: [
+{ brand: 'Toyota spec', part: '7444NA front turn signal bulb (28/8W)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: '7444NA front turn signal bulb (28/8W)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'From the 2022 manual\'s Light bulbs table: <b>front side marker (bulb type) W5W 5W, front turn signal/parking (bulb type) 7444NA 28/8W, rear turn signal (bulb type) WY21W 21W, rear side marker (bulb type) W5W 5W, back-up (bulb type) 921 16W</b> — and the table\'s own note: <b>\'Light bulbs not listed in this table are LED bulbs,\'</b> so the headlamps and taillamps are LED units with no bulb to buy. The lamp set is shared across this generation\'s engines. Replace bulbs only with the specified wattage. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Engine Specifications — 2018–2024 Toyota Camry (2GR-FKS — 3,456 cc / 94.0 × 83.0 mm)',
+oemBrand: 'Toyota spec', oemPart: '2GR-FKS — 6-cylinder V type, 4-cycle gasoline; bore × stroke 3.70 × 3.27 in (94.0 × 83.0 mm); displacement 210.9 cu in (3,456 cm³)',
+rows: [
+{ brand: 'Toyota spec', part: 'Engine specifications (2GR-FKS)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Engine specifications (2GR-FKS)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 manual\'s Engine table names this engine\'s hard dimensions outright: <b>model 2GR-FKS; type: 6-cylinder V type, 4-cycle, gasoline; bore × stroke 3.70 × 3.27 in (94.0 × 83.0 mm); displacement 210.9 cu in (3,456 cm³); valve clearance and drive belt tension both automatic adjustment</b>. <b>Honest sourcing on output:</b> the owner manuals print <b>no horsepower, torque or compression ratio</b> — Toyota\'s published ratings for this engine in the Camry are <b>301 hp @ 6,600 rpm and 267 lb-ft @ 4,700 rpm</b> with an <b>11.8:1</b> compression ratio (Toyota pressroom / 2018 Camry release), presented here as published ratings, not manual specs. <b>Contrast:</b> this is the D-4S dual-injection FKS — not the earlier 2GR-FE, whose oil capacity (6.4 qt) and plug (SK16HR11 family) do not carry over. Use this entry to confirm WHICH 3.5L V6 a Camry has before ordering from any other entry. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Washer Fluid — 2018–2024 Toyota Camry (3.5L V6: Water or Washer Fluid With Antifreeze — EPS Car, No Power-Steering Fluid)',
+oemBrand: 'Toyota spec', oemPart: 'Water or washer fluid containing antifreeze (for winter use); owner manuals print no reservoir capacity',
+rows: [
+{ brand: 'Toyota spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' DIY table specifies <b>\'Water or washer fluid containing antifreeze (for winter use)\'</b> and prints <b>no reservoir capacity and no Toyota part number</b>, so none is stated here — fill to the mark on YOUR car\'s tank. <b>Why this entry rides in place of a power-steering entry:</b> this car has <b>electric power steering (EPS)</b> — the manuals\' Specifications Steering section lists only free play (less than 1.2 in / 30 mm) and the DIY engine-compartment item list has no power-steering reservoir, so there is no power-steering fluid to buy for this car, at any engine. Use a winter-rated fluid where temperatures freeze and never run the washers dry against a frozen windshield. No verified specific listing — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Spark Plugs — 2018–2024 Toyota Camry (3.5L V6: DENSO FK20HBR8 / Toyota 90919-01263 — Set of 6)',
+oemBrand: 'Toyota (OEM)', oemPart: '90919-01263 — DENSO FK20HBR8, set of 6, gap 0.031 in (0.8 mm)',
+rows: [
+{ brand: 'Toyota (OEM)', part: '90919-01263 / DENSO FK20HBR8 (set of 6)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '90919-01263 / DENSO FK20HBR8 (set of 6)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — set of 6, iridium-tipped. The manuals\' Ignition system tables name the plug make for the 2GR-FKS outright: <b>DENSO FK20HBR8</b>, gap <b>0.031 in (0.8 mm)</b>, with the notice \'Use only iridium-tipped spark plugs. Do not adjust spark plug gap\' (2020 and 2022 manuals — identical). Toyota\'s own Fast Moving Parts Catalog chart numbers it <b>90919-01263</b> (FK20HBR8, 2GR-FKS V6, 2018-). <b>Traps:</b> 90919-01290 — listed for this engine by one secondary compilation — is the 2.5L plug number Toyota rejects for that car too; do not order it. The four-cylinder\'s FC16HR-Q8 does not fit this engine. And the V6\'s plug interval is <b>60,000 miles</b> — half the four-cylinder\'s 120,000 — with the rear bank under the intake manifold. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Oil Filter — 2018–2024 Toyota Camry (3.5L V6: Cartridge Element 04152-YZZA1 — NOT the 2.5L Spin-On)',
+oemBrand: 'Toyota (OEM)', oemPart: '04152-YZZA1 (cartridge element)',
+rows: [
+{ brand: 'Toyota (OEM)', part: '04152-YZZA1 (cartridge element)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '04152-YZZA1 (cartridge element)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — cartridge element in a reusable housing: Toyota <b>04152-YZZA1</b>, from Toyota\'s own Genuine oil filter application chart, which lists the 2GR V6 line under this element (maker OE data agrees — Blue Print\'s ADT32120 cross names the 2018–2023 2GR-FKS under OE 04152-YZZA1). <b>The big trap of this generation:</b> the 2.5L and Hybrid cars take the SPIN-ON 90915-YZZN1 — it does NOT fit the V6, which keeps the cartridge-and-housing design. <b>Disclosed honestly:</b> Toyota\'s parts catalog dual-lists both filters against all three XV70 engines, so confirm the housing style on YOUR car before ordering — a cartridge housing under the engine settles it. The owner manuals print no filter number, so the number rests on the Toyota chart / maker verification stated here. Fit a new cap O-ring with the element. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Engine Air Filter — 2018–2024 Toyota Camry (3.5L V6: 17801-F0050 — Shared With the 2.5L)',
+oemBrand: 'Toyota (OEM)', oemPart: '17801-F0050',
+rows: [
+{ brand: 'Toyota (OEM)', part: '17801-F0050', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '17801-F0050', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — panel filter: Toyota <b>17801-F0050</b>, the same element this catalog verifies for the 2018–2024 Camry 2.5L gas car — the V6 breathes through the same airbox. <b>Trap:</b> the Hybrid\'s element, 17801-F0020 (and its alternate 17801-77050), belongs to the hybrid\'s own airbox and does NOT fit the gas cars, V6 included. Panel element in the engine-bay airbox; inspect sooner on dusty roads and match the element coming out. The owner manuals print no filter number; the number rests on the Toyota catalog verification carried in this catalog\'s Camry entries. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Cabin Air Filter — 2018–2024 Toyota Camry (3.5L V6: 87139-0E040)',
+oemBrand: 'Toyota (OEM)', oemPart: '87139-0E040',
+rows: [
+{ brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '87139-0E040', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — behind the glove box: Toyota <b>87139-0E040</b>, the one cabin number for every XV70 Camry — this catalog carries it verified on both the general and the Hybrid-motor Camry entries, and the V6 shares the same cabin and HVAC case. The manuals cover the \'air conditioning filter\' (it must be changed regularly, and the system must always run with a filter installed) but print no part number; the number rests on the Toyota catalog verification stated here. <b>Trap:</b> the previous car\'s 87139-07010 does not fit this generation. A clogged element cuts HVAC airflow before it smells — replace on the maintenance schedule and sooner in dusty or smoky use. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: '12V Battery — 2018–2024 Toyota Camry (3.5L V6) — HELD (Group / CCA Not in Owner Manuals; Voltage Spec Verified)',
+oemBrand: 'Toyota spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Toyota spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no BCI group size, CCA figure or Toyota battery part number is printed for this car in any owner manual read — the Electrical system table (2022 manual) gives only the battery\'s <b>specific voltage reading: 12.3 V or higher at 68°F (20°C)</b> (checked after the 30-second high-beam load procedure) and <b>charging rates of 5 A max</b>. Those verified figures are what this entry publishes; a group size copied from a retailer fitment guide would be a guess dressed as a spec, so none is printed. Match the group, CCA and terminal layout printed on the battery coming out of YOUR car before buying. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Front Brake Pads — 2018–2024 Toyota Camry (3.5L V6) — HELD (No Pad Number in Owner Manuals; Wear Limit Verified)',
+oemBrand: 'Toyota (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the owner manuals print no brake pad part numbers for this car, and no Toyota-catalog pad number for the V6 was primary-verified this pass — the V6 cars run larger front brakes than the 2.5L cars, so the four-cylinder/Hybrid pad numbers in this catalog must NOT be borrowed for this engine. <b>Verified context:</b> the 2022 manual\'s Brakes table gives the pad wear limit as <b>0.04 in (1.0 mm)</b> and the brake-fluid lines carried in this batch\'s brake-fluid entry (DOT 3 / SAE J1703 or DOT 4 / SAE J1704). Measure the pads on the car against that limit, and match any replacement to the pads and calipers coming off until a Toyota-catalog number is verified for this entry. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
+title: 'Wiper Blades — 2018–2024 Toyota Camry (3.5L V6: 26 in Driver / 20 in Passenger)',
+oemBrand: 'Toyota spec', oemPart: '26 in driver / 20 in passenger (no rear wiper — sedan)',
+rows: [
+{ brand: 'Toyota spec', part: 'Wiper blades (26 in / 20 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Wiper blades (26 in / 20 in)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Application-data entry, sourced honestly: the owner manuals give the replacement procedure and the service-position steps but print NO blade lengths. The sizes here — <b>26 in driver / 20 in passenger</b> for 2018–2024, no rear wiper (sedan) — are unanimous across wiper-maker and dealer application data (Bosch/Rain-X applications and dealer size guides), as verified for this generation in this catalog\'s Batch 515 pass; the blade set is shared across this generation\'s engines, V6 included. Measure the blades coming off your car if yours differ, and match the connector type against your old blades. No verified specific listing in this entry — grey rows.'
+},
+// Batch 724: Toyota Camry 2026 Hybrid — built 2026-12-11.
+{
+partId: 'engine-specs', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine and Hybrid System — 2026 Toyota Camry Hybrid (High-Voltage DC/AC + 12V; Engine Code HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Hybrid gasoline engine — code/output HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Hybrid engine (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Hybrid engine (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Official 2026 Camry Warranty and Maintenance Guide 26-TCS-20203, inside front cover: <b>high-voltage DC and AC systems plus a 12-volt system</b>, orange wiring/connectors, service plug under right side of rear seat, inverter unit and hybrid battery assembly; Class D extinguisher for vehicle fire. Owner manual OM06147U (North America, 573 pp. reproduced) contents p.163: EV drive mode p.182, <b>hybrid transmission p.184</b>, Safety Sense 3.0. This batch is scoped <b>motor Hybrid, 2026 only</b> — no gasoline-only or V6 book was used. Specifications pages were not obtained legibly in this pass, so engine code, displacement, output and FWD/AWD equipment by VIN are <b>HELD / NEEDS CONFIRMATION</b>, not borrowed from 2025. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Toyota Camry Hybrid (Emission-Warranty Chart Item; Plug Type HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Spark plugs — type/gap HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Spark plugs (set of 4, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Spark plugs (set of 4, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide maintenance chart pp.43-45: spark plugs <b>R in the 105,000-150,000 chart with footnote 6</b> — service required under Emission Control Warranty terms; explanation p.48: install new plugs <b>of the same type as originally equipped</b>, qualified technician. Exact column alignment in the reproduced chart and the owner-manual plug line were not obtained legibly, so interval column, DENSO type, gap and torque are <b>HELD — NEEDS CONFIRMATION</b> before quoting; no 2018-2024 or 2025 plug carried over. Price a set of 4, counterfeit floor on any hunt. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Toyota Camry Hybrid (Frequent Chart Replacement; Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Cabin air filter — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Cabin air filter (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Cabin air filter (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide charts pp.40-44 list cabin air filter <b>R five times in each 50,000-mile chart block</b>; p.46: replace at specified intervals, heavy traffic, dirt roads, urban/desert/dusty areas may reduce lifespan and require more frequent replacement. Reproduced column positions were not used to print a precise mileage here — confirm the chart in the glovebox book. Number, carbon vs particle HELD. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Coolant — 2026 Toyota Camry Hybrid (Toyota Super Long-Life, 100,000 mi First)',
+oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine Super Long-Life Coolant — capacity HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Toyota Super Long-Life coolant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Toyota Super Long-Life coolant', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide p.42 footnote 3: <b>initial engine/intercooler coolant (if applicable) replacement at 100,000 miles/120 months, then every 50,000 miles/60 months</b>. P.47 chemistry: Toyota Genuine Super Long-Life or similar high-quality <b>non-silicate, non-amine, non-nitrate, non-borate ethylene-glycol with long-life hybrid organic acid technology</b> (low phosphates + organic acids); check see-through reservoir and hose connections. <b>Traps:</b> intercooler wording is if-applicable — no intercooler claimed for this car; inverter circuit is separate with a later first change. Capacity, mix, bottle number HELD. Grey rows.'
+},
+{
+partId: 'ev-system-coolant', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Inverter Coolant — 2026 Toyota Camry Hybrid (Separate Circuit, 150,000 mi First)',
+oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine Super Long-Life Coolant — capacity HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Toyota Super Long-Life coolant (inverter circuit)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Toyota Super Long-Life coolant (inverter circuit)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide p.45 footnote 5: <b>initial inverter/intercooler coolant (if applicable) replacement at 150,000 miles/180 months, then every 50,000 miles/60 months</b> — not the engine circuit 100,000-mile first change. P.47 same named Super Long-Life chemistry and see-through reservoirs (plural). High-voltage precautions inside front cover apply around the inverter. Capacity, reservoir/cap, bleed routine and pump HELD; do not quote one coolant quantity for both circuits. Grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Rear Differential Oil — 2026 Toyota Camry Hybrid (If Applicable Only; Fluid HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Rear differential oil — type/capacity HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Rear differential oil (if equipped, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Rear differential oil (if equipped, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide charts pp.40-44: rear differential oil <b>(if applicable)</b> inspected in normal chart; special operating conditions (towing, car-top carrier, heavy loading) show <b>R then I</b> in the 55,000-100,000 and 105,000-150,000 blocks pp.42/44. P.46: inspect each differential for leakage, refer to owner manual for fluid specifications. <b>Design split:</b> whether your car has this unit (FWD vs AWD) <b>NEEDS CONFIRMATION</b> by VIN — do not sell rear oil for a car without it, and do not assume gear oil vs ATF. Type/capacity HELD. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Transmission — 2026 Toyota Camry Hybrid (Sealed-Component Leak Check; Code HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Hybrid transmission — code/number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Hybrid transmission (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Hybrid transmission (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Owner manual contents p.163: <b>hybrid transmission p.184</b>, EV drive mode p.182. Guide pp.41/45 footnote 1: inspect <b>sealed transmissions, transfer cases and differentials for leakage</b>; suspected sealed-component leakage, Toyota dealer inspection recommended. P.49 transaxle/transmission fluid inspect or replace at specified intervals, check leakage. Existing catalog transmission-fluid entry covers fluid — this is the assembly. Code, cooler, mounts, FWD/AWD interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Toyota Camry Hybrid (Visual 5,000 mi, Thickness 30,000; Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Front pads — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Front brake pads (axle set, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Front brake pads (axle set, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide footnote 2 pp.41/42/45: brake linings/pads/discs <b>visually inspect every 5,000 miles, inspect thickness and disc runout every 30,000 miles</b>. P.46: pads for excessive wear, discs for runout, excessive wear and fluid leakage. Hybrid regenerative braking does not remove friction-brake inspection. Pad shape, hardware, wear sensor and trim/wheel split HELD by VIN; price an axle set. Grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Toyota Camry Hybrid (Visual 5,000 mi, Thickness 30,000; Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Rear pads — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Rear brake pads (axle set, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Rear brake pads (axle set, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Same guide standard pp.41/46: visual every <b>5,000 miles</b>, thickness and disc runout every <b>30,000 miles</b>, replace deteriorated/damaged parts, qualified technician. Owner manual contents p.163 lists <b>parking brake p.189 and Brake Hold p.192</b> — parking-brake design and service mode were not obtained, so actuator/shoe claims HELD and <b>NEEDS CONFIRMATION</b> before a rear job. Number HELD, axle set. Grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Toyota Camry Hybrid (Runout Every 30,000 mi; Size HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Front discs — diameter/number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Front brake rotors (pair, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Front brake rotors (pair, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide pp.41/46: disc <b>runout, excessive wear and fluid leakage</b> checked, thickness/runout inspection every 30,000 miles. No diameter, thickness limit or wheel-size split on pages obtained — wheel/trim equipment must not be guessed into a rotor. Numbers HELD by VIN, price a pair. Grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Toyota Camry Hybrid (Runout Every 30,000 mi; Size HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Rear discs — diameter/number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Rear brake rotors (pair, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Rear brake rotors (pair, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide pp.41/46 disc standard as front. Rear parking-brake integration not obtained (manual parking brake p.189 by contents only), so hat/actuator design <b>NEEDS CONFIRMATION</b>. Diameter, minimum thickness, numbers HELD. Price a pair. Grey rows.'
+},
+{
+partId: 'brake-hose', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Brake Lines and Hoses — 2026 Toyota Camry Hybrid (Chart Inspection; Numbers HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Brake hoses/lines — numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Brake hose (each position, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Brake hose (each position, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide charts pp.40-44 brake lines and hoses inspected repeatedly; p.46: proper installation, <b>chafing, cracks, deterioration and leakage</b>, replace deteriorated/damaged parts, qualified technician. Position lengths, brackets, hard lines HELD by VIN — state corner. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Toyota Camry Hybrid (Level/Condition Inspected; Specification HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Brake fluid — DOT spec HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Brake fluid (specification by manual/VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Brake fluid (specification by manual/VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide footnote 1 pp.41/42/45: inspect <b>brake fluid level/condition</b> with all fluid levels, and cooling systems level/condition/freezing point. The owner-manual specification page was not obtained in this pass, so DOT grade is <b>HELD</b> rather than borrowed from another year or a dealer summary. Capacity and bleed routine (hybrid system) HELD. Grey rows.'
+},
+{
+partId: 'ball-joint', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Ball Joints and Dust Covers — 2026 Toyota Camry Hybrid (Dirt-Road Every-Visit Check)',
+oemBrand: 'Toyota spec', oemPart: 'Ball joints — numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Ball joint (each position, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Ball joint (each position, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide p.46: suspension and steering linkage ball joints for <b>looseness and damage</b>, all dust covers for deterioration/damage. Special conditions pp.41/42/44: dirt or dusty roads, ball joints and dust covers inspected <b>at every 5,000-mile column</b> shown. Integrated-arm vs separate joint <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
+},
+{
+partId: 'cv-axle', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Drive Shafts and Boots — 2026 Toyota Camry Hybrid (Boots, Clamps, Re-Torque Items)',
+oemBrand: 'Toyota spec', oemPart: 'Drive shafts — numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Drive shaft / CV axle (each side, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Drive shaft / CV axle (each side, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide p.46 drive shaft: replace deteriorated/damaged parts, <b>repack grease if necessary</b>, re-torque drive shaft nuts or bolts, boots and clamps for cracks/deterioration/damage. Charts: boots inspected, nuts/bolts <b>T (if applicable)</b>; dirt-road special conditions tighten/inspect every column pp.41-44. Front vs any rear shafts and FWD/AWD fitment <b>NEEDS CONFIRMATION</b> by VIN; torque values HELD. Grey rows.'
+},
+{
+partId: 'steering-rack', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Steering Gear — 2026 Toyota Camry Hybrid (Leak Inspection; Assist Type HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Steering gear — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Steering gear (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Steering gear (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide p.48: steering gear <b>inspect for signs of leakage</b>, repair immediately if found; charts pp.40-44 steering gear inspected repeatedly. Footnote 1 says power steering fluid <b>(if equipped)</b> — assist type was not proven on pages obtained, so no pump or fluid is sold here; electric vs hydraulic <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'tie-rod-end', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Steering Linkage and Boots — 2026 Toyota Camry Hybrid (Freeplay, Bending, Boot Checks)',
+oemBrand: 'Toyota spec', oemPart: 'Steering linkage — numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Tie rod / linkage part (each side, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Tie rod / linkage part (each side, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide p.48: vehicle stopped, check <b>excessive freeplay in steering wheel</b>; linkage for bending/damage, dust boots for deterioration, cracks and damage. Dirt-road special conditions inspect every column pp.41-44. Inner/outer split, thread and alignment specs HELD. Grey rows.'
+},
+{
+partId: 'muffler', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Exhaust Pipes, Muffler and Mountings — 2026 Toyota Camry Hybrid',
+oemBrand: 'Toyota spec', oemPart: 'Exhaust/muffler — numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Muffler or exhaust pipe (each section, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Muffler or exhaust pipe (each section, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide p.47: visually inspect <b>exhaust pipes, muffler and hangers</b> for cracks, deterioration and damage; start engine and listen carefully for exhaust gas leakage; tighten connections or replace parts. Hybrid engine may not run on demand — service-mode detail HELD. Section, gaskets, hangers by VIN. Grey rows.'
+},
+{
+partId: 'fuel-tank', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Fuel Tank, Band and Lines — 2026 Toyota Camry Hybrid (Capacity HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Fuel tank — capacity/number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuel tank (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuel tank (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide charts pp.40-44: fuel lines and connections, <b>fuel tank band and fuel tank, vapor vent system hoses</b> inspected; p.48 corrosion, damage, cracks, loose or leaking connections. Hawaii-only EFI tank additive is a chart P item — not a mainland requirement claimed here. Capacity, pump, sender, FWD/AWD tank split <b>HELD / NEEDS CONFIRMATION</b> (specifications page not obtained). Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Fuel Tank Cap and Gasket — 2026 Toyota Camry Hybrid (Real Cap, Not Capless)',
+oemBrand: 'Toyota spec', oemPart: 'Fuel tank cap — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuel tank cap with gasket (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuel tank cap with gasket (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Owner manual contents p.163: <b>opening the fuel tank cap p.205</b> — this car is documented with a cap section, not sold as capless. Guide p.48: fuel tank cap gasket visually inspect for <b>cracks, deterioration and damage</b>, replace if necessary; charts inspect cap gasket with fuel system. Cap/gasket numbers and tether HELD; no universal cap claim. Grey rows.'
+},
+{
+partId: 'radiator', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Radiator — 2026 Toyota Camry Hybrid (Blockage and Hose Checks; Number HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Radiator — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Radiator (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Radiator (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide p.48 radiator/condenser/intercooler (if applicable): damage or <b>blockage by leaves, dirt or insects</b>, hoses for leaks, corrosion and installation, clean if necessary. Engine and inverter coolant circuits are separate in the guide (pp.42/45) — which heat exchanger serves which circuit <b>NEEDS CONFIRMATION</b> by VIN/diagram before ordering. Grey rows.'
+},
+{
+partId: 'ac-condenser', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'A/C Condenser — 2026 Toyota Camry Hybrid (Front-Stack Blockage Check)',
+oemBrand: 'Toyota spec', oemPart: 'Condenser — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C condenser (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C condenser (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide p.48 same front-stack inspection: damage, blockage, hose leaks/corrosion/installation. Refrigerant type, charge, compressor oil and desiccant integration were not on pages obtained and are <b>HELD</b> — hybrid electric-compressor oil must never be guessed. Grey rows.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'HEV Battery Cooling Intake Filter — 2026 Toyota Camry Hybrid (Inspect and Clean)',
+oemBrand: 'Toyota spec', oemPart: 'Battery cooling intake filter — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Hybrid battery intake filter (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Hybrid battery intake filter (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide charts pp.40-44: <b>HEV battery cooling intake filter I and C items</b> through every chart block; p.48: clean at specified intervals, owner-manual hybrid battery air intake vent procedure. This is a cleaned intake filter first, not automatically a throwaway cabin filter — condition decides. Exact columns, location detail and number HELD. Grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Battery Assembly — 2026 Toyota Camry Hybrid (High Voltage; Service Plug)',
+oemBrand: 'Toyota spec', oemPart: 'Hybrid battery — number/chemistry HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Hybrid battery assembly (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Hybrid battery assembly (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide inside front cover: high-voltage DC/AC, <b>do not touch service plug under right side of rear seat</b>, orange wiring, potassium hydroxide electrolyte warning in an accident, Class D extinguisher. Cooling intake filter service pp.40-48 is the routine item. Chemistry, voltage, capacity, modules and warranty terms HELD from pages read — qualified high-voltage work only. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: '12-Volt Battery — 2026 Toyota Camry Hybrid (Slow Charge 5 A or Less; Group HELD)',
+oemBrand: 'Toyota spec', oemPart: '12-volt battery — group/CCA HELD',
+rows: [
+{ brand: 'Toyota spec', part: '12-volt battery (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: '12-volt battery (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Owner manual p.392 read directly: turn power off before disconnecting; reconnected vehicle returns to prior power-switch mode; <b>only slow charge, 5 A or less — battery may explode if charged quicker</b>; charge in open area, sulfuric acid/hydrogen warnings, do not disconnect negative terminal on body side. Location, case size, Ah/CCA and venting were not on the page obtained, so <b>HELD</b> — dealer summaries for other production books not imported. Grey rows.'
+},
+{
+partId: 'tire', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Toyota Camry Hybrid (18/19-Inch Low Profile Noted; Sizes HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Per tire and loading label — sizes HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Tire (each, per door label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Tire (each, per door label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Owner manual p.394 read directly: treadwear indicators (TWI), uneven wear, spare condition/pressure if not rotated; replace for indicators, cuts/splits/cracks exposing fabric, bulges, repeated flats; <b>any tire over 6 years checked by qualified technician</b>; <b>low profile 18-inch and 19-inch tires</b> wear more rapidly and grip less on snow/ice than standard; replacement max load greater than half the greater GAWR. Guide: rotate every chart visit, p.49 pressure/damage/uneven wear. Exact sizes/pressures HELD — door label governs. Grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Spare Tire — 2026 Toyota Camry Hybrid (Check Condition and Pressure; Type HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Spare — type/size HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Spare tire and wheel (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Spare tire and wheel (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.394: <b>check spare tire condition and pressure if not rotated</b>; guide p.49: if equipped with a spare, check condition and pressure. Wording is conditional in the guide, so compact vs full-size vs kit by trim <b>NEEDS CONFIRMATION</b> — no size or pressure borrowed. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Toyota Camry Hybrid (Inspected Every Chart Visit; Lengths HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Wiper blades — lengths HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Wiper blades (pair, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Wiper blades (pair, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide charts pp.40-44: wiper blades <b>I at every 5,000-mile column</b>; p.49 no cracking, splitting, wear, contamination or deformation, clear windshield without streaking or skipping. Manual contents p.163 wipers and washer p.200. Lengths, connector, beam vs conventional HELD. Grey rows.'
+},
+{
+partId: 'key-fob', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Immobilizer Key — 2026 Toyota Camry Hybrid (Two Masters, Aluminum Tag, Restricted Codes)',
+oemBrand: 'Toyota spec', oemPart: 'Electronic key — number/frequency HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Electronic key (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Electronic key (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide pp.7-8: immobilizer code must match or ignition/fuel disabled; <b>two master keys and aluminum key-code tag</b> at purchase; fully functional replacement needs a master key, door-only copy can use tag; codes restricted to Toyota dealer or certain bonded/registered locksmiths; all masters lost, immobilizer reprogram utility. Key battery type was not obtained — HELD, read the old cell. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Fuses — 2026 Toyota Camry Hybrid (Ratings HELD; High-Voltage Boundary)',
+oemBrand: 'Toyota spec', oemPart: 'Fuses — ratings HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuse assortment (set, match box label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuse assortment (set, match box label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide warranty text lists fuse replacement among owner maintenance examples, and inside front cover sets the boundary: <b>do not touch or attempt to remove/replace high-voltage orange wiring and connectors</b>. Fuse box charts/amperages were not obtained in this pass, so ratings HELD; match box label, never uprate, 12-volt side only. Grey rows.'
+},
+// Batch 784: Toyota Camry Hybrid 2025 — built 2026-12-11.
+{
+partId: 'engine-specs', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Toyota Camry Hybrid (A25A-FXS, Front and Rear Motors, Hybrid Battery)',
+oemBrand: 'Toyota spec', oemPart: 'A25A-FXS, 2,487 cc, 87.5 x 103.4 mm; front motor 100 kW; rear motor (AWD) 30 kW; hybrid battery Li-ion 251.6 V',
+rows: [
+{ brand: 'Toyota spec', part: 'A25A-FXS, 2,487 cc, 87.5 x 103.4 mm; front motor 100 kW; rear motor (AWD) 30 kW; hybrid battery Li-ion 251.6 V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A25A-FXS, 2,487 cc, 87.5 x 103.4 mm; front motor 100 kW; rear motor (AWD) 30 kW; hybrid battery Li-ion 251.6 V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.485: <b>engine model A25A-FXS, 4-cylinder in line, 4-cycle gasoline, bore and stroke 3.44 x 4.07 in (87.5 x 103.4 mm), displacement 151.8 cu in (2,487 cc), valve clearance automatic adjustment</b>. P.486: <b>front traction motor permanent magnet synchronous, maximum output 100 kW, maximum torque 153.4 ft-lbf (208 N-m); rear motor (AWD models) permanent magnet synchronous, 30 kW, 62 ft-lbf (84 N-m); hybrid battery lithium-ion, 3.7 V per cell, 4.0 Ah, 68 cells, nominal voltage 251.6 V</b>. <b>Fences:</b> 2025 US Camry is hybrid-only — the 2018-2024 gas 2.5L A25A-FKS and 3.5L V6 cars are different engines, and no gas-only 2025 US Camry exists to copy numbers from. Net system horsepower is not printed in the pages read and is HELD from this source. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Engine Coolant — 2025 Toyota Camry Hybrid (Super Long Life, 6.4 Qt)',
+oemBrand: 'Toyota spec', oemPart: 'Toyota Super Long Life Coolant — engine circuit 6.4 qt (6.1 L)',
+rows: [
+{ brand: 'Toyota spec', part: 'Toyota Super Long Life Coolant — engine circuit 6.4 qt (6.1 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Toyota Super Long Life Coolant — engine circuit 6.4 qt (6.1 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.488: <b>cooling system capacity, gasoline engine 6.4 qt (6.1 L, 5.4 Imp qt); coolant type Toyota Super Long Life Coolant or similar high-quality ethylene glycol-based non-silicate, non-amine, non-nitrite and non-borate coolant with long-life hybrid organic acid technology; do not use plain water alone</b>. P.389 (US): <b>pre-mixed 50 percent coolant and 50 percent deionized water</b>; reservoir level between F and L when cold (p.388). <b>Trap:</b> the 2018-2024 Hybrid engine fill in the live catalog is a different generation figure — do not top this car to an older number. The power control unit circuit is a separate 1.9 qt circuit (separate entry). Change interval is in the separate maintenance guide, not printed in this book — HELD from this source. Grey rows.'
+},
+{
+partId: 'ev-system-coolant', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Inverter / Power Control Unit Coolant — 2025 Toyota Camry Hybrid (Separate Circuit, 1.9 Qt)',
+oemBrand: 'Toyota spec', oemPart: 'Toyota Super Long Life Coolant — power control unit circuit 1.9 qt (1.8 L)',
+rows: [
+{ brand: 'Toyota spec', part: 'Toyota Super Long Life Coolant — power control unit circuit 1.9 qt (1.8 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Toyota Super Long Life Coolant — power control unit circuit 1.9 qt (1.8 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.488: <b>power control unit coolant capacity 1.9 qt (1.8 L, 1.6 Imp qt)</b>, same coolant type as the engine circuit (Super Long Life or the printed equivalent specification). P.388: the power control unit reservoir level is satisfactory <b>between the FULL and LOW lines when the hybrid system is cold</b> — a separate reservoir from the engine reservoir (F/L lines). <b>Two circuits, two fills:</b> never treat the 6.4 qt engine figure as the whole car, and never open either reservoir cap hot (p.389 warning). First-change interval for this circuit is not printed in this book — HELD, do not carry the older-generation inverter interval forward as 2025-verified. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Hybrid Transmission — 2025 Toyota Camry Hybrid (e-Transaxle Fluid TE, 3.88 Qt)',
+oemBrand: 'Toyota spec', oemPart: 'Hybrid transmission assembly (each, by VIN) — number HELD; fluid Toyota Genuine e-Transaxle Fluid TE, 3.88 qt (3.67 L)',
+rows: [
+{ brand: 'Toyota spec', part: 'Hybrid transmission assembly (each, by VIN) — number HELD; fluid Toyota Genuine e-Transaxle Fluid TE, 3.88 qt (3.67 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Hybrid transmission assembly (each, by VIN) — number HELD; fluid Toyota Genuine e-Transaxle Fluid TE, 3.88 qt (3.67 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.489: <b>hybrid transmission fluid capacity 3.88 qt (3.67 L, 3.23 Imp qt), fluid type Toyota Genuine e-Transaxle Fluid TE</b>, with the printed notice that using another fluid type may cause abnormal noise or vibration or ultimately damage the transmission. <b>Changed fluid:</b> the live 2018-2024 Hybrid transaxle entry is ATF WS — that fluid does <b>not</b> carry forward to this car. Assembly design, gear/motor integration and a Toyota assembly number are not printed — HELD by VIN; an assembly sale is a failure diagnosis, never a service upsell. Grey rows.'
+},
+{
+partId: 'transmission-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Transmission Filter — 2025 Toyota Camry Hybrid (Serviceability Not Printed)',
+oemBrand: 'Toyota spec', oemPart: 'Hybrid transmission filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Hybrid transmission filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Hybrid transmission filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The book prints the hybrid transmission fluid type and capacity at p.489 (<b>e-Transaxle Fluid TE, 3.88 qt</b>) but the pages read <b>name no owner-serviceable transmission filter, pan or gasket</b> — internal filter or strainer serviceability is <b>NEEDS CONFIRMATION</b> from Toyota service information before any filter kit is sold for this car. Do not copy a filter claim from the 2018-2024 ATF WS transaxle or from any gas automatic. Grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Rear Differential Fluid (AWD) — 2025 Toyota Camry Hybrid AWD (e-Transaxle Fluid TE, 1.52 Qt)',
+oemBrand: 'Toyota spec', oemPart: 'Toyota Genuine e-Transaxle Fluid TE — rear differential (AWD models) 1.52 qt (1.44 L)',
+rows: [
+{ brand: 'Toyota spec', part: 'Toyota Genuine e-Transaxle Fluid TE — rear differential (AWD models) 1.52 qt (1.44 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Toyota Genuine e-Transaxle Fluid TE — rear differential (AWD models) 1.52 qt (1.44 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.489: <b>rear differential (AWD models) fluid capacity 1.52 qt (1.44 L, 1.27 Imp qt), fluid type Toyota Genuine e-Transaxle Fluid TE</b> — the same TE fluid as the front hybrid transmission, not a conventional hypoid gear oil claim built on habit. <b>FWD cars have no rear differential to service:</b> a rear-diff sale on a front-drive car is a wrong part. Whether the AWD rear unit is a fluid-only unit or a motor-integrated e-axle assembly beyond the printed fluid line is HELD from this source. Grey rows.'
+},
+{
+partId: 'thermostat', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Thermostat — 2025 Toyota Camry Hybrid (Number and Opening Temperature Held)',
+oemBrand: 'Toyota spec', oemPart: 'Thermostat (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Thermostat (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Thermostat (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Coolant is verified at p.488 (<b>Super Long Life, engine 6.4 qt</b>) but the owner book <b>prints no thermostat part number, opening temperature or housing design</b> for this car — all HELD by VIN from Toyota service information. Do not carry a thermostat number or temperature forward from the 2018-2024 A25A cars: this is a new generation and the carryover is unverified. Seal and gasket audit with any cooling work. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Toyota Camry Hybrid (Electric Fan, Number Held)',
+oemBrand: 'Toyota spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The DIY chapter names an <b>electric cooling fan</b> in the engine-compartment components (p.385 area, ch.6-3) and the cooling checks at pp.388-389, but fan count, shroud, motor and module integration are <b>not printed</b> in the pages read — HELD by VIN. Do not sell a bare motor until integration is confirmed from Toyota service information. Grey rows.'
+},
+{
+partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Radiator / Coolant Hoses — 2025 Toyota Camry Hybrid (Engine and Power Control Unit Circuits)',
+oemBrand: 'Toyota spec', oemPart: 'Coolant hoses (each, by position/VIN) — numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Coolant hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Coolant hoses (each, by position/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.389: if coolant level drops shortly after replenishing, <b>visually check the radiator, hoses, engine and power control unit coolant reservoir caps, drain cock and water pump</b> — the book itself audits both circuits. Two circuits (engine <b>6.4 qt</b>, power control unit <b>1.9 qt</b>, p.488) mean more hoses than a gas car: radiator pair, heater, reservoir and power-control-unit lines, clamps and every disturbed seal belong in the audit. Hose numbers are not printed — HELD by position and VIN. Grey rows.'
+},
+{
+partId: 'fuel-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Fuel Filter — 2025 Toyota Camry Hybrid (Serviceability Not Printed)',
+oemBrand: 'Toyota spec', oemPart: 'Fuel filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuel filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuel filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fuel rules are verified at pp.486 and 493-494 (<b>unleaded only, 87 AKI or higher, up to 15 percent ethanol, ASTM D4814</b>) but the owner book <b>prints no fuel-filter service interval, location or part number</b> for this car — in-tank integration and serviceability are <b>NEEDS CONFIRMATION</b> from Toyota service information, never assumed from the older Camry. No routine filter sale is built from this book. Grey rows.'
+},
+{
+partId: 'fuel-pump', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Fuel Pump — 2025 Toyota Camry Hybrid (Number Held)',
+oemBrand: 'Toyota spec', oemPart: 'Fuel pump (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuel pump (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuel pump (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Tank capacity is verified at p.486 (<b>13 gal, 49.3 L</b>) and the refuelling system at p.208, but pump module design, sender integration and any Toyota number are <b>not printed</b> in the owner pages read — HELD by VIN. Do not extend a 2018-2024 pump number to the new-generation tank without a Toyota catalog check. Seal and flange gasket with the job. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Toyota Camry Hybrid (87 AKI, E15 Max, 13 Gal Tank)',
+oemBrand: 'Toyota spec', oemPart: 'Unleaded gasoline only, 87 AKI (91 RON) or higher, 15 percent ethanol max — tank 13 gal (49.3 L)',
+rows: [
+{ brand: 'Toyota spec', part: 'Unleaded gasoline only, 87 AKI (91 RON) or higher, 15 percent ethanol max — tank 13 gal (49.3 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Unleaded gasoline only, 87 AKI (91 RON) or higher, 15 percent ethanol max — tank 13 gal (49.3 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.486: <b>fuel type unleaded gasoline only, octane rating 87 (Research Octane Number 91) or higher, fuel tank capacity 13 gal (49.3 L, 10.8 Imp gal)</b>. Pp.493-494: <b>use only gasoline containing up to 15 percent ethanol; do not use flex-fuel or E30, E50 or E85; no methanol; no MMT; never leaded gasoline; US fuel at minimum meets ASTM D4814</b>, and Top Tier detergent gasoline is strongly recommended. Premium is not required by the book. The gas-station page (p.564) repeats the 13 gal tank. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Fuel Filler Cap — 2025 Toyota Camry Hybrid (Real Cap, Click Type)',
+oemBrand: 'Toyota spec', oemPart: 'Fuel tank cap (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuel tank cap (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuel tank cap (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.208: this car has a <b>real removable fuel tank cap</b> — press the filler-door opener switch, turn the cap slowly and remove it, hang it on the back of the filler door, and after refuelling <b>turn the cap until you hear a click</b>. The same page warns refuelling must finish within 30 minutes before the internal valve closes. Not a capless filler. Cap and gasket numbers are not printed — HELD by VIN. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Toyota Camry Hybrid (DENSO FC16HR-Q8, Set Of 4, Gap 0.031 In)',
+oemBrand: 'Toyota spec', oemPart: 'DENSO FC16HR-Q8 iridium-tipped (set of 4) — gap 0.031 in (0.8 mm), do not adjust',
+rows: [
+{ brand: 'Toyota spec', part: 'DENSO FC16HR-Q8 iridium-tipped (set of 4) — gap 0.031 in (0.8 mm), do not adjust', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'DENSO FC16HR-Q8 iridium-tipped (set of 4) — gap 0.031 in (0.8 mm), do not adjust', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.488: <b>ignition system, spark plug make DENSO FC16HR-Q8, gap 0.031 in (0.8 mm)</b>, with the printed notice: <b>use only iridium-tipped spark plugs; do not adjust the spark plug gap</b>. Whole-job quantity is <b>a set of 4</b> for the 4-cylinder — never a single-plug headline. The Toyota box number is not printed in this book and is HELD — the older-car Toyota number in the live catalog is <b>not</b> carried forward as 2025-verified here. Replacement interval lives in the separate maintenance guide, not this book — HELD from this source. Counterfeit caution: buy iridium plugs only from a seller whose listing evidence clears the floor. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Toyota Camry Hybrid (DOT 3 or DOT 4)',
+oemBrand: 'Toyota spec', oemPart: 'FMVSS No.116 DOT 3 or SAE J1703; FMVSS No.116 DOT 4 or SAE J1704',
+rows: [
+{ brand: 'Toyota spec', part: 'FMVSS No.116 DOT 3 or SAE J1703; FMVSS No.116 DOT 4 or SAE J1704', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'FMVSS No.116 DOT 3 or SAE J1703; FMVSS No.116 DOT 4 or SAE J1704', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.489: <b>brake fluid type FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b>; the DIY table at p.380 repeats the same two options, and p.389 puts the reservoir level <b>between the MAX and MIN lines</b>. Same page: <b>pedal clearance 3.5 in (90 mm) minimum, pedal free play 0.04 to 0.24 in (1 to 6 mm), brake pad wear limit front and rear 0.04 in (1 mm)</b>. No DOT-5 or silicone claim belongs on this car. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Front Brake Pads — 2025 Toyota Camry Hybrid (Wear Limit 1 Mm, Number Held)',
+oemBrand: 'Toyota spec', oemPart: 'Front brake pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Front brake pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Front brake pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.489: <b>front brake pad wear limit 0.04 in (1 mm)</b>; pads are replaced as a complete axle set. No pad number, shape or rotor size for the new generation is printed in the owner book, and no 2018-2024 pad number is extended to this car — HELD by VIN, match the pad coming off. Rotor, caliper bracket hardware, shims and wear-sensor or clip audit with the job. Grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Toyota Camry Hybrid (Wear Limit 1 Mm, EPB Rear, Number Held)',
+oemBrand: 'Toyota spec', oemPart: 'Rear brake pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Rear brake pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Rear brake pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.489: <b>rear brake pad wear limit 0.04 in (1 mm)</b>, same as the front. The rear brakes work with the electronic parking brake (separate entry) — service and retract procedure is HELD for Toyota service information; do not force pistons. No rear pad number is printed and none is borrowed from the older generation — HELD by VIN. Grey rows.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Electronic Parking Brake — 2025 Toyota Camry Hybrid (EPB Actuator Held)',
+oemBrand: 'Toyota spec', oemPart: 'EPB actuator / caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'EPB actuator / caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'EPB actuator / caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'This generation carries an electronic parking brake in place of a hand lever or foot pedal system — actuator-to-caliper integration, part numbers and the service retract procedure are <b>not printed in the owner pages read</b> and are HELD for Toyota service information. Rear pad work (wear limit <b>1 mm</b>, p.489) must follow that procedure, never a forced piston turn on habit. <b>Flag:</b> the EPB system description pages were not read this pass, so no switch location or AUTO HOLD claim is published here. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: '12-Volt Battery — 2025 Toyota Camry Hybrid (Trunk Right Side, Slow Charge 5 A Max, Group Held)',
+oemBrand: 'Toyota spec', oemPart: '12-volt battery (each, by VIN) — group and rating HELD; open voltage 12.0 V or higher, charging 5 A max',
+rows: [
+{ brand: 'Toyota spec', part: '12-volt battery (each, by VIN) — group and rating HELD; open voltage 12.0 V or higher, charging 5 A max', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: '12-volt battery (each, by VIN) — group and rating HELD; open voltage 12.0 V or higher, charging 5 A max', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.488: <b>electrical system, open voltage at 68 degrees F (20 degrees C) 12.0 V or higher, charging rates 5 A max</b> (check after 30 seconds with high beams on, then off). P.391: <b>the 12-volt battery is located in the right-hand side of the trunk</b>; p.392: <b>only perform a slow charge (5 A or less)</b>. Battery group, cold-cranking rating and a Toyota number are not printed — HELD, read the label on the battery in the car. This is the auxiliary 12-volt battery, never the 251.6 V hybrid traction battery. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Key Fob Battery — 2025 Toyota Camry Hybrid (CR2450 — Changed From CR2032)',
+oemBrand: 'Toyota spec', oemPart: 'Lithium battery CR2450 (each)',
+rows: [
+{ brand: 'Toyota spec', part: 'Lithium battery CR2450 (each)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Lithium battery CR2450 (each)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.414: <b>electronic key battery — lithium battery CR2450; replace only with the same or equivalent type recommended by the manufacturer</b>; p.415: remove the mechanical key and cover, swap the cell with a small flathead screwdriver, and <b>insert the new battery with the plus terminal facing up</b>. <b>Major trap:</b> the live 2018-2024 Camry fob entries are <b>CR2032</b> — that cell does <b>not</b> carry forward to the redesigned 2025 fob; a CR2032 sale for this car is a wrong part. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter — 2025 Toyota Camry Hybrid (Glove-Box Case, Number Held)',
+oemBrand: 'Toyota spec', oemPart: 'Air conditioning filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Air conditioning filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Air conditioning filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.410: the air conditioning filter is changed through the <b>glove box</b> — remove the glove-box cover, unlock and remove the filter cover, remove the filter case, and fit the new filter with the <b>UP marks on the filter and case pointing up</b>; the same page sends the checking interval to the separate Scheduled Maintenance Guide or Owner Manual Supplement, so no interval is printed here. The older-generation cabin number in the live catalog is <b>not</b> extended to this car — HELD by VIN. Grey rows.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Hybrid Battery Cooling Intake Filter — 2025 Toyota Camry Hybrid (Clean, Do Not Wash)',
+oemBrand: 'Toyota spec', oemPart: 'Hybrid battery (traction battery) air intake vent filter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Hybrid battery (traction battery) air intake vent filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Hybrid battery (traction battery) air intake vent filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Pp.412-413: the traction-battery air intake vent filter is <b>removed from the vent cover (6 claws) and cleaned with a vacuum cleaner only</b> — <b>do not use water or other liquids, do not use an air blow gun</b>, and reinstall the exclusive filter for this vehicle; driving on with the <b>Maintenance Required for Traction Battery Cooling Parts</b> message displayed may cause malfunction or output restriction of the hybrid battery. A damaged filter goes to a Toyota dealer per p.414 notice. Filter number is not printed — HELD. This is a clean-and-inspect part first, not an automatic replacement sale. Grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Hybrid Battery — 2025 Toyota Camry Hybrid (Lithium-Ion, 251.6 V, High Voltage)',
+oemBrand: 'Toyota spec', oemPart: 'Hybrid battery (traction battery) assembly — service by qualified technician only, number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Hybrid battery (traction battery) assembly — service by qualified technician only, number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Hybrid battery (traction battery) assembly — service by qualified technician only, number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.486: <b>hybrid battery type lithium-ion, 3.7 V per cell, capacity 4.0 Ah, quantity 68 cells, nominal voltage 251.6 V</b>. High-voltage assembly — no owner-service part is published from this book, cooling intake care is the separate filter entry (pp.412-413), and any pack, fan or duct hardware number is HELD for Toyota service information. Never confuse this pack with the trunk-mounted 12-volt auxiliary battery. Grey rows.'
+},
+{
+partId: 'tire', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Tires — 2025 Toyota Camry Hybrid (205/65R16, 235/45R18, 235/40R19 By Type)',
+oemBrand: 'Toyota spec', oemPart: '205/65R16 95H; 235/45R18 94V; 235/40R19 92V — pressures by type, see companion',
+rows: [
+{ brand: 'Toyota spec', part: '205/65R16 95H; 235/45R18 94V; 235/40R19 92V — pressures by type, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: '205/65R16 95H; 235/45R18 94V; 235/40R19 92V — pressures by type, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) pp.490-491, five printed types: <b>Type A and Type B — 205/65R16 95H on 16 x 6 1/2J; Type C — 235/45R18 94V on 18 x 8J; Type D — 235/40R19 92V on 19 x 8J; Type E — 235/40R19 92V on 19 x 8 1/2J</b>. Pressures: <b>Types A, C, D and E 35 psi (240 kPa) front and rear; the second 16-inch block (Type B) prints 38 psi (260 kPa) front and rear</b> — the pages read do not name which trim or equipment each letter maps to, so <b>match the tire placard on the car before inflating</b> and never average the two 16-inch figures. Every type lists the same compact spare (separate entry) and <b>wheel nut torque 76 ft-lbf (103 N-m)</b>. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Lug Nuts / Wheel Nuts — 2025 Toyota Camry Hybrid (Torque 76 Ft-Lbf)',
+oemBrand: 'Toyota spec', oemPart: 'Wheel nuts (set, by VIN) — torque 76 ft-lbf (103 N-m, 10.5 kgf-m)',
+rows: [
+{ brand: 'Toyota spec', part: 'Wheel nuts (set, by VIN) — torque 76 ft-lbf (103 N-m, 10.5 kgf-m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Wheel nuts (set, by VIN) — torque 76 ft-lbf (103 N-m, 10.5 kgf-m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) pp.490-491: <b>wheel nut torque 76 ft-lbf (103 N-m, 10.5 kgf-m)</b> on every tire type row — 16, 18 and 19 inch fitments alike. The same torque carried on the 2018-2024 cars, and here it is verified again for 2025 in this book, not assumed. Nut seat, thread and count are not printed — HELD by VIN, match the nuts on the car. Re-torque after wheel service per good practice. Grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Spare Tire — 2025 Toyota Camry Hybrid (Compact T155/70D17, 60 Psi)',
+oemBrand: 'Toyota spec', oemPart: 'Compact spare T155/70D17 110M on 17 x 4T — 60 psi (420 kPa)',
+rows: [
+{ brand: 'Toyota spec', part: 'Compact spare T155/70D17 110M on 17 x 4T — 60 psi (420 kPa)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Compact spare T155/70D17 110M on 17 x 4T — 60 psi (420 kPa)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) pp.490-491: every tire type row lists <b>spare T155/70D17 110M, wheel 17 x 4T (compact spare), spare inflation 60 psi (420 kPa)</b> alongside the road tires. Which equipment a given car carries beyond the printed row is by VIN — check the trunk well before selling a wheel. Temporary-use limits follow the tire-information chapter; never run the compact spare at road-tire pressure (35 or 38 psi by type). Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'TPMS Sensors — 2025 Toyota Camry Hybrid (Direct System, Per-Tire Display, ID Registration)',
+oemBrand: 'Toyota spec', oemPart: 'Tire pressure warning valve and transmitter (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Tire pressure warning valve and transmitter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Tire pressure warning valve and transmitter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Pp.399-403: this is a <b>direct</b> system — the multi-information display shows the <b>inflation pressure of each tire</b> after wheel-position registration (drive straight at about <b>25 mph or more for about 10 to 30 minutes</b>, p.400), and each <b>tire pressure warning valve and transmitter carries a unique ID code that must be registered</b> in the tire pressure warning computer when new valves are installed (p.403, TPWS setting, Register New Valve / ID, Tire Set 1 or 2). Sensor part number and frequency are not printed — HELD by VIN. An indirect, ABS-only claim for this car is wrong. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Exterior Light Bulbs — 2025 Toyota Camry Hybrid (Only Three Serviceable Bulbs Printed)',
+oemBrand: 'Toyota spec', oemPart: 'Front turn/parking 7444NA 28/8; rear turn WY21W 21; back-up W16W 16 — rest not printed',
+rows: [
+{ brand: 'Toyota spec', part: 'Front turn/parking 7444NA 28/8; rear turn WY21W 21; back-up W16W 16 — rest not printed', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Front turn/parking 7444NA 28/8; rear turn WY21W 21; back-up W16W 16 — rest not printed', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.492, the complete printed bulb chart: <b>front turn signal and parking lights (bulb type) 7444NA, 28/8 W, wedge base amber; rear turn signal lights (bulb type) WY21W, 21 W, wedge base amber; back-up light (bulb type) W16W, 16 W, wedge base clear</b>. No other exterior bulb is listed — every other lamp position is <b>not a printed replaceable bulb</b> on this chart and is treated as an assembly question (separate headlight entry), never filled in from the 2018-2024 chart, whose W5W and 921 rows do not carry forward as 2025-verified. Grey rows.'
+},
+{
+partId: 'headlight-assembly', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Headlight Assemblies — 2025 Toyota Camry Hybrid (No Bulb Printed, Assembly Held)',
+oemBrand: 'Toyota spec', oemPart: 'Headlight assembly (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Headlight assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Headlight assembly (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.492 prints <b>no headlight bulb</b> for this car — the only front bulb on the chart is the <b>7444NA turn/parking bulb</b> — so the headlight itself is an assembly-level part here, with side, trim and number HELD by VIN. Do not sell an HB3, H11 or any older-generation Camry headlight bulb for a 2025 car on the strength of the old chart. Aim and condensation guidance follows the book lighting chapter for this car only. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 Toyota Camry Hybrid (Type and Charge Held — Underhood Label Governs)',
+oemBrand: 'Toyota spec', oemPart: 'A/C refrigerant (by underhood label) — type and charge HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C refrigerant (by underhood label) — type and charge HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C refrigerant (by underhood label) — type and charge HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The specifications chapter read (pp.484-492) <b>prints no refrigerant type, charge amount or compressor oil</b> for this car, and no A/C service label text was read this pass — type and charge are <b>HELD to the underhood label on the car</b>. <b>Flag:</b> the live 2018-2024 Camry Hybrid refrigerant entry carries a type split and a charge range from that generation — neither is carried forward as 2025-verified here, and no R-1234yf or R-134a claim is published for 2025 from this source. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Wiper Blades — 2025 Toyota Camry Hybrid (Lengths Not Printed, Held)',
+oemBrand: 'Toyota spec', oemPart: 'Wiper blades (pair, by VIN) — lengths and numbers HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Wiper blades (pair, by VIN) — lengths and numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Wiper blades (pair, by VIN) — lengths and numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The maintenance chapter checks wiper condition (ch.6-2 check points: no cracking, splitting, wear, contamination or deformation, and clear without streaking or skipping) but the owner book <b>prints no blade lengths, refill numbers or blade part numbers</b> for this car — all HELD. Aftermarket application claims of the same lengths as the older car were seen this pass but are <b>not</b> published as verified, because the new generation arm attachment was not confirmed from a Toyota source. Match the blades and attachment on the car. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Fuses — 2025 Toyota Camry Hybrid (Same-Rating Replacement Only)',
+oemBrand: 'Toyota spec', oemPart: 'Fuses (each, by position) — ratings by book panels and covers',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuses (each, by position) — ratings by book panels and covers', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuses (each, by position) — ratings by book panels and covers', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.380 DIY table: fuses (p.416) are replaced with a <b>fuse of the same amperage rating as the original</b>; pp.416 onward cover the engine-compartment box (push the tabs in and lift the lid) and the box under the driver side instrument panel. Ratings are read from the exact-year panels and covers on the car — never guessed, never uprated, and never copied from a 2018-2024 panel chart. Relay numbers are not printed — HELD by position. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Power Steering Fluid — 2025 Toyota Camry Hybrid (No Fluid Printed, Assist Type Held)',
+oemBrand: 'Toyota spec', oemPart: 'No power steering fluid printed in the book — see companion',
+rows: [
+{ brand: 'Toyota spec', part: 'No power steering fluid printed in the book — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'No power steering fluid printed in the book — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The book lubricants and specifications pages read (pp.484-492) list <b>no power steering fluid, pump or reservoir</b> for this car, and p.490 prints only a steering free-play figure (<b>less than 1.2 in, 30 mm</b>). <b>Nothing to buy or flush is published from this source.</b> The assist design itself is not named in the pages read, so no electric-assist claim is headlined here — it is HELD for Toyota service information, and a hydraulic pump, hose or fluid sale for this car needs that confirmation first, never habit. Grey placeholders.'
+},
+{
+partId: 'steering-rack', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Steering Rack — 2025 Toyota Camry Hybrid (Free Play Under 1.2 In, Number Held)',
+oemBrand: 'Toyota spec', oemPart: 'Steering gear / rack (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Steering gear / rack (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Steering gear / rack (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Camry Owner Manual CAMRY HYBRID_U (564 pp.; genuine US hybrid book via disclosed manua.ls mirror, Toyota direct PDF not retrieved; OM publication number not printed in the pages read and is HELD) p.490: <b>steering free play less than 1.2 in (30 mm)</b> — the only steering specification printed in the pages read. Rack design, assist integration, tie-rod and boot numbers are not printed — HELD by VIN from Toyota service information. Alignment with any steering job. Do not extend a 2018-2024 rack claim to the new generation without a catalog check. Grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Front Brake Rotors — 2025 Toyota Camry Hybrid (Pair — Diameter, Thickness And Number HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Front brake rotors (pair, by VIN) — diameter, thickness and number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Front brake rotors (pair, by VIN) — diameter, thickness and number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Front brake rotors (pair, by VIN) — diameter, thickness and number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly: the <b>2025 Camry Hybrid owner book (CAMRY HYBRID_U)</b> read in the Batch 784 pass prints the brake service limits a rotor is judged against — <b>front and rear pad wear limit 0.04 in (1 mm), pedal clearance and free play (p.489)</b> — but <b>no front rotor diameter, thickness, minimum-thickness limit or part number</b>, and no Toyota primary source read this run pins any of them to the 2025 car, so none is printed rather than borrowed. Batch 784 held \'brake pad, rotor and caliper numbers and sizes\' as a group; the pad entries were built there and this rotor entry is the owed split (the rear-rotor entry at this scope is still owed a later pass — the live 2026 Camry rotor entries hold their sizes the same way and are not back-extended). Rotors are priced and replaced as a <b>pair</b> per axle. Order by VIN and match the rotors removed. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Rear Brake Rotors — 2025 Toyota Camry Hybrid (Pair — Diameter, Thickness And Number HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Rear brake rotors (pair, by VIN) — diameter, thickness and number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Rear brake rotors (pair, by VIN) — diameter, thickness and number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Rear brake rotors (pair, by VIN) — diameter, thickness and number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly — the rotor split owed from Batch 1274 (front rotors were built there; this rear entry completes the pair of splits): the <b>2025 Camry Hybrid owner book (CAMRY HYBRID_U)</b> read in the Batch 784 pass prints the brake service limits a rotor is judged against — <b>front and rear pad wear limit 0.04 in (1 mm)</b> — but <b>no rear rotor diameter, thickness, minimum-thickness limit or part number</b>, and no Toyota primary source read this run pins any of them to the 2025 car, so none is printed rather than borrowed. The live 2026 Camry Hybrid layer holds its rear-rotor size and number the same way and is not back-extended; that layer also flags the rear parking-brake integration as <b>NEEDS CONFIRMATION</b>, and the same flag applies here — confirm the hat/actuator design on YOUR car. Rotors are priced and replaced as a <b>pair</b> per axle. Order by VIN and match the rotors removed. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
+},
+{
+partId: 'brake-hose', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Brake Lines and Hoses — 2025 Toyota Camry Hybrid (Numbers HELD, Confirm By Position And VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Brake hoses/lines (each, by position/VIN) — numbers HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Brake hoses/lines (each, by position/VIN) — numbers HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Brake hoses/lines (each, by position/VIN) — numbers HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly: <b>no Toyota primary source read this run pins a brake hose or line number to the 2025 Camry Hybrid</b>, so none is printed rather than borrowed. The live 2026 Camry Hybrid layer holds these numbers the same way and records the hoses/lines as a scheduled inspection item — inspect for cracking, chafing, swelling and leaks at every brake service, and replace by position: front and rear hoses are different parts, left and right may differ, and a hose is ordered for its exact corner. Confirm by VIN and match the hose removed, including its banjo/bracket fittings. Grey rows are placeholders only.'
+},
+{
+partId: 'ball-joint', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Ball Joints and Dust Covers — 2025 Toyota Camry Hybrid (Numbers HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Ball joints (each, by side/VIN) — numbers HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Ball joints (each, by side/VIN) — numbers HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Ball joints (each, by side/VIN) — numbers HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly: <b>no Toyota primary source read this run pins a ball-joint number to the 2025 Camry Hybrid</b>, so none is printed rather than borrowed. The live 2026 Camry Hybrid layer holds these numbers the same way and records the joints and their dust covers as a scheduled inspection item — a torn dust cover or measurable play means replacement, and on many Toyota strut cars the joint is serviced with its control arm rather than alone: <b>confirm the service shape (joint alone vs arm assembly) for YOUR car by VIN before ordering</b>. An alignment follows any joint or arm replacement. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Drive Shafts and Boots — 2025 Toyota Camry Hybrid (Numbers HELD, Confirm By Side And VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Drive shafts / CV axles (each, by side/VIN) — numbers HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Drive shafts / CV axles (each, by side/VIN) — numbers HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Drive shafts / CV axles (each, by side/VIN) — numbers HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly: <b>no Toyota primary source read this run pins a drive-shaft number to the 2025 Camry Hybrid</b>, so none is printed rather than borrowed. The live 2026 Camry Hybrid layer holds these numbers the same way and records the shafts, boots and clamps as scheduled inspection items. Left and right shafts are different lengths and different parts, FWD and AWD cars differ (AWD adds the rear drive unit covered in this catalog\'s rear-differential-fluid entry), and a torn boot found early can be a boot service while a clicking or vibrating shaft is a shaft replacement — confirm which your car needs, by side and VIN, before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tie-rod-end', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Steering Linkage and Boots — 2025 Toyota Camry Hybrid (Numbers HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Steering linkage / tie rod ends (each, by side/VIN) — numbers HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Steering linkage / tie rod ends (each, by side/VIN) — numbers HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Steering linkage / tie rod ends (each, by side/VIN) — numbers HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly: <b>no Toyota primary source read this run pins a tie-rod or steering-linkage number to the 2025 Camry Hybrid</b>, so none is printed rather than borrowed. The live 2026 Camry Hybrid layer holds these numbers the same way and records the linkage and boots as scheduled inspection items (free play, bending, boot condition); the live 2025 steering-rack entry at this exact scope verifies steering free play under 1.2 in from the 2025 book. Count the exposed threads before removing an outer end, and an alignment follows any linkage replacement. Confirm inner vs outer and left vs right by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'muffler', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Exhaust Pipes, Muffler and Mountings — 2025 Toyota Camry Hybrid (Numbers HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Exhaust/muffler (each section, by VIN) — numbers HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Exhaust/muffler (each section, by VIN) — numbers HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Exhaust/muffler (each section, by VIN) — numbers HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly at the exact 2025 scope (motor Hybrid, engine 2.5L Hybrid): <b>no Toyota primary source read this run pins a muffler or exhaust-section number to the 2025 Camry Hybrid</b> (autoparts.toyota.com was read first-hand this run — only its Camry Hybrid model landing page was retrievable and its vehicle selects errored, so no part number was readable), so none is printed rather than borrowed. CARRIED CONTEXT (labelled, inspection only, no number carried): this catalog’s live 2026 Camry Hybrid layer records the scheduled inspection — visually inspect <b>exhaust pipes, muffler and hangers</b> for cracks, deterioration and damage, listen for exhaust gas leakage, and tighten connections or replace parts — and notes the hybrid engine may not run on demand, with the service-mode detail held there too. FWD and AWD exhaust routing may differ around the rear drive unit — confirm section, gaskets and hangers by VIN. Grey rows are placeholders only.',
+},
+{
+partId: 'radiator', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Radiator — 2025 Toyota Camry Hybrid (Number HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Radiator (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Radiator (each, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Radiator (each, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly at the exact 2025 scope: <b>no Toyota primary source read this run pins a radiator number to the 2025 Camry Hybrid</b> (autoparts.toyota.com read this run returned only its model landing page, vehicle selects erroring, no numbers), so none is printed rather than borrowed from another year or model. CARRIED CONTEXT (labelled, inspection only, no number carried): this catalog’s live 2026 Camry Hybrid layer records the front-stack inspection — damage or <b>blockage by leaves, dirt or insects</b>, hoses checked for leaks, corrosion and installation — and flags that the engine and inverter coolant circuits are separate, so which heat exchanger serves which circuit is <b>NEEDS CONFIRMATION</b> by VIN/diagram before ordering; the same flag applies here. Grey rows are placeholders only.',
+},
+{
+partId: 'ac-condenser', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'A/C Condenser — 2025 Toyota Camry Hybrid (Number HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'A/C condenser (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C condenser (each, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C condenser (each, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly at the exact 2025 scope: <b>no Toyota primary source read this run pins a condenser number to the 2025 Camry Hybrid</b> (autoparts.toyota.com read this run returned only its model landing page, no numbers), so none is printed rather than borrowed. CARRIED CONTEXT (labelled, inspection only, no number carried): this catalog’s live 2026 Camry Hybrid layer records the same front-stack inspection (damage, blockage, hose leaks/corrosion/installation) and holds the refrigerant type, charge, compressor oil and desiccant integration — hybrid electric-compressor oil must never be guessed; the same holds apply here. Confirm by VIN whether the receiver/desiccant is integrated with the condenser on YOUR car before ordering. Grey rows are placeholders only.',
+},
+{
+partId: 'fuel-tank', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Fuel Tank, Band and Lines — 2025 Toyota Camry Hybrid (Capacity And Number HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Fuel tank (each, by VIN) — capacity and number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuel tank (each, by VIN) — capacity and number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuel tank (each, by VIN) — capacity and number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly at the exact 2025 scope: <b>no Toyota primary source read this run pins a fuel-tank capacity or number to the 2025 Camry Hybrid</b> (autoparts.toyota.com read this run returned only its model landing page, no numbers), so neither is printed rather than borrowed. CARRIED CONTEXT (labelled, inspection only, no number or capacity carried): this catalog’s live 2026 Camry Hybrid layer records the scheduled inspection of <b>fuel lines and connections, the fuel tank band and the fuel tank and vapor vent system hoses</b>, plus corrosion, damage, cracks and loose or leaking connections, and holds capacity, pump, sender and any FWD/AWD tank split as <b>HELD / NEEDS CONFIRMATION</b> — the same flags apply here. Confirm by VIN and drivetrain before ordering. Grey rows are placeholders only.',
+},
+{
+partId: 'key-fob', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Key Fob / Smart Key — 2025 Toyota Camry Hybrid (Number And Frequency HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'Electronic key (each, by VIN) — number and frequency HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Electronic key (each, by VIN) — number and frequency HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Electronic key (each, by VIN) — number and frequency HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly at the exact 2025 scope (the live exact-scope key-fob-battery entry is a different partId and does not cover the key itself): <b>no Toyota primary source read this run pins an electronic-key number, frequency or FCC ID to the 2025 Camry Hybrid</b> (autoparts.toyota.com read this run returned only its model landing page, no numbers), so none is printed rather than borrowed. CARRIED CONTEXT (labelled, no number carried): this catalog’s live 2026 Camry Hybrid layer records that the immobilizer code must match or ignition/fuel is disabled, that the car is supplied with <b>two master keys and an aluminum key-code tag</b>, and that codes are restricted to a Toyota dealer or certain bonded/registered locksmiths — a replacement key is a programming job, not just a shell, and the key battery type is held there too (read the old cell). Order and program by VIN through a dealer or qualified locksmith. Grey rows are placeholders only.',
+}
+], [1,2,18,19,55,56,57,58,128,129,130,1840,2319,2320,2321,2322,2323,2324,2325,2326,2327,2328,4610,4611,4612,4613,4614,4615,4616,4617,4618,4619,4620,4621,4622,4623,4624,7650,7651,7652,7653,7654,7655,7656,7657,7658,7659,7660,7661,7662,7663,7664,7665,7666,7667,7668,7669,8228,8229,8230,8231,8232,8233,8234,8235,8236,8237,8238,8239,8240,8241,8242,8243,8244,8245,8246,8247,12160,12161,12162,12163,12164,12165,12166,12167,12168,12169,12170,12171,12172,12173,12174,12175,12176,12177,12178,12179,12180,12181,12182,12183,12184,12185,12186,12187,12188,12189,14058,14059,14060,14061,14062,14063,14064,14065,14066,14067,14068,14069,14070,14071,14072,14073,14074,14075,14076,14077,14078,14079,14080,14081,14082,14083,14084,14085,14086,14087,14088,14089,14090,14091,25171,25206,25207,25208,25209,25210,25236,25237,25238,25239,25240]);

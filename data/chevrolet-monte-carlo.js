@@ -1,0 +1,454 @@
+RPF_REGISTER("chevrolet|monte carlo", [
+{
+partId: 'engine-mount', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Engine Mount (Right / Passenger Side) — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '10448575',
+rows: [
+{ brand: 'Anchor', part: '2796 (retailer cross — NEEDS CONFIRMATION, not GM-refereed)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/277833825109?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Anchor', part: '2796 (retailer cross — NEEDS CONFIRMATION, not GM-refereed)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '10448575 (full GM diagram line NEEDS CONFIRMATION — no rocker-design callout recorded yet)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B010GP21I2?tag=redemptionm06-20' },
+{ brand: 'ACDelco (GM OEM)', part: '10448575 (full GM diagram line NEEDS CONFIRMATION — no rocker-design callout recorded yet)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/396676055796?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Westar', part: 'EM-2796 (retailer cross — NEEDS CONFIRMATION, not GM-refereed)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/198502576724?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Westar', part: 'EM-2796 (retailer cross — NEEDS CONFIRMATION, not GM-refereed)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000C9B562?tag=redemptionm06-20' },
+{ brand: 'DEA / Marmon Ride Control', part: 'A2796HY (retailer cross — NEEDS CONFIRMATION, not GM-refereed)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/336638890591?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'DEA / Marmon Ride Control', part: 'A2796HY (retailer cross — NEEDS CONFIRMATION, not GM-refereed)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B006777GSO?tag=redemptionm06-20' }
+],
+companion: 'Front-right (passenger side) hydraulic engine mount — the main load-bearing mount on the right side of the engine. GM OE is ACDelco <b>10448575</b> (hydraulic; UPC 808709357902), confirmed in the ACDelco/GM data carried by NAPA, CARiD and AutoZone, and the aftermarket crosses below are <b>retailer-feed data, not GM-refereed — NEEDS CONFIRMATION</b> (Anchor/DEA/Westar/Pioneer crosses as carried by retailer catalogs; the mount\'s full GM diagram line, including whether GM calls out any rocker-design or year split, is not yet recorded, so no claim is made here that one mount covers every 1995–1999 car or both rocker designs): <b>Anchor 2796</b>, <b>DEA / Marmon Ride Control A2796HY</b>, <b>Westar EM-2796</b> and <b>Pioneer 612796</b>. PartsGeek, PartsHawk and Go-Parts all place the 2796 family at the <b>Right / Front Right</b> position for the 1995–1999 Monte Carlo 3.1L. The GM number sits in a supersession family (10448574, 22113282, 22146466, 22175206, 22178662) — 10448575 is the current ACDelco service number. <b>Hydraulic vs solid:</b> the factory design is hydraulic; cheaper solid-rubber versions of this same mount exist (Anchor 2796SR, Westar EM-2796S, DEA A2796 without the HY) — retailer-listed for this position (NEEDS CONFIRMATION, same flag as above), and solid rubber passes more vibration through than the hydraulic original. <b>Not this mount:</b> the transmission mount is on the LEFT (Anchor 2712 / DEA A2712); the upper torque struts (dog bones) are Anchor 2866 and their bracket mounts are Anchor 2901 — different parts, different job. Amazon listings for the DEA and Westar singles were verified through mirror/reader evidence, since Amazon blocks direct automated checks: DEA A2796HY is Amazon ASIN B006777GSO and Westar EM-2796 is ASIN B000C9B562. The Anchor 2796 Amazon slot is shown grey for now — an Amazon listing for it appears to exist, but its ASIN has not been verified yet.',
+diagram: { label: 'Engine & Transmission Mounting — 1998 Monte Carlo', url: 'https://www.gmpartsgiant.com/parts-list/1998-chevrolet-monte_carlo/engine/engine_transmission_mounting.html', source: 'GM Parts Giant' }
+},
+{
+partId: 'heater-hose-connector', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Heater Hose Connector & Retaining Clip — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Dorman', oemPart: '800-401',
+rows: [
+{ brand: 'Dorman', part: '800-401 (steel heater inlet fitting; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407267008523?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Dorman', part: '800-401 (steel heater inlet fitting; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000CIR1QG?tag=redemptionm06-20' },
+{ brand: 'Dorman', part: '800-405 (retaining clip; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dorman', part: '800-405 (retaining clip; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/406888578213?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'GM Genuine', part: '24504902 (front thermostat bypass pipe; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '24504902 (front thermostat bypass pipe; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'GM Genuine', part: '12590279 (bypass pipe, to intake manifold; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '12590279 (bypass pipe, to intake manifold; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'GM Genuine', part: '10189205 (bypass pipe adapter seal; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '10189205 (bypass pipe adapter seal; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/327335793766?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Dorman', part: '800-401 (steel heater inlet fitting; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fheater-hose-fitting%2Fdorman%2Frb800401' },
+{ brand: 'Dorman', part: '800-405 (retaining clip; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fheater-hose-fitting%2Fdorman%2Frb800405' }
+],
+companion: '<b>NEEDS CONFIRMATION — early cars:</b> the GM diagrams checked for this entry are the 1998 and 1999 cars, and no verbatim GM diagram line is on file pinning the exact connector/clip/pipes by year (checked Dec 10, 2026) — so 1995–1997 fitment, and any ball-and-pivot-era difference, is NEEDS CONFIRMATION: match the fitting, clip and pipes in hand before ordering, and test the thread fit. First, the correction this entry exists to make: <b>the 3.1L 3100 has no plastic coolant elbows.</b> The famous elbows — Dorman <b>47065</b> in plastic and <b>47065HP</b> in aluminum — fit the <b>3.8L 3800 only</b> (GM 24503423 / 12565082); a Monte Carlo with the 3.8L (the 1998–99 Z34) uses them, the 3.1L does not, and no aluminum elbow exists for this engine because there is no plastic elbow to upgrade. What the 3.1L has instead, at the intake-manifold / thermostat end of the engine: a <b>steel</b> heater-inlet quick-connect fitting — Dorman <b>800-401</b> (5/8 in. quick-connect × 1/2 in. NPT, threaded into the engine; Dorman\'s own catalog note reads "V6 189 3.1L; Heater Inlet Hose Fitting at Engine"; GM crosses include 24503681, 15265200 and ACDelco 15-30900) — which <b>corrodes and leaks</b> with age, and the <b>plastic retaining clip</b> that locks the heater pipe into it, Dorman <b>800-405</b> — the one genuinely plastic, breakage-prone piece in this setup; the clips are documented snapping during service, so have one on hand before you pull the pipe. The bypass plumbing is steel pipe too: front thermostat bypass pipe GM <b>24504902</b> (cars with the KC4 oil cooler take <b>24505688</b>), intake-side bypass pipe GM <b>12590279</b>, and the one-time adapter seal GM <b>10189205</b> — all three confirmed on GM\'s own Front Cover &amp; Cooling diagram for the 1998 car and the Radiator &amp; Components diagram for the 1999 (see the verified diagram link on this entry). <b>When these get done:</b> they live at the intake end of the engine, so they pair with a lower-intake-manifold gasket job — not with a timing-chain job at the front of the engine. Because the factory fitting was already steel, the Dorman steel fitting above is the best version there is — there is no better-material upgrade to lead with on this one. One caution from a verified-purchase review of the 800-401: test the 1/2 in. NPT thread fit before final installation. The clip and the bypass adapter seal now have verified eBay listings (added Dec 6, 2026); the two GM bypass pipes still show grey — their numbers are verified from GM\'s diagrams, but no verified Amazon or eBay listing was found for them yet.',
+diagram: { label: 'Cooling System — Radiator & Components — 1999 Monte Carlo LS 3.1L', url: 'https://www.gmpartsclub.com/v-1999-chevrolet-monte-carlo--ls--3-1l-v6-gas/cooling-system--radiator-and-components', source: 'GM Parts Club' }
+},
+{
+partId: 'timing-chain-kit', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Timing Chain Kit — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'GM Genuine', oemPart: '10166352 / 24506090',
+qualifier: {
+question: 'Which timing design does your 3.1L have?',
+helpText: '<b>COUNT THE TEETH — that is the test.</b> This engine\'s timing set was built in two designs and the two may NOT be intermixed. What we actually checked (Dec 10, 2026) is the Cloyes and Melling catalog lines; <b>we did not retrieve a GM bulletin or GM production cutoff for the change, so no model year here is a promise — the year split is NEEDS CONFIRMATION</b> and a swapped engine beats every chart. Count the teeth on the camshaft sprocket (40-tooth / 64-link chain = 1st design, 50-tooth / 80-link chain = 2nd design). If the front cover is still on, order after it comes off and the sprockets can be counted.',
+options: [
+{
+label: '1st design — COUNT THE TEETH: 40-tooth cam sprocket · 64-link chain (catalog years NEEDS CONFIRMATION, no GM cutoff retrieved)',
+oemBrand: 'GM Genuine', oemPart: '10166352 (chain) · 10166350 (cam sprocket) · 14074400 (crank sprocket) · 10166353 (damper)',
+rows: [
+{ brand: 'Cloyes', part: '9-0385S (kit WITH damper)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B002M1OTZC?tag=redemptionm06-20' },
+{ brand: 'Cloyes', part: '9-0385S (kit WITH damper)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/257812077132?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Melling', part: '3-385SC (kit WITH damper)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Melling', part: '3-385SC (kit WITH damper)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Melling', part: '3-385S (3-piece set — damper NOT included)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/146786029513?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Melling', part: '3-385S (3-piece set — damper NOT included)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Cloyes', part: '9-5336 (damper only — for 3-piece sets)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Cloyes', part: '9-5336 (damper only — for 3-piece sets)', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'The complete kits are <b>Cloyes 9-0385S</b> (chain C385 + cam sprocket S756T + crank sprocket S619 + damper — Cloyes ACES data via Summit/PartsGeek/JEGS, "4 pc.") and <b>Melling 3-385SC</b> (the SC is the version WITH the damper BD336, per Melling\'s own timing catalog). The cheaper 3-piece sets — Cloyes C-3036, Melling 3-385S — leave the damper out; if you buy one of those, the damper is Cloyes <b>9-5336</b> / Melling <b>BD336</b> / GM <b>10166353</b>, bought separately (the live eBay row for the 3-385S below is one of those 3-piece sets — budget the damper with it). In the GM catalog lines checked Dec 10, 2026, we didn\'t find a GM boxed timing kit for this engine — the factory parts are the individual components in this option\'s OEM line.'
+},
+{
+label: '2nd design — COUNT THE TEETH: 50-tooth cam sprocket · 80-link chain (catalog years NEEDS CONFIRMATION, no GM cutoff retrieved)',
+oemBrand: 'GM Genuine', oemPart: '24506090 (chain) · 24506089 (cam sprocket) · 24506088 (crank sprocket) · 24507720 (damper)',
+rows: [
+{ brand: 'Cloyes', part: '9-0700S (kit WITH damper)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/275402351977?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Cloyes', part: '9-0700S (kit WITH damper)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B002H8CQF0?tag=redemptionm06-20' },
+{ brand: 'Melling', part: '3-700SB (kit WITH damper)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Melling', part: '3-700SB (kit WITH damper)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/166269932883?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+note: 'The complete kits are <b>Cloyes 9-0700S</b> (chain C700 + cam sprocket S848T + crank sprocket S847 + damper 9-5388 — Cloyes lists it for the 1999 Monte Carlo 3.1L only; the live eBay row below is a verified Cloyes listing whose specifics confirm the damper is in the box) and <b>Melling 3-700SB</b> (the WITH-damper version, per Melling\'s own catalog). The 3-piece Melling 3-700S / Cloyes C-3221 omit the damper — GM\'s damper for this design is <b>24507720</b>. Two source conflicts, disclosed: Melling\'s catalog note calls this chain "79 link" while Cloyes, GM and PartsGeek all say 80 links for the same design (the tooth counts, 50/25, are the reliable check); and Melling\'s catalog lists its own 2nd-design damper as BD600 while an interchange table says BD688 — the GM number 24507720 is the safe buy.'
+}
+]
+},
+dontforget: {
+title: 'Front Bypass Pipe & Its One-Time Seal',
+why: 'While the front cover is off for this job, the front thermostat bypass pipe and its adapter seal are right there in the open — they sit on GM\'s own Front Cover &amp; Cooling diagram for this car. The seal is a one-time O-ring: reuse it and you risk a coolant leak that means draining the system and opening the front of the engine again to fix a part that costs a few dollars now. Same story for the front crank seal behind the balancer and the timing cover gasket set — both are disturbed by this job and neither comes in any timing kit.',
+included: 'NOT included in any timing kit — bought separately (no kit for this engine includes gaskets or seals at all). And the famous plastic coolant elbows do NOT exist on the 3.1L (they are a 3.8L part) — this engine\'s heater fitting and clip live at the intake end of the engine; see the Heater Hose Connector entry.',
+rows: [
+{ brand: 'GM Genuine', part: '24504902 (front bypass pipe)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '24504902 (front bypass pipe)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'GM Genuine', part: '10189205 (bypass pipe adapter seal; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '10189205 (bypass pipe adapter seal; 1995–1997 NEEDS CONFIRMATION, match in hand)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/327335793766?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'GM Genuine', part: '14090906 (front crankshaft oil seal)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B001KSGJBU?tag=redemptionm06-20' },
+{ brand: 'GM Genuine', part: '14090906 (front crankshaft oil seal)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/198566030804?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Fel-Pro', part: 'TCS 45976 (timing cover gasket set)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000C2ANCQ?tag=redemptionm06-20' },
+{ brand: 'Fel-Pro', part: 'TCS 45976 (timing cover gasket set)', price: 'See listing', where: 'eBay', url: 'https://www.ebay.com/itm/274117121383?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Fel-Pro', part: 'TCS 45976 (timing cover gasket set)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FChevrolet%2FMalibu%2FFelpro%2FTiming_Cover_Gasket%2F1998%2FFPTCS45976.html' }
+],
+partId: 'heater-hose-connector'
+},
+companion: '<b>There is no timing chain tensioner on this engine</b> — no hydraulic or spring tensioner exists; the fixed damper (guide) does the tensioning, which is why the damper matters so much here. A worn damper reused with a new chain is the classic comeback on this engine, so the kits listed are the WITH-damper versions; the 3-piece sets are named in each option\'s note so the omission is never a surprise. <b>One-time-use hardware:</b> GM\'s own Front Cover &amp; Cooling diagram for this car marks the front cover bolts SINGLE USE — 11571223 ×5, 22651578 ×3 (superseded by 19436472), 11609752 ×2 and 24504712 ×4. <b>Traps:</b> Cloyes <b>9-0385SC</b> is NOT this kit (it is the earlier 1985–1993 application — the number here is 9-0385S); timing sets for the 3.4L DOHC (1995–97 Z34) and the 3.8L do NOT fit this pushrod 3.1L (watch for GM damper <b>24503893</b> and Cloyes <b>9-0381SA</b> — both surface in Monte Carlo searches and both are 3.8L-only); the pushrod 3.4L LA1 is a different engine that legitimately shares the 2nd-design set; and the two designs in the qualifier above may not be intermixed. Cam sprocket bolt torque is 100 N·m (74 ft-lb) per the GM service procedure for this same VIN M engine (1998 Malibu manual, via CHARM) — single source, disclosed; that manual does not call the cam bolt single-use, so its reuse status is unverified. <b>Listings status:</b> both Cloyes kits (9-0385S and 9-0700S) are verified on BOTH stores — the ASINs were confirmed on Amazon\'s own pages via the reader route on Dec 6, 2026, the hunt that also verified the Fel-Pro TCS 45976 set and the GM 14090906 front crank seal in the DON\'T FORGET strip — and the Melling 3-700SB and 3-385S sets have verified eBay items. Still grey: the Melling 3-385SC with-damper kit (no exact-MPN listing found on either store) and the Melling 3-700SB\'s Amazon row. Grey here means unverified, not unavailable.',
+diagram: { label: 'Engine Assembly — Front Cover & Cooling — 1998 Monte Carlo', url: 'https://www.gmpartsgiant.com/parts-list/1998-chevrolet-monte_carlo/engine/engine_assembly_front_cover_cooling.html', source: 'GM Parts Giant' }
+},
+{
+partId: 'head-gasket-set', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Head Gasket Sets \u2014 Both Designs (Verify Yours) + MLS Options \u2014 1995\u20131999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Fel-Pro', oemPart: 'HST 9957 PT-2 one-box set \u2014 De\'s Pick (check the rockers first; ball-and-pivot fit and set contents NEEDS CONFIRMATION); pieced route: 511 SD x2 + MS 98004 T + MS 95586 (HS 9957 PT-2 ROLLER ROCKERS ONLY, plastic carrier, NOT our go-to)',
+rows: [
+{ brand: 'Cometic', part: 'C5220-051 MLS head gasket (sold each \u2014 2 required; Cometic aftermarket application, NEEDS CONFIRMATION across the pivot/roller split \u2014 GM OE head gasket 12590863 is the same part across both designs, but that does not prove Cometic\'s application)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Cometic', part: 'C5220-051 MLS head gasket (sold each \u2014 2 required; Cometic aftermarket application, NEEDS CONFIRMATION across the pivot/roller split \u2014 GM OE head gasket 12590863 is the same part across both designs, but that does not prove Cometic\'s application)', price: '\u2014', where: 'eBay', nolisting: true },
+{ brand: 'Fel-Pro', part: 'HST 9957 PT-2 one-box head-gasket set \u2014 pull the front valve cover and look at the rockers (the VIN cannot settle which rockers the car has - 1995-96 cars were built either way; a bolt through a pedestal = roller, threads up with a nut = ball-and-pivot) \u2014 catalogued for both designs is Fel-Pro\'s line, consolidation-suspect until GM referees it: ball-and-pivot fit / set contents NEEDS CONFIRMATION (see below)', dePick: true, price: 'See listing', where: 'eBay',
+url: 'https://www.ebay.com/itm/226662124156?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Fel-Pro', part: 'HST 9957 PT-2 one-box head-gasket set \u2014 pull the front valve cover and look at the rockers (the VIN cannot settle which rockers the car has - 1995-96 cars were built either way; a bolt through a pedestal = roller, threads up with a nut = ball-and-pivot) \u2014 catalogued for both designs is Fel-Pro\'s line, consolidation-suspect until GM referees it: ball-and-pivot fit / set contents NEEDS CONFIRMATION', dePick: true, price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Fel-Pro', part: '\u26a0\ufe0f HS 9957 PT-2 \u2014 ROLLER ROCKERS ONLY \u2014 NOT OUR GO-TO: plastic lower intake carrier in the box (read caution below)', price: 'See listing', where: 'eBay',
+url: 'https://www.ebay.com/itm/234577898117?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Fel-Pro', part: '\u26a0\ufe0f HS 9957 PT-2 \u2014 ROLLER ROCKERS ONLY \u2014 NOT OUR GO-TO: plastic lower intake carrier in the box (read caution below)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mahle', part: 'HS54059B (2nd design \u2014 roller rockers)', price: 'See listing', where: 'eBay',
+url: 'https://www.ebay.com/itm/274638785655?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Mahle', part: 'HS54059B (2nd design \u2014 roller rockers)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Fel-Pro', part: 'HS 9957 PT (1st design \u2014 ball & pivot rockers)', price: 'See listing', where: 'eBay',
+url: 'https://www.ebay.com/itm/126472594703?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Fel-Pro', part: 'HS 9957 PT (1st design \u2014 ball & pivot rockers)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mahle', part: 'HS54059 (1st design \u2014 ball & pivot rockers)', price: '\u2014', where: 'eBay', nolisting: true },
+{ brand: 'Mahle', part: 'HS54059 (1st design \u2014 ball & pivot rockers)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Fel-Pro', part: 'HS 9957 PT (1st design — ball & pivot rockers)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fcylinder-head-gasket%2Ffelpro%2Ffphs9957pt' }
+],
+companion: '<b>\u2605 De\'s Pick \u2014 start a head-gasket job with the Fel-Pro HST 9957 PT-2 one-box set (purple badge; De\'s own call, Dec 10, 2026), plus new one-time-use head bolts.</b> It is De\'s pick, not a Gold Pick \u2014 he has not claimed installing that exact box \u2014 and no row here is called the best price: compare the live store prices yourself. <b>Verify before ordering:</b> the box contents (NEEDS CONFIRMATION \u2014 what is in the box vs what a ball-and-pivot car needs is not OE-proven), and which rockers your car has: pull the front valve cover and look at the rockers (the VIN cannot settle which rockers the car has - 1995-96 cars were built either way; a bolt through a pedestal = roller, threads up with a nut = ball-and-pivot) \u2014 the PT-1/PT-2 split, the model-year ranges and the 1998/1999 VIN M/J changeover on these engines are NOT settled in the catalogs we have read, so no year range here is a promise. <b>Route 2, pieced:</b> if you piece the job together instead, the intake set is Fel-Pro <b>MS 98004 T</b> \u2014 a Gold Pick: De has installed and used this set before, and its lower carrier is metal from his hands-on use. Do not add the MS set on top of the HST set \u2014 one route or the other, never two overlapping sets. <b>\u26a0\ufe0f Not our go-to: Fel-Pro HS 9957 PT-2 head set \u2014 ROLLER ROCKERS ONLY (the plain set splits by rocker design; ball-and-pivot cars take the 1st-design set) (De, from a real job, Dec 10, 2026).</b> The head gaskets themselves are fine \u2014 graphite-faced, forgiving on an unmachined iron deck, and graphite is what we chose on a real 1999 Monte Carlo 3.1 job in December 2026. The problem is what else is in the box: the standard set\'s lower intake gaskets are the plastic-carrier design that fails on these engines \u2014 the exact leak that brings most 3100s in. Some listings call the gaskets \u201cMLS\u201d \u2014 they are not multi-layer steel; that is retailer catalog data, not Fel-Pro\'s own description. Don\'t pay head-set money to put plastic back in your engine. The set itself could be a good buy if you add the metal lower intake gaskets separate and leave the plastic ones in the box \u2014 but price that total against buying everything separate first. (One letter matters: the HST 9957 PT-2 bundle is a different set Fel-Pro says upgrades the intake gaskets \u2014 that is the purple De\'s Pick one-box route above \u2014 check the rockers under the front valve cover first; ball-and-pivot fit and box contents NEEDS CONFIRMATION.) <b>Route 2 \u2014 buy the gaskets separate (pieced).</b> Only instead of the HST one-box route, never on top of it: <b>(1) Head gaskets:</b> Fel-Pro <b>511 SD</b> PermaTorque Severe Duty, x2 (sold each) \u2014 steel-core laminate with stainless armor, built to seal imperfect, unmachined surfaces; on an engine that isn\'t going to the machine shop it honestly seals better than true MLS would. The standard graphite 9957 PT gasket and GM Genuine 12590863 graphite/steel are the honest budget/OE lanes. <b>(2) Intake:</b> Fel-Pro <b>MS 98004 T</b> \u2014 metal (aluminized steel) carrier PermaDryPlus set Fel-Pro catalogues 1993\u20131999 VIN M 3.1 \u2014 <b>that range spans the OE lower-intake split (GM 12537009 ball-and-pivot vs 89018117 roller) and is consolidation-suspect: roller-proven in De\'s hands, ball-and-pivot fit NEEDS CONFIRMATION</b> \u2014 the fix for the plastic carrier failure on the roller car. Not MS 98003 T \u2014 that\'s the 2000+ VIN J engine. <b>(3) Exhaust:</b> Fel-Pro <b>MS 95586</b> exhaust manifold gasket set (steel core laminate, sold as a set; 1993\u20131999 GM 3.1 application verified). <b>Don\'t forget:</b> new <b>ES 72892</b> head bolts (torque-to-yield, one-time use \u2014 check the box sheet for torque + angle), <b>ES 70599</b> fuel-injector O-ring set x3 (Fel-Pro 900-16 manufacturer line, 1993\u20131999 \u2014 range spans the pivot/roller split, design fit NEEDS CONFIRMATION), <b>60983</b> throttle-body gasket (900-16, 1997\u20131999 \u2014 earlier cars NEEDS CONFIRMATION), thermostat <b>GM 24507563</b> (<b>NEEDS CONFIRMATION</b> \u2014 no GM diagram/catalog line on file for this number; confirm before ordering), EGR gaskets <b>70790</b> valve + <b>70766</b> pipe (900-16, 1996\u20131999 \u2014 1995 and pivot/roller fit NEEDS CONFIRMATION), plus valve stem seals/valve cover gaskets if your separate parts don\'t include them \u2014 a head set normally carries those, so count them before teardown. Verify 2nd design (roller rockers, pushrod guides in the intake gaskets) vs 1st design before ordering, and 8th VIN digit M. <b>Which design? Verify before ordering.</b> This engine was built two ways. What GM primaries prove (checked Dec 10, 2026): the head gasket GM <b>12590863</b> is OE the same part across both designs; the lower intake SPLITS (12537009 ball-and-pivot vs 89018117 roller); the rockers are DIFFERENT (pedestal slot) \u2014 no bolt-in interchange promise, ever, until OE or a part in hand proves one; pushrods and lifters carry the same OE numbers on both designs; a complete engine / long-block swap is conditional, with-transfers only (manifolds, harness, ECM and the rest of the transfer list), never a bolt-in claim. Whether the aftermarket head sets differ in anything beyond their intake gaskets is <b>NEEDS CONFIRMATION</b> (set contents are not OE-proven): <b>2nd design</b> = roller rocker arms, intake gaskets WITH pushrod guides molded in; <b>1st design</b> = stamped ball-and-pivot rockers, intake gaskets without guides. Pull a valve cover and look at the rockers, or compare the old intake gaskets. The makers catalog the 1st-design sets for this car only through 1996 and the 2nd-design sets across 1995\u20131999, so a 1999 should be 2nd design \u2014 but engines get swapped, so check, don\'t assume. <b>CORRECTED \u2014 twice.</b> An earlier version of this entry called the Fel-Pro head gaskets MLS, citing a retailer spec page; that claim was then retracted outright \u2014 and the retraction overshot. The full record: From Fel-Pro\'s own data (the Fel-Pro Head Gasket Technologies page, which defines PermaTorque as a steel core with graphite or reinforced-fiber facing and Blue Stripe coating, and PermaTorque MLS as a separate full-hard multi-layer stainless-steel line; Summit\'s Fel-Pro listing for the 9957 PT gasket likewise calls it \u201cSteel Core Laminate\u201d), the 9957 PT head gasket is <b>PermaTorque steel-core laminate</b> \u2014 the blue gasket in the listing photos. Fel-Pro\'s own HST Quick Reference tops this engine out at the HST 9957 PT-2 bundle (PermaTorqueSD head set + PermaDryPlus intake set) \u2014 and <b>that bundle is the set the parts stores sell as the MLS set</b>: O\'Reilly\'s listing for the 9957PT gasket, fed by Fel-Pro\'s own catalog data, gives its material as \u201cMulti-Layer Steel (MLS).\u201d The two Fel-Pro sources conflict \u2014 the store feed says MLS, the technology page describes a steel-core laminate \u2014 so both are disclosed here rather than settled by assertion. <b>Mahle / Victor Reinz:</b> HS54059B (2nd design) and HS54059 (1st design) use the Mahle 54059 head gasket \u2014 <b>graphite composite</b> per Mahle-fed spec data (AutoZone: \u201cGasket Material: Graphite\u201d; O\'Reilly: \u201cMAHLE Composite Cylinder Head Gasket \u2014 54059\u201d). Mahle\'s notes say the B set \u201cContains Premium Grade Intake Manifold Gaskets\u201d; O\'Reilly\'s contents data for HS54059B shows valve stem seals NOT included, where the Fel-Pro sets include premium stem seals. <b>GM Genuine 12590863</b> (sold each, about $50\u201355) is graphite/steel per GM\'s own parts data \u2014 in the GM parts data and catalogs we checked Dec 10, 2026, we didn\'t find a GM MLS gasket or a GM complete top-end set for this engine (that is what we checked, dated and scoped \u2014 not a claim nobody ever sold one). <b>The only gasket we found its maker cataloguing as true multi-layer stainless steel, in the catalogs checked Dec 10, 2026, is the Cometic C5220-051</b> \u2014 Cometic\'s own catalog: \u201cMLS Head Gasket - 3.1L 1993-99,\u201d multi-layer stainless steel, 91mm bore, .051 in, sold each (2 required), about $106 each at Summit/JEGS. <b>Application flag:</b> any wording that this gasket suits both rocker designs was OUR inference, not Cometic\'s or GM\'s \u2014 the GM OE head gasket 12590863 is OE-proven the same part across both designs, but the Cometic 1993-99 application is aftermarket and <b>NEEDS CONFIRMATION</b> across the pivot/roller split. MLS needs a smooth deck: Cometic calls for a surface finish of 50 Ra or finer on the head and block. Its rows are grey: we didn\'t find a US Amazon listing in the hunts run Dec 2026 (an overseas Amazon mirror only), and the only eBay listing is an Australian import at about $300 per gasket delivered \u2014 grey means unverified or unfair, not unavailable. Cometic sells no complete top-end kit for this engine \u2014 pair the Cometic pair with a design-correct set below for the remaining seals. <b>Traps / unverified fitment:</b> Fel-Pro <b>HS 9957 PT-1</b> vs PT-2, their model-year ranges and the VIN \u201cM\u201d/\u201cJ\u201d changeover around 1998/1999 are catalog claims we have NOT verified against a VIN and primary fitment data \u2014 the 8th VIN digit picks the engine family only \u2014 it cannot settle the rockers, so pull the front valve cover and look at the rockers (the VIN cannot settle which rockers the car has - 1995-96 cars were built either way; a bolt through a pedestal = roller, threads up with a nut = ball-and-pivot) before ordering any of these sets. <b>HST status (Dec 10, 2026):</b> De\'s Pick (purple) and the route a head-gasket job starts with, with ball-and-pivot fit and box contents NEEDS CONFIRMATION and the front-valve-cover rocker check owed before ordering. <b>Budget tier, honestly:</b> DNJ HGS3146 is 1st-design ONLY (1993\u20131996 applications \u2014 it does not cover a 2nd-design car); Enginetech C189HS-B (about $104\u2013122) ships with the 1st-design intake gasket, so roller-rocker cars must add intake gasket IC189; APEX AHS3101 publishes no manufacturer material data. Head bolts are in NO set \u2014 they are one-time-use and have their own entry on this car; the Fel-Pro set also leaves out the exhaust manifold gaskets. Listings verified Dec 6, 2026 \u2014 eBay items on the listings themselves (the HST item\'s UPC 614046894914 matches Fel-Pro\'s catalog UPC for the set); Amazon greys after shopping + mirror hunts \u2014 for the HST, Buycott\'s UPC page links only an Amazon search page and no tiendamia/desertcart/ubuy mirror shows an ASIN, so no genuine Amazon listing was found.'
+},
+{
+partId: 'head-bolt-set', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Cylinder Head Bolt Set (One-Time-Use) — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Fel-Pro', oemPart: 'ES 72892',
+rows: [
+{ brand: 'Fel-Pro', part: 'ES 72892 (1995 NEEDS CONFIRMATION — Fel-Pro line read 1996–1999; bolt count NEEDS CONFIRMATION)', price: 'See listing', where: 'eBay',
+url: 'https://www.ebay.com/itm/235788808261?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Fel-Pro', part: 'ES 72892 (1995 NEEDS CONFIRMATION — Fel-Pro line read 1996–1999; bolt count NEEDS CONFIRMATION)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000C2E9SA?tag=redemptionm06-20' },
+{ brand: 'Fel-Pro', part: 'ES 72892 (1995 NEEDS CONFIRMATION — Fel-Pro line read 1996–1999; bolt count NEEDS CONFIRMATION)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fcylinder-head-bolt%2Ffelpro%2Ffpes72892' }
+],
+companion: 'The 3100\'s head bolts are <b>torque-to-yield</b> — Fel-Pro\'s data for <b>ES 72892</b> marks the set "Reusable: No" (M11 x 1.5 thread; bolt critical lengths 108 / 92 / 91 / 91 mm), and the application notes for this engine\'s head sets read "Use new head bolts." Fel-Pro 900-16 lists qty 1 per engine, but the bolt count in the box is <b>NEEDS CONFIRMATION</b> (a retailer one-head-only claim could not be retrieved/quoted Dec 10, 2026) — count the bolts against both heads before teardown. <b>NEEDS CONFIRMATION — this entry disagrees with itself and neither number ships as settled:</b> the entry is scoped 1995–1999, but the Fel-Pro application line read for it says Monte Carlo 3.1L <b>1996–1999</b>, and Fel-Pro 900-16 shows other 3.1L models splitting to ES 74019 (1993–95) / ES 74017 — so <b>1995 fitment is NEEDS CONFIRMATION</b> until the primaries settle it; a 1995 owner should confirm before ordering. Fitment as read is Monte-Carlo-specific in Fel-Pro\'s application data (Monte Carlo 3.1L 1996–1999; the same set extends to the 3.4L cars through 2005). <b>Trap:</b> the similar Fel-Pro <b>ES 74017</b> is the bolt set Fel-Pro catalogs for other GM 3.1L cars (Malibu, Grand Am, Alero) — Fel-Pro does not list it for the Monte Carlo, so it is not shown here even though budget gasket kits cross-reference it. Both rows verified Dec 6, 2026 — the ASIN on Amazon\'s own page via the reader route, the eBay item on the listing itself.'
+},
+{
+partId: 'intake-manifold-gasket-set', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Intake Manifold Gasket Set (Upgraded Metal Carrier) — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Fel-Pro', oemPart: 'MS 98004 T',
+rows: [
+{ brand: 'Fel-Pro', part: 'MS 98004 T (metal lower carrier set — ROLLER-ROCKER PROVEN; ball-and-pivot fit / 1993–1999 catalog range NEEDS CONFIRMATION)', goldPick: true, price: 'See listing', where: 'eBay',
+url: 'https://www.ebay.com/itm/334463203437?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Fel-Pro', part: 'MS 98004 T (metal lower carrier set — ROLLER-ROCKER PROVEN; ball-and-pivot fit / 1993–1999 catalog range NEEDS CONFIRMATION)', goldPick: true, price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000CSC5MG?tag=redemptionm06-20' },
+{ brand: 'Fel-Pro', part: 'MS 98004 T (metal lower carrier set — ROLLER-ROCKER PROVEN; ball-and-pivot fit / 1993–1999 catalog range NEEDS CONFIRMATION)', goldPick: true, price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fintake-manifold-gasket%2Ffelpro%2Ffpms98004t' }
+],
+companion: '<b>\u2605 Gold Pick \u2014 De\'s Personal Pick: I buy this one myself.</b> De has installed and proved this exact Fel-Pro MS 98004 T set on a ROLLER-ROCKER car, and its lower carrier is metal from his hands-on use, matching Fel-Pro\'s PermaDryPlus aluminized-steel carrier data. <b>Gold scope is roller-proven only \u2014 it never silently widens to the ball-and-pivot design.</b> The lower intake SPLITS at OE: GM <b>12537009</b> (early ball-and-pivot) vs <b>89018117</b> (roller), checked against GM primaries Dec 10, 2026 \u2014 so Fel-Pro\'s 1993\u20131999 range spanning that split is consolidation-suspect: <b>ball-and-pivot fit NEEDS CONFIRMATION</b>; pull the front valve cover and look at the rockers (the VIN cannot settle which rockers the car has - 1995-96 cars were built either way; a bolt through a pedestal = roller, threads up with a nut = ball-and-pivot). Gold does not reorder a head-gasket job: that job starts with the purple HST 9957 PT-2 one-box route \u2014 this set is the pieced Route 2 intake set, and it is not added on top of the HST set. The 8th VIN digit picks the engine family only; for the rockers, pull the front valve cover and look at the rockers (the VIN cannot settle which rockers the car has - 1995-96 cars were built either way; a bolt through a pedestal = roller, threads up with a nut = ball-and-pivot) \u2014 the 1998/1999 changeover and VIN M/J split are not settled here either. This is the 3100\'s notorious coolant-leak part, and the intake has to come off for any head work, so it belongs on every top-end parts list for this car. The fix is Fel-Pro <b>MS 98004 T</b> — the PermaDryPlus set built on a rigid <b>metal carrier</b> instead of the original plastic frame that cracks and leaks; the better material leads, per house rule. The set includes lower AND upper (plenum) intake gaskets and valve cover gaskets (Fel-Pro contents data via NAPA). Catalog fitment, NOT a promise \u2014 consolidation-suspect across the pivot/roller split, rocker check above: Fel-Pro application data carried by PartsGeek, PartSource and Arnold Motor Supply lists MS 98004 T for the <b>1995–1999 Monte Carlo 3.1L</b> (Lower and Upper), with the 1997–1999 cars a single fitment. <b>Traps:</b> <b>MS 98014 T</b> is the 3.8L 3800 set and <b>MS 98003 T</b> fits the VIN J 3100 / VIN E 3400 — neither is this car. Doing a head-gasket job? Start with the HST one-box route on the head-gasket entry \u2014 do not buy this set on top of the HST set; this is the pieced-route intake set (and against the standard HS set\'s plastic carrier, this metal carrier is the fix). Both rows verified Dec 6, 2026 — the ASIN on Amazon\'s own page via the reader route, the eBay item on the listing itself (seller djd16, Top Rated Plus).'
+},
+// Batch 126 (Monte Carlo 3.1L whole-car continuation — plugs/wires/oil/cabin/belt/brakes from batch126-research-montecarlo.md; Dec 3 listings re-verified 2026-12-04: NGK 5599 eBay 121075689894, ACDelco 41-940 eBay 237116321656, ACDelco 9746V eBay 407308434783 all LIVE; NGK TR55IX Amazon B0033I4W6E and ACDelco PF47E Amazon B000C9TU3M could NOT be re-verified to the two-source standard and ship grey; HELD: engine air filter + belt tensioner — see demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1996, y1: 1999,
+title: 'Spark Plugs — 1996–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-940',
+rows: [
+{ brand: 'NGK', part: 'ITR4A15 / 5599 (Laser Iridium, set of 6)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'ITR4A15 / 5599 (Laser Iridium, set of 6)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/121075689894?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: 'TR55IX / 7164 (Iridium IX)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'TR55IX / 7164 (Iridium IX)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '41-940 (Double Platinum, 6-pack)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '41-940 (Double Platinum, 6-pack)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/237116321656?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'DENSO', part: 'PT16EPR-L13 (Platinum TT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DENSO', part: 'PT16EPR-L13 (Platinum TT)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'DENSO', part: 'IT16 (Iridium Power)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DENSO', part: 'IT16 (Iridium Power)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'DENSO', part: 'VT16 (Iridium Tough)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DENSO', part: 'VT16 (Iridium Tough)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Gap is <b>0.060 in</b> on every plug for this engine (GM service text + the ACDelco listings for the 3.1L L82 both print .060) — check the gap before installing even on pre-gapped plugs. The factory plug is the <b>ACDelco 41-940</b> double platinum (GM 19244474 family). The <b>NGK Laser Iridium ITR4A15 (stock 5599)</b> leads as the better-material upgrade — iridium outlasts platinum — and its verified eBay set below is live; the <b>NGK Iridium IX TR55IX (stock 7164)</b> is the mid pick. DENSO crosses come from DENSO\'s own cross-reference for the 41-940: <b>PT16EPR-L13</b> (platinum), <b>IT16</b> (Iridium Power) and <b>VT16</b> (Iridium Tough) — note DENSO 5303 / IK16 is a gasket-seat plug and is NOT the cross for this taper-seat engine. <b>One cross conflict, disclosed:</b> NGK\'s own sheet for the ITR4A15 names its ACDelco cross as <b>41-101</b> (GM 12568387), while the interchange data also ties the 5599 to the 41-940 — 41-101 is the later iridium OE plug for the same L82-family applications and both numbers serve the same 0.060 in taper-seat application; 41-940 stays the published OE anchor because GM\'s catalog ties it to this engine. Scoped 1996–1999: the OE fitment sources name those years; 1995 was not verified and is not extended. The 3.4L DOHC, 3.8L and 2000+ 3.4L cars take different plugs. Grey rows mean no verified listing was found yet — the numbers are catalog-verified.'
+},
+{
+partId: 'spark-plug-wires', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1997, y1: 1999,
+title: 'Spark Plug Wire Set — 1997–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'ACDelco (GM OE)', oemPart: '746V',
+rows: [
+{ brand: 'ACDelco (GM OE)', part: '746V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OE)', part: '746V', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'ACDelco', part: '9746V (Gold / Professional)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: '9746V (Gold / Professional)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407308434783?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'DENSO', part: '671-6019', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DENSO', part: '671-6019', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'DENSO', part: '671-6019 (set of 6 wires — whole job)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug-wire-set%2Fdenso%2Fnp6716019' },
+{ brand: 'ACDelco', part: '9746V (set of 6 wires — whole V6 job, Professional series)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug-wire-set%2Fac-delco%2Fac9746v' }
+],
+companion: 'The OE set is the <b>ACDelco 746V</b> (GM Genuine; OE interchange <b>88862382</b>); the <b>ACDelco 9746V</b> Gold / Professional set is the same application in the aftermarket line — its verified eBay listing below is live — and the <b>DENSO 671-6019</b> is the quality alternate (its interchange lists the 746V). <b>Trap — the suffix is the part:</b> ACDelco <b>9746SS</b> fits the 2006–2007 Monte Carlo 3.5L / 3.9L and <b>9746KK</b> is a truck set; neither fits this car. Only 9746<b>V</b> / 746<b>V</b> fit. Scoped 1997–1999 only: that is the fitment the catalog sources verify — 1995–1996 wire-set fitment was not verified and is not guessed here.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Oil Filter — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF47 / PF47E',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF47E', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: '51040', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'PH3387A (Extra Guard)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FRAM', part: 'PH3387A (Extra Guard)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Purolator', part: 'L10111', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: '51040', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000C9WL4W?tag=redemptionm06-20' },
+{ brand: 'ACDelco (GM OEM)', part: 'PF47E', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0F252881B?tag=redemptionm06-20' },
+{ brand: 'Purolator', part: 'L10111', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000C6IXFG?tag=redemptionm06-20' }
+],
+companion: 'The factory filter is the <b>ACDelco PF47</b> — the current service form is the <b>PF47E</b>. Verified crosses: <b>WIX 51040</b> (WIX\'s own interchange lists the PF47 / PF47E) and <b>FRAM PH3387A</b> (FRAM\'s own cross table lists the PF47 family). The <b>Purolator L10111</b> (PurolatorONE PL10111) cross rests on a single shelf-check source so far — listed honestly as the second-tier row until a Purolator catalog read confirms it. Oil for this engine: 5W-30, 4.5 qt with the filter. All rows show grey for now: a candidate Amazon ASIN for the PF47E exists in mirror data but could not be confirmed by a second source, so no link is published until it verifies — grey means unverified, not unavailable.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1997, y1: 1999,
+title: 'Cabin Air Filter — 1997–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'GM Genuine', oemPart: '10406026',
+rows: [
+{ brand: 'GM Genuine', part: '10406026', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '10406026', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CF8109 / CF8392 (family — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FRAM', part: 'CF8109 / CF8392 (family — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Yes — this car IS equipped with a cabin filter, from 1997: the distributor catalog application row ties the Monte Carlo (1997–07) to GM <b>10406026</b>, and retailer fitment for the 1998 car corroborates that it takes one. The same catalog row block lists the <b>FRAM CF8109 / CF8392</b> family among its crosses, but the page layout does not cleanly separate which of the two is this car\'s exact FRAM SKU, so the FRAM row is published as the family with that disclosure rather than a guessed single number. The ACDelco CF-number for 10406026 was not verified, so no ACDelco row is published. <b>Trap:</b> the Bosch <b>6012C</b> that some template sites assign to the 1998 Monte Carlo is a 2000+ W-body filter — its 1998 claim is not trustworthy and it is NOT listed here. Scoped 1997–1999: 1995–1996 are not named in the catalog row and are not extended.'
+},
+{
+partId: 'serpentine-belt', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1996, y1: 1999,
+title: 'Serpentine Belt — 1996–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Gates', oemPart: 'K060695',
+rows: [
+{ brand: 'Gates', part: 'K060695', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Gates', part: 'K060695', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Dayco', part: '5060695', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dayco', part: '5060695', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'ACDelco', part: '6K695', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: '6K695', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Gates', part: 'K060695', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fserpentine-belt%2Fgates%2Fgatk060695' },
+{ brand: 'Dayco', part: '5060695', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FVolkswagen%2FPassat%2FDayco%2FDrive_Belt%2F1992%2FDY5060695.html' },
+{ brand: 'ACDelco', part: '6K695 (each — 1 belt per job)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fserpentine-belt%2Facdelco%2Fac6k695' }
+],
+companion: 'The belt is the 6-rib, 69.5 in family: <b>Gates K060695</b> (NAPA\'s Gates Micro-V fitment names the Monte Carlo 1996–1999 by application; effective length 69.38 in), <b>Dayco 5060695</b> and <b>ACDelco 6K695</b> — Dayco\'s own interchange ties all three together. <b>Conflict disclosed:</b> some cross catalogs list the sibling <b>K060696</b> for the same application — the two differ by about a tenth of an inch; K060695 is the number the application-level fitment ties to this car, so it is the published anchor. <b>Traps:</b> Gates K060908 / K060919-length belts (~90 in) that surface in Monte Carlo searches belong to 2000+ / supercharged 3.8L applications — far too long for this engine. Scoped 1996–1999: the fitment source starts at 1996, so 1995 is not extended.'
+},
+{
+partId: 'front-brake-pads', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Front Brake Pads — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Raybestos', oemPart: 'EHT376',
+rows: [
+{ brand: 'Raybestos', part: 'EHT376 (Element3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Raybestos', part: 'EHT376 (Element3)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Brembo', part: 'P 07 003', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Brembo', part: 'P 07 003', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Akebono', part: 'ACT376 (ProACT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Akebono', part: 'ACT376 (ProACT)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Front pads are the FMSI <b>D376</b> shape. The <b>Raybestos Element3 EHT376</b> leads as the better-material pick (enhanced hybrid; it replaces the older PGD376M / PGD376C / ATD376C numbers). Verified equivalents: <b>Brembo P 07 003</b> (Brembo\'s own data carries the D376 trade number) and <b>Akebono ProACT ACT376</b> (named in Brembo\'s cross-reference for this application — single cross-reference source, noted honestly). An independent matched-kit maker builds its 1995–1999 Monte Carlo kit on this same D376 front shape, corroborating the fitment. All rows grey for now — the numbers are catalog-verified; verified listings are the follow-up hunt.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Rear Brake Pads (Rear Disc Only) — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Raybestos', oemPart: 'EHT714H',
+rows: [
+{ brand: 'Raybestos', part: 'EHT714H (Element3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Raybestos', part: 'EHT714H (Element3)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Rear DISC cars only</b> — the catalog fitment for this number prints \'Rear: Disc\'; if your car has rear drums, this pad does not apply. The rear pad is the FMSI <b>D714</b> shape: <b>Raybestos Element3 EHT714H</b> (replaces PGD714 / PGD714M / PGD714C), the better-material Element3 line leading as the house pick. <b>Trap:</b> D698 / Raybestos ATD698C surfaces in searches for this car but belongs to the 2000–2005 Monte Carlo — it does NOT fit here; D699 is likewise a 2000+ front application. Measure / confirm rear discs before ordering.'
+},
+{
+partId: 'front-brake-rotors', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Front Brake Rotor — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Raybestos', oemPart: '56549R',
+rows: [
+{ brand: 'Raybestos', part: '56549R (R-Line)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Raybestos', part: '56549R (R-Line)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Front rotor: <b>Raybestos 56549R</b> (R-Line), 11-1/4 in (11.235 in) diameter — the same number appears in the maker catalog pulls for both the 1997 and 1998 cars. Replace rotors in axle pairs and bed new pads to them. The row shows grey — the number is catalog-verified; a verified listing is the follow-up hunt.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Rear Brake Rotor (Rear Disc Only) — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Raybestos', oemPart: '56454R',
+rows: [
+{ brand: 'Raybestos', part: '56454R (R-Line)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Raybestos', part: '56454R (R-Line)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Rear DISC cars only.</b> Rear rotor: <b>Raybestos 56454R</b> (R-Line), 10.945 in diameter — the same number appears in the maker catalog pulls for both the 1997 and 1998 cars, with the Rear: Disc fitment printed. If your car has rear drums there is no rear rotor to buy. The row shows grey — the number is catalog-verified; a verified listing is the follow-up hunt.'
+},
+// Batch 127 (Monte Carlo 3.1L HELD-item close-out — engine air filter + belt tensioner settled 2026-12-04, research batch127-research-montecarlo-closeout.md: WIX's own application list names part 46302 for CHEVROLET MONTE CARLO 1995-1999 V6 3.1L, NAPA buyer's guide corroborates; tensioner settled Gates 38353 via the GM 12563084 direct cross + Dayco 89203 application data naming Monte Carlo 3.1L 1995-1999, Gates 38152 rejected with reasons printed on the entry; NO verified Amazon ASIN and NO verified eBay item for either part — every row honestly grey, logged in demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
+{
+partId: 'engine-air-filter', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Engine Air Filter — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'GM Genuine', oemPart: '25099149',
+rows: [
+{ brand: 'K&N', part: '33-2063 (High-Flow Air Filter, washable / reusable)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'K&N', part: '33-2063 (High-Flow Air Filter, washable / reusable)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: '46302', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'WIX', part: '46302', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'ECOGARD', part: 'XA4880 (Premium)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ECOGARD', part: 'XA4880 (Premium)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'GM Genuine', part: '25099149', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '25099149', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This entry was held in Batch 126 until a maker catalog named the number for this car by name — now it does: <b>WIX\'s own application list</b> names its panel filter <b>46302</b> for the Chevrolet Monte Carlo 1995–1999 V6 3.1L, and NAPA\'s buyer\'s guide for the same 46302 filter corroborates the Monte Carlo 1995–1999 fitment (panel, about 9.4 × 7.1 in). The <b>K&N 33-2063</b> leads as the upgrade pick — a washable, reusable high-flow filter instead of a throwaway paper element — followed by the WIX and ECOGARD <b>XA4880</b> paper filters; the interchange family for this filter ties all of them to the GM element <b>25099149</b>, which is the published OE anchor (ECOGARD\'s own listing names 25099149 as its OEM equivalent). <b>Not published, honestly:</b> the ACDelco A-number for this element — the cross lists carry two candidates (A2939C / A2946C) that cannot be cleanly separated for this car, so no ACDelco row is guessed. And the <b>A2962C</b> that some \"1998 Monte Carlo\" manual pages print is REJECTED — those pages are contaminated 2006+ Monte Carlo manual content (they also list 3.5L / 5.3L engines this car never had). All rows grey for now — the numbers are catalog-verified; verified listings are the follow-up hunt.'
+},
+{
+partId: 'belt-tensioner', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Belt Tensioner — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'GM Genuine', oemPart: '12563084',
+rows: [
+{ brand: 'Gates', part: '38353 (DriveAlign)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Gates', part: '38353 (DriveAlign)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Dayco', part: '89203', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dayco', part: '89203', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'GM Genuine', part: '12563084', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '12563084', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Gates', part: '38353 (DriveAlign)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Faccessory-belt-tensioner%2Fgates%2Fgat38353' },
+{ brand: 'Dayco', part: '89203', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FBuick%2FCentury%2FDayco%2FAccessory_Belt_Tensioner%2F2000%2FDY89203.html' }
+],
+companion: 'This entry was held in Batch 126 over a Gates conflict — it is now settled. The GM tensioner family for this exact car (Monte Carlo 3.1L 1995–1999) is <b>12563084 / 10166387 / 10078911</b>, and the interchange data direct-crosses GM <b>12563084</b> to the <b>Gates 38353</b> and the <b>Dayco 89203</b>; Dayco\'s own application data fits the 89203 to the Monte Carlo across 1995–2005, and the family record names the Monte Carlo 3.1L 1995–1999 by engine. Gates\' fitment data likewise names the 38353 for the Monte Carlo LS and the 3.1L Buick Century family. The assembly carries a <b>90 mm pulley</b>. <b>The rejected candidate, disclosed:</b> Gates <b>38152</b> also surfaced for a 1998 Monte Carlo LS, but nothing ties it to this car\'s GM numbers, its applications center on 3800 cars (e.g. Oldsmobile 98), and its pulley is 76 mm — it is NOT this engine\'s tensioner and is not listed. One honest scope note: Gates\' own Monte Carlo line for the 38353 starts at 1998; the full 1995–1999 scope here rests on the GM family numbers plus Dayco\'s application data, which both name the whole range for the 3.1L. Replace the tensioner with the belt (Gates K060695 family, in the Serpentine Belt entry) — a worn tensioner eats a new belt. All rows grey for now — the numbers are catalog-verified; verified listings are the follow-up hunt.'
+},
+{
+partId: 'headlight-assembly', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Headlight Assembly — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'GM Genuine', oemPart: '10420375 (Left) / 10420376 (Right)',
+rows: [
+{ brand: 'GM Genuine', part: '10420375', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '10420375', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'TYC', part: '20-3388-00', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'TYC', part: '20-3388-00', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which side do you need?',
+helpText: 'Left is the driver side, right is the passenger side (US cars). The two lamps are mirror images and do <b>not</b> interchange. Side assignment here rests on the TYC Genera cross numbers plus the PartsLink convention (GM2502xxx = left, GM2503xxx = right), confirmed by Go-Parts\' Lumina/Monte Carlo headlight guide.',
+options: [
+{ label: 'Left (driver side)', useEntry: true },
+{ label: 'Right (passenger side)', oemBrand: 'GM Genuine', oemPart: '10420376',
+rows: [
+{ brand: 'GM Genuine', part: '10420376', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '10420376', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'TYC', part: '20-3387-00', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'TYC', part: '20-3387-00', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Right (passenger) lamp: GM <b>10420376</b>, PartsLink <b>GM2503139</b>, TYC <b>20-3387-00</b>.' }
+]
+},
+companion: 'Composite headlamp assembly for the 1995–1999 Monte Carlo (shared with the 1995–2001 Lumina). Left: GM <b>10420375</b> / PartsLink GM2502139 / TYC <b>20-3388-00</b>. Right: GM <b>10420376</b> / PartsLink GM2503139 / TYC <b>20-3387-00</b> — TYC\'s own Genera cross data carries both GM numbers. All rows are grey for now: a genuine hunt found no verified specific Amazon or eBay listing for either TYC number, so the numbers are catalog-verified and the listings are the follow-up hunt (logged in demand-gaps.md). <b>Trap:</b> a GMPartsGiant page snippet showing 10356098 for this car could not be established for 1995–99 — do not order that number for this generation.'
+},
+{
+partId: 'tail-light-assembly', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1997, y1: 1999,
+title: 'Tail Light Assembly — 1997–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'GM Genuine', oemPart: '5978585 / 5978586 (pair)',
+rows: [
+{ brand: 'GM Genuine', part: '5978585 / 5978586', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '5978585 / 5978586', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which side do you need?',
+helpText: 'Left is the driver side, right is the passenger side. PartsLink numbers split by side (GM2800138 left / GM2801138 right), but no source found assigns which of the GM pair 5978585 / 5978586 is left vs right — <b>check the number stamped on your old lamp</b> before ordering.',
+options: [
+{ label: 'Left (driver side)', useEntry: true },
+{ label: 'Right (passenger side)', oemBrand: 'GM Genuine', oemPart: '5978585 / 5978586 (pair)',
+rows: [
+{ brand: 'GM Genuine', part: '5978585 / 5978586', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine', part: '5978585 / 5978586', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Right (passenger) lamp: PartsLink <b>GM2801138</b>. The GM OE pair is <b>5978585 / 5978586</b> — which of the two is the right side is not confirmed in any source found, so match the number stamped on the old lamp.' }
+]
+},
+companion: 'The 1997–1999 Monte Carlo uses ONLY the amber-section LTZ-style tail lamp (GM pair <b>5978585 / 5978586</b>; PartsLink GM2800138 left / GM2801138 right) — per Go-Parts\' Lumina/Monte Carlo tail-light guide. <b>Does NOT fit:</b> the all-red Base/LS Lumina lamps (5976387 / 5976388) are a different design and are shown here as a warning only, never as an option. The 1995–96 Monte Carlo lamp is a different design again and is not covered by this entry. All rows grey — no verified specific listing was found (an eBay result for 5978585 led to a 2000–05 lamp, MPN 10326669 — wrong generation).'
+},
+{
+partId: 'side-mirror', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Side Mirror — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Dorman', oemPart: '955-038 (Left, Power)',
+rows: [
+{ brand: 'Dorman', part: '955-038', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dorman', part: '955-038', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Dorman', part: '955-038', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fmirror%2Fdorman%2Frb955038' }
+],
+qualifier: {
+question: 'Which mirror — side and type?',
+helpText: 'This car came with TWO mirror designs: <b>power</b> (mirror switch on the door) and <b>manual cable</b> (a small joystick/knob on the door). Check which your car has before ordering — the designs do not interchange. All four numbers are from Dorman\'s own Side View Mirrors catalog for the 1995–1999 Monte Carlo. The GM OE mirror number could not be verified from a primary source, so the Dorman numbers lead.',
+options: [
+{ label: 'Left (driver) — Power', useEntry: true },
+{ label: 'Right (passenger) — Power', oemBrand: 'Dorman', oemPart: '955-039',
+rows: [
+{ brand: 'Dorman', part: '955-039', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dorman', part: '955-039', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Dorman', part: '955-039', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fmirror%2Fdorman%2Frb955039' }
+],
+note: 'Right (passenger) power mirror: Dorman <b>955-039</b>, black.' },
+{ label: 'Left (driver) — Manual cable', oemBrand: 'Dorman', oemPart: '955-040',
+rows: [
+{ brand: 'Dorman', part: '955-040', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dorman', part: '955-040', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Left (driver) manual cable-controlled mirror: Dorman <b>955-040</b>, black.' },
+{ label: 'Right (passenger) — Manual cable', oemBrand: 'Dorman', oemPart: '955-041',
+rows: [
+{ brand: 'Dorman', part: '955-041', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dorman', part: '955-041', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Right (passenger) manual cable-controlled mirror: Dorman <b>955-041</b>, black.' }
+]
+},
+companion: 'Both mirror designs are presented, per the both-designs rule: power — Dorman <b>955-038</b> left / <b>955-039</b> right; manual cable — <b>955-040</b> left / <b>955-041</b> right (Dorman\'s own mirror catalog, Monte Carlo 1995–99). <b>Trap:</b> GM numbers 15764759 / 15764760 floating in mirror search results are C/K pickup truck mirrors — they do NOT fit this car. All rows grey — no verified specific listing was found for any of the four numbers.'
+},
+{
+partId: 'door-lock-actuator', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Door Lock Actuator — 1995–1999 Chevrolet Monte Carlo (3.1L V6)',
+oemBrand: 'Dorman', oemPart: '746-017 (Left)',
+rows: [
+{ brand: 'Dorman', part: '746-017', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dorman', part: '746-017', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Dorman', part: '746-017', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fdoor-lock-actuator-motor%2Fdorman%2Frb746017' }
+],
+qualifier: {
+question: 'Which door?',
+helpText: 'Left is the driver door, right is the passenger door. The actuators are side-specific. Both numbers are from Dorman\'s own Door Lock Actuator catalog (Monte Carlo 1995–2006 applications).',
+options: [
+{ label: 'Left (driver door)', useEntry: true },
+{ label: 'Right (passenger door)', oemBrand: 'Dorman', oemPart: '746-011',
+rows: [
+{ brand: 'Dorman', part: '746-011', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Dorman', part: '746-011', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Dorman', part: '746-011', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fdoor-lock-actuator-motor%2Fdorman%2Frb746011' }
+],
+note: 'Right (passenger) actuator: Dorman <b>746-011</b> (GM cross 22149540 per Advance Auto\'s Monte Carlo door data).' }
+]
+},
+companion: 'Left (driver): Dorman <b>746-017</b>. Right (passenger): Dorman <b>746-011</b> — both from Dorman\'s own actuator catalog naming the Monte Carlo 1995–2006. <b>Trap:</b> Amazon search results conflate 746-017 with Dorman 41017 linkage clips (ASIN B002ES5CQ8) — those clips are NOT the actuator; that ASIN is deliberately not used. All rows grey — no verified specific listing was found for either actuator number.'
+}
+], [1202,1203,1204,1205,1206,1207,1208,1209,1210,1211,1212,1213,1214,1215,1216,1217,1218,1542,1543,1544,1545]);

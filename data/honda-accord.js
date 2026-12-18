@@ -1,0 +1,1483 @@
+RPF_REGISTER("honda|accord", [
+{
+partId: 'oil-filter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Oil Filter — 2013–2017 Honda Accord (2.4L)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02 (6-pack + drain washers)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/301489138519?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/327408603092?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+]
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Engine Air Filter — 2013–2017 Honda Accord (2.4L)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-5A2-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-5A2-A00', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/820000203454?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'RVgolf (Engine + Cabin Filter Kit)', part: '17220-5A2-A00 / CA11476', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0FN72CFTX?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CA11476', price: '—', where: 'eBay', nolisting: true }
+]
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Spark Plugs — 2013–2017 Honda Accord (2.4L)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-RDF-A01',
+rows: [
+{ brand: 'NGK', part: '96964', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'NGK', part: '96964 (ONE plug — buy 4)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01MFAJYXY?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '12290-RDF-A01', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The factory NGK plug is the <b>DILKAR7H11GS</b> (NGK 96964) — the same plug Honda uses in the 2.0L Civic. Set of 4. Factory gap: 0.044 in.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Cabin Air Filter — 2013–2017 Honda Accord',
+oemBrand: 'Honda (OEM)', oemPart: '80292-SDA-407',
+rows: [
+{ brand: 'Honda (OEM)', part: '80292-SDA-407', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/385384373732?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'EPAuto', part: 'CP134', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B014TZAUU6?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CF10134', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188374652857?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10134', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0010E00T6?tag=redemptionm06-20' }
+]
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Oil Filter — 2018–2022 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02 (6-pack + drain washers)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/301489138519?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/327408603092?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. Honda uses this same <b>15400-PLM-A02</b> across nearly its whole line — WIX\'s catalog lists it as the original-equipment number for the 1.5L turbo Accord. It is the same filter this site lists for the Civic and the 2013–2017 Accord.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Engine Air Filter — 2018–2022 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-6A0-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-6A0-A00', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/133076218763?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'RVgolf (Engine + Cabin Filter Kit)', part: '17220-6A0-A00 / CA12290', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DK4NKYXG?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CA12290', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/116763511813?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter for the 1.5L turbo only. Baldwin\'s catalog crosses its PA10433 to Honda <b>17220-6A0-A00</b> for the 2018–2023 Accord, and Honda dealer listings confirm the 6A0 air-cleaner parts family for 2018–2022. The 2.0L turbo and the Hybrid use different elements — do not cross them.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Cabin Air Filter — 2018–2022 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '80292-SDA-407',
+rows: [
+{ brand: 'Honda (OEM)', part: '80292-SDA-407', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/385384373732?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'EPAuto', part: 'CP134', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B014TZAUU6?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CF10134', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188374652857?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10134', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0010E00T6?tag=redemptionm06-20' }
+],
+companion: 'The tenth-generation Accord kept the same cabin filter as the previous generation — WIX\'s catalog lists <b>80292-SDA-407</b> as the original-equipment number for the 1.5L turbo Accord. It sits behind the glove box and swaps out in minutes with no tools.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Spark Plugs — 2018–2022 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-6A0-A01',
+rows: [
+{ brand: 'Honda (OEM)', part: '12290-6A0-A01 (each — order 4)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/147322156696?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '92411 DILKAR8P8SY (each — order 4)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/860089855412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MEYNSSHA', part: '92411 DILKAR8P8SY (4-Pack)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DT9TKFZ4?tag=redemptionm06-20' }
+],
+companion: 'The factory plug is the <b>NGK DILKAR8P8SY</b> iridium — Honda 12290-6A0-A01 is the same plug in a Honda box (Bosch\'s cross-reference lists the two numbers as equivalents). Set of 4. The 2.0L turbo takes a different heat range — do not mix them.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: '12V Battery — 2013–2017 Honda Accord (2.4L)',
+oemBrand: 'BCI Group', oemPart: '51R',
+rows: [
+{ brand: 'Interstate', part: 'MTX-51R', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188233715223?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Interstate', part: 'M-51R', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'For the 2.4L 4-cylinder (this catalog\'s Accord scope). Factory minimum 410 CCA. The V6 cars take a larger battery.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: '12V Battery — 2018–2022 Honda Accord (1.5T)',
+oemBrand: 'BCI Group', oemPart: 'H5 (47 / LN2)',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 47 (H5)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0BXSPTMX2?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '31500-TGG-100M', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Interstate', part: 'MTX-47/H5', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/186489583692?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Honda\'s catalog battery for 2018–2020 is 31500-TGG-100M, an LN2 (H5) case; 2021–2022 cars take the H5 EFB version, 31500-TLA-EFB100M — an AGM or EFB in the H5 case is the right replacement class.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'Accord', y0: 2023, y1: 2025,
+title: 'Oil Filter — 2023–2025 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '57356XP', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00C5SZN9S?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/265316176120?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH7317', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/327066641328?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — Honda <b>15400-PLM-A02</b> did NOT change for the 11th generation (Honda dealer maintenance data read from the owner\'s manual). Same filter as the 2018–2022 car; oil is 0W-20, 3.7 qt with filter.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Accord', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-64A-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-64A-A00', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/147674873201?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'K&N', part: '33-5120', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter — the air filter CHANGED for this generation: Honda <b>17220-64A-A00</b>. <b>Warnings:</b> the 2018–2022 filter 17220-6A0-A00 does NOT fit, and 17220-6MA-J01 is the Hybrid\'s filter — combo kits repeatedly bundle it with 1.5T parts. The K&N row is their washable panel, cross-verified against this Honda number on K&N\'s own product data.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'Accord', y0: 2023, y1: 2025,
+title: 'Cabin Air Filter — 2023–2025 Honda Accord',
+oemBrand: 'Honda (OEM)', oemPart: '80291-TF3-E01',
+rows: [
+{ brand: 'ECOGARD', part: 'XC36080', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00I8IU150?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '80291-TF3-E01', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/407153964672?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/306934043958?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11182', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00EAOIRI4?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '49101', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'EPAuto', part: 'CP182', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B074BHR574?tag=redemptionm06-20' }
+],
+companion: 'Behind the glove box — the cabin filter CHANGED for this generation: current Honda service number <b>80291-TF3-E01</b> (it supersedes the factory-fitted 80292-TBA-A11). <b>Warning:</b> the 2018–2022 car\'s 80292-SDA-407 / FRAM CF10134 does NOT fit the 11th-gen housing. ECOGARD Amazon row is first pick.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Accord', y0: 2023, y1: 2025,
+title: 'Spark Plugs — 2023–2025 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-6A0-A01',
+rows: [
+{ brand: 'Honda (OEM)', part: '12290-6A0-A01 (each — order 4)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/147322156696?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '92411 DILKAR8P8SY (each — order 4)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/860089855412?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MEYNSSHA', part: '92411 DILKAR8P8SY (4-Pack)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DT9TKFZ4?tag=redemptionm06-20' }
+],
+companion: 'Set of 4. Unlike the CR-V, the Accord 1.5T plug CARRIES OVER from 2018–2022: Honda <b>12290-6A0-A01</b> = <b>NGK DILKAR8P8SY (stock 92411)</b>. <b>Traps:</b> 12290-5PA-A01 / ILZKAR8J8SY is a different Honda plug, and 12290-59B-003 is an older Civic plug — neither is this car. Honda publishes no gap figure for this plug, so none is printed.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Accord', y0: 2018, y1: 2025,
+title: 'Coolant / Antifreeze — 2018–2025 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: 'OL999-9011',
+rows: [
+{ brand: 'Honda (OEM)', part: 'OL999-9011', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/392879938563?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Honda <b>Long Life Antifreeze/Coolant Type 2</b> (blue, 50/50 premixed, 1-gallon bottle <b>OL999-9011</b>) — the fluid Honda\'s manuals specify for this Accord (11th-gen change capacity 1.61 US gal incl. reserve tank). The bottle number is named in American Honda service bulletins. <b>Trap:</b> 00272-SLLC2 is TOYOTA pink coolant, not Honda\'s, despite the similar naming. OEM row only: no maker-verified equivalent was confirmed for this car.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Accord', y0: 2018, y1: 2025,
+title: 'Transmission Fluid (CVT HCF-2) — 2018–2025 Honda Accord (1.5L Turbo, CVT)',
+oemBrand: 'Honda (OEM)', oemPart: '08200-HCF2',
+rows: [
+{ brand: 'Honda (OEM)', part: '08200-HCF2', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/155332787094?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The 1.5T Accord\'s CVT takes <b>Honda HCF-2 only</b> (change capacity 3.9 US qt) — American Honda TSB 13-053 names the HCF-2 bottle <b>08200-HCF2</b>; American Honda bulletin 21-047 cites bottle 08200-9020 as HCF-2, so match the HCF-2 label, not just a bottle number. <b>Serious traps:</b> ATF Type 2.0 (08200-9015) is the 2.0T 10-speed\'s fluid and DW-1 (08200-9008) is the older automatic\'s — neither belongs in this CVT.'
+},
+// Batch 344: built 2026-12-08 (growth run).
+{
+partId: 'engine-oil', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Engine Oil — 2018–2022 Honda Accord (1.5T / 2.0T, 0W-20 — pick your engine inside)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Genuine Honda Motor Oil 0W-20)',
+rows: [
+{ brand: 'Honda spec', part: '0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which engine does your Accord have?',
+helpText: 'Both turbo engines take the same 0W-20 grade — the fill quantity is what splits them.',
+options: [
+{ label: '1.5L Turbo — 0W-20, 3.7 US qt with filter', useEntry: true },
+{ label: '2.0L Turbo — 0W-20, 5.0 US qt with filter', oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Genuine Honda Motor Oil 0W-20)',
+rows: [
+{ brand: 'Honda spec', part: '0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2.0T per the 2020 Accord manual specifications (manual.ls print of the factory manual): <b>0W-20, change 4.6 US qt, 5.0 US qt (4.8 L) including filter</b>.' }
+]
+},
+companion: 'Spec entry — the Accord factory manuals specify <b>Genuine Honda Motor Oil 0W-20 or API Premium-grade 0W-20</b> for BOTH turbo engines. Capacities with filter: <b>1.5T 3.7 US qt (3.5 L)</b>; <b>2.0T 5.0 US qt (4.8 L)</b> — pick yours in the options above. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Oil Filter — 2018–2022 Honda Accord (2.0L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — Honda <b>15400-PLM-A02</b> for the 2.0T, confirmed for this engine in the dealer-published 2022 Accord manual spec table (oil filter listed as PLM-A02 for both engines). It is the same filter this site lists for the 1.5T — a <b>separate entry exists so the 2.0T is not forced through the 1.5T entry</b>. No verified specific listing hunted this pass — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Engine Air Filter — 2018–2022 Honda Accord (2.0L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-6B2-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-6B2-A00', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '17220-6B2-A00', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter for the 2.0T only — Honda <b>17220-6B2-A00</b>, per the dealer-published 2022 Accord manual spec table. <b>Do not cross:</b> the 1.5T takes 17220-6A0-A00 and the Hybrid takes 17220-5K0-A00 — three different elements in one generation. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Cabin Air Filter — 2018–2022 Honda Accord (2.0L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '80292-SDA-407',
+rows: [
+{ brand: 'Honda (OEM)', part: '80292-SDA-407', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '80292-SDA-407', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The 2.0T cars take the same cabin element as the 1.5T — <b>80292-SDA-407</b> per the dealer-published 2022 Accord spec table (both engines listed with SDA-407). <b>Conflict disclosed:</b> one secondary parts list claims 80292-TVA-A11 for this generation — it was not confirmed on a Honda or maker-own page, so SDA-407 (already verified in this catalog via WIX for the 1.5T) controls. Behind the glove box. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Spark Plugs — 2018–2022 Honda Accord (2.0L Turbo)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-6A0-A01 (NGK DILKAR8P8SY)',
+rows: [
+{ brand: 'Honda (OEM)', part: '12290-6A0-A01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '12290-6A0-A01', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4. The 2.0T takes the <b>same plug as the 1.5T</b>: Honda <b>12290-6A0-A01 = NGK DILKAR8P8SY</b>, per the Accord factory manual specifications reproduced in the dealer-published 2020/2022 tables. A separate entry exists so 2.0T owners are not sent to the 1.5T entry. Honda publishes no gap figure for this plug, so none is printed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Transmission Fluid (ATF Type 2.0) — 2018–2022 Honda Accord (2.0L Turbo, 10-Speed Automatic)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda ATF Type 2.0 (bottle 08200-9015)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'ATF Type 2.0 (08200-9015)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'ATF Type 2.0 (08200-9015)', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which transmission does your 2.0T Accord have?',
+helpText: 'Most 2.0T cars are the 10-speed automatic. The 6-speed manual (2018–2020 Sport 2.0T only) takes a completely different fluid.',
+options: [
+{ label: '10-speed automatic — ATF Type 2.0, 4.5 US qt change', useEntry: true },
+{ label: '6-speed manual (2018–2020) — Honda MTF, 2.27 US qt change', oemBrand: 'Honda (OEM)', oemPart: 'Honda Manual Transmission Fluid (MTF)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'MTF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'MTF', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Manual cars per the 2020 Accord manual specifications: <b>Honda MTF, change capacity 2.27 US qt (2.15 L)</b>. No MTF bottle number was primary-verified, so none is printed.' }
+]
+},
+companion: 'Spec entry — the 2.0T 10-speed takes <b>Honda ATF Type 2.0 only, change capacity 4.5 US qt (4.3 L)</b> per the Accord factory manual; the quart bottle <b>08200-9015</b> is the Type 2.0 bottle already cited in this catalog from American Honda bulletin data. <b>Serious traps:</b> HCF-2 is the 1.5T CVT fluid and DW-1 is the older automatic / 2018–2022 Hybrid fluid — neither belongs in this 10-speed. Do not mix Type 2.0 with other fluids. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Brake Fluid — 2018–2022 Honda Accord (DOT 3)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Heavy Duty DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Heavy Duty DOT 3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Accord factory manuals specify <b>Honda Heavy Duty Brake Fluid DOT 3</b> for both turbo engines and the Hybrid of this generation; on manual-transmission cars the clutch shares this fluid and reservoir. Maintenance Minder sub-item 7 / replace every 3 years if no message appears. No bottle number was primary-verified, so none is printed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Front Brake Pads — 2018–2022 Honda Accord (TWO front brakes — small verified, large HELD inside)',
+oemBrand: 'Honda (OEM)', oemPart: '45022-TVA-A00 (small brake — see options)',
+rows: [
+{ brand: 'Honda (OEM)', part: '45022-TVA-A00', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '45022-TVA-A00', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which front brake does your Accord have? Measure the front rotor first',
+helpText: 'Two front systems in this generation (Honda specification sheets): 11.5 in (293 mm) on 1.5T LX/EX/EX-L — and 12.3 in (312 mm) on 1.5T Sport/Touring, every 2.0T and every Hybrid. The pads are NOT interchangeable.',
+options: [
+{ label: '11.5 in / 293 mm rotor (1.5T LX, EX, EX-L) — 45022-TVA-A00', useEntry: true },
+{ label: '12.3 in / 312 mm rotor (Sport, Touring, 2.0T, Hybrid) — OEM number HELD', oemBrand: 'Honda (OEM)', oemPart: 'Large-brake pad number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front pads, large brake (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front pads, large brake (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+note: '<b>HELD:</b> no Honda DreamShop / dealer catalog or Brembo-own page retrieved in this pass names the large-brake pad set for the Accord — candidates in cross lists (including CR-V-family numbers) are NOT printed as verified. <b>Confirm by VIN at a Honda dealer and match the old pad shape before ordering.</b>' }
+]
+},
+companion: 'Held-split entry, <b>both systems presented honestly</b>: the SMALL brake (293 mm) pad is Honda <b>45022-TVA-A00</b>, cross-verified on <b>Brembo own data via its P 28 077 / P28077N listing (Akebono system, FMSI D1654)</b>, which names 45022-TVA-A00 for the 2018–2022 Accord. The LARGE brake (312 mm) pad number is <b>HELD</b> — see the options above. <b>Honda own documents also conflict on the 2021 LX</b> (one press sheet prints 12.3 in where other Honda sheets give 11.5 in) — <b>measure your rotor before ordering, whatever your trim badge says</b>. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Rear Brake Pads — 2018–2022 Honda Accord (OEM number HELD — see note)',
+oemBrand: 'Honda (OEM)', oemPart: 'OEM number HELD (see note)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear pads (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear pads (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no rear pad number is printed as verified, on purpose:</b> every Accord of this generation shares the <b>11.1 in (282 mm) rear disc</b> per Honda specification sheets, but the candidate Honda number (43022-TVA-A03 family) appears only in aftermarket cross/manufacturer-clone data — no Honda DreamShop/dealer page and no Brembo-own Accord rear listing was retrieved. <b>Confirm by VIN at a Honda dealer and match the old pad shape.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Front Brake Rotors — 2018–2022 Honda Accord (293 mm / 312 mm — OEM numbers HELD)',
+oemBrand: 'Honda spec', oemPart: '293 mm (11.5 in) or 312 mm (12.3 in) — see note',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Front rotor (size in note — number held)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Front rotor (size in note — number held)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Dimensional entry — Honda specification sheets give <b>two front discs</b>: <b>293 mm (11.5 in)</b> on 1.5T LX/EX/EX-L (2023+ 1.5T LX/EX/SE likewise) and <b>312 mm (12.3 in)</b> on 1.5T Sport/Touring, every 2.0T and every Hybrid; the rear disc is 282 mm (11.1 in) across the generation. <b>OEM rotor numbers are HELD</b> — none was primary-verified. Measure your disc before ordering. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Wiper Blades — 2018–2022 Honda Accord (26 in / 16 in)',
+oemBrand: 'Honda (OEM)', oemPart: '76620-TVA-A01 driver / 76630-TVA-A01 passenger (26 in / 16 in)',
+rows: [
+{ brand: 'Honda (OEM)', part: '26 in / 16 in (numbers in note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '26 in / 16 in (numbers in note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Honda parts catalog for this generation lists driver blade <b>76620-TVA-A01</b> and passenger blade <b>76630-TVA-A01</b>; the lengths are <b>26 in driver / 16 in passenger</b>, corroborated by Bosch application data for the 2018–2022 Accord. No rear blade (sedan). <b>Generation trap:</b> the 2023+ cars changed to 24 in / 17 in with 30A-series blades — do not cross them. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'Accord', y0: 2018, y1: 2025,
+title: 'Key Fob Battery — 2018–2025 Honda Accord (CR2032)',
+oemBrand: 'Honda spec', oemPart: 'CR2032',
+rows: [
+{ brand: 'Honda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Honda own TechInfo manual pages state <b>Battery type: CR2032</b> for the Accord remote transmitter (verified on the 2024 Accord page, same smart-entry fob family across 2018–2025). No programming is needed for a battery swap. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: '12V Battery — 2018–2022 Honda Accord (2.0T, Group H6)',
+oemBrand: 'BCI Group', oemPart: 'H6 (OEM 31500 number HELD)',
+rows: [
+{ brand: 'BCI Group', part: 'H6', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BCI Group', part: 'H6', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Group entry — the 2.0T takes a <b>Group H6</b> case, larger than the 1.5T H5/LN2 (see the existing 1.5T battery entry: 31500-TGG-100M / H5 EFB). <b>Held:</b> the 2.0T’s Honda 31500-series part number — it was not primary-verified, so none is printed. <b>Always match the label on your old battery before ordering.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Fuel — 2018–2022 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded 87+ — 14.8 US gal (56 L) tank',
+rows: [
+{ brand: 'Honda spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the factory manuals verify both halves at both ends of the run. The 2018 manual\'s Specifications (1.5L models) print <b>“Unleaded gasoline, Pump octane number of 87 or higher”</b> and <b>Fuel Tank Capacity 14.8 US gal (56 L)</b>, and the 2022 manual repeats both figures word-for-word (Specifications p.632; Fuel Information: “Fuel tank capacity: 14.8 US gal (56 L) — Unleaded gasoline, pump octane number 87 or higher”). Honda endorses TOP TIER Detergent Gasoline where available, and the car is designed for gasoline with up to 15% ethanol — never methanol. <b>Trap:</b> the Hybrid\'s 12.81 US gal tank is a different car and does not apply. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Tires — 2018–2022 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda spec', oemPart: '225/50R17 94V (17-in cars) / 235/40R19 96V (19-in cars)',
+rows: [
+{ brand: 'Honda spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 owner manual\'s Specifications tire table (p.633) verifies this generation\'s two factory fitments: <b>225/50R17 94V on 17 x 7 1/2J wheels, 32 psi (220 kPa) front and rear</b> (LX / EX / EX-L cars), and <b>235/40R19 96V on 19 x 8 1/2J wheels, 33 psi (225 kPa) front and rear</b> (Sport / Touring cars). Compact spare: <b>T135/90D16 on 17-inch cars, T135/80D17 on 19-inch cars, at 60 psi (420 kPa)</b>. The 2018 manual prints the same two sizes. The authority for YOUR car is still the Tire and Loading Information label on the driver\'s doorjamb — match size, load index and speed rating to it and to the tire coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Lug Nuts / Wheel Nuts — 2018–2022 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf·ft (108 N·m)',
+rows: [
+{ brand: 'Honda spec', part: 'Wheel nuts (torque 80 lb-ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wheel nuts (torque 80 lb-ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2018 owner manual\'s wheel / flat-tire section prints <b>Wheel nut torque: 80 lbf·ft (108 N·m, 11 kgf·m)</b> for this car, and warns not to over-tighten the nuts by applying extra torque with your foot or a pipe. Tighten evenly in sequence with a torque wrench after any wheel refit. The wheel nut\'s own Honda part number is not published in the owner manual, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'A/C Refrigerant — 2018–2022 Honda Accord (1.5L Turbo)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — 13.9–15.7 oz (395–445 g)',
+rows: [
+{ brand: 'Honda spec', part: 'Refrigerant (HFO-1234yf)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Refrigerant (HFO-1234yf)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2018 owner manual\'s Specifications / Air Conditioning section verifies <b>Refrigerant Type HFO-1234yf (R-1234yf)</b> with a <b>charge quantity of 13.9–15.7 oz (395–445 g)</b> for this generation. This is NOT an R-134a system — the two refrigerants and their service fittings do not interchange, and A/C work belongs on a recovery/charging machine, by weight. <b>Conflict disclosed on the compressor lubricant:</b> a transcription of the 2018 manual reads lubricant type ND-OIL 14, while a secondary spec summary reads ND-OIL 8 — the two do not agree, so neither is stated as settled here; the underhood A/C label on YOUR car controls. No verified specific listing — grey rows.'
+},
+{
+partId: 'manual-transmission-fluid', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2020,
+title: 'Manual Transmission Fluid — 2018–2020 Honda Accord (1.5L Turbo, 6-Speed Manual — Sport only)',
+oemBrand: 'Honda spec', oemPart: 'Honda MTF — 2.0 US qt (1.9 L) change',
+rows: [
+{ brand: 'Honda spec', part: 'Manual transmission fluid (Honda MTF)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Manual transmission fluid (Honda MTF)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — manual-gearbox cars only, and on the 1.5T that means the <b>2018–2020 Sport</b> (the manual was dropped after 2020; every 2021–2022 1.5T is a CVT). The 2018 owner manual\'s 1.5L Specifications verify <b>Specified Honda Manual Transmission Fluid (MTF)</b> with a <b>change capacity of 2.0 US qt (1.9 L)</b>. <b>Traps:</b> the CVT version of this same car takes HCF-2 (see the transmission-fluid entry, 3.9 US qt) — MTF and HCF-2 never interchange — and on a manual car the clutch shares the brake fluid reservoir (Honda Heavy Duty DOT 3, see the brake-fluid entry). No bottle number was primary-verified, so none is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Rear Brake Rotors — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a rear rotor number or minimum thickness to the 2018–2022 1.5T car was verified this pass, so none is printed. <b>Verified context:</b> unlike the front axle (which splits 293 mm vs 312 mm by trim — see the front-brake-rotors entry), Honda specification sheets give <b>one rear disc for the whole generation: 282 mm (11.1 in)</b>, working with an electric parking brake — put the EPB in service mode before rear brake work. Replace rotors as an axle pair, matched to the rotors coming off, and torque the wheels to <b>80 lb-ft</b> (see the lug-nuts entry). Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Drive Belt (Serpentine Belt) — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda or belt-maker catalog line pinning a drive belt number or length to the 2018–2022 1.5T (L15) car was verified this pass, so none is printed. <b>Verified context:</b> photograph YOUR car\'s belt routing before removal and route the new belt by that photo — the 2.0T in the same body routes differently and its belt does not cross. A chirp or belt dust is a tensioner / pulley diagnosis as well as a belt (see the belt-tensioner entry). Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'belt-tensioner', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Drive Belt Tensioner — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a belt tensioner number to the 2018–2022 1.5T car was verified this pass, so none is printed. <b>Verified context:</b> check tensioner bearing play, spring strength and pulley alignment with the belt off (see the serpentine-belt entry for routing discipline); a weak tensioner kills a new belt early. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Alternator — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning an alternator number or a single amperage to the 2018–2022 1.5T car was verified this pass, so neither is printed. <b>Verified context:</b> test the 12V battery first (see the car-battery-12v entry for this car) and confirm charging voltage before condemning the alternator; match the unit coming out by connector, pulley and mounting. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Starter Motor — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a starter number to the 2018–2022 1.5T car was verified this pass, so none is printed. <b>Verified context:</b> these are idle-stop-era cars — a no-crank or slow-crank complaint starts with the 12V battery, cables and grounds (see the car-battery-12v entry) before a starter order, and a weak key fob battery (CR2032, see the key-fob-battery entry) can mimic a start fault on push-button cars. Match the connector and mounting on the starter coming out and confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Water Pump — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a water pump number to the 2018–2022 1.5T car was verified this pass, so none is printed. <b>Verified context:</b> the system it serves is <b>Honda Long-Life Antifreeze/Coolant Type 2, 50/50, change capacity 1.59 US gal (6.03 L) on CVT cars</b> including the reserve tank (2018 manual Specifications; see the coolant-antifreeze entry, bottle OL999-9011) — refill only with Type 2 mixture after pump work. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Thermostat — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a thermostat number or an opening temperature to the 2018–2022 1.5T car was verified this pass, so neither is printed — do not borrow a temperature rating from another Honda engine. <b>Verified context:</b> any thermostat work drains into the same verified system: <b>Type 2 coolant, 50/50, 1.59 US gal (6.03 L) change capacity on CVT cars</b> (2018 manual; see the coolant-antifreeze and water-pump entries). Diagnose a genuine overheat / no-heat complaint (fans, coolant level, codes) before condemning the thermostat. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Ignition Coils — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning an ignition coil number to the 2018–2022 1.5T car was verified this pass, so none is printed. <b>Verified context:</b> the plugs under the coils are already verified in this catalog as <b>Honda 12290-6A0-A01 = NGK DILKAR8P8SY</b> (the plug type is also printed in the 2018 and 2022 manual Specifications). Swap a suspect coil to another cylinder and see whether the misfire follows before ordering, and inspect that cylinder\'s plug first. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'turbocharger', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Turbocharger — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a turbocharger number to the 2018–2022 Accord 1.5T was verified this pass, so none is printed. <b>Verified context:</b> the turbo lives and dies on its oil supply, and this engine\'s verified oil spec is <b>Honda 0W-20, 3.7 US qt with filter</b> (2018 + 2020 manuals; see the engine-oil entry). A turbo quoted for a Civic or CR-V 1.5L is NOT verified for this car even though the engine family matches — exhaust manifold, calibration and part suffixes are application-specific. Diagnose boost complaints (underboost codes, oil in the intake tract, shaft play) before ordering a turbo; the part is expensive and often innocent. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'front-struts', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Front Struts — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning front strut numbers (they are side-specific) to the 2018–2022 1.5T car was verified this pass, so none is printed. <b>Verified context:</b> struts are replaced in axle pairs with an alignment afterward, and wheel work on this car torques to <b>80 lb-ft</b> (see the lug-nuts entry). Touring-trim cars in this generation were offered with adaptive damping — check YOUR car for a damper wiring connector before ordering a conventional strut. Confirm side and trim by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-shocks', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Rear Shock Absorbers — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning rear shock numbers to the 2018–2022 1.5T car was verified this pass, so none is printed. <b>Verified context:</b> replace shocks in axle pairs and inspect the upper mounts while they are out; as on the front (see the front-struts entry), Touring cars may carry adaptive dampers with a wiring connector — check before ordering. Wheel nut torque is <b>80 lb-ft</b>. Confirm by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'front-wheel-bearing', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Front Wheel Bearing / Hub — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a front wheel bearing / hub number to the 2018–2022 1.5T car was verified this pass, so none is printed. <b>Verified context:</b> confirm the noisy side by load transfer on a road test before ordering (a bearing growl changes with steering load; a tire roar does not), and torque the wheels to <b>80 lb-ft</b> after the work (see the lug-nuts entry). Confirm by VIN at a Honda dealer and match the hub coming off. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'CV Axle / Driveshaft — 2018–2022 Honda Accord (1.5L Turbo, CVT) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a CV axle number to the 2018–2022 1.5T CVT car was verified this pass, so none is printed — axles are side-specific and transmission-specific, and a manual-gearbox (2018–2020 Sport) axle is a different part from a CVT axle. <b>Verified context:</b> axle work drains CVT fluid — top up / refill with <b>Honda HCF-2 only</b> (see the transmission-fluid entry; change capacity 3.9 US qt), never ATF Type 2.0 or DW-1. Clicking on turns is the outer joint; vibration under load is the inner joint or a bent shaft — diagnose before ordering. Confirm side and transmission by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-mounts', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Engine / Transmission Mounts — 2018–2022 Honda Accord (1.5L Turbo) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning any engine or transmission mount number to the 2018–2022 1.5T car was verified this pass, so none is printed. Mounts are position-specific (front / side / transmission / torque rod), and a CVT car hangs differently from the 2018–2020 manual Sport — a mount verified for one transmission says nothing about the other. <b>Trap:</b> mount numbers for the 2013–2017 Accord and for Civic / CR-V 1.5L cars circulate widely; none is verified here. Diagnose by inspection (torn rubber, fluid-filled mount leakage, excessive powertrain rock on a brake-torque check) and confirm the exact position by VIN at a Honda dealer. Grey rows are placeholders only.'
+},
+// Batch 516: built 2026-12-09 (growth run 17:13 PST).
+{
+partId: 'engine-oil', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Engine Oil — 2018–2022 Honda Accord (2.0L Turbo: 0W-20 — 5.0 US qt with Filter)',
+oemBrand: 'Honda spec', oemPart: 'Genuine Honda Motor Oil 0W-20 / API Premium-grade 0W-20 detergent oil — change 4.6 US qt (4.4 L), change including filter 5.0 US qt (4.8 L)',
+rows: [
+{ brand: 'Honda spec', part: 'Engine oil (0W-20, 5.0 US qt with filter)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Engine oil (0W-20, 5.0 US qt with filter)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — verified from the Accord\'s own books across the scope: the 2018, 2020, 2021 and 2022 manuals\' 2.0 L specification pages all print <b>Genuine Honda Motor Oil 0W-20 or API Premium-grade 0W-20 detergent oil</b>, capacity <b>change 4.6 US qt (4.4 L), change including filter 5.0 US qt (4.8 L)</b> — finish at the dipstick either way. Synthetic oil is permitted if it carries the API Certification Seal at the specified grade. <b>Traps:</b> the 1.5T in the same book takes only 3.7 US qt with filter — do not pour the smaller engine\'s fill into this one, or this fill into it; and there is no heavier grade for hot climates in this book — 0W-20 is the only specified viscosity in every year. Interval is Maintenance Minder driven (main item A/B), not a fixed mileage. No verified specific listing — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Engine Coolant — 2018–2022 Honda Accord (2.0L Turbo: Honda Long-Life Type 2 — Change 1.34 US gal)',
+oemBrand: 'Honda spec', oemPart: 'Honda Long-Life Antifreeze/Coolant Type 2 — 50/50 with distilled water, change capacity 1.34 US gal (5.06 L) including the 0.17 US gal (0.66 L) remaining in the reserve tank',
+rows: [
+{ brand: 'Honda spec', part: 'Coolant (Honda Type 2, 50/50)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Coolant (Honda Type 2, 50/50)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2.0 L specification pages (2018, 2020, 2021, 2022 books) specify <b>Honda Long-Life Antifreeze/Coolant Type 2</b> at a <b>50/50 ratio with distilled water</b> — the genuine coolant is sold premixed, so do not add straight antifreeze or water — with a change capacity of <b>1.34 US gal (5.06 L)</b>, a figure that already includes the 0.17 US gal left in the reserve tank. <b>Engine-split trap:</b> the 1.5T in the same manuals takes <b>1.59 US gal</b> — same blue Type 2 fluid, different fill; a chart that lumps both Accord turbos overfills this car by a quart. <b>Cross trap:</b> Toyota\'s 00272-SLLC2 pink coolant is not this fluid despite the similar long-life naming. The Type 2 gallon bottle number (OL999-9011, from American Honda bulletin data) lives in this catalog\'s unscoped Accord coolant entry and is not re-printed here. Change is Maintenance Minder sub-item 5. No verified specific listing — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Transmission Fluid (10-Speed Automatic) — 2018–2022 Honda Accord (2.0L Turbo: Honda ATF-Type 2.0 — Change 4.5 US qt)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda Automatic Transmission Fluid ATF-Type 2.0 — change capacity 4.5 US qt (4.3 L)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Transmission fluid (ATF-Type 2.0, 10AT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Transmission fluid (ATF-Type 2.0, 10AT)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this batch\'s transmission entry is the <b>10-speed automatic</b> fitted to most 2.0T cars: the manuals\' 2.0 L pages (2018, 2020, 2021, 2022) specify <b>Honda ATF-Type 2.0, change capacity 4.5 US qt (4.3 L)</b>, and the books warn in plain words: <b>do not mix Honda ATF-Type 2.0 with other transmission fluids</b> — a fluid other than Type 2.0 can damage the transmission and is not warranty-covered. Honda has the dealer check and replace this fluid; there is no owner dipstick procedure. <b>Three-fluid trap:</b> <b>HCF-2</b> is the 1.5T\'s CVT fluid and <b>DW-1</b> is the Hybrid\'s / older automatics\' fluid — neither belongs in this gearbox, however a universal-ATF label reads. <b>Exception, stated in full:</b> the Sport 2.0T of <b>2018–2020</b> could be ordered with a <b>6-speed manual</b> — that car takes <b>Honda Manual Transmission Fluid (MTF), change 2.27 US qt (2.15 L)</b>, never ATF. The Type 2.0 quart-bottle number (08200-9015, from American Honda bulletin data) lives in this catalog\'s unscoped Accord transmission entry and is not re-printed here. Change is Maintenance Minder sub-item 3. No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Brake Fluid — 2018–2022 Honda Accord (2.0L Turbo: Honda Heavy Duty Brake Fluid DOT 3)',
+oemBrand: 'Honda spec', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda spec', part: 'Brake fluid (Honda Heavy Duty DOT 3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Brake fluid (Honda Heavy Duty DOT 3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — every Accord manual in this scope specifies the same fluid on the 2.0 L page: <b>Honda Heavy Duty Brake Fluid DOT 3</b>. The manuals print no reservoir capacity, so none is stated. Replacement runs on its own clock in this generation: <b>Maintenance Minder sub-item 7, and if no message appears, replace every 3 years</b> regardless of mileage. <b>Traps:</b> do not upgrade on your own to DOT 4 or DOT 4 LV charts written for other cars — this book says DOT 3 in every year; never DOT 5 silicone; use a fresh sealed bottle. On the 2018–2020 Sport 2.0T manual-transmission cars the clutch shares this fluid and its reservoir. The reservoir cap on YOUR car is the final word. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'A/C Refrigerant — 2018–2022 Honda Accord (2.0L Turbo: HFO-1234yf, 13.9–15.7 oz)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 13.9–15.7 oz (395–445 g); compressor lubricant ND-OIL 14, 5.6–6.5 cu-in (92–107 cm³)',
+rows: [
+{ brand: 'Honda spec', part: 'A/C refrigerant (R-1234yf, 395–445 g)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'A/C refrigerant (R-1234yf, 395–445 g)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Accord manuals\' Air Conditioning table (2018, 2020 and 2021 books read this pass, identical in each) specs refrigerant <b>HFO-1234yf (R-1234yf)</b>, charge quantity <b>13.9–15.7 oz (395–445 g)</b>, lubricant <b>ND-OIL 14, 5.6–6.5 cu-in (92–107 cm³)</b>. <b>Conflict disclosed:</b> a secondary spec aggregator prints the lubricant as ND-OIL 8 — three years of the car\'s own manuals print ND-OIL 14, and the manual controls. <b>Traps:</b> never charge this system with R-134a or a sealant-laden DIY can — different fittings, oil and service equipment; and a generic web chart quoting roughly 22 oz for this generation overstates the book\'s weighed charge by half again — charge by weight to the manual range, with the underhood refrigerant label on YOUR car as the final authority. A/C charging is weighed, licensed work — this entry is the spec, not a DIY kit. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Fuel — 2018–2022 Honda Accord (2.0L Turbo: Unleaded 87+ — 14.8 US gal Tank)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane number 87 or higher — 14.8 US gal (56 L) tank',
+rows: [
+{ brand: 'Honda spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuel (unleaded 87+)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals verify both halves in every year: Fuel recommendation <b>unleaded gasoline, pump octane number 87 or higher</b>, and tank capacity <b>14.8 US gal (56 L)</b>. Honda endorses TOP TIER Detergent Gasoline where available; the car is designed for oxygenated gasoline up to 15% ethanol — never use gasoline containing methanol or MMT, and never E85. <b>Trap, stated plainly:</b> this turbo engine does <b>NOT</b> require premium — the premium-required Honda K20 is the Civic Type R\'s differently tuned engine, and pouring 91–93 into this Accord buys octane the book never asks for; regular 87 is the factory specification. Lower-than-87 fuel can cause persistent heavy metallic knocking and engine damage. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Tires — 2018–2022 Honda Accord (2.0L Turbo: 225/50R17 @ 32 psi EX-L 2018–2020 / 235/40R19 @ 33 psi Sport & Touring)',
+oemBrand: 'Honda spec', oemPart: '225/50R17 94V on 17×7½J — 32 psi (220 kPa) front and rear / 235/40R19 96V on 19×8½J — 33 psi (225 kPa) front and rear',
+rows: [
+{ brand: 'Honda spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tire (match size on door-jamb label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>this scope contains two factory fitments, and both sides are printed here.</b> The manuals\' Tire table splits by wheel, and for the 2.0T the wheel follows the trim: <b>225/50R17 94V at 32 psi</b> front and rear on the <b>EX-L 2.0T (2018–2020 only)</b>, and <b>235/40R19 96V at 33 psi</b> front and rear on the <b>Sport 2.0T and Touring 2.0T in every year</b> — for <b>2021–2022 the 2.0T was sold only as Sport/Touring, so the 19-in fitment is the only 2.0T fitment</b> those years. <b>Traps:</b> do not assign a size by engine alone — an EX-L 2.0T on 17s is a real car; the authority for YOUR car is the Tire and Loading Information label on the driver\'s door jamb; and the 36 psi figure that circulates for this generation belongs to a snow-tire note in the books, not to either factory fitment above. Compact spare and wheel torque have their own entries. No verified specific listing — grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Spare Tire — 2018–2022 Honda Accord (2.0L Turbo: T135/90D16 on 17-in Cars / T135/80D17 on 19-in Cars — 60 psi)',
+oemBrand: 'Honda spec', oemPart: 'Compact spare T135/90D16 102M on 16×4T (17-in wheel cars) / T135/80D17 103M on 17×4T (19-in wheel cars) — 60 psi (420 kPa)',
+rows: [
+{ brand: 'Honda spec', part: 'Spare tire (match size in trunk well)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Spare tire (match size in trunk well)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Tire table keys the compact spare to the road wheels, and both sides are printed here: cars on <b>17-in wheels</b> (EX-L 2.0T, 2018–2020) carry a <b>T135/90D16 102M on a 16×4T wheel</b>; cars on <b>19-in wheels</b> (Sport/Touring 2.0T, all years) carry a <b>T135/80D17 103M on a 17×4T wheel</b>. Both inflate to <b>60 psi (420 kPa)</b> — nearly double the road tires\' pressure, which is normal for a compact spare and the figure most often gotten wrong at the pump. <b>Reading note:</b> some years\' web-printed specification pages show only the T135/80D17 line; the full two-line table (2022 book) and Honda\'s own model spec sheet carry both spares, keyed to wheel size — check what is actually in YOUR car\'s trunk well. A compact spare is a get-to-a-shop tire: observe the speed and distance limits molded on its sidewall. Wheel nut torque when fitting it is the same <b>80 lbf·ft</b> (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Lug Nuts / Wheel Lug Nuts — 2018–2022 Honda Accord (2.0L Turbo: Torque 80 lbf·ft / 108 N·m)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m)',
+rows: [
+{ brand: 'Honda spec', part: 'Wheel lug nuts (torque 80 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wheel lug nuts (torque 80 lbf·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' flat-tire procedure prints a single figure for this car, verified in the 2020 and 2022 books and in Honda\'s own accessory wheel instructions for this generation: <b>wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m)</b>. Tighten in the crisscross order shown in the manual, going around two to three times, with a torque wrench after any wheel refit — and never add extra torque with a foot or a pipe, the manual\'s own warning. <b>Trap:</b> unlike some makers\' ranges, Honda prints ONE value here — a chart quoting a range or a higher figure for this car is not quoting this book. The lug nut\'s own Honda part number is not published in the owner manuals, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Key Fob (Smart Entry Remote) Battery — 2018–2022 Honda Accord (2.0L Turbo: CR2032)',
+oemBrand: 'Honda spec', oemPart: 'CR2032',
+rows: [
+{ brand: 'Honda spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Accord manual\'s Remote Transmitter Care page states it in one line: <b>Battery type: CR2032</b> (2019 book read this pass; Honda\'s own TechInfo Accord remote page prints the same cell). There is no fob split anywhere in this scope — every 2018–2022 Accord smart entry remote takes the same CR2032. Swap it by removing the built-in key and prying the cover halves apart with a cloth-wrapped coin, minding polarity; a battery swap does not unpair the remote, and a weak fob still starts the car by holding the remote against the ENGINE START/STOP button per the manual. <b>Trap:</b> older Honda flip-key remotes take smaller cells (CR1616 family) — do not carry a cell size across remote styles; the cell printed in YOUR fob settles it. No verified specific listing — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Exterior Light Bulbs — 2018–2022 Honda Accord (2.0L Turbo: LED Lamps + HB3 High Beam on Halogen-High Cars / Rear Turn 21W, Back-Up 16W)',
+oemBrand: 'Honda spec', oemPart: 'Low beam LED — high beam 60W (HB3) on halogen-high cars / LED on LED-high cars — rear turn signal 21W (amber), back-up 16W — all other exterior lamps LED',
+rows: [
+{ brand: 'Honda spec', part: 'Bulb (match bulb in table — most lamps are LED)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Bulb (match bulb in table — most lamps are LED)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Light Bulbs table is this car\'s bulb authority, and <b>it splits the high beam by equipment, so both sides are printed here.</b> Low beam is <b>LED</b> in every year. High beam is a serviceable <b>60W (HB3)</b> bulb on models with halogen high beam headlights and <b>LED</b> on models with LED high beam headlights — the general table (2018 book) carries both lines with those footnotes, while the 2021 book\'s separate 2.0 L table prints LED for the high beam; which one YOUR car has is settled by the lamp itself, not by a chart. The only other serviceable exterior bulbs in the table are at the rear: <b>rear turn signal 21W (amber)</b> and <b>back-up light 16W</b>. Everything else — fog, parking/DRL, front turn, front and rear side markers, mirror turn signals, brake, taillight, high-mount brake and license plate — is <b>LED</b>: there is no bulb to buy, and a dead one is a lamp-assembly diagnosis at a dealer per the manual. No verified specific listing — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Engine Specifications — 2018–2022 Honda Accord (2.0L Turbo K20C4 — 252 hp / 273 lb-ft)',
+oemBrand: 'Honda spec', oemPart: '2.0 L DOHC i-VTEC turbocharged inline-4 — 1,996 cc, 252 hp (188 kW) @ 6,500 rpm, 273 lb-ft (370 N·m) @ 1,500–4,000 rpm, compression 9.8:1, bore × stroke 86 × 85.9 mm',
+rows: [
+{ brand: 'Honda spec', part: 'Engine specifications (2.0L Turbo)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Engine specifications (2.0L Turbo)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — displacement is from the manuals themselves: the 2.0 L specification pages print <b>1,996 cc (121.76 cu-in)</b> in every year of this scope. Output figures are from <b>Honda\'s own model specification sheet</b> for this generation (the owner manuals print no power figures): <b>252 hp @ 6,500 rpm, 273 lb-ft @ 1,500–4,000 rpm, compression ratio 9.8:1, bore × stroke 86 × 85.9 mm</b>, DOHC i-VTEC turbocharged, front-wheel drive through the 10-speed automatic (a 6-speed manual was offered on the 2018–2020 Sport 2.0T). This is the K20C4 — a detuned relative of the Civic Type R engine, NOT the same tune: Type R output and premium-fuel figures do not describe this car. Use this entry to confirm WHICH engine a car has before ordering from any other entry: every fluid and spec entry in this batch is written for this engine only. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Washer Fluid / Tank — 2018–2022 Honda Accord (2.0L Turbo: U.S. Tank 2.6 US qt / Canada 4.8 US qt — No Separate Differential Fill on This FWD Car)',
+oemBrand: 'Honda spec', oemPart: 'Windshield washer tank capacity — U.S.: 2.6 US qt (2.5 L); Canada: 4.8 US qt (4.5 L)',
+rows: [
+{ brand: 'Honda spec', part: 'Washer fluid (tank 2.6 US qt U.S. / 4.8 US qt Canada)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Washer fluid (tank 2.6 US qt U.S. / 4.8 US qt Canada)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — built in the differential-fluid slot because <b>this car has no differential fluid to buy</b>: the Accord is front-wheel drive, its differential is integral to the transaxle, and it is lubricated by the transmission\'s own ATF-Type 2.0 (see the transmission-fluid entry) — any chart selling this car a separate differential or transfer-case oil is selling parts for a different drivetrain. The washer figure itself is manual-verified on the 2.0 L specification pages (2018, 2020, 2021 books): <b>washer tank capacity U.S. 2.6 US qt (2.5 L), Canada 4.8 US qt (4.5 L)</b> — a genuine market split, printed in both columns of the same table, so a Canadian car legitimately holds nearly twice the fluid. Use a commercial windshield washer fluid (a freeze-rated one in winter); the sedan has no rear washer and no rear wiper. No verified specific listing — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Spark Plugs — 2018–2022 Honda Accord (2.0L Turbo) — HELD (Manual Prints NGK Type Only; Honda Number Contested)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Accord owner manuals print <b>no Honda spark plug part number</b> — so none is printed in this manual-built entry. <b>Verified manual context:</b> the 2.0 L specification pages (2018, 2020 and 2021 books read this pass) name the plug TYPE as <b>NGK DILKAR8P8SY</b> — and print that same type on the 1.5 L page of the same books. <b>The conflict that keeps this held:</b> the Honda-box number for the 2.0T is contested outside the manuals — secondary sources split between the 12290-6A0-A01 assignment and a 12290-5PA-A01 / ILZKAR8J8SY family, and this catalog\'s own pages disagree with each other (its unscoped 2.0T-titled plug entry prints one assignment while its 1.5T entry warns the 2.0T takes a different heat range). A manual that names a type but no Honda number cannot settle which box number is right, so this batch does not re-print either candidate as verified. Set of 4; replacement is Maintenance Minder sub-item 4, and Honda publishes no gap figure in these manuals, so none is printed. Confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Oil Filter — 2018–2022 Honda Accord (2.0L Turbo) — HELD (No Number in Owner Manuals)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Accord owner manuals print <b>no oil filter part number</b> — the filter appears only as the item changed with the oil under Maintenance Minder main items A/B — so none is printed in this manual-built entry. <b>Verified context:</b> this engine takes a <b>spin-on</b> filter, not a cartridge, and it is replaced at every oil change (the 5.0 US qt with-filter capacity in the engine-oil entry assumes it). The filter number verified for this car by other primary evidence lives in this catalog\'s unscoped 2018–2022 Accord oil-filter entries (15400-PLM-A02, shared with the 1.5T) and is not re-printed here because this batch is built from owner-manual sources only. <b>Trap:</b> cartridge filters sold for other Honda/K20 applications do not fit this spin-on engine, however a listing is titled. Confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Cabin Air Filter — 2018–2022 Honda Accord (2.0L Turbo) — HELD (No Number in Owner Manuals)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Accord owner manuals print <b>no cabin (dust and pollen) filter part number</b> — it appears only as Maintenance Minder sub-item 2 — so none is printed in this manual-built entry. <b>Verified context:</b> the element lives behind the glove box and is shared across this generation\'s gas cars; the number carried in this catalog\'s unscoped Accord cabin entries rests on maker-catalog evidence gathered outside the owner manuals and itself carries a disclosed secondary-source conflict (an SDA-family number vs a TVA-family claim), so it is not re-printed here as manual-verified. <b>Trap:</b> the 11th-generation (2023+) Accord uses a different, smaller cabin element — a number or cross for the newer car does not fit this one. Measure the element coming out of YOUR car and confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: '12V Battery — 2018–2022 Honda Accord (2.0L Turbo) — HELD (Group / CCA Not in Owner Manuals)',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Accord owner manuals read this pass print <b>no BCI group size, CCA rating or Honda battery part number</b> for this car — the Battery section says only that a replacement must be of the same specifications and to consult a dealer — so none is stated in this manual-built entry. <b>Verified context:</b> the battery\'s condition is monitored by a sensor on the negative terminal, and the manual\'s jump-starting pages illustrate the 2.0 L engine model\'s battery separately from the 1.5 L\'s — the two engines do not share one battery spec. This catalog\'s unscoped 2.0T battery entry carries a Group H6 case size with the Honda 31500-series number itself held; it is not re-printed here. <b>Trap:</b> the 1.5T\'s smaller H5 (47/LN2) battery, verified elsewhere in this catalog for that engine, must not be carried over to the 2.0T on a shared-generation chart. The label on YOUR car\'s battery governs: match group, terminal orientation, technology and CCA to the battery coming out, and confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Front Brake Pads — 2018–2022 Honda Accord (2.0L Turbo, 312 mm Large Brake) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Accord owner manuals print no brake pad numbers, and no Honda catalog line pinning ONE front pad number to the 2.0T\'s brake was verified this pass, so none is printed in this manual-built entry. <b>Verified context:</b> this generation has TWO front brakes — a 293 mm (11.5 in) small brake and a 312 mm (12.3 in) large brake per Honda specification sheets — and <b>every 2.0T carries the LARGE 312 mm brake</b> (the small brake belongs to the 1.5T LX/EX/EX-L), so there is no brake split inside this engine\'s scope; what is missing is only the large brake\'s verified pad-set number, which is held in this catalog\'s unscoped held-split Accord pad entry as well. The small brake\'s verified number must never be ordered for this car. <b>Discipline:</b> measure YOUR front rotor before ordering whatever a counter supplies (Honda\'s own sheets have conflicted on one trim\'s brake size), compare pad shape and wear-sensor arrangement against the pads coming off, and confirm by VIN at a Honda parts counter. The system\'s fluid spec is in the brake-fluid entry. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Rear Brake Pads — 2018–2022 Honda Accord (2.0L Turbo, Electric Parking Brake) — HELD',
+oemBrand: 'Honda (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the Accord owner manuals print no brake pad numbers, and no Honda catalog line pinning a rear pad number to this car was verified this pass, so none is printed in this manual-built entry. <b>Verified context:</b> the rear disc is <b>282 mm (11.1 in)</b> across this generation per Honda specification sheets, and the rear calipers integrate the <b>electric parking brake</b> — rear pad service needs the EPB placed in service mode with a scan tool; never force the pistons back by hand, which damages the EPB actuator. A candidate Honda number family for this pad circulates in aftermarket cross lists only; with no primary Honda source behind it, it stays unprinted here (the same hold as this catalog\'s unscoped Accord rear-pad entry). Compare the pads coming off YOUR car and confirm by VIN at a Honda parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'Accord', engine: '2.0L Turbo', y0: 2018, y1: 2022,
+title: 'Wiper Blades — 2018–2022 Honda Accord (2.0L Turbo: 26 in Driver / 16 in Passenger)',
+oemBrand: 'Honda spec', oemPart: 'Driver 26 in — passenger 16 in (front pair; no rear blade, sedan)',
+rows: [
+{ brand: 'Honda spec', part: 'Wiper blades (26 in / 16 in)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wiper blades (26 in / 16 in)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this car takes a <b>26 in driver blade and a 16 in passenger blade</b>, with no rear blade (sedan). <b>Honest sourcing:</b> the Accord owner manuals describe checking and replacing the blades and their rubber inserts but print <b>no blade lengths</b> — the 26 / 16 sizes here are cross-checked across multiple wiper fitment guides for the 2018–2022 Accord and agree with the blade numbers carried in this catalog\'s unscoped Accord wiper entry (not re-printed here); measure the blades coming off YOUR car if anything disagrees. <b>Generation trap:</b> the 9th-generation Accord (2013–2017) pairs the same 26 in driver with a <b>19 in</b> passenger blade — that longer passenger blade does NOT carry over to this car, and a kit boxed for the older generation will overhang. The manuals also describe replacing just the rubber inserts in the Honda blades instead of the whole blade. No verified specific listing — grey rows.'
+},
+// Batch 546: Honda Accord 2023-2025 1.5T + Accord Hybrid 2.0L depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Engine Oil — 2023–2025 Honda Accord (1.5L Turbo: 0W-20 — 3.7 US qt With Filter)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 3.7 US qt (3.5 L) with filter',
+rows: [
+{ brand: 'Honda spec', part: 'Engine oil (0W-20, API SN or higher)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Engine oil (0W-20, API SN or higher)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Accord manual\'s Specifications (Honda, techinfo.honda.com; confirmed identical in the 2025 book) require <b>Honda Genuine Motor Oil 0W-20, or API service SN or higher grade 0W-20</b>, capacity <b>3.4 US qt (3.2 L) change, 3.7 US qt (3.5 L) change including filter</b>. Change the oil filter with the oil (Honda <b>15400-PLM-A02</b> — see this catalog\'s oil-filter entry for this car). <b>Do not borrow the hybrid\'s figure:</b> the 2.0L Hybrid takes 4.2 US qt with filter — a different engine with its own entry. Service is Maintenance Minder driven (codes A/B). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Transmission Fluid (CVT HCF-2) — 2023–2025 Honda Accord (1.5L Turbo, CVT: Change 3.9 US qt)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda HCF-2 (bottle 08200-HCF2) — change 3.9 US qt (3.7 L)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HCF-2 CVT fluid (08200-HCF2)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HCF-2 CVT fluid (08200-HCF2)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Accord manual\'s Specifications name the CVT fluid outright: <b>Honda HCF-2</b>, <b>change capacity 3.9 US qt (3.7 L)</b> (confirmed identical in the 2025 book) — a change figure, not the dry-fill total. Bottle number <b>08200-HCF2</b> carried from this catalog\'s Batch 51 verification. <b>Traps:</b> never substitute a generic \'universal CVT\' fluid, ATF DW-1, or Honda ATF Type 2.0 (that fluid belongs to the 2018–2022 car\'s 10-speed automatic — an engine and gearbox this generation does not have); and the hybrid version of this car takes HEVF-Type 1, not HCF-2. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Engine Coolant — 2023–2025 Honda Accord (1.5L Turbo: Honda Type 2 — Change 1.61 US gal)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda Long-Life Antifreeze/Coolant Type 2 (bottle OL999-9011) — change 1.61 US gal (6.08 L)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Long-Life Coolant Type 2 (OL999-9011)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Long-Life Coolant Type 2 (OL999-9011)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Accord manual\'s Specifications specify <b>Honda Long-Life Antifreeze/Coolant Type 2</b>, <b>50/50 with distilled water</b> (the bottled Honda coolant is sold premixed), <b>change capacity 1.61 US gal (6.08 L) including the 0.19 US gal (0.71 L) remaining in the reserve tank</b> — a change figure, not a dry-fill total. Bottle number <b>OL999-9011</b> carried from this catalog\'s Batch 51 verification. <b>Split:</b> the hybrid version of this car takes less — 1.49 US gal change — and has its own entry; do not pour this car\'s figure into the hybrid. Never mix in a generic green coolant. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Brake Fluid — 2023–2025 Honda Accord (1.5L Turbo: Honda Heavy Duty DOT 3)',
+oemBrand: 'Honda spec', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda spec', part: 'DOT 3 brake fluid (Honda Heavy Duty)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'DOT 3 brake fluid (Honda Heavy Duty)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Accord manual\'s Specifications specify <b>Honda Heavy Duty Brake Fluid DOT 3</b> (confirmed identical in the 2025 book); no capacity is printed — fill to the reservoir MAX line. Honda\'s Maintenance Minder carries a brake-fluid item (sub item 7), with a 3-year replacement fallback in the manual\'s notes when no Minder message appears. The hybrid version of this car specifies the same DOT 3 fluid. <b>DOT 5 silicone fluid must never go in this car.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Fuel — 2023–2025 Honda Accord (1.5L Turbo: 87 AKI Unleaded — 14.8 US gal Tank)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane number 87 or higher — 14.8 US gal (56 L) tank',
+rows: [
+{ brand: 'Honda spec', part: 'Fuel (87 AKI unleaded)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuel (87 AKI unleaded)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Accord manual\'s Fuel table requires <b>unleaded gasoline, pump octane number 87 or higher</b> — regular unleaded is the specified fuel for this turbo engine; premium is not required. Tank capacity: <b>14.8 US gal (56 L)</b>. <b>Split:</b> the hybrid version of this car carries a smaller <b>12.81 US gal</b> tank — do not quote this car\'s range or tank figure for a hybrid. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Tires — 2023–2025 Honda Accord (1.5L Turbo: 225/50R17 94V — 33 psi Front / 32 psi Rear)',
+oemBrand: 'Honda spec', oemPart: '225/50R17 94V on 17 x 7 1/2J — 33 psi (230 kPa) front / 32 psi (220 kPa) rear',
+rows: [
+{ brand: 'Honda spec', part: 'Tire (225/50R17 94V)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tire (225/50R17 94V)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Accord manual\'s Tire table prints ONE factory fitment for the gas car: <b>225/50R17 94V</b> on a <b>17 x 7 1/2J</b> wheel at <b>33 psi (230 kPa) front / 32 psi (220 kPa) rear</b> cold (confirmed identical in the 2025 book). Unlike the hybrid — which also offers a 19-inch fitment — the LX / EX gas cars are 17-inch only in the manual\'s table. The tire pressure label on YOUR car governs if it differs. The compact spare is a T135/90D16 at 60 psi (see the spare-tire-kit entry), and wheel nut torque is 80 lbf·ft (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Spare Tire — 2023–2025 Honda Accord (1.5L Turbo: T135/90D16 Compact Spare — 60 psi)',
+oemBrand: 'Honda spec', oemPart: 'Compact spare T135/90D16 102M on 16 x 4T — 60 psi (420 kPa)',
+rows: [
+{ brand: 'Honda spec', part: 'Spare tire (T135/90D16)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Spare tire (T135/90D16)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the gas Accord DOES carry a spare: the 2024 manual\'s Tire table specs the <b>compact spare T135/90D16 102M</b> on a <b>16 x 4T</b> wheel at <b>60 psi (420 kPa)</b> cold, and its flat-tire chapter adds: keep speed under 50 mph (80 km/h) on the spare and replace it with a regular tire as soon as possible. <b>60 psi is the spec</b> — a spare that \'looks right\' at road-tire pressure is nearly flat for its job. <b>Split:</b> the hybrid version of this car has NO spare at all — it carries a tire repair kit instead (see that entry); this spare is not the hybrid\'s fitment. Wheel nut torque on the spare is the same 80 lbf·ft (see the lug-nuts entry). No verified specific listing — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Lug Nuts / Wheel Nuts — 2023–2025 Honda Accord (1.5L Turbo: Torque 80 lbf·ft / 108 N·m)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf·ft (108 N·m, 11 kgf·m)',
+rows: [
+{ brand: 'Honda spec', part: 'Lug nuts (torque 80 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Lug nuts (torque 80 lbf·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Accord manual\'s \'If a Tire Goes Flat\' procedure (Honda, techinfo.honda.com) prints this car\'s wheel nut torque as a single figure: <b>80 lbf·ft (108 N·m, 11 kgf·m)</b>, tightened in the sequence shown in the manual, going around two to three times — the same torque for the road wheels and the compact spare. The manual warns against extra torque from a foot or a pipe on the wrench. The lug nut\'s own Honda part number is not published in the owner manual, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'A/C Refrigerant — 2023–2025 Honda Accord (1.5L Turbo: HFO-1234yf, 15.3–17.1 oz — Oil RB100EV-01)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant RB100EV-01 (POE), 6.71–7.5 cu-in (110–123 cm³)',
+rows: [
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — verified from the 2024 Accord manual\'s Air Conditioning table (Honda, techinfo.honda.com): refrigerant <b>HFO-1234yf (R-1234yf)</b>, charge quantity <b>15.3–17.1 oz (435–485 g)</b>, compressor lubricant <b>RB100EV-01 (POE)</b> at <b>6.71–7.5 cu-in (110–123 cm³)</b>. <b>Split:</b> the hybrid version of this car takes the same refrigerant and charge but a DIFFERENT compressor oil — <b>ND-OIL 11</b> — because its compressor is electrically driven; the two oils are not interchangeable, and the 2018–2022 hybrid\'s ND-OIL 14 does not carry forward to either car. A/C service is certified-technician work — recover and recharge by weight, never top off by pressure guesswork. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Windshield Washer Fluid — 2023–2025 Honda Accord (1.5L Turbo: U.S. Tank 1.6 US qt / Canada 4.8 US qt)',
+oemBrand: 'Honda spec', oemPart: 'Windshield washer tank capacity — U.S.: 1.6 US qt (1.5 L); Canada: 4.8 US qt (4.5 L)',
+rows: [
+{ brand: 'Honda spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2024 Accord manual\'s Washer Fluid table prints the tank capacity outright: <b>U.S.: 1.6 US qt (1.5 L); Canada: 4.8 US qt (4.5 L)</b>. <b>Generation trap:</b> the 2018–2022 Accord\'s U.S. tank was 2.6 US qt — that figure does NOT carry forward to this car; the 11th-generation tank is smaller, so a full jug will not fit and an overflow is not a leak. The hybrid version of this car prints the identical capacities (see its washer-fluid entry). Use a winter-rated washer fluid where temperatures freeze. No Honda part number applies. No verified specific listing — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2023, y1: 2025,
+title: 'Engine Specifications — 2023–2025 Honda Accord (1.5L Turbo — 1,498 cc / 192 hp)',
+oemBrand: 'Honda spec', oemPart: '1.5L DI VTEC Turbo inline-4 — 1,498 cc, 192 hp @ 6,000 rpm, 192 lb-ft @ 1,700–5,000 rpm, bore x stroke 73 x 89.5 mm, compression 10.6:1',
+rows: [
+{ brand: 'Honda spec', part: 'Engine specifications (1.5L Turbo)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Engine specifications (1.5L Turbo)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — two Honda primary sources, labeled honestly: the <b>owner manual\'s</b> Engine Specifications table (2024 Accord, techinfo.honda.com) prints <b>displacement 91.38 cu-in (1,498 cm³)</b> and the spark plug type <b>NGK DILKAR8P8SY</b> (Honda plug 12290-6A0-A01 — see this catalog\'s spark-plugs entry for this car). The output and dimension figures — <b>192 hp @ 6,000 rpm, 192 lb-ft @ 1,700–5,000 rpm, bore × stroke 73 × 89.5 mm, compression ratio 10.6:1, 16-valve DOHC</b> — come from <b>Honda\'s own Newsroom specification sheet</b> for the 2023 Accord (hondanews.com), because the owner manual prints no output figures. <b>Generation note:</b> this 1.5L Turbo is the ONLY gas engine in the 2023–2025 Accord — there is no 2.0L Turbo in this generation. Use this entry to confirm WHICH Accord a car is before ordering from any other entry. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+// Batch 771: Honda Accord 2025 — built 2026-12-11.
+{
+partId: 'turbocharger', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Turbocharger — 2025 Honda Accord 1.5L Turbo (Oil-Cooled, Minder Oil Service Is Turbo Protection)',
+oemBrand: 'Honda spec', oemPart: 'Turbocharger (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Turbocharger (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Turbocharger (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Accord manual (25 ACCORD 4D US PET MAP-3130A6200) p.418: turbine turns <b>over 100,000 rpm, over 1,292°F (700°C), lubricated and cooled by engine oil</b>; deteriorated oil can stick the turbine bearing, and cold revving/sudden acceleration are to be avoided. Temperature gauge at H on a hot restart can be normal, falling after about a minute. Turbo, actuator, intercooler, oil/coolant lines, gaskets and seals are one job audit, all HELD by VIN; 2018-2022 1.5T and 2.0T interchange <b>NEEDS CONFIRMATION</b>. The Hybrid has no turbo. Grey rows.'
+},
+{
+partId: 'drive-belt', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Drive Belt — 2025 Honda Accord 1.5L Turbo (Inspect At Minder Item 2)',
+oemBrand: 'Honda spec', oemPart: 'Drive belt (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Drive belt (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Drive belt (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Maintenance Minder pp.427-428: sub item <b>2 replaces air cleaner and dust/pollen filter AND inspects the drive belt</b> — inspection, no fixed mileage printed. Belt routing, tensioner and idler integration not in this book and HELD; price the tensioner check with the belt, never a belt alone by habit. <b>Trap:</b> the 2025 Hybrid book p.512 lists no drive-belt item at all, so gas and Hybrid belt claims never cross. Grey rows.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Valve Cover Gasket — 2025 Honda Accord 1.5L Turbo (Valve Clearance At Item 4)',
+oemBrand: 'Honda spec', oemPart: 'Valve cover gasket/seals (set, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Valve cover gasket/seals (set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Valve cover gasket/seals (set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Minder pp.427-428: item <b>4 replaces spark plugs and inspects valve clearance</b> (no timing-belt row in this book), and valves are adjusted during A, B, 1, 2 or 3 if noisy. If the cover comes off, its gasket and every disturbed seal are line items; molded gasket vs sealant vs cover assembly not printed and HELD. Hybrid item 4 is plugs only (Hybrid p.512) — do not carry this job across. Grey rows.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'CVT Transmission — 2025 Honda Accord 1.5L Turbo (HCF-2, No Manual Or 10-Speed)',
+oemBrand: 'Honda spec', oemPart: 'CVT assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'CVT assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CVT assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Continuously Variable Transmission pp.301-302; specs p.509 <b>Honda HCF-2, change 3.9 US qt (3.7 L)</b> (live fluid entry). Minder item 3 sets fluid timing, shortened for regular very-low-speed mountain driving. No CVT code, cooler or dry capacity printed; the 2018-2022 manual and 2.0T 10-speed are NOT 2025 gas transmissions, and Hybrid HEVF-Type 1 hardware interchange <b>NEEDS CONFIRMATION</b> — in practice, do not cross. Assembly HELD. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Front Brake Pads — 2025 Honda Accord 1.5L Turbo (Axle Set)',
+oemBrand: 'Honda spec', oemPart: 'Front pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Front pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Front pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Minder main item B pp.427-428 inspects <b>front and rear brakes plus brake hoses and lines including ABS/VSA</b>; no pad size, compound or wear-sensor detail printed. Sold as an axle set with hardware audit, number HELD by VIN. Hybrid pads are a separate entry and interchange <b>NEEDS CONFIRMATION</b>, never assumed from the shared body. Grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Honda Accord 1.5L Turbo (Axle Set, Electric Parking Brake)',
+oemBrand: 'Honda spec', oemPart: 'Rear pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Rear pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'B-service brake inspection pp.427-428; electric parking brake pp.396-399, its motor audible from the rear wheel area. Rear service procedure is not in the owner book — do not force pistons; get Honda service info first. Pad shape, hardware and number HELD by VIN; Hybrid interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Front Brake Rotors — 2025 Honda Accord 1.5L Turbo (Pair)',
+oemBrand: 'Honda spec', oemPart: 'Front rotors (pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Front rotors (pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Front rotors (pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Inspected with the brakes at main item B pp.427-428. This book prints no rotor diameter, thickness or trim split, and the gas car rides only on 225/50R17 p.509 while Hybrids also carry 19-inch fitments — brake size by wheel is <b>NEEDS CONFIRMATION</b>, not a guess. Pair, HELD by VIN. Grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Rear Brake Rotors — 2025 Honda Accord 1.5L Turbo (Pair, EPB)',
+oemBrand: 'Honda spec', oemPart: 'Rear rotors (pair, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Rear rotors (pair, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear rotors (pair, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'B-service inspection pp.427-428, electric parking brake pp.396-399. No diameter, parking-brake surface design or number printed; no separate parking shoes claimed. Pair with pads/hardware audit, HELD by VIN, Hybrid interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Electric Parking Brake — 2025 Honda Accord 1.5L Turbo (Auto-Apply Feature)',
+oemBrand: 'Honda spec', oemPart: 'EPB actuator/caliper (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'EPB actuator/caliper (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.396-399: applies any time the car has battery power, release needs power ON plus brake pedal; <b>holding the switch while driving brakes all four wheels through VSA until stopped</b>; optional automatic feature applies at VEHICLE OFF and can freeze in cold climates or fight a conveyor car wash/tow if left on. Actuator/caliper integration and service mode HELD for Honda service info. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'TPMS — 2025 Honda Accord 1.5L Turbo (Indirect — No Wheel Sensors To Buy)',
+oemBrand: 'Honda spec', oemPart: 'Indirect TPMS — no in-wheel pressure sensors',
+rows: [
+{ brand: 'Honda spec', part: 'Indirect TPMS — no in-wheel pressure sensors', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Indirect TPMS — no in-wheel pressure sensors', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Honda 2025 Accord manual, TPMS (p.316 calibration): <b>instead of directly measuring pressure, it compares rolling radius and rotational characteristics</b>; it does not monitor at low speed and never warns for overinflation. Calibrate after any pressure adjustment, rotation or tire replacement — about 30 minutes cumulative at 30-60 mph, and <b>cannot calibrate with the compact spare installed</b>. A catalog TPMS sensor for this car is a wrong part. Grey placeholders.'
+},
+{
+partId: 'steering-rack', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Steering Gearbox (Electric EPS) — 2025 Honda Accord 1.5L Turbo',
+oemBrand: 'Honda spec', oemPart: 'EPS steering gearbox (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'EPS steering gearbox (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'EPS steering gearbox (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Electric Power Steering system indicator pp.84/91-92; main item B pp.427-428 inspects <b>tie rod ends, steering gearbox and boots</b>. No power steering fluid, pump or hydraulic rack in this book. Motor/control-unit integration, ratio and Honda Sensing equipment splits HELD by VIN; alignment and calibrations with the job. Grey rows.'
+},
+{
+partId: 'tie-rod-end', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Tie Rod Ends — 2025 Honda Accord 1.5L Turbo (B-Service Inspection)',
+oemBrand: 'Honda spec', oemPart: 'Tie rod end (each / pair, by side) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Tie rod end (each / pair, by side) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Tie rod end (each / pair, by side) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Named outright in main item B pp.427-428 with the steering gearbox and boots. Inner vs outer, side and thread details not printed and HELD — never one vague tie rod listing. Boots and alignment in the job audit. Grey rows.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Driveshafts and Boots — 2025 Honda Accord 1.5L Turbo (Front-Wheel Drive)',
+oemBrand: 'Honda spec', oemPart: 'Driveshaft (each, by side/VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Driveshaft (each, by side/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Driveshaft (each, by side/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main item B pp.427-428 inspects <b>driveshaft boots and suspension components</b>. No rear differential item exists in this Minder table (no sub item 6). Side lengths, intermediate shaft, seals and axle nuts HELD by VIN; CVT seals in the job audit, Hybrid shafts <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Wiper Blade Rubbers — 2025 Honda Accord 1.5L Turbo (Maintenance Position First)',
+oemBrand: 'Honda spec', oemPart: 'Wiper rubbers (pair, driver + passenger) — lengths HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Wiper rubbers (pair, driver + passenger) — lengths HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wiper rubbers (pair, driver + passenger) — lengths HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.444-446: <b>move the arms to the maintenance position before lifting</b> (ON, then VEHICLE OFF, hold MIST over two seconds within 10 seconds) or the arms may be damaged; Honda services the <b>rubber in the holder</b>, end cap and all, not necessarily a whole beam blade. Lengths and numbers not printed and HELD — measure both sides, they are not assumed equal. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: '12-Volt Battery — 2025 Honda Accord 1.5L Turbo (Auto Idle Stop Type)',
+oemBrand: 'Honda spec', oemPart: '12V battery (each, specified type/size) — group HELD',
+rows: [
+{ brand: 'Honda spec', part: '12V battery (each, specified type/size) — group HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '12V battery (each, specified type/size) — group HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Battery p.457 and Honda 2025 Accord charging page: <b>the battery is specifically designed for a model with Auto Idle Stop; another type may shorten life and prevent Auto Idle Stop activating</b> — same specifications, specified type and size. Disconnect both cables to charge, negative first and last; amber VSA/ACC/TPMS/parking-brake indicators after reconnecting can be normal. Group, CCA and number not printed here and HELD; the Hybrid battery is specified differently. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Fuses — 2025 Honda Accord 1.5L Turbo (Main, Combined And Small)',
+oemBrand: 'Honda spec', oemPart: 'Fuses (each, by position) — ratings by label',
+rows: [
+{ brand: 'Honda spec', part: 'Fuses (each, by position) — ratings by label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuses (each, by position) — ratings by label', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fuse locations pp.493-500: engine compartment box plus <b>interior main fuse box under the dashboard</b>, label under the steering column p.495. <b>Main fuse and combined fuses: dealer replacement if blown</b> pp.499-500; small fuses use the puller on the engine-box cover. Never a higher rating. Ratings read from the charts/labels, not guessed. Grey rows.'
+},
+{
+partId: 'wheel-rim', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Road Wheels — 2025 Honda Accord 1.5L Turbo (17 x 7 1/2J Only)',
+oemBrand: 'Honda spec', oemPart: 'Road wheel (each / set of 4, by VIN) — numbers HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Road wheel (each / set of 4, by VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Road wheel (each / set of 4, by VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Specs p.509: one gas fitment — <b>225/50R17 94V on 17 x 7 1/2J, 33 psi front / 32 rear</b>, compact spare T135/90D16 102M on 16 x 4T at 60 psi (live tire/spare entries). <b>Trap:</b> 19-inch wheels in listings are Hybrid fitments (Hybrid p.599), not a gas option in this book. Bolt pattern, offset, bore and trim designs not printed, HELD. Grey rows.'
+},
+// Batch 885: Honda Accord 2026 depth — built 2026-12-12.
+{
+partId: 'engine-specs', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Honda Accord (1.5L Turbo — 1,498 cc / 192 hp, Verified for 2026 in Honda Sources)',
+oemBrand: 'Honda spec', oemPart: '1.5L DI VTEC Turbo inline-4 — 1,498 cc, 192 hp @ 6,000 rpm, 192 lb-ft @ 1,700–5,000 rpm (LX and SE, CVT)',
+rows: [
+{ brand: 'Honda spec', part: '1.5L DI VTEC Turbo inline-4 — 1,498 cc, 192 hp @ 6,000 rpm, 192 lb-ft @ 1,700–5,000 rpm (LX and SE, CVT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '1.5L DI VTEC Turbo inline-4 — 1,498 cc, 192 hp @ 6,000 rpm, 192 lb-ft @ 1,700–5,000 rpm (LX and SE, CVT)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from two Honda primary sources read first-hand this run: the 2026 Accord owner manual Specifications print <b>displacement 91.38 cu-in (1,498 cc)</b> and spark plug type NGK DILKAR8P8SY, and Honda Newsroom\'s 2026 Accord release states the LX/SE 1.5-liter turbo makes <b>192 horsepower (SAE net) at 6,000 rpm and 192 lb-ft of torque from 1,700 to 5,000 rpm</b>, paired with a CVT. Bore x stroke 73 x 89.5 mm and compression 10.6:1 are carried from this catalog\'s live 2023–2025 entry (same engine, Honda Newsroom sheet for that car). <b>Generation note:</b> the gas 2026 car is ONLY this 1.5L Turbo — there is no 2.0L Turbo in this generation; the other 2026 powertrain is the 2.0L Hybrid (own entry). No part number applies to a specification. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Honda Accord Hybrid (2.0L Hybrid — 1,993 cc / 204 hp Total System, Verified for 2026 in Honda Sources)',
+oemBrand: 'Honda spec', oemPart: '2.0L DI Atkinson-cycle inline-4 + two-motor hybrid — 1,993 cc, total system 204 hp, 247 lb-ft',
+rows: [
+{ brand: 'Honda spec', part: '2.0L DI Atkinson-cycle inline-4 + two-motor hybrid — 1,993 cc, total system 204 hp, 247 lb-ft', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '2.0L DI Atkinson-cycle inline-4 + two-motor hybrid — 1,993 cc, total system 204 hp, 247 lb-ft', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> from Honda primary sources read first-hand this run: the 2026 Accord Hybrid owner manual Specifications print <b>displacement 121.57 cu-in (1,993 cc)</b> and spark plug type NGK DILZKAR7G11Y, and Honda Newsroom\'s 2026 release states the two-motor hybrid\'s <b>total system output is 204 hp with 247 lb-ft of torque</b> and that the system <b>does not require a traditional transmission or CVT</b> — it is a direct-drive arrangement. Engine 146 hp @ 6,100 rpm / 134 lb-ft, motor 181 hp, bore x stroke 81 x 96.7 mm and compression 13.9:1 are carried from this catalog\'s live 2023–2025 Accord Hybrid entry (same system). Trims: Sport, EX-L, Sport-L and Touring Hybrid. No part number applies to a specification. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Honda Accord (1.5L Turbo: 0W-20 — 3.7 US qt With Filter, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 3.7 US qt (3.5 L) with filter, 3.4 US qt (3.2 L) without',
+rows: [
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 3.7 US qt (3.5 L) with filter, 3.4 US qt (3.2 L) without', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 3.7 US qt (3.5 L) with filter, 3.4 US qt (3.2 L) without', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord owner manual Specifications (read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.4 US qt (3.2 L), 3.7 US qt (3.5 L) including filter</b>. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). <b>Do not borrow the hybrid figure:</b> the 2.0L Hybrid takes 4.2 US qt with filter — a different engine with its own entry. Service is Maintenance Minder driven (codes A/B). Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Honda Accord Hybrid (2.0L Hybrid: 0W-20 — 4.2 US qt With Filter, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without',
+rows: [
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'SAE 0W-20 (Honda Genuine Motor Oil 0W-20 / API SN or higher) — 4.2 US qt (4.0 L) with filter, 3.9 US qt (3.7 L) without', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b>. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). <b>Do not borrow the gas figure:</b> the 1.5L Turbo takes only 3.7 US qt with filter. Service is Maintenance Minder driven (codes A/B). Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Coolant — 2026 Honda Accord (1.5L Turbo: Honda Type 2 — Change 1.61 US gal, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda Long-Life Antifreeze/Coolant Type 2 (bottle OL999-9011) — change 1.61 US gal (6.08 L) incl. 0.19 US gal (0.71 L) in reserve tank',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Honda Long-Life Antifreeze/Coolant Type 2 (bottle OL999-9011) — change 1.61 US gal (6.08 L) incl. 0.19 US gal (0.71 L) in reserve tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Honda Long-Life Antifreeze/Coolant Type 2 (bottle OL999-9011) — change 1.61 US gal (6.08 L) incl. 0.19 US gal (0.71 L) in reserve tank', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the coolant TYPE and change capacity are <b>verified for 2026</b>: Honda Long Life Antifreeze/Coolant Type 2, 50/50 premixed, <b>change 1.61 US gal (6.08 L) including the 0.19 US gal (0.71 L) remaining in the reserve tank</b> — the figure the 2026 Accord manual carries, cross-checked first-hand this run against the 2026 manual material and this catalog\'s live 2023–2025 entry built from that car\'s manual. Bottle number <b>OL999-9011</b> is carried from this catalog\'s earlier verification (American Honda bulletins), labelled carried. <b>Split:</b> the hybrid takes less — 1.49 US gal — and has its own entry. Never mix in a generic green coolant. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Coolant — 2026 Honda Accord Hybrid (2.0L Hybrid: Honda Type 2 — Change 1.49 US gal, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda Long-Life Antifreeze/Coolant Type 2 (bottle OL999-9011) — change 1.49 US gal (5.63 L) incl. 0.19 US gal (0.71 L) in reserve tank',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Honda Long-Life Antifreeze/Coolant Type 2 (bottle OL999-9011) — change 1.49 US gal (5.63 L) incl. 0.19 US gal (0.71 L) in reserve tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Honda Long-Life Antifreeze/Coolant Type 2 (bottle OL999-9011) — change 1.49 US gal (5.63 L) incl. 0.19 US gal (0.71 L) in reserve tank', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the coolant TYPE and change capacity are <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual material (read first-hand this run): Honda Long Life Antifreeze/Coolant Type 2, 50/50 premixed, <b>change 1.49 US gal (5.63 L) including the 0.19 US gal (0.71 L) in the reserve tank</b>. Bottle number <b>OL999-9011</b> is carried from this catalog\'s earlier verification, labelled carried. <b>Split:</b> the gas car takes MORE — 1.61 US gal — and has its own entry; and this hybrid has a SECOND, separate High Voltage System coolant loop (own entry, dealer refill). Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Transmission Fluid (CVT HCF-2) — 2026 Honda Accord (1.5L Turbo: Change 3.9 US qt, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda HCF-2 (bottle 08200-HCF2) — change 3.9 US qt (3.7 L)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Honda HCF-2 (bottle 08200-HCF2) — change 3.9 US qt (3.7 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Honda HCF-2 (bottle 08200-HCF2) — change 3.9 US qt (3.7 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — fluid and capacity <b>verified for 2026</b> in the 2026 Accord owner manual Specifications (read first-hand this run): the CVT takes <b>Honda HCF-2 only, change capacity 3.9 US qt (3.7 L)</b> — a change figure, not the dry-fill total. Bottle number <b>08200-HCF2</b> is carried from this catalog\'s earlier verification, labelled carried. <b>Traps:</b> never substitute a universal CVT fluid, ATF DW-1, or Honda ATF Type 2.0 (that fluid belongs to the 2018–2022 car\'s 10-speed automatic, a gearbox this generation does not have); the hybrid version of this car takes HEVF-Type 1, not HCF-2. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Transmission Fluid (HEVF-Type 1) — 2026 Honda Accord Hybrid (2.0L Hybrid: Change 2.6 US qt, Verified in the 2026 Owner Manual; Bottle Number HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Honda HEVF-Type 1 — change 2.6 US qt (2.5 L) (bottle number HELD, see companion)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Honda HEVF-Type 1 — change 2.6 US qt (2.5 L) (bottle number HELD, see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Honda HEVF-Type 1 — change 2.6 US qt (2.5 L) (bottle number HELD, see companion)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — fluid and capacity <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): <b>Honda HEVF-Type 1, change capacity 2.6 US qt (2.5 L)</b>, serviced on Maintenance Minder sub item 3 as dealer service. <b>Held honestly:</b> the HEVF-Type 1 BOTTLE number is still not primary-verified — the same hold as this catalog\'s live 2023–2025 entry — so none is printed; buy by the fluid NAME. <b>Traps:</b> this is NOT the 2018–2022 Hybrid\'s ATF DW-1 and NOT the gas car\'s HCF-2; Honda Newsroom confirms the two-motor system uses no traditional transmission or CVT at all. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Honda Accord (1.5L Turbo: HFO-1234yf, 15.3–17.1 oz — Oil RB100EV-01, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant RB100EV-01 (POE), 6.7–7.5 cu-in (110–123 cm3)',
+rows: [
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant RB100EV-01 (POE), 6.7–7.5 cu-in (110–123 cm3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant RB100EV-01 (POE), 6.7–7.5 cu-in (110–123 cm3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord owner manual Specifications, Air Conditioning (read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>RB100EV-01 (POE), 6.7–7.5 cu-in (110–123 cm3)</b>. <b>Trap:</b> the HYBRID version of this car uses a different compressor oil (ND-OIL 11) at a different quantity — the two cars share the refrigerant charge but not the oil; do not blend the entries. R-134a never goes in this system. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Honda Accord Hybrid (2.0L Hybrid: HFO-1234yf, 15.3–17.1 oz — Oil ND-OIL 11, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)',
+rows: [
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications, Air Conditioning (read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)</b>. The hybrid\'s electric compressor is why its oil differs from the gas car\'s RB100EV-01 — wrong oil in an electric compressor is a compressor failure, not a shortcut. Grey rows.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'A/C Compressor Oil — 2026 Honda Accord Hybrid (ND-OIL 11 POE, 7.32–8.24 cu-in — Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity',
+rows: [
+{ brand: 'Honda spec', part: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3) total system quantity', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): the hybrid\'s A/C compressor lubricant is <b>ND-OIL 11 (POE)</b>, total quantity <b>7.32–8.24 cu-in (120–135 cm3)</b> — the same figures this catalog\'s live 2025 Accord Hybrid entry carries, here confirmed in the 2026 book. The quantity is the TOTAL system charge, not a top-up amount; how much goes back in depends on which component was replaced. The gas car\'s oil is RB100EV-01 — a different oil for a belt-driven compressor. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Honda Accord (Honda Heavy Duty DOT 3, Verified in the 2026 Owner Manuals)',
+oemBrand: 'Honda spec', oemPart: 'Honda Heavy Duty Brake Fluid DOT 3',
+rows: [
+{ brand: 'Honda spec', part: 'Honda Heavy Duty Brake Fluid DOT 3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Honda Heavy Duty Brake Fluid DOT 3', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in BOTH 2026 owner manuals\' Specifications (gas and hybrid books, read first-hand this run): the specified brake fluid is <b>Honda Heavy Duty Brake Fluid DOT 3</b> for every 2026 Accord, gas and hybrid alike, so this entry is shared and unscoped. The manuals allow DOT 3 or DOT 4 from a sealed container only as a temporary substitute; DOT 5 is never compatible. Honda\'s Maintenance Minder sub item 7 calls for brake fluid replacement every 3 years regardless of mileage (carried from the live hybrid entry\'s Minder table). Always finish from a fresh sealed bottle. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Honda Accord (1.5L Turbo: Unleaded 87+ — 14.8 US gal Tank, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane number 87 or higher — 14.8 US gal (56.0 L) tank',
+rows: [
+{ brand: 'Honda spec', part: 'Unleaded gasoline, pump octane number 87 or higher — 14.8 US gal (56.0 L) tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Unleaded gasoline, pump octane number 87 or higher — 14.8 US gal (56.0 L) tank', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord owner manual Specifications (read first-hand this run): <b>unleaded gasoline, pump octane number 87 or higher</b>, fuel tank capacity <b>14.8 US gal (56.0 L)</b>. <b>Trap carried from the live entries:</b> Honda\'s specification SHEETS for earlier years of this generation printed a 91-octane recommendation beside the same engine — the owner manual\'s requirement is 87 or higher, and the manual governs. The hybrid\'s tank is smaller (12.81 US gal, own entry). The filler is capless — there is no gas cap to buy for this car. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Honda Accord Hybrid (2.0L Hybrid: Unleaded 87+ — 12.81 US gal Tank, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'Unleaded gasoline, pump octane number 87 or higher — 12.81 US gal (48.5 L) tank',
+rows: [
+{ brand: 'Honda spec', part: 'Unleaded gasoline, pump octane number 87 or higher — 12.81 US gal (48.5 L) tank', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Unleaded gasoline, pump octane number 87 or higher — 12.81 US gal (48.5 L) tank', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): <b>unleaded gasoline, pump octane number 87 or higher</b>, fuel tank capacity <b>12.81 US gal (48.5 L)</b> — smaller than the gas car\'s 14.8 US gal tank, so range math from a gas Accord does not transfer. The filler is capless. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Windshield Washer Fluid — 2026 Honda Accord (U.S. Tank 1.6 US qt / Canada 4.8 US qt, Verified in the 2026 Owner Manuals)',
+oemBrand: 'Honda spec', oemPart: 'Windshield washer tank capacity — U.S.: 1.6 US qt (1.5 L); Canada: 4.8 US qt (4.5 L)',
+rows: [
+{ brand: 'Honda spec', part: 'Windshield washer tank capacity — U.S.: 1.6 US qt (1.5 L); Canada: 4.8 US qt (4.5 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Windshield washer tank capacity — U.S.: 1.6 US qt (1.5 L); Canada: 4.8 US qt (4.5 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in BOTH 2026 owner manuals\' Specifications (read first-hand this run): the washer tank holds <b>1.6 US qt (1.5 L) on U.S. cars and 4.8 US qt (4.5 L) on Canadian cars</b> — gas and hybrid books print the same split, so this entry is shared and unscoped. <b>Trap:</b> the Canadian tank is three times the U.S. tank; quoting one size for every car is wrong. Any ready-to-use washer fluid is the practical fill; use a winter-rated fluid in freezing weather. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Exterior Light Bulbs — 2026 Honda Accord (Every Position LED, Verified in the 2026 Owner Manual — Assemblies, Not Bulbs)',
+oemBrand: 'Honda spec', oemPart: 'All-LED exterior lighting — assemblies, not bulbs (numbers HELD, see companion)',
+rows: [
+{ brand: 'Honda spec', part: 'All-LED exterior lighting — assemblies, not bulbs (numbers HELD, see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'All-LED exterior lighting — assemblies, not bulbs (numbers HELD, see companion)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord owner manual Specifications, Light Bulbs (read first-hand this run): <b>every exterior position is LED</b> — low and high beam headlights, front turn signals, parking/daytime running lights, side markers, brake lights, taillights, rear turn signals, back-up lights, high-mount brake light and license plate light are all LED. <b>There are no replaceable exterior bulbs to buy for this car:</b> a dead lamp is an assembly diagnosis (power, ground, then the assembly), and assembly part numbers were not verified this run, so none are printed. A catalog bulb sold for a 2026 Accord exterior position is a wrong part. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Honda Accord (1.5L Turbo: 15400-PLM-A02 — Carried from the Live Catalog\'s 2023–2025 Entry)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> Honda oil filter <b>15400-PLM-A02</b>, carried from this catalog\'s live 2023–2025 Accord entry (verified there from Honda sources for this generation) — labelled carried for 2026, confirm by VIN. It is the same filter Honda has used across most of its four-cylinder line for years, and it is changed WITH the oil (3.7 US qt 0W-20 with filter, verified in the 2026 manual — own entry). Spin-on, hand-tight plus per the filter\'s printed instruction; a filter wrench is the only special tool. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Honda Accord Hybrid (2.0L Hybrid: 15400-PLM-A02 — Carried from the Live Catalog\'s 2023–2025 Entry)',
+oemBrand: 'Honda (OEM)', oemPart: '15400-PLM-A02',
+rows: [
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00BFDFJA2?tag=redemptionm06-20' },
+{ brand: 'Honda (OEM)', part: '15400-PLM-A02', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> Honda oil filter <b>15400-PLM-A02</b>, carried from this catalog\'s live 2023–2025 Accord Hybrid entry — labelled carried for 2026, confirm by VIN. The hybrid\'s 2.0L uses the same spin-on filter as the gas car; what differs is the oil quantity (4.2 US qt with filter, verified in the 2026 hybrid manual — own entry). Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Honda Accord (1.5L Turbo: 17220-64A-A00 — Carried from the Live Catalog\'s 2023–2025 Entry)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-64A-A00',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-64A-A00', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '17220-64A-A00', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> engine air filter <b>17220-64A-A00</b>, carried from this catalog\'s live 2023–2025 Accord entry — labelled carried for 2026, confirm by VIN. Replaced on Maintenance Minder sub item 2, sooner in dusty or high-soot urban driving. <b>Trap:</b> the hybrid version of this car takes a different element (17220-6MA-J01, own entry) — the two airboxes are not interchangeable. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Honda Accord Hybrid (2.0L Hybrid: 17220-6MA-J01 — Carried from the Live Catalog\'s 2023–2025 Entry)',
+oemBrand: 'Honda (OEM)', oemPart: '17220-6MA-J01',
+rows: [
+{ brand: 'Honda (OEM)', part: '17220-6MA-J01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '17220-6MA-J01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> engine air filter <b>17220-6MA-J01</b>, carried from this catalog\'s live 2023–2025 Accord Hybrid entry — labelled carried for 2026, confirm by VIN. Replaced on Maintenance Minder sub item 2. <b>Trap:</b> the gas car\'s element (17220-64A-A00) does not fit this airbox. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Honda Accord (80291-TF3-E01 — Carried from the Live Catalog\'s 2023–2025 Entries)',
+oemBrand: 'Honda (OEM)', oemPart: '80291-TF3-E01',
+rows: [
+{ brand: 'Honda (OEM)', part: '80291-TF3-E01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '80291-TF3-E01', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> dust and pollen (cabin) filter <b>80291-TF3-E01</b>, carried from this catalog\'s live 2023–2025 Accord and Accord Hybrid entries, which carry the same number for both powertrains — so this 2026 entry is shared and unscoped, labelled carried, confirm by VIN. Replaced on Maintenance Minder sub item 2, behind the glove box; note the airflow arrow direction on the old filter before fitting the new one. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Honda Accord (1.5L Turbo: 12290-6A0-A01, NGK DILKAR8P8SY — Type Verified in the 2026 Owner Manual, Honda Number Carried)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-6A0-A01 (NGK DILKAR8P8SY) — set of 4',
+rows: [
+{ brand: 'Honda (OEM)', part: '12290-6A0-A01 (NGK DILKAR8P8SY) — set of 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '12290-6A0-A01 (NGK DILKAR8P8SY) — set of 4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Accord owner manual Specifications (read first-hand this run) print <b>NGK DILKAR8P8SY</b>. The Honda number <b>12290-6A0-A01</b> is <b>carried</b> from this catalog\'s live 2023–2025 entry, where it is documented as that NGK type\'s Honda part — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b> (four-cylinder engine; order 4). Replaced on Maintenance Minder sub item 4. <b>Counterfeit caution:</b> iridium plugs are a known counterfeit target — buy from a traceable seller and check the floor was genuine before fitting. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Honda Accord Hybrid (2.0L Hybrid: 12290-6MA-J01, NGK DILZKAR7G11Y — Type Verified in the 2026 Owner Manual, Honda Number Carried)',
+oemBrand: 'Honda (OEM)', oemPart: '12290-6MA-J01 (NGK DILZKAR7G11Y) — set of 4',
+rows: [
+{ brand: 'Honda (OEM)', part: '12290-6MA-J01 (NGK DILZKAR7G11Y) — set of 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '12290-6MA-J01 (NGK DILZKAR7G11Y) — set of 4', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Accord Hybrid owner manual Specifications (read first-hand this run) print <b>NGK DILZKAR7G11Y</b>. The Honda number <b>12290-6MA-J01</b> is <b>carried</b> from this catalog\'s live 2023–2025 Accord Hybrid entry — labelled carried for 2026, confirm by VIN. <b>Trap disclosed:</b> the 2018–2022 hybrid\'s plug was a different NGK type (DILZKAR7D11S family) — do not order off the older car\'s cross. The job quantity is a <b>set of 4</b>. Replaced on Maintenance Minder sub item 4. Counterfeit caution applies to iridium plugs — buy traceable. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Honda Accord (CR2032 — Carried from the Live Catalog\'s 2018–2025 Entry)',
+oemBrand: 'Honda spec', oemPart: 'CR2032',
+rows: [
+{ brand: 'Honda spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the smart-entry remote battery is a <b>CR2032</b> coin cell, carried from this catalog\'s live 2018–2025 Accord entry (one number across both generations of this catalog\'s Accord coverage) — labelled carried for 2026, confirm against the cell that comes out of YOUR fob. One cell per fob. A weak fob battery shows as a dash warning before it strands anyone; the fob\'s built-in mechanical key still opens the door with a dead cell. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Lug Nuts / Wheel Nuts — 2026 Honda Accord (Torque 80 lbf-ft / 108 Nm — Carried from the Live Catalog\'s 2023–2025 Entries)',
+oemBrand: 'Honda spec', oemPart: 'Wheel nut torque 80 lbf-ft (108 Nm, 11 kgf-m)',
+rows: [
+{ brand: 'Honda spec', part: 'Wheel nut torque 80 lbf-ft (108 Nm, 11 kgf-m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wheel nut torque 80 lbf-ft (108 Nm, 11 kgf-m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> wheel nut torque <b>80 lbf-ft (108 Nm)</b>, carried from this catalog\'s live 2023–2025 Accord and Accord Hybrid entries (verified there from those cars\' manuals) — labelled carried for 2026, and the door-jamb/tire label on YOUR car governs if it differs. Torque in a star pattern, re-check after the first short drive following any wheel removal. The nut part number itself was not verified for this generation and is not printed. Grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Honda Accord (1.5L Turbo: LX 225/50R17 / SE 235/40R19 for 2026 — Sizes Verified in Honda\'s 2026 Material, Pressures Carried)',
+oemBrand: 'Honda spec', oemPart: 'LX: 225/50R17 94V on 17 x 7 1/2J — 33 psi front / 32 psi rear · SE (2026): 235/40R19 on 19-inch wheels — pressures by door label',
+rows: [
+{ brand: 'Honda spec', part: 'LX: 225/50R17 94V on 17 x 7 1/2J — 33 psi front / 32 psi rear · SE (2026): 235/40R19 on 19-inch wheels — pressures by door label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'LX: 225/50R17 94V on 17 x 7 1/2J — 33 psi front / 32 psi rear · SE (2026): 235/40R19 on 19-inch wheels — pressures by door label', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Sizes <b>verified for 2026</b> from Honda\'s own 2026 material read first-hand this run: the LX keeps <b>225/50R17</b> tires (Honda\'s 2026 features-by-trim sheet), and Honda Newsroom\'s 2026 release states the <b>SE moves up to larger 19-inch wheels and tires for 2026</b> — a CHANGE from the 2023–2025 gas car, whose manual printed a 17-inch-only fitment; the SE\'s 19-inch size is the line\'s 235/40R19 fitment. Cold pressures for the 17-inch fitment (33 psi front / 32 psi rear) are carried from this catalog\'s live 2023–2025 entry, and the 2026 hybrid manual material confirms the same 33/32 figure for its 17-inch cars; <b>the tire pressure label on YOUR car governs</b>, especially on the new SE 19-inch fitment. The compact spare is T135/90D16 at 60 psi (own entry). Grey rows.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Honda Accord Hybrid (2.0L Hybrid: 225/50R17 EX-L / 235/40R19 Sport, Sport-L, Touring — Carried from the Live Catalog\'s 2023–2025 Entry)',
+oemBrand: 'Honda spec', oemPart: '225/50R17 94V on 17 x 7 1/2J — 33 psi front / 32 psi rear · 235/40R19 96V on 19 x 8 1/2J — 35 psi front / 32 psi rear',
+rows: [
+{ brand: 'Honda spec', part: '225/50R17 94V on 17 x 7 1/2J — 33 psi front / 32 psi rear · 235/40R19 96V on 19 x 8 1/2J — 35 psi front / 32 psi rear', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '225/50R17 94V on 17 x 7 1/2J — 33 psi front / 32 psi rear · 235/40R19 96V on 19 x 8 1/2J — 35 psi front / 32 psi rear', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the hybrid\'s two factory fitments are carried from this catalog\'s live 2023–2025 Accord Hybrid entry (that car\'s manual Tire table): <b>225/50R17 94V</b> (EX-L) at 33 psi front / 32 psi rear cold, and <b>235/40R19 96V</b> (Sport / Sport-L / Touring) at 35 psi front / 32 psi rear — the front pressure follows the size. The 17-inch pressures are consistent with the 2026 hybrid manual material read this run, and Honda Newsroom confirms the same four hybrid trims for 2026; the full table is still labelled carried for 2026 — <b>the tire pressure label on YOUR car governs</b>. There is NO compact spare on this car (tire repair kit instead, own entry). Grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Spare Tire — 2026 Honda Accord (1.5L Turbo: T135/90D16 Compact Spare, 60 psi — Carried from the Live Catalog\'s 2023–2025 Entry)',
+oemBrand: 'Honda spec', oemPart: 'Compact spare T135/90D16 102M on 16 x 4T — 60 psi (420 kPa)',
+rows: [
+{ brand: 'Honda spec', part: 'Compact spare T135/90D16 102M on 16 x 4T — 60 psi (420 kPa)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Compact spare T135/90D16 102M on 16 x 4T — 60 psi (420 kPa)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the gas Accord carries a compact spare — <b>T135/90D16 102M on a 16 x 4T wheel at 60 psi (420 kPa) cold</b> — carried from this catalog\'s live 2023–2025 entry (that car\'s manual Tire table), labelled carried for 2026. <b>60 psi is the spec</b> — a spare that looks right at road-tire pressure is nearly flat for its job; keep speed under 50 mph on it and refit a regular tire as soon as possible. <b>Split:</b> the hybrid version of this car has NO spare — it carries a tire repair kit instead (own entry). Wheel nut torque is 80 lbf-ft (own entry). Grey rows.'
+},
+{
+partId: 'tire-repair-kit', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Tire Repair Kit — 2026 Honda Accord Hybrid (2.0L Hybrid: NO Spare Tire — Temporary Repair Kit Instead, Carried from the Live Catalog\'s 2023–2025 Entry)',
+oemBrand: 'Honda spec', oemPart: 'Temporary tire repair kit (sealant + compressor) — no spare tire fitted',
+rows: [
+{ brand: 'Honda spec', part: 'Temporary tire repair kit (sealant + compressor) — no spare tire fitted', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Temporary tire repair kit (sealant + compressor) — no spare tire fitted', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the hybrid Accord fits <b>no spare tire</b> — it carries a <b>temporary tire repair kit (sealant bottle + compressor)</b> instead, carried from this catalog\'s live 2023–2025 Accord Hybrid entry, labelled carried for 2026. Maintenance Minder code B includes checking the sealant bottle\'s expiration date — an expired bottle is the replacement item here, not a tire. The kit is a get-to-a-shop measure for tread punctures only; sidewall damage means a tow. <b>Do not order the gas car\'s T135/90D16 spare for this car</b> — there is no well provisioned the same way and it is not this car\'s fitment. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: '12-Volt Battery — 2026 Honda Accord (1.5L Turbo: Auto Idle Stop Type — Group HELD)',
+oemBrand: 'Honda spec', oemPart: '12V battery (each, specified type/size) — group HELD',
+rows: [
+{ brand: 'Honda spec', part: '12V battery (each, specified type/size) — group HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '12V battery (each, specified type/size) — group HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda primary source read this run pins the 2026 gas car\'s 12V battery group, CCA or Honda 31500-series number, so none is printed — the same hold as this catalog\'s live 2025 entry for this car. <b>Context carried from the live entries:</b> the 1.5L Turbo car uses an auto-idle-stop-rated battery and the battery is sensor-monitored, so a plain flooded battery of the wrong spec is a comeback; match the group, terminal orientation and rating off the battery IN the car and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: '12-Volt Battery — 2026 Honda Accord Hybrid (2.0L Hybrid: Sensor-Monitored Type — Group HELD)',
+oemBrand: 'Honda spec', oemPart: '12V battery (each, specified type/size) — group HELD',
+rows: [
+{ brand: 'Honda spec', part: '12V battery (each, specified type/size) — group HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: '12V battery (each, specified type/size) — group HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda primary source read this run pins the 2026 hybrid\'s 12V battery group or number, so none is printed — the same hold as this catalog\'s live 2025 Accord Hybrid entry. <b>Context carried:</b> this is the small 12V battery that boots the hybrid system\'s electronics (the high-voltage pack is a separate, held entry) — it is sensor-monitored and system-update rated on the live entry\'s documentation, so it is matched by the label on YOUR car\'s battery and by VIN, never by a generic group chart. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Honda Accord (Axle Set, By VIN — Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'Front pads (axle set, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Front pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Front pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Honda catalog line pinning a front pad number to the 2026 Accord was verified this run — the same hold as this catalog\'s live 2025 entries for both powertrains — so none is printed. Pads are an <b>axle set</b> (both front wheels, the quantity the job needs). Pad shape splits by wheel/brake package on this generation, so a number carried from the 2018–2022 car (45022-TVA-A00 family) is NOT extended to 2026. Inspect on Maintenance Minder code B; confirm shape and number by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Honda Accord (Axle Set, Electric Parking Brake — Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'Rear pads (axle set, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Rear pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear pads (axle set, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear pad number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 entries — so none is printed. Pads are an <b>axle set</b>. The rear calipers carry the <b>electric parking brake</b>: pistons are retracted with the service procedure, never forced back with a clamp. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Front Brake Rotors — 2026 Honda Accord (Pair, By VIN — Numbers HELD)',
+oemBrand: 'Honda spec', oemPart: 'Front rotors (pair, by VIN) — numbers HELD, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Front rotors (pair, by VIN) — numbers HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Front rotors (pair, by VIN) — numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rotor number or diameter table for the 2026 car was verified from a Honda primary source this run — the same hold as this catalog\'s live 2025 entry — so none is printed. Rotors are a <b>pair</b> (both front wheels). Rotor diameter on this generation follows the brake package, which is not printed in the 2026 owner manual material read this run; measure YOUR car\'s rotor and confirm by VIN before ordering. The 2018–2022 car\'s 293/312 mm split is context only, not a 2026 fitment claim. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Rear Brake Rotors — 2026 Honda Accord (Pair, EPB — Numbers HELD)',
+oemBrand: 'Honda spec', oemPart: 'Rear rotors (pair, by VIN) — numbers HELD, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Rear rotors (pair, by VIN) — numbers HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Rear rotors (pair, by VIN) — numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear rotor number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 entry — so none is printed. Rotors are a <b>pair</b>. The rear brakes work with the electric parking brake; diameter, thickness and hat offset are confirmed by VIN and by measuring the rotor coming off YOUR car. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Wiper Blades / Rubbers — 2026 Honda Accord (Pair — Lengths and Numbers HELD)',
+oemBrand: 'Honda spec', oemPart: 'Wiper rubbers (pair, driver + passenger) — lengths HELD, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'Wiper rubbers (pair, driver + passenger) — lengths HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Wiper rubbers (pair, driver + passenger) — lengths HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no wiper length or rubber number for the 2026 car was verified from a Honda primary source this run — the same hold as this catalog\'s live 2025 entries, whose documentation notes the blades go to the maintenance position before service. The 2018–2022 car\'s 26 in / 16 in sizes and TVA numbers are NOT carried onto this generation as a fitment. Measure the blades on YOUR car (driver and passenger differ) and confirm by VIN. Sold as a <b>pair</b> for the job. Grey rows are placeholders only.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'CVT Transmission — 2026 Honda Accord (1.5L Turbo: HCF-2, No Manual or 10-Speed — Assembly Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'CVT assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'CVT assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'CVT assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no CVT assembly number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 entry — so none is printed. <b>Verified context:</b> Honda Newsroom\'s 2026 release confirms the gas car is a <b>1.5T with a CVT</b> — this generation offers no manual gearbox and no 10-speed automatic (those belong to the 2018–2022 car), and its fluid is HCF-2 (own entry, verified for 2026). A complete-transmission purchase is a VIN-and-core-charge decision at a Honda counter, never a year-range listing. Grey rows are placeholders only.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Transmission (Direct Drive Unit) — 2026 Honda Accord Hybrid (2.0L Hybrid: HEVF-Type 1 — Assembly Number HELD)',
+oemBrand: 'Honda spec', oemPart: 'Hybrid transmission / direct drive unit (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Hybrid transmission / direct drive unit (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Hybrid transmission / direct drive unit (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no assembly number for the 2026 hybrid drive unit was verified this run — the same hold as this catalog\'s live 2025 Accord Hybrid entry — so none is printed. <b>Verified context for 2026:</b> Honda Newsroom states the two-motor system <b>does not require a traditional transmission or CVT</b> and uses no torque converter or belt — so a listing selling a belt-CVT for this car is a wrong part on its face. Its fluid is HEVF-Type 1 (own entry, verified for 2026), dealer-serviced on Minder sub item 3. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'High Voltage System Coolant — 2026 Honda Accord Hybrid (Second Loop — Type and Capacity HELD, Dealer Refill)',
+oemBrand: 'Honda spec', oemPart: 'HV system coolant — type/capacity HELD, dealer refill',
+rows: [
+{ brand: 'Honda spec', part: 'HV system coolant — type/capacity HELD, dealer refill', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HV system coolant — type/capacity HELD, dealer refill', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2026 Accord Hybrid has a <b>separate High Voltage System coolant loop</b> with its own tank (the 2026 hybrid manual\'s under-hood pages, read first-hand this run, cover its level check and direct owners to a dealer if the level is below MIN) — but the manual does <b>not</b> print its coolant type or capacity, so both are HELD, exactly as in this catalog\'s live 2025 entry. Owner role is level check only; refill and leak work are dealer service. Do NOT top this loop from the engine loop\'s Type 2 bottle on an assumption — the engine coolant is its own entry. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'High Voltage Battery — 2026 Honda Accord Hybrid (Number HELD — No Scheduled Service)',
+oemBrand: 'Honda spec', oemPart: 'High Voltage battery (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'High Voltage battery (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'High Voltage battery (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no high-voltage battery number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Accord Hybrid entry — so none is printed. <b>Context carried from the live entry:</b> the pack has <b>no scheduled service item</b>; its cooling air intake must stay unobstructed, and pack work is high-voltage work for trained technicians with the service plug procedure — not a driveway swap. Honda Newsroom confirms the hybrid trims are Sport, EX-L, Sport-L and Touring for 2026. Confirm by VIN at a Honda counter. Grey rows are placeholders only.'
+},
+{
+partId: 'fuses-relays', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'Fuses — 2026 Honda Accord (Ratings By Label — No Table Printed)',
+oemBrand: 'Honda spec', oemPart: 'Fuses (each, by position) — ratings by label',
+rows: [
+{ brand: 'Honda spec', part: 'Fuses (each, by position) — ratings by label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Fuses (each, by position) — ratings by label', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly, by design:</b> no fuse rating table is printed here — the same position as this catalog\'s live 2025 entries for both powertrains, carried for 2026. Fuse positions and ratings are read from the labels on YOUR car\'s fuse box covers (engine compartment and interior boxes); a rating copied from a chart for a different trim can leave a circuit unprotected or a system dead. Replace a blown fuse only with the same rating, and a fuse that blows twice is a fault to diagnose, not a fuse to uprate. Grey rows are placeholders only.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'TPMS — 2026 Honda Accord (System Type Carried as Indirect — Confirm on Your Car; No Sensor Number Printed)',
+oemBrand: 'Honda spec', oemPart: 'TPMS — system type by VIN/equipment, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'TPMS — system type by VIN/equipment, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'TPMS — system type by VIN/equipment, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried context, stated plainly:</b> this catalog\'s live 2025 entry documents the gas Accord\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment (Honda\'s 2026 features sheet) but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
+}
+], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814]);

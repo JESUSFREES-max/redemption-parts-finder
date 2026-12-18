@@ -1,0 +1,458 @@
+RPF_REGISTER("g|93", [
+{
+partId: 'spark-plugs', make: 'Ford', model: 'Edge', y0: 2015, y1: 2016,
+title: 'Spark Plugs — 2015–2016 Ford Edge (2.0L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-537',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-537', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-537+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '95927 (ILTR6S8)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+95927+ILTR6S8+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 4, iridium, gap 0.027–0.031 in. Ford\'s 2015–2016 manuals list Motorcraft <b>SP-537</b> for the 2.0L; NGK\'s catalog lists its Laser Iridium ILTR6S8 (stock 95927) for this application. Later Edges take SP-550 / SP-594 — see those entries.'
+},
+{
+partId: 'spark-plugs', make: 'Ford', model: 'Mustang', engine: '2.3L EcoBoost', y0: 2015, y1: 2019,
+title: 'Spark Plugs — 2015–2019 Ford Mustang (2.3L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'SP-537',
+rows: [
+{ brand: 'Motorcraft', part: 'SP-537', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+SP-537+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 4, iridium, factory gap 0.028–0.031 in (the 2015 manual prints 0.027–0.031). The Ford Mustang manuals list Motorcraft <b>SP-537</b> for the 2.3L EcoBoost in 2015, 2017 and 2019. From 2020 the plug changed to SP-550 — see that entry.'
+}
+], [233,364]);
+RPF_REGISTER("g|134", [
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Cabin Air Filter — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM)', oemPart: '97133-G2000',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '97133-G2000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-G2000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP2064', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP2064+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MANN-FILTER', part: 'CU 24 004', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+24+004+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10889', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10889+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Hyundai <b>97133-G2000</b> — WIX\'s catalog data lists this OE number for the Ioniq against their WP2064, and Bosch\'s catalog cross pairs it with the MANN and FRAM rows shown. <b>Warning:</b> 97133-F2100 / F2200 is a different, later housing (Tucson/Kona) that some listings merge in — it does not fit the 2017–2022 Ioniq.'
+},
+{
+partId: 'cabin-air-filter', make: 'Kia', model: 'Niro', y0: 2017, y1: 2022,
+title: 'Cabin Air Filter — 2017–2022 Kia Niro (Hybrid / Plug-In Hybrid / EV)',
+oemBrand: 'Kia (OEM)', oemPart: '97133-G2000',
+rows: [
+{ brand: 'Kia (OEM)', part: '97133-G2000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: '97133-G2000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Behind the glove box — <b>97133-G2000</b> is the DE-generation Niro cabin element for ALL powertrains, EV included: WIX WP2064 catalog data crosses 97133-G2000, and maker fitment data (MEYLE) lists the Niro (DE) 1.6 GDI Hybrid from 09/2016 for this element family. <b>Trap:</b> 97133-F2000 / F2100 belong to other Hyundai/Kia housings (Elantra/Kona/Tucson) and do not fit the DE Niro; the 2023+ SG2 car takes 97133-N9000 (separate entry). No verified specific listing yet — grey rows.'
+}
+], [401,2259]);
+RPF_REGISTER("g|165", [
+{
+partId: 'coolant-antifreeze', make: 'Jeep', model: 'Wrangler', y0: 2019, y1: 2023,
+title: 'Coolant / Antifreeze — 2019–2023 Jeep Wrangler JL (all engines)',
+oemBrand: 'Mopar (OEM)', oemPart: '68163849AB',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68163849AB (50/50 Premix)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B017DP43ZC?tag=redemptionm06-20' },
+{ brand: 'Mopar (OEM)', part: '68163848AB (Concentrate)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B017DP433O?tag=redemptionm06-20' }
+],
+companion: 'Mopar <b>10-Year/150,000-Mile OAT</b> coolant meeting spec <b>MS.90032</b> (purple) — the spec in the JL owner\'s manuals and Mopar\'s own owner site. Premix <b>68163849AB</b> leads (ready to pour, lowest verified price); concentrate <b>68163848AB</b> makes two gallons at 50/50 for a flush. <b>Traps:</b> Zerex G05 and Mopar 68048953AC are HOAT — wrong chemistry for this Jeep; Dex-Cool is not MS.90032; never mix OAT with HOAT. No aftermarket row: no maker sheet naming MS.90032 was verified (PEAK OET Purple held).'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+title: 'Coolant / Antifreeze — 2017–2026 Chrysler Pacifica (gas + Hybrid)',
+oemBrand: 'Mopar (OEM)', oemPart: '68163849AB',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68163849AB (50/50 Premix)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B017DP43ZC?tag=redemptionm06-20' },
+{ brand: 'Mopar (OEM)', part: '68163848AB (Concentrate)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B017DP433O?tag=redemptionm06-20' }
+],
+companion: 'Mopar <b>10-Year/150,000-Mile OAT</b> coolant meeting spec <b>MS.90032</b> — the fluid the Pacifica manuals name for the engine loop and, on the Hybrid, for the battery and power-electronics loops too (all three loops take the same OAT, mixed with deionized or distilled water; Hybrid loop service needs dealer special tools). Flush and replace at 10 years or 150,000 miles. Premix <b>68163849AB</b> leads (ready to pour); concentrate <b>68163848AB</b> makes two gallons at 50/50. <b>Traps:</b> never mix OAT with the older HOAT (Mopar 5-year) fluid; Dex-Cool is not MS.90032. Rows reused from this catalog\'s verified listings for these exact bottle numbers.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Jeep', model: 'Cherokee', y0: 2014, y1: 2023,
+title: 'Coolant / Antifreeze — 2014–2023 Jeep Cherokee (Mopar 10-Year OAT, MS.90032)',
+oemBrand: 'Mopar (OEM)', oemPart: '68163849AB',
+rows: [
+{ brand: 'Mopar', part: '68163849AB (50/50 premix)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar', part: '68163848AB (concentrate)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Mopar <b>10-Year/150,000-Mile OAT</b> coolant — the Cherokee owner\'s manuals specify OAT coolant meeting FCA standard <b>MS.90032</b> (the 2014 manual prints the same coolant under its earlier standard name, MS-12106). Premix <b>68163849AB</b> is ready to pour; concentrate <b>68163848AB</b> makes two gallons at 50/50 — the same verified bottles this catalog lists for the Wrangler JL. Capacities (manual, incl. heater + recovery bottle): <b>2.4L 7.2 qt, 3.2L 10 qt, 2.0L 9 qt</b>. <b>Traps:</b> HOAT coolant (Zerex G05, old Mopar 5-year) is the wrong chemistry — never mix OAT with HOAT; if non-OAT coolant ever goes in, the manual requires a drain, flush and refill with fresh OAT as soon as possible. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2024,
+title: 'Coolant / Antifreeze — 2017–2024 Jeep Compass (Mopar 10-Year OAT, MS.90032)',
+oemBrand: 'Mopar (OEM)', oemPart: '68163849AB',
+rows: [
+{ brand: 'Mopar', part: '68163849AB (50/50 premix)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar', part: '68163848AB (concentrate)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Mopar <b>10-Year/150,000-Mile OAT</b> coolant meeting <b>MS.90032</b> — the spec in the Compass owner\'s manuals (2020 2.4L and 2023 2.0L books agree). Premix <b>68163849AB</b> is ready to pour; concentrate <b>68163848AB</b> makes two gallons at 50/50 — the same verified bottles this catalog lists for the Cherokee and Wrangler JL. Capacities (manual, incl. heater + recovery bottle): <b>2.4L 6.8 qt; 2.0L Turbo 9 qt</b>. <b>Traps:</b> never mix OAT with HOAT (the older Mopar 5-year fluid); Dex-Cool is not MS.90032. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Jeep', model: 'Renegade', y0: 2015, y1: 2023,
+title: 'Coolant / Antifreeze — 2015–2023 Jeep Renegade (Mopar 10-Year OAT, MS.90032)',
+oemBrand: 'Mopar (OEM)', oemPart: '68163849AB',
+rows: [
+{ brand: 'Mopar', part: '68163849AB (50/50 premix)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar', part: '68163848AB (concentrate)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Mopar <b>10-Year/150,000-Mile OAT</b> coolant meeting <b>MS.90032</b> — the spec in the Renegade owner\'s manuals (2017 and 2019 books agree). Premix <b>68163849AB</b> is ready to pour; concentrate <b>68163848AB</b> makes two gallons at 50/50 — the same verified bottles this catalog lists for the Cherokee and Wrangler JL. Capacities (manual, incl. heater + recovery bottle): <b>1.4L Turbo 5.5 qt, 2.4L 6.8 qt, 1.3L Turbo 8.8 qt</b>. <b>Traps:</b> never mix OAT with HOAT (the older Mopar 5-year fluid); Dex-Cool is not MS.90032. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Jeep', model: 'Wrangler', y0: 2024, y1: 2025,
+title: 'Coolant / Antifreeze — 2024–2025 Jeep Wrangler JL (MS.90032 OAT — Capacities By Engine, See Note)',
+oemBrand: 'Mopar', oemPart: '68163849AB',
+rows: [
+{ brand: 'Mopar', part: '68163849AB (50/50 Premix)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B017DP43ZC?tag=redemptionm06-20' },
+{ brand: 'Mopar', part: '68163849AB (50/50 Premix)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Mopar', part: '68163848AB (Concentrate)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The SAME coolant as the 2019–2023 Wrangler entry in this catalog — Mopar <b>10-Year/150,000-Mile OAT meeting MS.90032</b>; premix <b>68163849AB</b> pours straight in, concentrate <b>68163848AB</b> makes two gallons at 50/50. This entry exists because the 2024 manual\'s capacities moved: <b>2.0L 12.0 qt, 3.6L 13.4 qt, 6.4L 392 15.6 qt</b> (plus, where fitted, 2.0L intercooler 3.7 qt and 4xe battery coolant 5.6 qt — that loop is dealer service), all including the recovery bottle at MAX. Earlier manuals list smaller engine-coolant figures (2.0L 10.3–11.8 qt), so fill a 2024+ car to ITS manual, not to an early-JL figure. <b>Traps:</b> never mix OAT with HOAT (Zerex G05 / old Mopar 5-year); Dex-Cool is not MS.90032. No verified specific listing yet on this extension — grey rows (the 2019–2023 entry carries the live rows for the same bottles).'
+}
+], [559,2010,2995,3599,3606,5907]);
+RPF_REGISTER("g|510", [
+{
+partId: 'washer-fluid', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Windshield Washer Fluid — 2022–2025 Mercedes-Benz EQB (MB SummerFit / MB WinterFit)',
+oemBrand: 'Mercedes-Benz (OEM)', oemPart: 'MB SummerFit (above freezing) / MB WinterFit (below freezing)',
+rows: [
+{ brand: 'Mercedes-Benz (OEM)', part: 'MB SummerFit washer concentrate', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz (OEM)', part: 'MB WinterFit washer concentrate', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the EQB Operator\'s Manual names the fluids outright: \'Above freezing point: e.g. <b>MB SummerFit</b>; below freezing point: e.g. <b>MB WinterFit</b>\', mixed with water at the ratio on the concentrate container, all year round. Three manual warnings worth printing: <b>do not mix</b> MB SummerFit and MB WinterFit with other windshield washer fluids; <b>do not use distilled or de-ionised water</b> — it can trigger the fill-level sensor erroneously; and use only fluid also suitable for plastic surfaces, because unsuitable fluid can damage the exterior lighting. Washer concentrate is highly flammable — keep it off hot components. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2016, y1: 2022,
+title: 'Windshield Washer Fluid — 2016–2022 Mercedes-Benz GLC (MB SummerFit / MB WinterFit)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'MB SummerFit (above freezing) / MB WinterFit (below freezing)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Washer fluid MB SummerFit / WinterFit', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Washer fluid MB SummerFit / WinterFit', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'From the GLC Operator\'s Manual: fill the reservoir with a mixture of water and <b>MB SummerFit</b> above freezing (1 part SummerFit to 100 parts water) or <b>MB WinterFit</b> below freezing, at the ratio printed on the antifreeze reservoir. Use only washer fluid suitable for lamp lenses, <b>never distilled or de-ionized water</b> (it can fool the level sensor), and never mix SummerFit and WinterFit together. The manual prints no reservoir capacity, so none is claimed here. No verified specific listing yet — grey rows.'
+}
+], [3105,5292]);
+RPF_REGISTER("g|553", [
+{
+partId: 'key-fob-battery', make: 'Lucid', model: 'Gravity', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Key Fob Battery — 2025 Lucid Gravity (CR2450 — NOT the Lucid Air CR2032)',
+oemBrand: 'Lucid spec', oemPart: 'CR2450 (one cell)',
+rows: [
+{ brand: 'Lucid spec', part: 'CR2450 coin cell', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lucid spec', part: 'CR2450 coin cell', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The Lucid Gravity Owner\'s Manual (p.21) is explicit: \' <b>The key fob battery is type CR2450</b> and will need occasional replacement. The vehicle alerts you with a Key Fob Battery Low message on the Clearview Cockpit\' — and Lucid\'s own Gravity DIY service page confirms it independently: \'Your key fob uses a <b>CR2450</b> battery\', fitted with the <b>+ side facing upwards</b>, avoiding touching the flat faces (fingermarks reduce conductivity and battery life). Installing an incorrect battery carries an explosion risk per the manual — identical type only. With a dead fob you can still get in: hold the fob against the driver\'s side centre pillar below the camera so it touches the pillar, then press the door handle for three seconds. <b>Trap — the big one on this car:</b> the Lucid AIR\'s fob takes a CR2032, and third-party pages carry that cell across to the Gravity. The Gravity is a different fob and a different cell: CR2450, from this SUV\'s own manual. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Jeep', model: 'Grand Cherokee', engine: '5.7L V8', y0: 2021, y1: 2024,
+title: 'Key Fob Battery — 2021–2024 Jeep Grand Cherokee WL (5.7L HEMI V8: CR2450)',
+oemBrand: 'Jeep spec', oemPart: 'CR2450 (one cell)',
+rows: [
+{ brand: 'Jeep spec', part: 'CR2450 fob battery', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep spec', part: 'CR2450 fob battery', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the WL fob takes a <b>CR2450</b>: the manuals\' KEYS section reads \'The replacement battery model is one CR2450 battery\' (2024 book; the 2021 book reads the same). <b>Trap:</b> most generic guides — and the WK2 fob — say CR2032; the two cells do not interchange (CR2450 is 24.5 mm × 5.0 mm, CR2032 is 20 mm × 3.2 mm). The fob is a platform part, identical on the V8 cars. When in doubt, read the old cell before buying. No verified specific listing — grey rows.'
+}
+], [3335,8444]);
+RPF_REGISTER("g|619", [
+{
+partId: 'transmission-fluid', make: 'Toyota', model: 'Avalon', y0: 2013, y1: 2018,
+title: 'Transmission Fluid — 2013–2018 Toyota Avalon (ATF WS)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Is your Avalon a hybrid?',
+helpText: 'Both gearboxes take Toyota ATF WS, but the capacities differ: the V6 6-speed automatic holds about 6.9 qt, the hybrid transaxle about 3.9 qt (reference capacities — a service fill is partial).',
+options: [
+{ label: 'Gas V6 6-speed automatic — ATF WS', useEntry: true },
+{ label: 'Hybrid transaxle — ATF WS', oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS (hybrid transaxle)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+],
+note: 'Hybrid cars: the transaxle also takes <b>ATF WS</b>, reference capacity <b>3.9 US qt (3.7 L)</b> per the hybrid manual.' }
+]
+},
+companion: 'Spec entry — <b>Toyota Genuine ATF WS</b> for both the V6 6-speed automatic (reference capacity <b>6.9 US qt / 6.5 L</b>) and the hybrid transaxle (3.9 US qt), per the 2016 manuals. WS only — do not substitute a generic multi-vehicle ATF on the strength of a label claim. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
+title: 'Transmission Fluid — 2022–2024 Toyota Tundra (Toyota Genuine ATF WS)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Tundra owner\'s manual (2022, Specifications) lists the automatic transmission at <b>11.7 qt (11.1 L) reference capacity, fluid type Toyota Genuine ATF WS</b>, with Toyota\'s note that the capacity is a reference quantity and replacement should go through a dealer — this sealed 10-speed has no dipstick, and the level is set by a temperature-and-overflow procedure, not topped off by eye. ATF WS only; Dexron-type fluids are not a substitute. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
+title: 'Transfer Case Fluid — 2022–2024 Toyota Tundra 4WD (ATF WS — not gear oil)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ATF WS (transfer case)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ATF WS (transfer case)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Tundra owner\'s manual (2022, Specifications, Transfer) lists <b>oil capacity 2.17 qt (2.05 L), oil type Toyota Genuine ATF WS</b> for 4WD models. <b>This is a change from the old truck:</b> the 2014–2021 Tundra\'s transfer case takes Toyota Transfer Gear Oil LF 75W gear oil — do NOT put gear oil in the 2022+ case, and do not put ATF WS in the old one. 2WD trucks have no transfer case. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
+title: 'Transmission Fluid — 2016–2025 Lexus RX 350 (Toyota ATF WS)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+],
+qualifier: {
+question: 'Which generation is your RX 350?',
+helpText: 'Both generations take Toyota Genuine ATF WS only — the manuals warn that any other fluid can cause abnormal noise, vibration and damage. Only the reference capacity differs.',
+options: [
+{ label: '2016–2022 (3.5L V6, 8-speed) — 7.2 qt reference', useEntry: true },
+{ label: '2023–2025 (2.4L Turbo, 8-speed) — 7.5 qt reference', oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS — 2.4L Turbo',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+],
+note: '2023–2025 RX 350: <b>Toyota Genuine ATF WS</b>, reference capacity <b>7.5 qt (7.1 L)</b> per the 2024 RX manual\'s automatic-transmission table.' }
+]
+},
+companion: 'Spec entry — both RX manuals specify <b>Toyota Genuine ATF WS</b> for the 8-speed automatic. V6 reference capacity <b>7.2 qt (6.8 L)</b> (2022 manual). These are total reference quantities, not a drain-and-fill amount — a pan drain returns far less. There is no dipstick; level is set by the factory overflow procedure at the specified fluid temperature. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2025,
+title: 'Transmission Fluid — 2024–2025 Toyota Grand Highlander (Toyota ATF WS, 7.7 qt)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the gas manuals (2024 and 2025) specify <b>Toyota Genuine ATF WS</b> for the 8-speed automatic, reference capacity <b>7.7 qt (7.3 L)</b>. <b>Conflict disclosed / trap:</b> 6.8 qt is the Hybrid MAX 6-speed figure and 4.6 qt is the 2.5L hybrid eCVT figure — neither applies to the gas car. Reference quantity, not a drain-and-fill amount. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Transmission Fluid — 2024–2026 Lexus TX 350 (Toyota ATF WS, 7.7 qt)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'ATF WS', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the TX 350 manual specifies <b>Toyota Genuine ATF WS</b> for the 8-speed automatic (UA81E FWD / UA81F AWD), reference capacity <b>7.7 qt (7.3 L)</b> — a reference quantity, not a drain-and-fill amount. The manual warns that any other fluid type may cause noise, vibration or transmission damage. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Lexus', model: 'RX 350', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Lexus RX 350 (Toyota ATF WS, 7.5 qt Reference — Carried Spec)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Toyota Genuine ATF WS',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Toyota Genuine ATF WS', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Toyota Genuine ATF WS', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec <b>carried</b> from the verified 2023–2025 layer: <b>Toyota Genuine ATF WS</b> only for the 8-speed automatic, reference capacity <b>7.5 qt (7.1 L)</b> per the 2024 RX manual. Reference quantities are totals, not a drain-and-fill amount. No dipstick; level is set by the factory overflow procedure at the specified fluid temperature. The 2026 Lexus release confirms the RX 350 keeps an eight-speed automatic — it prints no fluid spec, so the spec stays carried. Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
+}
+], [3752,4035,4036,4045,4161,5626,21116]);
+RPF_REGISTER("g|1381", [
+{
+partId: 'power-steering-fluid', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
+title: 'Power Steering — 2025 Mazda3 (Electric — No Steering Fluid)',
+oemBrand: 'Mazda spec', oemPart: 'Electric power steering — no fluid fitted',
+rows: [
+{ brand: 'Mazda spec', part: 'Electric power steering — no fluid fitted', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'Electric power steering — no fluid fitted', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Mazda3 Owner Manual (8MS8-EA-24E) describes <b>electric power steering</b> in the Driving section and protects it on <b>F19 60 A</b> p.9-30; the Lubricant Quality table p.10-63 lists <b>no power steering fluid</b> for this car — there is no fluid to buy, top up or flush. Steering operation and linkages are still a scheduled inspection item p.9-7. Any steering assist fault is a motor/rack/control diagnosis by VIN, HELD. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Power Steering — 2025 Volkswagen ID.4 (Electric — No Steering Fluid)',
+oemBrand: 'Volkswagen spec', oemPart: 'Electric power steering — no fluid fitted',
+rows: [
+{ brand: 'Volkswagen spec', part: 'Electric power steering — no fluid fitted', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'Electric power steering — no fluid fitted', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 ID.4 steers with electric power assistance (VW 2025 Buyer Guide lists speed-sensitive power steering as standard equipment) and the Owner Manual service-fluids chapter lists <b>no power steering fluid</b> for this car — there is no fluid to buy, top up or flush. The VW 2025 Quick Start Guide treats steering malfunction as a warning-light diagnosis. Any assist fault is a rack, motor or control diagnosis by VIN, HELD. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Mazda', model: 'Mazda3', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Power Steering — 2026 Mazda3 (Electric — No Steering Fluid, Carried)',
+oemBrand: 'Mazda spec', oemPart: 'Electric power steering — no fluid fitted',
+rows: [
+{ brand: 'Mazda spec', part: 'Electric power steering — no fluid fitted', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'Electric power steering — no fluid fitted', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> this car\'s steering is <b>electric power steering with no fluid to buy, top up or flush</b>, carried from this catalog\'s live 2025 Mazda3 entry — and consistent with the genuine 2026 book read this run, whose Lubricant Quality table (p.10-64) lists <b>no power steering fluid</b> for this car while its U.S. chart (p.9-7) still inspects steering operation and linkages at every service. Any steering assist fault is a motor, rack or control diagnosis by VIN, HELD. Grey rows are placeholders only.'
+}
+], [14603,14637,18135]);
+RPF_REGISTER("g|1436", [
+{
+partId: 'fuel', make: 'Audi', model: 'A4', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Audi A4 (Premium Unleaded, 91 AKI)',
+oemBrand: 'Audi spec', oemPart: 'Premium unleaded gasoline, 91 AKI',
+rows: [
+{ brand: 'Audi spec', part: 'Premium unleaded 91 AKI gasoline', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Premium unleaded 91 AKI gasoline', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'US specification data for the 2025 A4 lists <b>premium fuel for both engines</b> (40 TFSI and 45 TFSI published fuel-economy and trim tables are premium-fuel cars). Fill with <b>premium unleaded, 91 AKI</b>. Tank size is its own entry — see the fuel tank entry. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Audi', model: 'Q5', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Audi Q5 / SQ5, FY Cars (Premium Unleaded, 91 AKI)',
+oemBrand: 'Audi spec', oemPart: 'Premium unleaded gasoline, 91 AKI',
+rows: [
+{ brand: 'Audi spec', part: 'Premium unleaded 91 AKI gasoline', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Premium unleaded 91 AKI gasoline', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'US data for the 2025 FY cars lists <b>premium gasoline</b> for every powertrain (EPA / FuelEconomy.gov 2025 Q5 listings read this run: 2.0L cars certified on Premium Gasoline; SQ5 likewise a premium-fuel car). Fill with <b>premium unleaded, 91 AKI</b>. Tank size is its own entry — see the fuel tank entry. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Audi', model: 'Q8', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Audi Q8 / SQ8 / RS Q8 (Premium Unleaded, 91 AKI Recommended)',
+oemBrand: 'Audi spec', oemPart: 'Premium unleaded gasoline, 91 AKI',
+rows: [
+{ brand: 'Audi spec', part: 'Premium unleaded 91 AKI gasoline', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Premium unleaded 91 AKI gasoline', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'EPA / FuelEconomy.gov 2025 listings read this run certify all three variants (Q8, SQ8, RS Q8 Performance) on <b>Premium Gasoline</b>, and the 2025 owner\'s manual fuel section recommends <b>premium gasoline with minimum 91 AKI / 95 RON to achieve the rated horsepower and torque</b>, with the grade on your car\'s filler-door label governing. Unleaded only (the catalytic converter is destroyed by leaded fuel), ethanol up to E15 permitted, E30-E100 and methanol fuels prohibited — all per the manual. Audi recommends TOP TIER detergent gasoline. Grey rows.'
+}
+], [15330,15595,15746]);
+RPF_REGISTER("g|1547", [
+{
+partId: 'wiper-blades', make: 'Honda', model: 'Pilot', y0: 2026, y1: 2026,
+title: 'Front Wiper Blades — 2026 Honda Pilot (Sizes HELD — Source Conflict)',
+oemBrand: 'Honda', oemPart: 'Wiper blades (pair, by VIN) — sizes HELD, see companion',
+rows: [
+{ brand: 'Honda', part: 'Wiper blades (pair, by VIN) — sizes HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper blades (pair, by VIN) — sizes HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly — a real conflict, not a gap:</b> the driver side is consistently listed at <b>26 in</b>, but secondary size guides conflict on the passenger side for this generation (<b>22 in, 20 in and 18 in all circulate</b>) and Honda\'s manual prints no blade sizes — the 2026 book covers changing the blade RUBBER, not a size table — so no pair is headlined rather than picking a side in a conflict. This is the same hold as this catalog\'s live 2023-2025 entry. Measure the blades on YOUR car before ordering. Un-holds via a Honda, Bosch or HELLA catalog line naming the 2026 Pilot. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Toyota Tacoma (2.4L Turbo, Sizes HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Wiper blades (pair, by VIN) — sizes HELD, see companion',
+rows: [
+{ brand: 'Toyota spec', part: 'Wiper blades (pair, by VIN) — sizes HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Wiper blades (pair, by VIN) — sizes HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no blade lengths or Toyota blade numbers for the 2026 truck were verified from a primary source this run — the same hold as the live 2024-2025 entry, whose manuals print no sizes and whose secondary size guides disagree. Measure the blades on YOUR truck until a Toyota catalog or a wiper maker\'s own application guide pins the 2026 sizes. Grey rows are placeholders only.'
+}
+], [17259,17837]);
+RPF_REGISTER("g|1554", [
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2026, y1: 2026,
+title: 'Wheel Lug Nuts & Torque — 2026 Chevrolet Traverse (140 lb-ft / 190 Nm — Verified in the 2026 Manual; Thread Size Not Printed)',
+oemBrand: 'GM spec', oemPart: 'Wheel nut torque 140 lb-ft (190 Nm) — thread size not printed in the manual',
+rows: [
+{ brand: 'GM spec', part: 'Wheel nuts — torque 140 lb-ft (190 Nm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wheel nuts — torque 140 lb-ft (190 Nm)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual\'s Capacities table (p.333) prints <b>wheel nut torque 190 Nm / 140 lb-ft</b>, the same figure the live 2025 entry verified in that year\'s book — re-verified in THIS book rather than assumed. <b>Carried from the live 2025 entry, labelled carried:</b> tighten evenly in a crisscross sequence with a torque wrench and never use oil or grease on the nuts or bolts. The manual does <b>not</b> print the nut thread size or hex, so neither is claimed here — match the nuts on the car before ordering replacements. Grey rows are placeholders only.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Wheel Lug Nuts and Torque — 2026 Chevrolet Silverado 1500 (140 lb-ft / 190 Nm — Verified in the 2026 Manual; Thread Size Not Printed)',
+oemBrand: 'GM spec', oemPart: 'Wheel nut torque 140 lb-ft (190 Nm) — thread size not printed in the manual',
+rows: [
+{ brand: 'GM spec', part: 'Wheel nut torque 140 lb-ft (190 Nm) — thread size not printed in the manual', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Wheel nut torque 140 lb-ft (190 Nm) — thread size not printed in the manual', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Capacities table (p.402) prints <b>wheel nut torque 190 Nm / 140 lb-ft</b>, and its rotation service (p.393) requires evenly tightening the nuts in the proper sequence to that specification — re-verified in THIS book rather than assumed from 2025. The manual does <b>not</b> print the nut thread size or hex, so neither is claimed here — match the nuts on the truck before ordering replacements. Grey rows are placeholders only.'
+}
+], [17348,17505]);
+RPF_REGISTER("g|1708", [
+{
+partId: 'fuel', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Chevrolet Trailblazer (1.3L, Regular 87, No E85, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'Regular unleaded 87+ (ASTM D4814) — no E85 — tank 13.2 gal',
+rows: [
+{ brand: 'GM spec', part: 'Regular unleaded 87+ (ASTM D4814) — no E85', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Regular unleaded 87+ (ASTM D4814) — no E85', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Fuel <b>verified for 2026</b>: the 2026 manual\'s 1.3L Recommended Fuel section (p.189) states <b>regular unleaded ASTM D4814, 87 or greater</b> and, in the same breath, <b>do not use any fuel labeled E85 or FlexFuel and no gasoline over 15% ethanol</b>. The 1.2L\'s yellow-cap E85 rule does NOT transfer to this engine, and the GM Fleet sheet\'s \'E85 compatibility\' line is a 1.2L line. TOP TIER recommended; below-87 octane, methanol and MMT fuels are prohibited. Tank 13.2 gal (fuel-tank entry). Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Buick', model: 'Encore GX', engine: '1.3L Turbo', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Buick Encore GX 1.3L (Regular 87, No E85, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'GM spec', oemPart: 'Regular unleaded 87+ (ASTM D4814) — no E85 — tank 13.2 gal',
+rows: [
+{ brand: 'GM spec', part: 'Regular unleaded 87+ (ASTM D4814) — no E85 — tank 13.2 gal', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Regular unleaded 87+ (ASTM D4814) — no E85 — tank 13.2 gal', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Fuel <b>verified for 2026</b>: the 2026 manual\'s Recommended Fuel (1.3L L3 Engine) section (pp.202-203) states <b>regular unleaded ASTM D4814, 87 or greater</b> and, in the same section, <b>do not use any fuel labeled E85 or FlexFuel and do not use gasoline with ethanol levels greater than 15% by volume</b>. The 1.2L\'s yellow-cap E85 rule does NOT transfer to this engine. TOP TIER recommended; without it, ACDelco Fuel System Treatment Plus – Gasoline at every oil change or 9,000 mi (p.203). Below-87 octane, methanol, methylal, ferrocene, aniline and MMT fuels are prohibited. Tank 13.2 gal (fuel-tank entry). Grey rows are placeholders only.'
+}
+], [20532,20616]);
+RPF_REGISTER("g|1804", [
+{
+partId: 'cooling-fan', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 Chevrolet Equinox EV',
+oemBrand: 'GM spec', oemPart: 'Cooling fan module (by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Cooling fan module (by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Cooling fan module (by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no GM source read this run prints a fan number for the 2026 car. The fan serves the dual-loop cooling system the 2026 owner book\'s fuse list names (battery and power-electronics coolant pumps), and fans can run while the car is off and charging — diagnose before condemning. Numbers HELD by VIN; an Ultium-sibling fan is <b>NEEDS CONFIRMATION</b> on a GM line. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 Hyundai Ioniq 6 N (Number HELD)',
+oemBrand: 'Hyundai spec', oemPart: 'Cooling fan module (by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Cooling fan module (by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Cooling fan module (by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a cooling-fan number for the 2026 N car. The N thermal package (N Battery conditioning, upgraded coolant heater — Hyundai North America, read this run) is reworked hardware; fan numbers HELD by VIN, never borrowed from the standard car or the Ioniq 5 N. Grey rows are placeholders only.'
+}
+], [22434,22472]);
+RPF_REGISTER("g|1922", [
+{
+partId: 'ac-condenser', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'A/C Condenser — 2025 Toyota Camry Hybrid (Number HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'A/C condenser (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C condenser (each, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C condenser (each, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly at the exact 2025 scope: <b>no Toyota primary source read this run pins a condenser number to the 2025 Camry Hybrid</b> (autoparts.toyota.com read this run returned only its model landing page, no numbers), so none is printed rather than borrowed. CARRIED CONTEXT (labelled, inspection only, no number carried): this catalog’s live 2026 Camry Hybrid layer records the same front-stack inspection (damage, blockage, hose leaks/corrosion/installation) and holds the refrigerant type, charge, compressor oil and desiccant integration — hybrid electric-compressor oil must never be guessed; the same holds apply here. Confirm by VIN whether the receiver/desiccant is integrated with the condenser on YOUR car before ordering. Grey rows are placeholders only.',
+},
+{
+partId: 'ac-condenser', make: 'Toyota', model: 'Highlander', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'A/C Condenser — 2025 Toyota Highlander Hybrid (Number HELD, Confirm By VIN)',
+oemBrand: 'Toyota spec', oemPart: 'A/C condenser (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'A/C condenser (each, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'A/C condenser (each, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly — first A/C condenser coverage for the Highlander Hybrid in this catalog (the partId is live for Highlander only in the 2025 Gas layer): <b>no Toyota primary source read this run pins a condenser number to the 2025 Hybrid</b>, and the Gas layer holds its own number the same way, so none is printed rather than borrowed across powertrains. Condenser fitment follows the car’s A/C system and front-end build — confirm by VIN and match the condenser removed, including its receiver/drier arrangement. Grey rows are placeholders only.'
+}
+], [25238,25249]);
+RPF_REGISTER("g|1979", [
+{
+partId: 'oil-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Oil Drain Plug — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Oil Drain Plug — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Oil Drain Plug — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Oil Drain Plug — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no oil pan drain plug number — and no thread size — was verified in a primary Ford source read this run: the Diesel Supplement\'s oil-change text (read first-hand) covers the filter and capacities but never prints a drain plug number or thread, so no thread specification is printed here either (a wrong-thread plug damages the pan). A leading secondary candidate exists in the research file and is NOT printed. If the truck\'s plug is being replaced because the pan threads are damaged or the plug was over-torqued, price the plug together with its gasket (next entry) as one job. Confirm by VIN in the Ford catalog. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Oil Drain Plug — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Oil Drain Plug — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Oil Drain Plug — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Oil Drain Plug — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug IS fitted in the oil pan, but no Hyundai source read in this build states its part number or its thread/size — the drain-plug torque figures found in this build were for the automatic transaxle or from secondary sources, not the engine oil pan plug in a primary Hyundai source — so no thread, size, or number is printed rather than guessed from retailer listings. Measure the fitted plug / confirm by VIN in the Hyundai catalog before ordering, and renew the plug washer/gasket at every oil change. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+}
+], [25915,26092]);

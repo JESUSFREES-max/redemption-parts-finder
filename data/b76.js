@@ -1,0 +1,312 @@
+RPF_REGISTER("g|160", [
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2022, y1: 2024,
+title: 'Engine Air Filter — 2022–2024 Ford Maverick (2.5L Hybrid)',
+oemBrand: 'Motorcraft', oemPart: 'FA-1948',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1948', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1948+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter — the Hybrid takes its OWN element, Motorcraft <b>FA-1948</b> (LX6Z-9601-A), in the Maverick manuals. <b>Warning:</b> the EcoBoost\'s FA-1939 and its WIX WA10981 cross do NOT fit the Hybrid. OEM row only: the aftermarket crosses seen (FRAM CA12813, WIX WA11407) rest on retailer-tier or internally inconsistent sources and are held.'
+},
+{
+partId: 'engine-air-filter', make: 'Lincoln', model: 'Corsair', motor: 'Plug-In Hybrid', engine: '2.5L Hybrid (Grand Touring)', y0: 2021, y1: 2024,
+title: 'Engine Air Filter — 2021–2024 Lincoln Corsair (2.5L PHEV, Grand Touring)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'FA-1948',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'FA-1948', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'FA-1948', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Motorcraft FA-1948</b> (Ford LX6Z-9601-A) from the Corsair manuals (2.5L PHEV tables, 2021 and 2023) — a DIFFERENT element from the gas cars (FA-1939, then FA-2064), so the hybrid gets its own entry. Aftermarket crosses held — none verified by Corsair name yet. No verified listing exists in this catalog yet, so the rows are grey.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'Escape', engine: '2.5L Hybrid', y0: 2020, y1: 2025,
+title: 'Engine Air Filter — 2020–2025 Ford Escape Hybrid / Plug-In Hybrid (2.5L — FA-1948)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-1948',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1948', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'FA-1948', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter — Motorcraft <b>FA-1948</b> is the 2.5L Hybrid / Plug-In Hybrid element in the 2020, 2022 and 2024 Escape manuals\' Motorcraft tables, unchanged across the run. <b>Warnings:</b> the EcoBoost cars take different filters (FA-1939 on 2020–2022, FA-2065 / FA-2064 on 2024–2025) — none of those fit the hybrid housing, and this FA-1948 does not fit the EcoBoost cars. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Ford Maverick 2.5L Hybrid (FA-1948)',
+oemBrand: 'Motorcraft', oemPart: 'FA-1948',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1948', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'FA-1948', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Ford Maverick Owner Manual (Ford, Edition date: 202410) Motorcraft Parts table p.370: <b>2025 Hybrid air filter element is FA-1948</b>, unchanged from the 2022-2024 hybrid entries. Change interval p.452: every 20,000 mi; hybrid airbox procedure pp.352-353. The EcoBoost element changed for 2025 (FA-2064) but the hybrid element did not — do not cross the two. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Lincoln', model: 'Corsair', motor: 'Plug-In Hybrid', engine: '2.5L Hybrid (Grand Touring)', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Lincoln Corsair (2.5L PHEV, Grand Touring, FA-1948)',
+oemBrand: 'Motorcraft', oemPart: 'FA-1948',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1948', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'FA-1948', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Corsair Owner Manual (CTF, Edition 202407) p.437 prints <b>FA-1948 Air filter element</b> for the 2.5L plug-in hybrid — a different element from the gas car FA-2064, so the hybrid keeps its own entry, as on the 2021-2024 cars. Scheduled replacement <b>every 30,000 mi (48,000 km)</b>, p.533. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'Escape', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Engine Air Filter — 2025 Ford Escape Hybrid (2.5L Duratec, Motorcraft FA-1948)',
+oemBrand: 'Motorcraft', oemPart: 'FA-1948',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1948', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'FA-1948', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford Escape Owner Manual, Motorcraft Parts - 2.5L Duratec FHEV/PHEV, viewer p.524, read first-hand: <b>air filter element FA-1948</b> for both hybrid cars — different from both EcoBoost elements (FA-2065 / FA-2064). Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'Maverick', engine: '2.5L Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Ford Maverick (2.5L Hybrid: FA-1948 — Carried from the Live Catalog 2025 Entry)',
+oemBrand: 'Motorcraft', oemPart: 'FA-1948',
+rows: [
+{ brand: 'Motorcraft', part: 'FA-1948', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'FA-1948', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> Motorcraft <b>FA-1948</b>, carried from this catalog\'s live 2025 Maverick hybrid entry (2025 manual Motorcraft Parts table — unchanged there from 2022-2024) and labelled carried for 2026, confirm by VIN. The EcoBoost element is a different number (FA-2064) — do not cross the two. Grey rows.'
+}
+], [536,1794,5601,14405,14716,14893,18253]);
+RPF_REGISTER("g|393", [
+{
+partId: 'rear-brake-pads', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
+title: 'Rear Brake Pads — 2022–2026 Hyundai Ioniq 5 (Non-N)',
+oemBrand: 'Hyundai (OEM)', oemPart: '58302-GIA60',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '58302-GIA60', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '58302-GIA60', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Rear pad set <b>58302-GIA60</b> — manufacturer brake catalog cross data (Brembo P 30 152 / P 30 153 family) lists this OE number for the Ioniq 5 (NE) / EV6 (CV) rear axle with electric parking brake, FMSI D2394 shape; 58302-GIA65 is the sibling suffix in the same OE family. Put the EPB in service mode before pushing the pistons back. <b>Trap:</b> not for the Ioniq 5 N. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2026,
+title: 'Rear Brake Pads — 2022–2026 Kia EV6 (Non-GT)',
+oemBrand: 'Kia (OEM)', oemPart: '58302-GIA60',
+rows: [
+{ brand: 'Kia (OEM)', part: '58302-GIA60', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: '58302-GIA60', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Rear pad set <b>58302-GIA60</b> — manufacturer brake catalog cross data (Brembo P 30 152 / P 30 153 family) lists this OE number for the EV6 (CV) / Ioniq 5 (NE) rear axle with electric parking brake, FMSI D2394 shape (aftermarket catalogs confirm the D2394 fitment for 2022–2026 EV6). Kia service data: rear disc 325 mm (12.79 in) solid, 12 mm thick, pad service limit 2 mm. Put the EPB in service mode before pushing the pistons back. <b>Trap:</b> not for the EV6 GT. No verified specific listing yet — grey rows.'
+}
+], [2280,2289]);
+RPF_REGISTER("g|911", [
+{
+partId: 'timing-cover-gasket', make: 'Dodge', model: 'Charger', engine: '3.6L V6', y0: 2015, y1: 2020,
+title: 'Timing Cover Gasket Set — 2015–2020 Dodge Charger 3.6L V6',
+oemBrand: 'FEL-PRO', oemPart: 'TCS 46162',
+rows: [
+{ brand: 'FEL-PRO', part: 'TCS 46162', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FEL-PRO', part: 'TCS 46162', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Fel-Pro', part: 'TCS 46162', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Ftiming-cover-gasket%2Ffelpro%2Ffptcs46162' }
+],
+companion: 'DRiV/FEL-PRO lists <b>TCS 46162, Charger 2011–2020, 3.6L V6</b>, qty 1. <b>2021–2023 not claimed</b> because the manufacturer line retrieved ends in 2020. Confirm crank seal/O-ring contents and one-time hardware by service data before teardown. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Dodge', model: 'Journey', engine: '3.6L V6', y0: 2011, y1: 2019,
+title: 'Timing Cover Gasket Set — 2011–2019 Dodge Journey (3.6L V6)',
+oemBrand: 'FEL-PRO', oemPart: 'TCS 46162',
+rows: [
+{ brand: 'FEL-PRO', part: 'TCS 46162', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FEL-PRO', part: 'TCS 46162', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Fel-Pro', part: 'TCS 46162', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Ftiming-cover-gasket%2Ffelpro%2Ffptcs46162' }
+],
+companion: 'DRiV/FEL-PRO lists <b>TCS 46162, Journey 2011–2019, 3.6L V6, qty 1</b>. Gasket set only — chain, guides, tensioners and front crank seal are separate decisions; inspect all while the cover is off. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Dodge', model: 'Challenger', engine: '3.6L V6', y0: 2015, y1: 2020,
+title: 'Timing Cover Gasket Set — 2015–2020 Dodge Challenger 3.6L V6',
+oemBrand: 'FEL-PRO', oemPart: 'TCS 46162',
+rows: [
+{ brand: 'FEL-PRO', part: 'TCS 46162', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'FEL-PRO', part: 'TCS 46162', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Fel-Pro', part: 'TCS 46162', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Ftiming-cover-gasket%2Ffelpro%2Ffptcs46162' }
+],
+companion: 'DRiV/FEL-PRO lists <b>TCS 46162, Challenger 2011–2020 3.6L V6</b>, qty 1. <b>2021–2023 not claimed</b> — the manufacturer line ends in 2020. Crank-seal inclusion not itemized in the source; confirm contents and one-time hardware before teardown. No verified specific listing yet — grey rows.'
+}
+], [9321,9398,9482]);
+RPF_REGISTER("g|934", [
+{
+partId: 'key-fob-battery', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
+title: 'Key Fob Battery — 2020–2024 Lincoln Aviator (CR2450, Not CR2032)',
+oemBrand: 'Lincoln spec', oemPart: 'CR2450 3V lithium coin cell, one per remote',
+rows: [
+{ brand: 'Lincoln spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lincoln spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2020 manual p.66, 2021 p.68 and 2024 p.70: remote uses one coin-type three-volt lithium <b>CR2450</b> or equivalent; plus side up, do not wipe grease from terminals/circuit board, replacement does not erase the programmed key. <b>CR2032 is the common wrong guess</b> and the 2003-2005 Aviator cell in secondary guides. Low-battery message appears in information display. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Lincoln', model: 'Nautilus', y0: 2020, y1: 2023,
+title: 'Key Fob Battery — 2020–2023 Lincoln Nautilus (One CR2450, Not CR2032)',
+oemBrand: 'Lincoln spec', oemPart: 'CR2450 3V lithium coin cell, one per remote',
+rows: [
+{ brand: 'Lincoln spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lincoln spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Read in four books: 2020 pp.59-60, 2021 p.76, 2022 and 2023 p.77 all state <b>one coin-type 3-volt lithium CR2450 or equivalent</b>, plus side up, and replacing it does not erase the programmed key. <b>Trap:</b> at least one manual-summary site answers CR2032 for this car — affirmatively wrong against every Lincoln book read. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Lincoln', model: 'Aviator', y0: 2025, y1: 2025,
+title: 'Key Fob Battery — 2025 Lincoln Aviator (CR2450 — Verified in the 2025 Book)',
+oemBrand: 'Lincoln spec', oemPart: 'CR2450 3V lithium coin cell, one per remote',
+rows: [
+{ brand: 'Lincoln spec', part: 'CR2450', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lincoln spec', part: 'CR2450', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified first-hand this run in the 2025 manual (Keys and Remote Controls, p.71): <b>the remote control uses one coin-type 3-volt lithium battery CR2450 or equivalent</b> — unchanged from the live 2020–2024 entry, now confirmed for 2025 itself despite the new Phone as a Key standard equipment. <b>Trap carried:</b> CR2032 is the common wrong guess. Replacement does not erase the programmed key. Grey rows.'
+}
+], [10008,10223,16240]);
+RPF_REGISTER("g|957", [
+{
+partId: 'washer-fluid', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Washer Fluid — 2025 Honda Prologue (No Water-Repellent Coating; 3/4 Full When Very Cold)',
+oemBrand: 'Honda spec', oemPart: 'Automotive washer fluid meeting regional freeze requirements — capacity HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 manual p.240 and fluids table p.295 (<b>automotive windshield washer fluid that meets regional freeze protection requirements</b>): <b>do not use fluid with any water repellent coating</b> (blade chatter/skip), no engine coolant, do not dilute ready-to-use fluid, and <b>fill only three-quarters full when very cold</b> for freeze expansion. Reservoir capacity not printed in pages read — HELD. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Chevrolet', model: 'Silverado EV', motor: 'Electric', y0: 2024, y1: 2024,
+title: 'Washer Fluid — 2024 Chevrolet Silverado EV (No Water Repellent; 3/4 Full When Very Cold)',
+oemBrand: 'GM spec', oemPart: 'Automotive washer fluid meeting regional freeze requirements — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2024 manual p.331 and fluids p.399: <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>; <b>no water-repellent coating</b> (chatter/skip), no engine coolant, do not mix water into ready-to-use fluid, and <b>fill only three-quarters full when very cold</b> for expansion. Reservoir capacity not printed in capacities p.402 — HELD. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Cadillac', model: 'Escalade IQ', motor: 'Electric', y0: 2025, y1: 2025,
+title: 'Washer Fluid — 2025 Cadillac Escalade IQ (No Water Repellent; 3/4 Full When Very Cold)',
+oemBrand: 'GM spec', oemPart: 'Automotive washer fluid meeting regional freeze requirements — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 manual pp.333, 394: <b>automotive windshield washer fluid meeting regional freeze protection requirements</b>; <b>no water-repellent coating</b> (chatter/skip), no engine coolant, do not mix water into ready-to-use fluid, <b>fill only three-quarters full when very cold</b> for expansion. Reservoir under hood (p.330 item 6); capacity not printed p.397 — HELD. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Buick', model: 'Envista', y0: 2026, y1: 2026,
+title: 'Washer Fluid — 2026 Buick Envista (Regional Freeze Protection)',
+oemBrand: 'GM spec', oemPart: 'Automotive washer fluid meeting regional freeze requirements — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Washer fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fluids table p.262: <b>Windshield Washer — automotive windshield washer fluid that meets regional freeze protection requirements</b>. Capacities p.265 prints no washer reservoir volume, so capacity HELD; no additive or concentration claimed beyond GM wording. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Washer Fluid — 2026 Honda Prologue (No Water-Repellent Coating; 3/4 Full When Very Cold — Carried)',
+oemBrand: 'Honda spec', oemPart: 'Automotive washer fluid meeting regional freeze requirements — capacity HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Automotive washer fluid meeting regional freeze requirements — capacity HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Automotive washer fluid meeting regional freeze requirements — capacity HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec <b>carried</b> from the verified 2025 Prologue layer: <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>; <b>do not use fluid with any water repellent coating</b> (blade chatter/skip), no engine coolant, do not dilute ready-to-use fluid, and <b>fill only three-quarters full when very cold</b> for freeze expansion. Reservoir capacity was not printed in the pages read in any year — HELD. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
+}
+], [10876,11003,11047,11149,21208]);
+RPF_REGISTER("g|1020", [
+{
+partId: 'ac-refrigerant', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant \u2014 2025 Lexus NX 350h (Hood Label Governs; Type HELD)',
+oemBrand: 'Lexus spec', oemPart: 'Refrigerant/lubricant per hood label \u2014 HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'A/C refrigerant (per hood label)', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'A/C refrigerant (per hood label)', price: '\u2014', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.245-246: refrigerant label on hood shows system, lubricant type, registered-technician and <b>flammable refrigerant</b> symbols \u2014 but pages read do not print the refrigerant name or charge, so both are HELD rather than assumed R-1234yf/R-134a. Read your hood label; hybrid compressor oil is not generic by assumption. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Lexus', model: 'RX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 Lexus RX 350h (Hood Label Governs; Type HELD)',
+oemBrand: 'Lexus spec', oemPart: 'Refrigerant/lubricant per hood label — HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'A/C refrigerant (per hood label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'A/C refrigerant (per hood label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.412: refrigerant label on hood shows system, lubricant type, registered-technician and <b>flammable refrigerant</b> symbols — pages read do not print refrigerant name or charge, so both HELD rather than assumed. P.413: A/C part repair/replacement by dealer, evaporator-type parts replaced new. Read your hood label; hybrid compressor oil not generic by assumption. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 Lexus IS 500 (Hood Label Governs; Type HELD)',
+oemBrand: 'Lexus spec', oemPart: 'Refrigerant/lubricant per hood label — HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'A/C refrigerant (per hood label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'A/C refrigerant (per hood label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.250: refrigerant label on the hood shows the air conditioning system, lubricant type, registered-technician and <b>flammable refrigerant</b> symbols — but the pages read do not print the refrigerant name or charge, so both are HELD rather than assumed R-1234yf or R-134a. P.251: A/C part repair/replacement by the dealer, and a replaced evaporator must be new. Read your hood label. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 Lexus LC 500 (Hood Label Governs; Type HELD)',
+oemBrand: 'Lexus spec', oemPart: 'Refrigerant/lubricant per hood label — HELD',
+rows: [
+{ brand: 'Lexus spec', part: 'A/C refrigerant (per hood label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'A/C refrigerant (per hood label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual pp.294-295: refrigerant label on the hood shows system, lubricant type, registered-technician and <b>flammable refrigerant</b> symbols — the pages read print no refrigerant name or charge, so both HELD rather than assumed. A/C part repair/replacement by the dealer per the book, replaced evaporator must be new. Read your hood label. Grey rows.'
+}
+], [11576,11600,11623,11861]);
+RPF_REGISTER("g|1053", [
+{
+partId: 'turn-signal-bulb', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
+title: 'Turn Signal Bulbs — 2024 Ford F-350 (Front 4257NA Low; Rear 3175K Pickup Low/Mid)',
+oemBrand: 'Ford spec', oemPart: '4257NA front low / 3175K rear pickup',
+rows: [
+{ brand: 'Ford spec', part: '4257NA / 3175K (by position)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '4257NA / 3175K (by position)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.460: front turn/parking low <b>4257NA 30/7 W</b>, mid/high LED; pickup rear turn low/mid <b>3175K 27/7</b> (brake/rear is 3157K — one digit trap), high LED; chassis cab combined 3157K. Position, series and body decide. Grey rows.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2024, y1: 2024,
+title: 'Turn Signal Bulbs — 2024 Ford F-250 Pickup (Front 4257NA Low; Rear 3175K Low/Mid)',
+oemBrand: 'Ford spec', oemPart: '4257NA front low / 3175K rear pickup',
+rows: [
+{ brand: 'Ford spec', part: '4257NA / 3175K (by position)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: '4257NA / 3175K (by position)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.460: front turn/parking low <b>4257NA 30/7 W</b>, mid/high LED; pickup rear turn low/mid <b>3175K 27/7</b> (brake/rear is 3157K — one-digit trap), high LED. Position and series decide. Grey rows.'
+}
+], [11719,11767]);
+RPF_REGISTER("g|1219", [
+{
+partId: 'fuel-filler-cap', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
+title: 'Fuel Tank Cap — 2025 Toyota 4Runner 2.4L Turbo (Has a Cap — Not Capless)',
+oemBrand: 'Toyota spec', oemPart: 'Fuel tank cap (each) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuel tank cap (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuel tank cap (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual OM35B85U index/section 4-4: <b>opening the fuel tank cap, p.246</b> — this truck has a removable cap, unlike capless rivals; do not sell a funnel adapter as the filler part. Cap tether/seal and Toyota number HELD; old 4.0L cap interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
+title: 'Fuel Tank Cap — 2025 Toyota Highlander (Genuine Toyota Cap Only)',
+oemBrand: 'Toyota spec', oemPart: 'Fuel tank cap (each) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Fuel tank cap (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fuel tank cap (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'This year HAS a cap — not capless. Manual pp.221-222: hold the grips and <b>turn the cap slowly</b> (a whooshing sound on loosening is pressure releasing), hang it on the back of the fuel filler door, and on closing <b>turn until it clicks</b>. P.222 warning: <b>use only a genuine Toyota fuel tank cap designed for the vehicle</b>. A loose cap can set the malfunction lamp and fail an emissions I/M test pp.378-379. Cap and tether numbers HELD by VIN. Grey rows.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Hyundai', model: 'Santa Fe', y0: 2025, y1: 2025,
+title: 'Fuel Filler Cap — 2025 Hyundai Santa Fe (Threaded Cap, One Click)',
+oemBrand: 'Hyundai spec', oemPart: 'Fuel tank cap (each) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Fuel tank cap (each) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Fuel tank cap (each) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'This year HAS a cap — it is not capless. Owner Manual pp.5-95 to 5-96: press the rear center edge of the fuel filler door (door unlocks with the driver door), <b>turn the fuel tank cap counterclockwise to remove it, place it on the fuel filler door, and on closing turn it clockwise until it clicks one time</b>. The schedule inspects the vapor hose and fuel filler cap p.9-13, and the maintenance explanation p.9-19 covers the same inspection. Cap part number HELD by VIN. Grey rows.'
+}
+], [13120,14370,14435]);

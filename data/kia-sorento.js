@@ -1,0 +1,1332 @@
+RPF_REGISTER("kia|sorento", [
+{
+partId: 'torque-converter', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2020,
+title: 'Torque Converter — 2018–2020 Kia Sorento (3.3L V6, 8-Speed Automatic)',
+oemBrand: 'Kia (OEM)', oemPart: '45100-4G100',
+rows: [
+{ brand: 'Florida Torque Converters', part: '42-KAB', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Kia (OEM)', part: '45100-4G100', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Best value:</b> the remanufactured 42-KAB does the same job for roughly half the money of a new OEM unit. ' +
+'<b>Fitment:</b> this is the converter for the 8-speed A8LF1 automatic only — converter ID codes <b>KAB / KAC</b>, 23-spline. ' +
+'Converters for the older 6-speed Sorento do <b>not</b> fit, even though they look similar. ' +
+'The reman unit is sold with a refundable core charge — you get it back when the old converter is returned.'
+},
+// Batch 4 (Sorento complete transmission) added 2026-11-24. OEM assembly number is
+// VIN-specific and NOT published as verified — entry is search-based, see companion.
+{
+partId: 'complete-transmission', make: 'Kia', model: 'Sorento', y0: 2019, y1: 2020,
+title: 'Complete Transmission — 2019–2020 Kia Sorento (3.3L V6, 8-Speed Automatic A8LF1)',
+oemBrand: 'Kia (OEM)', oemPart: 'confirm by VIN before ordering',
+rows: [
+{ brand: 'Used — complete transmission', part: 'A8LF1', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Remanufactured / rebuilt', part: 'A8LF1', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Best value:</b> a good used A8LF1 usually costs far less than a remanufactured or new unit, and the torque converter is included with a complete transmission. ' +
+'<b>Fitment:</b> this is the 8-speed A8LF1 for the 3.3L V6 only — 2019–2020. The 2018-and-older 3.3L and every 2.4L Sorento use a 6-speed that does <b>not</b> fit. ' +
+'Interchange reference: Hollander 400-10498. Kia sells this transmission as a complete assembly and the exact assembly number is specific to your VIN — confirm it by VIN before you buy. ' +
+'Core charges vary by seller, and a complete transmission ships by freight, not parcel.'
+},
+{
+partId: 'car-battery-12v', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2020,
+title: '12V Battery — 2018–2020 Kia Sorento (3.3L)',
+oemBrand: 'BCI Group', oemPart: 'H7 (94R) AGM',
+rows: [
+{ brand: 'Weize', part: 'Platinum AGM — Group 94R (H7)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0CBQ4GR6T?tag=redemptionm06-20' },
+{ brand: 'Interstate', part: 'MTX-94R-H7', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188138619852?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'For the 3.3L V6 (this catalog\'s Sorento scope). The application guides (Interstate 2023 / Mopar 2021 BCI data) spec an 800 CCA AGM in the H7 case for these years — both batteries above meet it. Replace AGM with AGM.'
+},
+// Batch 18 (Sorento 3.3L whole-car priority build + C-HR oil filter) added 2026-11-25.
+{
+partId: 'oil-filter', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
+title: 'Oil Filter — 2018 Kia Sorento (3.3L V6)',
+oemBrand: 'Kia (OEM)', oemPart: '26320-3CAA0',
+rows: [
+{ brand: 'Kia (OEM)', part: '26320-3CAA0', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/406483498316?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH10855', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/318716495840?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10164', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/257329887315?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Cartridge filter (service kit). <b>2018 only:</b> Kia changed the 3.3L oil filter kit for 2019 — the 2019–2020 Sorento takes a different kit (26320-3CKB0, listed separately on this site). Do not mix them.'
+},
+{
+partId: 'oil-filter', make: 'Kia', model: 'Sorento', y0: 2019, y1: 2020,
+title: 'Oil Filter — 2019–2020 Kia Sorento (3.3L V6)',
+oemBrand: 'Kia (OEM)', oemPart: '26320-3CKB0',
+rows: [
+{ brand: 'Kia (OEM)', part: '26320-3CKB0', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07ZQ1T427?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CH11934', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/128007656041?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10033', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/363788039663?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Kia (OEM)', part: '26320-3CKB0', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+26320-3CKB0+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Cartridge filter (service kit). <b>2019–2020 only:</b> the 2018 Sorento 3.3L takes the earlier kit (26320-3CAA0, listed separately on this site). Do not mix them.'
+},
+{
+partId: 'engine-air-filter', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2020,
+title: 'Engine Air Filter — 2018–2020 Kia Sorento (3.3L V6)',
+oemBrand: 'Kia (OEM)', oemPart: '28113-A9100',
+rows: [
+{ brand: 'EPAuto', part: 'GP943 (28113-A9100)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07MLHNLZ5?tag=redemptionm06-20' },
+{ brand: 'Kia (OEM)', part: '28113-A9100', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/196265209746?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA11943', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WA10271', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/155437793821?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter in the engine airbox — unclip the lid and swap it, no tools. One element, <b>28113-A9100</b>, serves the 2016–2020 Sorento; this entry is scoped to the 3.3L cars this catalog covers.'
+},
+{
+partId: 'cabin-air-filter', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2020,
+title: 'Cabin Air Filter — 2018–2020 Kia Sorento (3.3L V6)',
+oemBrand: 'Kia (OEM)', oemPart: '97133-C5000',
+rows: [
+{ brand: 'Kia (OEM)', part: '97133-C5000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+97133-C5000+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF12214', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12214+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP2160', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP2160+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'It sits behind the glove box and swaps out in minutes with no tools. One element, <b>97133-C5000</b>, serves the 2015–2020 Sorento; this entry is scoped to the 3.3L cars this catalog covers.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2020,
+title: 'Coolant / Antifreeze — 2018–2020 Kia Sorento (3.3L V6)',
+oemBrand: 'Kia (OEM)', oemPart: 'UM040 CH012',
+rows: [
+{ brand: 'Kia (OEM)', part: 'UM040 CH012', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+UM040+CH012+coolant&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Kia Long Life Coolant, part <b>UM040 CH012</b> — the coolant Kia\'s own service bulletins specify for this Sorento. Use the Kia long-life coolant; do not mix coolant colors/types.'
+},
+{
+partId: 'front-brake-rotors', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2020,
+title: 'Front Brake Rotors — 2018–2020 Kia Sorento (3.3L V6)',
+oemBrand: 'Kia (OEM)', oemPart: '51712-2P700',
+rows: [
+{ brand: 'Kia (OEM)', part: '51712-2P700', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: '0986479786', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Zimmermann', part: '285.3516.20', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Vented front rotor, about 320 mm (12.6 in) diameter — <b>ONE rotor each, this job needs 2</b>; replace rotors in axle pairs. <b>OE-number conflict, disclosed (2026-12-10):</b> this entry was built on Kia <b>51712-2P700 / 51712-2W700</b>, but US catalogs for the 2014–2020 Sorento 320 mm front cross <b>51712C6000 / 517124Z000</b> instead, and our audit could not settle which OE number a US-market 2018–2020 3.3L actually takes. <b>Verify against your VIN before ordering from any of these numbers.</b> The Bosch and Zimmermann rows that used to be live here were European-market import listings (one single rotor plus import fees, one pair) — they were pulled to grey on 2026-12-10 rather than send you to a slow, expensive import on an unsettled number. US coated candidates are <b>Wagner BD180591E</b> and <b>Raybestos 981010FZN</b>; no verified specific store listing for either was confirmed in that audit, so no buy row is guessed here.'
+},
+{
+partId: 'wiper-blades', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2020,
+title: 'Wiper Blades — 2018–2020 Kia Sorento (3.3L V6)',
+oemBrand: 'Kia (OEM)', oemPart: '98350-2W000 / 98360-2S000',
+rows: [
+{ brand: 'Kia (OEM)', part: '98350-2W000 (driver, 26 in)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Kia (OEM)', part: '98360-2S000 (passenger, 16 in)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Kia+98360-2S000+wiper+blade&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Driver side takes a <b>26-inch</b> blade, passenger side a <b>16-inch</b> blade, standard hook fitting. Any quality 26 in + 16 in hook-fit pair matches the factory sizes.'
+},
+{
+partId: 'oil-filter', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Oil Filter — 2021–2025 Kia Sorento MQ4 (2.5L & 2.5L Turbo)',
+oemBrand: 'Kia (OEM)', oemPart: '26350-2S000',
+rows: [
+{ brand: 'ECOGARD', part: 'S11914', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Hyundai/Kia (OEM)', part: '26350-2S000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2S000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH12811', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'OX 1349', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MAHLE+OX+1349+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'CARTRIDGE service kit — Kia <b>26350-2S000</b> (current kit 26350-2S001) for BOTH 2.5L engines, verified FOR THE MQ4 SORENTO by name in ECOGARD\'s maker article (its S11914 names the 2021–2022 Sorento 2.5L). <b>Traps:</b> the old Sorento\'s spin-on 26300-35505 and the 3.3L kits (26320-3CAA0 / 26320-3CKB0) do NOT fit this car. Oil: 2.5L NA 0W-20, 2.5L Turbo 0W-30, 6.1 qt.'
+},
+{
+partId: 'engine-air-filter', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Engine Air Filter — 2021–2025 Kia Sorento MQ4 (2.5L & 2.5L Turbo)',
+oemBrand: 'Kia (OEM)', oemPart: '28113-L1000',
+rows: [
+{ brand: 'Hyundai/Kia (OEM)', part: '28113-L1000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/256882057352?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CA12816', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WA11090', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/257642574657?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'K&N', part: '33-5108', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/145953900521?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter — Kia <b>28113-L1000</b>, verified FOR THE SORENTO by name in K&N\'s maker data (its OEM cross for the Sorento 2.5L 2021–2026, with WIX WA11090 / FRAM CA12816 in its interchange). <b>Traps:</b> the old Sorento\'s 28113-A9100 does NOT fit, and 28113-L5100 is the Hybrid 1.6T element that combo listings blur into the 2.5L cars.'
+},
+{
+partId: 'cabin-air-filter', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Cabin Air Filter — 2021–2025 Kia Sorento MQ4',
+oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
+rows: [
+{ brand: 'FRAM', part: 'CF12820', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF12820+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Hyundai/Kia (OEM)', part: '97133-L1000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-L1000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MANN-FILTER', part: 'CU 23 024', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+23+024+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'ECOGARD', part: 'XC11893', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ECOGARD+XC11893+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box — Kia <b>97133-L1000</b>; the FRAM-group catalog bulletin ties CF12820 to this number and the Sorento IV, and FRAM fitment lists the Sorento 2021–2026 by name. <b>Traps:</b> the old Sorento\'s 97133-C5000 does NOT fit, and 97133-L1100 is not this car\'s headline number. Spark plugs are not listed yet — no Kia or NGK primary source names an MQ4 plug, so they are held rather than guessed.'
+},
+{
+partId: 'oil-filter', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+title: 'Oil Filter — 2024–2025 Kia Sorento (1.6L Turbo Hybrid)',
+oemBrand: 'Kia (OEM)', oemPart: '26350-2M000',
+rows: [
+{ brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
+{ brand: "Hyundai/Kia (OEM)", part: "26350-2M000", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+26350-2M000+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WL10473", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10473+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b> for the facelift Sorento Hybrid and Plug-In Hybrid; WIX\'s WL10473 application data names the Sorento 1.6L Hybrid/PHEV year by year for 2024 and 2025. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine.'
+},
+{
+partId: 'oil-filter', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2023,
+title: 'Oil Filter — 2021–2023 Kia Sorento (1.6L Turbo Hybrid)',
+oemBrand: 'Kia (OEM)', oemPart: '26350-2M000',
+rows: [
+{ brand: "ECOGARD", part: "S11830", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B08K3VZLW5?tag=redemptionm06-20" },
+{ brand: 'Hyundai/Kia (OEM)', part: '26350-2M000', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WL10473', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CARTRIDGE service kit — Kia <b>26350-2M000</b>, the SAME kit as the 2024–2025 Sorento Hybrid in this catalog: the MQ4 Sorento Hybrid launched for 2021 on this 1.6T cartridge, and WIX\'s <b>WL10473</b> cross plus ECOGARD\'s <b>S11830</b> maker data tie the kit to the Hyundai/Kia 1.6L applications including the Sorento 1.6. ECOGARD Amazon row first. Drain the housing cap first — the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine. Cabin filter is NOT duplicated here — the untagged 2021–2025 Sorento MQ4 cabin entry (97133-L1000) already covers the Hybrid.'
+},
+{
+partId: 'engine-air-filter', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2023,
+title: 'Engine Air Filter — 2021–2023 Kia Sorento (1.6L Turbo Hybrid)',
+oemBrand: 'Kia (OEM)', oemPart: '28113-L5100',
+rows: [
+{ brand: 'Hyundai/Kia (OEM)', part: '28113-L5100', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CA12817', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WA11259', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter — Kia <b>28113-L5100</b>, the Hybrid-only element shared with the Santa Fe Hybrid: the hybrid cross family for this car is <b>28113-L5100 / 28113-P0400</b> with maker crosses <b>FRAM CA12817</b> and <b>WIX WA11259</b>, and hybrid application data names the <b>Sorento Hybrid 1.6L from 2021</b>. This closes the Sorento Hybrid air gap held since Batch 92. <b>Trap:</b> the gas car\'s 28113-L1000 does NOT fit the Hybrid.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2023,
+title: 'Spark Plugs — 2021–2023 Kia Sorento (1.6L Turbo Hybrid)',
+oemBrand: 'Kia (OEM)', oemPart: '18875-08085',
+rows: [
+{ brand: 'Hyundai/Kia (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08LH4ZL1Z?tag=redemptionm06-20' },
+{ brand: 'NGK', part: '95077 (SILZKR8J8GS)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '18875-08085', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4, Laser Iridium, gap 0.7–0.8 mm. Kia <b>18875-08085</b> = <b>NGK SILZKR8J8GS (stock 95077)</b> — the same plug this catalog verified for the Smartstream 1.6 T-GDi in the Sonata/K5, and NGK application data names the <b>Sorento IV (MQ4) 1.6 T-GDi Hybrid (G4FT)</b> for this plug by name. This closes the Sorento plugs gap held since Batch 92 for the Hybrid (gas MQ4 plugs stay held). <b>Warning:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit this engine.'
+},
+{
+partId: 'engine-oil', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Engine Oil — 2021–2025 Kia Sorento MQ4 (2.5L: 0W-20 / 2.5L Turbo: 0W-30 — 6.13 US qt)',
+oemBrand: 'Kia spec', oemPart: '2.5L: SAE 0W-20 — 2.5L Turbo: SAE 0W-30 — both API SN PLUS/SP or ILSAC GF-6, 6.13 US qt (5.8 L)',
+rows: [
+{ brand: 'Kia spec', part: 'Motor Oil 0W-20 (2.5L) / 0W-30 (2.5L Turbo)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Motor Oil 0W-20 (2.5L) / 0W-30 (2.5L Turbo)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — verified from Kia\'s own books across the run: the 2021, 2024 and later Sorento manuals all print the same table — drain and refill <b>6.13 US qt (5.8 L)</b> for both Smartstream 2.5 engines, with the grade split by engine: <b>2.5L = SAE 0W-20, 2.5L Turbo = SAE 0W-30</b>, both <b>full synthetic, API SN PLUS/SP or ILSAC GF-6</b>. The 2024 facelift changed the face, not the engines, so one entry covers 2021–2025. <b>Trap:</b> identical fill volume, different grades — a turbo Sorento on 0W-20 is out of spec even with the level perfect. The Hybrid takes a smaller 0W-20 fill — see its own entry. Uses the 26350-2S000 cartridge in this catalog. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2025,
+title: 'Engine Oil — 2021–2025 Kia Sorento (1.6L Turbo Hybrid / Plug-in Hybrid: 0W-20 — 5.07 US qt)',
+oemBrand: 'Kia spec', oemPart: 'SAE 0W-20, API SN PLUS/SP or ILSAC GF-6, full synthetic — 5.07 US qt (4.8 L)',
+rows: [
+{ brand: 'Kia spec', part: 'Motor Oil 0W-20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Motor Oil 0W-20', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — Kia prints ONE oil row for the electrified Sorento: the Hybrid and Plug-in Hybrid manuals specify <b>SAE 0W-20 full synthetic, API SN PLUS/SP or ILSAC GF-6</b>, drain and refill <b>5.07 US qt (4.8 L)</b>, for the Smartstream G1.6 T-GDi HEV/PHEV — the plug-in does not get a different oil or quantity. <b>Trap:</b> that is over a quart LESS than the gas Sorento\'s 6.13 qt — do not fill a hybrid to the gas figure. Uses the 26350-2M000 cartridge in this catalog, not the gas car\'s filter. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Brake Fluid — 2021–2025 Kia Sorento MQ4 (DOT 4)',
+oemBrand: 'Kia spec', oemPart: 'DOT 4 — as required',
+rows: [
+{ brand: 'Kia spec', part: 'Brake Fluid DOT 4', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Brake Fluid DOT 4', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — Kia\'s Sorento manuals, gas and hybrid alike, specify <b>DOT 4</b> brake fluid, filled as required; the hybrid book is blunt about it — stick to DOT 4 exclusively and never mix in another type. There is no system capacity to quote: the reservoir is topped to the line and a flush takes what it takes. Use a fresh sealed bottle — brake fluid absorbs water from the air. On the Hybrid/PHEV the same reservoir feeds the integrated brake unit that blends regenerative and friction braking, so old, wet fluid is a braking problem, not just a maintenance miss. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Transmission Fluid — 2021–2025 Kia Sorento MQ4 (2.5T DCT: Two Fluids Verified / 2.5L ATF Name HELD — See Note)',
+oemBrand: 'Kia spec', oemPart: '2.5T wet DCT: gear oil 3.49–3.59 US qt + control oil 2.59–2.64 US qt — 2.5L 8-speed auto: 6.87 US qt, fluid NAME held (see note)',
+rows: [
+{ brand: 'Kia Genuine', part: 'WET DCTF gear oil (2.5T DCT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia Genuine', part: 'WET DCTF gear oil (2.5T DCT)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Part-verified, part-held entry — <b>the turbo car first:</b> the 2.5T\'s wet 8-speed dual-clutch takes <b>TWO fluids, verified for the Sorento in Kia\'s own book</b>: a <b>gear oil (Kia Genuine WET DCTF 75W), 3.49–3.59 US qt</b>, and a separate <b>control/hydraulic oil (WET DCT hydraulic oil), 2.59–2.64 US qt</b>. Neither is ATF, and they are not interchangeable with each other. <b>The 2.5L car\'s fluid NAME is held, on purpose:</b> its conventional 8-speed automatic holds <b>6.87 US qt</b> either way, but the sources retrieved this pass disagree on the name across manual years — SP-IV in the earlier Smartstream books, SP4M-1 in the newest Sorento book — so <b>use the fluid named in YOUR car\'s manual for this gearbox</b> rather than a name printed here. The Hybrid\'s 6-speed takes SP4M-1 — see its own entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2021, y1: 2025,
+title: 'Transmission Fluid — 2021–2025 Kia Sorento (1.6L Turbo Hybrid: ATF SP4M-1 — 6.34 US qt)',
+oemBrand: 'Kia spec', oemPart: 'ATF SP4M-1 — 6.34 US qt (6.0 L) total',
+rows: [
+{ brand: 'Kia Genuine', part: 'ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia Genuine', part: 'ATF SP4M-1', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the hybrid Sorento\'s 6-speed automatic transaxle (A6MF2H, with the drive motor inside) takes <b>ATF SP4M-1</b>: Kia\'s Sorento Hybrid manual names <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1</b>, and the hybrid book gives the total fill as <b>6.34 US qt (6.0 L)</b>. The same transaxle and fluid run the whole 2021–2025 span, Hybrid and Plug-in Hybrid. <b>Traps:</b> a drain-and-refill takes less than the total and is set by the level procedure, and the gas cars\' fluids — ATF for the 2.5L, the DCT\'s two oils for the 2.5T — never go in this gearbox. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Tires — 2021–2025 Kia Sorento MQ4 (235/65R17 to 255/45R20 by Trim — 35 psi)',
+oemBrand: 'Kia spec', oemPart: '235/65R17, 235/60R18, 235/55R19 or 255/45R20 by trim — 35 psi front/rear, normal load (PHEV 235/55R19: 36 psi)',
+rows: [
+{ brand: 'Kia spec', part: 'Sorento MQ4 tire (size per door label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Sorento MQ4 tire (size per door label)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Sorento manuals\' Tires and Wheels tables list four factory sizes across the MQ4 run by trim: <b>235/65R17, 235/60R18, 235/55R19 and 255/45R20</b>; the Hybrid table lists the 235/65R17 and 235/55R19 at <b>35 psi front and rear</b> at normal load (the Plug-in Hybrid\'s 235/55R19 runs <b>36 psi</b>), and the compact spare (T135/90D17) runs <b>60 psi</b>. Which size your car wears is a trim question, not a year question — the driver\'s door-jamb tire label is the final authority. Wheel nut torque is in the lug-nuts entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Wheel Nuts — 2021–2025 Kia Sorento MQ4 (Torque 79–94 lbf·ft / 107–127 N·m)',
+oemBrand: 'Kia spec', oemPart: 'Wheel lug nut torque 79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Wheel lug nut (torque spec — see note)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Wheel lug nut (torque spec — see note)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — Kia\'s Sorento manuals print the same wheel lug nut torque in every book for this generation, gas and hybrid: <b>79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)</b>, tightened in a star pattern and re-checked after a wheel change. The manuals print the torque, not the nut\'s thread size or seat — match the nuts on the car before ordering replacements, and never grease or oil the studs. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Key Fob (Smart Key) Battery — 2021–2025 Kia Sorento MQ4 (CR2032)',
+oemBrand: 'Kia spec', oemPart: 'CR2032 (3V lithium coin)',
+rows: [
+{ brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'CR2032', part: 'CR2032 coin cell', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified from the car\'s own book: the Sorento owner\'s manual\'s smart-key battery replacement procedure reads <b>"Replace the smart key cover with a new battery (CR2032)"</b> — read in both the 2021 and the 2023 manuals, and the fourth-generation smart key carries through the 2024 facelift unchanged. Detach the mechanical key, pry the cover open, and fit the new cell with the <b>positive (+) side up</b> as the manual shows. A battery swap does not unpair the key. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: '12V Battery — 2021–2025 Kia Sorento MQ4 (Group H6 / 48 AGM, 760 CCA — Read Your Label First)',
+oemBrand: 'BCI Group', oemPart: 'H6 (48) AGM — 760 CCA (capacity in Ah HELD, see note)',
+rows: [
+{ brand: 'BCI Group H6', part: 'H6 (48) AGM battery', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BCI Group H6', part: 'H6 (48) AGM battery', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Fitment entry — battery application data for the MQ4 Sorento\'s 2.5L and 2.5L Turbo cars lists an <b>H6-AGM</b> battery (BCI Group 48) at <b>760 CCA</b> — an AGM, because these cars\' idle stop-and-go systems cycle the battery hard, and a plain flooded replacement will live a short life. The <b>amp-hour capacity is held</b>: the fitment data retrieved this pass names the case and the cranking rating but not a Kia-printed Ah figure, so none is claimed — <b>the label on the battery in your car is the decider</b>, and match its Ah rating when you replace it. <b>Trap:</b> the 2018–2020 Sorento\'s H7 (94R) battery in this catalog is the old car\'s case — do not order it for an MQ4. Hybrid/PHEV 12V fitment was not verified this pass. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+title: 'Engine Air Filter — 2024–2025 Kia Sorento (1.6L Turbo Hybrid)',
+oemBrand: 'Kia (OEM)', oemPart: '28113-L5100',
+rows: [
+{ brand: 'Hyundai/Kia (OEM)', part: '28113-L5100', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai/Kia (OEM)', part: '28113-L5100', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Extension entry — this closes the scope gap in this catalog: the Sorento Hybrid\'s air element was verified for 2021–2023 (Batch 192: the <b>28113-L5100</b> hybrid cross family — WIX WA11259, FRAM CA12817 — with application data naming the Sorento Hybrid 1.6L from 2021 onward), and the 2024 facelift kept the same 1.6T hybrid powertrain and this element, so the entry now runs to 2025. <b>Traps:</b> the gas Sorento\'s 28113-L1000 does NOT fit the hybrid airbox, and the alternate hybrid number 28113-P0400 seen in the same cross family is not the headline number here — order L5100. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Sorento', motor: 'Hybrid', engine: '1.6L Turbo Hybrid', y0: 2024, y1: 2025,
+title: 'Spark Plugs — 2024–2025 Kia Sorento (1.6L Turbo Hybrid)',
+oemBrand: 'Kia (OEM)', oemPart: '18875-08085',
+rows: [
+{ brand: 'Hyundai/Kia (OEM)', part: '18875-08085', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08LH4ZL1Z?tag=redemptionm06-20' },
+{ brand: 'Hyundai/Kia (OEM)', part: '18875-08085', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Extension entry — Kia <b>18875-08085</b>, which is NGK\'s <b>SILZKR8J8GS (stock 95077)</b>: NGK application data names the <b>Sorento IV (MQ4) 1.6 T-GDi Hybrid</b> for this plug with no year break, the number is already verified in this catalog for the 2021–2023 Sorento Hybrid, and the 2024 facelift kept the same G4FT hybrid engine — so the plug scope now runs to 2025. Four plugs, sold each. <b>Traps:</b> this verification is for the HYBRID only — the gas MQ4 Sorento\'s plugs remain held in this catalog (the number in circulation for them rested on an owner\'s video, not a catalog), and the older Sorento generations\' plugs do not carry into the MQ4. No verified specific listing yet — grey rows.'
+},
+// Batch 563: Kia Sorento 2021-2025 2.5L Turbo depth — built 2026-12-10.
+{
+partId: 'engine-oil', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Engine Oil — 2021–2025 Kia Sorento 2.5L Turbo (SAE 0W-30 Full Synthetic — 6.13 US qt)',
+oemBrand: 'Kia spec', oemPart: 'SAE 0W-30 full synthetic, API SN PLUS/SP or ILSAC GF-6 — 6.13 US qt (5.8 L) drain and refill',
+rows: [
+{ brand: 'Kia spec', part: 'Engine oil (0W-30 full synthetic, 6.13 US qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Engine oil (0W-30 full synthetic, 6.13 US qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — Kia\'s Sorento manuals print one oil table for both gas engines: drain and refill <b>6.13 US qt (5.8 L)</b> for each, with the grade split by engine — <b>2.5L Turbo = SAE 0W-30</b>, 2.5L = SAE 0W-20, both <b>full synthetic, API SN PLUS/SP or ILSAC GF-6</b> (2021 book; same table in the later books — the 2024 facelift changed the face, not the engines). <b>Trap:</b> identical fill volume, different grades — a turbo Sorento on 0W-20 is out of spec even with the level perfect, and the Hybrid\'s smaller 5.07 qt 0W-20 fill (see its own entry) is a different engine again. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Oil Filter — 2021–2025 Kia Sorento 2.5L Turbo (Kia 26350-2S000 Cartridge Kit)',
+oemBrand: 'Kia (OEM)', oemPart: '26350-2S000 (current kit 26350-2S001)',
+rows: [
+{ brand: 'Kia (OEM)', part: '26350-2S000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: '26350-2S000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARTRIDGE service kit — Kia <b>26350-2S000</b> (current kit 26350-2S001), carried from this catalog\'s existing verified MQ4 Sorento oil-filter entry, which verified it FOR THE MQ4 SORENTO by name in ECOGARD\'s maker data for both 2.5L engines; the owner manuals do not print a filter number, so none is sourced from them. The turbo uses the same cartridge as the NA car — the engines split on oil GRADE (0W-30 here, see the engine-oil entry), not on the filter. <b>Traps:</b> the old Sorento\'s spin-on 26300-35505 and the 3.3L kits (26320-3CAA0 / 26320-3CKB0) do NOT fit this car, and the Hybrid\'s 26350-2M000 cartridge is a different kit. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Engine Air Filter — 2021–2025 Kia Sorento 2.5L Turbo (Kia 28113-L1000)',
+oemBrand: 'Kia (OEM)', oemPart: '28113-L1000',
+rows: [
+{ brand: 'Kia (OEM)', part: '28113-L1000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: '28113-L1000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Panel filter in the airbox. <b>28113-L1000</b> is carried from this catalog\'s existing verified MQ4 Sorento air-filter entry — verified FOR THE SORENTO by name in K&N\'s maker data (its OEM cross for the Sorento 2.5L 2021–2026, with WIX WA11090 / FRAM CA12816 in its interchange); both gas engines share this element, and the owner manuals do not print an air-filter number. <b>Traps:</b> the old Sorento\'s 28113-A9100 does NOT fit, and 28113-L5100 is the Hybrid 1.6T element that combo listings blur into the 2.5L cars. Seat the panel fully and latch the airbox before starting — a turbo car with an unlatched box breathes unmetered, unfiltered air. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Cabin Air Filter — 2021–2025 Kia Sorento 2.5L Turbo (Kia 97133-L1000)',
+oemBrand: 'Kia (OEM)', oemPart: '97133-L1000',
+rows: [
+{ brand: 'Kia (OEM)', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Behind the glove box. <b>97133-L1000</b> is carried from this catalog\'s existing verified MQ4 Sorento cabin-filter entry — the FRAM-group catalog bulletin ties CF12820 to this number and the Sorento IV, and FRAM fitment lists the Sorento 2021–2026 by name; the cabin filter does not split by engine or trim, and the owner manuals do not print its number. <b>Traps:</b> the old Sorento\'s 97133-C5000 does NOT fit, and 97133-L1100 is not this car\'s headline number. Note the airflow arrow on the old filter and match it on the new one. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Engine Coolant — 2021–2025 Kia Sorento 2.5L Turbo (Ethylene Glycol for Aluminum Radiator — 8.4 L)',
+oemBrand: 'Kia spec', oemPart: 'Mixture of antifreeze and distilled water (ethylene glycol base coolant for aluminum radiator) — 8.4 L (8.8 US qt) for Smartstream G2.5 T-GDi',
+rows: [
+{ brand: 'Kia spec', part: 'Engine coolant (8.4 L system)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Engine coolant (8.4 L system)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Sorento manuals\' lubricants table specifies a <b>mixture of antifreeze and distilled water (ethylene glycol base coolant for aluminum radiator)</b> at <b>8.4 L</b> for the Smartstream G2.5 T-GDi. <b>Traps:</b> the 2.5L NA line in the same table is <b>9.2 L</b> — the turbo holds LESS, not more, so do not cross the two engines\' figures; and web roundups printing 8.9 US qt are this same 8.4 L rounded, not a third spec. The printed quantity is a guideline — the reservoir level governs the actual fill. Never use a silicate/borate green coolant or hard water in this system. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Transmission Fluid (8-Speed Wet DCT) — 2021–2025 Kia Sorento 2.5L Turbo (Two Fluids: Gear Oil 3.49–3.59 US qt + Control Oil 2.59–2.64 US qt)',
+oemBrand: 'Kia (OEM)', oemPart: 'Gear oil: Kia Genuine WET DCTF 75W — 3.49–3.59 US qt; Control/hydraulic oil: WET DCT hydraulic oil — 2.59–2.64 US qt',
+rows: [
+{ brand: 'Kia (OEM)', part: 'WET DCTF 75W gear oil + WET DCT hydraulic oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'WET DCTF 75W gear oil + WET DCT hydraulic oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2.5L Turbo is the ONLY Sorento engine paired with the wet 8-speed dual-clutch transmission, and it takes <b>TWO fluids, verified for the Sorento in Kia\'s own book</b> and carried from this catalog\'s existing verified MQ4 transmission entry: a <b>gear oil (Kia Genuine WET DCTF 75W), 3.49–3.59 US qt</b>, and a separate <b>control/hydraulic oil (WET DCT hydraulic oil), 2.59–2.64 US qt</b>. <b>Traps:</b> neither fluid is ATF, they are not interchangeable with each other, and neither the 2.5L NA car\'s conventional-automatic ATF nor the Hybrid\'s ATF SP4M-1 belongs in this gearbox. There is no separate front-differential fill on this car — the front differential lives inside the DCT case and shares its gear oil. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Transfer Case Oil (AWD Only) — 2021–2025 Kia Sorento 2.5L Turbo (GL-5 SAE 75W/85 — 0.48–0.52 L)',
+oemBrand: 'Kia spec', oemPart: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (Recommended: SK HCT-5 GEAR OIL 75W/85 or equivalent) — 0.48–0.52 L for Smartstream G2.5 T-GDi (AWD)',
+rows: [
+{ brand: 'Kia spec', part: 'Transfer case oil (GL-5 75W/85, 0.48–0.52 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Transfer case oil (GL-5 75W/85, 0.48–0.52 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry, AWD cars only — the Sorento manuals\' lubricants table gives the transfer case its own line: <b>HYPOID GEAR OIL API GL-5, SAE 75W/85 (recommended SK HCT-5 GEAR OIL 75W85 or equivalent)</b> at <b>0.48–0.52 L for the Smartstream G2.5 T-GDi</b>. <b>Traps:</b> the G2.5 GDi line in the same table is <b>0.62–0.68 L</b> — filling a turbo AWD to the NA figure overfills it; and <b>FWD 2.5T cars have no transfer case at all</b> — this entry applies only where the AWD case is fitted. The quantity is small, so contamination matters: keep the fill clean and check for seepage at the seals. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Rear Differential Oil (AWD Only) — 2021–2025 Kia Sorento 2.5L Turbo (GL-5 SAE 75W/85 — 0.53–0.63 L)',
+oemBrand: 'Kia spec', oemPart: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (Recommended: SK HCT-5 GEAR OIL 75W85 or equivalent) — 0.53–0.63 L (AWD)',
+rows: [
+{ brand: 'Kia spec', part: 'Rear differential oil (GL-5 75W/85, 0.53–0.63 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Rear differential oil (GL-5 75W/85, 0.53–0.63 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry, AWD cars only — the same lubricants table gives the rear differential <b>HYPOID GEAR OIL API GL-5, SAE 75W/85 (recommended SK HCT-5 GEAR OIL 75W85 or equivalent)</b> at <b>0.53–0.63 L</b>, one line for the AWD cars with no engine split — the one driveline capacity the two gas engines genuinely share. <b>Traps:</b> do not carry the transfer case\'s engine-split figures into this fill (rear is 0.53–0.63 L for the turbo too), do not put DCT gear oil or ATF in it, and FWD cars have no rear differential to service. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Brake Fluid — 2021–2025 Kia Sorento 2.5L Turbo (DOT 4)',
+oemBrand: 'Kia spec', oemPart: 'DOT 4 brake fluid (no capacity printed — reservoir filled as required)',
+rows: [
+{ brand: 'Kia spec', part: 'Brake fluid (DOT 4)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Brake fluid (DOT 4)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — Kia\'s Sorento manuals specify <b>DOT 4</b> brake fluid for this car, filled as required, as carried in this catalog\'s existing verified MQ4 brake-fluid entry; the fluid spec does not split by engine, so the turbo takes the same DOT 4 callout as the NA and Hybrid cars. There is no system capacity to quote: the reservoir is topped to the line and a flush takes what it takes. Use fresh fluid from a sealed container — brake fluid absorbs water from the air — and never mix in another type. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: '12V Battery — 2021–2025 Kia Sorento 2.5L Turbo (Group H6 / 48 AGM, 760 CCA — Read Your Label First)',
+oemBrand: 'Kia spec', oemPart: 'H6-AGM (BCI Group 48), 760 CCA (amp-hour capacity held — see note)',
+rows: [
+{ brand: 'Kia spec', part: '12V battery (H6 / Group 48 AGM, 760 CCA)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '12V battery (H6 / Group 48 AGM, 760 CCA)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Fitment entry, carried from this catalog\'s existing verified MQ4 Sorento battery entry: battery application data for the MQ4 Sorento\'s 2.5L and 2.5L Turbo cars lists an <b>H6-AGM battery (BCI Group 48) at 760 CCA</b> — an AGM, because these cars\' idle stop-and-go systems cycle the battery hard, and a plain flooded replacement will live a short life. <b>The amp-hour capacity is held:</b> the fitment data names the case and the cranking rating but not a Kia-printed Ah figure, so none is claimed — <b>the label on the battery in your car is the decider</b>, and match its Ah rating when you replace it. <b>Trap:</b> the 2018–2020 Sorento\'s H7-case battery data is a different car. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Engine Specifications — 2021–2025 Kia Sorento 2.5L Turbo (Smartstream G2.5 T-GDi / G4KP — 2,497 cc / 10.5:1)',
+oemBrand: 'Kia spec', oemPart: 'Smartstream G2.5 T-GDi (G4KP) — 2.5 L turbocharged GDI+MPI inline-4; displacement 2,497 cc; bore × stroke 88.5 × 101.5 mm; compression ratio 10.5:1; max power 281 hp @ 5,800 rpm; max torque 311 lb-ft @ 1,700–4,000 rpm',
+rows: [
+{ brand: 'Kia spec', part: 'Engine specifications (G2.5 T-GDi)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Engine specifications (G2.5 T-GDi)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — use this entry to confirm WHICH 2.5 a Sorento has before ordering from any other entry. From Kia Media\'s 2021 Sorento Specifications (the manufacturer\'s own spec sheet; the engine is unchanged through the 2024 facelift): <b>2,497 cc, bore × stroke 88.5 × 101.5 mm, compression ratio 10.5:1, 281 hp @ 5,800 rpm, 311 lb-ft @ 1,700–4,000 rpm</b>, turbocharged with combined direct and port injection, driving the 8-speed wet DCT. <b>Not this engine:</b> the NA G2.5 GDi in the adjacent column — same 2,497 cc and same bore × stroke, but 13.0:1 compression, 191 hp, no turbo, a conventional 8-speed automatic, and different oil grade, coolant and transfer-case figures, which is why this catalog scopes the two engines separately. No part number applies to a specification. No verified specific listing — grey rows.'
+},
+{
+partId: 'fuel', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Fuel — 2021–2025 Kia Sorento 2.5L Turbo (Unleaded 87 AKI or Higher — 67 L / 17.7 US gal)',
+oemBrand: 'Kia spec', oemPart: 'Unleaded gasoline, pump octane 87 (RON 91) or higher — tank 67 L (17.7 US gal)',
+rows: [
+{ brand: 'Kia spec', part: 'Fuel (87 AKI or higher)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Fuel (87 AKI or higher)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2021 manual\'s Fuel requirements section designs this car for <b>unleaded fuel having a pump octane number ((R+M)/2) of 87 (Research Octane Number 91) or higher</b>, with no methanol-blended fuel and no gasohol over 15% ethanol; the lubricants table gives the tank at <b>67 L (17.7 US gal)</b>, the same for both gas engines. <b>Stated plainly because turbo folklore says otherwise:</b> the book does NOT require premium for this turbo engine — 87 AKI is the printed minimum for the 2.5T exactly as for the NA car. Kia recommends TOP TIER detergent gasoline. No fuel part number exists or is printed. No verified specific listing — grey rows.'
+},
+{
+partId: 'tire', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Tires — 2021–2025 Kia Sorento 2.5L Turbo (235/65R17 to 255/45R20 by Trim — 35 psi)',
+oemBrand: 'Kia spec', oemPart: '235/65R17, 235/60R18, 235/55R19 or 255/45R20 by trim — 35 psi front and rear at normal load (door label governs)',
+rows: [
+{ brand: 'Kia spec', part: 'Tire (match size + pressure on door label)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Tire (match size + pressure on door label)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Sorento manuals\' Tires and Wheels tables list four factory sizes across the MQ4 run by trim: <b>235/65R17, 235/60R18, 235/55R19 and 255/45R20</b>, at <b>35 psi front and rear</b> at normal load, as carried in this catalog\'s existing verified MQ4 tire entry; the turbo trims wear the same size family as the NA cars. Which size your car wears is a trim question, not a year or engine question — the driver\'s door-jamb tire label is the final authority for your car. On an AWD car all four tires must match in size and near-equal in tread depth, or the AWD coupling suffers. Wheel-nut torque is in the lug-nuts entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spare-tire-kit', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Spare Tire — 2021–2025 Kia Sorento 2.5L Turbo (Temporary T135/90D17 — 60 psi)',
+oemBrand: 'Kia spec', oemPart: 'Temporary spare T135/90D17 — 60 psi cold (cars so equipped)',
+rows: [
+{ brand: 'Kia spec', part: 'Spare tire (T135/90D17 temporary)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Spare tire (T135/90D17 temporary)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the compact spare figure carried in this catalog\'s existing verified MQ4 tire entry: a <b>T135/90D17 temporary spare at 60 psi</b>. <b>Traps:</b> a temporary spare is a get-you-home tire at reduced speed, not a fifth road tire, and its 60 psi is not the road tires\' 35 psi; some cars were delivered with a tire mobility kit instead of any spare — check YOUR car\'s well before you need it, and check the spare\'s pressure whenever you check the road tires, because an unchecked spare is usually flat. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Lug Nuts / Wheel Nuts — 2021–2025 Kia Sorento 2.5L Turbo (Torque 79–94 lbf·ft / 107–127 N·m)',
+oemBrand: 'Kia spec', oemPart: 'Wheel nut tightening torque 79–94 lbf·ft (107–127 N·m, 11–13 kgf·m)',
+rows: [
+{ brand: 'Kia spec', part: 'Lug nuts (torque 79–94 lbf·ft)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Lug nuts (torque 79–94 lbf·ft)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — Kia\'s Sorento manuals print the same wheel lug nut torque in every book for this generation: <b>79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)</b>, a RANGE, as carried in this catalog\'s existing verified MQ4 lug-nuts entry — any setting inside the range is in spec. Tighten in a star pattern and re-check after a wheel change. The torque does not split by engine or trim. <b>Trap:</b> do not borrow a single-value torque from another Kia chart — this car\'s book figure is the range above. The manuals print the torque, not the nut\'s thread size or seat — match the nuts on the car before ordering replacements, and never grease or oil the studs. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Key Fob (Smart Key) Battery — 2021–2025 Kia Sorento 2.5L Turbo (CR2032)',
+oemBrand: 'Kia spec', oemPart: 'CR2032 (button battery)',
+rows: [
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified from the car\'s own book and carried in this catalog\'s existing verified MQ4 key-fob entry: the Sorento owner\'s manual\'s smart-key battery replacement procedure reads <b>\'Replace the smart key cover with a new battery (CR2032)\'</b> — read in both the 2021 and the 2023 manuals, and the fourth-generation smart key carries through the 2024 facelift unchanged, so the turbo trims take the same cell as every other MQ4. Detach the mechanical key, pry the cover open, and fit the new cell with the <b>positive (+) side up</b> as the manual shows. A battery swap does not unpair the key. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'A/C Refrigerant — 2021–2025 Kia Sorento 2.5L Turbo (R-1234yf — 575 ± 25 g Front / 800 ± 25 g Front+Rear)',
+oemBrand: 'Kia spec', oemPart: 'R-1234yf — FRONT A/CON 575 ± 25 g; FRONT + REAR A/CON 800 ± 25 g; compressor lubricant PAG, FRONT 100 ± 10 g / FRONT + REAR 190 ± 10 g',
+rows: [
+{ brand: 'Kia spec', part: 'A/C refrigerant (R-1234yf, charge per system fitted)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'A/C refrigerant (R-1234yf, charge per system fitted)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Air conditioning system table in the Sorento manual family specifies refrigerant <b>R-1234yf</b> at <b>575 ± 25 g for FRONT A/CON cars and 800 ± 25 g for FRONT + REAR A/CON cars</b>, with compressor lubricant <b>PAG, 100 ± 10 g front / 190 ± 10 g front+rear</b>; three-row Sorentos with the rear system take the larger charge. <b>The platform-twin trap, closed:</b> this catalog previously HELD the Sorento charge because the Hyundai Santa Fe twin\'s book prints 625 g — that figure is NOT this car\'s; the Sorento\'s own table above is what is headlined here. R-134a fittings and oil do NOT belong in this system, and the underhood refrigerant label on YOUR car is the final authority before service. A/C charging is weighed, licensed work — this entry is a pointer, not a DIY kit. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Spark Plugs — 2021–2025 Kia Sorento 2.5L Turbo — HELD (No Kia or NGK Primary Source Names an MQ4 Gas Plug)',
+oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Kia or NGK primary source names a spark plug for the gas MQ4 Sorento — this catalog\'s standing finding since the MQ4 filters were first built (Batch 56/92): the number in circulation for these cars rested on an owner\'s video, not a catalog, and the owner manuals read for this scope print no plug type. So no plug number, gap or plug brand is headlined here rather than guessed. <b>Verified context:</b> this engine takes a set of <b>four</b> plugs (one per cylinder, coil-on-plug). <b>Trap:</b> the Sorento Hybrid\'s verified plug in this catalog (Kia 18875-08085 = NGK SILZKR8J8GS) belongs to the 1.6T G4FT hybrid engine — a different engine that happens to share the Sorento badge — and is NOT borrowed for this car. Confirm by VIN at a Kia parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Wiper Blades — 2021–2025 Kia Sorento 2.5L Turbo — HELD (Secondary Charts Conflict; Manuals Print No Sizes)',
+oemBrand: 'Kia spec', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Kia spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no wiper size is headlined for this car, on purpose: the Sorento owner manuals read this pass print <b>no blade sizes at all</b>, and the secondary charts that do print sizes <b>disagree with each other</b> — the driver blade is consistently 26 in, but the passenger blade is listed at 18 in by some charts and 16 in by Bosch application data and other charts, and the rear blade at both 11 in and 12 in. Picking one side of a live conflict would be a guess, so none is printed. <b>Verified context:</b> measure the blades coming off YOUR car (driver, passenger and rear) and match length and connector before ordering; the blades do not split by engine, so the measurement serves every MQ4 trim. Never run the arms on a dry windshield to test — lift, wet the glass, then sweep. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2021, y1: 2025,
+title: 'Drive Belt (Serpentine Belt) — 2021–2025 Kia Sorento 2.5L Turbo — HELD (No Belt Number in Manuals)',
+oemBrand: 'Kia (OEM)', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Kia belt number for the G2.5 T-GDi in this car was verified from a primary source this pass — no owner manual read (2021 through the facelift books) lists a drive belt in its Specifications or parts material — so none is printed rather than borrowed from a Santa Fe, K5 or Sonata table for the same engine family in a different engine bay with different accessory layouts. <b>Verified context:</b> photograph the routing before the old belt comes off, match rib count and length against the belt coming out, spin every pulley by hand while it is off, and confirm by VIN at a Kia parts counter. Grey rows are placeholders only.'
+},
+// Batch 811: Kia Sorento 2025 — built 2026-12-11.
+{
+partId: 'engine-specs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Kia Sorento 2.5L (Smartstream G2.5 GDi, 2,497 cc)',
+oemBrand: 'Kia spec', oemPart: 'Smartstream G2.5 GDi 2,497 cc — output HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Smartstream G2.5 GDi engine (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Smartstream G2.5 GDi engine (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Specifications chapter (printed pp.10-2 to 10-9), Engine table p.10-3, read first-hand: <b>Smartstream G2.5 GDi</b>, displacement <b>2,497 cc (152.3 cu in)</b>, bore x stroke <b>88.5 x 101.5 mm</b>, firing order <b>1-3-4-2</b>, 4 cylinders inline. Dimensions p.10-2: length 4,815 mm (189.6 in) base / 4,820 mm X-Line, width 1,900 mm (74.8 in), height 1,695 mm (66.7 in) without roof rack, wheelbase 2,815 mm (110.8 in). The Specifications table prints NO horsepower or torque — output is HELD here, not borrowed from press material. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Kia Sorento 2.5L Turbo (Smartstream G2.5 T-GDi, 2,497 cc)',
+oemBrand: 'Kia spec', oemPart: 'Smartstream G2.5 T-GDi 2,497 cc — output HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Smartstream G2.5 T-GDi engine (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Smartstream G2.5 T-GDi engine (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Specifications chapter, Engine table p.10-3, read first-hand: <b>Smartstream G2.5 T-GDi</b>, displacement <b>2,497 cc (152.3 cu in)</b>, bore x stroke <b>88.5 x 101.5 mm</b>, firing order <b>1-3-4-2</b>, 4 cylinders inline — the turbo engine shares every printed dimension with the NA engine in this table; what splits the two cars is oil grade, coolant capacity, gearbox and plug interval, each in its own entry. The table prints NO horsepower or torque — output HELD, not carried in from the 2021-2025 media-spec entry. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Kia Sorento 2.5L (Full Synthetic SAE 0W-20, 5.8 L / 6.13 US qt)',
+oemBrand: 'Kia spec', oemPart: 'Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6, 5.8 L',
+rows: [
+{ brand: 'Kia spec', part: '0W-20 full synthetic motor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '0W-20 full synthetic motor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual p.10-8 (Recommended lubricants and capacities) and p.10-9 (viscosity chart, column A: Smartstream G2.5 GDi), read first-hand: drain and refill <b>5.8 L (6.13 US qt)</b>, oil <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b>. Maintenance chapter engine-oil page: warm the engine, switch off, remove the filler cap, pull the dipstick, <b>wait 15 minutes</b>, level between the <b>F and L</b> lines. <b>Trap:</b> the Turbo in the same table takes 0W-30 — same fill volume, different grade. Never add oil additives (p.10-9 notice). Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Engine Oil — 2025 Kia Sorento 2.5L Turbo (Full Synthetic SAE 0W-30, 5.8 L / 6.13 US qt)',
+oemBrand: 'Kia spec', oemPart: 'Full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6, 5.8 L',
+rows: [
+{ brand: 'Kia spec', part: '0W-30 full synthetic motor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '0W-30 full synthetic motor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual p.10-8 and p.10-9 (viscosity chart, column B: Smartstream G2.5 T-GDi), read first-hand: drain and refill <b>5.8 L (6.13 US qt)</b>, oil <b>full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6</b>. <b>Trap:</b> identical fill volume to the NA car but a different grade — a turbo Sorento on 0W-20 is out of spec even with the level perfect, and third-party pages headlining 5W-30 for the 2025 car contradict this book. Check procedure is the 15-minute F-to-L dipstick check on the Maintenance engine-oil page. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Coolant / Antifreeze — 2025 Kia Sorento 2.5L (Phosphate-Based Ethylene Glycol, 9.2 L)',
+oemBrand: 'Kia spec', oemPart: 'Phosphate-based ethylene glycol coolant, 9.2 L',
+rows: [
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual p.10-8, read first-hand: Smartstream G2.5 GDi coolant capacity <b>9.2 L</b>, classification <b>phosphate-based ethylene glycol coolant</b>. Maintenance coolant section: the aluminum engine parts must be protected by a phosphate-based ethylene-glycol coolant; use a solution between <b>35 and 65 percent antifreeze</b> only, top up with <b>deionized, distilled or soft water only — never hard water</b>, level between <b>MAX and MIN</b> on the reservoir with the engine cool. <b>Trap:</b> the NA car holds MORE coolant than the Turbo (8.4 L). First replacement at 120,000 miles or 120 months per the schedule, then every 24,000 miles or 24 months. Bottle number HELD. Grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Coolant / Antifreeze — 2025 Kia Sorento 2.5L Turbo (Phosphate-Based Ethylene Glycol, 8.4 L)',
+oemBrand: 'Kia spec', oemPart: 'Phosphate-based ethylene glycol coolant, 8.4 L',
+rows: [
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual p.10-8, read first-hand: Smartstream G2.5 T-GDi coolant capacity <b>8.4 L</b>, classification <b>phosphate-based ethylene glycol coolant</b> — same coolant family as the NA car, smaller system. <b>Trap:</b> do not fill a turbo car to the NA 9.2 L figure, and do not carry the Santa Fe coolant capacity into this car. Level between MAX and MIN, checked cool; top up with deionized, distilled or soft water only. Schedule: first replacement at 120,000 miles or 120 months, then every 24,000 miles or 24 months. Bottle number HELD. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Transmission Fluid — 2025 Kia Sorento 2.5L (ATF SP4M-1, 6.5 L; No Service Required, Normal Use)',
+oemBrand: 'Kia Genuine', oemPart: 'ATF SP4M-1, 6.5 L (6.87 US qt)',
+rows: [
+{ brand: 'Kia Genuine', part: 'ATF SP4M-1', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia Genuine', part: 'ATF SP4M-1', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual p.10-8, read first-hand: the NA car conventional automatic takes <b>6.5 L</b> of <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1</b>, with the book footnote that non-specified fluid, even if marked compatible, can cause shift-quality deterioration, vibration and transmission failure. This 2025 book NAMES the fluid — it closes, for 2025 only, the name the live 2021-2025 entry holds across its wider year range (the quantity was never in conflict: 6.5 L is 6.87 US qt). Normal schedule: <b>AT fluid — No service required</b>; severe-use schedule replaces it. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Transmission Fluids — 2025 Kia Sorento 2.5L Turbo (Wet DCT: Gear Oil 3.3-3.4 L + Control Oil 2.45-2.5 L)',
+oemBrand: 'Kia Genuine', oemPart: 'WET DCTF 75W gear oil 3.3-3.4 L + WET DCT hydraulic oil 2.45-2.5 L',
+rows: [
+{ brand: 'Kia Genuine', part: 'WET DCTF 75W gear oil / WET DCT hydraulic oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia Genuine', part: 'WET DCTF 75W gear oil / WET DCT hydraulic oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual p.10-8, read first-hand: the Turbo wet 8-speed DCT takes <b>TWO fluids — gear oil 3.3 to 3.4 L (Kia Genuine WET DCTF 75W or WET DCT FLUID) and control oil 2.45 to 2.5 L (Kia Genuine WET DCT HYDRAULIC OIL or WET DCT HYDRAULIC CONTROL OIL)</b>. Neither fluid is ATF, they are not interchangeable with each other, and the NA car SP4M-1 never goes in this gearbox. The litre figures are the same fills the live entry prints in quarts (3.49-3.59 qt / 2.59-2.64 qt). Schedule inspects DCT fluid; severe use replaces it. Grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Transfer Case Oil, AWD Only — 2025 Kia Sorento 2.5L (GL-5 SAE 75W/85, 0.62-0.68 L)',
+oemBrand: 'Kia spec', oemPart: 'Hypoid gear oil API GL-5 SAE 75W/85, 0.62-0.68 L, AWD only',
+rows: [
+{ brand: 'Kia spec', part: 'GL-5 SAE 75W/85 gear oil (SK HCT-5 or equivalent)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'GL-5 SAE 75W/85 gear oil (SK HCT-5 or equivalent)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual p.10-8, read first-hand, transfer case oil (AWD) row: Smartstream G2.5 GDi fill is <b>0.62 to 0.68 L</b> of <b>HYPOID GEAR OIL API GL-5, SAE 75W/85 (recommended SK HCT-5 GEAR OIL 75W85 or equivalent)</b>. <b>Trap:</b> the Turbo line in the same table is 0.48-0.52 L — the NA case holds more; the two fills do not interchange. FWD cars have no transfer case and no such fill. Grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Transfer Case Oil, AWD Only — 2025 Kia Sorento 2.5L Turbo (GL-5 SAE 75W/85, 0.48-0.52 L)',
+oemBrand: 'Kia spec', oemPart: 'Hypoid gear oil API GL-5 SAE 75W/85, 0.48-0.52 L, AWD only',
+rows: [
+{ brand: 'Kia spec', part: 'GL-5 SAE 75W/85 gear oil (SK HCT-5 or equivalent)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'GL-5 SAE 75W/85 gear oil (SK HCT-5 or equivalent)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual p.10-8, read first-hand, transfer case oil (AWD) row: Smartstream G2.5 T-GDi fill is <b>0.48 to 0.52 L</b> of <b>HYPOID GEAR OIL API GL-5, SAE 75W/85 (recommended SK HCT-5 GEAR OIL 75W85 or equivalent)</b>. <b>Trap:</b> the NA line in the same table is 0.62-0.68 L — do not fill a turbo transfer case to the NA figure. This is a gear oil fill, not ATF and not DCT fluid. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Kia Sorento 2.5L (Replace Every 96,000 Miles) — Number HELD From The Book',
+oemBrand: 'Kia spec', oemPart: 'Spark plugs (set of 4, by VIN) — number and gap HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Spark plugs (set of 4, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Spark plugs (set of 4, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual prints <b>no spark plug number and no gap</b> in the sections read — both are HELD from this source, exactly as the live catalog holds every MQ4 gas plug. What the book DOES print is the interval, in the Normal maintenance schedule read first-hand: <b>Smartstream G2.5 GDi plugs replace every 156,000 km (96,000 miles)</b>. Four-cylinder job — price a set of 4 when a number is verified by VIN. <b>Trap:</b> the Turbo interval is half this (48,000 miles), and the Hybrid plug verified elsewhere in this catalog belongs to a different engine. Counterfeit floor applies on any hunt. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Kia Sorento 2.5L Turbo (Replace Every 48,000 Miles) — Number HELD From The Book',
+oemBrand: 'Kia spec', oemPart: 'Spark plugs (set of 4, by VIN) — number and gap HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Spark plugs (set of 4, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Spark plugs (set of 4, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual prints <b>no spark plug number and no gap</b> — HELD from this source. The Normal maintenance schedule read first-hand splits the interval by engine: <b>Smartstream G2.5 T-GDi plugs replace every 78,000 km (48,000 miles)</b> — half the NA car interval, because the turbo works its plugs harder. Four-cylinder job — a set of 4. Do not borrow the Hybrid 1.6T plug or any retailer-chart number for this engine; confirm by VIN at a Kia parts counter. Counterfeit floor applies on any hunt. Grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Rear Differential Oil, AWD Only — 2025 Kia Sorento (GL-5 SAE 75W/85, 0.53-0.63 L, Both Gas Engines)',
+oemBrand: 'Kia spec', oemPart: 'Hypoid gear oil API GL-5 SAE 75W/85, 0.53-0.63 L, AWD only',
+rows: [
+{ brand: 'Kia spec', part: 'GL-5 SAE 75W/85 gear oil (SK HCT-5 or equivalent)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'GL-5 SAE 75W/85 gear oil (SK HCT-5 or equivalent)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual p.10-8, read first-hand: rear differential oil (AWD) is a single line for the gas car — <b>0.53 to 0.63 L of HYPOID GEAR OIL API GL-5, SAE 75W/85 (recommended SK HCT-5 GEAR OIL 75W85 or equivalent)</b>, with NO engine split, unlike the transfer case row directly below it which does split. This entry is therefore untagged: it covers both the 2.5L and the 2.5L Turbo AWD cars. FWD cars have no rear differential fill. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Kia Sorento (DOT 4; Replace Every 48,000 Miles Or 48 Months)',
+oemBrand: 'Kia spec', oemPart: 'DOT 4 brake fluid, as required',
+rows: [
+{ brand: 'Kia spec', part: 'DOT 4 brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'DOT 4 brake fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual p.10-8, read first-hand: brake fluid classification is <b>DOT 4</b>, volume as required — the book prints no system capacity, and none is claimed. The Normal maintenance schedule read first-hand adds the service rhythm: <b>inspect every 8,000 miles or 12 months, replace every 78,000 km (48,000 miles) or 48 months</b>. The fluid spec does not split by engine or by gas vs hybrid in this generation. Use a fresh sealed bottle — brake fluid absorbs water from the air. Bottle number HELD. Grey rows.'
+},
+{
+partId: 'fuel', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Fuel — 2025 Kia Sorento (Unleaded 87 AKI Or Higher; E15 Max; 67 L Tank)',
+oemBrand: 'Kia spec', oemPart: 'Unleaded gasoline, 87 AKI (RON 91) or higher — 67 L tank',
+rows: [
+{ brand: 'Kia spec', part: 'Fuel (87 AKI min)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Fuel (87 AKI min)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Fuel requirements (Introduction, p.2-2, U.S. wording) and p.10-8, read first-hand: <b>unleaded fuel only, octane number (R+M)/2 of 87 (Research Octane Number 91) or higher</b> — neither gas engine requires premium. Gasohol rules from the same page: <b>do not use gasohol containing more than 15 percent ethanol, never use fuel containing methanol, and E85 is not compatible with this vehicle</b>; never use leaded fuel. P.10-8 lists the tank as <b>Fuel 67 L (17.7 US gal)</b>, shared by both gas engines. The global-market book RON 95 wording does not apply to the U.S. car. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Kia Sorento (Changed With Every Oil Service) — Number HELD From The Book',
+oemBrand: 'Kia spec', oemPart: 'Oil filter (each, by VIN) — number HELD from the manual',
+rows: [
+{ brand: 'Kia spec', part: 'Oil filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Oil filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual prints <b>no oil filter part number</b> — HELD from this source. The Scheduled maintenance tables read first-hand pair the filter with the oil at every service: <b>engine oil and engine oil filter, replace at every 8,000-mile / 12-month column</b> (5,000 miles or 6 months under the severe conditions the schedule names). The cartridge number carried in the live 2021-2025 Sorento entries comes from maker catalog data, not from this book, and is neither repeated nor extended here. Grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Engine Air Filter (Air Cleaner) — 2025 Kia Sorento — Number HELD From The Book',
+oemBrand: 'Kia spec', oemPart: 'Engine air filter (each, by VIN) — number HELD from the manual',
+rows: [
+{ brand: 'Kia spec', part: 'Engine air filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Engine air filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual prints <b>no engine air filter number</b> — HELD from this source. The Normal maintenance schedule read first-hand runs the air cleaner filter on an <b>inspect, inspect, replace</b> cycle across its 12-month columns, earlier in dusty use (the Explanation of scheduled maintenance items covers the air cleaner filter as its own item). The element number in the live 2021-2025 gas entries stands on maker data for its own scope; the Hybrid element is a different part and is never carried into the gas car. Grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Cabin Air Filter (Climate Control Air Filter) — 2025 Kia Sorento — Number HELD From The Book',
+oemBrand: 'Kia spec', oemPart: 'Cabin filter (each, by VIN) — number HELD from the manual',
+rows: [
+{ brand: 'Kia spec', part: 'Cabin filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Cabin filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual prints <b>no climate control air filter number</b> — HELD from this source. The Normal maintenance schedule read first-hand runs this filter on an <b>inspect, replace</b> cycle — replaced at every second 12-month column — and the schedule treats it as one filter for the whole car: no engine or trim split. The number in the live 2021-2025 cabin entry stands on maker catalog data for its own scope and is not sourced from this book. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: '12V Battery — 2025 Kia Sorento (Maintenance-Free; Group And CCA Not Printed) — HELD',
+oemBrand: 'Kia spec', oemPart: '12V battery (each) — group/CCA HELD for 2025',
+rows: [
+{ brand: 'Kia spec', part: '12V battery (each) — group HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '12V battery (each) — group HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Maintenance battery section, read first-hand: the car carries a <b>maintenance-free battery</b>; where the battery side is marked <b>LOWER and UPPER</b>, the electrolyte level sits between those marks and a low level is topped with <b>distilled (demineralized) water only — never sulfuric acid or other electrolyte</b>; keep the battery securely mounted and the terminals clean, tight and coated with petroleum jelly or terminal grease. The book prints <b>no group size, CCA or battery number</b> — HELD from the book; the H6 AGM fitment in the live 2021-2025 entry comes from battery-maker data, so read the label on the battery fitted to the exact car. Grey rows.'
+},
+{
+partId: 'tire', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Tires — 2025 Kia Sorento Gas (235/65R17 / 235/60R18 / 255/45R20 — 35 psi All)',
+oemBrand: 'Kia spec', oemPart: '235/65R17, 235/60R18 or 255/45R20 by trim — 240 kPa (35 psi)',
+rows: [
+{ brand: 'Kia spec', part: '235/65R17 / 235/60R18 / 255/45R20', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '235/65R17 / 235/60R18 / 255/45R20', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Specifications Tires and wheels table, read first-hand: <b>235/65R17 (load index 104, speed H) on 7.0J x 17; 235/60R18 (103, H) on 7.5J x 18; 255/45R20 (105, V) on 8.5J x 20 — every size at 240 kPa (35 psi) front and rear, at normal AND maximum load</b>. <b>Trap:</b> this GAS book table lists NO 19-inch size — the 235/55R19 seen in wider-scope live entries is the Hybrid/PHEV fitment, not a 2025 gas size. Which size a car wears is a trim question; the door-jamb label on the exact car governs. Rotation every 8,000 miles or 12 months per the schedule. Grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Spare Tire — 2025 Kia Sorento (Compact T135/90D17, 60 psi, If Equipped)',
+oemBrand: 'Kia spec', oemPart: 'T135/90D17 on 4B x 17 — 420 kPa (60 psi) cold',
+rows: [
+{ brand: 'Kia spec', part: 'T135/90D17 compact spare', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'T135/90D17 compact spare', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Specifications Tires and wheels table, read first-hand: the compact spare line reads <b>T135/90D17, load index 104, speed symbol M, on a 4B x 17 steel wheel, at 420 kPa (60 psi)</b> in every load column, footnoted <b>if equipped</b> — some 2025 cars carry a tire mobility kit instead, so confirm what is in the well before ordering a spare. Check the spare at 60 psi whenever the road tires are checked; a flat spare is no spare. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Wheel Nuts / Torque — 2025 Kia Sorento (79-94 lbf-ft / 107-127 N-m, All Wheel Sizes)',
+oemBrand: 'Kia spec', oemPart: 'Wheel lug nut torque 11-13 kgf-m (79-94 lbf-ft, 107-127 N-m)',
+rows: [
+{ brand: 'Kia spec', part: 'Lug torque 79-94 lbf-ft', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Lug torque 79-94 lbf-ft', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Specifications Tires and wheels table, read first-hand: <b>wheel lug nut torque 11 to 13 kgf-m (79 to 94 lbf-ft, 107 to 127 N-m)</b>, printed once for the whole table — the same range on the 17, 18 and 20 inch wheels and the compact spare. Thread, seat and nut part number are not printed in the book — this is a torque entry and no buyable nut number is claimed for 2025. Tighten in a star pattern and re-check after a wheel change. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Smart Key Battery — 2025 Kia Sorento (CR2032, 3V Lithium)',
+oemBrand: 'Kia spec', oemPart: 'CR2032 lithium (smart key)',
+rows: [
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, smart key battery replacement (Features chapter), read first-hand: the smart key uses a <b>3 volt lithium battery, CR2032</b>, which normally lasts several years; detach the mechanical key, pry open the key cover, replace the battery <b>making sure the battery position is correct</b> (wrong polarity discharges the cell and renders the key unusable), and install in reverse order. A battery swap does not unpair the key. Grey rows.'
+},
+{
+partId: 'key-fob', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Smart Key — 2025 Kia Sorento (Replacement Via Kia Dealer) — Number HELD',
+oemBrand: 'Kia spec', oemPart: 'Smart key (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Smart key (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Smart key (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, smart key section, read first-hand: for <b>smart key replacement, visit an authorized Kia dealer</b> — the book prints no transmitter part number, frequency or programming procedure, and none is claimed here. The owner-serviceable part of the key is its CR2032 cell (see the key-fob-battery entry). A used key from another Sorento is not plug-and-play on this book. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Fuses — 2025 Kia Sorento (Driver Panel + Engine Compartment; Ratings On The Panel Label)',
+oemBrand: 'Kia spec', oemPart: 'Fuses (each, by position) — ratings by panel label',
+rows: [
+{ brand: 'Kia spec', part: 'Fuses (each, by position) — ratings by label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Fuses (each, by position) — ratings by label', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Maintenance Fuses section, read first-hand: the vehicle has <b>2 (or 3) fuse panels — one in the driver side panel bolster, the other in the engine compartment near the battery</b>; three kinds of fuses are used, <b>blade type for lower amperage ratings, cartridge type, and multi fuse for higher amperage ratings</b>; the actual fuse/relay panel label may differ from equipped items, and a blown fuse is replaced with one of the <b>amperage rating on the panel label</b>, never a higher rating and never wire. The book prints no per-position amperage table in the section read — positions beyond the label are HELD. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Windshield Washer Fluid — 2025 Kia Sorento (Non-Abrasive Washer Fluid; Check At Every Fuel Stop)',
+oemBrand: 'Kia spec', oemPart: 'Washer fluid (each bottle) — Kia spec',
+rows: [
+{ brand: 'Kia spec', part: 'Washer fluid (each bottle) — Kia spec', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Washer fluid (each bottle) — Kia spec', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Owner maintenance schedule and Wipers and washers sections, read first-hand: <b>check the windshield washer fluid level every time you stop for fuel</b>; if the washer does not work, check the level and add <b>appropriate non-abrasive windshield washer fluid</b> — the reservoir filler neck is in the front of the engine compartment on the passenger side. Printed cautions: <b>do not operate the washer when the reservoir is empty</b> (pump damage), and use <b>antifreezing washer fluid in winter</b> to protect the wipers and washer system. No reservoir capacity is printed — none claimed. Grey rows.'
+},
+{
+partId: 'headlight-bulb', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Headlight Bulbs — 2025 Kia Sorento (NONE: LED On Both Lamp Types)',
+oemBrand: 'Kia (OEM)', oemPart: 'LED headlight assemblies — no replaceable bulb',
+rows: [
+{ brand: 'Kia (OEM)', part: 'LED assembly (no bulb)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'LED assembly (no bulb)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Specifications Bulb wattage table, read first-hand: on <b>both lamp types (Type A and Type B), high beam, low beam, position/daytime running lamps and front fog lamps are all LED</b> — there is no replaceable headlight bulb on the 2025 gas car, and no H11, 9005 or similar bulb should be bought for it. The only front bulb on the car is the Type A turn signal (see the exterior-light-bulbs entry). A failed headlight is a lamp-unit diagnosis by VIN — assembly numbers HELD. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Exterior Bulbs — 2025 Kia Sorento Gas (Front Turn PY28/8W Type A Only; Rear 21/5W, P21W, W5W, W16W By Type)',
+oemBrand: 'Kia spec', oemPart: 'Front turn PY28/8W (Type A); rear stop/tail 21/5W, turn P21W, side marker W5W, back-up W16W or P21W by type; license W5W',
+rows: [
+{ brand: 'Kia spec', part: 'PY28/8W / 21/5W / P21W / W5W / W16W by position', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'PY28/8W / 21/5W / P21W / W5W / W16W by position', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Specifications Bulb wattage table, read first-hand — GAS book table: front <b>Type A turn signal PY28/8W, 28 W</b> (Type B turn is LED; every other front lamp is LED on both types). Rear <b>Type A: stop and tail 21/5W, turn signal P21W 21 W, side marker W5W</b>; Type B rear lamps are LED. Back-up lamps split by type: <b>Type A W16W 16 W, Type B P21W 21 W</b>. High mounted stop lamp LED; license plate lamps <b>W5W 5 W</b>. <b>Trap:</b> the 2025 Hybrid book bulb table differs on the front turn and back-up rows — do not cross-cite the books. Interior bulb rows (map W10W wedge, room festoon 10 W, vanity festoon 5 W, glove box W5W, luggage festoon 8 W, bulb types only) are in the same table. Grey rows.'
+},
+{
+partId: 'headlight-assembly', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Headlight Assemblies — 2025 Kia Sorento (Type A vs Type B LED Lamps) — HELD',
+oemBrand: 'Kia (OEM)', oemPart: 'Headlight assembly (each, by side/VIN) — number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Headlight assembly (each, by side/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Headlight assembly (each, by side/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Specifications Bulb wattage table, read first-hand: the book splits the front lamps into <b>Type A and Type B</b> — the families differ in equipment (Type B adds an auxiliary low beam and LED turn signals; Type A carries the one replaceable front bulb, PY28/8W), so the two assembly families are NOT assumed interchangeable, and which type a given 2025 car carries is equipment, not model year. Assembly part numbers and Type A/Type B interchange are <b>NEEDS CONFIRMATION by VIN</b> — HELD. Have headlamp aim adjusted by a dealer after an accident or after an assembly is reinstalled (Maintenance, Light bulbs). Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 Kia Sorento (R-1234yf, 575 +/- 25 Front / 800 +/- 25 Front+Rear)',
+oemBrand: 'Kia spec', oemPart: 'R-1234yf, 575 +/- 25 g front A/C, 800 +/- 25 g front+rear',
+rows: [
+{ brand: 'Kia spec', part: 'R-1234yf refrigerant (by A/C configuration)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'R-1234yf refrigerant (by A/C configuration)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Specifications Air conditioning system table, read first-hand: refrigerant classification <b>R-1234yf</b>, charge <b>575 plus/minus 25 for front A/C only and 800 plus/minus 25 with front and rear A/C</b> — the rear-A/C cars take the larger charge, so confirm the configuration before service. R-1234yf is mildly flammable and high-pressure: weighed, certified-technician work with proper recovery, never vented. Confirm against the refrigerant label in the engine compartment of the exact car. Grey rows.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'A/C Compressor Oil — 2025 Kia Sorento (PAG, 100 +/- 10 Front / 190 +/- 10 Front+Rear)',
+oemBrand: 'Kia spec', oemPart: 'PAG compressor lubricant, 100 +/- 10 front, 190 +/- 10 front+rear',
+rows: [
+{ brand: 'Kia spec', part: 'PAG A/C compressor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'PAG A/C compressor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Sorento gas Owner Manual, Specifications Air conditioning system table, read first-hand: compressor lubricant classification is <b>PAG</b>, at <b>100 plus/minus 10 for front A/C and 190 plus/minus 10 for front+rear A/C</b>, printed alongside the R-1234yf charge in the same table. The gas car compressor is engine-driven and takes this PAG discipline — never carry a hybrid electric-compressor oil callout into this car. Oil is balanced during component replacement by the service procedure, not topped by guess; A/C work is qualified-technician work. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Wiper Blades — 2025 Kia Sorento — Sizes HELD For 2025',
+oemBrand: 'Kia spec', oemPart: 'Wiper blades (set) — sizes/number HELD for 2025',
+rows: [
+{ brand: 'Kia spec', part: 'Wiper blades (set) — sizes HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Wiper blades (set) — sizes HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual sections read print <b>no wiper blade lengths or numbers</b> — HELD for 2025, on the same basis as the live 2021-2025 held wiper entry: secondary charts conflict and the manuals print no sizes, so no length is borrowed from another Sorento year or a retailer chart. The Owner maintenance schedule does require checking wiper operation and cleaning the blades with a clean cloth dampened with washer fluid at least every 6 months. Measure both blades on the exact car before ordering. Grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Front Brake Pads — 2025 Kia Sorento — Pad Number HELD From The Book',
+oemBrand: 'Kia spec', oemPart: 'Front brake pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Front brake pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Front brake pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual prints <b>no front pad number, shape, rotor dimension or wear limit</b> in the sections read — the pad number is HELD from this source. What the book does print is the inspection rhythm in the Normal maintenance schedule read first-hand: <b>brake discs and pads are inspected at every 8,000-mile / 12-month service column</b>. Order pads and rotors as one audited job and compare the old pad shape before fitting. Grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Rear Brake Pads — 2025 Kia Sorento — Pad Number HELD From The Book',
+oemBrand: 'Kia spec', oemPart: 'Rear brake pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Rear brake pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Rear brake pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual prints <b>no rear pad number or dimension</b> in the sections read — HELD from this source, on the same basis as the front pads; the schedule inspects brake discs and pads at every service column. The book sections read print no rear-pad service-mode procedure either — all HELD by VIN; put any electronic parking brake in service mode with a scan tool before rear pad work and never force the pistons. Grey rows.'
+},
+{
+partId: 'drive-belt', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Drive Belt — 2025 Kia Sorento (Schedule-Inspect Item) — Belt Number HELD',
+oemBrand: 'Kia spec', oemPart: 'Drive belt (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Drive belt (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Drive belt (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual prints <b>no drive belt part number or length</b> — HELD from this source, matching the live held belt entry for this generation. What the book prints is the duty: the Normal maintenance schedule read first-hand lists <b>drive belts (engine)</b> as an inspect item in its later columns, and the Explanation of scheduled maintenance items states the job plainly — <b>inspect the alternator, water pump and air conditioner drive belt and, if necessary, repair or replace</b>. A cracked or glazed belt found on inspection is replaced by VIN, not by a chart length. Grey rows.'
+},
+{
+partId: 'tpms-sensor', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'TPMS Sensor — 2025 Kia Sorento — HELD (2025 Fitment Not Verified From The Book)',
+oemBrand: 'Kia spec', oemPart: 'TPMS sensor (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Kia spec', part: 'TPMS sensor (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'TPMS sensor (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual sections read print <b>no TPMS sensor number or frequency</b> — 2025 sensor fitment is HELD, not extended from a maker catalog by one model year on inference. The book does put tire pressure on the Owner maintenance schedule (check all tires including the spare at least monthly, pressures per the Specifications tire table in the tire entry). Confirm the sensor by VIN before ordering; a sensor for another market or generation is not interchangeable on this evidence. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2025, y1: 2025,
+title: 'Power Steering — 2025 Kia Sorento (No Steering Fluid In The Lubricants Table)',
+oemBrand: 'Kia spec', oemPart: 'Electric power steering — no fluid specified',
+rows: [
+{ brand: 'Kia spec', part: 'Electric power steering — no fluid fitted', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Electric power steering — no fluid fitted', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The complete Recommended lubricants and capacities table in the 2025 Sorento gas Owner Manual (p.10-8, read first-hand in full) lists engine oil, both transmission fluid sets, coolant, brake fluid, rear differential oil, transfer case oil and fuel — and <b>no power steering fluid of any kind</b>. There is no steering fluid to buy, top up or flush on this car; an assist fault is a steering rack, motor or control diagnosis by VIN, with all numbers HELD. Do not let a generic fluid chart sell this car a steering flush. Grey rows.'
+},
+// Batch 864: Kia Sorento 2026 depth — built 2026-12-12.
+{
+partId: 'engine-specs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Kia Sorento 2.5L Smartstream G2.5 GDi (LX, S — 191 hp)',
+oemBrand: 'Kia spec', oemPart: 'Smartstream G2.5 GDi, 2,497 cc, 88.5 x 101.5 mm, firing order 1-3-4-2',
+rows: [
+{ brand: 'Kia spec', part: 'Smartstream G2.5 GDi, 2,497 cc, 88.5 x 101.5 mm, firing order 1-3-4-2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Smartstream G2.5 GDi, 2,497 cc, 88.5 x 101.5 mm, firing order 1-3-4-2', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2026 Sorento gas Owner Manual (MQ4A), Specifications chapter, Engine table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: <b>Smartstream G2.5 GDi — displacement 152.3 cu in (2,497 cc), bore x stroke 3.5 x 4 in (88.5 x 101.5 mm), firing order 1-3-4-2, 4 cylinders inline</b>. The book\'s table prints NO output; output is from Kia\'s official 2026 Sorento specifications: <b>191 hp / 181 lb-ft</b>, on LX and S only — every higher gas trim is the Turbo (own entry). Paired with the 8-speed conventional automatic (own transmission entry). <b>2027 trap:</b> kia.com now shows the detuned 2027 car at 186 hp — do not use live kia.com Sorento pages for a 2026 car. Dimensions from the same book: length 189.6 in (4,815 mm), X-Line 189.8 in (4,820 mm), width 74.8 in (1,900 mm), wheelbase 110.8 in (2,815 mm). Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Kia Sorento 2.5L Turbo Smartstream G2.5 T-GDi (EX, SX, X-Line, X-Pro — 281 hp)',
+oemBrand: 'Kia spec', oemPart: 'Smartstream G2.5 T-GDi, 2,497 cc, 88.5 x 101.5 mm, firing order 1-3-4-2',
+rows: [
+{ brand: 'Kia spec', part: 'Smartstream G2.5 T-GDi, 2,497 cc, 88.5 x 101.5 mm, firing order 1-3-4-2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Smartstream G2.5 T-GDi, 2,497 cc, 88.5 x 101.5 mm, firing order 1-3-4-2', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2026 Sorento gas Owner Manual (MQ4A), Specifications chapter, Engine table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: <b>Smartstream G2.5 T-GDi — 152.3 cu in (2,497 cc), bore x stroke 88.5 x 101.5 mm, firing order 1-3-4-2, 4 cylinders inline</b> — identical printed dimensions to the NA engine; what splits the two cars is oil grade, coolant capacity, gearbox and plug interval, each in its own entry. Output from Kia\'s official 2026 Sorento specifications: <b>281 hp / 311 lb-ft</b>, on EX, SX, X-Line EX, X-Line SX, X-Line SX Prestige and X-Pro SX Prestige. Paired with the 8-speed wet dual-clutch transmission (own entry). <b>2027 trap:</b> kia.com now shows the 2027 turbo at 274 hp — that is not the 2026 car. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Kia Sorento 2.5L (Full Synthetic SAE 0W-20, 5.8 L / 6.13 US qt — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 — 6.13 US qt (5.8 L) drain and refill',
+rows: [
+{ brand: 'Kia spec', part: '0W-20 full synthetic motor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '0W-20 full synthetic motor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Sorento gas Owner Manual (MQ4A), Recommended lubricants and capacities table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: Smartstream G2.5 GDi — drain and refill 6.13 US qt (5.8 L), full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6.</b> Schedule (2026 gas manual maintenance chapters): oil and filter every <b>8,000 miles or 12 months</b> normal, <b>5,000 miles or 6 months</b> under severe conditions D (salt / very cold), H (towing, camping, roof cargo) or I (commercial use). <b>Trap:</b> the Turbo in the same table takes 0W-30 at the same 5.8 L fill — same volume, different grade. Never add oil additives. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Kia Sorento 2.5L Turbo (Full Synthetic SAE 0W-30, 5.8 L / 6.13 US qt — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'Full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6 — 6.13 US qt (5.8 L) drain and refill',
+rows: [
+{ brand: 'Kia spec', part: '0W-30 full synthetic motor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '0W-30 full synthetic motor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Sorento gas Owner Manual (MQ4A), Recommended lubricants and capacities table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: Smartstream G2.5 T-GDi — drain and refill 6.13 US qt (5.8 L), full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6.</b> Schedule: oil and filter every <b>8,000 miles or 12 months</b> normal, <b>5,000 miles or 6 months</b> severe (conditions D, H, I). <b>Trap:</b> identical fill volume to the NA car but a different grade — a turbo Sorento filled with 0W-20 is out of spec even with the level perfect, and third-party pages headlining 5W-30 for this car contradict the book. Never add oil additives. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Kia Sorento 2.5L (Phosphate-Based Ethylene Glycol, 9.2 L — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'Phosphate-based ethylene glycol coolant — 9.72 US qt (9.2 L)',
+rows: [
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Sorento gas Owner Manual (MQ4A), Recommended lubricants and capacities table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: Smartstream G2.5 GDi coolant 9.72 US qt (9.2 L), classification phosphate-based ethylene glycol based coolant.</b> Schedule: first coolant replacement at <b>120,000 miles or 120 months</b>, then every <b>24,000 miles or 24 months</b>. <b>Trap:</b> the NA car holds MORE coolant than the Turbo (8.4 L) — the split runs opposite to most engine pairs. Top up with deionized, distilled or soft water only, never hard water, and never alcohol- or methanol-based coolant. No bottle number is printed in the book, so none is stated. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2026, y1: 2026,
+title: 'Coolant / Antifreeze — 2026 Kia Sorento 2.5L Turbo (Phosphate-Based Ethylene Glycol, 8.4 L — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'Phosphate-based ethylene glycol coolant — 8.88 US qt (8.4 L)',
+rows: [
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene glycol coolant', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Sorento gas Owner Manual (MQ4A), Recommended lubricants and capacities table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: Smartstream G2.5 T-GDi coolant 8.88 US qt (8.4 L), phosphate-based ethylene glycol based coolant.</b> Schedule: first replacement at <b>120,000 miles or 120 months</b>, then every <b>24,000 miles or 24 months</b>. <b>Trap:</b> do not fill a turbo car to the NA car\'s 9.2 L figure. Top up with deionized, distilled or soft water only — never hard water; a different coolant type or plain water can damage electrical components per the book\'s own caution. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Kia Sorento 2.5L (8-Speed Automatic — ATF SP4M-1, 6.5 L — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.87 US qt (6.5 L)',
+rows: [
+{ brand: 'Kia spec', part: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.87 US qt (6.5 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.87 US qt (6.5 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Sorento gas Owner Manual (MQ4A), Recommended lubricants and capacities table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: automatic transmission fluid 6.87 US qt (6.5 L) — SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1, or Kia Genuine ATF SP4M-1.</b> The book warns that a non-specified fluid, even one marked compatible, can cause shift-quality deterioration, vibration and transmission failure. Schedule: the normal chart reads <b>No service required</b> for this gearbox; the severe chart calls for replacement at <b>56,000 miles</b> when conditions A, C, F, G, H, I, J or K apply. This is the NA car\'s conventional 8-speed only — the Turbo\'s wet DCT takes two completely different fluids (own entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Kia Sorento 2.5L Turbo (8-Speed Wet DCT — TWO Fluids: WET DCTF 75W Gear Oil + Hydraulic Control Oil — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'Gear oil: Kia Genuine WET DCTF 75W / WET DCT FLUID — 3.49-3.59 US qt (3.3-3.4 L); Control oil: WET DCT HYDRAULIC OIL / WET DCT HYDRAULIC CONTROL OIL — 2.59-2.64 US qt (2.45-2.5 L)',
+rows: [
+{ brand: 'Kia spec', part: 'WET DCTF 75W gear oil + WET DCT hydraulic control oil (two separate fluids)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'WET DCTF 75W gear oil + WET DCT hydraulic control oil (two separate fluids)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Sorento gas Owner Manual (MQ4A), Recommended lubricants and capacities table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: the Turbo\'s wet dual-clutch transmission takes TWO distinct fluids — gear oil 3.49-3.59 US qt (3.3-3.4 L) of Kia Genuine WET DCTF 75W or WET DCT FLUID, and control oil 2.59-2.64 US qt (2.45-2.5 L) of Kia Genuine WET DCT HYDRAULIC OIL or WET DCT HYDRAULIC CONTROL OIL.</b> Neither fluid is ATF — never fill this gearbox with the NA car\'s SP4M-1. Schedule: DCT fluid inspections at <b>32,000, 64,000 and 96,000 miles</b> on the normal chart. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Transfer Case Oil — 2026 Kia Sorento 2.5L AWD (HYPOID GEAR OIL API GL-5 SAE 75W/85 — 0.62-0.68 L, Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.65-0.72 US qt (0.62-0.68 L), AWD only',
+rows: [
+{ brand: 'Kia spec', part: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.65-0.72 US qt (0.62-0.68 L), AWD only', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.65-0.72 US qt (0.62-0.68 L), AWD only', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Sorento gas Owner Manual (MQ4A), Recommended lubricants and capacities table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: transfer case oil (AWD), Smartstream G2.5 GDi — 0.65-0.72 US qt (0.62-0.68 L), HYPOID GEAR OIL API GL-5, SAE 75W/85, SK HCT-5 GEAR OIL 75W/85 or equivalent recommended.</b> AWD cars only — FWD Sorentos have no transfer case. <b>Split trap:</b> the Turbo car\'s transfer case takes LESS (0.48-0.52 L, own entry) while the rear differential does not split. Schedule: transfer case oil inspected at the 40,000-mile / 48-month AWD service point. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2026, y1: 2026,
+title: 'Transfer Case Oil — 2026 Kia Sorento 2.5L Turbo AWD (HYPOID GEAR OIL API GL-5 SAE 75W/85 — 0.48-0.52 L, Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.51-0.55 US qt (0.48-0.52 L), AWD only',
+rows: [
+{ brand: 'Kia spec', part: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.51-0.55 US qt (0.48-0.52 L), AWD only', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.51-0.55 US qt (0.48-0.52 L), AWD only', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 Sorento gas Owner Manual (MQ4A), Recommended lubricants and capacities table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: transfer case oil (AWD), Smartstream G2.5 T-GDi — 0.51-0.55 US qt (0.48-0.52 L), HYPOID GEAR OIL API GL-5, SAE 75W/85.</b> AWD cars only. <b>Split trap:</b> the turbo car\'s case takes roughly a fifth less oil than the NA car\'s (0.62-0.68 L) — fill to the level plug, never to the other engine\'s figure. Schedule: inspected at the 40,000-mile / 48-month AWD service point. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Kia Sorento 2.5L (Set of 4 — Replace at 96,000 Miles Verified; Plug Number & Gap HELD)',
+oemBrand: 'Kia', oemPart: 'Spark plugs (set of 4, by VIN) — number and gap HELD, see companion',
+rows: [
+{ brand: 'Kia', part: 'Spark plugs (set of 4, by VIN) — number and gap HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Spark plugs (set of 4, by VIN) — number and gap HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Interval verified for 2026 (gas manual maintenance chapters): the 2.5L GDi\'s plugs are replaced at 96,000 miles</b> on the normal chart, more frequently under severe conditions A, B, F, G, H, I or K. <b>Number and gap held honestly:</b> the 2026 book\'s Specifications pages read this run print no plug part number and no gap, and none was verified from a Kia primary source for the 2026 car — so none is headlined rather than carried over on assumption (the live catalog holds MQ4 gas plug numbers for the same reason). Confirm by VIN at a Kia parts counter. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Kia Sorento 2.5L Turbo (Set of 4 — Replace at 48,000 Miles Verified; Plug Number & Gap HELD)',
+oemBrand: 'Kia', oemPart: 'Spark plugs (set of 4, by VIN) — number and gap HELD, see companion',
+rows: [
+{ brand: 'Kia', part: 'Spark plugs (set of 4, by VIN) — number and gap HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Spark plugs (set of 4, by VIN) — number and gap HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Interval verified for 2026 (gas manual maintenance chapters): the turbo\'s plugs are replaced at 48,000 miles</b> — half the NA car\'s 96,000-mile interval, the split that matters most on this engine pair; severe conditions A, B, F, G, H, I or K shorten it further. <b>Number and gap held honestly:</b> no plug part number or gap is printed in the 2026 Specifications pages read this run and none was verified from a Kia primary source for 2026, so none is headlined. Confirm by VIN. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-specs', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Kia Sorento Hybrid 1.6L Turbo (EX, X-Line SX Prestige — 227 hp Combined)',
+oemBrand: 'Kia spec', oemPart: 'Smartstream G1.6 T-GDi HEV — 1,598 cc, 10.5:1, 227 hp / 258 lb-ft combined',
+rows: [
+{ brand: 'Kia spec', part: 'Smartstream G1.6 T-GDi HEV — 1,598 cc, 10.5:1, 227 hp / 258 lb-ft combined', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Smartstream G1.6 T-GDi HEV — 1,598 cc, 10.5:1, 227 hp / 258 lb-ft combined', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified on Kia America\'s official 2026 Sorento Hybrid specifications page (kia.com), read first-hand this run: 1.6 liter turbocharged 4-cylinder with full parallel hybrid system — displacement 1,598 cc, DOHC, compression ratio 10.5:1, gasoline direct injection; permanent magnet synchronous motor 59 hp / 195 lb-ft; combined 227 hp / 258 lb-ft; 6-speed automatic; FWD or AWD.</b> EPA per Kia: FWD 37 city / 36 highway / 37 combined mpg, AWD 32 / 35 / 34. Towing 2,000 lb. Trims: EX FWD, EX AWD and the top car the release prices as SX Prestige and kia.com calls X-Line SX Prestige (same car — see the header note). <b>2027 trap:</b> the 2027 hybrid is uprated to 232 hp — not this car. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Plug-In Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 Kia Sorento Plug-In Hybrid 1.6L Turbo (EX, X-Line SX-Prestige AWD — 261 hp Combined)',
+oemBrand: 'Kia spec', oemPart: 'Smartstream G1.6 T-GDi PHEV — 261 hp / 270 lb-ft combined, AWD, 6-speed automatic',
+rows: [
+{ brand: 'Kia spec', part: 'Smartstream G1.6 T-GDi PHEV — 261 hp / 270 lb-ft combined, AWD, 6-speed automatic', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Smartstream G1.6 T-GDi PHEV — 261 hp / 270 lb-ft combined, AWD, 6-speed automatic', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified from Kia America\'s official 2026 Sorento Plug-In Hybrid specifications (kia.com compare/specs page, transcribed by Michigan City Kia from kia.com): combined output 261 hp / 270 lb-ft; engine 177 hp at 5,500 rpm / 195 lb-ft at 1,500-4,500 rpm; electric motor 91 hp at 2,100-3,300 rpm / 224 lb-ft at 0-2,100 rpm; battery lithium-ion polymer 360 V / 14 kWh; Level 2 (240 V) charging about 4 hours; AWD standard; 6-speed automatic.</b> Trims: EX and X-Line SX-Prestige, both AWD, with a combined Level 1 / Level 2 charging cable standard for 2026 (Kia America PHEV release). <b>Conflicts disclosed:</b> some dealer pages print 268 hp for this car and others print 258 lb-ft of torque — Kia\'s own page\'s 261 hp / 270 lb-ft is headlined and the others rejected. Reviews print the battery as 13.8 kWh usable against Kia\'s 14 kWh gross, and electric range as 31-32 miles against the 30 miles in manufacturer data feeds — shown here, never blended. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Kia Sorento Hybrid & Plug-In Hybrid (Full Synthetic SAE 0W-20, 4.8 L / 5.07 US qt — Verified in the 2026 (P)HEV Manual)',
+oemBrand: 'Kia spec', oemPart: 'Full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 — 5.07 US qt (4.8 L) drain and refill',
+rows: [
+{ brand: 'Kia spec', part: '0W-20 full synthetic motor oil', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '0W-20 full synthetic motor oil', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for the 2026 Sorento (P)HEV manual (book MQ4KH): the Smartstream G1.6 T-GDi HEV/PHEV takes full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6, drain and refill 5.07 US qt (4.8 L)</b> — one fill for both the Hybrid and the Plug-In Hybrid. Schedule matches the gas book: oil and filter every <b>8,000 miles or 12 months</b> normal, <b>5,000 miles or 6 months</b> severe (conditions D, H, I). Level check per the hybrid book: warm engine, off, <b>wait 15 minutes</b>, read between F and L. <b>Trap:</b> the electrified fill is over a quart smaller than the gas cars\' 5.8 L — never fill a hybrid to the gas figure. Never add oil additives. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Kia Sorento Hybrid & Plug-In Hybrid (Cartridge 26350-2M000 — Carried from the Live Catalog\'s Maker-Verified MQ4 Entry)',
+oemBrand: 'Kia', oemPart: '26350-2M000 cartridge service kit',
+rows: [
+{ brand: 'Kia', part: '26350-2M000 cartridge service kit', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: '26350-2M000 cartridge service kit', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the 2026 (P)HEV owner\'s manual prints no oil-filter part number, so this entry carries <b>26350-2M000</b> from this catalog\'s live 2024-2025 Sorento Hybrid entry, where it is verified by name in WIX WL10473 application data for the facelift Sorento Hybrid and Plug-In Hybrid — the 2026 car is the same MQ4 hardware, but the number is labelled carried, not 2026-book-verified; confirm by VIN. Cartridge service kit — drain the housing cap first; the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L cars\' 26350-2S000 cartridge does NOT fit this engine. Changed with the oil at every 8,000-mile / 12-month service (5,000 / 6 severe). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Kia Sorento Hybrid & Plug-In Hybrid (28113-L5100 — Carried from the Live Catalog\'s 2024-2025 Hybrid Entry)',
+oemBrand: 'Kia', oemPart: '28113-L5100',
+rows: [
+{ brand: 'Kia', part: '28113-L5100', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: '28113-L5100', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the 2026 (P)HEV manual prints no air-filter part number; <b>28113-L5100</b> is carried from this catalog\'s live 2024-2025 Sorento Hybrid entry — the hybrid-only element for the facelift MQ4 — and is labelled carried for 2026, not book-verified; confirm by VIN and match the panel that comes out of the airbox. <b>Trap:</b> the gas cars\' 28113-L1000 does NOT fit the hybrid intake. Schedule (2026 (P)HEV manual): inspect at every service, replace at <b>24,000 miles</b>, and again at 48,000 miles with the brake fluid and plugs. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Transmission Fluid — 2026 Kia Sorento Hybrid & Plug-In Hybrid (6-Speed Automatic — ATF SP4M-1, 6.0 L, Verified in the (P)HEV Manual)',
+oemBrand: 'Kia spec', oemPart: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.34 US qt (6.0 L)',
+rows: [
+{ brand: 'Kia spec', part: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.34 US qt (6.0 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'ATF SP4M-1 (SK / MICHANG / S-OIL / Kia Genuine) — 6.34 US qt (6.0 L)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for the 2026 Sorento (P)HEV manual (book MQ4KH): the hybrid 6-speed automatic takes 6.0 L of SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1</b> — the same fluid family as the gas NA car\'s 8-speed, in a different gearbox with the traction motor integrated; the two transmissions share no other parts. Schedule: <b>No service required</b> on the normal chart; severe use (conditions A, C, F, G, H, I, J or K) calls for replacement at <b>56,000 miles</b>. The book warns a non-specified fluid can cause shift deterioration and transmission failure. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Engine Coolant — 2026 Kia Sorento Hybrid & Plug-In Hybrid (Phosphate-Based Ethylene Glycol, Approx 7.9 L — Verified in the (P)HEV Manual)',
+oemBrand: 'Kia spec', oemPart: 'Phosphate-based ethylene glycol coolant — approx 7.9 L (engine circuit)',
+rows: [
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene glycol coolant — approx 7.9 L (engine circuit)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Phosphate-based ethylene glycol coolant — approx 7.9 L (engine circuit)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for the 2026 Sorento (P)HEV manual (book MQ4KH): engine coolant approx 7.9 L, phosphate-based ethylene glycol</b> — the ENGINE circuit only; the inverter has its own separate loop and entry, and the two are never topped up as one system. Schedule: first engine-coolant replacement at <b>120,000 miles or 120 months</b>, then every <b>24,000 miles or 24 months</b> — the same timing as the gas cars. A different type of coolant, or water, may damage electrical components per the book. Top up with deionized or soft water only. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ev-system-coolant', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Inverter Coolant — 2026 Kia Sorento Hybrid (1.9 L) & Plug-In Hybrid (6.8 L, Dealer Service) — Verified in the (P)HEV Manual',
+oemBrand: 'Kia spec', oemPart: 'Inverter coolant — HEV 1.9 L (2.01 US qt) phosphate-based ethylene glycol; PHEV 6.8 L (7.19 US qt), classification per Kia dealer',
+rows: [
+{ brand: 'Kia spec', part: 'Inverter coolant — HEV 1.9 L (2.01 US qt) phosphate-based ethylene glycol; PHEV 6.8 L (7.19 US qt), classification per Kia dealer', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Inverter coolant — HEV 1.9 L (2.01 US qt) phosphate-based ethylene glycol; PHEV 6.8 L (7.19 US qt), classification per Kia dealer', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for the 2026 Sorento (P)HEV manual (book MQ4KH): inverter coolant HEV 1.9 L of the same phosphate-based ethylene glycol family; PHEV 6.8 L, with the book printing NO owner classification for the PHEV loop — its line reads \'Contact an authorized Kia dealer\'.</b> The service split is the trap: the <b>HEV</b> inverter coolant is first replaced at <b>120,000 miles or 120 months</b>, then every 24,000 miles or 24 months, while the <b>PHEV</b> loop is replaced every <b>32,000 miles or 36 months</b> and is dealer-handled. A \'Refill inverter coolant\' cluster message means the loop is low — top up the HEV with deionized or soft water only, never hard water; PHEV owners go to the dealer. Never mix this loop with the engine coolant circuit (own entry). Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Spark Plugs — 2026 Kia Sorento Hybrid & Plug-In Hybrid (Set of 4 — 18875-08085 Carried; Replace at 48,000 Miles Verified)',
+oemBrand: 'Kia', oemPart: '18875-08085 — set of 4 (carried, see companion); gap HELD',
+rows: [
+{ brand: 'Kia', part: '18875-08085 — set of 4 (carried, see companion); gap HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: '18875-08085 — set of 4 (carried, see companion); gap HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Interval verified for 2026 ((P)HEV manual schedule): plugs replaced at 48,000 miles</b> on the normal chart, more frequently under severe conditions A, B, F, G, H, I or K. <b>Number carried, stated plainly:</b> the (P)HEV manual prints no plug number; <b>18875-08085</b> is carried from this catalog\'s live 2024-2025 Sorento Hybrid spark-plug entry for the same 1.6 T-GDi hybrid engine — labelled carried for 2026, confirm by VIN before ordering. <b>Gap held:</b> no gap figure was verified for 2026, so none is claimed. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Hybrid Traction Battery — 2026 Kia Sorento Hybrid (270 V) & Plug-In Hybrid (360 V, 14 kWh) — Service Numbers HELD',
+oemBrand: 'Kia spec', oemPart: 'HEV: lithium-ion polymer, 270 V, 6 Ah; PHEV: lithium-ion polymer, 360 V, 14 kWh — service part numbers HELD',
+rows: [
+{ brand: 'Kia spec', part: 'HEV: lithium-ion polymer, 270 V, 6 Ah; PHEV: lithium-ion polymer, 360 V, 14 kWh — service part numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'HEV: lithium-ion polymer, 270 V, 6 Ah; PHEV: lithium-ion polymer, 360 V, 14 kWh — service part numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Electrified cars only. <b>Verified: the Hybrid\'s pack is lithium-ion polymer at 270 V / 6 Ah (Kia America\'s official 2026 Sorento Hybrid specifications, kia.com) and the Plug-In Hybrid\'s is lithium-ion polymer at 360 V / 14 kWh (Kia\'s 2026 PHEV specifications).</b> <b>Disclosed disagreement:</b> kia.com prints the HEV pack\'s energy as \'1 kWh\' while secondary sources print 1.49-1.6 kWh, and reviews print the PHEV pack as 13.8 kWh usable against Kia\'s 14 kWh gross — both splits are shown, neither is blended. <b>Service numbers held:</b> no traction-battery part number is printed in the sources read this run, so none is headlined. Traction-battery work is dealer / high-voltage-specialist work — orange-cable precautions, no DIY pack service. The 12V battery is a separate part (own entry). Grey rows.'
+},
+{
+partId: 'drive-belt', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'HSG Belt — 2026 Kia Sorento Hybrid & Plug-In Hybrid (Replace at 64,000 Miles / 48 Months Verified; Belt Number HELD)',
+oemBrand: 'Kia', oemPart: 'Hybrid starter-generator (HSG) belt (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia', part: 'Hybrid starter-generator (HSG) belt (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Hybrid starter-generator (HSG) belt (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Electrified cars only — this is the <b>hybrid starter and generator (HSG) belt</b>, not a conventional serpentine accessory belt: the 1.6 hybrid has no alternator or engine-driven starter in the gas-car sense. <b>Schedule verified for 2026 ((P)HEV manual): the HSG belt is inspected at every 8,000-mile / 12-month service and replaced at 64,000 miles or 48 months</b>; severe conditions B, C, D, E, I or K pull replacement forward to 30,000 miles or 24 months with inspections every 5,000 miles or 6 months. <b>Belt number held:</b> no belt part number is printed in the sources read this run — confirm by VIN. A worn HSG belt is a no-start / no-charge fault on this car, not a squeal to ignore. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Transfer Case Oil — 2026 Kia Sorento Hybrid & Plug-In Hybrid AWD (HYPOID GEAR OIL API GL-5 SAE 75W/85 — 0.62-0.68 L, Verified in the (P)HEV Manual)',
+oemBrand: 'Kia spec', oemPart: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.62-0.68 L, AWD only',
+rows: [
+{ brand: 'Kia spec', part: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.62-0.68 L, AWD only', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.62-0.68 L, AWD only', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for the 2026 Sorento (P)HEV manual (book MQ4KH): transfer case oil (AWD) 0.62-0.68 L, HYPOID GEAR OIL API GL-5, SAE 75W/85</b> — the same capacity the gas book prints for the NA 2.5L car, NOT the turbo gas car\'s smaller 0.48-0.52 L case; fill to the level plug and never borrow the turbo figure. AWD cars only (every PHEV is AWD; Hybrids are FWD or AWD). Schedule: inspected at the 40,000-mile / 48-month AWD service point, with the rear differential oil (own entry). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Kia Sorento Hybrid & Plug-In Hybrid (235/55R19 — Verified in the 2026 (P)HEV Manual; Pressure & Lug Torque HELD)',
+oemBrand: 'Kia spec', oemPart: '235/55R19 (Hybrid & Plug-In Hybrid fitment)',
+rows: [
+{ brand: 'Kia spec', part: '235/55R19 (Hybrid & Plug-In Hybrid fitment)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '235/55R19 (Hybrid & Plug-In Hybrid fitment)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for the 2026 Sorento (P)HEV manual: both electrified cars run 235/55R19 front and rear</b> — the Hybrid EX rides on 19-inch alloys per Kia\'s specifications and the X-Line cars wear black 19-inch wheels per the Kia releases. <b>Trap:</b> this 19-inch size belongs to the electrified cars — the 2026 GAS book\'s tire table has no 19-inch fitment (17 / 18 / 20 only, own entry), so never sell a gas-car owner a 19 by year alone or an electrified owner a gas size. <b>Held honestly:</b> the (P)HEV book\'s pressure and lug-torque figures were not read first-hand this run, so none are headlined here — the door-jamb placard on the car governs pressure, and the gas book\'s 79-94 lbf·ft torque is a lead only, not a hybrid figure. Rotation every 8,000 miles or 12 months per the hybrid book. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Kia Sorento Gas 2.5L / 2.5L Turbo (Cartridge 26350-2S000 — Carried from the Live Catalog\'s Maker-Verified MQ4 Entry)',
+oemBrand: 'Kia', oemPart: '26350-2S000 cartridge service kit (current kit 26350-2S001)',
+rows: [
+{ brand: 'Kia', part: '26350-2S000 cartridge service kit (current kit 26350-2S001)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: '26350-2S000 cartridge service kit (current kit 26350-2S001)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Gas cars only (the hybrid takes 26350-2M000, own entry). <b>Carried, stated plainly:</b> the 2026 gas manual prints no oil-filter part number; <b>26350-2S000</b> (current kit 26350-2S001) is carried from this catalog\'s live MQ4 Sorento entries, where it is verified by name in ECOGARD maker data for the 2.5L Sorento — labelled carried for 2026, not book-verified; confirm by VIN. Cartridge service kit, not a spin-on — drain the housing cap first. <b>Traps:</b> the old Sorento\'s spin-on 26300-35505 and the 3.3L kits do NOT fit this car. Changed with the oil at every 8,000-mile / 12-month service (5,000 / 6 severe). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Engine Air Filter — 2026 Kia Sorento Gas 2.5L / 2.5L Turbo (28113-L1000 — Carried from the Live Catalog\'s MQ4 Entry)',
+oemBrand: 'Kia', oemPart: '28113-L1000',
+rows: [
+{ brand: 'Kia', part: '28113-L1000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: '28113-L1000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Gas cars only (the hybrid takes 28113-L5100, own entry). <b>Carried, stated plainly:</b> the 2026 gas manual prints no air-filter part number; <b>28113-L1000</b> is carried from this catalog\'s live MQ4 Sorento entries for both 2.5L gas engines — labelled carried for 2026; confirm by VIN and match the panel that comes out of the airbox. Schedule (2026 gas manual): inspect at every service, replace at <b>24,000 miles</b>, and again at 48,000 miles with the brake fluid. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'cabin-air-filter', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Cabin Air Filter — 2026 Kia Sorento, All Powertrains (97133-L1000 — Carried; Replace at 16,000 Miles Verified)',
+oemBrand: 'Kia', oemPart: '97133-L1000',
+rows: [
+{ brand: 'Kia', part: '97133-L1000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: '97133-L1000', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'One filter for the whole 2026 lineup, gas, Hybrid and Plug-In Hybrid. <b>Carried, stated plainly:</b> neither 2026 manual prints a cabin-filter part number; <b>97133-L1000</b> is carried from this catalog\'s live MQ4 Sorento entries, where it serves every powertrain — labelled carried for 2026; confirm by VIN. <b>Schedule verified for 2026 (both manuals):</b> inspect at the first service, <b>replace at 16,000 miles</b>, then every 16,000 miles after (32,000, 48,000 and so on). Behind the glove box — no tools beyond the stops. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Rear Differential Oil — 2026 Kia Sorento AWD, All Powertrains (HYPOID GEAR OIL API GL-5 SAE 75W/85 — 0.53-0.63 L, Verified in Both 2026 Manuals)',
+oemBrand: 'Kia spec', oemPart: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.56-0.66 US qt (0.53-0.63 L), AWD only',
+rows: [
+{ brand: 'Kia spec', part: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.56-0.66 US qt (0.53-0.63 L), AWD only', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) — 0.56-0.66 US qt (0.53-0.63 L), AWD only', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in BOTH 2026 manuals: the gas book (MQ4A) prints rear differential oil (AWD) 0.56-0.66 US qt (0.53-0.63 L), HYPOID GEAR OIL API GL-5, SAE 75W/85 with SK HCT-5 GEAR OIL 75W85 or equivalent recommended, and the (P)HEV book (MQ4KH) prints the same 0.53-0.63 L</b> — unlike the transfer case, the rear differential does NOT split by engine anywhere in the 2026 lineup. AWD cars only. Schedule: inspected at the 40,000-mile / 48-month AWD service point. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Brake Fluid — 2026 Kia Sorento, All Powertrains (DOT 4 — Verified in Both 2026 Manuals; Replace at 48,000 Miles / 48 Months)',
+oemBrand: 'Kia spec', oemPart: 'Brake fluid DOT 4 — as required',
+rows: [
+{ brand: 'Kia spec', part: 'Brake fluid DOT 4 — as required', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Brake fluid DOT 4 — as required', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in both 2026 manuals: the gas book\'s lubricants table prints brake fluid DOT 4, as required, and the (P)HEV book likewise specifies DOT 4.</b> Schedule (both books): inspect at every 8,000-mile / 12-month service, <b>replace every 48,000 miles or 48 months</b>. Never mix brake fluid types, use a fresh sealed container, and keep it off painted surfaces. The electrified cars\' regenerative braking does not change the fluid specification. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'fuel', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Kia Sorento, All Powertrains (Unleaded 87 AKI / RON 91 or Higher — Tanks: Gas & Hybrid 67 L, PHEV 47 L — Verified in the 2026 Manuals)',
+oemBrand: 'Kia spec', oemPart: 'Unleaded gasoline, (R+M)/2 87 (RON 91) or higher — tank 67 L gas & HEV / 47 L PHEV',
+rows: [
+{ brand: 'Kia spec', part: 'Unleaded gasoline, (R+M)/2 87 (RON 91) or higher — tank 67 L gas & HEV / 47 L PHEV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Unleaded gasoline, (R+M)/2 87 (RON 91) or higher — tank 67 L gas & HEV / 47 L PHEV', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 gas book\'s Fuel requirements page, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: unleaded fuel only, pump octane (R+M)/2 of 87 (RON 91) or higher; gasohol up to 15 percent ethanol is allowed; NO methanol in any amount; E85 is NOT compatible; TOP TIER detergent gasoline recommended, and if it is not used regularly, one bottle of fuel additive every 8,000 miles (13,000 km).</b> The same 87-octane requirement covers the Hybrid and PHEV (Kia\'s specifications). Tanks: <b>gas and Hybrid 67 L (17.7 US gal); Plug-In Hybrid 47 L (12.4 US gal)</b> — the PHEV\'s smaller tank is the range trap on road trips. <b>Book rounding disclosed:</b> the lubricants table prints the gas tank as \'17 US gal. (67 L)\' — 67 L is 17.7 gal, and the litre figure governs. Tighten the filler cap until it clicks once or the Check Engine light can come on. Grey rows.'
+},
+{
+partId: 'tire', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Tires — 2026 Kia Sorento Gas (235/65R17 / 235/60R18 / 255/45R20 — 35 psi, Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: '235/65R17 104H / 235/60R18 103H / 255/45R20 105V — 2.4 bar (35 psi, 240 kPa)',
+rows: [
+{ brand: 'Kia spec', part: '235/65R17 104H / 235/60R18 103H / 255/45R20 105V — 2.4 bar (35 psi, 240 kPa)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: '235/65R17 104H / 235/60R18 103H / 255/45R20 105V — 2.4 bar (35 psi, 240 kPa)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Gas cars only — the electrified cars run 235/55R19 (own entry). <b>Verified in the 2026 gas Owner Manual (MQ4A), Tires and wheels table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: 235/65R17 (load index 104, H) on 7.0J x 17, 235/60R18 (103, H) on 7.5J x 18, 255/45R20 (105, V) on 8.5J x 20 — every fitment at 2.4 bar (35 psi, 240 kPa) front and rear.</b> There is NO 19-inch gas fitment in the 2026 book — the 19-inch size in older combined listings belongs to the Hybrid / PHEV. The door-jamb placard on the individual car governs. AWD cars: keep all four tires the same brand, size and wear level. Rotate every 8,000 miles or 12 months. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Spare Tire — 2026 Kia Sorento Gas (Compact Spare T135/90D17 at 60 psi, If Equipped — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'Compact spare T135/90D17 on 4B x 17 steel wheel — 4.2 bar (60 psi, 420 kPa), if equipped',
+rows: [
+{ brand: 'Kia spec', part: 'Compact spare T135/90D17 on 4B x 17 steel wheel — 4.2 bar (60 psi, 420 kPa), if equipped', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Compact spare T135/90D17 on 4B x 17 steel wheel — 4.2 bar (60 psi, 420 kPa), if equipped', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 gas Owner Manual (MQ4A), Tires and wheels table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: compact spare tire (steel wheel, if equipped) T135/90D17 on 4B x 17, load index 104, speed symbol M, at 4.2 bar (60 psi, 420 kPa).</b> \'If equipped\' is the book\'s own wording — some cars carry a tire mobility kit instead, so check the well before selling a spare. The electrified cars\' spare fitment was not verified from the (P)HEV book this run — check the individual car. Temporary spares are speed- and distance-limited; check its pressure at every service. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Wheel Lug Nuts & Torque — 2026 Kia Sorento (79-94 lbf·ft / 107-127 N·m — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'Wheel lug nut torque 11-13 kgf·m (79-94 lbf·ft, 107-127 N·m)',
+rows: [
+{ brand: 'Kia spec', part: 'Wheel lug nut torque 11-13 kgf·m (79-94 lbf·ft, 107-127 N·m)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Wheel lug nut torque 11-13 kgf·m (79-94 lbf·ft, 107-127 N·m)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 gas Owner Manual (MQ4A), Tires and wheels table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: wheel lug nut torque 11-13 kgf·m (79-94 lbf·ft, 107-127 N·m)</b> — one figure for every gas fitment, 17, 18 and 20 inch. Torque in a star pattern and recheck after the first miles. The (P)HEV book\'s torque figure was not read first-hand this run, so this entry is headlined on the gas book; electrified owners confirm against their own book or placard. No lug-nut part number is printed in the book, so none is stated. Grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: '12V Battery — 2026 Kia Sorento (H6 / Group 48 AGM Carried — Plus the NEW 12V Parking Lithium Auxiliary Battery, Verified in the 2026 Manual)',
+oemBrand: 'Kia', oemPart: '12V battery (each) — H6 (48) AGM, 760 CCA carried; group/CCA not printed in the 2026 book',
+rows: [
+{ brand: 'Kia', part: '12V battery (each) — H6 (48) AGM, 760 CCA carried; group/CCA not printed in the 2026 book', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: '12V battery (each) — H6 (48) AGM, 760 CCA carried; group/CCA not printed in the 2026 book', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the 2026 books print no 12V group size, CCA or part number in the pages read this run, so the starting battery is carried from this catalog\'s live MQ4 Sorento entries — <b>H6 (BCI Group 48) AGM, 760 CCA</b> — labelled carried for 2026; match the battery fitted to the car and confirm by VIN. <b>New for this generation, verified in the 2026 gas book:</b> the car ALSO carries a separate <b>12V Parking lithium battery</b> — an additional lithium auxiliary battery that keeps parked functions (OTA updates, after-blow, connected services) powered; if it detects an abnormality such as high temperature or overcharging, the cluster shows a warning and the book directs inspection by an authorized Kia dealer. It is not the starting battery and not the hybrid traction battery (own entries). Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Key Fob (Smart Key) Battery — 2026 Kia Sorento (CR2032 — Carried from the Live Catalog\'s MQ4 Entries)',
+oemBrand: 'Kia spec', oemPart: 'CR2032 3V lithium coin cell',
+rows: [
+{ brand: 'Kia spec', part: 'CR2032 3V lithium coin cell', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'CR2032 3V lithium coin cell', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried, stated plainly:</b> the smart-key battery page of the 2026 books was not among the pages read first-hand this run, so <b>CR2032</b> is carried from this catalog\'s live MQ4 Sorento entries (2021-2025 and the 2025 depth batch, where it was verified in the 2025 book\'s Features chapter) — labelled carried for 2026. Open the fob on the car and match the cell stamped in it before buying; a wrong-thickness cell causes intermittent no-start complaints. The fob also carries a detachable mechanical key for a dead-battery door entry. Grey rows.'
+},
+{
+partId: 'fuses-relays', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Fuses — 2026 Kia Sorento, All Powertrains (2 or 3 Panels; Blade / Cartridge / Multi Fuse — Verified in the 2026 Manual; Ratings by Panel Label)',
+oemBrand: 'Kia spec', oemPart: 'Fuses (each, by position) — ratings by panel label',
+rows: [
+{ brand: 'Kia spec', part: 'Fuses (each, by position) — ratings by panel label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Fuses (each, by position) — ratings by panel label', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 gas Owner Manual (MQ4A), Fuses page, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: the vehicle has 2 (or 3) fuse panels — one in the driver-side panel bolster and the others in the engine compartment near the battery — and uses 3 kinds of fuses: blade type for lower amperage ratings, cartridge type and multi fuse for higher ratings</b> (the page also figures a high-voltage fuse). The (P)HEV book describes the same 2-or-3-panel layout. Ratings live on the panel label of the individual car — never replace a fuse with a different rating, never with wire or foil, and use the puller in the engine-compartment box. No per-position amperage table is printed in the book, so none is claimed. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant & Compressor Oil — 2026 Kia Sorento Gas (R-1234yf, 575 +/- 25 g Front / 800 +/- 25 g Front+Rear; PAG Oil — Verified in the 2026 Owner\'s Manual)',
+oemBrand: 'Kia spec', oemPart: 'R-1234yf — 575 +/- 25 g front A/C, 800 +/- 25 g front+rear; PAG compressor lubricant 100 +/- 10 / 190 +/- 10',
+rows: [
+{ brand: 'Kia spec', part: 'R-1234yf — 575 +/- 25 g front A/C, 800 +/- 25 g front+rear; PAG compressor lubricant 100 +/- 10 / 190 +/- 10', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'R-1234yf — 575 +/- 25 g front A/C, 800 +/- 25 g front+rear; PAG compressor lubricant 100 +/- 10 / 190 +/- 10', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 gas Owner Manual (MQ4A), Air conditioning system table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp: refrigerant R-1234yf — FRONT A/CON 575 +/- 25, FRONT + REAR A/CON 800 +/- 25; compressor lubricant PAG — 100 +/- 10 front, 190 +/- 10 front+rear</b> (figures as printed in the book\'s table). Sorentos are three-row cars — most carry the front+rear system and the larger charge; confirm against the underhood refrigerant label on the car itself before charging. The (P)HEV book\'s A/C table was not read first-hand this run, so electrified cars are confirmed by their underhood label, never by this entry alone. Never mix refrigerants or oils. Grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Exterior & Interior Bulbs — 2026 Kia Sorento Gas (2026 Bulb Table Verified — LED Headlights; Rear Type A 21/5W, P21W, W5W; Back-Up W16W)',
+oemBrand: 'Kia spec', oemPart: 'Rear Type A: stop/tail 21/5W, turn P21W, side marker W5W; back-up W16W; license W5W; interior W10W / festoon — headlights LED, no bulb',
+rows: [
+{ brand: 'Kia spec', part: 'Rear Type A: stop/tail 21/5W, turn P21W, side marker W5W; back-up W16W; license W5W; interior W10W / festoon — headlights LED, no bulb', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Rear Type A: stop/tail 21/5W, turn P21W, side marker W5W; back-up W16W; license W5W; interior W10W / festoon — headlights LED, no bulb', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified in the 2026 gas Owner Manual (MQ4A), Bulb wattage table, read first-hand on Kia\'s official ownersmanual.kia.com webhelp:</b> front lamps are <b>LED on both Type A and Type B</b> (high, low, position/DRL, fog, side marker; Type B adds an auxiliary low beam and LED turn signals) — there is NO replaceable headlight bulb; headlight assemblies are serviced whole, by VIN, numbers held. Rear Type A (bulb type): <b>stop and tail 21/5W, turn signal P21W 21W, side marker W5W</b>; Type B rear is LED. <b>Back-up lamps W16W 16W</b> (one line, both types). License plate <b>W5W 5W</b>. Interior bulb types: map WEDGE (W10W) 10W, room FESTOON 10W, vanity FESTOON 5W / BULB 5W, glove box W5W 5W, luggage FESTOON 8W. <b>Disclosed drift vs the 2025 gas book:</b> the 2026 table as read prints NO front turn-signal row for Type A (the 2025 gas book printed a PY28/8W front turn bulb) and no Type B P21W back-up option — the 2026 book wins for 2026; if a 2026 Type A car presents a front turn bulb, match what comes out and confirm by VIN rather than ordering the 2025 figure. The (P)HEV book\'s bulb table differs in pagination and was not borrowed. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Kia Sorento — HELD (No Blade Sizes or Numbers Verified for 2026)',
+oemBrand: 'Kia', oemPart: 'HELD — see companion',
+rows: [
+{ brand: 'Kia', part: 'HELD — see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no wiper blade lengths or part numbers for the 2026 Sorento were verified from a Kia primary source this run — the 2026 books\' wiper pages read print no sizes — so none are headlined and earlier-year MQ4 sizes are not copied forward on assumption. Measure the blades fitted to the car (driver, passenger and rear) and match them. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-pads', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Kia Sorento — HELD (No Pad Number Verified; Hybrid Disc Size Verified at 12.8 in)',
+oemBrand: 'Kia', oemPart: 'Front brake pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia', part: 'Front brake pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Front brake pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no front pad part number was verified from a Kia primary source for the 2026 car this run, so none is headlined. What is verified: the Hybrid\'s brakes are <b>12.8 in ventilated front discs and 12.8 in solid rear discs</b> (Kia America\'s official 2026 Sorento Hybrid specifications) — gas-car disc sizes were not verified this run, and pads follow the rotor and caliper, so a pad set is never sold by year alone across the gas / hybrid split. Confirm by VIN and match the pads that come off. Brake fluid is DOT 4 (own entry). Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-pads', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
+title: 'Rear Brake Pads — 2026 Kia Sorento (Electric Parking Brake) — HELD (No Pad Number Verified)',
+oemBrand: 'Kia', oemPart: 'Rear brake pads (axle set, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia', part: 'Rear brake pads (axle set, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Rear brake pads (axle set, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear pad part number was verified from a Kia primary source for the 2026 car this run. The 2026 Sorento uses an <b>electronic parking brake with auto-hold</b> (Kia specifications) — rear caliper pistons must be wound back in service mode, never forced. Hybrid rear discs are 12.8 in solid (Kia\'s 2026 Hybrid specifications); gas-car rear hardware was not verified this run. Confirm the pad set by VIN and match what comes off. Grey rows are placeholders only.'
+}
+], [16,17,157,158,159,160,161,162,163,164,543,544,545,874,1875,1876,1877,4599,4600,4601,4602,4603,4604,4605,4606,4607,4608,4609,8598,8599,8600,8601,8602,8603,8604,8605,8606,8607,8608,8609,8610,8611,8612,8613,8614,8615,8616,8617,14989,14990,14991,14992,14993,14994,14995,14996,14997,14998,14999,15000,15001,15002,15003,15004,15005,15006,15007,15008,15009,15010,15011,15012,15013,15014,15015,15016,15017,15018,15019,15020,15021,15022,15023,15024,15025,16929,16930,16931,16932,16933,16934,16935,16936,16937,16938,16939,16940,16941,16942,16943,16944,16945,16946,16947,16948,16949,16950,16951,16952,16953,16954,16955,16956,16957,16958,16959,16960,16961,16962,16963,16964,16965,16966,16967,16968,16969,16970]);

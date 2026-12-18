@@ -1,0 +1,905 @@
+RPF_REGISTER("g|106", [
+{
+partId: 'oil-filter', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2018,
+title: 'Oil Filter (Cartridge) — 2018 Volkswagen Tiguan (2.0L TSI)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
+rows: [
+{ brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+HU+6013+z+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Cartridge filter. Volkswagen of America\'s own fluid/capacity chart names <b>06K-115-562</b> for the 2018 Tiguan 2.0L Turbo (DGUA); MANN\'s catalog verifies its HU 6013 z cartridge for the Tiguan 2.0 TSI. Scoped to 2018 only — the 2019–2024 filter number is held until the VW catalog confirms the supersession.'
+},
+{
+partId: 'oil-filter', make: 'Volkswagen', model: 'Atlas', engine: '2.0L Turbo', y0: 2018, y1: 2021,
+title: 'Oil Filter — 2018–2021 Volkswagen Atlas (2.0L Turbo)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+{ brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K+115+562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Cartridge element — VW <b>06K 115 562</b>. Some VW chart printings show \'562L\' — that suffix flips within single model years and no orderable 562L part exists in the VW catalog or any maker cross; it is a charting artifact, not a split. MANN HU 6013 z first pick. <b>Traps:</b> the Tiguan\'s build-date filter 06L-115-562-B and MANN HU 6002 z do NOT apply to the Atlas.'
+},
+{
+partId: 'oil-filter', make: 'Volkswagen', model: 'Atlas Cross Sport', engine: '2.0L Turbo', y0: 2020, y1: 2021,
+title: 'Oil Filter — 2020–2021 Volkswagen Atlas Cross Sport (2.0L Turbo)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+{ brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K+115+562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Cartridge element — VW <b>06K 115 562</b> from the combined \'Atlas / Atlas Cross Sport\' charts (2021 reads it plainly; the 2020 chart\'s \'562L\' is the same charting artifact resolved on the Atlas — no orderable 562L exists). MANN HU 6013 z first pick. <b>Trap:</b> the Tiguan\'s 06L-115-562-B does NOT apply here.'
+},
+{
+partId: 'oil-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2015, y1: 2018,
+title: 'Oil Filter (Cartridge) — 2015–2018 Volkswagen Golf GTI (2.0L Turbo, CXCA/CXCB)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+{ brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Volkswagen+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'CARTRIDGE element — Volkswagen <b>06K 115 562</b>, verified for the GTI by name in VW of America\'s 2017 and 2018 Golf/GTI charts. Oil: VW 502 00 synthetic 5W-40/5W-30, 6.0 qt. MANN <b>HU 6013 z</b> names the GTI in MANN\'s own application guide — Amazon row first. <b>Warnings:</b> unlike the Tiguan, the GTI has NO 2018 build-date split — its split is the 2019 engine change; the base Golf 1.4T\'s spin-on 04E 115 561 H does NOT fit.'
+},
+{
+partId: 'oil-filter', make: 'Volkswagen', model: 'Passat', engine: '1.8L Turbo', y0: 2016, y1: 2017,
+title: 'Oil Filter — 2016–2017 Volkswagen Passat (1.8T)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+{ brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11784+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Cartridge element — VW <b>06K-115-562</b> on every Passat chart (the 2016 chart\'s \'06K115408\' line is the housing-cap number block; the 2017 chart prints 562 for the identical engines). MANN HU 6013 z Amazon first, as on every 06K-115-562 entry. Oil: VW 502 00, 5W-40/5W-30, 5.5 L (5.7 qt). <b>Trap:</b> there is NO build-date split on this car — 06L-115-562-B is the Tiguan/DKFA number and does NOT belong here.'
+},
+{
+partId: 'oil-filter', make: 'Volkswagen', model: 'Passat', engine: '2.0L Turbo', y0: 2018, y1: 2021,
+title: 'Oil Filter — 2018–2021 Volkswagen Passat (2.0T)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+{ brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11784+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Cartridge element — VW <b>06K-115-562</b>; the filter never changed on this car, only the oil spec did (2018: VW 502 00 5W-40/5W-30; 2019–2021: VW 508 00 0W-20). Capacity 5.7 L (6.0 qt). MANN HU 6013 z Amazon first. <b>Trap:</b> 06L-115-562-B — the post-split Tiguan number that aggregator sites claim for the Passat — appears on NO Passat chart; do not use it.'
+},
+{
+partId: 'oil-filter', make: 'Volkswagen', model: 'Golf', engine: '1.8L Turbo', y0: 2015, y1: 2018,
+title: 'Oil Filter — 2015–2018 Volkswagen Golf (1.8T)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '06K-115-562',
+rows: [
+{ brand: 'MANN-FILTER', part: 'HU 6013 z', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
+{ brand: 'Volkswagen (OEM)', part: '06K-115-562', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=VW+06K-115-562+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10024', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10024+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH11784', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11784+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Cartridge element — VW <b>06K-115-562</b> from the 1.8L sections of VW\'s own Golf charts (engines CXBA/CXBB) — verified for the base Golf itself, not borrowed from the GTI, even though the number coincides. MANN HU 6013 z Amazon first. Oil: VW 502 00 synthetic.'
+}
+], [256,480,517,635,716,717,734]);
+RPF_REGISTER("g|108", [
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '2.7L EcoBoost', y0: 2015, y1: 2020,
+title: 'Oil Filter (Cartridge) — 2015–2020 Ford F-150 (2.7L EcoBoost)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WL10050', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A (FT4Z-6731-A)', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2062-A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH11955', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'CARTRIDGE element on top of the engine (not a spin-on). Ford’s owner’s-manual Motorcraft tables list <b>FL-2062</b> for the 2.7L EcoBoost in 2015, 2018 and 2020; Ford now sells it as <b>FL-2062-A</b> (Ford FT4Z-6731-A). <b>Do NOT use FL-500-S</b> — that spin-on fits the 3.5L/5.0L/3.3L trucks, not the 2.7L.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'Bronco', engine: '2.7L EcoBoost', y0: 2021, y1: 2024,
+title: 'Oil Filter — 2021–2024 Ford Bronco (2.7L EcoBoost)',
+oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WL10050', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A (FT4Z-6731-A)', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FL-2062-A+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CH11955', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CH11955+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'CARTRIDGE element on top of the engine — Motorcraft <b>FL-2062-A</b> (Ford FT4Z-6731-A) in every Bronco manual 2021–2024 for the 2.7L; the manuals print the -A suffix from 2021 on. Rows mirror this catalog\'s F-150 2.7L entry for the same filter. <b>Trap:</b> FL-910-S (the 2.3L\'s spin-on) and FL-500-S do NOT fit this engine.'
+},
+{
+partId: 'oil-filter', make: 'Lincoln', model: 'Nautilus', engine: '2.7L EcoBoost', y0: 2019, y1: 2023,
+title: 'Oil Filter — 2019–2023 Lincoln Nautilus (2.7L EcoBoost)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WL10050', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
+{ brand: 'Motorcraft (OEM)', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CARTRIDGE — Nautilus manuals (2021/2023 read directly) and the WIX guide naming the Nautilus 2.7L give <b>Motorcraft FL-2062-A</b> (Ford FT4Z-6731-A); cross <b>WIX WL10050</b>. Oil: <b>SAE 5W-30, 6.0 qt with filter</b>. <b>Trap:</b> dealer sites printing FL-500S for the 2.7L are wrong — rejected.'
+},
+{
+partId: 'oil-filter', make: 'Lincoln', model: 'Aviator', engine: '3.0L EcoBoost', y0: 2020, y1: 2024,
+title: 'Oil Filter — 2020–2024 Lincoln Aviator (3.0L EcoBoost)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WL10050', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B01KHL0LU0?tag=redemptionm06-20' },
+{ brand: 'FRAM', part: 'CH11955', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CARTRIDGE — Aviator manuals name FL-2062 for 2020–21 and <b>FL-2062-A</b> (Ford FT4Z-6731-A) for 2022–24; the A is the current number and headlines. Crosses: <b>WIX WL10050</b>, <b>FRAM CH11955</b>. Oil: <b>SAE 5W-30, 6.0 qt with filter</b> (spec WSS-M2C946-B1 for 2020, WSS-M2C961-A1 for 2021–24). <b>Trap:</b> secondary sites claiming FL-500-S for this engine are wrong — no Aviator manual lists it.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'Bronco', engine: '3.0L EcoBoost', y0: 2022, y1: 2024,
+title: 'Oil Filter — 2022–2024 Ford Bronco Raptor (3.0L EcoBoost)',
+oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CARTRIDGE element on top of the engine — the Bronco manual\'s <b>Motorcraft Parts – 3.0L EcoBoost</b> table (2024 manual, p.479) lists <b>FL-2062-A</b> as the engine oil filter, the same cartridge the 2.7L takes. <b>Trap:</b> the 2.3L\'s spin-on FL-910-S does NOT fit this engine. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'Bronco', engine: '2.7L EcoBoost', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Ford Bronco (2.7L EcoBoost — Motorcraft FL-2062-A Cartridge)',
+oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARTRIDGE element on top of the engine — the 2025 Bronco manual\'s 2.7L Motorcraft table lists <b>FL-2062-A</b>, unchanged from the 2021–2024 trucks (see that entry); this entry exists so a 2025 lookup lands on a verified number instead of the catalog gap panel. <b>Trap:</b> the 2025 2.3L switched to FL-2127 — the two 2025 Bronco engines do NOT share an oil filter, and FL-910-S / FL-500-S fit neither 2025 engine. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'Bronco', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Ford Bronco Raptor (3.0L EcoBoost — Motorcraft FL-2062-A Cartridge)',
+oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The Raptor\'s cartridge is unchanged for 2025: the 2025 manual\'s Motorcraft Parts – 3.0L, Raptor table lists <b>FL-2062-A</b>, the same element as the 2.7L and as the 2022–2024 Raptor (see those entries). <b>Trap:</b> the Raptor shares the V6 cartridge — it does not take the 2025 2.3L\'s FL-2127. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'Explorer', engine: '3.0L EcoBoost', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Ford Explorer 3.0L EcoBoost incl. ST (Motorcraft FL-2062-A Cartridge)',
+oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Cartridge filter — the 2025 manual\'s Motorcraft Parts table for the 3.0L lists <b>FL-2062-A</b>. <b>Traps:</b> this engine does NOT take the 2.3L\'s spin-on FL-2127, and it does not take FL-500-S either — that number belongs to the 3.3L Police/fleet engine printed in the same manual, despite generic "2025 Explorer oil filter" pages claiming it. Replace the housing O-ring that comes with the new cartridge and do not reuse the old one. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Lincoln', model: 'Aviator', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Lincoln Aviator (Motorcraft FL-2062-A Cartridge — Verified in the 2025 Book)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft (OEM)', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CARTRIDGE. Verified first-hand this run: the 2025 manual Motorcraft Parts table (p.430) prints <b>oil filter FL-2062-A</b> — the same current number this catalog headlines for 2022–2024, now confirmed for 2025 itself, not merely carried. Crosses carried from the live entry, disclosed: <b>WIX WL10050, FRAM CH11955</b>. <b>Trap carried:</b> FL-500-S spin-on claims for this engine are wrong — no Aviator manual lists it; this is a cartridge in a housing, not a spin-on can. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'Bronco', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Ford Bronco (2.7L & 3.0L Raptor EcoBoost — Motorcraft FL-2062-A Cartridge — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified for 2026:</b> Motorcraft\'s current chart lists <b>FL-2062-A</b> for the 2.7L Bronco <b>2021–2026</b> and for the 3.0L Raptor <b>2022–2026</b> — one CARTRIDGE element on top of the engine serves both V6s, exactly as the live 2025 entries record from the 2025 manual\'s tables. <b>Traps:</b> the 2026 2.3L takes FL-2127 — the Bronco engines do NOT share an oil filter — and FL-910-S / FL-500-S fit no 2026 Bronco engine. Renew the cartridge cap O-ring that comes with the element. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'Explorer', engine: '3.0L EcoBoost', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Ford Explorer 3.0L EcoBoost incl. ST (Motorcraft FL-2062-A Cartridge — Carried from the 2026 Manual Transcription)',
+oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Cartridge filter — <b>FL-2062-A</b> is listed for the 2026 3.0L in the 2026-manual transcription read this run, matching this catalog\'s live 2025 entry (2025 manual Motorcraft Parts table); labelled carried-with-2026-confirmation, confirm by VIN. <b>Traps (from the live 2025 entry):</b> this engine does NOT take the 2.3L\'s spin-on FL-2127, and FL-500-S belongs to the 3.3L Police/fleet engine in the same manual family — never order it for a retail 3.0L. Replace the housing O-ring supplied with the new cartridge. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Ford', model: 'F-150', engine: '2.7L EcoBoost', y0: 2026, y1: 2026,
+title: 'Oil Filter — 2026 Ford F-150 2.7L EcoBoost (Motorcraft FL-2062-A Cartridge — Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'FL-2062-A',
+rows: [
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
+{ brand: 'Motorcraft', part: 'FL-2062-A', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Cartridge filter — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Motorcraft Parts - 2.7L table): <b>FL-2062-A</b>, the same cartridge this catalog\'s live 2021-2024 entry carries (the 2021 book printed FL-2062, superseded to FL-2062-A). <b>Trap:</b> every other 2026 F-150 engine takes the spin-on FL-500-S — the 2.7L cartridge does NOT interchange with it. No verified specific listing yet — grey rows.'
+}
+], [267,521,1703,1720,4299,6209,6210,6458,16223,16447,17266,17515]);
+RPF_REGISTER("g|227", [
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Ford F-250/F-350 Super Duty (6.7L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2031',
+rows: [
+{ brand: "Motorcraft", part: "FA-2031", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2031+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "Motorcraft", part: "FA-1952 (foam pre-filter)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1952+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The diesel airbox takes Motorcraft <b>FA-2031</b> PLUS the <b>FA-1952</b> foam pre-filter, per all three manuals\' (2023, 2024, 2025) 6.7L tables — replace both together. The gas trucks\' FA-1950 does not fit the diesel airbox.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-350 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Ford F-350 Super Duty (6.7L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2031',
+rows: [
+{ brand: "Motorcraft", part: "FA-2031", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2031+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "Motorcraft", part: "FA-1952 (foam pre-filter)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1952+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The diesel airbox takes Motorcraft <b>FA-2031</b> PLUS the <b>FA-1952</b> foam pre-filter, per all three manuals\' (2023, 2024, 2025) 6.7L tables — replace both together. The gas trucks\' FA-1950 does not fit the diesel airbox.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-450 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Ford F-450 Super Duty (6.7L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2031',
+rows: [
+{ brand: "Motorcraft", part: "FA-2031", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2031+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "Motorcraft", part: "FA-1952 (foam pre-filter)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1952+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The diesel airbox takes Motorcraft <b>FA-2031</b> PLUS the <b>FA-1952</b> foam pre-filter, per all three manuals\' (2023, 2024, 2025) 6.7L tables — replace both together. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-450 in its own pages and its Motorcraft tables are keyed by engine with no F-450 exception, so these are the F-450\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. The gas trucks\' FA-1950 does not fit the diesel airbox.'
+},
+{
+partId: 'engine-air-filter', make: 'Ford', model: 'F-550 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
+title: 'Engine Air Filter — 2023–2025 Ford F-550 Super Duty (6.7L Power Stroke Diesel)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'FA-2031',
+rows: [
+{ brand: "Motorcraft", part: "FA-2031", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-2031+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "Motorcraft", part: "FA-1952 (foam pre-filter)", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=Motorcraft+FA-1952+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The diesel airbox takes Motorcraft <b>FA-2031</b> PLUS the <b>FA-1952</b> foam pre-filter, per all three manuals\' (2023, 2024, 2025) 6.7L tables — replace both together. Ford publishes ONE Super Duty owner\'s manual for the whole line — it names the F-550 in its own pages and its Motorcraft tables are keyed by engine with no F-550 exception, so these are the F-550\'s factory numbers, verified in the 2023, 2024 and 2025 manuals. The gas trucks\' FA-1950 does not fit the diesel airbox.'
+}
+], [953,994,1014,1023]);
+RPF_REGISTER("g|247", [
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Gas', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Spark Plugs — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-106-IP',
+rows: [
+{ brand: 'ACDelco', part: '41-106-IP (GM 12688094)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: '41-106-IP (GM 12688094)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'NGK', part: '94956 (ILNFR9B7G)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: '94956 (ILNFR9B7G)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4 — ACDelco <b>41-106-IP</b> (GM 12688094), unchanged 2019–2024 in the Chevrolet\'s own manual tables (GMNA 11698642 / 13337620 / 14632303 / 15664196 / 15883541 / 16515119 / 17382604). Gap 0.026–0.030 in (0.65–0.75 mm), preset — do not re-gap; 60,000-mile replacement interval (much shorter than the V8s\'). NGK 94956 (ILNFR9B7G) is the maker-catalog cross for this identical GM plug on this same L3B engine (verified in-catalog on the Colorado/Canyon 2.7L entries). The 2024 truck badges this engine \'TurboMax\' — same L3B, same plug. <b>Traps: plain 41-106 (no -IP) is a DIFFERENT plug, and its NGK 92085 cross does not fit here either; 41-114 is the V8 plug, never the 2.7L\'s.</b> No verified Amazon listing for either plug was found, so the store slots are shown grey.'
+},
+{
+partId: 'spark-plugs', make: 'GMC', model: 'Sierra 1500', motor: 'Gas', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Spark Plugs — 2019–2024 GMC Sierra 1500 (2.7L Turbo)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-106-IP',
+rows: [
+{ brand: 'ACDelco', part: '41-106-IP (GM 12688094)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: '41-106-IP (GM 12688094)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'NGK', part: '94956 (ILNFR9B7G)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: '94956 (ILNFR9B7G)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4 — ACDelco <b>41-106-IP</b> (GM 12688094), unchanged 2019–2024 in the GMC Sierra\'s own manual tables (GMNA 11698638 / 13337776 / 14632426 / 15664242 / 15883563 / 16515120 / 17382743). Gap 0.026–0.030 in (0.65–0.75 mm), preset — do not re-gap; 60,000-mile replacement interval (much shorter than the V8s\'). NGK 94956 (ILNFR9B7G) is the maker-catalog cross for this identical GM plug on this same L3B engine (verified in-catalog on the Colorado/Canyon 2.7L entries). The 2024 truck badges this engine \'TurboMax\' — same L3B, same plug. <b>Traps: plain 41-106 (no -IP) is a DIFFERENT plug, and its NGK 92085 cross does not fit here either; 41-114 is the V8 plug, never the 2.7L\'s.</b> No verified Amazon listing for either plug was found, so the store slots are shown grey.'
+}
+], [1182,1192]);
+RPF_REGISTER("g|579", [
+{
+partId: 'coolant-antifreeze', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2024, y1: 2025,
+title: 'Coolant — 2024–2025 Dodge Charger Daytona (Mopar 10-Year/150,000-Mile OAT — 14.5 qt / 13.9 L)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT',
+rows: [
+{ brand: 'Mopar spec', part: 'OAT coolant (MS.90032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'OAT coolant (MS.90032)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Charger book recommends \' <b>Mopar® Antifreeze/Coolant 10 Year/150,000 Mile (240,000 km) Formula OAT (Organic Additive Technology)</b>\', and the Fluid Capacities table gives the cooling system at <b>14.5 qt (13.9 L)</b>. The Maintenance Plan: \' <b>Flush and replace the coolant at 10 years or 150,000 miles (240,000 km) whichever comes first</b>\'. The caution is part of the spec: \' <b>Mixing of coolant (antifreeze) other than specified Organic Additive Technology (OAT) coolant (antifreeze), may result in vehicle damage</b>\' — OAT must not be mixed with HOAT or any \'globally compatible\' coolant, a non-OAT emergency fill must be drained, flushed and refilled with OAT conforming to <b>MS.90032</b> by an authorized dealer as soon as possible, and propylene glycol-based coolant is not recommended for this vehicle. This coolant loop also protects the high-voltage battery — the manual warns that continued loss of coolant can damage it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Jeep', model: 'Wagoneer S', motor: 'Electric', y0: 2024, y1: 2025,
+title: 'Coolant — 2024–2025 Jeep Wagoneer S (Mopar 10-Year/150,000-Mile OAT — 14.5 qt / 13.9 L)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar Antifreeze/Coolant 10 Year/150,000 Mile Formula OAT',
+rows: [
+{ brand: 'Mopar spec', part: 'OAT coolant (MS.90032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'OAT coolant (MS.90032)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Wagoneer S book recommends \' <b>Mopar® Antifreeze/Coolant 10 Year/150,000 Mile (240,000 km) Formula OAT (Organic Additive Technology)</b>\', and its Fluid Capacities table gives the cooling system at <b>14.5 qt (13.9 L)</b> in both years. The Maintenance Plan: \' <b>Flush and replace the coolant at 10 years or 150,000 miles (240,000 km) whichever comes first</b>\'. The caution is part of the spec: \' <b>Mixing of coolant (antifreeze) other than specified Organic Additive Technology (OAT) coolant (antifreeze), may result in vehicle damage</b>\' — OAT must not be mixed with HOAT or any \'globally compatible\' coolant, a non-OAT emergency fill must be drained, flushed and refilled with OAT conforming to <b>MS.90032</b> as soon as possible, and propylene glycol-based coolant is not recommended for this vehicle. The manual also warns that continued loss of coolant can damage the high-voltage battery and create a fire risk — a dropping coolant level on this car is a stop-and-check item, not a top-up-and-forget one. No verified specific listing yet — grey rows.'
+}
+], [3454,3463]);
+RPF_REGISTER("g|741", [
+{
+partId: 'engine-oil', make: 'GMC', model: 'Acadia', engine: '3.6L V6', y0: 2017, y1: 2023,
+title: 'Engine Oil — 2017–2023 GMC Acadia (3.6L V6 LGX)',
+oemBrand: 'ACDelco spec', oemPart: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter',
+rows: [
+{ brand: 'ACDelco', part: 'dexos1 Full Synthetic 5W-30', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: 'dexos1 Full Synthetic 5W-30', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — verified in the Acadia manuals (2019 GMNA-12146149, \"Selecting the Right Engine Oil\" and its fluids/capacities tables; 2023 GMNA-16402009): the 3.6L LGX takes <b>SAE 5W-30 oil meeting the dexos1 specification — ACDelco dexos1 full synthetic recommended — 6.0 qt (5.7 L) with filter</b>; below −29 °C (−20 °F), SAE 0W-30 may be used. <b>Traps — this model\'s other engines differ:</b> the 2.0L Turbo (2020–2023) takes 0W-20 at 5.3 qt (separate entry), and the 2.5L 4-cylinder\'s book figure is 0W-20 at 5.0 qt FWD / 6.0 qt AWD in the 2019 manual — while GM\'s 2017 launch bulletin (16-NA-135) printed 5W-20 for the 2.5L\'s first year, so a 2017 2.5L car\'s oil is pinned by its own book, not this entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Colorado', engine: '3.6L V6', y0: 2015, y1: 2022,
+title: 'Engine Oil — 2015–2022 Chevrolet Colorado (3.6L V6 LFX/LGZ)',
+oemBrand: 'ACDelco spec', oemPart: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter',
+rows: [
+{ brand: 'ACDelco', part: 'dexos1 Full Synthetic 5W-30', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: 'dexos1 Full Synthetic 5W-30', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry, verified at both ends of the run — the 2015 manual names <b>SAE 5W-30</b> as the 3.6L\'s recommended viscosity and the 2019 manual (GMNA-12460274) specifies <b>full synthetic oil meeting dexos1, SAE 5W-30 for the 3.6L V6</b>; both books print <b>6.0 qt (5.7 L) with filter</b>. Below −29 °C (−20 °F), SAE 0W-30 may be used (2019 book). The grade and capacity did not change when the LGZ replaced the LFX for 2017. <b>Traps:</b> the 2.5L takes 0W-20 in the late books (and only 5.0 qt), and the 2.8L diesel takes dexos2 5W-30 — same viscosity numbers, different specification; never swap them. No verified specific listing yet — grey rows.'
+},
+// Batch 389: Chevrolet Colorado 2023-2025 (2.7L Turbo) depth — built 2026-12-08.
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2023, y1: 2025,
+title: 'Engine Oil — 2023–2025 Chevrolet Colorado (2.7L Turbo — SAE 5W-30 dexos1, 6.0 qt)',
+oemBrand: 'ACDelco spec', oemPart: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter',
+rows: [
+{ brand: 'ACDelco', part: 'dexos1 5W-30', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: 'dexos1 5W-30', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — verified in the 2024 Colorado owner\'s manual (GM book 17725379B): the 2.7L turbo — the only engine in the 2023+ Colorado, in every tune — takes <b>full synthetic oil meeting dexos1, SAE 5W-30</b>, at <b>6.0 qt (5.7 L) with filter</b> (pp. 254, 335, 340). Below −29 °C (−20 °F), SAE 0W-30 may be used for cold starting. <b>Conflict disclosed:</b> some dealer oil-change pages advertise 0W-20 for this engine — the factory book for this truck says 5W-30, and the book governs; check your own book\'s Engine Oil page if your truck\'s paperwork disagrees. Do not use the older Colorado V6\'s figures by habit — same 6.0 qt by coincidence, different engine. No verified specific listing yet — grey rows.'
+},
+// Batch 550: Chevrolet Silverado 1500 2019-2024 2.7L Turbo depth — built 2026-12-09.
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Engine Oil — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B: SAE 5W-30 dexos1 — 6.0 qt With Filter)',
+oemBrand: 'Chevrolet spec', oemPart: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter',
+rows: [
+{ brand: 'Castrol', part: 'EDGE Extended Performance 5W-30 — 5-quart jug', dePick: true, price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00IPS3GMI?tag=redemptionm06-20' },
+{ brand: 'Castrol', part: 'EDGE Extended Performance 5W-30 — 5-quart jug', dePick: true, price: '—', where: 'CarParts.com', nolisting: true },
+{ brand: 'Castrol', part: 'EDGE Extended Performance 5W-30 — 5-quart jug', dePick: true, price: '—', where: 'ECS Tuning', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine oil (5W-30 dexos1, 6.0 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'Engine oil (5W-30 dexos1, 6.0 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this four-cylinder is the grade exception in the lineup, so read before buying: the manuals require <b>SAE 5W-30 engine oil meeting the dexos1 specification</b> (ACDelco dexos1 full synthetic recommended; 2024 manual, Engine Oil section and Recommended Fluids p.436), capacity <b>6.0 qt (5.7 L) changing the oil and filter</b> (2019 and 2024 Capacities tables agree). In extreme cold below −29 °C (−20 °F), SAE 0W-30 may be used. <b>Traps:</b> the V8s in this same truck take 0W-20 dexos1 and the 3.0L diesel takes 0W-20 dexosD — neither grade belongs in this engine, whatever a roundup chart says. The current dexos1 generation is Gen 3, which supersedes the earlier generations these trucks were built under. <b>Capacity disclosure:</b> GM TechLink service charts are reported to split this fill by oil pan — 5.5 qt with the aluminum pan, 6.0 qt with the plastic pan — while the owner manuals print 6.0 qt flat; that split was not verified from a TechLink page this pass, so fill toward the manual figure and let the dipstick decide. Change the PF66 filter with the oil (see the oil-filter entry). <b>Filter discipline (GM Bulletin 17-NA-157):</b> these engines use oil-pump control systems that need the specified filter — a substitute with a bypass opening pressure of 15 PSI or less can circulate debris and damage bearings; the bulletin\'s 22 PSI figure belongs to the PF63/PF64 family (the V8s\' filters) and is NOT printed as a PF66 spec here, because the bulletin does not name the PF66 — use the specified PF66 and a maker cross built for it. <b>De\'s Pick:</b> Castrol EDGE Extended Performance 5W-30 is the oil De prefers to install — the Amazon row above is the verified 5-quart jug. Castrol rates it up to 25,000 miles; that 25,000-mile figure is Castrol\'s claim, and De\'s interval is 6,000 miles. At the book\'s 6.0 qt fill the 5-quart jug needs an extra quart of the same oil — check the dipstick, per the pan note above. Rows with no verified specific listing pinned stay grey.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Chevrolet Colorado (2.7L TurboMax — SAE 5W-30 dexos1 Full Synthetic, 6.0 qt With Filter, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'ACDelco spec', oemPart: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter',
+rows: [
+{ brand: 'ACDelco spec', part: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco spec', part: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Colorado Owner\'s Manual (26Colorado_enUS_19451149A, read first-hand this run) specifies <b>SAE 5W-30 viscosity grade</b> (Engine Oil section), <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b> (Recommended Fluids, p.316), and <b>engine oil with filter 5.7 L / 6.0 qt</b> (Capacities, p.320). Below -29 C (-20 F) an SAE 0W-30 may be used for cold starting. Change on the Oil Life System, at least once a year. <b>Reported, not manual-verified:</b> dealer material citing GM\'s 2026 TechLink capacity chart splits this engine by oil pan (5.5 qt aluminum pan / 6.0 qt plastic pan) — the 2026 BOOK prints 6.0 qt only, the book governs here, and the dipstick governs on YOUR truck; do not overfill chasing a chart. <b>Noise rejected:</b> pages advertising 0W-20 for this engine contradict the factory book. Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'GMC', model: 'Canyon', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 GMC Canyon (SAE 5W-30 dexos1 Full Synthetic, 6.0 qt With Filter, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'ACDelco spec', oemPart: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter',
+rows: [
+{ brand: 'ACDelco spec', part: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco spec', part: 'SAE 5W-30 dexos1 full synthetic — 6.0 qt (5.7 L) with filter', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Canyon manual specifies <b>SAE 5W-30 viscosity grade</b> (Engine Oil section; SAE 0W-30 below -29 C / -20 F), <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b> (Recommended Fluids, p.319), and <b>engine oil with filter 5.7 L / 6.0 qt</b> (Capacities, p.323). Change on the Oil Life System, at least once a year. Turbo bearings live on this oil — dexos1 is not a formality. The oil FILTER is the live 2023-2026 PF66 entry and is not rebuilt here. Grey rows.'
+}
+], [4691,4862,5143,8331,19011,20270]);
+RPF_REGISTER("g|915", [
+{
+partId: 'transmission-fluid', make: 'Dodge', model: 'Charger', y0: 2020, y1: 2020,
+title: 'Transmission Fluid — 2020 Dodge Charger 8-Speed (Mopar ZF 8&9 Speed ATF Only)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar ZF 8&9 Speed ATF, or equivalent — 8-speed automatic',
+rows: [
+{ brand: 'Mopar spec', part: 'ZF 8&9 Speed ATF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'ZF 8&9 Speed ATF', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2020 Dodge Charger owner manual (20_LD_OM_EN_USC, p.317, non-SRT chassis): <b>8-speed automatic — use only Mopar ZF 8&amp;9 Speed ATF or equivalent</b>; the wrong fluid may affect function or performance. <b>Not ATF+4</b> — that is the older 5-speed. Scoped to the 2020 book read; capacity is set by the temperature-based level procedure, so no quart figure is guessed, and the pan/filter assembly was not verified here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Dodge', model: 'Challenger', y0: 2020, y1: 2020,
+title: 'Transmission Fluid — 2020 Dodge Challenger 8-Speed Automatic (Mopar ZF 8&9 Speed ATF Only)',
+oemBrand: 'Mopar spec', oemPart: 'Mopar ZF 8&9 Speed ATF, or equivalent — 8-speed automatic',
+rows: [
+{ brand: 'Mopar spec', part: 'ZF 8&9 Speed ATF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'ZF 8&9 Speed ATF', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2020 Challenger owner manual 20_LA_OM_EN_USC pp.301/304 (non-SRT and SRT): <b>8-speed automatic — Mopar ZF 8&amp;9 Speed ATF or equivalent only</b>. <b>Not ATF+4</b> — on this car ATF+4 is the 6-speed MANUAL fluid (separate entry), a real mix-up risk. No capacity printed in the manual, so none guessed; pan/filter not verified here. Scoped to the 2020 book read. No verified specific listing yet — grey rows.'
+}
+], [9329,9489]);
+RPF_REGISTER("g|1088", [
+{
+partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Diesel', engine: '3.0L Diesel', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (Duramax Diesel — Supplement HELD)',
+oemBrand: 'GM spec', oemPart: 'Duramax diesel — code/output HELD',
+rows: [
+{ brand: 'GM spec', part: 'Duramax diesel — code/output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Duramax diesel — code/output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main manual 87855274 A p.2 and throughout (pp.300, 350, 431, 435, 437) sends every diesel engine, fuel, cooling, fluid, capacity and belt question to the <b>separate Duramax diesel supplement, which was not obtained this session</b> — so engine code, displacement confirmation, output, oil, filters, DEF and capacities are <b>HELD</b>, never borrowed from 2020-2024 entries, Sierra, HD trucks or dealer pages. What the main book does prove, p.435: standard/short box <b>2WD diesel fuel tank 22.0 gal</b>, versus 24.0 gal except 2WD diesel; long box 28.3 gal, p.436. The 3.0L Diesel label here is the existing catalog engine string; supplement confirmation <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'GMC', model: 'Sierra 1500', motor: 'Diesel', engine: '3.0L Diesel', y0: 2025, y1: 2025,
+title: 'Engine Specifications — 2025 GMC Sierra 1500 (Duramax Diesel — Supplement HELD)',
+oemBrand: 'GM spec', oemPart: 'Duramax diesel — code/output HELD',
+rows: [
+{ brand: 'GM spec', part: 'Duramax diesel — code/output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Duramax diesel — code/output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Main manual p.2 and throughout (pp.302, 352, 431, 435, 437) sends diesel engine/fuel/cooling/fluids/capacities/belt to the <b>separate Duramax supplement, not obtained this session</b> — code, output, oil, filters, DEF, capacities <b>HELD</b>, never borrowed from 2020-2024, Silverado or dealer pages. Main book p.435 proves only: standard/short box <b>2WD diesel tank 22.0 gal</b> vs 24.0 except 2WD diesel; long box 28.3 gal p.436. 3.0L Diesel is existing catalog label; supplement confirmation <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'engine-specs', make: 'GMC', model: 'Sierra 1500', motor: 'Diesel', engine: '3.0L Diesel', y0: 2026, y1: 2026,
+title: 'Engine Specifications — 2026 GMC Sierra 1500 (3.0L Duramax Diesel — Supplement HELD)',
+oemBrand: 'GM spec', oemPart: 'Duramax diesel — code/output HELD',
+rows: [
+{ brand: 'GM spec', part: 'Duramax diesel — code/output HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Duramax diesel — code/output HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2026 main manual sends every diesel engine, fuel, fluid and capacity question to the <b>separate Duramax diesel supplement, which was NOT obtained this run</b> — so the diesel engine code, output and specs are HELD, never borrowed from the 2020–2024 diesel entries, the Silverado, or dealer pages. The main book proves only the tank split (2WD diesel 22.0 gal — fuel-tank entry). Engine string 3.0L Diesel and motor Diesel are the live catalog existing labels. Grey rows.'
+}
+], [12047,12193,18226]);
+RPF_REGISTER("g|1175", [
+{
+partId: 'cooling-fan', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
+title: 'Engine Cooling Fan — 2025 Buick Envista (Electric, Can Start With Engine Off)',
+oemBrand: 'GM spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.198: <b>an underhood electric fan can start up even when the engine is not running</b> — keep hands, clothing and tools away; fan listed out of view in the pp.191/193 overviews, and p.213 shows cooling-fan relay usage in the engine fuse block. Fan, motor, shroud and module numbers, and LBP/LIH interchange, HELD / <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
+title: 'Engine Cooling Fan — 2025 Nissan Rogue (Automatic, Can Run With Ignition OFF)',
+oemBrand: 'Nissan spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.503: <b>automatic engine cooling fan may come on at any time without warning, even ignition OFF</b> — disconnect negative battery cable before working near it. P.505: fan may run about <b>10 minutes after a hot shutdown</b>. Fan count, shroud, motor and module integration not printed and HELD by VIN; do not sell a bare motor until integration is confirmed. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Hyundai Tucson Gas',
+oemBrand: 'Hyundai spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine compartment p.9-4 and cooling-system inspection ch.9; fan count, shroud, motor and module integration not printed. Do not sell a bare motor until integration is confirmed, and audit the active air flap p.6-60 with any overheat complaint. Number HELD by VIN. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Kia Sportage Gas',
+oemBrand: 'Kia spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine compartment p.2-8 and cooling inspection ch.8; fan count, shroud, motor and module integration not printed in the pages read. Do not sell a bare motor until integration is confirmed. Number HELD by VIN. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Jeep', model: 'Compass', engine: '2.0L Turbo', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Jeep Compass 2.0L Turbo',
+oemBrand: 'Mopar spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Mopar spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine plus intercooler circuits p.219 and A/C R-1234yf section p.222 share the front stack. Fan count, shroud, motor/module integration and trailer-equipment splits not printed, HELD by VIN. Diagnose both coolant levels before condemning the fan. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Subaru Crosstrek 2.5L',
+oemBrand: 'Subaru spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Compartment overview p.466 and overheating p.436; fan count, shroud, motor and module integration not printed in pages read. Do not sell a bare motor until integration is confirmed. Number HELD by VIN/trim. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Subaru Crosstrek 2.0L Base',
+oemBrand: 'Subaru spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Compartment overview p.466 and overheating p.436; fan count, shroud, motor and module integration not printed in pages read. Do not sell a bare motor until integration is confirmed. Number HELD by VIN. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Hyundai', model: 'Elantra', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Hyundai Elantra 2.0L',
+oemBrand: 'Hyundai spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Cooling system checks are schedule items (pp.9-12-9-17 explanation section) and coolant is p.10-8, but fan count, shroud, motor and module integration are not printed in the owner pages read. Do not sell a bare motor until integration is confirmed from Hyundai service information. Number HELD by VIN. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Chevrolet', model: 'Trax', motor: 'Gas', engine: '1.2L Turbo', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Chevrolet Trax 1.2L Turbo',
+oemBrand: 'GM spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Compartment diagram p.228 item 2 is the <b>engine cooling fan, out of view</b>, and the overheating section p.231 says a running fan is the check when the warning shows. The fuse pages name <b>cooling fan low, mid and high circuits and relays</b> pp.245-246, so fan control is multi-stage — fan count, shroud, motor and module integration are not printed and are HELD. Never reach near an underhood electric fan, p.228 warning. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Toyota Camry Hybrid (Electric Fan, Number Held)',
+oemBrand: 'Toyota spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The DIY chapter names an <b>electric cooling fan</b> in the engine-compartment components (p.385 area, ch.6-3) and the cooling checks at pp.388-389, but fan count, shroud, motor and module integration are <b>not printed</b> in the pages read — HELD by VIN. Do not sell a bare motor until integration is confirmed from Toyota service information. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Nissan', model: 'Altima', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Nissan Altima 2.5L (Integration Held)',
+oemBrand: 'Nissan spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The engine compartment check locations (p.447) and the cooling system section (pp.448-449) cover coolant and the radiator, but fan count, shroud, motor and module integration are <b>not printed</b> in the owner pages read — HELD. Do not sell a bare motor until integration is confirmed from Nissan service information. Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 Chevrolet Equinox 1.5L Turbo LSD (Electric, Out Of View)',
+oemBrand: 'GM spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Engine compartment overview p.236 lists the <b>engine cooling fan (out of view)</b>, and p.241 warns an <b>underhood electric fan can start even when the engine is not running</b>. P.242/244: if the engine is overheating the fan should be running — if it is not, service is required. Fan count, shroud, motor and module integration and number are not printed — HELD by VIN. Engine compartment fuse block starts p.254 (F1 starter motor p.255 is an in-field fuse example, not a fan rating copied here). Grey rows.'
+},
+{
+partId: 'cooling-fan', make: 'Hyundai', model: 'Palisade', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 Hyundai Palisade, Both Powertrains (Number HELD — Confirm By VIN)',
+oemBrand: 'Hyundai', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> The fan/shroud assembly serves the main radiator on both powertrains, and the Hybrid adds its own inverter cooling circuit (2.46 qt, live entry) — fan motor and control specs are service data, not printed in the owner books read this run. No Hyundai parts-catalog number for this LX3 part was verified from a primary source this run, so the number is HELD by VIN — no 2020–2025 (LX2) number is carried across the generation line. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Engine Cooling Fan — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD — Fan Can Run With Ignition OFF)',
+oemBrand: 'Nissan spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no fan assembly number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Safety context carried from the live entry (owner\'s manual):</b> the automatic engine cooling fan <b>may come on at any time without warning, even with the ignition OFF</b>, and may run about 10 minutes after a hot shutdown — disconnect the negative battery cable before working near it. Fan count, shroud, motor and control-module integration are not printed in the owner book and are held with the number; do not sell a bare motor until the integration on YOUR car is confirmed. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2026, y1: 2026,
+title: 'Engine Cooling Fan — 2026 Chevrolet Equinox 1.5L Turbo (Number HELD)',
+oemBrand: 'GM spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no fan count, shroud, motor, module integration or part number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. <b>Safety context carried from the live 2025 entry:</b> an underhood electric fan can start even when the engine is not running — disconnect and keep clear before working near it, and if the engine overheats with the fan not running, service is required. Confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 Chevrolet Trax — HELD (No Number Verified for 2026)',
+oemBrand: 'GM Genuine Parts', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> No fan, motor, module or shroud number naming the 2026 Trax was verified this run. Diagnose the fan circuit and module before condemning the assembly, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> No fan, motor, module or shroud number naming the 2026 Land Cruiser was verified this run. Diagnose the fan circuit and control module before condemning the assembly, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 GMC Yukon — HELD (No Number Verified for 2026)',
+oemBrand: 'GM Genuine Parts', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> No fan, motor, module or shroud number naming the 2026 Yukon was verified this run. Diagnose the fan circuit and module before condemning the assembly, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 Toyota Sequoia — HELD (No Number Verified for 2026)',
+oemBrand: 'Toyota Genuine Parts', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no fan, motor, module or shroud number naming the 2026 Sequoia was verified this run. Diagnose the fan circuit and control module before condemning the assembly, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Ford', model: 'Expedition', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 Ford Expedition — HELD (No Number Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Motorcraft', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no fan, motor, module or shroud number naming the 2026 Expedition was verified this run. Note for the order: Ford\'s own <b>2026 Expedition Order Guide (read first-hand this run)</b> deletes the <b>Charged Air Cooler w/ Fan on Tremor</b> for 2026 — fan equipment differs by series, so match the assembly removed and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Volkswagen', model: 'Atlas', engine: '2.0L Turbo (Gen4)', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 Volkswagen Atlas — HELD (No Number Verified for 2026)',
+oemBrand: 'Volkswagen Genuine Parts', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Volkswagen Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no fan, motor, module or shroud number naming the 2026 Atlas was verified this run. Diagnose the fan circuit and control module before condemning the assembly, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 Kia EV9 — HELD (No Number Verified for 2026)',
+oemBrand: 'Kia Genuine Parts', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> no fan, motor, module or shroud number naming the EV9 was verified in a primary source this run — this entry is new to the EV9 in this catalog. The EV thermal system serves the battery and power electronics as well as cabin A/C (see the coolant entry); diagnose the fan circuit and control module before condemning the assembly, and confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
+title: 'Cooling Fan — 2026 Chrysler Pacifica 3.6L V6 Gas (Number HELD — No Primary Source Verified)',
+oemBrand: 'Mopar spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Mopar spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Mopar catalog line pinning a fan/shroud/module number to the 2026 Pacifica was verified this run. Fan packaging splits with cooling/tow equipment on minivans — confirm by VIN and by the unit coming off. A fan that never runs is a circuit diagnosis (relay/module/signal) before it is a fan sale. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'Kia', model: 'Sportage', engine: '2.5L', motor: 'Gas', y0: 2024, y1: 2024,
+title: 'Cooling Fan — 2024 Kia Sportage Gas (Number HELD — CARRIED)',
+oemBrand: 'Kia spec', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — the 2025 Owner Manual engine compartment p.2-8 and the cooling inspection in ch.8; fan count, shroud, motor and module integration were not printed in the pages that layer read — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book fan page was read first-hand this run</b>. Do not sell a bare motor until the assembly\'s integration is confirmed on the car in front of you. <b>Held honestly:</b> the fan assembly part number stays HELD by VIN — no Kia catalog line pinning one to the 2024 car was verified this run. Grey rows are placeholders only.'
+},
+{
+partId: 'cooling-fan', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2025, y1: 2025,
+title: 'Cooling Fan — 2025 GMC Yukon (5.3L / 6.2L V8 — Number HELD; Cooling Capacities VERIFIED For 2025)',
+oemBrand: 'GM Genuine Parts', oemPart: 'Cooling fan assembly (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine Parts', part: 'Cooling fan assembly (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no fan, motor, module or shroud part number naming the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. Diagnose the fan circuit and module before condemning the assembly, and confirm by VIN. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Capacities, p.411), read first-hand this run, gives the system this fan serves — <b>engine cooling system 5.3L V8 14.8 L (15.6 qt); 6.2L V8 14.3 L (15.1 qt)</b> — and the live 2025 coolant-antifreeze entries carry the DEX-COOL 50/50 (GMW3420) spec from the same book. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same fan number on this same basis; carried as corroboration only. Grey rows are placeholders only.'
+}
+], [12557,13487,13694,13728,13868,13896,13930,13995,14030,14065,14143,14164,17624,17751,17929,20581,20739,20830,20860,20900,20996,21066,22190,25550,25629]);
+RPF_REGISTER("g|1176", [
+{
+partId: 'ac-desiccant', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
+title: 'A/C Desiccant — 2025 Buick Envista (Every Seven Years)',
+oemBrand: 'GM spec', oemPart: 'A/C desiccant (each, by VIN) — number/form HELD',
+rows: [
+{ brand: 'GM spec', part: 'A/C desiccant (each, by VIN) — number/form HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C desiccant (each, by VIN) — number/form HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.256: <b>replace air conditioning desiccant every seven years</b>; the system requires maintenance every seven years, the service can be complex, see your dealer. Whether the desiccant is separate or condenser-integral is not printed: <b>NEEDS CONFIRMATION</b> by VIN. Do not confuse it with the separate headlamp fogging desiccant, p.207. Grey rows.'
+},
+{
+partId: 'ac-desiccant', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
+title: 'A/C Desiccant — 2025 Chevrolet Suburban (Every Seven Years)',
+oemBrand: 'GM spec', oemPart: 'A/C desiccant (each, by VIN) — number/form HELD',
+rows: [
+{ brand: 'GM spec', part: 'A/C desiccant (each, by VIN) — number/form HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C desiccant (each, by VIN) — number/form HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.397: <b>replace A/C desiccant every seven years</b>, complex, see dealer; p.403 refrigerant type/charge on underhood label only (existing 2015-2025 refrigerant entry untouched). Separate vs condenser-integral form, seals and engine differences <b>NEEDS CONFIRMATION</b>. Grey rows.'
+},
+{
+partId: 'ac-desiccant', make: 'Chevrolet', model: 'Suburban', y0: 2026, y1: 2026,
+title: 'A/C Desiccant — 2026 Chevrolet Suburban (Seven-Year Replacement Verified for 2026 in the 2026 Owner\'s Manual — Desiccant Number HELD)',
+oemBrand: 'GM spec', oemPart: 'A/C desiccant (each, by VIN) — number/form HELD',
+rows: [
+{ brand: 'GM spec', part: 'A/C desiccant (each, by VIN) — number/form HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'A/C desiccant (each, by VIN) — number/form HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s schedule (p.387) states <b>replace the Air Conditioning Desiccant every seven years</b> — the system requires this maintenance for longevity and efficiency, and the book calls the service complex and dealer-level. No desiccant part number or form (separate vs condenser-integral) was verified in a 2026 GM source this run, so none is printed; seals and form are by VIN, <b>NEEDS CONFIRMATION</b>. This is scheduled maintenance, not a failure part. Grey rows are placeholders only.'
+}
+], [12559,12633,19293]);
+RPF_REGISTER("g|1192", [
+{
+partId: 'transmission-fluid', make: 'Cadillac', model: 'XT6', y0: 2025, y1: 2025,
+title: 'Transmission Fluid — 2025 Cadillac XT6 (DEXRON-VI, Severe 45,000 mi)',
+oemBrand: 'GM spec', oemPart: 'DEXRON-VI Automatic Transmission Fluid — capacity HELD',
+rows: [
+{ brand: 'GM spec', part: 'DEXRON-VI Automatic Transmission Fluid — capacity HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'DEXRON-VI Automatic Transmission Fluid — capacity HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.361: <b>DEXRON-VI Automatic Transmission Fluid</b>, one line for the book, no engine split printed. P.293: a leak is the only reason for loss, incorrect fluid may damage the vehicle, and it says see your dealer to have the fluid and filter changed at the schedule intervals; p.358 severe service itself says <b>change automatic transmission fluid every 45,000 mi</b> and does not name a filter — filter serviceability <b>NEEDS CONFIRMATION</b> from GM service data. No normal-service interval read. Automatic with Tap Shift/Manual Mode if equipped pp.213-214; gear count, capacity, procedure and numbers HELD. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Cadillac', model: 'XT4', y0: 2025, y1: 2025,
+title: 'Transmission Fluid — 2025 Cadillac XT4 9-Speed (DEXRON-VI — Verified in the 2025 Book; Not ULV; Capacity HELD)',
+oemBrand: 'GM (OEM spec)', oemPart: 'DEXRON-VI Automatic Transmission Fluid — capacity HELD',
+rows: [
+{ brand: 'GM (OEM spec)', part: 'DEXRON-VI ATF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM spec)', part: 'DEXRON-VI ATF', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified first-hand this run in the 2025 manual Recommended Fluids table (p.309): <b>DEXRON-VI Automatic Transmission Fluid</b> for the Hydra-Matic 9T50 nine-speed (Cadillac Pressroom 2025). This matches this catalog live 2019-2024 XT4 transmission entry exactly. <b>Trap, carried:</b> DEXRON ULV (GM 10-speed and Ford co-developed 8-speed logic) does not transfer here. Severe-service change every 45,000 miles per the live schedule record. <b>Capacity HELD</b> — no drain or total capacity was verified in GM primary data for 2025; set the level by the service procedure, do not buy by a chart guess. Grey rows.'
+}
+], [12877,16190]);
+RPF_REGISTER("g|1564", [
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Honda Accord Hybrid (2.0L Hybrid: HFO-1234yf, 15.3–17.1 oz — Oil ND-OIL 11, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)',
+rows: [
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications, Air Conditioning (read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)</b>. The hybrid\'s electric compressor is why its oil differs from the gas car\'s RB100EV-01 — wrong oil in an electric compressor is a compressor failure, not a shortcut. Grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'Civic', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Honda Civic Hybrid (2.0L Hybrid: HFO-1234yf, 15.3–17.1 oz — Oil ND-OIL 11, Verified in the 2026 Owner Manual)',
+oemBrand: 'Honda spec', oemPart: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)',
+rows: [
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'HFO-1234yf (R-1234yf) — charge 15.3–17.1 oz (435–485 g); compressor lubricant ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications, Air Conditioning (Honda TechInfo, read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)</b>. The hybrid\'s electric compressor is why its oil differs from the gas car\'s ND-OIL 14 — wrong oil in an electric compressor is a compressor failure, not a shortcut. Grey rows.'
+}
+], [17782,17950]);
+RPF_REGISTER("g|1650", [
+{
+partId: 'intercooler-coolant', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Low-Temperature Cooling Circuit Coolant — 2026 GMC Sierra 2500HD Duramax (DEX-COOL 50/50 — 2.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GMC spec', oemPart: 'DEX-COOL coolant, 50/50 mixture — low temperature cooling circuit 2.0 qt (1.9 L)',
+rows: [
+{ brand: 'GMC spec', part: 'DEX-COOL coolant, 50/50 mixture — low temperature cooling circuit 2.0 qt (1.9 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'DEX-COOL coolant, 50/50 mixture — low temperature cooling circuit 2.0 qt (1.9 L)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement (pp.53-54) explains this second circuit — it <b>maintains the correct working temperature for the diesel fuel and the diesel exhaust fluid (DEF) injector</b> — is filled with the same <b>DEX-COOL 50/50 mixture</b>, and its Capacities table (p.64) prints <b>Low Temperature Cooling Circuit 1.9 L / 2.0 qt</b>. It is a SEPARATE circuit from the 29.0 qt engine system, with its own surge-tank service procedure in the supplement — do not lump the two capacities together. Grey rows.'
+},
+{
+partId: 'intercooler-coolant', make: 'GMC', model: 'Sierra 3500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
+title: 'Low-Temperature Cooling Circuit Coolant — 2026 GMC Sierra 3500HD Duramax (DEX-COOL 50/50 — 2.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
+oemBrand: 'GMC spec', oemPart: 'DEX-COOL coolant, 50/50 mixture — low temperature cooling circuit 2.0 qt (1.9 L)',
+rows: [
+{ brand: 'GMC spec', part: 'DEX-COOL coolant, 50/50 mixture — low temperature cooling circuit 2.0 qt (1.9 L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC spec', part: 'DEX-COOL coolant, 50/50 mixture — low temperature cooling circuit 2.0 qt (1.9 L)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement (pp.53-54) explains this second circuit — it <b>maintains the correct working temperature for the diesel fuel and the diesel exhaust fluid (DEF) injector</b> — is filled with the same <b>DEX-COOL 50/50 mixture</b>, and its Capacities table (p.64) prints <b>Low Temperature Cooling Circuit 1.9 L / 2.0 qt</b>. It is a SEPARATE circuit from the 29.0 qt engine system — do not lump the two capacities together. Grey rows.'
+}
+], [19646,19824]);
+RPF_REGISTER("g|1736", [
+{
+partId: 'cv-axle', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
+title: 'CV Axles — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
+oemBrand: 'Toyota Genuine Parts', oemPart: 'CV axle (each, by side/VIN) — numbers HELD; 4WD models only',
+rows: [
+{ brand: 'Toyota Genuine Parts', part: 'CV axle (each, by side/VIN) — numbers HELD; 4WD models only', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota Genuine Parts', part: 'CV axle (each, by side/VIN) — numbers HELD; 4WD models only', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> front CV axles exist only on <b>part-time 4WD models</b> — Toyota Pressroom (read first-hand this run) offers <b>2WD or part-time 4WD on SR5 and Limited, with part-time 4WD standard on 1794, Platinum, TRD Pro and Capstone</b>; a 2WD Sequoia has no front axles. No axle number was verified for 2026 — confirm by side and VIN and match the axle removed. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Ford', model: 'Expedition', y0: 2026, y1: 2026,
+title: 'CV Axles — 2026 Ford Expedition — HELD (No Numbers Verified for 2026)',
+oemBrand: 'Motorcraft', oemPart: 'CV axle (each, by side/VIN) — numbers HELD; 4WD models only',
+rows: [
+{ brand: 'Motorcraft', part: 'CV axle (each, by side/VIN) — numbers HELD; 4WD models only', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'CV axle (each, by side/VIN) — numbers HELD; 4WD models only', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> front CV axles exist only on <b>4WD models</b> — Ford\'s 2026 Order Guide (read first-hand this run) sells the Active in <b>4x2 and 4x4</b>, with 4x4 standard on the upper series; a 4x2 Expedition has no front axles. No axle number was verified for 2026 — confirm by side and VIN and match the axle removed. Grey rows are placeholders only.'
+}
+], [20883,20922]);
+RPF_REGISTER("g|1894", [
+{
+partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Audi SQ7 (4M, 4.0L V8 TFSI — VW 511 00, SAE 0W-40, 9.5 L With Filter — CARRIED From The Live 2025 Entry)',
+oemBrand: 'Audi spec', oemPart: 'VW 511 00, SAE 0W-40 (5W-40 also approved), 9.5 L with filter — CARRIED from the live 2025 entry, not 2026-verified',
+rows: [
+{ brand: 'Audi spec', part: 'VW 511 00, SAE 0W-40 (5W-40 also approved), 9.5 L with filter — CARRIED from the live 2025 entry, not 2026-verified', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'VW 511 00, SAE 0W-40 (5W-40 also approved), 9.5 L with filter — CARRIED from the live 2025 entry, not 2026-verified', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi SQ7 manual was read this run, so this spec is carried from the live 2025 Audi SQ7 entry, where the record states: <b>VW 511 00, SAE 0W-40 (5W-40 also approved), 9.5 L with filter</b>, standing on the live 2020–2024 SQ7 entry\'s SQ7-by-name verification in maker application data; the live 2025 entry also records that the shared Q7/SQ7 owner\'s manual prints no oil spec or capacity and sends you to the engine-compartment sticker, which remains the final word for an individual car. The 2026 car is the same 4M with the same 4.0L V8 at the same output (verified for 2026 in the engine-specs entry), but the oil spec and capacity are still carried, not 2026-verified. <b>Trap:</b> 9.5 L is far beyond either Q7 engine\'s fill (5.2 L four / 7.6 L V6) — do not scale a Q7 order up and call it close. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Audi SQ8 (4M, 4.0L V8 TFSI — VW 511 00, 0W-40, 9.5 L With Filter — CARRIED From The Live 2025 Entry)',
+oemBrand: 'Audi spec', oemPart: 'VW 511 00, SAE 0W-40 (5W-40 also approved), 9.5 L with filter — CARRIED from the live 2025 entry, not 2026-verified',
+rows: [
+{ brand: 'Audi spec', part: 'VW 511 00, SAE 0W-40 (5W-40 also approved), 9.5 L with filter — CARRIED from the live 2025 entry, not 2026-verified', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'VW 511 00, SAE 0W-40 (5W-40 also approved), 9.5 L with filter — CARRIED from the live 2025 entry, not 2026-verified', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi SQ8 manual was read this run, so this spec is carried from the live 2025 Audi SQ8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L biturbo V8 (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Audi', model: 'RS Q8', y0: 2026, y1: 2026,
+title: 'Engine Oil — 2026 Audi RS Q8 (4M, 4.0L V8 TFSI — VW 511 00, 0W-40, 9.5 L With Filter — CARRIED From The Live 2025 Entry)',
+oemBrand: 'Audi spec', oemPart: 'VW 511 00, SAE 0W-40 (5W-40 also approved), 9.5 L with filter — CARRIED from the live 2025 entry, not 2026-verified',
+rows: [
+{ brand: 'Audi spec', part: 'VW 511 00, SAE 0W-40 (5W-40 also approved), 9.5 L with filter — CARRIED from the live 2025 entry, not 2026-verified', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'VW 511 00, SAE 0W-40 (5W-40 also approved), 9.5 L with filter — CARRIED from the live 2025 entry, not 2026-verified', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
+}
+], [24123,24133,24163]);
+RPF_REGISTER("g|1963", [
+{
+partId: 'brake-master-cylinder', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Brake Master Cylinder — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Brake Master Cylinder — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Brake Master Cylinder — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Brake Master Cylinder — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no master cylinder number was verified in a primary Ford source read this run; the Ford.com master-cylinder pages found were for other applications and were not used. <b>Verified in the 2000 Owner Guide (diesel section):</b> check and refill the Hydromax brake fluid reservoir, use only DOT 3 brake fluid certified to Ford specifications, and do not let the reservoir for the master cylinder run dry. Fluid: High Performance DOT 3, Ford C6AZ-19542-AB, specification ESA-M6C25-A, fill to the line on the reservoir. Confirm the cylinder by VIN in the Ford catalog. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Brake Master Cylinder — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Brake Master Cylinder — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Brake Master Cylinder — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Brake Master Cylinder — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the MD service manual specifications prove the unit and pin its type — master cylinder: tandem type, cylinder I.D. 22.22 mm, piston stroke 45 ± 1 mm (1.77 ± 0.039 in), fluid level switch provided (Hyundai Elantra MD service manual, Brake System Specifications, read in this build) — but the manual prints no part number, and no candidate number was verified in a primary source. Specs are printed as specs only; the part number stays held. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Brake Master Cylinder - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a brake master cylinder IS fitted. Brake fluid for the system is verified in batch 1369: Honda Heavy Duty Brake Fluid DOT 3, 08798-9008. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [25885,26116,26324]);

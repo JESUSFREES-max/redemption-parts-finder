@@ -1,0 +1,381 @@
+RPF_REGISTER("g|59", [
+{
+partId: 'cabin-air-filter', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 Ram 1500 (5.7L Hemi, New Body Style)',
+oemBrand: 'Mopar (OEM)', oemPart: '68406048AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68406048AA', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/133438797435?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11671', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/188004766146?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '24579', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/178213735523?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Activated-carbon element behind the lower glove box — <b>68406048AA</b> is the carbon version; 68318365AA is the particle version of the same element. Some 1500 Classic trucks left the factory without a cabin-filter access door.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ram', model: '2500', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 Ram 2500',
+oemBrand: 'Mopar (OEM)', oemPart: '68406048AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68406048AA', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68406048AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Mopar (OEM)', part: '68318365AA', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68318365AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11671', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11671+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '24579', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24579+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Mopar <b>68406048AA</b> is the activated-carbon version of this element; <b>68318365AA</b> is the particle version of the same element — both verified for the Ram 2500 6.4L by name, with FRAM CF11671 and WIX 24579 as the maker crosses.'
+},
+{
+partId: 'cabin-air-filter', make: 'Ram', model: '3500', y0: 2019, y1: 2024,
+title: 'Cabin Air Filter — 2019–2024 Ram 3500',
+oemBrand: 'Mopar (OEM)', oemPart: '68406048AA',
+rows: [
+{ brand: 'Mopar (OEM)', part: '68406048AA', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68406048AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Mopar (OEM)', part: '68318365AA', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mopar+68318365AA+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF11671', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF11671+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: '24579', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+24579+cabin+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Behind the glove box. Mopar <b>68406048AA</b> is the activated-carbon version of this element; <b>68318365AA</b> is the particle version of the same element — verified for the Ram HD trucks, with FRAM CF11671 and WIX 24579 as the maker crosses. The same element serves both engines.'
+}
+], [124,743,960]);
+RPF_REGISTER("g|301", [
+{
+partId: 'coolant-antifreeze', make: 'Lincoln', model: 'Navigator', y0: 2018, y1: 2024,
+title: 'Coolant / Antifreeze — 2018–2024 Lincoln Navigator (3.5L EcoBoost V6)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'VC-13DL-G (Yellow, Prediluted)',
+rows: [
+{ brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — service this truck with <b>Motorcraft Yellow</b>: prediluted <b>VC-13DL-G</b>, spec <b>WSS-M97B57-A2</b> (concentrate VC-13-G, spec WSS-M97B57-A1), stated identically in the 2018, 2020, 2021 and 2024 Navigator manuals. Capacities vary by year and tow package (about 15.4–18.5 qt — check your year\'s manual). <b>Caution:</b> Ford\'s Orange-to-Yellow changeover ran through the 2018–2020 build years, so an early truck may still hold Orange (VC-3-B) from the factory — do not mix colors; if yours is orange, flush and convert to Yellow at service.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Lincoln', model: 'Corsair', y0: 2020, y1: 2024,
+title: 'Coolant / Antifreeze — 2020–2024 Lincoln Corsair',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'VC-13DL-G (Yellow, Prediluted)',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>Motorcraft Yellow prediluted VC-13DL-G</b>, spec <b>WSS-M97B57-A2</b>, all Corsair years/engines. Capacity (2.0L): 8.7 qt (2020–22) / 9.2 qt (2023–24). <b>Trap:</b> the Asian-Red Zerex rows elsewhere in this catalog are NOT for this car. No verified listing exists in the catalog yet, so the rows are grey.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Lincoln', model: 'Nautilus', y0: 2019, y1: 2023,
+title: 'Coolant / Antifreeze — 2019–2023 Lincoln Nautilus',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'VC-13DL-G (Yellow, Prediluted)',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>Motorcraft Yellow prediluted VC-13DL-G</b>, spec <b>WSS-M97B57-A2</b>. Capacity: 9.7 qt (2.0L) / 12.5 qt (2.7L). No verified listing exists in the catalog yet, so the rows are grey.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
+title: 'Coolant / Antifreeze — 2020–2024 Lincoln Aviator',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'VC-13DL-G (Yellow, Prediluted)',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>Motorcraft Yellow prediluted VC-13DL-G</b> (concentrate VC-13-G), spec <b>WSS-M97B57-A2</b>, 18.0 qt for the gas 3.0L. <b>Trap:</b> the Grand Touring PHEV figures (19.3 + 5.1 qt, two circuits) are not for this car. No verified listing in the catalog yet — grey rows.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Lincoln', model: 'Corsair', motor: 'Plug-In Hybrid', engine: '2.5L Hybrid (Grand Touring)', y0: 2021, y1: 2024,
+title: 'Coolant / Antifreeze — 2021–2024 Lincoln Corsair (2.5L PHEV, Grand Touring)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'VC-13DL-G (Yellow, Prediluted)',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the hybrid Corsair runs TWO cooling circuits, and the manual (2023, PHEV capacities) sizes them separately: low-temperature circuit <b>6.6 qt</b> + high-temperature circuit <b>10.1 qt</b>. Both take the same fluid: <b>Motorcraft Yellow prediluted VC-13DL-G</b>, spec <b>WSS-M97B57-A2</b>. The gas-car coolant entry quotes single-circuit capacities that do NOT describe this hybrid — use the two-circuit figures here. No verified listing exists in the catalog yet, so the rows are grey.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'Bronco Sport', y0: 2021, y1: 2024,
+title: 'Coolant / Antifreeze — 2021–2024 Ford Bronco Sport (Motorcraft Yellow VC-13DL-G, WSS-M97B57-A2)',
+oemBrand: 'Motorcraft (Ford OEM)', oemPart: 'VC-13DL-G (Yellow, Prediluted)',
+rows: [
+{ brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'VC-13DL-G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — both engines take <b>Motorcraft Yellow Prediluted VC-13DL-G, spec WSS-M97B57-A2</b> (concentrate VC-13-G). Capacities from the manuals themselves: <b>1.5L 7.9 qt (7.5 L)</b> (2024 manual) and <b>2.0L 8.6 qt (8.1 L)</b> (2021 manual). Ford\'s rounded tech-spec sheet prints slightly different figures (7.7 / 8.8 qt) — the manual figures are the ones published here. Use prediluted coolant at 48–50% concentration; do not mix with the older Orange VC-3 family. No verified specific listing yet — grey rows.'
+}
+], [1662,1691,1709,1726,1796,5642]);
+RPF_REGISTER("g|337", [
+{
+partId: 'wiper-blades', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
+title: 'Wiper Blades — 2017–2026 Chrysler Pacifica',
+oemBrand: 'Size spec', oemPart: '26 in driver / 20 in passenger',
+rows: [
+{ brand: 'By size', part: '26 in (driver side)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'By size', part: '20 in (passenger side)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Front blades are <b>26 in driver / 20 in passenger</b>, hook-fit — agreed by the Bosch and AutoZone Pacifica fitment guides across 2017–2026, gas and Hybrid alike; order any quality beam blade by size. <b>Rear blade — conflict disclosed:</b> published guides disagree on the liftgate blade (<b>12 in vs 14 in</b>), so no rear size is printed here as settled — measure the blade coming off your van and match it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Toyota', model: 'Avalon', y0: 2019, y1: 2022,
+title: 'Front Wiper Blades — 2019–2022 Toyota Avalon (26″ driver / 20″ passenger)',
+oemBrand: 'Toyota (OEM)', oemPart: '26 in driver / 20 in passenger',
+rows: [
+{ brand: 'Bosch', part: '26 in driver blade', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: '26 in driver blade', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: '20 in passenger blade', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Front pair: <b>26 in driver, 20 in passenger</b> — Bosch catalog listings for the 2020 Avalon agree on both positions. Note the passenger blade GREW vs the 2013–2018 car (18 in) — do not carry the old size forward. Sizes rest on Bosch-data retailer listings this pass; Bosch\'s own vehicle page was not retrieved. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Acura', model: 'TLX', y0: 2021, y1: 2025,
+title: 'Wiper Blades — 2021–2025 Acura TLX (26″ driver / 20″ passenger)',
+oemBrand: 'Acura (OEM)', oemPart: '26 in driver / 20 in passenger',
+rows: [
+{ brand: 'Bosch', part: 'Clear Advantage 26 in driver', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'Clear Advantage 20 in passenger', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Sizes from Bosch Clear Advantage listings for the 2022 TLX: <b>26 in front-left, 20 in front-right</b>. <b>Generation change:</b> the passenger blade grew from 17 in (2015–2020 car) to 20 in — a 26/17 pair is the OLD car\'s set and will leave the passenger side short on this one. Source note: Bosch-product retailer catalog data, as with the first-generation entry. No verified specific listing yet — grey rows.'
+}
+], [2015,3759,3770]);
+RPF_REGISTER("g|425", [
+{
+partId: 'front-brake-pads', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2025,
+title: 'Front Brake Pads — 2024–2025 Toyota Land Cruiser (2.4L Turbo Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '04465-34040',
+rows: [
+{ brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Front pad kit <b>04465-34040</b> — the CURRENT kit in Toyota\'s front-brake-squeal bulletin for the Land Cruiser (T-SB-0006-26), which calls for this same kit, shim kit <b>04945-0C060</b> and caliper grease <b>08887-80609</b>; the twin Lexus bulletin L-SB-0036-24 Rev1 prints the supersession plainly: <b>04465-60380 is the PREVIOUS kit, 04465-34040 is the NEW one</b>. Order 04465-34040; a listing selling 04465-60380 is selling the superseded kit. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Lexus', model: 'GX 550', y0: 2024, y1: 2025,
+title: 'Front Brake Pads — 2024–2025 Lexus GX 550 (3.4L V6 Twin-Turbo)',
+oemBrand: 'Toyota (OEM)', oemPart: '04465-34040',
+rows: [
+{ brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Front pad kit <b>04465-34040</b> — the NEW kit in Lexus bulletin <b>L-SB-0036-24 Rev1</b> (GX 550 applicability 2024–2025), which supersedes <b>04465-60380</b>; the same bulletin\'s kit includes shim kit <b>04945-0C060</b>, fitting kit <b>04947-60140</b> and caliper grease <b>08887-80609</b>. Order 04465-34040 — a listing selling 04465-60380 is selling the superseded squeal-prone kit. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
+title: 'Front Brake Pads — 2025 Toyota 4Runner (2.4L Turbo / Hybrid — 04465-34040, per Toyota T-SB-0046-25)',
+oemBrand: 'Toyota (OEM)', oemPart: '04465-34040',
+rows: [
+{ brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Front axle pad kit — <b>04465-34040</b>, the pad kit Toyota itself specifies for the 2025 4Runner and 4Runner Hybrid in <b>Technical Service Bulletin T-SB-0046-25 (Rev1)</b>, paired there with shim kit <b>04945-0C060</b>, an anti-rattle spring and caliper grease; the same kit is documented on a real 2025 4Runner dealer repair order. The bulletin exists because some early trucks squeal in reverse — if yours does, the bulletin work is a warranty conversation before it is a parts purchase. One entry serves both powertrains. Pad wear limit per the manuals: 0.04 in. (1 mm). <b>Held:</b> the rear pad kit number was not verified from a Toyota source this pass — see the research file; do not borrow the old truck\'s rear numbers. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Lexus', model: 'GX 550', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Lexus GX 550 (04465-34040 — Current Lexus Kit per Bulletin L-SB-0036-24)',
+oemBrand: 'Toyota (OEM)', oemPart: '04465-34040',
+rows: [
+{ brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Front pad kit <b>04465-34040</b> — the revised kit in Lexus bulletin <b>L-SB-0036-24 Rev1</b>, which supersedes <b>04465-60380</b>; the bulletin\'s kit family includes shim kit <b>04945-0C060</b>, fitting kit <b>04947-60140</b> and caliper grease <b>08887-80609</b> (all verified in this catalog\'s live 2024-2025 entry). <b>Honest scope note:</b> the bulletin\'s printed applicability is 2024-2025; the 2026 truck is a carryover built with the revised brake parts, and 04465-34040 is the current service kit for this chassis — confirm by VIN before ordering. A listing selling 04465-60380 is selling the superseded squeal-prone kit. The manual\'s brake pad wear limit is 0.04 in. (1 mm) (brake-fluid entry). No verified specific listing pinned this run — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2026, y1: 2026,
+title: 'Front Brake Pads — 2026 Toyota 4Runner (2.4L Turbo / Hybrid — 04465-34040, Carried from the 2025 Toyota Bulletin)',
+oemBrand: 'Toyota (OEM)', oemPart: '04465-34040',
+rows: [
+{ brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '04465-34040', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Carried, stated plainly:</b> front axle pad kit <b>04465-34040</b>, carried from this catalog’s live 2025 4Runner entry and labelled carried for 2026. The basis is stated, not hidden: Toyota’s Technical Service Bulletin T-SB-0046-25 (Rev1) specifies this kit (with shim kit 04945-0C060) for the 2025 truck, and no 2026 Toyota source read this run supersedes it — but no 2026 source names it either, so <b>confirm by VIN before ordering</b>. What IS verified for 2026, in OM35C07U p.619: the <b>brake pad wear limit is 0.04 in. (1 mm)</b>. The bulletin exists because some early trucks squeal in reverse — if yours does, the bulletin work is a warranty conversation before it is a parts purchase. One entry serves both powertrains, as in the 2025 layer. Grey rows.'
+}
+], [2496,2502,6380,16776,18904]);
+RPF_REGISTER("g|507", [
+{
+partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
+title: 'Brake Fluid — 2019–2024 Mercedes-Benz G-Class (MB-Approval 331.0 — DOT 4 Plus)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'MB-Approval 331.0 (DOT 4 Plus)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Brake fluid, MB-Approval 331.0', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Brake fluid, MB-Approval 331.0', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the G-Class Owner\'s Manual reads: \'Only use a brake fluid approved by Mercedes-Benz according to MB-Freigabe or MB-Approval <b>331.0</b>.\' The Genuine Mercedes fluid sold against 331.0 is its <b>DOT 4 Plus</b> (a low-viscosity DOT 4 class fluid) — that approval number on the bottle, not the DOT grade alone, is the spec to match. Mercedes has the fluid renewed at the specified intervals (the maintenance schedule calls for it every 2 years) because brake fluid constantly absorbs moisture from the air and its boiling point falls. Pour from a freshly opened bottle, never reuse bled fluid, and never use DOT 5 (silicone) — different chemistry, not approved for this system. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'EQB', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Brake Fluid — 2022–2025 Mercedes-Benz EQB (MB-Approval 331.0 — DOT 4 Plus)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'MB-Approval 331.0 (DOT 4 Plus)',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Brake fluid, MB-Approval 331.0', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Brake fluid, MB-Approval 331.0', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the EQB Operator\'s Manual (Operating fluids) reads: \'Only use a brake fluid approved by Mercedes-Benz according to MB-Freigabe or MB-Approval <b>331.0</b>.\' The Genuine Mercedes fluid sold against 331.0 is its <b>DOT 4 Plus</b> low-viscosity DOT 4 class fluid — match the approval number on the bottle, not just the DOT grade. Yes, an EV still needs brake-fluid service: regenerative braking means the friction brakes work less, not that the fluid ages less — it constantly absorbs moisture from the air, its boiling point falls, and Mercedes has it renewed at the specified intervals. Pour from a freshly opened bottle, never reuse bled fluid, and never use DOT 5 (silicone). No verified specific listing yet — grey rows.'
+}
+], [3097,3102]);
+RPF_REGISTER("g|684", [
+{
+partId: 'thermostat', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2019, y1: 2025,
+title: 'Thermostat — 2019–2025 Toyota RAV4 (2.5L Gas, Integrated — No Separate Part)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Integrated with the PNC 16032 water inlet housing (no separate thermostat)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Water inlet housing assembly (PNC 16032 family)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Water inlet housing assembly (PNC 16032 family)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'There is <b>no standalone thermostat to order for this engine</b>: on the A25A-FKS the thermostat function lives in the <b>water inlet housing that is serviced as one assembly with the electric water pump under PNC 16032</b> (see the water-pump entry — AISIN WPT-207 / OEM family 16032-25010 and its -F001x successors, verified 2019–2022). Listings selling a loose replacement thermostat for this car should be treated with suspicion. A temperature-control fault on this car is diagnosed at the pump/housing assembly and its control circuit, not by swapping a wax thermostat. Grey rows are placeholders for the housing assembly only. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'thermostat', make: 'Toyota', model: 'RAV4', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2019, y1: 2025,
+title: 'Thermostat — 2019–2025 Toyota RAV4 Hybrid (2.5L Hybrid, Integrated — No Separate Part)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Integrated with the PNC 16032 water inlet housing (no separate thermostat)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Water inlet housing assembly (PNC 16032 family)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Water inlet housing assembly (PNC 16032 family)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'There is <b>no standalone thermostat to order for this engine</b>: on the A25A-FXS the thermostat function lives in the <b>water inlet housing that is serviced as one assembly with the electric water pump under PNC 16032</b> — the same construction as the gas car (see the Hybrid water-pump entry — AISIN WPT-207 / OEM family 16032-25010 and its -F001x successors, verified 2019–2022). Listings selling a loose replacement thermostat for this car should be treated with suspicion. A temperature-control fault on this car is diagnosed at the pump/housing assembly and its control circuit, not by swapping a wax thermostat. Grey rows are placeholders for the housing assembly only. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'thermostat', make: 'Lexus', model: 'NX 250', engine: '2.5L (A25A-FKS)', y0: 2022, y1: 2025,
+title: 'Thermostat — 2022–2025 Lexus NX 250 (AZ20, 2.5L A25A-FKS — Integrated in Water Inlet Housing, No Separate Thermostat)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Integrated with the PNC 16032 water inlet housing (no separate thermostat)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Water inlet housing assembly (PNC 16032 family)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Water inlet housing assembly (PNC 16032 family)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'There is <b>no standalone thermostat to order for this engine</b>: on the A25A-FKS the thermostat function lives in the <b>water inlet housing serviced as one assembly with the electric water pump under PNC 16032</b> — the design verified in this catalog for this same engine in the RAV4 (AISIN WPT-207 / OEM family 16032-25010 and successors). The NX-specific housing suffix was not separately pinned, so the design is headlined rather than a guessed suffix. Listings selling a loose wax thermostat for this car should be treated with suspicion; a temperature-control fault is diagnosed at the pump/housing assembly and its control circuit. Grey rows are placeholders for the housing assembly only.'
+}
+], [4333,5539,5786]);
+RPF_REGISTER("g|1045", [
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
+title: 'Power Steering Fluid — 2024 Ford F-350 (Hydraulic, MERCON LV XT-10-QLVC)',
+oemBrand: 'Ford spec', oemPart: 'MERCON LV WSS-M2C938-A',
+rows: [
+{ brand: 'Ford spec', part: 'Motorcraft XT-10-QLVC', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Motorcraft XT-10-QLVC', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.545 Hydraulic Power Steering: <b>MERCON LV WSS-M2C938-A, XT-10-QLVC</b>, fill as required. Same LV as transfer case, NOT transmission ULV and not generic power-steering fluid by assumption. Pump/gear/hoses HELD. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2024, y1: 2024,
+title: 'Power Steering Fluid — 2024 Ford F-250 (Hydraulic, MERCON LV XT-10-QLVC)',
+oemBrand: 'Ford spec', oemPart: 'MERCON LV WSS-M2C938-A',
+rows: [
+{ brand: 'Ford spec', part: 'Motorcraft XT-10-QLVC', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Motorcraft XT-10-QLVC', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual Hydraulic Power Steering section, variant All fill as required: <b>MERCON LV WSS-M2C938-A, XT-10-QLVC</b>. Same LV as transfer case, NOT transmission ULV and not generic power-steering fluid by assumption. Pump/gear/hoses HELD. Grey rows.'
+}
+], [11708,11756]);
+RPF_REGISTER("g|1060", [
+{
+partId: 'wiper-blades', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
+title: 'Wiper Blades — 2025 Toyota Tundra Gas (Sizes HELD; No DIY Blade Line)',
+oemBrand: 'Toyota spec', oemPart: 'Wiper blades — lengths HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Wiper blades (pair, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Wiper blades (pair, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual DIY items pp.474-475 list bulbs, fuses, fluids, tires and washer fluid with <b>no wiper blade size or number</b>, and p.229 covers only the blocked washer nozzle — so lengths and connector are HELD rather than taken from a 2022-2024 listing. Measure both blades and match the arm connector, price a pair. Grey rows.'
+},
+{
+partId: 'wiper-blades', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Wiper Blades — 2026 Toyota Camry Hybrid (Inspected Every Chart Visit; Lengths HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Wiper blades — lengths HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Wiper blades (pair, by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Wiper blades (pair, by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Guide charts pp.40-44: wiper blades <b>I at every 5,000-mile column</b>; p.49 no cracking, splitting, wear, contamination or deformation, clear windshield without streaking or skipping. Manual contents p.163 wipers and washer p.200. Lengths, connector, beam vs conventional HELD. Grey rows.'
+}
+], [11889,12187]);
+RPF_REGISTER("g|1156", [
+{
+partId: 'oil-filter', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Cadillac CT5 (Three Engines — Numbers HELD by VIN)',
+oemBrand: 'GM spec', oemPart: 'Engine oil filter (each, by engine/VIN) — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Engine oil filter (each, by engine/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Engine oil filter (each, by engine/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The book requires oil <b>and filter</b> together and gives with-filter capacities for all three engines (pp.295-296, 376-377) but <b>prints no filter number for any of them</b>. HELD for GM catalog data by VIN: LSY (K), LGY (W) and LT4 (6) filters are not assumed to share a thread, bypass or can, the 2020-2024 catalog entries are not carried forward on habit, and nothing comes from CT4 — interchange <b>NEEDS CONFIRMATION</b>. Drain-plug gasket/seal audit owed with any future hunt. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Cadillac', model: 'CT4', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Cadillac CT4 (Three Engines — Numbers HELD by VIN)',
+oemBrand: 'GM spec', oemPart: 'Engine oil filter (each, by engine/VIN) — numbers HELD',
+rows: [
+{ brand: 'GM spec', part: 'Engine oil filter (each, by engine/VIN) — numbers HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Engine oil filter (each, by engine/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Book requires oil <b>and filter</b> together, with-filter capacities p.379, but <b>2025 book prints no replacement-part numbers at all</b> (no PF numbers in text). HELD for GM catalog by VIN: LSY K / L3B L / LF4 P not assumed shared, 2020-2024 PF66/PF63 catalog entries not carried forward on habit — interchange <b>NEEDS CONFIRMATION</b>. Drain-plug seal audit owed. Grey rows.'
+}
+], [12431,12581]);
+RPF_REGISTER("g|1404", [
+{
+partId: 'belt-tensioner', make: 'Nissan', model: 'Armada', engine: '3.5L', y0: 2025, y1: 2025,
+title: 'Drive Belt Auto Tensioner — 2025 Nissan Armada 3.5L — HELD',
+oemBrand: 'Nissan spec', oemPart: 'Drive belt auto tensioner (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan spec', part: 'Drive belt auto tensioner (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Drive belt auto tensioner (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Armada Owner Manual p.540 names a <b>drive belt auto tensioner</b> in the belt routing (item 3, between the alternator and the crankshaft pulley) — tension is automatic on this engine; there is no manual adjustment to set. The book prints no tensioner number or wear limit — HELD by VIN. A chirp or belt walk on this engine is a tensioner-and-belt audit together; the belt itself is the live serpentine-belt entry (HELD there too). Grey rows.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
+title: 'Drive Belt Auto-Tensioner — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
+oemBrand: 'Nissan', oemPart: 'Drive belt auto-tensioner (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Nissan', part: 'Drive belt auto-tensioner (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: 'Drive belt auto-tensioner (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no tensioner number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. A weak tensioner takes the new belt with it: check bearing play and tensioner travel whenever the belt is off, and confirm the part by VIN. Grey rows are placeholders only.'
+}
+], [14801,17188]);
+RPF_REGISTER("g|1892", [
+{
+partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Wheel Bolts / Lug Torque — 2026 Mercedes-Benz EQE Sedan (150 Nm / 111 lb-ft, After 80 Nm First Pass — CARRIED From The Live 2023–2025 Layer)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'Wheel bolt torque 150 Nm (111 lb-ft) — CARRIED from 2023-2025 layer, not 2026-verified',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolt torque 150 Nm (111 lb-ft) — CARRIED from 2023-2025 layer, not 2026-verified', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolt torque 150 Nm (111 lb-ft) — CARRIED from 2023-2025 layer, not 2026-verified', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE sedan layer, where the EQE Operator\'s Manual\'s wheel-change procedure states: with the new wheel fitted on its centering pin and the bolts finger-tight, lower the vehicle, then tighten evenly in a diagonal pattern in the order 1 to 5 to an <b>initial maximum of 59 lb-ft (80 Nm)</b>, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This car uses wheel BOLTS, not lug nuts. Never oil or grease the threads; if threads are damaged, do not continue driving. <b>Traps carried from the live layer:</b> a spec-aggregator page claims \'EQ sedans mandate 125 Nm\' — the EQE\'s own manual says 150 Nm, and the manual wins; the same chapter\'s 25 Nm figure is for the hub cap only, not the wheel bolts. Restart the tire pressure monitoring system after a wheel change per the manual. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQE SUV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Wheel Bolts / Lug Torque — 2026 Mercedes-Benz EQE SUV (150 Nm / 111 lb-ft, After 80 Nm First Pass — CARRIED From The Live 2023–2025 Layer)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'Wheel bolt torque 150 Nm (111 lb-ft) — CARRIED from 2023-2025 layer, not 2026-verified',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolt torque 150 Nm (111 lb-ft) — CARRIED from 2023-2025 layer, not 2026-verified', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'Wheel bolt torque 150 Nm (111 lb-ft) — CARRIED from 2023-2025 layer, not 2026-verified', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s wheel-change procedure states: slide the wheel onto the centering pin, tighten the bolts evenly in a diagonal pattern in the order 1 to 5, first to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This SUV uses wheel BOLTS, not lug nuts. Never oil or grease the threads; tighten fully only with the vehicle on the ground, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap carried from the live layer:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
+}
+], [24098,24146]);
+RPF_REGISTER("g|2009", [
+{
+partId: 'thermostat-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Thermostat O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Thermostat O-Ring — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Thermostat O-Ring — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Thermostat O-Ring — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the thermostat entry is held on a 192/195 degree rating conflict (batches 1328-1331), and no thermostat O-ring number or size was verified in a primary Ford source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Thermostat O-Ring — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Thermostat O-Ring — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Thermostat O-Ring — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Thermostat O-Ring — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted — the MD service manual\'s Cooling System inspection procedure submerges "the coolant temperature control assembly with the thermostat" in heated antifreeze to check its opening, and the thermostat itself was covered in an earlier batch of this whole-car build — but the sealing question this partId asks is narrower: whether the thermostat carries its own separate replaceable O-ring, as distinct from the coolant temperature control assembly gasket the manual names alongside the outlet fitting, sensor and bracket. No source read in this build separates a thermostat O-ring from that assembly gasket or prints a number for one on the 2013 sedan 1.8L, and a secondary guide\'s thermostat-gasket number for this engine range was not primary-verified and is not printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Brake System and Suspension System specifications and Cooling System inspection text — and the 2013 Elantra sedan Owner\'s Manual (US edition) ENGINE COOLANT and maintenance sections) — so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+}
+], [26000,26121]);

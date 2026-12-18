@@ -1,0 +1,562 @@
+RPF_REGISTER("g|101", [
+{
+partId: 'engine-air-filter', make: 'Mazda', model: 'CX-9', y0: 2016, y1: 2023,
+title: 'Engine Air Filter — 2016–2023 Mazda CX-9 (2.5L Turbo)',
+oemBrand: 'Mazda (OEM)', oemPart: 'PY8W-13-3A0',
+rows: [
+{ brand: 'FRAM', part: 'CA12167', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CA12167+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Mazda (OEM)', part: 'PY8W-13-3A0', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Mazda+PY8W-13-3A0+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WA9790', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WA9790+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'FRAM\'s application list verifies <b>CA12167</b> for the CX-9 2016–2023 2.5L; WIX WA9790 and the genuine <b>PY8W-13-3A0</b> come from maker cross lists against the same OEM number.'
+},
+{
+partId: 'engine-air-filter', make: 'Mazda', model: 'CX-5', engine: '2.5L Turbo', y0: 2019, y1: 2025,
+title: 'Engine Air Filter — 2019–2025 Mazda CX-5 (2.5L Turbo)',
+oemBrand: 'Mazda (OEM)', oemPart: 'PY8W-13-3A0',
+rows: [
+{ brand: 'Mazda (OEM)', part: 'PY8W-13-3A0', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM)', part: 'PY8W-13-3A0', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'WIX', part: 'WA9790', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MANN-FILTER', part: 'C 26 028', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'FRAM', part: 'CA12167', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Panel filter — <b>PY8W-13-3A0</b> for the 2.5T, crossed by WIX (WA9790), MANN (C 26 028) and FRAM (CA12167, its turbo-only application) in maker catalog data. <b>Trap:</b> the non-turbo element PE07-13-3A0A / FRAM CA11259 does NOT fit the turbo airbox. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Mazda', model: 'CX-9', engine: '2.5L Turbo', y0: 2016, y1: 2023,
+title: 'Engine Air Filter — 2016–2023 Mazda CX-9 (2.5L Turbo: PY8W-13-3A0)',
+oemBrand: 'Mazda (OEM)', oemPart: 'PY8W-13-3A0',
+rows: [
+{ brand: 'Mazda (OEM)', part: 'PY8W-13-3A0', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM)', part: 'PY8W-13-3A0', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — from maker application data against the genuine number (the owner manuals print no filter number): the genuine element is <b>PY8W-13-3A0</b>; FRAM\'s application list verifies its <b>CA12167</b> for the CX-9 2016–2023 2.5L, and WIX <b>WA9790</b> comes from maker cross lists against the same OEM number — both crosses are carried in this catalog\'s general-scope CX-9 air-filter entry. Panel element in the engine-bay airbox; inspect sooner on dusty roads and match the element coming out. <b>Trap:</b> the previous-generation (2007–2015, 3.7L V6) CX-9 takes a different element — a listing spanning both generations without splitting them is wrong for one of the two cars. No verified specific listing in this entry — grey rows.'
+},
+{
+partId: 'engine-air-filter', make: 'Mazda', model: 'CX-5', engine: '2.5L Turbo', y0: 2019, y1: 2024,
+title: 'Engine Air Filter — 2019–2024 Mazda CX-5 (2.5L Turbo: PY8W-13-3A0)',
+oemBrand: 'Mazda (OEM)', oemPart: 'PY8W-13-3A0',
+rows: [
+{ brand: 'Mazda (OEM)', part: 'PY8W-13-3A0', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM)', part: 'PY8W-13-3A0', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified — panel filter in the engine airbox: Mazda <b>PY8W-13-3A0</b> for the 2.5T, crossed by WIX (WA9790), MANN-FILTER (C 26 028) and FRAM (CA12167, its turbo-only application) in maker catalog data — as verified in this catalog\'s wider 2019–2025 turbo entry and carried here at the exact 2019–2024 scope. <b>Trap:</b> the non-turbo element PE07-13-3A0A / FRAM CA11259 does NOT fit the turbo airbox, however similar the listings look. Inspect sooner on dusty roads and match the element coming out. No verified specific listing in this entry — grey rows.'
+}
+], [250,2805,8102,8326]);
+RPF_REGISTER("g|136", [
+{
+partId: 'spark-plugs', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2021,
+title: 'Spark Plugs — 2021 Nissan Rogue (2.5L, T33)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Nissan number not yet verified',
+rows: [
+{ brand: 'DENSO', part: 'DXE22H11C', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=DENSO+DXE22H11C+spark+plug&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Set of 4. The 2021 car\'s 2.5L (PR25DD) takes the <b>DENSO DXE22H11C</b> (DENSO stock 3529), gap 0.043 in — that type and gap are printed in Nissan\'s own owner\'s-manual spec table. Nissan\'s 22401-series number for this plug is not printed yet: dealer-catalog candidates conflict, so it waits for a Nissan catalog session rather than a guess. <b>Warning:</b> the older Rogue\'s FXE20HE11C and NGK DILKAR6A-11 are widely listed for the 2021 — both are wrong for this engine.'
+},
+// Batch 160 (Nissan Z (RZ34) 2023-2025 x4 — build-out around the ONE Z entry already live (oil-filter 15208-65F1B, Batch 57 / Nissan bulletin NPSB/24-808 — NOT duplicated here); research in batch160-research-nissanz.md: spark plugs UNBLOCKED by Nissan\'s own 2023 Z owner\'s manual spec table p.10-9 printing NGK DILKAR8K8G / gap 0.031 in for this car (Nissan 22401 box number still held — the 22401-5CA1D candidate rests on secondary sources whose NGK crosses conflict); coolant verified in the same manual p.10-2 (pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue), genuine bottle 999MP-L25500P); brake fluid verified p.10-3 (Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3, bottle 999MP-A4100P per Nissan campaign-bulletin parts tables); air filter = TWIN elements per Nissan USA\'s own "Engine air filter (2 filters)" page, K&N 33-5135 pair + aFe 30-10408DM pair verified by maker data naming the Z, OEM 16546- element number HELD and stated on the entry. HELD ENTIRELY: cabin air filter (no OEM number or maker row verified for the RZ34 — ECOGARD XC10177 is 370Z-only per ECOGARD\'s own product data, a roundup-site trap); all rows grey nolisting (index.html grep: no verified ASIN or /itm/ URL exists for any of these numbers), ZERO new links) built 2026-12-06.
+{
+partId: 'engine-air-filter', make: 'Nissan', model: 'Z', y0: 2023, y1: 2025,
+title: 'Engine Air Filters (Pair) — 2023–2025 Nissan Z (3.0L VR30DDTT)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Nissan number not yet verified',
+rows: [
+{ brand: 'K&N', part: '33-5135 (Pair — Includes 2 Filters)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'K&N', part: '33-5135 (Pair — Includes 2 Filters)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'aFe POWER', part: '30-10408DM (Pair, Pro DRY S)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This car has <b>TWIN airboxes</b> — a complete service replaces <b>TWO elements</b>. Nissan USA\'s own maintenance page for this car is titled "Engine air filter (2 filters)" (replace every 30,000 mi / 36 mo). First pick: the <b>K&N 33-5135</b> washable pair, K&N\'s Z-by-name product ("Includes 2 Filters"); the <b>aFe 30-10408DM</b> oil-free pair (oiled version 30-10408RM) is the second verified pair. Nissan\'s own 16546- element number is <b>not printed yet</b>: no primary Nissan source read for this catalog names it, so it is held rather than guessed — confirm by VIN at the dealer counter for a genuine paper element. <b>Trap:</b> 16546-JK20A pairs fit the 350Z/370Z twin intakes and look tailor-made — they are a different panel and do NOT fit this car. Never service just one side.'
+},
+{
+partId: 'spark-plugs', make: 'Nissan', model: 'Z', y0: 2023, y1: 2025,
+title: 'Spark Plugs (set of 6) — 2023–2025 Nissan Z (3.0L VR30DDTT)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Nissan number not yet verified',
+rows: [
+{ brand: 'NGK', part: '96008 DILKAR8K8G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: '96008 DILKAR8K8G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of <b>6</b>, iridium-tipped. The plug type is printed in <b>Nissan\'s own owner\'s-manual spec table</b> for this car (p.10-9): <b>NGK DILKAR8K8G</b> (NGK stock 96008), gap <b>0.031 in (0.8 mm)</b>; Nissan\'s schedule replaces them at 105,000 mi. Nissan\'s 22401-series box number for this plug is <b>not printed yet</b>: the circulating candidate rests on secondary sources whose NGK crosses conflict (one cross table ties it to DILKAR8P8SY — a different plug), so the number waits for a Nissan catalog session rather than a guess, and nothing was imported from the Q50/Q60 on shared-VR30 logic. <b>Trap:</b> one-step-colder tuner plugs (NGK LFR7AIX and the like) are for tuned cars on a tuner\'s gap spec — a stock car takes the DILKAR8K8G at the factory gap.'
+}
+], [410,1510,1511]);
+RPF_REGISTER("g|271", [
+{
+partId: 'spark-plugs', make: 'Audi', model: 'Q3', y0: 2019, y1: 2021,
+title: 'Spark Plugs — 2019–2021 Audi Q3 (2.0T)',
+oemBrand: 'Genuine VW/Audi', oemPart: '06K905601L',
+rows: [
+{ brand: 'NGK', part: 'ILFER7C8EG (91898)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'ILFER7C8EG (91898)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '06K905601L', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4 — Audi <b>06K905601L</b> = NGK <b>ILFER7C8EG</b> (stock <b>91898</b>), from NGK\'s official catalogue Q3 line (production 10/2018–12/2021 cars). <b>2022–2024 cars are NOT covered:</b> the US engine codes for those years (DSPA/DSNA) have no NGK catalogue rows and aggregator crosses conflict, so no plug is printed for them rather than guessed — confirm by VIN at an Audi dealer. Do NOT import the Q5 Gen-4 plug (94712) — no Q3-by-name source supports it.'
+},
+{
+partId: 'spark-plugs', make: 'Audi', model: 'S3', y0: 2019, y1: 2019,
+title: 'Spark Plugs — 2019 Audi S3 (8V, 2.0T)',
+oemBrand: 'Genuine VW/Audi', oemPart: '06K905601L',
+rows: [
+{ brand: 'NGK', part: 'ILFER7C8EG (91898)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'NGK', part: 'ILFER7C8EG (91898)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '06K905601L', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Set of 4 — Audi <b>06K905601L</b> = NGK <b>ILFER7C8EG</b> (stock <b>91898</b>) for the late S3: NGK\'s own catalogue S3 row assigns the 91898 — and only the 91898 — to the S3 DJHA / DNUE cars (production 06/2018–04/2019, the window the US 2019 car was built in), and the 91898 cross names 06K905601L for this plug. Do NOT use the 2015–2017 plug (PLFER7A8EG / 94833) in this car — the late S3 takes a different plug from the early S3 and from the A3. <b>Scope notes:</b> this entry is scoped to 2019 ONLY, the year NGK\'s S3 row verifies; 2018 and 2020 S3 plugs are NOT published yet — no primary S3-by-name source pins those production windows, so they are held rather than guessed — confirm by VIN at an Audi dealer.'
+}
+], [1277,1423]);
+RPF_REGISTER("g|288", [
+{
+partId: 'coolant-antifreeze', make: 'Nissan', model: 'Z', y0: 2023, y1: 2025,
+title: 'Coolant / Antifreeze — 2023–2025 Nissan Z (3.0L VR30DDTT)',
+oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P',
+rows: [
+{ brand: 'Nissan (OEM)', part: '999MP-L25500P (50/50 Premixed, 1 gal)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '999MP-L25500P (50/50 Premixed, 1 gal)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec verified BY NAME in the Z owner\'s manual (p.10-2): <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue)</b> — the genuine gallon <b>999MP-L25500P</b> is that exact fluid, 50/50 premixed, pour it in straight. <b>TWO circuits take it:</b> the engine cooling system (9-1/2 qt AT / 9-3/8 qt MT, 11 qt NISMO, with reservoir) AND the separate intercooler circuit (3-1/8 qt, 3-5/8 qt NISMO) — a full service needs both. Factory-fill life is 105,000 mi / 7 years. ⚠️ <b>Blue only:</b> the manual warns that mixing any other coolant — including Genuine NISSAN Long Life (green) — shortens the service life. Never orange Dex-Cool, never green universal.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2020, y1: 2025,
+title: 'Coolant / Antifreeze — 2020–2025 Nissan Sentra (Nissan Long Life BLUE)',
+oemBrand: 'Nissan (OEM)', oemPart: '999MP-L25500P',
+rows: [
+{ brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Genuine Nissan Long Life Antifreeze/Coolant <b>BLUE</b>, pre-diluted 50/50 — <b>999MP-L25500P</b>, named for the 2024 Sentra B18 in NTB24-024C. Factory-fill life 105k mi / 7 yr. <b>Trap:</b> never mix with Nissan green coolant. <b>Held:</b> system capacity — secondary sources conflict, so no capacity is printed. No verified specific listing yet — grey rows.'
+},
+// Batch 480: Nissan Rogue 2021-2025 depth — built 2026-12-09.
+{
+partId: 'intercooler-coolant', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2022, y1: 2025,
+title: 'Intercooler Coolant — 2022–2025 Nissan Rogue (T33, 1.5L VC-Turbo KR15DDT — Blue Coolant, 3-1/8 qt)',
+oemBrand: 'Nissan', oemPart: '999MP-L25500P',
+rows: [
+{ brand: 'Nissan', part: '999MP-L25500P', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan', part: '999MP-L25500P', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'KR15DDT cars only — the VC-Turbo runs a SEPARATE low-temperature cooling circuit for its charge air cooler, with its own reservoir and an electric pump (own entry). The owner\'s manual capacities table gives <b>intercooler coolant 3-1/8 qt (3 L) with reservoir, reservoir alone 1/2 qt (0.5 L)</b>, and the fluid is the SAME <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue), 999MP-L25500P</b>, as the engine circuit — one bottle serves both systems, but they are filled and bled separately; do not top the intercooler reservoir from the engine reservoir\'s level marks. The 2.5L car has no intercooler circuit at all. No verified specific listing yet — grey rows.'
+}
+], [1512,2357,6951]);
+RPF_REGISTER("g|304", [
+{
+partId: 'brake-fluid', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2024,
+title: 'Brake Fluid — 2022–2024 Volkswagen Taos',
+oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3 (VW 501 14)',
+rows: [
+{ brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Pentosin', part: 'DOT 4 LV', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Taos manuals (2022 and 2024, same text) call for brake fluid to <b>VW standard 501 14</b> — the DOT 4 LV (low-viscosity, ISO 4925 Class 6) class; only if that is unavailable does the manual allow DIN ISO 4925 Class 6 / DOT 4 Class 6 fluid. <b>Trap:</b> plain DOT 4 is NOT the spec for this car.'
+},
+{
+partId: 'brake-fluid', make: 'Audi', model: 'Q7', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Audi Q7 / SQ7 (VW 501 14, DOT 4 LV Class 6 — Bottle B 000750M3, Every 2 Years)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3 (VW 501 14)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'First-hand 2025 confirmation: the <b>2025 Owner\'s Manual Brake fluid section (read this run)</b> states the brake fluid <b>must meet the standard VW 501 14</b>, and if that fluid is not available an equivalent meeting <b>FMVSS 116 DOT 4, Class 6</b> may be used — that is DOT 4 Low-Viscosity (ISO 4925 Class 6); plain non-LV DOT 4 does NOT meet it, and the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle <b>B 000750M3</b> (number stands on this catalog\'s live Q7 and SQ7 verifications; Pentosin\'s DOT 4 LV is published against the same OE number). Change interval: <b>every 2 years regardless of mileage</b> on Audi\'s schedule. One book covers Q7 and SQ7, so this entry serves both. Grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Audi', model: 'Q3', y0: 2025, y1: 2025,
+title: 'Brake Fluid — 2025 Audi Q3 (VW 501 14, DOT 4 LV Class 6 — Bottle B 000750M3)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'B 000750M3 (VW 501 14)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'B 000750M3', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'First-hand 2025 confirmation: the <b>2025 Owner\'s Manual Brake fluid section (read this run)</b> states the brake fluid <b>must meet the standard VW 501 14</b>, and if that fluid is not available an equivalent meeting <b>FMVSS 116 DOT 4, Class 6</b> may be used — that is DOT 4 Low-Viscosity (ISO 4925 Class 6); plain non-LV DOT 4 does NOT meet it. Genuine 1-litre bottle <b>B 000750M3</b> (number stands on this catalog\'s live 2019-2024 Q3 verification). The book sends the change interval to the dealer / Warranty and Maintenance booklet — no interval is headlined here from the owner book alone. Grey rows.'
+}
+], [1668,15629,15775]);
+RPF_REGISTER("g|373", [
+{
+partId: 'oil-filter', make: 'Hyundai', model: 'Kona', engine: '2.0L', y0: 2024, y1: 2025,
+title: 'Oil Filter — 2024–2025 Hyundai Kona 2.0L',
+oemBrand: 'Hyundai (OEM)', oemPart: '26350-2J000',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '26350-2J000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '26350-2J000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CARTRIDGE element — not a spin-on. Hyundai <b>26350-2J000</b>: Premium Guard\'s manufacturer fitment names the Kona 2022–2025 for its PG99602EX cross, and Premium Guard\'s own listing gives 26350-2J000 as that filter\'s OEM number; the Kona 2.0L Atkinson is the Elantra 2.0L powertrain twin. <b>Traps:</b> the old Kona 2.0L spin-on 26300-35505 and the 2.5L cars\' 26350-2S000 cartridge do NOT fit this engine. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Hyundai', model: 'Elantra', engine: '2.0L', y0: 2021, y1: 2025,
+title: 'Oil Filter (Cartridge) — 2021–2025 Hyundai Elantra (2.0L gas, 26350-2J000)',
+oemBrand: 'Hyundai (OEM)', oemPart: '26350-2J000',
+rows: [
+{ brand: 'Premium Guard', part: 'PG99602EX', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Premium Guard', part: 'PG99602EX', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '26350-2J000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>RESOLVED — this is a CARTRIDGE, not a spin-on.</b> Service kit (element + gasket + cap drain plug + washer) — Hyundai <b>26350-2J000</b>: Premium Guard\'s own fitment for its <b>PG99602EX</b> names the <b>2021–2025 Elantra</b> by name and gives 263502J000 as the OEM number, and ECOGARD\'s maker article puts the 2J000 cartridge on Hyundai\'s 2020+ 2.0L engines (its cross is S11913). It is the same cartridge this catalog publishes for the 2022+ Kona 2.0L, this engine\'s powertrain twin. <b>Major trap:</b> the old spin-on 26300-35505 does NOT fit the CN7 gas car despite cross lists carrying it over from the 2017–2020 Elantra — there is no spin-on can on this engine. Drain the housing cap plug before removing the cap. Oil: 0W-20, 4.54 qt. No verified specific listing yet — grey rows.'
+}
+], [2188,2878]);
+RPF_REGISTER("g|485", [
+{
+partId: 'washer-fluid', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Windshield Washer Fluid — 2022–2025 Rivian R1T (season/temperature rated)',
+oemBrand: 'Rivian spec', oemPart: 'Washer fluid rated for season/temperature',
+rows: [
+{ brand: 'Rivian spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Rivian spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Owner\'s Guide (Windshield Washer Fluid, MY2022–2024 guide p.370; same section in the MY2025 guide) specifies fluid <b>rated for the season and temperature range where the vehicle is located</b>, and warns cold-weather fluid used in warm weather releases excess VOCs. If the fluid is a concentrate, <b>dilute it in a separate container — never inside the reservoir</b> — and concentrated fluid is highly flammable, so keep it off hot components. The reservoir is under the hood; fill until the foam float rises. No Rivian bottle number is published — none is printed here. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Rivian', model: 'R1S', motor: 'Electric', y0: 2022, y1: 2025,
+title: 'Windshield Washer Fluid — 2022–2025 Rivian R1S (season/temperature rated)',
+oemBrand: 'Rivian spec', oemPart: 'Washer fluid rated for season/temperature',
+rows: [
+{ brand: 'Rivian spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Rivian spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the Owner\'s Guide (Windshield Washer Fluid — MY2022–2024 guide p.369; MY2025 guide p.374) specifies fluid <b>rated for the season and temperature range where the vehicle is located</b>, and warns cold-weather fluid used in warm weather releases excess VOCs. If the fluid is a concentrate, <b>dilute it in a separate container — never inside the reservoir</b> — and concentrated fluid is highly flammable, so keep it off hot components. The reservoir is under the hood; fill until the foam float rises. The same reservoir feeds the rear washer on this SUV. No Rivian bottle number is published — none is printed here. No verified specific listing yet — grey rows.'
+}
+], [2944,2953]);
+RPF_REGISTER("g|675", [
+{
+partId: 'ignition-coils', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
+title: 'Ignition Coils — 2023–2026 Toyota Prius (number HELD — see note)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coil number HELD (see note)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ignition coils (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ignition coils (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no DENSO or Toyota primary fitment naming a coil number for the XW60 Prius was retrieved</b> this pass. Numbers listed for sibling M20A cars (Corolla / Corolla Cross) are NOT borrowed — coil part numbers split by application. Sold each; the car takes 4. Confirm by VIN. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Mazda', model: 'CX-5', engine: '2.5L Turbo', y0: 2019, y1: 2024,
+title: 'Ignition Coil — 2019–2024 Mazda CX-5 (2.5L Turbo — OEM number HELD, see note)',
+oemBrand: 'Mazda (OEM)', oemPart: 'Coil number HELD (see note)',
+rows: [
+{ brand: 'Mazda (OEM)', part: 'Ignition coil (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM)', part: 'Ignition coil (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no coil number is printed for the 2.5T yet, on purpose:</b> no Mazda bulletin or maker-own catalog page naming a Turbo-specific CX-5 coil was retrieved this pass, and retailer listings lump the Turbo with the non-turbo PE20-18-100A family without separating it. Do not assume the non-turbo coil fits the Turbo — <b>confirm by VIN at a Mazda counter.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2019, y1: 2025,
+title: 'Ignition Coils — 2019–2025 Toyota RAV4 (2.5L Gas, Coil Number HELD — See Note)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coil number HELD (see note)',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Ignition coil (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Ignition coil (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held-spec entry — <b>no coil number is printed for this car yet, on purpose:</b> the candidate gas-car number circulating in secondary catalog summaries (with a different number claimed for the Hybrid) was not tied to the RAV4 gas car on any Toyota catalog page, DENSO catalog page or Toyota bulletin retrieved this pass, and retailer coil listings are not primary verification. The A25A-FKS runs four coil-on-plug units over the 90919-01289 / DENSO FC16HR-Q8 plugs (see the spark-plug entry). <b>Read the number off your old coil or confirm by VIN at a Toyota dealer before ordering</b> — do not order a Camry or Hybrid coil for this car on engine-family similarity alone. No verified specific listing yet — grey rows.'
+}
+], [4245,4263,4331]);
+RPF_REGISTER("g|692", [
+{
+partId: 'brake-fluid', make: 'Ford', model: 'Escape', y0: 2021, y1: 2024,
+title: 'Brake Fluid — 2021–2024 Ford Escape (Motorcraft DOT 4 LV, PM-20)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'DOT 4 LV High Performance Motor Vehicle Brake Fluid PM-20 (spec WSS-M6C65-A2)',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'PM-20 DOT 4 LV brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'PM-20 DOT 4 LV brake fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the 2021, 2022 and 2024 Escape manuals all specify <b>Motorcraft DOT 4 LV High Performance Motor Vehicle Brake Fluid, PM-20, meeting WSS-M6C65-A2 (ISO 4925 Class 6)</b>, quantity <b>fill as required</b> (between MIN and MAX on the reservoir). This is the low-viscosity DOT 4 — plain DOT 3 or regular DOT 4 is not the printed spec. <b>Scope note:</b> the 2020 manual\'s brake-fluid spec page was not retrieved this pass, so this entry starts at 2021 rather than assuming the first year matches. Keep brake fluid clean and dry; contamination can damage the system (manual warning). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Ford', model: 'Escape', engine: '2.0L EcoBoost', y0: 2020, y1: 2024,
+title: 'Brake Fluid — 2020–2024 Ford Escape (2.0L EcoBoost, DOT 4 LV, PM-20)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'DOT 4 LV High Performance Motor Vehicle Brake Fluid PM-20 (spec WSS-M6C65-A2)',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'PM-20 DOT 4 LV brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'PM-20 DOT 4 LV brake fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2021, 2022 and 2024 Escape manuals all specify <b>Motorcraft DOT 4 LV High Performance Motor Vehicle Brake Fluid, PM-20, meeting WSS-M6C65-A2 (ISO 4925 Class 6)</b>, quantity <b>fill as required</b> — between MIN and MAX on the reservoir (existing unscoped 2021–2024 entry, verified from those prints). This is the low-viscosity DOT 4 — plain DOT 3 or regular DOT 4 is not the printed spec, and DOT 5 silicone never goes in. <b>Scope note carried honestly:</b> the 2020 manual\'s brake-fluid spec page was not retrieved in the earlier passes, so the 2020 end of this engine-scoped span rests on the 2021 print, not on a 2020 page read directly. Change interval in Ford\'s schedule is every 3 years regardless of mileage. Keep fluid clean and dry; contamination can damage the system (manual warning). No verified specific listing — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Ford', model: 'Bronco Sport', engine: '1.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Brake Fluid — 2021–2024 Ford Bronco Sport (1.5L EcoBoost, DOT 4 LV, PM-20)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'DOT 4 LV High Performance Motor Vehicle Brake Fluid PM-20 (spec WSS-M6C65-A2)',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'PM-20 DOT 4 LV brake fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'PM-20 DOT 4 LV brake fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the manuals\' Brake Fluid Specification pages (2022 manual p.347 in its Capacities and Specifications; the same specification section runs through the 2023 and 2024 books) specify <b>Motorcraft DOT 4 LV High Performance Brake Fluid, PM-20, meeting WSS-M6C65-A2 (ISO 4925 Class 6)</b>, quantity <b>fill as required</b> between MIN and MAX on the reservoir (existing unscoped catalog entry). This is the low-viscosity DOT 4 — plain DOT 3 or regular DOT 4 is not the printed spec, and DOT 5 silicone never goes in. Ford\'s schedule calls for a brake fluid change every 3 years regardless of mileage. Keep fluid clean and dry; contamination can damage the system. No verified specific listing — grey rows.'
+}
+], [4363,7452,7612]);
+RPF_REGISTER("g|758", [
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Colorado', y0: 2023, y1: 2025,
+title: 'Transfer Case Fluid — 2023–2025 Chevrolet Colorado 4WD (DEXRON-VI, 1.6 qt)',
+oemBrand: 'ACDelco spec', oemPart: 'DEXRON-VI Automatic Transmission Fluid — 1.6 qt (1.5 L)',
+rows: [
+{ brand: 'ACDelco', part: 'DEXRON-VI ATF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: 'DEXRON-VI ATF', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry for 4WD trucks — the 2024 Colorado book specifies <b>DEXRON-VI Automatic Transmission Fluid</b> in the transfer case, at <b>1.6 qt (1.5 L)</b> (pp. 336, 340) — a smaller fill than the 2015–2022 truck\'s 2.0 qt, so do not carry the old capacity over. Note the split personality of this drivetrain: the transfer case takes DEXRON-VI while the gearbox behind the engine takes DEXRON-HP — do not swap the bottles. 2WD trucks have no transfer case. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2019, y1: 2024,
+title: 'Transfer Case Fluid (4WD) — 2019–2024 Chevrolet Silverado 1500 (2.7L Turbo L3B: DEXRON-VI — 1.6 qt)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEXRON-VI automatic transmission fluid — 1.6 qt (1.5 L)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DEXRON-VI ATF (transfer case, 1.6 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DEXRON-VI ATF (transfer case, 1.6 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 4WD trucks only: the manual\'s fluids table specifies <b>DEXRON-VI automatic transmission fluid</b> for the transfer case (2024 manual p.437) at <b>1.6 qt (1.5 L)</b> capacity (Capacities p.443) — fill to the plug level; the figure is approximate. Note this is DEXRON-VI, not the DEXRON-HP the 8-speed gearbox itself takes (see the transmission-fluid entry) — same truck, two different Dexron specs in two different cases. Under the severe-service schedule the transfer case fluid is serviced at 50,000-mile intervals (verified in the Batch 491 pass on this truck). 2WD trucks have no transfer case and skip this entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 1500', engine: '3.0L Diesel', y0: 2020, y1: 2024,
+title: 'Transfer Case Fluid (4WD) — 2020–2024 Chevrolet Silverado 1500 (3.0L Duramax Diesel: DEXRON-VI — 1.6 qt)',
+oemBrand: 'Chevrolet spec', oemPart: 'DEXRON-VI automatic transmission fluid — 1.6 qt (1.5 L)',
+rows: [
+{ brand: 'Chevrolet spec', part: 'DEXRON-VI ATF (transfer case, 1.6 qt)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet spec', part: 'DEXRON-VI ATF (transfer case, 1.6 qt)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 4WD trucks only: a truck-level fill the diesel supplement leaves to the main manual, whose fluids table specifies <b>DEXRON-VI automatic transmission fluid</b> for the transfer case (2024 manual p.437) at <b>1.6 qt (1.5 L)</b> capacity (Capacities p.443) — fill to the plug level; the figure is approximate (figures verified in the Batch 491 pass on this truck). Note this is DEXRON-VI, not the DEXRON ULV the 10-speed gearbox itself takes (see the transmission-fluid entry) — same truck, two different Dexron specs in two different cases. Under the severe-service schedule the transfer case fluid is serviced at 50,000-mile intervals (Batch 491 pass). 2WD trucks have no transfer case and skip this entry. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
+title: 'Transfer Case Fluid — 2026 Chevrolet Colorado 4WD (DEXRON-VI, 1.6 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'ACDelco spec', oemPart: 'DEXRON-VI Automatic Transmission Fluid — 1.6 qt (1.5 L)',
+rows: [
+{ brand: 'ACDelco', part: 'DEXRON-VI ATF — 1.6 qt', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco', part: 'DEXRON-VI ATF — 1.6 qt', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Owner\'s Manual specifies <b>DEXRON-VI Automatic Transmission Fluid</b> for the transfer case (Recommended Fluids, p.317) at <b>1.5 L / 1.6 qt</b> (Capacities, p.320), changed at <b>100,000 mi in Normal service and 50,000 mi in Severe service</b>. Applies to 4WD trucks only — WT, Custom and LT are 2WD-standard with 4WD available; Trail Boss, Z71 and ZR2 are 4WD-only (Chevrolet.com 2026), and the off-road trims carry a 2-speed transfer case. <b>Trap:</b> the transfer case takes DEXRON-VI while the TRANSMISSION takes DEXRON-HP — same shelf, different bottles, not interchangeable. Do not power-wash the transfer case or axle output seals (the manual\'s own warning). Grey rows.'
+}
+], [5147,8335,8355,19036]);
+RPF_REGISTER("g|773", [
+{
+partId: 'transmission-fluid', make: 'Audi', model: 'Q5', engine: '3.0L V6 Turbo (SQ5)', y0: 2018, y1: 2025,
+title: 'Transmission Fluid — 2018–2025 Audi SQ5 (8-Speed Tiptronic ZF 8HP — G 060 162 / ZF Lifeguard 8)',
+oemBrand: 'Audi spec', oemPart: 'G 060 162 (ZF Lifeguard 8 ATF)',
+rows: [
+{ brand: 'Audi spec', part: 'ATF G 060 162 / ZF Lifeguard 8', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'ATF G 060 162 / ZF Lifeguard 8', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The SQ5 is the odd one out in the FY range: instead of the 2.0T cars\' dual-clutch S tronic it runs a <b>ZF 8-speed Tiptronic torque-converter automatic</b>, whose fluid is <b>G 060 162 — ZF Lifeguard 8</b>. <b>Disclosure:</b> Audi\'s own schedule lists <b>no fluid change</b> for this gearbox, while ZF — the box\'s maker — recommends service on high-mileage/hard-use cars; both positions are stated here rather than resolved. What is not optional: <b>never put S tronic dual-clutch fluid in this box, or Lifeguard 8 in an S tronic</b> — the two FY gearboxes take entirely different fluids. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Audi', model: 'Q5', engine: '3.0L V6 Turbo (SQ5)', y0: 2025, y1: 2025,
+title: 'Transmission Fluid — 2025 Audi SQ5, FY Car (8-Speed Tiptronic ZF 8HP — G 060 162 / ZF Lifeguard 8)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'G 060 162 (ZF Lifeguard 8 ATF)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'G 060 162', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'G 060 162', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'ZF', part: 'Lifeguard 8', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ZF', part: 'Lifeguard 8', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Engine-scoped SQ5 entry, carried forward from this catalog\'s live SQ5 verification: the FY SQ5 runs a <b>ZF 8-speed Tiptronic torque-converter automatic</b> (not an S tronic), whose fluid is <b>G 060 162 — ZF Lifeguard 8</b>. <b>Disclosure, as the live entry states it:</b> Audi\'s own schedule lists <b>no fluid change</b> for this gearbox, while ZF — the box\'s maker — recommends service on high-mileage / hard-use cars; both positions are stated rather than resolved. What is not optional: <b>never put S tronic dual-clutch fluid in this box, or Lifeguard 8 in an S tronic</b>. Grey rows.'
+},
+{
+partId: 'transmission-fluid', make: 'Audi', model: 'Q8', y0: 2025, y1: 2025,
+title: 'Transmission Fluid — 2025 Audi Q8 / SQ8 / RS Q8 (8-Speed Tiptronic ZF 8HP — G 060 162 / ZF Lifeguard 8)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'G 060 162 (ZF Lifeguard 8 ATF)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'G 060 162', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'G 060 162', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'ZF', part: 'Lifeguard 8', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ZF', part: 'Lifeguard 8', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Every US 2025 Q8-family car — V6 and both V8s — runs the <b>ZF 8-speed Tiptronic torque-converter automatic</b> (8HP family); there is no S tronic in this family. Disclosure: the fluid number is carried from this catalog\'s verification for that same ZF 8HP gearbox in the live SQ5 entry — <b>G 060 162, ZF Lifeguard 8</b> — and is stated here as the gearbox-family fluid, to be confirmed by VIN before a service is sold. <b>Disclosure kept from the live entry:</b> Audi\'s own schedule lists <b>no fluid change</b> for this gearbox, while ZF — the box\'s maker — recommends service on high-mileage / hard-use cars; both positions are stated rather than resolved. Never substitute dual-clutch (S tronic) fluid or generic ATF. Grey rows.'
+}
+], [5410,15593,15744]);
+RPF_REGISTER("g|1311", [
+{
+partId: 'brake-booster', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
+title: 'Brake Booster / EBB — 2025 Honda Pilot (Design Needs Confirmation)',
+oemBrand: 'Honda spec', oemPart: 'Brake booster unit (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Brake booster unit (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Brake booster unit (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'P.643 warns a <b>whirring sound from the engine compartment</b> when the pedal is depressed is the brake system operating and is normal; p.769 lists <b>EBB 40 A</b> plus ABS/VSA motor and FSR fuses. The book never diagrams a vacuum booster, so booster type and master-cylinder integration are <b>NEEDS CONFIRMATION</b> from Honda service info before selling any booster. DOT 3 fluid p.781. Grey rows.'
+},
+{
+partId: 'brake-booster', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
+title: 'Brake Booster — 2025 Honda Civic 2.0L (Design Not Printed)',
+oemBrand: 'Honda spec', oemPart: 'Brake booster unit (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Honda spec', part: 'Brake booster unit (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'Brake booster unit (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Braking pp.615-620: ABS/EBD p.620, brake hold p.617; fuse table p.750 lists <b>ABS/VSA MTR 40 A and ABS/VSA FSR 40 A</b>. The book never diagrams the booster, so booster type and master-cylinder integration are <b>NEEDS CONFIRMATION</b> from Honda service information before selling any booster. DOT 3 fluid p.763 (live brake-fluid entry). Grey rows. Grey rows.'
+}
+], [13760,13983]);
+RPF_REGISTER("g|1357", [
+{
+partId: 'fog-light', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
+title: 'Fog Lamp Assembly — 2025 GMC Yukon (LED, If Equipped)',
+oemBrand: 'GM spec', oemPart: 'Fog lamp assembly (each, by side/VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Fog lamp assembly (each, by side/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Fog lamp assembly (each, by side/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'If equipped. Fog lamps fall under the same p.342 rule as every exterior lamp on this truck: <b>LED assembly, no serviceable bulb inside</b>, replaced as an assembly. Do not sell a fog lamp bulb for this year. Side and trim splits HELD by VIN. Grey rows.'
+},
+{
+partId: 'fog-light', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
+title: 'Front Fog Lights — 2025 Toyota Highlander (If Equipped; Dealer-Replaced LED)',
+oemBrand: 'Toyota spec', oemPart: 'Fog lamp assembly (each, by side/VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Fog lamp assembly (each, by side/VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Fog lamp assembly (each, by side/VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manual p.414: <b>front fog lights (if equipped)</b> are on the list of lights to be replaced by a Toyota dealer — there is no owner fog bulb in the p.479 table and no wattage printed. Do not sell a fog bulb for this year. Lamp, bezel and switch splits by trim HELD by VIN. Grey rows.'
+}
+], [14314,14390]);
+RPF_REGISTER("g|1515", [
+{
+partId: 'headlight-bulb', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
+title: 'Headlamps — 2025 Toyota GR86 (LED Assemblies, No Bulb Swap — Verified Bulb Table in the 2025 Book)',
+oemBrand: 'Toyota spec', oemPart: 'LED headlamp assemblies — no serviceable headlight bulb',
+rows: [
+{ brand: 'Toyota spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified first-hand this run in the 2025 manual Light bulbs table (p.387): the only serviceable exterior bulb listed is the <b>back-up light, W16W 16W wedge base</b> — there is NO headlight bulb in the table because the headlamps are LED assemblies. Interior and courtesy bulbs listed: door courtesy and trunk W5W 5W. Do not order an H11 or 9005-style bulb for this car — none exists. A failed headlamp is an assembly replacement ordered by VIN and trim (Premium and Hakone cars add adaptive front lighting). Grey rows.'
+},
+{
+partId: 'headlight-bulb', make: 'Buick', model: 'Enclave', y0: 2025, y1: 2025,
+title: 'Headlamps — 2025 Buick Enclave (LED Assemblies, No Serviceable Headlight Bulb)',
+oemBrand: 'GM spec', oemPart: 'LED headlamp assemblies — no serviceable headlight bulb',
+rows: [
+{ brand: 'GM spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2025 Enclave headlamps are LED assemblies; there is no replaceable headlight bulb to order, and the genuine 2025 manual prints no bulb chart for this car (its lighting section covers aiming and automatic operation only). Do not order an H11 or 9005-style bulb for this car — none exists. A failed headlamp is an assembly replacement ordered by VIN, side and trim (see the headlight-assembly entry, held). Grey rows.'
+},
+{
+partId: 'headlight-bulb', make: 'Ford', model: 'Bronco', y0: 2026, y1: 2026,
+title: 'Headlamps — 2026 Ford Bronco (LED, No Serviceable Headlight Bulb — Carried From Live Bronco Verification)',
+oemBrand: 'Ford spec', oemPart: 'LED headlamp assemblies — no serviceable headlight bulb',
+rows: [
+{ brand: 'Ford spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Disclosure: the LED position is carried from this catalog\'s live 2021–2025 exterior-light-bulbs entry, where the Bronco owner manual\'s Exterior Bulb Specification Chart lists <b>LED for the headlamp low AND high beams</b> with the note that LED lamps are not serviceable — a dead headlamp position is a lamp-assembly diagnosis, not a bulb (assembly numbers are held in the live headlight-assembly entry; order by VIN and side). The only replaceable bulbs on the truck, per that chart, are at the rear of low-series models: rear lamp/stop/side-marker/turn <b>T21W/7W</b> and reversing lamp <b>T21W</b>; high-series rear lamps are LED. The 2026 manual keeps an Exterior Bulbs section (p.368), whose chart was not extracted first-hand this run, so the carry is stated plainly. <b>Trap:</b> bulb-size websites selling this truck H11 / 9005 headlamp bulbs are describing the Bronco SPORT — the full-size Bronco has no headlamp bulb to sell you. Grey rows are placeholders only.'
+},
+{
+partId: 'headlight-bulb', make: 'Toyota', model: 'GR86', y0: 2026, y1: 2026,
+title: 'Headlamps — 2026 Toyota GR86 (LED Assemblies, No Bulb Swap — Verified Bulb Table in the 2026 Book)',
+oemBrand: 'Toyota spec', oemPart: 'LED headlamp assemblies — no serviceable headlight bulb',
+rows: [
+{ brand: 'Toyota spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'LED headlamp assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified first-hand this run in the 2026 manual Light bulbs table (p.389): the only serviceable exterior bulb listed is the <b>back-up light, W16W 16W wedge base</b> — there is NO headlight bulb in the table because the headlamps are LED assemblies. Do not order an H11 or 9005-style bulb for this car — none exists. A failed headlamp is an assembly replacement ordered by VIN and trim (Premium and Yuzu cars add adaptive front lighting). Grey rows.'
+}
+], [16360,16400,16476,16750]);
+RPF_REGISTER("g|1556", [
+{
+partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
+title: 'Electric Parking Brake — 2026 Chevrolet Silverado 1500 (EPB Verified for 2026; Actuator Number HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Electric parking brake actuator (each, by VIN) — number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no GM or ACDelco catalog line pinning an EPB actuator number to the 2026 truck was verified this run, so none is printed. <b>Verified context for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) instrument-panel overview lists the <b>Electric Parking Brake</b> (p.6, procedure at p.236) — the rear calipers carry the EPB actuators, which is why rear pad service (own entry) follows GM service information and never forces a piston back. An EPB fault is an electrical diagnosis first: switch, wiring and actuator command before any part is condemned. Confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Electric Parking Brake Actuator — 2026 Chevrolet Equinox EV',
+oemBrand: 'GM spec', oemPart: 'Electric parking brake actuator (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no GM source read this run prints an EPB actuator number for the 2026 car, and the owner book read this run does not scope the actuator as a separate service part — rear pad service on an EPB car needs the calipers put into service mode electronically before the pistons will move; never force them back with a clamp. Numbers HELD by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Electric Parking Brake — 2026 Ford Mustang Mach-E (EPB with Auto Hold; actuator HELD)',
+oemBrand: 'Ford spec', oemPart: 'Electric parking brake actuator (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Ford spec', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford spec', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Ford 2026 Mustang Mach-E Order Guide (Ford media site, dated 04/01/26, read first-hand this run): an <b>Electric Parking Brake (includes Auto Hold)</b> is standard on every 2026 series. Actuator/caliper numbers and the service-mode procedure are HELD (owner book / service data for the actual car) — rear brake work on this car starts with EPB service mode, never with force on the piston. Grey rows.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Electric Parking Brake — 2026 Genesis Electrified GV70 (Actuator HELD)',
+oemBrand: 'Genesis spec', oemPart: 'Electric parking brake actuator (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Genesis spec', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genesis spec', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints an EPB actuator number or the service-mode procedure for the 2026 car — rear brake work on an EV of this class starts with the parking-brake service mode in the book for the actual car, never with force on the piston. Numbers HELD by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Electric Parking Brake — 2026 Volkswagen ID.4 (Actuator HELD)',
+oemBrand: 'Volkswagen spec', oemPart: 'Electric parking brake actuator (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Volkswagen spec', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen spec', part: 'Electric parking brake actuator (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 parking-brake actuator number; the existing catalog entry is scoped to <b>2025</b> only. Rear brake work on this car starts with the parking-brake service procedure for the actual car, never with force. Numbers HELD by VIN. Grey rows.'
+}
+], [17511,22416,22496,22536,22576]);
+RPF_REGISTER("g|1571", [
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
+title: 'TPMS — 2026 Honda Accord (System Type Carried as Indirect — Confirm on Your Car; No Sensor Number Printed)',
+oemBrand: 'Honda spec', oemPart: 'TPMS — system type by VIN/equipment, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'TPMS — system type by VIN/equipment, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'TPMS — system type by VIN/equipment, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried context, stated plainly:</b> this catalog\'s live 2025 entry documents the gas Accord\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment (Honda\'s 2026 features sheet) but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'Civic', y0: 2026, y1: 2026,
+title: 'TPMS — 2026 Honda Civic (System Type Carried as Indirect — Confirm on Your Car; No Sensor Number Printed)',
+oemBrand: 'Honda spec', oemPart: 'TPMS — system type by VIN/equipment, see companion',
+rows: [
+{ brand: 'Honda spec', part: 'TPMS — system type by VIN/equipment, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda spec', part: 'TPMS — system type by VIN/equipment, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Carried context, stated plainly:</b> this catalog\'s live Civic entries document this generation\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
+}
+], [17814,17970]);
+RPF_REGISTER("g|1827", [
+{
+partId: 'serpentine-belt', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
+title: 'Serpentine / Auxiliary Belt — 2026 Volvo XC40 B4 / B5 — HELD (No 2026 Belt Data Primary-Verified)',
+oemBrand: 'Volvo spec', oemPart: 'Drive belt (each, by VIN) — 2026 number HELD',
+rows: [
+{ brand: 'Volvo spec', part: 'Drive belt (each, by VIN) — 2026 number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo spec', part: 'Drive belt (each, by VIN) — 2026 number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Volvo primary source read this run prints an auxiliary belt part number, length, routing or tensioner data for the 2026 XC40, and no maker line isolating the B4 / B5 belt was verified this run, so no earlier-car or other-model number is carried forward on resemblance. The automatic tensioner is the usual failure point — inspect it with the belt. Confirm the number by VIN and engine code before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
+title: 'Drive Belt (Accessory Belt) — 2026 Subaru BRZ — HELD (No Primary Number or Length Verified)',
+oemBrand: 'Subaru spec', oemPart: 'Drive belt (each, by VIN) — 2026 number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Drive belt (each, by VIN) — 2026 number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Drive belt (each, by VIN) — 2026 number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a belt number or length to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. Lay any new belt against the old one and confirm rib count and length before fitting; inspect the automatic tensioner with the belt — it is the usual failure point. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
+title: 'Drive Belt — 2026 Chevrolet Blazer 2.0L Turbo (LSY Routing Printed in the 2026 Manual; Number HELD)',
+oemBrand: 'GM spec', oemPart: 'Drive belt (each, by VIN) — 2026 number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Drive belt (each, by VIN) — 2026 number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Drive belt (each, by VIN) — 2026 number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no GM primary source read this run pins a belt number to the 2026 LSY, so none is printed. Verified context (2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.329): the manual prints an <b>Engine Drive Belt Routing diagram for the 2.0L L4 Engine (LSY)</b> — route by that diagram, not by an earlier-year or other-model LSY picture. Lay any new belt against the old one and confirm rib count and length before fitting; inspect the automatic tensioner with the belt. Grey rows are placeholders only.'
+},
+{
+partId: 'serpentine-belt', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2026, y1: 2026,
+title: 'Drive Belt — 2026 Chevrolet Blazer 3.6L V6 (LGX Routing Printed in the 2026 Manual; Number HELD)',
+oemBrand: 'GM spec', oemPart: 'Drive belt (each, by VIN) — 2026 number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Drive belt (each, by VIN) — 2026 number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Drive belt (each, by VIN) — 2026 number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no belt number is printed for the 2026 LGX in any source read this run. Verified context (2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.329): the manual prints a <b>separate Engine Drive Belt Routing diagram for the 3.6L V6 Engine (LGX)</b> — the V6 routing is its own diagram and is never copied from the 2.0L page. Confirm by VIN, compare rib count and length against the belt removed, and inspect the tensioner. Grey rows are placeholders only.'
+}
+], [22750,22786,22826,22827]);

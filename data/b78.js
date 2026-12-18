@@ -1,0 +1,490 @@
+RPF_REGISTER("g|123", [
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2016, y1: 2017,
+title: 'Oil Filter — 2016–2017 Chevrolet Malibu (1.5L Turbo)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'UPF64R',
+rows: [
+{ brand: 'ACDelco', part: 'UPF64R', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF64R+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'GM', part: '12670058', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12670058+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. The GM 2016 and 2017 Malibu manuals list GM <b>12670058</b> / ACDelco <b>UPF64R</b> (the high-efficiency Ultraguard filter) for the 1.5L. The 2018 and later 1.5L cars take PF64 instead — see that entry. GM specified the UPF64R for these two years, so do not substitute a plain PF64 here.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Cruze', y0: 2016, y1: 2017,
+title: 'Oil Filter — 2016–2017 Chevrolet Cruze (1.4L Turbo)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'UPF64R',
+rows: [
+{ brand: 'ACDelco', part: 'UPF64R', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+UPF64R+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'GM', part: '12674698', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=GM+12674698+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. The GM Cruze manuals list GM <b>12674698</b> / ACDelco <b>UPF64R</b> (the high-efficiency Ultraguard filter) for the 1.4L LE2 in 2016–2017. The 2018+ cars take PF64 instead — see that entry. GM specified the UPF64R for these two years, so do not substitute a plain PF64 here. <b>Trap:</b> PF48-class filters (FRAM PH10060 type) have roughly half this filter\'s bypass pressure. <b>2016 warning:</b> the 2016 Cruze Limited (old body, 1.4L LUV / 1.8L) is a DIFFERENT car — it takes the PF2257G cartridge, A3144C air filter and 41-122 plugs; do not use these rows on a Limited.'
+}
+], [348,727]);
+RPF_REGISTER("g|423", [
+{
+partId: 'brake-fluid', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
+title: 'Brake Fluid — 2017–2024 Volvo S90',
+oemBrand: 'Volvo spec', oemPart: 'Volvo Original DOT 4 Class 6 (or equivalent)',
+rows: [
+{ brand: 'Volvo spec', part: 'DOT 4 Class 6 / DOT 5.1 low-viscosity', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo spec', part: 'DOT 4 Class 6 / DOT 5.1 low-viscosity', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — the S90 owner\'s manual specifies <b>Volvo Original Dot 4 class 6 or equivalent</b> — an equivalent must meet <b>DOT 4, DOT 5.1 and ISO 4925 Class 6 combined</b> (a low-viscosity fluid; plain DOT 4 off the shelf is not automatically the same thing). <b>Never DOT 5 silicone</b>, and never mix types. Volvo treats brake-fluid work as workshop work. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Volvo', model: 'V90', y0: 2017, y1: 2024,
+title: 'Brake Fluid — 2017–2024 Volvo V90 / V90 Cross Country',
+oemBrand: 'Volvo spec', oemPart: 'Volvo Original DOT 4 Class 6 (or equivalent)',
+rows: [
+{ brand: 'Volvo spec', part: 'DOT 4 Class 6 / DOT 5.1 low-viscosity', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volvo spec', part: 'DOT 4 Class 6 / DOT 5.1 low-viscosity', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — Volvo\'s own V90 support pages specify <b>Volvo Original or an equivalent meeting DOT 4, DOT 5.1 and ISO 4925 Class 6 combined</b> (a low-viscosity fluid — plain DOT 4 off the shelf is not automatically the same thing), and the V90 owner\'s manual prints the same grade as <b>Volvo Original Dot 4 class 6</b>. <b>Never DOT 5 silicone</b>, and never mix types. Volvo treats brake-fluid work as workshop work. No verified specific listing yet — grey rows.'
+}
+], [2462,2473]);
+RPF_REGISTER("g|704", [
+{
+"partId": "key-fob-battery",
+"make": "Toyota",
+"model": "Crown Signia",
+"y0": 2025,
+"y1": 2025,
+"title": "Key Fob Battery — 2025 Toyota Crown Signia (2.5L Hybrid)",
+"oemBrand": "Toyota spec",
+"oemPart": "Lithium battery CR2450",
+"rows": [
+{
+"brand": "Panasonic",
+"part": "CR2450 lithium",
+"price": "—",
+"where": "Amazon",
+"nolisting": true
+},
+{
+"brand": "Panasonic",
+"part": "CR2450 lithium",
+"price": "—",
+"where": "eBay",
+"nolisting": true
+}
+],
+"companion": "Manual p.454: use a CR2450 lithium battery, replace only with the same or manufacturer-recommended equivalent. No verified specific listing yet — grey rows."
+},
+{
+"partId": "key-fob-battery",
+"make": "Toyota",
+"model": "Grand Highlander Hybrid",
+"motor": "Hybrid",
+"y0": 2024,
+"y1": 2025,
+"title": "Key Fob Battery — 2024–2025 Toyota Grand Highlander Hybrid (2.5L Hybrid)",
+"oemBrand": "Toyota spec",
+"oemPart": "Lithium battery CR2450",
+"rows": [
+{
+"brand": "Panasonic",
+"part": "CR2450 lithium",
+"price": "—",
+"where": "Amazon",
+"nolisting": true
+},
+{
+"brand": "Panasonic",
+"part": "CR2450 lithium",
+"price": "—",
+"where": "eBay",
+"nolisting": true
+}
+],
+"companion": "The Grand Highlander electronic key manual page specifies a CR2450 lithium battery — a larger cell than the CR2032 many Toyota fobs use, so do not grab a CR2032 by habit. Replace only with the same or manufacturer-recommended equivalent. No verified specific listing yet — grey rows."
+},
+{
+"partId": "key-fob-battery",
+"make": "Toyota",
+"model": "Corolla Cross Hybrid",
+"motor": "Hybrid",
+"y0": 2023,
+"y1": 2025,
+"title": "Key Fob Battery — 2023–2025 Toyota Corolla Cross Hybrid (2.0L Hybrid)",
+"oemBrand": "Toyota spec",
+"oemPart": "Lithium battery CR2450",
+"rows": [
+{
+"brand": "Panasonic",
+"part": "CR2450 lithium",
+"price": "—",
+"where": "Amazon",
+"nolisting": true
+},
+{
+"brand": "Panasonic",
+"part": "CR2450 lithium",
+"price": "—",
+"where": "eBay",
+"nolisting": true
+}
+],
+"companion": "The 2023 Corolla Cross Hybrid manual's electronic key battery page specifies a CR2450 lithium battery. Trap: the gas Corolla Cross manual splits CR2016 (no smart key) vs CR2450 (smart key) — the hybrid is smart-key only and takes CR2450; do not buy a CR2016 or CR2032 for it. No verified specific listing yet — grey rows."
+}
+], [4473,4527,4539]);
+RPF_REGISTER("g|707", [
+{
+"partId": "key-fob-battery",
+"make": "Lexus",
+"model": "NX 350",
+"motor": "Gas",
+"y0": 2022,
+"y1": 2025,
+"title": "Key Fob Battery — 2022–2025 Lexus NX 350",
+"oemBrand": "Lexus spec",
+"oemPart": "CR2032 lithium battery",
+"rows": [
+{
+"brand": "Lexus spec",
+"part": "CR2032 lithium battery",
+"price": "—",
+"where": "Amazon",
+"nolisting": true
+},
+{
+"brand": "Lexus spec",
+"part": "CR2032 lithium battery",
+"price": "—",
+"where": "eBay",
+"nolisting": true
+}
+],
+"companion": "Verified from the NX 350 manual's electronic-key battery replacement section: <b>lithium battery CR2032</b>, + terminal facing up, replace only with the same or equivalent type. The card key (if equipped) is dealer-only for battery replacement. No verified specific listing yet — grey rows."
+},
+{
+"partId": "key-fob-battery",
+"make": "Lexus",
+"model": "NX 350h",
+"motor": "Hybrid",
+"y0": 2022,
+"y1": 2025,
+"title": "Key Fob Battery — 2022–2025 Lexus NX 350h",
+"oemBrand": "Lexus spec",
+"oemPart": "CR2032 lithium battery",
+"rows": [
+{
+"brand": "Lexus spec",
+"part": "CR2032 lithium battery",
+"price": "—",
+"where": "Amazon",
+"nolisting": true
+},
+{
+"brand": "Lexus spec",
+"part": "CR2032 lithium battery",
+"price": "—",
+"where": "eBay",
+"nolisting": true
+}
+],
+"companion": "Verified from the NX 350h manual's electronic-key battery replacement section: <b>lithium battery CR2032</b>, + terminal facing up, same or equivalent type only. (Some later European manuals also mention CR2450 for a different key type — the U.S. manual for this car says CR2032; check the battery you remove.) No verified specific listing yet — grey rows."
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'RAV4', engine: '2.5L Gas', y0: 2019, y1: 2024,
+title: 'Key Fob Battery — 2019–2024 Toyota RAV4 (2.5L Gas, CR2032)',
+oemBrand: 'Toyota spec', oemPart: 'CR2032 lithium battery',
+rows: [
+{ brand: 'Toyota spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — verified from the manual\'s Do-it-yourself maintenance section in the car\'s own words (2019 manual, p.594): <b>“Lithium battery CR2032”</b> is the item to prepare, and <b>“Use a CR2032 lithium battery — replace only with the same or equivalent type recommended by the manufacturer.”</b> The same cell serves the smart key and the non-smart wireless remote on this car — there is no second size to split by key type, unlike the Tacoma. Symptoms of a depleted cell per the same section: the smart key system and wireless remote control will not function properly and the operational range is reduced; a depleted smart key can still start the car by holding the fob against the engine switch per the manual\'s starting procedure. <b>Trap:</b> the RAV4 Prime\'s key takes a CR2450 — it does not fit this car\'s key. <b>Always read the old cell before buying.</b> No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'Highlander', engine: '3.5L V6', y0: 2020, y1: 2022,
+title: 'Key Fob Battery — 2020–2022 Toyota Highlander (3.5L V6, CR2032)',
+oemBrand: 'Toyota spec', oemPart: 'CR2032 lithium battery',
+rows: [
+{ brand: 'Toyota spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — verified from the manual\'s Do-it-yourself maintenance section in the car\'s own words (2021 manual, p.436): <b>“Lithium battery CR2032”</b> is the item to prepare, and <b>“Use a CR2032 lithium battery — replace only with the same or equivalent type recommended by the manufacturer.”</b> Insert the new cell with the “+” terminal facing up. Symptoms of a depleted cell per the same section: the smart key system and wireless remote control will not function properly and the operational range is reduced; a depleted smart key can still start the car by touching the Toyota-emblem side of the key to the engine switch per the manual\'s procedure. <b>Trap:</b> the 2025 Highlander\'s key moves to a CR2450 — it does not belong in this car\'s key. <b>Always read the old cell before buying.</b> No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'Camry', engine: '2.5L', y0: 2018, y1: 2024,
+title: 'Key Fob (Smart Key) Battery — 2018–2024 Toyota Camry (2.5L: CR2032)',
+oemBrand: 'Toyota spec', oemPart: 'CR2032 lithium battery',
+rows: [
+{ brand: 'Toyota spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>no split in this scope:</b> the Do-It-Yourself \'Wireless remote control / electronic key battery\' section names a <b>lithium battery CR2032</b> in every year checked (2021 book read directly this pass), for both the smart key and the plain remote, installed with the + terminal facing up. The cell printed inside YOUR fob still settles it — pop the fob and read the old cell before buying. A battery swap does not unpair the key, and a dead fob still starts the car: hold the fob against the ENGINE START/STOP switch and press the switch with the fob, per the manual. No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2019, y1: 2024,
+title: 'Key Fob Battery — 2019–2024 Toyota RAV4 (2.5L Gas: CR2032)',
+oemBrand: 'Toyota spec', oemPart: 'CR2032 lithium battery',
+rows: [
+{ brand: 'Toyota spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — verified from the manual\'s Do-it-yourself maintenance section in the car\'s own words (2019 manual): <b>“Lithium battery CR2032”</b> is the item to prepare, and <b>“Use a CR2032 lithium battery — replace only with the same or equivalent type recommended by the manufacturer.”</b> The same cell serves the smart key and the non-smart wireless remote on this car — there is no second size to split by key type. Symptoms of a depleted cell per the same section: the smart key system and wireless remote control will not function properly and the operational range is reduced; a depleted smart key can still start the car by holding the fob against the engine switch per the manual\'s starting procedure. <b>Trap:</b> the RAV4 Prime\'s key takes a CR2450 — it does not fit this car\'s key. <b>Always read the old cell before buying.</b> No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Hyundai', model: 'Kona', engine: '2.0L', y0: 2018, y1: 2023,
+title: 'Key Fob Battery — 2018–2023 Hyundai Kona (2.0L: CR2032 — Remote Key and Smart Key)',
+oemBrand: 'Hyundai spec', oemPart: 'CR2032 lithium battery',
+rows: [
+{ brand: 'Hyundai spec', part: 'Key fob battery (CR2032)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Key fob battery (CR2032)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — verified from the manual\'s own battery-replacement sections, which print the same line for BOTH key types: <b>“Battery Type: CR2032.”</b> The remote key procedure pries the cover open with a slim tool and removes a battery cover with a screwdriver; the smart key procedure removes the mechanical key first, then pries the rear cover. The 2022 book carries the same CR2032 specification, so one cell serves the whole 2018–2023 gas run — this entry is scoped to the 2.0L build of this batch and the specification is car-wide. <b>Traps:</b> the 2024+ Kona\'s key takes a CR2450 (this catalog\'s 2024–2025 entry) — it does not fit this car\'s key; and a weak cell shows up first as reduced range and intermittent smart-key function, per the manual\'s own symptom note. <b>Always read the old cell before buying.</b> No verified specific listing — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
+title: 'Key Fob Battery — 2025 Lexus GX 550 (CR2032)',
+oemBrand: 'Lexus spec', oemPart: 'CR2032 lithium battery',
+rows: [
+{ brand: 'Lexus spec', part: 'CR2032 lithium battery', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'CR2032 lithium battery', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Lexus GX 550 Owner Manual, viewer pp.507-508 (printed pp.504-505), read first-hand: the Electronic Key Battery items to prepare list a <b>lithium battery CR2032</b> — replace only with the same or equivalent type, new battery fitted with the + terminal facing up. The <b>card key is different: its battery is available only at Lexus dealers</b>, who replace it. <b>Conflict flagged:</b> secondary key-battery websites claim a CR2450 cell for this truck flat key — the book read first-hand says CR2032, and the code on the old cell is the final check before buying. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Lexus', model: 'RC', y0: 2025, y1: 2025,
+title: 'Key Fob Battery — 2025 Lexus RC (CR2032 Lithium — Card Key Battery Is Dealer-Only)',
+oemBrand: 'Lexus spec', oemPart: 'CR2032 lithium battery',
+rows: [
+{ brand: 'Lexus spec', part: 'CR2032 lithium coin cell', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'CR2032 lithium coin cell', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2025 RC book, printed pp.287-288, read first-hand this run: the electronic key takes a <b>lithium battery CR2032</b>, owner-replaceable — mechanical key out, cover off, new cell in with the “+” terminal facing up. <b>Trap:</b> the optional card key is different — its battery is available only at Lexus dealers and the dealer replaces it; do not pry a card key open. Grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Lexus', model: 'GX 550', y0: 2026, y1: 2026,
+title: 'Key Fob Battery — 2026 Lexus GX 550 (CR2032 — Card Key Is Dealer-Only)',
+oemBrand: 'Lexus spec', oemPart: 'CR2032 lithium battery',
+rows: [
+{ brand: 'Lexus spec', part: 'CR2032 lithium battery', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'CR2032 lithium battery', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The GX owner\'s manual electronic-key battery section lists the items to prepare as a flathead screwdriver, a small flathead screwdriver and a <b>lithium battery CR2032</b> — replace only with the same or equivalent type, new battery fitted with the + terminal facing up (verified in this book family in this catalog\'s live GX 550 entries). <b>The optional card key is different:</b> its battery is available only at Lexus dealers, who replace it — no cell size is published for it here. <b>Conflict flagged:</b> secondary key-battery websites claim a CR2450 cell for this truck\'s flat key — the book says CR2032 for the standard electronic key, and the code printed on the old cell is the final check before buying. Any name-brand CR2032 is the correct cell for the standard key. No verified specific listing pinned this run — grey rows.'
+}
+], [4482,4492,7420,7538,7660,7889,8064,15076,16010,16790]);
+RPF_REGISTER("g|863", [
+{
+partId: 'washer-fluid', make: 'Ford', model: 'Bronco Sport', engine: '1.5L EcoBoost', y0: 2021, y1: 2024,
+title: 'Windshield Washer Fluid — 2021–2024 Ford Bronco Sport (1.5L EcoBoost, Motorcraft ZC-32-B2)',
+oemBrand: 'Motorcraft (OEM)', oemPart: 'Premium Windshield Wash Concentrate with Bitterant ZC-32-B2 (spec WSS-M14P19-A) — fill as required',
+rows: [
+{ brand: 'Motorcraft (OEM)', part: 'ZC-32-B2 washer concentrate', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft (OEM)', part: 'ZC-32-B2 washer concentrate', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the 2022 manual\'s Vehicle Care materials table names <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant, ZC-32-B2 (U.S.), spec WSS-M14P19-A</b> (Canada: Premium Quality Windshield Washer Fluid CXC-37-F/M), and the Washer Fluid Specification in the Capacities and Specifications (2021 manual p.334, alongside the A/C page) gives the quantity as <b>fill as required</b>. Any ready-to-use washer fluid meeting the same spec is the practical fill; this entry exists so the spec is on record for this engine scope. Dilute the concentrate per its label for your climate — never fill the reservoir with plain water in freezing weather. No verified specific listing — grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Ford', model: 'Bronco', engine: '2.3L EcoBoost', y0: 2021, y1: 2024,
+title: 'Windshield Washer Fluid — 2021–2024 Ford Bronco (2.3L EcoBoost: Motorcraft ZC-32-B2)',
+oemBrand: 'Motorcraft', oemPart: 'Premium Windshield Wash Concentrate with Bitterant ZC-32-B2 (spec WSS-M14P19-A) — fill as required',
+rows: [
+{ brand: 'Motorcraft', part: 'Washer fluid ZC-32-B2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft', part: 'Washer fluid ZC-32-B2', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — the Bronco manual\'s materials table names <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant, ZC-32-B2 (U.S.), spec WSS-M14P19-A</b> (Canada: CXC-37-F/M), quantity <b>fill as required</b>; the table serves every engine and this entry scopes the record to the 2.3L trucks. Any ready-to-use washer fluid meeting the same spec is the practical fill, and a winter-rated fluid is the right fill where temperatures freeze; this entry exists so the spec is on record. No verified specific listing yet — grey rows.'
+}
+], [7624,8160]);
+RPF_REGISTER("g|1375", [
+{
+partId: 'rear-brake-rotors', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
+title: 'Rear Brake Rotors — 2025 Nissan Versa (1.6L, Rear DRUM — No Rear Rotors)',
+oemBrand: 'Nissan spec', oemPart: 'Rear rotors — none fitted (rear drum brakes)',
+rows: [
+{ brand: 'Nissan spec', part: 'Rear rotors — none fitted (rear drum brakes)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan spec', part: 'Rear rotors — none fitted (rear drum brakes)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Nissan Versa Owner Manual (book OM25EM 0N18U1) p.396 names front disc-type and rear drum-type brakes, and p.424 schedules inspection of <b>brake pads, rotors, drums and linings</b> as one group. No rear rotor is fitted and no drum diameter or number is printed in this book — drums and linings are HELD by VIN in the live rear-brake-shoes scope. Grey rows.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Mitsubishi', model: 'Mirage', y0: 2024, y1: 2024,
+title: 'Rear Brake Rotors — 2024 Mitsubishi Mirage (Rear DRUM Brakes — No Rear Rotors Fitted)',
+oemBrand: 'Mitsubishi spec', oemPart: 'Rear rotors — none fitted (rear drum brakes)',
+rows: [
+{ brand: 'Mitsubishi spec', part: 'Rear rotors — none fitted (rear drum brakes)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mitsubishi spec', part: 'Rear rotors — none fitted (rear drum brakes)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'No rear rotor is fitted — the rear brakes are drums (see the rear-brake-pads and rear-brake-shoes entries). No drum diameter or drum part number is printed in the owner\'s manual, so none is claimed here; drums are measured and confirmed by VIN at service time. Grey rows.'
+}
+], [14502,16619]);
+RPF_REGISTER("g|1399", [
+{
+partId: 'oil-filter', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Lexus UX 300h — Number HELD For 2025',
+oemBrand: 'Lexus spec', oemPart: 'Oil filter (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Lexus spec', part: 'Oil filter (each, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus spec', part: 'Oil filter (each, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 UX 300h Owner Manual pages read print <b>no oil filter part number</b> — HELD by VIN for 2025. The Toyota cartridge/spin-on numbers carried in this catalog for the sibling NX 350h and RX 350h hybrids are <b>not extended to the UX 300h</b> by this batch, however likely they look — the M20A-FXS installation was not verified against a primary catalog this run. Confirm by VIN before ordering. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Acura', model: 'RDX', engine: '2.0L Turbo (K20C4)', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Acura RDX — Number HELD From The 2025 Book',
+oemBrand: 'Acura spec', oemPart: 'Oil filter (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Acura spec', part: 'Oil filter (each, by VIN) — number HELD for 2025', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Acura spec', part: 'Oil filter (each, by VIN) — number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 RDX Owner Manual pages read print <b>no oil filter part number</b> — HELD by VIN for 2025. What the book does print (p.583, Maintenance Minder service items) is the service scope: main item <b>B replaces engine oil AND the oil filter</b>, while item A is oil only. The live oil-filter entry in this catalog is scoped 2019-2024 from maker catalogs; its number is not extended to 2025 by this book. Confirm by VIN before ordering. Grey rows.'
+},
+{
+partId: 'oil-filter', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'Oil Filter — 2025 Toyota Sienna — Number HELD From The Book',
+oemBrand: 'Toyota spec', oemPart: 'Oil filter (each, by VIN) — number HELD for 2025',
+rows: [
+{ brand: 'Toyota spec', part: 'Oil filter (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Oil filter (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sienna Owner Manual prints <b>no oil filter part number</b> in the pages read — the lubrication table (p.689) is a capacity table (4.5 qt with filter / 4.2 qt without), and the DIY section covers checking and adding oil, not the filter number. Filter number is therefore HELD from this source; the live 2021-2026 oil-filter entry carries its number from catalog sources, which this batch neither repeats nor extends. Change the filter with the oil and dispose of used oil and filters only in a safe and acceptable manner (book warning, DIY section). Grey rows.'
+}
+], [14748,14920,14957]);
+RPF_REGISTER("g|1474", [
+{
+partId: 'ac-refrigerant', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 BMW X7 — HELD / NEEDS CONFIRMATION (Read the Underhood Label)',
+oemBrand: 'BMW spec', oemPart: 'HELD — refrigerant type and charge NEED CONFIRMATION from the underhood label',
+rows: [
+{ brand: 'BMW spec', part: 'HELD — see underhood refrigerant label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'HELD — see underhood refrigerant label', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly — NEEDS CONFIRMATION:</b> the 2025 Owner\'s Manual read first-hand this run prints no refrigerant type and no charge amount in the sections read, and no BMW primary source read this run states one for the 2025 X7 — so neither is published here rather than asserted from the model line\'s general practice. The underhood refrigerant label on YOUR car states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'BMW', model: 'X6', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 BMW X6 — HELD / NEEDS CONFIRMATION (Read the Underhood Label)',
+oemBrand: 'BMW spec', oemPart: 'HELD — refrigerant type and charge NEED CONFIRMATION from the underhood label',
+rows: [
+{ brand: 'BMW spec', part: 'HELD — see underhood refrigerant label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'HELD — see underhood refrigerant label', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly — NEEDS CONFIRMATION:</b> the 2025 Owner\'s Manual read first-hand this run prints no refrigerant type and no charge amount in the sections read, and no BMW primary source read this run states one for the 2025 X6 — so neither is published here rather than asserted from the model line\'s general practice. The underhood refrigerant label on YOUR car states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'BMW', model: '7 Series', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 BMW 7 Series — HELD / NEEDS CONFIRMATION (Read the Underhood Label)',
+oemBrand: 'BMW spec', oemPart: 'HELD — refrigerant type and charge NEED CONFIRMATION from the underhood label',
+rows: [
+{ brand: 'BMW spec', part: 'HELD — see underhood refrigerant label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'HELD — see underhood refrigerant label', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly — NEEDS CONFIRMATION:</b> the 2025 Owner\'s Manual read first-hand this run prints no refrigerant type and no charge amount in the sections read, and no BMW primary source read this run states one for the 2025 G70 — so neither is published here rather than asserted from the model line\'s general practice. The underhood refrigerant label on YOUR car states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
+}
+], [15498,15719,16597]);
+RPF_REGISTER("g|1489", [
+{
+partId: 'differential-fluid', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
+title: 'Differential Fluid — 2025 Land Rover Defender (Specification HELD, Order by VIN)',
+oemBrand: 'Land Rover spec', oemPart: 'Differential fluid — specification HELD',
+rows: [
+{ brand: 'Land Rover spec', part: 'Differential fluid (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+],
+companion: 'Spec entry — <b>held honestly:</b> no primary source read this run names a differential fluid specification or capacity for the 2025 Defender, so none is published rather than copied from an older Land Rover. The specification data read this run shows axle ratios and, on higher trims, an automatic rear locking differential — a locking-diff car and an open-diff car must not be assumed to share a fluid. Confirm the specification by VIN before draining. Grey rows.'
+},
+{
+partId: 'differential-fluid', make: 'Land Rover', model: 'Range Rover Velar', y0: 2025, y1: 2025,
+title: 'Differential Fluid — 2025 Land Rover Range Rover Velar — HELD (Specification Held)',
+oemBrand: 'Land Rover spec', oemPart: 'Differential fluid — specification HELD',
+rows: [
+{ brand: 'Land Rover spec', part: 'HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Land Rover spec', part: 'HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> no Land Rover primary source read this run prints the Velar front or rear differential fluid specification or capacity, so none is headlined. Front and rear units on AWD Land Rovers do not automatically share a fluid — do not fill either axle on a generic gear-oil assumption. Confirm both specifications by VIN at a Land Rover retailer. Grey rows are placeholders only.'
+}
+], [15683,16497]);
+RPF_REGISTER("g|1504", [
+{
+partId: 'ac-refrigerant', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
+title: 'A/C Refrigerant — 2025 Mercedes-Benz E-Class (Type And Charge On The Hood Label — HELD)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'A/C refrigerant (by hood label) — type/charge HELD',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'A/C refrigerant (by underhood label) — type/charge HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'A/C refrigerant (by underhood label) — type/charge HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>held honestly, the same hold this catalog keeps on the W213:</b> Mercedes states this era\'s refrigerant type and charge on the <b>information label inside the hood</b>, and no source read this run prints the W214 label\'s figures — so neither a refrigerant type nor a gram charge is headlined, and the 2025 GLC book\'s printed R-1234yf charges are <b>not borrowed</b> for this car. Read your hood label before any A/C work; this is a recover-and-charge-by-weight job. The AMG E 53 HYBRID\'s system additionally serves its hybrid cooling needs — its label governs that car. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 Mercedes-Benz E-Class (Type And Charge On The Hood Label — HELD)',
+oemBrand: 'Mercedes-Benz spec', oemPart: 'A/C refrigerant (by hood label) — type/charge HELD',
+rows: [
+{ brand: 'Mercedes-Benz spec', part: 'A/C refrigerant (by hood label) — type/charge HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mercedes-Benz spec', part: 'A/C refrigerant (by hood label) — type/charge HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted — the same hold as the 2025 layer and as this catalog\'s W213 entry, where Mercedes states the type and PAG oil on the <b>information label on the inside of the hood</b>. Read the label on the actual car and charge by weight, never by pressure alone. Pressurised system — certified technicians only. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-refrigerant', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
+title: 'A/C Refrigerant — 2026 BMW 5 Series (Type And Charge On The Underhood Label — HELD)',
+oemBrand: 'BMW spec', oemPart: 'A/C refrigerant (by hood label) — type/charge HELD',
+rows: [
+{ brand: 'BMW spec', part: 'A/C refrigerant (by hood label) — type/charge HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'A/C refrigerant (by hood label) — type/charge HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly — NEEDS CONFIRMATION:</b> no BMW primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted — the same hold as the 2025 layer. The <b>underhood refrigerant label on YOUR car</b> states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
+}
+], [15874,22991,23031]);
+RPF_REGISTER("g|1666", [
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
+title: 'Power Steering Fluid — 2026 Ford F-250 Super Duty (Motorcraft High Temperature PSF XL-22 Now Primary for 2026; MERCON LV Compatible, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Motorcraft spec', oemPart: 'High Temperature Power Steering Fluid XL-22 (WSS-M2C184-A1); MERCON LV also compatible',
+rows: [
+{ brand: 'Motorcraft spec', part: 'High Temperature Power Steering Fluid XL-22 (WSS-M2C184-A1); MERCON LV also compatible', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft spec', part: 'High Temperature Power Steering Fluid XL-22 (WSS-M2C184-A1); MERCON LV also compatible', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026, with a change</b>: the genuine 2026 owner\'s manual\'s Steering section (printed p.291) now recommends <b>Motorcraft High Temperature Power Steering Fluid XL-22, WSS-M2C184-A1</b> to fill or top off the hydraulic system, fill as required, and states <b>MERCON LV ATF is also compatible</b> with it. The 2024 book headlined MERCON LV itself — at 2026 scope HT PSF leads and LV is the compatible alternative, the reverse of the older layer\'s order. Steering is hydraulic power-assisted with a recirculating-ball gear per Ford Media\'s 2026 sheet — there IS a reservoir and fluid on this truck. Pump, gear and hose numbers HELD. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2026, y1: 2026,
+title: 'Power Steering Fluid — 2026 Ford F-350 Super Duty (Motorcraft High Temperature PSF XL-22 Now Primary for 2026; MERCON LV Compatible, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Motorcraft spec', oemPart: 'High Temperature Power Steering Fluid XL-22 (WSS-M2C184-A1); MERCON LV also compatible',
+rows: [
+{ brand: 'Motorcraft spec', part: 'High Temperature Power Steering Fluid XL-22 (WSS-M2C184-A1); MERCON LV also compatible', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft spec', part: 'High Temperature Power Steering Fluid XL-22 (WSS-M2C184-A1); MERCON LV also compatible', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026, with a change</b>: the genuine 2026 owner\'s manual\'s Steering section (printed p.291) now recommends <b>Motorcraft High Temperature Power Steering Fluid XL-22, WSS-M2C184-A1</b> to fill or top off the hydraulic system, fill as required, and states <b>MERCON LV ATF is also compatible</b> with it. The 2024 book headlined MERCON LV itself — at 2026 scope HT PSF leads and LV is the compatible alternative, the reverse of the older layer\'s order. Steering is hydraulic power-assisted with a recirculating-ball gear per Ford Media\'s 2026 sheet — there IS a reservoir and fluid on this truck. Pump, gear and hose numbers HELD. Grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Ford', model: 'F-450 Super Duty', y0: 2026, y1: 2026,
+title: 'Power Steering Fluid — 2026 Ford F-450 Super Duty (Motorcraft High Temperature PSF XL-22 Now Primary for 2026; MERCON LV Compatible, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Motorcraft spec', oemPart: 'High Temperature Power Steering Fluid XL-22 (WSS-M2C184-A1); MERCON LV also compatible',
+rows: [
+{ brand: 'Motorcraft spec', part: 'High Temperature Power Steering Fluid XL-22 (WSS-M2C184-A1); MERCON LV also compatible', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Motorcraft spec', part: 'High Temperature Power Steering Fluid XL-22 (WSS-M2C184-A1); MERCON LV also compatible', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — <b>verified for 2026, with a change</b>: the genuine 2026 owner\'s manual\'s Steering section now recommends <b>Motorcraft High Temperature Power Steering Fluid XL-22, WSS-M2C184-A1</b> to fill or top off the hydraulic system, fill as required, and states <b>MERCON LV ATF is also compatible</b> with it. The 2024 book headlined MERCON LV itself — at 2026 scope HT PSF leads and LV is the compatible alternative, the reverse of the older layer\'s order. Steering is hydraulic power-assisted with a recirculating-ball gear per Ford Media\'s 2026 sheet — there IS a reservoir and fluid on this truck. Pump, gear and hose numbers HELD. Grey rows.'
+}
+], [19692,19734,19902]);
+RPF_REGISTER("g|1936", [
+{
+partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Rear Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Rear shock absorber (each, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Rear shock absorber (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Rear shock absorber (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear shock absorber part number, length or valving naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — the 2026 manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — carried as corroboration only, never as a 2025 source. Rear shocks differ SRW vs DRW and by rear axle and suspension package; confirm by VIN and match the shock removed, and service rear shocks as a pair on the axle. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-shock-absorber', make: 'GMC', model: 'Sierra 3500HD', y0: 2025, y1: 2025,
+title: 'Rear Shock Absorber — 2025 GMC Sierra 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'GMC', oemPart: 'Rear shock absorber (each, by VIN) — number HELD',
+rows: [
+{ brand: 'GMC', part: 'Rear shock absorber (each, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC', part: 'Rear shock absorber (each, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rear shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that rear shocks differ SRW vs DRW and by rear axle and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, wheel configuration and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
+}
+], [25793,25810]);

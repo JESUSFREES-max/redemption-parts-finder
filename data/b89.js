@@ -1,0 +1,622 @@
+RPF_REGISTER("g|73", [
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2022,
+title: 'Oil Filter — 2018–2022 Chevrolet Equinox (1.5L Turbo; also 2.0L)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF64',
+rows: [
+{ brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/880170988880?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/375480534845?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1', bestPrice: true },
+{ brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/287761097715?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'GMs Equinox manuals list ACDelco <b>PF64</b> for the 1.5L every year 2018–2022 (GM number superseded 12640445 → 12696048 → 12706595; the ACDelco number never changed). The 2.0L takes the same PF64. Use the PF64-spec filter — its bypass pressure differs from older PF48-type filters.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Colorado', engine: '2.5L', y0: 2015, y1: 2022,
+title: 'Oil Filter — 2015–2022 Chevrolet Colorado (2.5L L4)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF64',
+rows: [
+{ brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10290', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH12060', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. GM’s Colorado owner manuals list <b>ACDelco PF64</b> for the 2.5L four across the generation (GM number 12640445 in the early manuals; the 2022 manual lists 12696048/12706595 — the ACDelco PF64 service filter is the same). <b>Do NOT use the 3.6L cartridges</b> (PF2129/PF2130/PF2257G) — the 2.5L takes this spin-on.'
+},
+{
+partId: 'oil-filter', make: 'GMC', model: 'Canyon', engine: '2.5L', y0: 2015, y1: 2022,
+title: 'Oil Filter — 2015–2022 GMC Canyon (2.5L L4)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF64',
+rows: [
+{ brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF64', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10290', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH12060', price: 'See today’s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. GM’s Canyon owner manuals list <b>ACDelco PF64</b> for the 2.5L four (GM 12640445 in the early manuals; later manuals list newer GM numbers for the same PF64 service filter) — confirmed for the Canyon itself in the 2017 manual and across the generation in GM’s Colorado manuals. <b>Do NOT use the 3.6L cartridges.</b>'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2018, y1: 2022,
+title: 'Oil Filter — 2018–2022 Chevrolet Malibu (1.5L Turbo)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF64',
+rows: [
+{ brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. The GM Malibu manuals list ACDelco <b>PF64</b> for the 1.5L from 2018 on (GM 12640445 in 2018–2019, GM 12696048 in 2020–2022 — the ACDelco number stays PF64). First pick is the genuine ACDelco filter on Amazon. The 2016–2017 1.5L takes UPF64R — see that entry.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Malibu', engine: '2.0L Turbo', y0: 2016, y1: 2022,
+title: 'Oil Filter — 2016–2022 Chevrolet Malibu (2.0L Turbo)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF64',
+rows: [
+{ brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. The GM Malibu manuals list ACDelco <b>PF64</b> for the 2.0L turbo in every year 2016–2022 (GM 12640445 through 2019, GM 12696048 from 2020 — the ACDelco number stays PF64). First pick is the genuine ACDelco filter on Amazon.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Cruze', y0: 2018, y1: 2019,
+title: 'Oil Filter — 2018–2019 Chevrolet Cruze (1.4L Turbo)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF64',
+rows: [
+{ brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. The GM Cruze manuals list GM <b>12640445</b> / ACDelco <b>PF64</b> for the 1.4L LE2 from 2018. First pick is the genuine ACDelco filter on Amazon. The 2016–2017 cars take UPF64R — see that entry. <b>Traps:</b> PF48-class filters have too low a bypass pressure for this engine, and PF66 has a different thread and does not fit.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Trax', engine: '1.4L Turbo (LE2)', y0: 2019, y1: 2022,
+title: 'Oil Filter — 2019–2022 Chevrolet Trax (1.4L Turbo LE2)',
+oemBrand: 'ACDelco (OEM)', oemPart: 'PF64',
+rows: [
+{ brand: 'ACDelco (OEM)', part: 'PF64', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Trax manuals for the direct-injected LE2 engine (VIN 8th digit M); the GM number supersedes across the years (12683286, then 12696048, then 12706595) while the ACDelco number stays PF64. WIX WL10290 is WIX\'s own Trax application. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at a much lower pressure — the LE2 takes PH12060; and the LUV engine\'s cartridge filters do not fit this engine at all. (The 2020 manual omits the LE2 row — this entry is keyed to the engine, so check your VIN digit.)'
+},
+{
+partId: 'oil-filter', make: 'Buick', model: 'Encore', engine: '1.4L Turbo (LE2)', y0: 2018, y1: 2019,
+title: 'Oil Filter — 2018–2019 Buick Encore (1.4L Turbo LE2)',
+oemBrand: 'ACDelco (OEM)', oemPart: 'PF64',
+rows: [
+{ brand: 'ACDelco (OEM)', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Encore manuals for the LE2 engine (GM 12640445 in 2018, superseded to 12683286 in 2019 — the ACDelco number stays PF64). WIX WL10290 is from WIX\'s own Encore application data. <b>Traps:</b> FRAM PH10060 bypasses at a much lower pressure — never substitute; 2016–2017 LE2 cars take the UPF64R instead; the LUV cartridge filters do not fit this engine.'
+},
+{
+partId: 'oil-filter', make: 'GMC', model: 'Terrain', y0: 2018, y1: 2024,
+title: 'Oil Filter — 2018–2024 GMC Terrain (1.5L and 2.0L Turbo)',
+oemBrand: 'ACDelco (OEM)', oemPart: 'PF64',
+rows: [
+{ brand: 'ACDelco (OEM)', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
+{ brand: 'WIX', part: 'WL10290', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'PH12060', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — ACDelco <b>PF64</b> in every genuine Terrain manual read, 2018–2024, both gas engines (the GM number progresses 12640445, then 12696048, then 12706595 while the ACDelco number stays PF64). WIX\'s catalog names the Terrain for WL10290. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at 9–15 psi instead of the PF64 spec — never substitute; PF66 uses a different thread and does not fit.'
+},
+{
+partId: 'oil-filter', make: 'Buick', model: 'Envision', y0: 2016, y1: 2020,
+title: 'Oil Filter — 2016–2020 Buick Envision (all engines)',
+oemBrand: 'ACDelco (OEM)', oemPart: 'PF64',
+rows: [
+{ brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
+{ brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — ACDelco <b>PF64</b> in every genuine first-generation Envision manual read (GM 12640445 through 2019, then 12696048 for 2020 — the Envision changed a year later than the Equinox and Terrain). WIX WL10290 and FRAM PH12060 are the maker crosses for PF64. <b>Traps:</b> FRAM PH10060 looks identical but bypasses at a much lower pressure — never substitute; PF66 belongs to the 2021 and newer Envision and uses a different thread.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2023, y1: 2024,
+title: 'Oil Filter — 2023–2024 Chevrolet Trailblazer (1.2L Turbo)',
+oemBrand: 'ACDelco (OEM)', oemPart: 'PF64',
+rows: [
+{ brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
+{ brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Trailblazer manuals for the 1.2L Turbo LIH (GM 12706595, progressing to 25206377 for 2024). <b>Warning:</b> the 1.3L engine takes PF66 — the cans are the same size but PF64 is M22 thread and PF66 is 1-16 thread, so the wrong one will not thread on. FRAM PH10060 also looks identical but bypasses at a much lower pressure — never substitute.'
+},
+{
+partId: 'oil-filter', make: 'Buick', model: 'Encore GX', engine: '1.2L Turbo', y0: 2020, y1: 2024,
+title: 'Oil Filter — 2020–2024 Buick Encore GX (1.2L Turbo)',
+oemBrand: 'ACDelco (OEM)', oemPart: 'PF64',
+rows: [
+{ brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "Amazon",
+url: "https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20" },
+{ brand: "ACDelco (OEM)", part: "PF64", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=ACDelco+PF64+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "WIX", part: "WL10290", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WL10290+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: "FRAM", part: "PH12060", price: "See today's price", where: "eBay",
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+PH12060+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter — ACDelco <b>PF64</b> from the genuine Encore GX manuals for the 1.2L Turbo LIH (GM 12696048 for 2020–2021, then 12706595 from 2022, then 25206377 for 2024 — the GX progression differs from the Trailblazer). <b>Warning:</b> the 1.3L engine takes PF66 — same-size can, different thread (PF64 is M22, PF66 is 1-16). FRAM PH10060 bypasses at a much lower pressure — never substitute. Note: the Encore GX is a different vehicle from the original Encore, whose parts do not carry over.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Impala', engine: '2.5L 4-cyl', y0: 2014, y1: 2019,
+title: 'Oil Filter — 2014–2019 Chevrolet Impala (2.5L 4-Cylinder, new body — not Impala Limited)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF64',
+rows: [
+{ brand: 'ACDelco', part: 'PF64', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
+{ brand: 'ACDelco', part: 'PF64', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — <b>GM 12640445 / ACDelco PF64</b>, identical in the Maintenance Replacement Parts tables of the 2014 and 2019 Impala manuals. Scoped 2014–2019 with the 2.5L itself (dropped for 2020). <b>Traps:</b> PF63/PF63E is the 3.6L V6 filter (see the existing 3.6L entry) — the two engines do not share a filter — and the 2.4L eAssist takes the PF457G cartridge, a third design. No verified specific listing yet — grey rows.'
+}
+], [182,296,298,349,350,728,758,769,773,780,799,805,4738]);
+RPF_REGISTER("g|303", [
+// Batch 177 (Volkswagen Taos 1.5L Turbo x5 — NEW picker model 'Taos' + Jeep Wagoneer (WS) 2022-2023 5.7L V8 x4 — NEW picker model 'Wagoneer'; research in batch177-research-taos.md / batch177-research-wagoneer.md: Taos numbers verified BY NAME from Volkswagen Group of America's own chart (2022 Taos 1.5L DNKA page, NHTSA TSB MC-10193927-0001) — oil filter 04E 115 561 H -> current 04E 115 561 AC (spin-on, NOT a cartridge; MANN W 712/95, MAHLE OC 977/1), oil VW 508 00 0W-20 4.5 qt; cabin 5Q0 819 669 charcoal (MANN CUK 26 009) — both scoped 2022 ONLY, the year the chart names; plugs 05E 905 602 C scoped 2024 ONLY per VW TSB 287R whose applicable-vehicles table names USA 2024 Taos (NGK ILKER7A8EGS 95929, torque 22 Nm; the cracked original plug 05E 905 626 warned, never the pick; the 1.4L plug 04E 905 601 B rejected); coolant G12evo TL-VW 744 L + brake fluid VW 501 14 from the Taos owner's manuals (2022 + 2024), scoped 2022-2024. HELD ENTIRELY: Taos engine air filter (VW chart lists two conflicting numbers, no ETKA/VIN read). Wagoneer scoped 2022-2023 ONLY — the 2024 Wagoneer dropped the 5.7L (manual lists 3.0L/6.4L only): oil filter WIX 57060 / Mopar MO-339 04892339 family (AMSOIL's 2022 Wagoneer 5.7L lookup names WIX 57060; FCA GPOP 9004509 lists 04892339 for the application; MO-349 Pentastar cartridge trap warned), oil Mopar 0W-20 MS-6395 7 qt from the WS manuals; cabin FRAM CF11671 family headline (aFe 35-10030C fitment names Wagoneer Series I/II by name; Mopar 68406048AA), coolant Mopar OAT MS.90032 68163848AB/68163849AB (WS manuals, 17 qt), brake fluid Mopar DOT 3 04318080AD (WS manual verbatim). HELD ENTIRELY: Wagoneer spark plugs (no maker catalog names the WS 5.7 — the SP143877AB/NGK 92145 candidate is Grand Cherokee WL data, NOT transferred) and Wagoneer engine-air OEM number (WIX WA11526 retailer-only). Live rows reuse ONLY verified listings already carried for these exact numbers (04E 115 561 H Amazon B00K3KTMRO, G12evo premix Amazon B0GZ4XNX32 + eBay itm/406192844454, Mopar coolant Amazon B017DP43ZC premix + B017DP433O concentrate); all other rows grey nolisting, ZERO new search links) built 2026-12-07.
+{
+partId: 'oil-filter', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2022,
+title: 'Oil Filter — 2022 Volkswagen Taos (1.5L Turbo)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '04E 115 561 AC',
+rows: [
+{ brand: 'Volkswagen (OEM)', part: '04E 115 561 H', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B00K3KTMRO?tag=redemptionm06-20' },
+{ brand: 'MANN-FILTER', part: 'W 712/95', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MAHLE', part: 'OC 977/1', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Volkswagen (OEM)', part: '04E 115 561 AC', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'SPIN-ON can filter (not a cartridge) — Volkswagen Group of America\'s own chart for the <b>2022 Taos 1.5L Turbo (DNKA)</b> lists oil filter <b>04E 115 561 H</b>, superseded by current number <b>04E 115 561 AC</b>; the Amazon row above is the verified listing already carried in this catalog for the H number — same filter. Maker crosses from MANN/MAHLE OE-cross data for this VW number: <b>MANN W 712/95</b>, <b>MAHLE OC 977/1</b>. Oil: <b>VW 508 00, 0W-20, 4.5 qt with filter</b> (same VW chart). Scoped to 2022 — the year VW\'s chart names; the same DNKA engine runs 2023–2025 but those years are not stretched onto this entry without their own chart read.'
+},
+{
+partId: 'oil-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.5T', y0: 2022, y1: 2024,
+title: 'Oil Filter — 2022–2024 Volkswagen Jetta (1.5T)',
+oemBrand: 'Volkswagen (OEM)', oemPart: '04E 115 561 AC',
+rows: [
+{ brand: 'Volkswagen (OEM)', part: '04E 115 561 AC', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM)', part: '04E 115 561 AC', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — VW <b>04E 115 561 AC</b> (current), with <b>04E 115 561 H</b> noted: both are listed in VWGoA\'s 2022 Taos Service Xpress for the same DNKA engine the 2022+ Jetta carries, and the MANN W 712/95 family cross covers AC/B/D/H/T; a PartsGeek MANN listing for the 2023 Jetta 1.5L shows OE 04E 115 561 AC. This is a supersession pair, not two different filters. <b>Caveat:</b> this rests on the Taos DNKA document plus maker data, not a Jetta-specific VWGoA document — check by VIN. No verified specific listing yet — grey rows.'
+}
+], [1664,2359]);
+RPF_REGISTER("g|629", [
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
+title: 'Rear Brake Pads — 2017–2025 Honda Ridgeline (FMSI D1724)',
+oemBrand: 'Honda (OEM)', oemPart: '43022-TG7-A00 / 43022-TZ5-A00 (FMSI D1724 family)',
+rows: [
+{ brand: 'Honda (OEM)', part: '43022-TG7-A00 (FMSI D1724)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'BC1724 QuietCast (FMSI D1724)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'NiBK', part: 'PN0646 (FMSI D1724)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'BC1724 QuietCast (FMSI D1724) (rear axle set)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fbosch%2Fbsbc1724' }
+],
+companion: 'Maker-catalog entry — NiBK\'s <b>PN0646</b> verifies <b>FMSI D1724</b> (113.3 x 48.4 x 15.5 mm) and crosses Honda <b>43022-TZ5-A00 / -A01 and 43022-TG7-A00</b> to the same pad, shared with the Pilot and Passport; Bosch\'s QuietCast manual likewise lists <b>BC1724</b> rear for this truck (Bosch\'s table caps at 2023 — a catalog-coverage cap, no maker source shows a hardware change). The parking brake is a <b>mechanical drum-in-hat</b> inside the rear rotor, NOT electronic — do not order 2018+ Odyssey rear pads (different, EPB car). <b>Held:</b> the Akebono ProACT number (catalog not retrievable — not inferred). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
+title: 'Rear Brake Pads — 2019–2025 Honda Passport (FMSI D1724)',
+oemBrand: 'Honda (OEM)', oemPart: '43022-TG7-A00 / 43022-TZ5-A00 (FMSI D1724 family)',
+rows: [
+{ brand: 'Honda (OEM)', part: '43022-TG7-A00 (FMSI D1724)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Bosch', part: 'BC1724 QuietCast (FMSI D1724)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'NiBK', part: 'PN0646 (FMSI D1724)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Bosch', part: 'BC1724 QuietCast (FMSI D1724) (rear axle set)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fbosch%2Fbsbc1724' }
+],
+companion: 'Maker-catalog entry — unlike the front, the Passport\'s REAR pad IS shared with the Pilot and Ridgeline: NiBK\'s <b>PN0646</b> verifies <b>FMSI D1724</b> (113.3 x 48.4 x 15.5 mm) for the Passport 2019–2025 and crosses Honda <b>43022-TZ5-A00 / -A01 and 43022-TG7-A00</b> to it; Bosch\'s QuietCast manual lists <b>BC1724</b> rear for the Passport (table caps at 2023 — catalog coverage). The parking brake is a <b>mechanical drum-in-hat</b>, NOT electronic — do not order 2018+ Odyssey rear pads. <b>Held:</b> the Akebono ProACT number (not inferred). No verified specific listing yet — grey rows.'
+}
+], [3851,3860]);
+RPF_REGISTER("g|853", [
+{
+partId: 'power-steering-fluid', make: 'Toyota', model: 'Highlander', engine: '3.5L V6 / 2.4L Turbo / 2.5L Hybrid', y0: 2020, y1: 2024,
+title: 'Power Steering — Electric (EPS), No Service Fluid — 2020–2024 Toyota Highlander (All Engines)',
+oemBrand: 'Toyota spec', oemPart: 'Electric power steering — no fluid, no reservoir',
+rows: [
+{ brand: 'Toyota spec', part: 'EPS — no fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'EPS — no fluid', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this generation steers with <b>electric power steering (EPS)</b>: there is <b>no power-steering pump, no reservoir and no steering fluid to check, top up or flush</b> on any 2020–2024 Highlander, gas or Hybrid. A heavy wheel, a steering warning or assist that drops out is an electrical diagnosis (12V supply first — a weak battery starves EPS — then the EPS ECU / motor and torque sensor), never a fluid finding. <b>Trap:</b> anyone selling you a power-steering flush for this car is selling a service the car cannot receive; and do not pour ATF into anything under this hood labelled as steering. No rows to buy — grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-fluid', make: 'Toyota', model: 'RAV4', engine: '2.5L Gas', y0: 2019, y1: 2024,
+title: 'Power Steering — 2019–2024 Toyota RAV4 (2.5L Gas, Electric — No Fluid)',
+oemBrand: 'Toyota spec', oemPart: 'Electric power steering — no fluid, no reservoir',
+rows: [
+{ brand: 'Toyota spec', part: 'No power steering fluid (EPS)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'No power steering fluid (EPS)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this car has <b>electric power steering</b>: there is no power steering fluid, pump or reservoir to service, and the 2020 manual\'s Specifications print no steering fluid line for it at all. What the book DOES print (§9-1, p.670) is the steering check figure: <b>free play less than 1.2 in. (30 mm)</b>. Do not pour ATF or “power steering fluid” anywhere for steering on this car — bottles sold for it belong to older hydraulic Toyotas (e.g. the 2016–2023 Tacoma, which genuinely takes ATF DEXRON II or III). A heavy or noisy steering complaint on this car is an EPS motor / column / alignment diagnosis, not a fluid top-up. Grey rows are placeholders only — there is nothing to buy.'
+},
+{
+partId: 'power-steering-fluid', make: 'Toyota', model: 'Highlander', engine: '3.5L V6', y0: 2020, y1: 2022,
+title: 'Power Steering — 2020–2022 Toyota Highlander (3.5L V6, Electric — No Fluid)',
+oemBrand: 'Toyota spec', oemPart: 'Electric power steering — no fluid, no reservoir',
+rows: [
+{ brand: 'Toyota spec', part: 'No power steering fluid (EPS)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'No power steering fluid (EPS)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this car has <b>electric power steering</b>: there is no power steering fluid, pump or reservoir to service, and the manuals\' Specifications print no steering fluid line for it at all. What the Brakes / Steering tables DO print is the steering check figure: <b>free play less than 1.2 in. (30 mm)</b>. Do not pour ATF or “power steering fluid” anywhere for steering on this car — bottles sold for it belong to older hydraulic Toyotas. A heavy or noisy steering complaint on this car is an EPS motor / column / alignment diagnosis, not a fluid top-up. Grey rows are placeholders only — there is nothing to buy.'
+},
+{
+partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Equinox', engine: '1.5L Turbo', y0: 2023, y1: 2024,
+title: 'Power Steering — 2023–2024 Chevrolet Equinox (1.5L Turbo, Electric Assist — No Fluid)',
+oemBrand: 'GM spec', oemPart: 'Electric power steering — no fluid, no reservoir',
+rows: [
+{ brand: 'GM spec', part: 'Power steering (electric — no fluid)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Power steering (electric — no fluid)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — this generation is <b>electric power steering</b>: there is no pump, no reservoir and no fluid to buy or top off, and no power-steering line appears in the 2023–2024 Recommended Fluids tables. A heavy or intermittent wheel is an electrical/rack diagnosis (battery voltage, EPS motor, steering gear), not a fluid level. <b>Trap:</b> do not pour ATF or power-steering fluid anywhere under this hood on a steering complaint. No verified specific listing — grey rows.'
+}
+], [7141,7416,7534,8548]);
+RPF_REGISTER("g|902", [
+// Batch 593: Ram 1500 DT depth — built 2026-12-10.
+{
+partId: 'fuel', make: 'Ram', model: '1500', engine: '3.6L Pentastar V6', y0: 2022, y1: 2024,
+title: 'Fuel — 2022–2024 Ram 1500 3.6L (87 Octane, 0–15% Ethanol, No E-85)',
+oemBrand: 'Ram spec', oemPart: '87 octane (R+M)/2, 0-15% ethanol — do not use E-85',
+rows: [
+{ brand: 'Ram spec', part: 'Fuel (87 octane)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ram spec', part: 'Fuel (87 octane)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Spec entry — 2022 DT manual fluid table and 2024 DT manual p.397 both print <b>87 octane (R+M)/2, 0-15% ethanol, do not use E-85</b> for the 3.6L; endpoints read, 2023 book not separately read. Tank by cab/option in 2024 book: <b>23, 26 or optional 33 gal</b> — confirm your truck, do not assume. Classic DS is a different truck. Grey rows, no listing.'
+},
+{
+partId: 'fuel', make: 'Ram', model: '1500', engine: '3.6L Pentastar V6', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Ram 1500 3.6L Pentastar V6 (87 Octane, E15 Max, No E-85, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Ram spec', oemPart: '87 octane (R+M)/2, 0-15% ethanol — do not use E-85',
+rows: [
+{ brand: 'Ram spec', part: '87 octane (R+M)/2, 0-15% ethanol — do not use E-85', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ram spec', part: '87 octane (R+M)/2, 0-15% ethanol — do not use E-85', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual\'s Fuel Requirements (p.366) and Fluids table (p.370) state the 3.6L is designed for <b>high-quality unleaded regular gasoline, 87 octane (R+M)/2, 0-15% ethanol, do not use E-85</b>; premium is not required and provides no benefit in this engine. TOP TIER Detergent Gasoline is recommended (p.367). Grey rows are placeholders only — there is nothing to buy here.'
+},
+{
+partId: 'fuel', make: 'Jeep', model: 'Gladiator', engine: '3.6L', y0: 2026, y1: 2026,
+title: 'Fuel — 2026 Jeep Gladiator 3.6L (87 Octane Regular, E15 Max, No E-85, Verified for 2026 in the 2026 Owner\'s Manual)',
+oemBrand: 'Jeep spec', oemPart: '87 octane (R+M)/2, 0-15% ethanol — do not use E-85',
+rows: [
+{ brand: 'Jeep spec', part: '87 octane (R+M)/2, 0-15% ethanol — do not use E-85', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep spec', part: '87 octane (R+M)/2, 0-15% ethanol — do not use E-85', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Fuel Requirements (pp.281-282) and Fluids table (p.283) state the 3.6L is designed for <b>high-quality unleaded regular gasoline, 87 octane (R+M)/2, 0-15% ethanol</b>; <b>premium provides no benefit</b> in this engine; <b>do NOT use E-85, gasoline containing methanol, or blends over 15% ethanol</b>; TOP TIER Detergent Gasoline is recommended and MMT is not recommended. Heavy knock means a dealer visit immediately. Grey rows are placeholders only — there is nothing to buy here.'
+}
+], [9200,19067,19349]);
+RPF_REGISTER("g|1412", [
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Kia Sorento 2.5L (Replace Every 96,000 Miles) — Number HELD From The Book',
+oemBrand: 'Kia spec', oemPart: 'Spark plugs (set of 4, by VIN) — number and gap HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Spark plugs (set of 4, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Spark plugs (set of 4, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual prints <b>no spark plug number and no gap</b> in the sections read — both are HELD from this source, exactly as the live catalog holds every MQ4 gas plug. What the book DOES print is the interval, in the Normal maintenance schedule read first-hand: <b>Smartstream G2.5 GDi plugs replace every 156,000 km (96,000 miles)</b>. Four-cylinder job — price a set of 4 when a number is verified by VIN. <b>Trap:</b> the Turbo interval is half this (48,000 miles), and the Hybrid plug verified elsewhere in this catalog belongs to a different engine. Counterfeit floor applies on any hunt. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2025, y1: 2025,
+title: 'Spark Plugs — 2025 Kia Sorento 2.5L Turbo (Replace Every 48,000 Miles) — Number HELD From The Book',
+oemBrand: 'Kia spec', oemPart: 'Spark plugs (set of 4, by VIN) — number and gap HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Spark plugs (set of 4, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Spark plugs (set of 4, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'The 2025 Sorento gas Owner Manual prints <b>no spark plug number and no gap</b> — HELD from this source. The Normal maintenance schedule read first-hand splits the interval by engine: <b>Smartstream G2.5 T-GDi plugs replace every 78,000 km (48,000 miles)</b> — half the NA car interval, because the turbo works its plugs harder. Four-cylinder job — a set of 4. Do not borrow the Hybrid 1.6T plug or any retailer-chart number for this engine; confirm by VIN at a Kia parts counter. Counterfeit floor applies on any hunt. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Telluride', engine: '2.5L Turbo', y0: 2027, y1: 2027,
+title: 'Spark Plugs — 2027 Kia Telluride 2.5L Turbo (Set of 4 — Number and Gap HELD; 48,000-Mile Interval Verified for 2027)',
+oemBrand: 'Kia', oemPart: 'Spark plugs (set of 4, by VIN) — number and gap HELD',
+rows: [
+{ brand: 'Kia', part: 'Spark plugs (set of 4, by VIN) — number and gap HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Spark plugs (set of 4, by VIN) — number and gap HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — the quantity the job needs. <b>Interval verified for 2027:</b> the 2027 Telluride (LQ2) normal maintenance schedule replaces the plugs every <b>48,000 mi (78,000 km)</b> (Kia schedule reporting of the 2027 book, read this run). <b>Held honestly:</b> no plug number or gap for the G2.5 T-GDi in this car was verified from a Kia primary source this run — the same hold this catalog keeps for the Sorento 2.5L Turbo — so none is printed. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Kia', model: 'Telluride', engine: '2.5L Turbo Hybrid', motor: 'Hybrid', y0: 2027, y1: 2027,
+title: 'Spark Plugs — 2027 Kia Telluride Hybrid (Set of 4 — Number and Gap HELD; 48,000-Mile Interval Per The 2027 Schedule)',
+oemBrand: 'Kia', oemPart: 'Spark plugs (set of 4, by VIN) — number and gap HELD',
+rows: [
+{ brand: 'Kia', part: 'Spark plugs (set of 4, by VIN) — number and gap HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Spark plugs (set of 4, by VIN) — number and gap HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Set of 4 — the quantity the job needs. Schedule reporting of the 2027 books (read this run) puts Hybrid plug replacement at the same <b>48,000 mi</b> as the gas car. <b>Held honestly:</b> no plug number or gap for the G2.5 T-GDi HEV was verified from a Kia primary source this run, so none is printed, and the gas car\'s held status is not borrowed as a number. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
+}
+], [14999,15000,17429,17446]);
+RPF_REGISTER("g|1434", [
+{
+partId: 'washer-fluid', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2025, y1: 2025,
+title: 'Windshield Washer Fluid — 2025 Toyota Grand Highlander Hybrid (Washer Fluid Only — Capacity HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Commercially available windshield washer fluid — tank capacity HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Washer fluid only, never engine antifreeze — the rule already verified for the Grand Highlander Hybrid by name in this catalog (live 2024 entry). Disclosure: the specifications pages read first-hand this run print <b>no washer tank capacity</b> for this car, so the capacity stays HELD rather than borrowed from another Toyota. Use a commercially available windshield washer fluid, diluted per its label where applicable. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Audi', model: 'A4', y0: 2025, y1: 2025,
+title: 'Windshield Washer Fluid — 2025 Audi A4 (Washer Fluid Only — Capacity HELD)',
+oemBrand: 'Audi spec', oemPart: 'Commercially available windshield washer fluid — tank capacity HELD',
+rows: [
+{ brand: 'Audi spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Washer fluid only in the washer reservoir — never engine coolant additive or antifreeze. Disclosure: the manual pages read first-hand this run print <b>no washer tank capacity</b> for this car, so the capacity stays HELD rather than borrowed from another Audi (secondary web figures for this tank disagreed and were not used). Fill to the neck and check whenever the oil is checked. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Audi', model: 'Q5', y0: 2025, y1: 2025,
+title: 'Windshield Washer Fluid — 2025 Audi Q5, FY Car (Washer Fluid Only — Capacity HELD)',
+oemBrand: 'Audi spec', oemPart: 'Commercially available windshield washer fluid — tank capacity HELD',
+rows: [
+{ brand: 'Audi spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Washer fluid only in the washer reservoir — never engine coolant additive or antifreeze. Disclosure: no primary source read this run prints a washer tank capacity for the 2025 car, so the capacity stays HELD rather than borrowed from secondary web figures (which were not used). Fill to the neck and check whenever the oil is checked. Grey rows.'
+},
+{
+partId: 'washer-fluid', make: 'Audi', model: 'Q8', y0: 2025, y1: 2025,
+title: 'Windshield Washer Fluid — 2025 Audi Q8 Family (Washer Fluid Only — Capacity HELD)',
+oemBrand: 'Audi spec', oemPart: 'Commercially available windshield washer fluid — tank capacity HELD',
+rows: [
+{ brand: 'Audi spec', part: 'Windshield washer fluid', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Audi spec', part: 'Windshield washer fluid', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Washer fluid only in the washer reservoir (under the hood, item 6 in the 2025 manual\'s engine-compartment overview) — never engine coolant additive or antifreeze. The manual covers the windshield washer system and its heated jets but prints no tank capacity for the 2025 car in the sections read this run, so the capacity stays HELD rather than borrowed from secondary web figures. Fill to the neck and check whenever the oil level is checked. Grey rows.'
+}
+], [15274,15348,15608,15761]);
+RPF_REGISTER("g|1475", [
+{
+partId: 'headlight-bulb', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
+title: 'Headlights / Exterior Lights — 2025 BMW X7 (All LED, Book p.392 — No Replaceable Bulb)',
+oemBrand: 'BMW spec', oemPart: 'LED headlights and lights — no replaceable bulb, assembly by VIN',
+rows: [
+{ brand: 'BMW spec', part: 'LED headlight assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'LED headlight assembly (by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2025 Owner\'s Manual, printed p.392, read first-hand this run (mirror — see batch header): <b>all headlights and lights are designed using LED technology at least</b>, and in the event of a malfunction the manufacturer recommends having the work performed by an authorized or qualified service center — there is <b>no replaceable bulb</b> to order for this car. The same page notes the inside of the headlight glass can fog in cool or humid weather and clears with the lights on; persistent water droplets mean the headlight needs checking, not a bulb. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide. Assembly numbers stay held, order by VIN. Grey rows.'
+},
+{
+partId: 'headlight-bulb', make: 'BMW', model: 'X6', y0: 2025, y1: 2025,
+title: 'Headlights / Exterior Lights — 2025 BMW X6 (All LED, Book p.376 — No Replaceable Bulb)',
+oemBrand: 'BMW spec', oemPart: 'LED headlights and lights — no replaceable bulb, assembly by VIN',
+rows: [
+{ brand: 'BMW spec', part: 'LED headlight assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'LED headlight assembly (by VIN)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2025 Owner\'s Manual, printed p.376, read first-hand this run (mirror — see batch header): <b>all headlights and lights are designed using LED technology at least</b>, and in the event of a malfunction the manufacturer recommends having the work performed by an authorized or qualified service center — there is <b>no replaceable bulb</b> to order for this car. The same page notes the inside of the headlight glass can fog in cool or humid weather and clears with the lights on; persistent water droplets mean the headlight needs checking, not a bulb. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide. Assembly numbers stay held, order by VIN. Grey rows.'
+},
+{
+partId: 'headlight-bulb', make: 'BMW', model: '7 Series', y0: 2025, y1: 2025,
+title: 'Headlights / Exterior Lights — 2025 BMW 7 Series (All LED, Book pp.376-377 — No Replaceable Bulb)',
+oemBrand: 'BMW spec', oemPart: 'LED headlights and lights — no replaceable bulb, assembly by VIN',
+rows: [
+{ brand: 'BMW spec', part: 'LED headlight assembly (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'LED headlight assembly (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2025 Owner\'s Manual, printed pp.376-377, read first-hand this run (mirror — see batch header): <b>all headlights and lights are designed using LED technology at least</b>, and in the event of a malfunction the manufacturer recommends having the work performed by an authorized or qualified service center — there is <b>no replaceable bulb</b> to order for this car. The same pages note the inside of the headlight glass can fog in cool or humid weather and clears with the lights on; persistent water droplets mean the headlight needs checking, not a bulb. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide. Assembly numbers stay held, order by VIN. Grey rows.'
+},
+{
+partId: 'headlight-bulb', make: 'BMW', model: 'X7', y0: 2024, y1: 2024,
+title: 'Headlights / Exterior Lights — 2024 BMW X7 (All LED, Book p.381 — No Replaceable Bulb)',
+oemBrand: 'BMW spec', oemPart: 'LED headlights and lights — no replaceable bulb, assembly by VIN',
+rows: [
+{ brand: 'BMW spec', part: 'LED headlights and lights — no replaceable bulb, assembly by VIN', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'BMW spec', part: 'LED headlights and lights — no replaceable bulb, assembly by VIN', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X7 Owner\'s Manual (part no. 01405A7B198 - II/23), Lights and bulbs, p.381</b> — <b>all headlights and other lights use at least LED technology</b>, and in the event of a fault the manufacturer recommends having the work performed by an authorized or qualified service partner — there is <b>no replaceable bulb</b> to order for this car. The same section covers the headlight glass: the inside can fog in cool or humid weather and clears with the lights on; persistent water droplets mean the headlight needs checking, not a bulb. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide. Assembly numbers stay held (see the headlight-assembly entry), order by VIN. Grey rows are placeholders only.'
+}
+], [15499,15720,16598,25115]);
+RPF_REGISTER("g|1560", [
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'Pilot', y0: 2026, y1: 2026,
+title: 'TPMS Sensor — 2026 Honda Pilot (Number HELD)',
+oemBrand: 'Honda', oemPart: 'TPMS sensor (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Honda', part: 'TPMS sensor (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'TPMS sensor (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> The 2026 car is a <b>refreshed fourth generation</b> (Honda Newsroom, Nov. 18 / Dec. 15, 2025, read first-hand): new front fascia and larger grille, new 20-inch wheels on Touring / Elite / Black Edition, and a retuned electric power steering system — so 2023-2025 body, wheel and steering numbers are NOT assumed to carry to 2026. No sensor number, frequency or relearn detail for 2026 was read on a Honda primary page this run; confirm by VIN and by the sensor coming out. No Honda DreamShop / dealer catalog line naming the 2026 Pilot for this part was verified first-hand this run, and no 2023-2025 or 2016-2022 number is carried forward without 2026 verification — confirm by VIN. Grey rows are placeholders only.'
+},
+{
+partId: 'tpms-sensor', make: 'Mazda', model: 'CX-5', engine: '2.5L', y0: 2026, y1: 2026,
+title: 'TPMS Sensor — 2026 Mazda CX-5 2.5L (Number HELD)',
+oemBrand: 'Mazda spec', oemPart: 'TPMS sensor (each, by VIN) — number HELD, see companion',
+rows: [
+{ brand: 'Mazda spec', part: 'TPMS sensor (each, by VIN) — number HELD, see companion', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda spec', part: 'TPMS sensor (each, by VIN) — number HELD, see companion', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Held honestly: the live 2025 CX-5 entry held the TPMS sensor number and this run verified none for the 2026 car, so none is printed. One sensor per wheel; stems, seals and nuts are serviced with the sensor, and a sensor swap is finished with the car\'s relearn procedure. A light that flashes at start-up before staying on is a system/sensor fault, not low pressure. Confirm by VIN. Grey rows are placeholders only.'
+}
+], [17719,17898]);
+RPF_REGISTER("g|1762", [
+{
+partId: 'brake-hose', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
+title: 'Brake Hoses — 2026 Toyota Tacoma 2.4L Turbo (DOT 3 / DOT 4 System — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
+oemBrand: 'Toyota spec', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2026 Toyota Tacoma Owner\'s Manual OM04051U (official book read via disclosed mirror — Toyota\'s manuals selector is dynamic; mirror identity confirmed by the OM04051U footer on every page read) p.625 specifies the brake fluid the hoses must live with — <b>DOT 3 / SAE J1703 or DOT 4 / SAE J1704</b> — and p.520\'s general-maintenance checks include brake pedal and fluid-level inspection. Hose lengths, banjo/fitting splits by lift, brake size and trim are service-catalog data, HELD here rather than guessed; a hose listed for the 2016-2023 truck or for a Tundra does not carry over on a listing\'s say-so. Replace in position-matched singles with new sealing washers in the audit. Grey rows.'
+},
+{
+partId: 'brake-hose', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Hoses — 2026 Hyundai Ioniq 5 (Number HELD)',
+oemBrand: 'Hyundai spec', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints hose lengths, fittings or numbers for the 2026 Ioniq 5. Hoses split by position and by the XRT\'s <b>+23 mm suspension lift</b> (Hyundai USA, read this run) — a lifted XRT hose is not assumed identical to a standard-height car\'s. HELD by position and VIN; new sealing washers in the audit. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-hose', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Hoses — 2026 Subaru Solterra (DOT 3 / DOT 4 System — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
+oemBrand: 'Subaru spec', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'Subaru spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2026 Subaru Solterra Owner\'s Manual (mirror read first-hand this run) specifies the fluid these hoses must live with — <b>DOT 3 / SAE J1703 or DOT 4 / SAE J1704</b>. Hose lengths and fittings are service-catalog data for a new-platform car, HELD here rather than guessed; a hose listed for the 2023-2025 car does not carry over on a listing\'s say-so. Replace in position-matched singles with new sealing washers in the audit. <b>Twin trap:</b> the Solterra is co-developed with the Toyota bZ4X — no bZ4X/Toyota figure or number was used as Solterra verification anywhere in this entry; a bZ4X listing is <b>NEEDS CONFIRMATION</b> for this car, never assumed interchangeable. Grey rows.'
+},
+{
+partId: 'brake-hose', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Hoses — 2026 Cadillac Optiq (GM Approved DOT 4 System — Verified in the 2026 Owner Manual; Numbers HELD)',
+oemBrand: 'GM spec', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Brake hose (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Brake hose (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2026 Owner Manual (26OPTIQ_enUS_19235780D) Brakes inspections (p.284) put the hoses on the checklist verbatim: <b>brake lines and hoses for proper attachment, connections, binding, leaks, cracks, and chafing</b> — and Brake Fluid (p.285) confirms the fluid they carry is <b>GM approved DOT 4</b>. Hose lengths and fitting splits by corner are GM service-catalog data, HELD here rather than guessed; a hose listed for a Lyriq, Equinox EV or a gasoline Cadillac crossover does not carry over on a listing\'s say-so. Replace in position-matched singles with new sealing washers in the audit. Grey rows.'
+},
+{
+partId: 'brake-hose', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
+title: 'Brake Hoses — 2026 Chrysler Pacifica 3.6L V6 Gas (DOT 3 System — Verified Fluid Context; Numbers HELD)',
+oemBrand: 'Mopar spec', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'Mopar spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2026 Chrysler Pacifica Owner\'s Manual (336-page book, read first-hand this run via disclosed mirror at manua.ls) p.312 specifies the fluid these hoses must live with — <b>Mopar DOT 3 to SAE J1703</b> — for gas and Hybrid alike. Hose lengths and fitting splits by position/drivetrain are service-catalog data, HELD rather than guessed; a hose listed for a Grand Caravan or Town & Country does not carry over on a listing\'s say-so. Replace in position-matched singles with new sealing washers in the audit. Grey rows.'
+},
+{
+partId: 'brake-hose', make: 'Kia', model: 'K4', y0: 2026, y1: 2026,
+title: 'Brake Hoses — 2026 Kia K4 (Number HELD)',
+oemBrand: 'Kia spec', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'Kia spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Kia primary source read this run prints hose lengths, fittings or numbers for the 2026 K4. Hoses split by position, and sedan vs hatchback and trim brake packages differ (Kia Media / Kia.com, read this run), so a hose is matched to the actual corner and VIN. New sealing washers belong in the audit with any hose. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-hose', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
+title: 'Brake Hoses — 2026 Toyota Crown Signia (2.5L Hybrid)',
+oemBrand: 'Toyota spec', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'Toyota spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no Toyota primary source read this run prints hose lengths, fittings or numbers for the 2026 Crown Signia. The hydraulic system they serve is verified (ventilated discs 328 mm front / 318 mm rear, EPB — Toyota 2026 Product Information, read this run). Hoses split by position; HELD by position and VIN, with new sealing washers in the audit. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-hose', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'Brake Hoses — 2026 Cadillac Vistiq',
+oemBrand: 'GM spec', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'GM spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM spec', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>HELD honestly:</b> no GM primary source read this run prints hose lengths, fittings or numbers. The hydraulic circuit it serves is verified — <b>front 343 mm / rear 345 mm discs (410 mm Platinum front), DOT 4 fluid</b> per US specs and the live brake-fluid entry — hoses split by position and by Air Ride ride height, so HELD by position/VIN; new sealing washers in the audit. Grey rows.'
+},
+{
+partId: 'brake-hose', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
+title: 'Brake Hoses — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025 in a Primary Source Read This Run)',
+oemBrand: 'Chevrolet', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'Chevrolet', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis, and the live 2025 layer\'s brake-fluid entry records the fluid these hoses carry as <b>GM approved DOT 4 only, from a clean sealed container</b> — carried as context only, never as a 2025 hose source. Hoses are position-specific (front/rear, left/right) and split further by SRW vs DRW; confirm by position and VIN, and never reuse crush washers or stretched hoses. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-hose', make: 'GMC', model: 'Sierra 3500HD', y0: 2025, y1: 2025,
+title: 'Brake Hose — 2025 GMC Sierra 3500HD (HELD — No Hose Number Verified for 2025)',
+oemBrand: 'GMC', oemPart: 'Brake hose (each position, by VIN) — number HELD',
+rows: [
+{ brand: 'GMC', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GMC', part: 'Brake hose (each position, by VIN) — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Hoses are position-specific (front/rear, left/right) — confirm by position and VIN. <b>Carried, labelled:</b> the existing 2025 brake-fluid entry records <b>GM approved DOT 4</b> fluid from the 2025 manual — the fluid this hose carries — and the live 2026 Sierra 3500HD layer holds hoses on this same held basis; both carried as labelled context only, never as a 2025 hose number. Grey rows are placeholders only.'
+}
+], [22003,22049,22087,22131,22174,22249,22293,22320,25747,25767]);
+RPF_REGISTER("g|1940", [
+{
+partId: 'rear-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Rear Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Rear Brake Rotors — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Rear Brake Rotors — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Rear Brake Rotors — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no rotor number was verified in a primary Ford source read this run. Secondary leads (Sterling 10.5 axle family) conflict and are not printed. The 2000 F-250 is SRW-only. Confirm by VIN and axle in the Ford catalog. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Rear Brake Rotors — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Rear Brake Rotors — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Rear Brake Rotors — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Rear Brake Rotors — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the MD service manual specifications prove the rotor and pin its size — rear disc brake: solid disc, disc O.D. Ø 262 mm (10.31 in), disc thickness 10 mm (0.39 in), service limit 8.4 mm (0.33 in) (Hyundai Elantra MD service manual, Brake System Specifications, read in this build; the 10.3 in rear rotor also appears in Hyundai\'s 2013 Elantra brochure, per the batch 1350 rear-brake-pads entry) — but the manual prints no part number, and no candidate number was verified in a primary source. Specs are printed as specs only; the part number stays held. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Rear Brake Rotors - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brake rotors ARE fitted - solid discs, 12.0 in (batch 1371 rear-pads entry, pads 43022-T0G-A01). The parking brake is a drum-in-hat inside these rotors (see the rear-brake-shoes entry, batch 1371). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [25848,26113,26322]);
+RPF_REGISTER("g|1954", [
+{
+partId: 'heater-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Heater Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Heater Hose — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Heater Hose — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Heater Hose — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no heater hose number was verified in a primary Ford source read this run; the Ford.com heater-hose page read carries a later-application SKU. <b>Verified context (Diesel Supplement):</b> the heater is part of the 31.0 L (32.75 qt) cooling-system capacity. More than one heater hose/tube exists on this engine (inlet and outlet) — position must be confirmed from a Ford diagram/catalog before any number publishes. Grey rows are placeholders only.'
+},
+{
+partId: 'heater-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Heater Hose — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Heater Hose — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Heater Hose — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Heater Hose — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hoses ARE fitted, carrying coolant between the engine and the heater core (the core is covered in batch 1367). The Cooling-category entries in the earlier whole-car batches covered the radiator hoses; the sources read in this build print no separate part numbers for the heater hose pair (inlet/outlet are different hoses — do not assume they interchange), so none is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+}
+], [25875,26218]);

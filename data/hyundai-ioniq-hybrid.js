@@ -1,0 +1,390 @@
+RPF_REGISTER("hyundai|ioniq hybrid", [
+{
+partId: 'radiator', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Radiator (Engine) — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM)', oemPart: '25310-G2000',
+rows: [
+{ brand: 'Go-Parts', part: '25310-G2000', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B09LC7CD3W?tag=redemptionm06-20' },
+{ brand: 'Hyundai (OEM)', part: '25310-G2000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/920195339719?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The engine radiator — the big one in the cooling stack. Hyundai number <b>25310-G2000</b> (DPI 13678). Do not mix it up with the smaller hybrid inverter radiator in the same stack (<b>25308-G2000</b>, DPI 13677) — the numbers are close but they cool different systems and do not interchange. The Go-Parts row is the same radiator Redemption bought for this exact repair. Fits the Hybrid and Plug-In Hybrid; the all-electric Ioniq is a different setup.'
+},
+{
+partId: 'inverter-radiator', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Hybrid Inverter Radiator — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM)', oemPart: '25308-G2000',
+rows: [
+{ brand: 'Cooling Direct', part: '25308-G2000', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0861W3P2X?tag=redemptionm06-20' },
+{ brand: 'Hyundai (OEM)', part: '25308-G2000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/198609190100?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'The separate, smaller radiator that cools the hybrid inverter and drive motor. It runs on its own coolant circuit with its own electric pump — separate from the engine cooling system. Hyundai number <b>25308-G2000</b> (DPI 13677, PartsLink HY3011100). Do not flip it with the engine radiator (25310-G2000 / DPI 13678). After the swap, the inverter circuit has to be bled with a scan tool running the electric pump — it will not bleed by hand.'
+},
+{
+partId: 'ac-condenser', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'A/C Condenser — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM)', oemPart: '97606-G2000',
+rows: [
+{ brand: 'TYC', part: '30102', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'TYC', part: '30102', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Hyundai number <b>97606-G2000</b>. The receiver-drier is built into this condenser — there is no separate drier to buy. The pick is the <b>TYC 30102</b> (about $52 through the parts catalogs). No verified Amazon or eBay listing for it when this entry was built, so the slots show <b>No Listing Yet</b> instead of a link. Two job notes: this car takes R-134a (600 g), and the high-voltage electric A/C compressor uses <b>POE oil, not PAG</b> — the wrong oil can damage it. The hybrid service plug comes out and the car sits 5 minutes before condenser or inverter work.'
+},
+{
+partId: 'radiator-core-support', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Radiator Core Support — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM)', oemPart: '64101-G2000',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '64101-G2000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/920006767513?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'JZPARTFIT', part: '64101-G2000', price: '—', where: 'Amazon', nolisting: true }
+],
+companion: 'The front panel the whole cooling stack bolts to (PartsLink HY1225216). Hyundai number <b>64101-G2000</b> — buy the CAPA-certified panel. It is a big, fragile piece and ships by freight, so compare the delivered price, not just the part price. The grey Amazon slot is the JZPARTFIT panel Redemption bought on Amazon for this exact repair; its listing could not be re-verified for the catalog, so the slot shows <b>No Listing Yet</b> rather than guess at a link.'
+},
+{
+partId: 'cooling-fan', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Cooling Fan Assembly — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM)', oemPart: '25380-G2000',
+rows: [
+{ brand: 'TYC', part: '624770', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'TYC', part: '624770', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'One fan assembly cools the whole stack — engine radiator, inverter radiator and A/C condenser. Hyundai number <b>25380-G2000</b>; the pick is the <b>TYC 624770</b>, fan control module included. No verified Amazon or eBay listing when this entry was built, so the slots show <b>No Listing Yet</b>. Fits the Hybrid and Plug-In Hybrid only — the all-electric Ioniq takes a different fan.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Radiator Hose — Upper — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM)', oemPart: '25414-G2300',
+rows: [
+{ brand: 'Gates', part: '51976', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '25414-G2300', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/itm/920195339724?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Gates', part: '51976', price: '—', where: 'Amazon', nolisting: true }
+],
+companion: 'Watch the number: on US cars the upper hose is <b>25414-G2300</b> — not the 25414-G2000 some catalogs list (that hose only fits the first few weeks of Korean production and never reached US cars). The Gates number is <b>51976</b> in US catalogs (Gates\' European numbering for the same hose is 05-5286), from Gates application data for the Ioniq. No verified Amazon listing for it, so that slot shows <b>No Listing Yet</b>. <b>Amazon re-check 2026-12-14:</b> hunted again via the proven route (web-search ASIN discovery, CamelCamelCamel, mirror catalogs) — still no genuine listing; this grey slot is verified, not unsearched.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Radiator Hose — Lower — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM)', oemPart: '25415-G2000',
+rows: [
+{ brand: 'Gates', part: '05-5261', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Gates', part: '05-5261', price: '—', where: 'Amazon', nolisting: true }
+],
+companion: 'Hyundai number <b>25415-G2000</b>; the Gates number is <b>05-5261</b>, from Gates application data for the Ioniq. No verified Amazon listing for it, so that slot shows <b>No Listing Yet</b>.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2020,
+title: 'Inverter Coolant Hoses — 2017–2020 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM)', oemPart: '25443-G2100 / 25443-G2900',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '25443-G2100', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '25443-G2100', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '25443-G2900', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: '25443-G2900', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The two molded hoses on the hybrid inverter coolant circuit: <b>25443-G2100</b> and <b>25443-G2900</b>, read off Hyundai\'s own inverter-cooling parts diagram. <b>Confirm both numbers against your VIN before ordering</b> — the numbers were verified on the 2020 diagram, and inverter hose numbers changed during production. Neither Amazon nor eBay carries them, so the slots show <b>No Listing Yet</b> — for now they are dealer-catalog parts.'
+},
+{
+partId: 'electrical-connector', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2018, y1: 2018,
+title: 'Connector Housing — TE GET .64, 18-Position — 2018 Hyundai Ioniq Hybrid',
+oemBrand: 'TE Connectivity', oemPart: '2203663-5',
+rows: [
+{ brand: 'TE Connectivity', part: '2203663-5', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'TE Connectivity', part: '2203663-5', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The sealed 18-position plug housing identified on this car\'s front-end harness: TE Connectivity GET .64 housing <b>2203663-5</b> — the number is stamped on the housing itself. It takes GET .64 terminals: <b>1393367-1</b> (24–22 AWG) and <b>1393366-1</b> (20–18 AWG). A trap from a real repair: TE Generation Y 0.64 terminals look identical but have a different lock-to-tip length and will <b>not</b> seat in this housing. On the car this was identified on, only 7 of the 18 cavities carry wires; the empty ones take sealed plugs. The genuine TE housing is sold by electronics distributors (DigiKey, Newark) — Amazon and eBay do not carry it, so the slots show <b>No Listing Yet</b>.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Coolant / Antifreeze — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (spec)', oemPart: 'Phosphate-based EG, 45–50% mix',
+rows: [
+{ brand: 'Zerex', part: '910236', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0G3C8KL1J?tag=redemptionm06-20' }
+],
+companion: 'Both circuits — engine and hybrid inverter — take the same coolant: a phosphate-based (P-HOAT) ethylene-glycol coolant made for Asian vehicles. Factory spec is a 45–50% antifreeze mix, and the two systems hold about 10.45 quarts of mixed coolant in total (engine 7.07 qt, inverter 3.38 qt). The row above is the exact jug Redemption buys for this job: <b>Zerex Asian Vehicle Blue Concentrate (910236)</b>. It is a <b>concentrate</b> — mix it 50/50 with distilled water before it goes in; one gallon makes two gallons of ready coolant. Do not substitute orange OAT (Dex-Cool type) coolant. The inverter circuit needs a scan tool to run its electric pump for bleeding.'
+},
+{
+partId: 'oil-filter', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Oil Filter — 2017–2022 Hyundai Ioniq Hybrid (1.6L GDI)',
+oemBrand: 'Hyundai (OEM)', oemPart: '26300-35505',
+rows: [
+{ brand: 'FRAM', part: 'PH9688', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07BCFMXFN?tag=redemptionm06-20' },
+{ brand: 'Hyundai (OEM)', part: '26300-35505', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B077W4K176?tag=redemptionm06-20' },
+{ brand: 'WIX', part: '51334', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+51334+oil+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Spin-on filter. WIX\'s catalog data for the Ioniq 1.6L lists the OE number 26300-35503 — the chain runs -35503 / -35504 / current <b>26300-35505</b>. Same filter family as the Tucson / Sonata in this catalog. <b>Warning:</b> the shorter 26300-0250x can (WIX 51358) threads on but is a different, smaller filter — not this car\'s spec. The all-electric Ioniq has no engine oil filter.'
+},
+{
+partId: 'engine-air-filter', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Engine Air Filter — 2017–2022 Hyundai Ioniq Hybrid (1.6L GDI)',
+oemBrand: 'Hyundai (OEM)', oemPart: '28113-G2700',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '28113-G2700', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+28113-G2700+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'K&N', part: '33-3077', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=K%26N+33-3077+air+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Panel filter, Hyundai <b>28113-G2700</b> — WIX and Baldwin catalog data both list this OE number for the Ioniq. The number most listings shout, 28113-G2100, is the <b>Kia</b> number for the identical element (the Kia Niro twin) — same part, but the Hyundai number is G2700. 28113-F2000 (Elantra/Kona) does NOT fit this car. The K&N row is their washable performance panel for this air box.'
+},
+{
+partId: 'cabin-air-filter', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Cabin Air Filter — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM)', oemPart: '97133-G2000',
+rows: [
+{ brand: 'Hyundai (OEM)', part: '97133-G2000', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=Hyundai+97133-G2000+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'WIX', part: 'WP2064', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=WIX+WP2064+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'MANN-FILTER', part: 'CU 24 004', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=MANN+CU+24+004+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'FRAM', part: 'CF10889', price: 'See today\'s price', where: 'eBay',
+url: 'https://www.ebay.com/sch/i.html?_nkw=FRAM+CF10889+cabin+filter&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'Hyundai <b>97133-G2000</b> — WIX\'s catalog data lists this OE number for the Ioniq against their WP2064, and Bosch\'s catalog cross pairs it with the MANN and FRAM rows shown. <b>Warning:</b> 97133-F2100 / F2200 is a different, later housing (Tucson/Kona) that some listings merge in — it does not fit the 2017–2022 Ioniq.'
+},
+{
+partId: 'fuses-relays', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2018, y1: 2018,
+title: 'Fuse Assortment (Micro2 / ATR, Long-Leg) — 2018 Hyundai Ioniq Hybrid (Road&Lord 100-pc Kit — De\'s Personal Pick)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Micro2 (ATR) long-leg blade fuses — Hyundai 18790-05260 family',
+rows: [
+{ brand: 'Road&Lord', part: '100-pc Micro2 Fuse Kit A05M2CF20ARL', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0D5HB924Q?tag=redemptionm06-20' },
+{ brand: 'Road&Lord', part: '100-pc Micro2 Fuse Kit A05M2CF20ARL', price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/168822200410?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+],
+companion: 'This car\'s fuse boxes take <b>Micro2 (ATR) LONG-LEG blade fuses</b> — the Hyundai <b>18790-05260</b> fuse family. The verified assortment is the <b>Road&Lord 100-pc Micro2 kit (A05M2CF20ARL)</b> — the kit De bought himself on 2026-12-08, so both rows carry his Personal Pick badge. <b>WARNING — the trap that bites on this car:</b> cheap mixed fuse kits (the <b>JOREST</b> mixed kit is the known example) are <b>SHORT-leg</b> and contain <b>no true long-leg Micro2 at all</b> — they do not seat or fit this car\'s fuse boxes, whatever the kit\'s cover claims. Check the photo before you buy any assortment: the legs must be the long Micro2 legs, visibly longer than a mini/ATM fuse\'s. Match each fuse\'s amp rating to the fuse-box lid diagram — never fit a higher-rated fuse. Both rows are the same verified Road&Lord kit — Amazon first, then eBay.'
+},
+// Batch 623: Hyundai Ioniq Hybrid depth — built 2026-12-10.
+{
+partId: 'fuel', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Fuel — 2017–2022 Hyundai Ioniq Hybrid (87 Min, E15 Max, 11.9 gal)',
+oemBrand: 'Hyundai spec', oemPart: 'Unleaded 87 (R+M)/2 or higher, max 15% ethanol — HEV tank 11.9 US gal (45 L)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Fuel (87 min, no E85)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Fuel (87 min, no E85)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Hyundai owner manuals read: 2017 HEV and 2022 HEV/PHEV (Hyundai Motor America PDFs; 2022 internal AE HEV, PHEV HMA, copyright 2021), plus 2018/2019/2020 genuine manual text where stated. No manual publication code was visible in the extracted PDFs. Bracketed 2017 and 2022, F7-F8 and p.8-7; 2018/2019/2021 fuel pages not individually read. No methanol, no leaded, never E85; TOP TIER detergent gasoline recommended, MMT gasoline not recommended. <b>Trap: the 2022 combined manual lists the Plug-In at 11.4 gal (43 L) — the HEV is 11.9 gal.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'headlight-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2019,
+title: 'Headlight Bulbs — 2017–2019 Hyundai Ioniq Hybrid (H7+HB3 Halogen or D3S HID)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Type A: H7 low + HB3 high, W5W parking; Type B: D3S 35W HID low/high, LED parking; DRL LED',
+rows: [
+{ brand: 'Hyundai', part: 'H7/HB3 or D3S', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'H7/HB3 or D3S', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 and 2019 manual bulb charts p.8-3 read; 2018 bracketed. Turn signal 28/8W and side marker W5W 5W both types. <b>Wattage conflict disclosed: 2019 (and 2022) print H7 55W / HB3 60W; the 2017 extraction prints them transposed — bulb types H7+HB3 are the settled point.</b> Manuals label Type A/B, not trims: separate H7+HB3 bulbs = halogen, D3S unit with LED parking = HID. No fog-lamp bulb in the US charts read. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'headlight-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2022, y1: 2022,
+title: 'Headlight Bulbs — 2022 Hyundai Ioniq Hybrid (H7+HB3 Halogen or LED, NO D3S)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Type A: H7 55W low + HB3 60W high; Type B: LED low/high, LED parking and side marker; DRL LED',
+rows: [
+{ brand: 'Hyundai', part: 'H7/HB3 or LED assembly', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'H7/HB3 or LED assembly', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2022 manual p.8-3 directly verified. <b>2020-2021 US bulb charts were NOT read this pass, so this entry stays 2022 only</b> — Hyundai 2020 packaging material dates LED headlights to 2020 SEL/Limited, but exact 2020-2021 rows are held. <b>D3S HID is pre-facelift only; and halogen cars still exist in 2022, so facelift does not mean all-LED.</b> Turn signal 28/8W both types. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2019,
+title: 'Exterior + Interior Bulbs — 2017–2019 Hyundai Ioniq Hybrid (Rear Type A/B Chart)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Rear A: P21/5W tail-stop, PY27W turn, W5W tail, W16W backup; Rear B: LED except W16W backup; license W5W',
+rows: [
+{ brand: 'Hyundai', part: 'Bulb chart (see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Bulb chart (see companion)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 and 2019 charts pp.8-3/8-4; 2018 bracketed. High-mounted stop LED, mirror repeater LED. <b>Side repeater conflict: 2017 prints W5W, 2019 prints WY5W — match the fitted bulb color.</b> Interior 2017: map W10W or LED, room FESTOON 8W or LED, vanity FESTOON 5W, luggage FESTOON 5W; manuals print no festoon length, so no mm size is claimed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2022, y1: 2022,
+title: 'Exterior + Interior Bulbs — 2022 Hyundai Ioniq Hybrid (LED Tail Still Takes PY27W)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Rear A: P21/5W, PY27W turn, W5W, W16W backup; Rear B: LED tail-stop but PY27W turn + W16W backup; license W5W',
+rows: [
+{ brand: 'Hyundai', part: 'Bulb chart (see companion)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Bulb chart (see companion)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2022 manual pp.8-3/8-4 only; 2020-2021 charts held (not read). <b>Change from pre-facelift: a 2022 LED-tail car still takes replaceable PY27W rear turn and W16W backup bulbs — the rear lamp is not bulb-free.</b> Interior: map W10W/LED, room FESTOON 8W/LED, vanity FESTOON 5W, luggage FESTOON 10W (2017 was 5W; changeover year unknown, no festoon length printed). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tire', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Tires — 2017–2022 Hyundai Ioniq Hybrid (195/65R15 or 225/45R17, 36 psi)',
+oemBrand: 'Hyundai spec', oemPart: '195/65 R15 on 6.0J x 15, or 225/45 R17 on 7.0J x 17 — 250 kPa (36 psi) front and rear, normal and max load',
+rows: [
+{ brand: 'Hyundai spec', part: 'Tire size by door label', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Tire size by door label', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017, 2020 and 2022 manuals p.8-5 read; other years bracketed. <b>Trap: 205/55 R16 in the combined manuals is footnoted Plug-In only — never the HEV.</b> Manuals do not map 15 vs 17 inch to trims and print no load index or speed rating for the fitments (a 91H in the text is an explicit sidewall example, not this car spec) — the driver center-pillar label governs. Cold note: plus 3 psi permissible if colder weather is expected soon. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'lug-nuts', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Lug Nuts / Wheel Torque — 2017–2022 Hyundai Ioniq Hybrid (79–94 lbf-ft)',
+oemBrand: 'Hyundai spec', oemPart: 'Wheel lug-nut torque 11-13 kgf-m (79-94 lbf-ft, 107-127 N-m)',
+rows: [
+{ brand: 'Hyundai spec', part: 'Lug torque 79-94 lbf-ft', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'Lug torque 79-94 lbf-ft', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017, 2020 and 2022 manuals p.8-5 (2020 also repeats it pp.6-23/6-25/7-37); other years bracketed. It is a RANGE — pick a value inside it and torque evenly in a star pattern, recheck after the first miles. Lug nut thread and seat part number were not primary-verified this pass, so no buyable nut number is headlined. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spare-tire', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Spare Tire / Mobility Kit — 2017–2022 Hyundai Ioniq Hybrid (Equipment-Dependent)',
+oemBrand: 'Hyundai spec', oemPart: 'Compact spare if equipped (2017 HEV: T125/80 D15, 4.0T x 15, 60 psi); otherwise Tire Mobility Kit',
+rows: [
+{ brand: 'Hyundai spec', part: 'T125/80 D15 or TMK (check car)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'T125/80 D15 or TMK (check car)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017, 2020 and 2022 manuals: compact spare is if-equipped, and a car without one carries a Tire Mobility Kit (compressor + sealant; 2022 has TMK Type A and B procedures). <b>Manuals never say which US HEV years or trims got which — look under the luggage floor.</b> 2020/2022 combined manuals also list T125/80 D16 with an inconsistent 4.0T x 15 wheel and no HEV footnote, so D16 HEV fitment is HELD; only D15 is cleanly HEV-verified. Spare has no TPMS sensor. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'car-battery-12v', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: '12V Battery — 2017–2022 Hyundai Ioniq Hybrid (Integrated Lithium, NO Battery to Buy)',
+oemBrand: 'Hyundai spec', oemPart: 'Lithium-ion polymer 12V integrated into the high-voltage battery — 12V Battery Reset switch, no conventional battery',
+rows: [
+{ brand: 'Hyundai spec', part: 'None (integrated lithium 12V)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'None (integrated lithium 12V)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 pp.6-4 to 6-7 and 2022 pp.6-5 to 6-8 verified; intervening years bracketed. Protection system cuts 12V draw before full discharge: press Reset, start within 15 seconds, then ready mode or drive 30 minutes total. Charger 13.3-14V under 60A, 13.8V recommended; do not jump-start another vehicle with this car. <b>The lead-acid battery sections in the combined manual are Plug-In only — a Group-size battery listing for this HEV is wrong.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'key-fob-battery', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Key Fob Battery — 2017–2022 Hyundai Ioniq Hybrid (CR2032)',
+oemBrand: 'Hyundai spec', oemPart: 'CR2032',
+rows: [
+{ brand: 'Hyundai spec', part: 'CR2032', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'CR2032', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 and 2022 manuals both print battery type CR2032 for the smart key; intervening years bracketed. Quantity per fob was not established from the extracted text, so this claims the type only. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'engine-oil', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Engine Oil — 2017–2022 Hyundai Ioniq Hybrid 1.6L GDI (0W-20, 4.0 qt)',
+oemBrand: 'Hyundai spec', oemPart: 'SAE 0W-20, API SN or above or ACEA C2 — 4.0 US qt (3.8 L) drain and refill',
+rows: [
+{ brand: 'Castrol', part: 'EDGE Extended Performance 0W-20 — 5-quart jug', dePick: true, price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DGVBJFDW?tag=redemptionm06-20' },
+{ brand: 'Castrol', part: 'EDGE Extended Performance 0W-20 — 5-quart jug', dePick: true, price: '—', where: 'CarParts.com', nolisting: true },
+{ brand: 'Castrol', part: 'EDGE Extended Performance 0W-20 — 5-quart jug', dePick: true, price: '—', where: 'ECS Tuning', nolisting: true },
+{ brand: 'Hyundai spec', part: '0W-20 API SN / ACEA C2', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: '0W-20 API SN / ACEA C2', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017, 2018, 2020 and 2022 manuals p.8-7/8-8 read and unchanged; 2019/2021 tables not read, bracketed. Footnote: if ACEA C2 unavailable, ILSAC GF-3 or above or ACEA A3 or above. Viscosity chart also shows 0/5W-20, 0/5W-30, 10W-30 (graphical temperature endpoints not recovered, not claimed). Tables say drain and refill without explicitly saying with filter. <b>Global-manual 5W-30 ACEA A5/B5 is NOT the US spec.</b> 2022 interval 7,500 mi normal, 3,750 mi severe. <b>De\'s Pick:</b> Castrol EDGE Extended Performance 0W-20 is the oil De prefers to install — the Amazon row above is the verified 5-quart jug. Castrol rates it up to 25,000 miles; that 25,000-mile figure is Castrol\'s claim, and De\'s interval is 6,000 miles. One 5-quart jug covers the 4.0 US qt drain and refill. Rows with no verified specific listing pinned stay grey.'
+},
+{
+partId: 'transmission-fluid', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'DCT Transmission Fluid — 2017–2022 Hyundai Ioniq Hybrid (70W GL-4, 1.6–1.7 L)',
+oemBrand: 'Hyundai spec', oemPart: 'API GL-4, SAE 70W DCTF — 1.69-1.79 US qt (1.6-1.7 L)',
+rows: [
+{ brand: 'Hyundai spec', part: '70W GL-4 DCTF', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: '70W GL-4 DCTF', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017, 2018, 2020 and 2022 manuals p.8-7; 2019/2021 bracketed. Named fills changed: 2017/2018 HK SYN DCTF 70W, SPIRAX S6 GHME 70W, GS DCTF HD 70W; 2020/2022 HK D DCTF TGO-10, SPIRAX S6 GHDE 70W and an S-OIL fill whose extracted name needs visual confirmation — the generic GL-4 70W spec is the settled point. Severe interval printed 75,000 mi (2020) vs 80,000 mi (2022), both 120,000 km, not harmonized here. <b>Gear oil only — not the separate clutch actuator fluid, and not ATF.</b> D6KF1 code is service-mirror sourced, not in the owner manuals. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'clutch-fluid', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Engine Clutch Actuator Fluid — 2017–2022 Hyundai Ioniq Hybrid (DOT3; 2022 DOT3/DOT4)',
+oemBrand: 'Hyundai spec', oemPart: 'FMVSS116 DOT3 (2017/2018/2020); DOT3 or DOT4 (2022) — 0.08-0.13 US qt (80-120 cc)',
+rows: [
+{ brand: 'Hyundai spec', part: 'DOT3 (see year split)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'DOT3 (see year split)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Owner manuals p.8-7 read for 2017, 2018, 2020, 2022; <b>2021 not read, so the DOT4 wording transition year is unknown — a 2021 owner checks the manual or reservoir cap, and DOT4 is not backdated to early cars.</b> This is the small hydraulic engine-clutch actuator reservoir, neither DCT gear oil nor a clutch pedal system. 2022: inspect every 7,500 mi, replace every 22,500 mi — easy to miss, real interval. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'brake-fluid', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Brake Fluid — 2017–2022 Hyundai Ioniq Hybrid (DOT-3/4 Early, DOT-4LV Later)',
+oemBrand: 'Hyundai spec', oemPart: '2017/2018: FMVSS116 DOT-3 or DOT-4; 2020/2022: SAE J1704 DOT-4LV, FMVSS116 DOT-4, ISO4925 Class 6 — 0.74-0.85 qt',
+rows: [
+{ brand: 'Hyundai spec', part: 'DOT-4LV / DOT-4 (see split)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'DOT-4LV / DOT-4 (see split)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Manuals p.8-7 read 2017, 2018, 2020, 2022. <b>2019 was not read and cannot be assigned to either spec from this evidence — 2019 owners verify in their manual or on the cap before buying; 2021 bracketed between identical 2020/2022 wording.</b> Capacity 0.7-0.8 L. Low-viscosity DOT-4LV on later cars is the printed spec, not a generic DOT 3 substitution. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2020,
+title: 'A/C Refrigerant — 2017–2020 Hyundai Ioniq Hybrid (R-134a, 600 g)',
+oemBrand: 'Hyundai spec', oemPart: 'R-134a 21.16 +/- 0.88 oz (600 +/- 25 g); 2017 compressor lubricant POE 130 +/- 10 cc',
+rows: [
+{ brand: 'Hyundai spec', part: 'R-134a (600 g)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'R-134a (600 g)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2017 manual p.8-6 and 2020 A/C table identical on type and charge; 2018 manual states R-134a (charge table not read); 2019 bracketed between identical endpoints, not independently read. 2020 extraction did not preserve the lubricant classification, so POE is attributed to 2017 and the AE service mirror (electric scroll compressor, POE 130 cc). <b>Electric compressor — POE, never PAG.</b> Weighed charge, qualified service. 2022 cars are R-1234yf; 2021 unknown. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ac-refrigerant', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2022, y1: 2022,
+title: 'A/C Refrigerant — 2022 Hyundai Ioniq Hybrid (R-1234yf, 600 g; Oil Qty Flagged)',
+oemBrand: 'Hyundai spec', oemPart: 'R-1234yf 21.16 +/- 0.88 oz (600 +/- 25 g), POE lubricant',
+rows: [
+{ brand: 'Hyundai spec', part: 'R-1234yf (600 g)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'R-1234yf (600 g)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '2022 Hyundai Motor America manual p.8-6 only. <b>Transition documented only at the years read: 2020 R-134a, 2022 R-1234yf, 2021 UNKNOWN — 2021 owners read the underhood label, never guess.</b> Oil quantity HELD: the 2022 table extracts 20 +/- 10 cc HEV (27 cc Plug-In) against 130 +/- 10 cc in 2017 and the service mirror, an unexplained discontinuity — do not use 20 cc as a total system-oil quantity until Hyundai service information explains it. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-brake-pads', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Front Brake Pads — 2017–2022 Hyundai Ioniq Hybrid (Wagner OEX1912 Ceramic)',
+oemBrand: 'Wagner', oemPart: 'OEX1912 — ceramic, hardware included, FMSI 9143-D1912',
+rows: [
+{ brand: 'Wagner', part: 'OEX1912', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Wagner', part: 'OEX1912', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'DRiV/Wagner maker application line: Hyundai Ioniq 2017-2022, front, qty 1. <b>Disclosure: DRiV pools the model as Ioniq with no visible HEV/Plug-In/EV separation — not printed HEV-only.</b> Akebono/Bosch/OE-number leads were retailer-only this pass and are not claimed. Rear pads HELD: the 2020 manual shows foot parking brake and EPB coexisting, so rear brakes never publish by year alone. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Front Wheel Bearing & Hub — 2017–2022 Hyundai Ioniq Hybrid (DRiV 513420)',
+oemBrand: 'DRiV', oemPart: '513420 — front, 27 spline, 5 stud, 114.3 mm bolt circle, ABS sensor not included',
+rows: [
+{ brand: 'DRiV', part: '513420', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'DRiV', part: '513420', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'DRiV maker line: Hyundai Ioniq 2017-2022 front, qty 2; pooled Ioniq disclosure as with the pads, and the consumer brand label was not spelled out in the indexed DRiV text, so it is listed as DRiV, not guessed as National or MOOG. <b>Trap: the same part is REAR AWD on the Kona — front on this car.</b> Rear Ioniq hub HELD (powertrain/ABS splits unresolved). No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tie-rod-end', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Front Outer Tie Rod Ends — 2017–2022 Hyundai Ioniq Hybrid (Left/Right Split)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Left OE 56820-G2000 (MOOG ES801661, Sidem 87536); Right OE 56825-G2000 (Sidem 87537)',
+rows: [
+{ brand: 'MOOG / Sidem', part: 'ES801661 left / 87537 right', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MOOG / Sidem', part: 'ES801661 left / 87537 right', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'DRiV line ES801661 front left outer 2017-2022, plus Sidem AE catalog (03/2016-07/2022, clipped) left 87536 / right 87537 with the OE numbers above, M16x1.5. Pooled Ioniq/AE presentation disclosed. <b>MOOG ES801660 right is a retailer lead only — no DRiV maker line was obtained, so it is not published as verified and never inferred from sequence.</b> Alignment after. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'tie-rod-inner', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Inner Tie Rod — 2017–2022 Hyundai Ioniq Hybrid (Sidem 87414, OE 56540-F2000)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'OE 56540-F2000 — Sidem 87414 axial joint, M16x1.5, length 303',
+rows: [
+{ brand: 'Sidem', part: '87414', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Sidem', part: '87414', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Sidem manufacturer AE Ioniq catalog 03/2016-07/2022 clipped to 2017-2022; shared HEV/BEV diagram page, not printed US HEV-only. MOOG EV801489 was a retailer lead with no DRiV maker line — held. Check rack boot and clamp while in there; alignment after. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'sway-bar-link', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Front Stabilizer Bar Link — 2017–2022 Hyundai Ioniq Hybrid (MOOG K750890)',
+oemBrand: 'MOOG', oemPart: 'K750890 — front, qty 2, M12x1.25 both ends, OE 54830-F2000 (Sidem 87663)',
+rows: [
+{ brand: 'MOOG', part: 'K750890', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'MOOG', part: 'K750890', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'MOOG', part: 'K750890', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fsway-bar-link%2Fmoog%2Fmok750890' }
+],
+companion: 'DRiV line 2017-2022 front qty 2, dust boot included, not greaseable; Sidem AE page agrees on OE 54830-F2000. <b>Length conflict disclosed and omitted: DRiV indexed center-to-center 137.5 mm vs Sidem L:295 — different definitions or an indexing error, recheck before quoting a length.</b> Rear link K750892 lead had no maker line — held. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'front-control-arm', make: 'Hyundai', model: 'Ioniq Hybrid', y0: 2017, y1: 2022,
+title: 'Front Control Arms — 2017–2022 Hyundai Ioniq Hybrid (With Ball Joint, L/R)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Left OE 54500-G2100 (Sidem 87972); Right OE 54501-G2100 (Sidem 87973) — with ball joint',
+rows: [
+{ brand: 'Sidem', part: '87972 left / 87973 right', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Sidem', part: '87972 left / 87973 right', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Sidem AE catalog 03/2016-07/2022 clipped; pooled HEV/BEV page disclosed. Bushings on the same page: 887632 / OE 54551-3X000 and 887634 / OE 54584-G2000. <b>Sidem outranks retailer pages that reverse the sides: 54500 is left, 54501 is right.</b> No separate ball joint in the maker table — the with-arm path is the verified one; MOOG RK623888 retailer-only, held. Alignment after. No verified specific listing yet — grey rows.'
+}
+], [203,204,205,206,207,208,209,210,211,212,399,400,401,4432,9820,9821,9822,9823,9824,9825,9826,9827,9828,9829,9830,9831,9832,9833,9834,9835,9836,9837,9838,9839,9840,9841]);
