@@ -1007,9 +1007,19 @@ rows: [
 { brand: 'Honda', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension and Reactive Link Double Wishbone rear suspension with 20 mm / 18 mm stabilizer bars on every trim; the rear units are the standalone shock absorbers in Honda terminology. Rear shocks split by side/drivetrain application, secondary cross sources mix earlier-generation (2007-2011) rear shock numbers with this car, and no Honda dealer catalog page confirming a rear shock number for the 2016 car was read in this build (the AutoNation Parts shock/strut pages read in this build were for other Honda models), so no number is printed - confirm FWD vs AWD and side by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Shock Absorber - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shock absorbers ARE fitted (rear on this car; the front uses struts - see the strut entries); the rear shocks are specific to this generation RX and the hybrid\'s weight distribution, and no number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25877,26127,26388]);
-RPF_REGISTER("g|2033", [
+], [25877,26127,26388,26583]);
+RPF_REGISTER("g|2039", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Hose — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

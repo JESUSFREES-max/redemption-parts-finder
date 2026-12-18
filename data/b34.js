@@ -1320,7 +1320,29 @@ rows: [
 companion: '<b>Held honestly:</b> the timing components themselves ARE fitted (chains, tensioners, guides and sprockets - see the timing-chain and timing-chain-tensioner entries), but Lexus/Toyota catalogue those components INDIVIDUALLY, and no Lexus dealer catalog page offering a single Lexus timing-chain-kit part number for the US 2011 RX 450h was read in this build. Complete kits sold for this engine are aftermarket assemblies whose contents differ from kit to kit (some include VVT sprockets, some do not; some include the oil-pump drive chain, some do not), and aftermarket kit guides disagree with each other about what the correct kit contains - so no kit number from a secondary source is printed. Build the parts list component by component from the Lexus catalog by VIN, or compare any aftermarket kit\'s contents line by line against that list before ordering. Held honestly: no kit number for this car was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25944,26041,26302,26484]);
-RPF_REGISTER("g|2032", [
+RPF_REGISTER("g|2014", [
+{
+partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Water Pump Mounting Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Water Pump Mounting Gasket — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Water Pump Mounting Gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Water Pump Mounting Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the water pump number itself is held (batches 1328-1331), and no mounting gasket number was verified in a primary Ford source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Water Pump Mounting Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the water pump mounting joint is sealed; whether this application uses a cut gasket, an O-ring or FIPG sealant was not verified in a primary source read in this build, so no part form and no number is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26002,26575]);
+RPF_REGISTER("g|2038", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Canister Close Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

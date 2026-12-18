@@ -368,3 +368,25 @@ rows: [
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted, left and right, but there is no one headlight number for a 2016 CR-V - the assemblies split by SIDE, by TRIM and by BUILD PLANT. Honda Newsroom 2016 CR-V Specifications & Features proves the trim split on its face: Multi-Reflector Halogen Headlights on LX/SE/EX/EX-L, Projector-Beam Halogen Headlights on Touring only. Honda dealer catalog pages via AutoNation Parts read in this build confirm the split in the catalog itself - the 2015-16 EX/EX-L US/Mexico-built assembly and the 2015-16 Touring US-built assembly are different catalog items, before the left/right and Japan-built variants are even counted. Because this generic entry cannot settle on one of those variant numbers without knowing the cars trim, side and build plant, no number is printed here - confirm all three by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - the catalog pages read split the part by trim, side and build plant, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25932,26220,26459]);
+RPF_REGISTER("g|2015", [
+{
+partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Radiator Hose O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Radiator Hose O-Ring — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Radiator Hose O-Ring — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Radiator Hose O-Ring — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no radiator hose O-ring number or size was verified in a primary Ford source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Radiator Hose O-Ring - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> some hose joints on this car seal with O-rings at quick-connect or flanged ends rather than plain clamped rubber; which joints, and their sizes, were not verified in this build, so no size and no number is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26003,26576]);

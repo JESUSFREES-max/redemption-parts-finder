@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 air-filter number, so none is printed. The 2026 Getting Started Guide (Subaru of America, read first-hand this run) shows the air cleaner element in the engine-compartment layout but prints no number. This catalog headlines <b>Subaru 16546AA170</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm the 2026 number by VIN or by matching the element removed. <b>Traps, carried as warnings:</b> 16546AA16A is the Outback / Forester / Ascent element — NOT the BRZ — and 15208AA170 is this car oil filter, not its air filter. Grey rows are placeholders only.'
 }
 ], [22641,22762]);
-RPF_REGISTER("g|2001", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Filter Bracket Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

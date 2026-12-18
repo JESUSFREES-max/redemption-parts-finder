@@ -1176,7 +1176,7 @@ rows: [
 companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted, plural - the 2GR-FXE uses a No. 1 tensioner for the primary chain and separate tensioners for the secondary (per-bank) chains, and they are not interchangeable. Toyota\'s own catalog pages for No. 1 and No. 3 chain tensioner assemblies were read in full in this build, but the page text read ties none of those tensioner numbers to the US 2011 RX 450h, and no Lexus dealer catalog page tying a tensioner number to this car was read, so no number is printed rather than guessed. Confirm which tensioner (primary vs bank secondary) is being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25945,26042,26303,26485]);
-RPF_REGISTER("g|2015", [
+RPF_REGISTER("g|2021", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Output Shaft Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

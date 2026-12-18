@@ -874,7 +874,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22842,22920,22942,23180]);
-RPF_REGISTER("g|2009", [
+RPF_REGISTER("g|2010", [
 {
 partId: 'coolant-pipe', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Pipe — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -904,5 +904,15 @@ rows: [
 { brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant pipes/hoses ARE fitted (the water passage, heater pipes and the radiator hoses verified as part types in batch 1374). A claim found in a non-Honda article presenting a later-generation water-pipe number as this cars pipe is not primary-Honda-verified and is not carried. No specific PIPE COMP. number for the US 2016 K24W9 was read on a Honda dealer page in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Coolant Pipe - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> metal coolant pipes ARE fitted in the engine and inverter circuits (including the under-engine and heater piping); each pipe run is a separate molded/formed part and no pipe number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25998,26110,26379]);
+], [25998,26110,26379,26571]);

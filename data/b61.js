@@ -672,7 +672,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear main (crankshaft, transmission-side) seal IS fitted. Candidates appear only in aftermarket cross lists that group several Honda seal numbers together generically across 2001-2018 CR-Vs - no dealer-catalog primary for the 2016 K24W9 was read. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25913,26088,26356]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'wiper-linkage', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wiper Linkage — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

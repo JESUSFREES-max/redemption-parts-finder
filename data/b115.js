@@ -533,5 +533,15 @@ rows: [
 { brand: 'Honda', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel level sender IS fitted - in Honda terminology the FUEL GAUGE SENDING UNIT, and it lives inside the fuel tank as part of the in-tank fuel tank unit alongside the fuel pump module (the module set verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073). It is reached through the tank unit, not from under the car. Whether the sender on this car is serviced separately from the module, and under what number, was not read on a primary Honda page in this build, so no number is printed - confirm at VIN level before ordering a sender or a module for a fuel-gauge fault. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Fuel Level Sending Unit - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Fuel Level Sending Unit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel level sender IS fitted in the tank with the pump module; whether it is serviced separately on this application was not verified in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25928,26162,26408]);
+], [25928,26162,26408,26596]);

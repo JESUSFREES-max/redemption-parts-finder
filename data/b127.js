@@ -1036,9 +1036,19 @@ rows: [
 { brand: 'Hyundai', part: 'Fuel Pressure Regulator — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel pressure regulator IS fitted and the MD service manual\'s Fuel System specifications pin the regulated pressure it holds — 324 ~ 363 kPa (3.3 ~ 3.7 kgf/cm², 46.9 ~ 52.6 psi) — for the electrical in-tank fuel pump (batch 1359). On this MPI car the regulator belongs to the in-tank pump module arrangement, not a rail-mounted return-line regulator of the older style, and the sources read in this build print no separate part number for it and do not settle whether it is serviced separately from the pump module — so no candidate number is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Fuel Pressure Regulator - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Fuel Pressure Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pressure regulation function IS fitted in the in-tank pump module on this returnless-style system; whether a regulator is serviced separately from the pump module on the US 2011 RX 450h was not verified in this build, so no part form and no number is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25927,26159]);
-RPF_REGISTER("g|2054", [
+], [25927,26159,26594]);
+RPF_REGISTER("g|2060", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

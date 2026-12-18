@@ -629,7 +629,7 @@ rows: [
 companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted - it is the engine-speed/position input the hybrid system also relies on to restart the gasoline engine. Trap, stated so it is not misread: Toyota\'s own catalog page for a crank position sensor was read in full in this build, but the page text read ties that sensor to other Toyota applications and NOT to the US 2011 RX 450h, and aftermarket crank-sensor guides list several different Lexus sensor numbers for different engines and years - none of that verifies a number for this car, so no number is printed. Match the number off the sensor being replaced and confirm by VIN before ordering; on a no-start complaint, note Lexus\'s own tech tip that low 12-volt battery voltage can set crank/cam sensor circuit codes (P0335/P0340) without a failed sensor. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25862,26047,26489]);
-RPF_REGISTER("g|2025", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Blend Door Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -671,7 +671,7 @@ rows: [
 companion: '<b>Held honestly:</b> air-mix / blend door actuators (servos) ARE fitted - dual-zone climate control uses separate driver and passenger air-mix control; the servos differ by position and are not interchangeable by guess. No servo number for any position was verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247,26481,26558]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2049", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

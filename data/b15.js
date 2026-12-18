@@ -929,7 +929,7 @@ rows: [
 companion: '<b>Held honestly:</b> the oil pan joint on this engine family is likewise normally an FIPG-sealed joint rather than a cut gasket, but that call was not verified for the US 2011 RX 450h in a primary source read in this build, so no gasket or sealant number is printed - confirm the joint type by VIN / factory manual before ordering a gasket that may not exist for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25865,26542]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

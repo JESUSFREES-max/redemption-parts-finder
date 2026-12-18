@@ -878,7 +878,7 @@ rows: [
 companion: '<b>Held honestly:</b> power brake assist IS fitted, but it is the hybrid electronically controlled assist, not a plain engine-vacuum booster of the non-hybrid type: the Lexus Pressroom 2011 RX 450h release says brake feel on the RX 450h is enhanced by optimizing booster output characteristics alongside ECB2, the Lexus Canada release describes an electronically controlled hydraulic braking system with integrated regenerative braking, and the Owners Manual warns specifically about the power brake assist function not operating. Assist hardware on this car is therefore catalogued as part of the ECB brake system and splits by component, so no single conventional booster number is asserted here. The official parts.lexus.com Brake Booster & Vacuum Tube category page surfaced in this build returned no number tied to the US 2011 RX 450h, and no Lexus dealer catalog page tying a booster or assist-unit number to this car was read, so no number is printed. Confirm which assist component has failed and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25886,26117,26387,26507]);
-RPF_REGISTER("g|2012", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'High-Pressure Fuel Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -900,7 +900,7 @@ rows: [
 companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - it has to be: Honda Newsroom lists Fuel Injection: Direct for every 2016 CR-V trim, and direct injection only works at rail pressures no in-tank pump can make. The pump is the engine-mounted, camshaft-driven mechanical pump on the cylinder head, fed at low pressure by the in-tank module (verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073), and it is a different part from that in-tank pump - do not let a listing sell you the tank module under this name, or this pump under the fuel-pump name. The pump numbers in circulation for the 2.4L Earth Dreams family come from non-Honda sources only; as already recorded on the fuel-pump entry in batch 1374, this number was not read in a primary Honda source in this build and stays held here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26007,26410]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector Seal Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -920,5 +920,15 @@ rows: [
 { brand: 'Honda', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> direct injectors ARE fitted - Honda Newsroom 2015 CR-V Powertrain describes computer-controlled direct injection with multi-hole fuel injectors delivering fuel directly into each cylinder, and the injector bases eliminated with the components mounting directly. On a DI engine the injector tip seals are single-use service parts, but no Honda seal-kit number for this car was read in a primary Honda source in this build - injector-set numbers circulating in secondary articles were not read on a Honda dealer catalog page for the 2016 CR-V and are not carried here. Do not reuse old DI injector seals; confirm the Honda seal kit by VIN before an injector job. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Fuel Injector Seal Kit - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Fuel Injector Seal Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the port fuel injectors (their own entry already in this catalog) seal with O-rings/insulators at the rail and manifold; a seal kit for this application was not verified to a number in this build, so none is printed - injector seals are replaced new whenever an injector is removed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26166,26412]);
+], [26166,26412,26600]);

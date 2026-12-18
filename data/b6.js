@@ -900,5 +900,15 @@ rows: [
 { brand: 'Honda', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar bushings ARE fitted - the Honda Newsroom 2016 CR-V Specifications & Features lists a 20 mm front and 18 mm rear stabilizer bar on every trim, and each bar rides in rubber holder bushings (Honda: RUBBER, STABILIZER) clamped to the subframe/body, front and rear bushings sized to their bar and not interchangeable. Bushing numbers circulating in retailer listings conflict between markets and bar diameters, and no US Honda dealer catalog page tying one number to the 2016 US CR-V was read in this build, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Sway Bar Bushing - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway bar bushings ARE fitted front and rear and are sized to the bar diameter fitted to this car; the bar diameter and bushing number were not verified in this build, so neither is printed - measure the bar before ordering a bushing by size. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25881,26134,26393]);
+], [25881,26134,26393,26587]);

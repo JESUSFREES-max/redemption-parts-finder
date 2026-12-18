@@ -414,7 +414,7 @@ rows: [
 companion: '<b>Held honestly:</b> two key systems exist on this car and they are different parts, stated plainly: the standard <b>remote keyless entry transmitter</b> (fob with a flip/fixed key) and the optional <b>Smart Key</b> (proximity fob for push-button-start cars) — both sections are in the Owner’s Manual §4, and both take a CR2032 (previous entry). The sources read in this build print no part number for either fob, and a replacement fob needs programming to the car — confirm which system the car has (key start vs push-button start) by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25961,26235]);
-RPF_REGISTER("g|2008", [
+RPF_REGISTER("g|2009", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Flange O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -444,5 +444,15 @@ rows: [
 { brand: 'Honda', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no separate coolant-flange O-ring was verified for this car - see the coolant-flange entry in this batch: Honda catalogues the castings as Water Passage / thermostat housing, and no O-ring number tying to those castings on the 2016 CR-V was read in a primary source in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Coolant Flange O-Ring - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the coolant flange joint is sealed; the seal form (O-ring vs FIPG) and size for this application were not verified in this build, so no size and no number is printed - the seal at any opened coolant joint is replaced new, never reused. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25997,26109,26378]);
+], [25997,26109,26378,26570]);

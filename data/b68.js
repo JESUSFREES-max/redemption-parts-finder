@@ -653,8 +653,18 @@ rows: [
 { brand: 'Honda', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front lower ball joints ARE fitted - in Honda terminology JOINT COMP., FR. LOWER BALL, one at each front knuckle/lower arm on the MacPherson strut front suspension listed in Honda Newsroom 2016 CR-V Specifications & Features. Secondary and aftermarket interchange sources conflict on the Honda number for this car (different 51220- numbers are claimed for the same application, including numbers carried over from earlier CR-V generations and non-US-market catalogues), and no Honda dealer catalog page confirming one number for the US 2016 car was read in this build, so no number is printed - confirm by VIN, and note Honda may supply the joint separately or with the knuckle/lower arm depending on application, before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Ball Joint - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ball joints ARE fitted at the front lower control arms; whether the joint is serviced separately or only with the arm on this application was not verified in this build, so no part form and no number is printed - do not assume a press-in joint from another Lexus fits. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25878,26130,26390]);
+], [25878,26130,26390,26584]);
 RPF_REGISTER("g|1985", [
 {
 partId: 'ignition-switch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
