@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22867,23187]);
-RPF_REGISTER("g|2029", [
+RPF_REGISTER("g|2030", [
 // Batches 1352-1355: 2013 Hyundai Elantra sedan 1.8L Nu MPI whole-car layer x40 — built 2026-12-17.
 {
 partId: 'evap-canister', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

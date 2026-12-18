@@ -792,8 +792,18 @@ rows: [
 { brand: 'Hyundai', part: 'Windshield — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a laminated windshield IS fitted. Glass on this car splits by equipment (e.g. solar/heat features and any sensor or antenna provisions follow trim), and the sources read in this build print no glass part number — so none is printed. Confirm by VIN with the glass supplier before ordering; the part number is normally etched in the glass corner. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Windshield - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a laminated windshield IS fitted, but there is no one windshield number for a 2016 CR-V - the glass splits by TRIM and equipment: the Touring carries the Honda Sensing suite (Collision Mitigation Braking System, Forward Collision Warning and Lane Departure Warning are Touring-only in Honda Newsroom 2016 CR-V Specifications & Features), whose forward camera looks through the windshield, so Sensing glass differs from the glass on LX/SE/EX/EX-L cars. Windshield numbers circulating in glass-shop and secondary guides for this split were not read on a Honda dealer catalog page tying them to the US 2016 CR-V in this build, so no number is printed. Confirm trim/Sensing equipment by VIN before ordering, and plan on camera calibration after glass replacement on a Sensing car. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11091,26029,26232]);
+], [11091,26029,26232,26466]);
 RPF_REGISTER("g|1029", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
@@ -912,7 +922,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20195,20230]);
-RPF_REGISTER("g|1950", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'coolant-reservoir', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Reservoir — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

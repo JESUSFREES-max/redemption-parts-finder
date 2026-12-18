@@ -434,7 +434,7 @@ rows: [
 companion: 'Held honestly — first A/C condenser coverage for the Highlander Hybrid in this catalog (the partId is live for Highlander only in the 2025 Gas layer): <b>no Toyota primary source read this run pins a condenser number to the 2025 Hybrid</b>, and the Gas layer holds its own number the same way, so none is printed rather than borrowed across powertrains. Condenser fitment follows the car’s A/C system and front-end build — confirm by VIN and match the condenser removed, including its receiver/drier arrangement. Grey rows are placeholders only.'
 }
 ], [25238,25249]);
-RPF_REGISTER("g|1979", [
+RPF_REGISTER("g|1980", [
 {
 partId: 'oil-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Drain Plug — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

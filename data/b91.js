@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Carried, charge held:</b> the refrigerant TYPE is carried from this catalog\'s verified 2024 Super Duty layer — the 2024 book printed R-134a (YN-19) for this truck line, and no 2026 primary source read this run prints a refrigerant change: the genuine 2026 owner\'s manual\'s climate chapter states only that an under-hood label identifies the refrigerant fitted and that only qualified personnel should service the system. <b>Charge quantity HELD:</b> no 2026 source read this run prints a charge weight (the 2024 figure is NOT carried across generations of the book) — charge by the under-hood label on the individual truck. Never assume the F-150\'s refrigerant or charge applies to a Super Duty. Grey rows.'
 }
 ], [19716,19758,19924]);
-RPF_REGISTER("g|1994", [
+RPF_REGISTER("g|1995", [
 {
 partId: 'engine-valve-springs', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Engine Valve Springs — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

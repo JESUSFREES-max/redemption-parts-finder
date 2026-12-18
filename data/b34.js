@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
 ], [23408,23418,23448,23458,23518,24323]);
-RPF_REGISTER("g|1992", [
+RPF_REGISTER("g|1993", [
 {
 partId: 'timing-chain-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Chain Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1310,7 +1310,7 @@ rows: [
 companion: '<b>Held honestly:</b> Honda sells the timing chain, tensioner and guides as separate parts for this engine - no Honda one-box timing chain kit number was read in a primary source in this build. Aftermarket kits exist; their contents and numbers are not Honda numbers and none is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25944,26041,26302]);
-RPF_REGISTER("g|2030", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'canister-close-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Canister Close Valve — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

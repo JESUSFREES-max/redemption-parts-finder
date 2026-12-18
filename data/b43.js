@@ -603,7 +603,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number for either engine, so none is headlined. CARRIED CONTEXT (labelled, not 2026 headlines): this catalog\'s live 2025 X6 layer carries the LCI B58 element as BMW <b>13715A24FB2</b> (single panel filter) and the S68 car as a PAIR of two different elements, <b>13718091495 (cyl 1-4) + 13718091496 (cyl 5-8)</b> — both standing there on earlier X6-by-name ETK verification; neither is asserted for 2026 here. <b>Traps:</b> the pre-LCI element 13718577171 does NOT fit the LCI airbox; the B58 car\'s single element does not fit the V8, the N63 pair 13718613250/251 does not carry over, and a V8 job needs BOTH bank elements, never one. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23314,23324,23354]);
-RPF_REGISTER("g|1945", [
+RPF_REGISTER("g|1946", [
 {
 partId: 'valve-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Valve Cover Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -635,7 +635,7 @@ rows: [
 companion: '<b>Held honestly:</b> a valve cover gasket IS fitted on the K24W9 rocker cover and is renewed when the cover comes off (spark plug tube seals ride with it on this engine family). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25860,26044,26305]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Steering Rack — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

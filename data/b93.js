@@ -1154,7 +1154,7 @@ rows: [
 companion: '<b>Held honestly:</b> no control arm part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Upper vs lower, left vs right and 2WD vs 4WD are separate parts, and whether a ball joint services separately from its arm is service-manual data held with the numbers. The 2025 truck\'s front suspension is an independent short/long-arm design with torsion bars (GMC Pressroom specifications, read first-hand this run). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Confirm by position, side and VIN. Grey rows are placeholders only.'
 }
 ], [22023,22055,22213,22252,22296,22328,25705,25751,25770]);
-RPF_REGISTER("g|1957", [
+RPF_REGISTER("g|1958", [
 {
 partId: 'tie-rod-end', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod End — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1176,7 +1176,7 @@ rows: [
 companion: '<b>Held honestly:</b> an outer tie rod end IS fitted, left and right — the MD service manual\'s front tightening-torque list names it directly: "Tie rod end castle nut" 23.5 ~ 33.3 Nm (19.4 ~ 24.6 lb-ft), and the same list covers the steering gear box it works with ("Steering gear box to sub frame" 58.8 ~ 78.8 Nm) — but that manual prints no part number for the tie rod end, and the left and right outer ends are different parts whose separate numbers were not primary-verified. A secondary aftermarket catalog read in this build offered different left and right outer-end numbers for the MD, which confirms the left/right split exists but does not settle either OE number, and neither is printed here. This entry is the OUTER tie rod end at the knuckle; the inner tie rod (rack end) is covered separately under tie-rod-inner in this same batch. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25879,26131]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1963", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Brake Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

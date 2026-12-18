@@ -566,7 +566,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Hoses are position-specific (front/rear, left/right) — confirm by position and VIN. <b>Carried, labelled:</b> the existing 2025 brake-fluid entry records <b>GM approved DOT 4</b> fluid from the 2025 manual — the fluid this hose carries — and the live 2026 Sierra 3500HD layer holds hoses on this same held basis; both carried as labelled context only, never as a 2025 hose number. Grey rows are placeholders only.'
 }
 ], [22003,22049,22087,22131,22174,22249,22293,22320,25747,25767]);
-RPF_REGISTER("g|1940", [
+RPF_REGISTER("g|1941", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -598,7 +598,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear brake rotors ARE fitted - solid discs, 12.0 in (batch 1371 rear-pads entry, pads 43022-T0G-A01). The parking brake is a drum-in-hat inside these rotors (see the rear-brake-shoes entry, batch 1371). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25848,26113,26322]);
-RPF_REGISTER("g|1954", [
+RPF_REGISTER("g|1955", [
 {
 partId: 'heater-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

@@ -885,7 +885,7 @@ rows: [
 companion: 'Filler fact <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM60U55U, read first-hand this run) (Refueling, printed pp.219-220): <b>hold the grips on the fuel tank cap and turn it slowly to remove it</b> — a whooshing sound on loosening is normal on this pressurized tank — and the book warns to <b>use only a genuine Lexus fuel tank cap designed for this vehicle</b> when replacing it. A conventional removable cap, not a capless filler. Cap and tether numbers HELD by VIN. Grey rows.'
 }
 ], [19876,20007,20019]);
-RPF_REGISTER("g|1930", [
+RPF_REGISTER("g|1931", [
 {
 partId: 'engine-mount', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Engine Mounts — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025; Mounts Split by Engine)',
@@ -907,7 +907,7 @@ rows: [
 companion: '<b>Held honestly:</b> no engine mount part number, durometer or torque naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Mounts carry very different loads by engine — the <b>gas 6.6L and the Duramax 6.6L mounts are not assumed interchangeable</b> — hold by VIN, engine and position. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 manuals contain no mount specification — carried as corroboration only, never as a 2025 source. Grey rows are placeholders only.'
 }
 ], [25756,25775]);
-RPF_REGISTER("g|2036", [
+RPF_REGISTER("g|2037", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -459,7 +459,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run states whether the 2026 US car carries a spare, a mobility kit, or neither, and no size is printed, so none is asserted. CARRIED CONTEXT (labelled, not 2026 verification): the live 2020 A3 layer records a compact spare on some 8V cars and a mobility kit on others — check what the actual 2026 car carries under the floor before ordering anything. Grey rows are placeholders only.'
 }
 ], [22856,23193]);
-RPF_REGISTER("g|1933", [
+RPF_REGISTER("g|1934", [
 {
 partId: 'lower-radiator-hose', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Lower Radiator Hose — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -481,7 +481,7 @@ rows: [
 companion: '<b>Held honestly:</b> no lower radiator hose part number, diameter or routing naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer lists <b>hoses under Systems, Fluids and Visible Leak Inspection</b> at Multi-Point Inspection and specifies the coolant they carry as <b>50/50 DEX-COOL meeting GMW3420</b>, with the diesel also running a separate low-temperature circuit, and the live 2025 layer\'s coolant entry records <b>DEX-COOL only, 50/50, gas cooling system 15.4 qt</b> for 2025 — both carried as context only, never as a 2025 hose source. The lower hose differs gas L8T vs Duramax L5P; confirm by engine and VIN, and match the hose removed. Grey rows are placeholders only.'
 }
 ], [25784,25802]);
-RPF_REGISTER("g|1935", [
+RPF_REGISTER("g|1936", [
 {
 partId: 'radiator-cap', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Coolant Surge Tank Pressure Cap — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -503,7 +503,7 @@ rows: [
 companion: '<b>Held honestly:</b> no surge tank pressure cap part number or pressure rating naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed — a rating is never guessed from a generic cap chart. <b>Carried, labelled:</b> the live 2026 layer records, from the 2026 owner\'s manual, that this truck uses a <b>coolant surge tank pressure cap, not an old-style radiator-neck cap</b> — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur — and that the book prints no cap rating or number; the live 2025 layer\'s coolant entry records the system the cap seals as <b>DEX-COOL 50/50 only, gas cooling system 15.4 qt</b>, with diesel cooling held to the Duramax supplement there. Both carried as context only, never as a 2025 cap source. Confirm by VIN; a Duramax truck also has a separate low-temperature circuit to identify before ordering. Grey rows are placeholders only.'
 }
 ], [25789,25807]);
-RPF_REGISTER("g|1987", [
+RPF_REGISTER("g|1988", [
 {
 partId: 'fuel-level-sending-unit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Level Sending Unit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

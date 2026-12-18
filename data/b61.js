@@ -640,7 +640,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b>; this is a four-cylinder engine, and a single plug is never the job) — the same hold the live 2026 GLB layer carries for this partId. The earlier-year pairing is named here only as do-not-carry context: <b>NGK SILZKFR8F7S (stock 97566), factory gap 0.7 mm preset — do not re-gap</b> — is the plug NGK\'s catalogue assigns to the M260.920 applications and the plug verified in this catalog for the GLB 250 at 2020-2024. It is not asserted for 2025. <b>Holds and traps carried from the live layer:</b> the Mercedes OE plug number is held there too (the only GLB-by-name source for A0001590500 is a secondary marketplace listing, so no Mercedes-box number is printed); NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24385,24437,24547]);
-RPF_REGISTER("g|1977", [
+RPF_REGISTER("g|1978", [
 {
 partId: 'rear-main-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Main Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -672,7 +672,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear main (crankshaft, transmission-side) seal IS fitted. Candidates appear only in aftermarket cross lists that group several Honda seal numbers together generically across 2001-2018 CR-Vs - no dealer-catalog primary for the 2016 K24W9 was read. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25913,26088,26356]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2020", [
 {
 partId: 'wiper-linkage', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wiper Linkage — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -692,5 +692,15 @@ rows: [
 { brand: 'Hyundai', part: 'Wiper Linkage — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a wiper linkage (transmission) IS fitted between the wiper motor and the blade pivots. The sources read in this build print no part number for it and do not settle whether it is serviced separately from the motor, so none is printed. Sloppy/uneven blade sweep with a running motor points at the linkage pivots, not the motor. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Wiper Linkage - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front wiper linkage (wiper transmission) IS fitted - it is the mechanical assembly that carries the wiper motor motion to both front wiper arms. Trap, stated so it is not misread: the one Honda dealer catalog linkage page read in full in this build via AutoNation Parts is for an earlier Japan-built CR-V linkage, not this car, and a linkage number for the 2012-2016 cars circulates in secondary/aftermarket guides only - neither verifies a number for the US 2016 CR-V, so no number is printed. Confirm whether the replacement linkage includes the motor or reuses it, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26027,26230]);
+], [26027,26230,26464]);

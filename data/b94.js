@@ -587,7 +587,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints a 2026 oil filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies cartridge <b>06L115562B</b> for the 8V car — the 2026 car is the later 8Y generation, so confirm by VIN and match the element removed before ordering. Grey rows are placeholders only.'
 }
 ], [22802,22803,22840,22884,22918,22940,23178]);
-RPF_REGISTER("g|1928", [
+RPF_REGISTER("g|1929", [
 {
 partId: 'brake-booster', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Brake Booster — 2025 Chevrolet Silverado 3500HD (HELD — Number and Type Not Verified for 2025; Gas vs Diesel Fitment May Differ)',
@@ -609,7 +609,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake booster part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025:</b> GMC Pressroom\'s 2025 Sierra HD specifications (read first-hand this run) list the brake type as <b>hydraulic power-assisted Hydroboost brake booster, four-wheel disc brakes with ABS</b> — the booster type is Hydroboost, not vacuum. Booster fitment may still split by engine (gas vs Duramax); confirm by VIN. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds the booster number on this same held basis, and notes the Duramax exhaust brake is engine braking, not the service-brake booster — carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [25745,25765]);
-RPF_REGISTER("g|1951", [
+RPF_REGISTER("g|1952", [
 {
 partId: 'upper-radiator-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Upper Radiator Hose — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -641,7 +641,7 @@ rows: [
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted, engine to radiator. Inlet and outlet hoses are different moulded hoses - do not assume they interchange. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25869,26062,26314]);
-RPF_REGISTER("g|1972", [
+RPF_REGISTER("g|1973", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Shift Cable — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -673,7 +673,7 @@ rows: [
 companion: '<b>Held honestly:</b> a shift cable IS fitted - Honda Newsroom 2016 CR-V Specifications & Features lists an instrument panel-mounted shifter on every 2016 trim, and that shifter works the CVT through a selector cable. No Honda dealer catalog page confirming the cable number for the 2016 CR-V was read in this build, and the cable for this CVT car is not assumed to carry over from the 2012-2014 5-speed-automatic cars, so no number is printed - confirm by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22515,22555,22595]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'side-mirror', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Side Mirror — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -696,5 +696,15 @@ rows: [
 { brand: 'Hyundai', part: 'Side Mirror — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> power side mirrors ARE fitted (left and right are different parts; heated and turn-signal-repeater versions follow trim — the repeater itself is LED per the Bulb Wattage table, p.366). The sources read in this build print no mirror part number and do not separate the trim variants, so none is printed; confirm side, heat and repeater by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Side Mirror - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power side mirrors ARE fitted, left and right, but there is no one mirror number for a 2016 CR-V - the assemblies split by SIDE, by TRIM and by finish. Honda Newsroom 2016 CR-V Specifications & Features proves the split on its face: Body-Colored Power Side Mirrors including Expanded View Driver Mirror (black finish on LX/SE, body-colored on EX, heated on EX-L), and Heated Body-Colored Power Side Mirrors including Integrated Turn Indicators and Expanded View Driver Mirror on Touring only - and the passenger mirror on EX/EX-L/Touring also carries the Honda LaneWatch camera. Mirror numbers circulating in secondary sources and marketplace listings for this generation were not read on a Honda dealer catalog page tying them to the US 2016 CR-V in this build, so no number is printed. Confirm side, trim features (heat, turn indicator, LaneWatch camera) and paint finish by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - the sources read split the part by side, trim and finish, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26030,26233]);
+], [26030,26233,26467]);

@@ -836,7 +836,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read this run prints a 2023 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24634,24654]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1965", [
 {
 partId: 'brake-booster', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Brake Booster — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Held honestly:</b> a vacuum power brake booster IS fitted - Honda Newsroom lists power-assisted brakes on every 2016 trim, and Honda service information for this car carries a Brake Booster Test (deplete the vacuum, hold the pedal, replace the booster if the test fails). A Honda dealer catalog page via AutoNation Parts for a Power Brake Booster described only as \'Exc, Japan Built\' was read in this build, but that page does not tie its number to the CR-V or to 2016 - US 2016 CR-Vs were not all Japan-built and booster fitment splits by build origin - so that number is NOT printed here. Confirm build origin and VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25886,26117,26387]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'High-Pressure Fuel Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -890,7 +890,7 @@ rows: [
 companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - it has to be: Honda Newsroom lists Fuel Injection: Direct for every 2016 CR-V trim, and direct injection only works at rail pressures no in-tank pump can make. The pump is the engine-mounted, camshaft-driven mechanical pump on the cylinder head, fed at low pressure by the in-tank module (verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073), and it is a different part from that in-tank pump - do not let a listing sell you the tank module under this name, or this pump under the fuel-pump name. The pump numbers in circulation for the 2.4L Earth Dreams family come from non-Honda sources only; as already recorded on the fuel-pump entry in batch 1374, this number was not read in a primary Honda source in this build and stays held here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26007,26410]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2047", [
 {
 partId: 'injector-seal-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector Seal Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -555,7 +555,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
 ], [22385,22432]);
-RPF_REGISTER("g|1946", [
+RPF_REGISTER("g|1947", [
 {
 partId: 'camshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Camshaft Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -587,7 +587,7 @@ rows: [
 companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted - TWO of them, Sensor A and Sensor B, per Honda service information for this engine, and both appear in the Owners Manual emissions parts list. A and B are different positions; do not order a single sensor without knowing which one the code names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25861,26046,26306]);
-RPF_REGISTER("g|1947", [
+RPF_REGISTER("g|1948", [
 {
 partId: 'crankshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crankshaft Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -609,7 +609,7 @@ rows: [
 companion: '<b>Held honestly:</b> a crankshaft position sensor is fitted (this car was booked for a crank/no-start diagnostic — this sensor is on the suspect list), but no number for it was verified in a primary Hyundai source read in this build; secondary cross-references alone do not settle it. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25862,26047]);
-RPF_REGISTER("g|2023", [
+RPF_REGISTER("g|2024", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Blend Door Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -629,9 +629,19 @@ rows: [
 { brand: 'Hyundai', part: 'Blend Door Actuator — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> blend/mode door actuators ARE fitted in the HVAC case (temperature blend and mode doors; manual vs automatic climate control cars differ in count and part). The sources read in this build print no part number and do not separate the manual/automatic climate variants, so none is printed; confirm which door and which climate system by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Blend Door Actuator - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> blend / air-mix actuators ARE fitted - in Honda terminology these are the AIR MIX CONTROL MOTORS that move the blend doors. American Honda TSB 14-063 proves the layout on the earlier cars in this generation: its inspection procedure tests the Drivers Air Mix Control Motor and the Passengers Air Mix Motor separately. On this 2016 car the count splits by trim/climate system - Honda Newsroom 2016 CR-V Specifications & Features lists single-zone Air Conditioning with Air-Filtration on LX/SE/EX and Dual-Zone Automatic Climate Control on EX-L/Touring only, so a dual-zone car has separate driver/passenger air-mix motors and a single-zone car does not take the same set - and there is also a separate mode motor, which is a different part type. No Honda source read in this build names an air-mix motor number for the 2016 CR-V, and the AutoNation Parts blend door actuator pages surfaced were for other Honda models - so no number is printed, and no single number could settle this generic entry without trim and side. Confirm trim, side (driver vs passenger) and function (air-mix vs mode) by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26032,26247]);
-RPF_REGISTER("g|2040", [
+], [26032,26247,26481]);
+RPF_REGISTER("g|2041", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

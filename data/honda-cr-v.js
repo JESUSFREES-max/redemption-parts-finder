@@ -3974,5 +3974,226 @@ rows: [
 { brand: 'Honda', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> tail light assemblies ARE fitted, left and right, in a two-piece design for the 2015-2016 cars (an upper section on the body and the main lower assembly on the rear quarter), so this part type splits by SIDE and by SECTION before any number can be named. Tail light numbers circulating in secondary sources for the 2015-2016 lower assemblies were not read on a Honda dealer catalog page tying them to the 2016 CR-V in this build - the AutoNation Parts pages surfaced for tail light assemblies in this build were for other Honda models/generations, not this car - so no number is printed. Confirm side and section (upper vs lower) by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batches 1389-1391: 2016 Honda CR-V 2.4L K24W9 whole-car layer x22 (final) - built 2026-12-17.
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Exterior Light Bulbs - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exterior bulbs ARE fitted and are individually replaceable on this car, but Honda does not catalogue one generic exterior-bulb part for the 2016 CR-V - every position is its own bulb, and the primary Honda source for them, the 2016 CR-V Owners Manual Ver.3 (Replacing Light Bulbs), specifies them by TYPE and WATTAGE, not by a Honda part number: High beam headlight 60 W (HB3), Low beam headlight 55 W (H11 for halogen bulb type), Rear License Plate Light 3CP, and the High-Mount Brake Light is LED type, dealer-inspected and replaced as a unit. Buy by position and by the manual type/wattage for the bulb being replaced - do not carry a bulb number over from another position or another year. No Honda dealer catalog page tying a bulb part number to the US 2016 CR-V was read in this build, so no Honda part number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Wiper Blades - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wiper blades ARE fitted - front pair plus a rear blade on the tailgate glass (Honda Newsroom 2016 CR-V Specifications & Features lists windshield wipers on every trim and a Reverse-Linked Intermittent Rear Window Wiper/Washer on every trim). The 2016 CR-V Owners Manual Ver.3 covers Checking and Maintaining Wiper Blades with separate procedures for Changing the Front Wiper Blade Rubber and Changing the Rear Wiper Blade Rubber - Honda services the RUBBER insert on the original blade holder - but the manual names no blade length and no part number for any of the three positions, and the front blades are position-specific (driver vs passenger are different lengths). Aftermarket size charts disagree with each other on the passenger and rear lengths for this car, so no length or number from a secondary chart is printed here. Confirm driver, passenger and rear lengths off the blades on the car, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Wiper Motor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front windshield wiper motor IS fitted - it drives the front wipers on every 2016 CR-V (Honda Newsroom 2016 CR-V Specifications & Features: 2-Speed/Intermittent Windshield Wipers on LX/SE, Variable Intermittent Windshield Wipers on EX/EX-L/Touring), and there is a separate rear wiper motor for the tailgate wiper, so front and rear motors are different parts and are not interchangeable. No Honda source read in this build names a wiper motor number for this car, and no Honda dealer catalog page tying a front or rear wiper motor number to the US 2016 CR-V was read - motor numbers circulating in secondary/aftermarket sources are not printed. Confirm front vs rear and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Wiper Linkage - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front wiper linkage (wiper transmission) IS fitted - it is the mechanical assembly that carries the wiper motor motion to both front wiper arms. Trap, stated so it is not misread: the one Honda dealer catalog linkage page read in full in this build via AutoNation Parts is for an earlier Japan-built CR-V linkage, not this car, and a linkage number for the 2012-2016 cars circulates in secondary/aftermarket guides only - neither verifies a number for the US 2016 CR-V, so no number is printed. Confirm whether the replacement linkage includes the motor or reuses it, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Washer Pump - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Washer Pump - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Washer Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> washer pump(s) ARE fitted - this car washes both the windshield and the rear window (Honda Newsroom 2016 CR-V Specifications & Features lists a Reverse-Linked Intermittent Rear Window Wiper/Washer on every trim, and the 2016 CR-V Owners Manual covers refilling window washer fluid and the washer controls). Trap, stated so it is not misread: the one Honda dealer catalog washer pump page read in full in this build via AutoNation Parts catalogues its pump generically as CR-V/Civic with no model-year tie at all - that pump belongs to earlier cars and does NOT verify a 2016 CR-V number, so it is not printed here. No Honda dealer catalog page tying a washer pump number to the US 2016 CR-V was read. Confirm front vs rear feed and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Windshield - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a laminated windshield IS fitted, but there is no one windshield number for a 2016 CR-V - the glass splits by TRIM and equipment: the Touring carries the Honda Sensing suite (Collision Mitigation Braking System, Forward Collision Warning and Lane Departure Warning are Touring-only in Honda Newsroom 2016 CR-V Specifications & Features), whose forward camera looks through the windshield, so Sensing glass differs from the glass on LX/SE/EX/EX-L cars. Windshield numbers circulating in glass-shop and secondary guides for this split were not read on a Honda dealer catalog page tying them to the US 2016 CR-V in this build, so no number is printed. Confirm trim/Sensing equipment by VIN before ordering, and plan on camera calibration after glass replacement on a Sensing car. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Side Mirror - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power side mirrors ARE fitted, left and right, but there is no one mirror number for a 2016 CR-V - the assemblies split by SIDE, by TRIM and by finish. Honda Newsroom 2016 CR-V Specifications & Features proves the split on its face: Body-Colored Power Side Mirrors including Expanded View Driver Mirror (black finish on LX/SE, body-colored on EX, heated on EX-L), and Heated Body-Colored Power Side Mirrors including Integrated Turn Indicators and Expanded View Driver Mirror on Touring only - and the passenger mirror on EX/EX-L/Touring also carries the Honda LaneWatch camera. Mirror numbers circulating in secondary sources and marketplace listings for this generation were not read on a Honda dealer catalog page tying them to the US 2016 CR-V in this build, so no number is printed. Confirm side, trim features (heat, turn indicator, LaneWatch camera) and paint finish by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - the sources read split the part by side, trim and finish, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Key Fob - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Key Fob - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Key Fob - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Key Fob - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a remote transmitter/key fob IS fitted on every 2016 CR-V, but there is no one fob number for this car - the fobs split by IGNITION TYPE and trim. Honda Newsroom 2016 CR-V Specifications & Features proves the split on its face: a Remote Entry System is on every trim, while Smart Entry and Push Button Start are on EX/EX-L/Touring only - so LX/SE cars use a remote-headed ignition key and EX-and-up cars use a smart-entry fob, and the two do not interchange; smart fobs also split by driver position memory on Touring. Transmitter and key numbers circulating in locksmith catalogues, aftermarket listings and marketplace sales for these cars were not read on a Honda dealer catalog page tying them to the US 2016 CR-V in this build - the AutoNation transmitter pages surfaced were for other Honda models/generations - so no number is printed. Match the FCC ID and button layout off the fob being replaced, confirm by VIN, and budget for cutting/programming by a dealer or qualified locksmith. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - the sources read split the part by ignition type and trim, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'ICCU - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'ICCU - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'ICCU - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'ICCU - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no ICCU on this car. ICCU (Integrated Charging Control Unit) is a Hyundai/Kia electric-vehicle term for the combined onboard-charger / DC-DC unit on an EV - it is not a Honda part name and not a part on this car. Honda Newsroom 2016 CR-V Specifications & Features lists one powertrain only for every 2016 trim: a gasoline In-Line 4-Cylinder, 2356 cc, Direct fuel injection, CVT, Required Fuel Regular Unleaded - no electric, plug-in or hybrid trim, no traction battery and no charge port exists on this car for an ICCU to manage. The 12-volt battery on this car is charged by the conventional engine-driven charging system (the Newsroom instrumentation list shows only a 12-Volt Battery-Charging System Indicator). Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Battery Terminal Ends - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends ARE fitted - the 12-volt battery cables clamp onto the positive and negative battery posts (the 2016 CR-V Owners Manual covers disconnecting/reconnecting the 12-volt battery, and Honda Newsroom 2016 CR-V Specifications & Features lists a 12-Volt Battery-Charging System Indicator on every trim), and on this generation the negative side is tied to the battery-sensor / cable assembly rather than a plain standalone clamp, so positive and negative ends are not interchangeable generic clamps. No Honda dealer catalog page tying a terminal-end number to the US 2016 CR-V 2.4L was read in this build - the AutoNation Parts terminal-end and battery-cable pages surfaced in this build were for other Honda models, other engines or other years - so no number is printed. Confirm positive vs negative and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Hybrid Battery Fan Filter - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid battery fan filter on this car because there is no hybrid battery. Honda Newsroom 2016 CR-V Specifications & Features lists every 2016 CR-V trim - LX, SE, EX, EX-L and Touring - with the same gasoline powertrain: In-Line 4-Cylinder, 2356 cc, Direct fuel injection, 185 hp, CVT, Required Fuel Regular Unleaded. No hybrid trim was offered for the US 2016 CR-V, so there is no high-voltage traction battery, no battery cooling fan and no fan filter to service or replace. The only battery on this car is the conventional 12-volt starting battery. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-charger', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Battery Charger - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED as a fitted part)',
+oemBrand: 'Honda', oemPart: 'Battery Charger - NOT EQUIPPED as a fitted part on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Battery Charger - NOT EQUIPPED as a fitted part on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Battery Charger - NOT EQUIPPED as a fitted part on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped as a fitted part:</b> this car has no onboard battery charger. It is not a plug-in vehicle - Honda Newsroom 2016 CR-V Specifications & Features lists Required Fuel Regular Unleaded and a CVT gasoline powertrain on every trim, with no charge port, no plug-in hybrid system and no EV charging equipment. Its 12-volt battery is charged while driving by the engine-driven charging system (Newsroom instrumentation: 12-Volt Battery-Charging System Indicator). A 12-volt battery charger / maintainer is an external workshop accessory that clamps onto the battery off the car - it is not a Honda fitted part for this vehicle, carries no Honda OEM part number for this car, and no number is printed. Verified negative - counts as covered: this part type is not fitted to this car as a vehicle part, so there is nothing fitted to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'wheel-rim', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Wheel Rim - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Wheel Rim - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wheel Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wheel Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel rims ARE fitted, but there is no one wheel-rim number for a 2016 CR-V - the wheels split by TRIM and SIZE on the face of Honda Newsroom 2016 CR-V Specifications & Features: 16 in Styled Steel on LX (215/70 R16 tires), 17 in Alloy on SE, EX and EX-L (225/65 R17 tires), and 18 in Alloy on Touring (P225/60 R18 tires), with the compact spare on a separate 17 in spare wheel (Compact Spare Tire T155/90 D17 101M on every trim). Steel vs alloy, diameter and design all change with trim, and no Honda dealer catalog page tying one rim number to the US 2016 CR-V 2.4L was read in this build - the AutoNation Parts wheel pages surfaced were for other Honda models/years and accessory wheels, and rim numbers in marketplace listings are secondary sources and are not printed. Confirm trim, diameter and steel vs alloy by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - the primary source read splits the part by trim and size, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Spare Tire Kit - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Spare Tire Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Spare Tire Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Spare Tire Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the spare equipment IS fitted, as individual components rather than as one verified kit number: Honda Newsroom 2016 CR-V Specifications & Features lists a Compact Spare Tire T155/90 D17 101M on every 2016 trim, and the 2016 CR-V Owners Manual (Handling the Unexpected, If a Tire Goes Flat) has the owner remove the spare from the cargo area, use the supplied jack and tools, and mount the compact spare at 60 psi, under 50 mph, replacing it with a full-size tire as soon as possible. Honda catalogues the spare tire, spare wheel, jack and tools as separate parts, and no Honda dealer catalog page tying a single spare-tire-kit number to the US 2016 CR-V 2.4L was read in this build - so no kit number is printed rather than inventing one. Order the missing component (spare tire, spare wheel, jack, or tool) individually by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Tire Repair Kit - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED as a fitted part)',
+oemBrand: 'Honda', oemPart: 'Tire Repair Kit - NOT EQUIPPED as a fitted part on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Tire Repair Kit - NOT EQUIPPED as a fitted part on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tire Repair Kit - NOT EQUIPPED as a fitted part on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped as a fitted part:</b> the 2016 CR-V does not carry a factory tire repair (sealant) kit, because it carries a real spare instead. The 2016 CR-V Owners Manual flat-tire procedure (Handling the Unexpected, If a Tire Goes Flat, book page 485) is a spare change, not a sealant repair: replace the flat tire with a compact spare tire and go to a dealer as soon as possible to have the full-size tire repaired or replaced - and Honda Newsroom 2016 CR-V Specifications & Features lists that Compact Spare Tire T155/90 D17 101M on every trim. No sealant bottle, inflator or repair-kit procedure is described for this car in the sources read. An aftermarket plug/sealant kit is an owner accessory, not a Honda fitted part for this vehicle. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing fitted to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Tire Mobility Kit - 2016 Honda CR-V 2.4L K24W9 (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Tire Mobility Kit - NOT EQUIPPED on the 2016 CR-V 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Tire Mobility Kit - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Tire Mobility Kit - NOT EQUIPPED on the 2016 CR-V 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> a tire mobility kit (sealant plus compressor, supplied INSTEAD of a spare tire) is not fitted to this car, for the same reason as the tire-repair-kit entry: this car has a spare. Honda Newsroom 2016 CR-V Specifications & Features lists a Compact Spare Tire T155/90 D17 101M on every 2016 trim, and the 2016 CR-V Owners Manual flat-tire section directs the owner to replace the flat tire with that compact spare tire (60 psi, under 50 mph, full-size tire back on as soon as possible) - there is no mobility-kit / sealant-and-compressor procedure for this car in the sources read. Mobility kits belong to spare-less models; this is not one. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'ac-compressor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'A/C Compressor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C compressor IS fitted - every 2016 CR-V trim has air conditioning (Honda Newsroom 2016 CR-V Specifications & Features: Air Conditioning with Air-Filtration System on LX/SE/EX, Dual-Zone Automatic Climate Control System on EX-L/Touring), and the compressor is the belt-driven refrigerant pump for that system. Compressor numbers circulating in secondary sources for the 2015-16 2.4L cars were not read on a Honda dealer catalog page tying them to the US 2016 CR-V 2.4L in this build, and the American Honda compressor shaft-seal warranty extensions read in this build (23-039 Civic, 23-040 2017-22 CR-V 1.5T) do not cover this car - so no number is printed. Confirm by VIN before ordering; the 2017+ 1.5T compressor is a different part and does not interchange. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'A/C Condenser - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an A/C condenser IS fitted at the front of the car as part of the air conditioning system fitted to every 2016 CR-V trim (Honda Newsroom 2016 CR-V Specifications & Features, as above). Condenser numbers circulating in secondary sources for the 2012-2016 cars were not read on a Honda dealer catalog page tying them to the US 2016 CR-V 2.4L in this build, and no American Honda bulletin read in this build names a condenser number for this car - the condenser warranty extensions in the sources read cover other models/years, not this car. So no number is printed. Confirm by VIN before ordering, and note the receiver/drier arrangement for this generation before ordering a condenser alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Blower Motor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a blower motor IS fitted - it drives cabin airflow for the heating and air conditioning fitted to every 2016 CR-V trim (Honda Newsroom 2016 CR-V Specifications & Features: air conditioning on every trim, Rear-Seat Heater Ducts on every trim). Blower motor numbers circulating in secondary/aftermarket sources for the 2012-2016 cars were not read on a Honda dealer catalog page tying them to the US 2016 CR-V 2.4L in this build - the AutoNation Parts blower pages surfaced in this build were for other Honda models (e.g. HR-V) - and no Honda source read in this build names a blower motor number for this car, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Heater Core - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted inside the dashboard HVAC housing - hot coolant through the core is the cabin heat source for every 2016 CR-V trim (Honda Newsroom 2016 CR-V Specifications & Features: heating / Rear-Seat Heater Ducts on every trim). Trap, stated so it is not misread: American Honda TSB 14-063 proves a heater core is fitted on the earlier cars and gives a Failed Part Number 79115-T0G-A01, but that bulletin covers ONLY the 2012 and 2013-14 CR-V - it does not cover 2016, so its number is NOT carried over to this car and is not printed as this cars number. Heater core numbers in secondary sources mixing Accord and 2012-2016 CR-V applications were not read on a Honda dealer catalog page tying them to the US 2016 CR-V in this build, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Blend Door Actuator - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> blend / air-mix actuators ARE fitted - in Honda terminology these are the AIR MIX CONTROL MOTORS that move the blend doors. American Honda TSB 14-063 proves the layout on the earlier cars in this generation: its inspection procedure tests the Drivers Air Mix Control Motor and the Passengers Air Mix Motor separately. On this 2016 car the count splits by trim/climate system - Honda Newsroom 2016 CR-V Specifications & Features lists single-zone Air Conditioning with Air-Filtration on LX/SE/EX and Dual-Zone Automatic Climate Control on EX-L/Touring only, so a dual-zone car has separate driver/passenger air-mix motors and a single-zone car does not take the same set - and there is also a separate mode motor, which is a different part type. No Honda source read in this build names an air-mix motor number for the 2016 CR-V, and the AutoNation Parts blend door actuator pages surfaced were for other Honda models - so no number is printed, and no single number could settle this generic entry without trim and side. Confirm trim, side (driver vs passenger) and function (air-mix vs mode) by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'A/C O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'A/C O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'A/C O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'A/C O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> A/C O-rings ARE fitted at the refrigerant line joints (compressor, condenser, evaporator and hose connections) on the air conditioning system fitted to every 2016 CR-V trim (Honda Newsroom 2016 CR-V Specifications & Features), but Honda does not catalogue one single generic A/C O-ring for this car - each joint is its own size-specific O-ring, so this entry cannot settle on one number without knowing which joint. Trap, stated so it is not misread: American Honda TSBs 23-039 and 23-040 do list sized O-rings (1/2 in. and 5/8 in.) in their Parts Information, but those bulletins cover the 2016-2021 Civic and the 2017-22 CR-V 1.5T respectively, NOT the 2016 CR-V 2.4L - their numbers are not printed for this car, and they prove only that Honda O-rings are size-specific, not that they fit this car. No Honda dealer catalog page tying a specific O-ring number to a specific joint on the US 2016 CR-V was read in this build, so no number is printed rather than assigning another models O-ring or a generic seal-kit number to this entry. Order by joint/position and VIN, and replace O-rings whenever a joint is opened. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29,30,44,46,141,423,424,425,426,4113,4114,4115,4116,4117,4118,4119,4120,4121,4122,4334,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,5501,5502,5503,5504,5505,5506,5507,5508,5509,5510,6811,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,7430,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7900,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,13518,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,17053,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,26261,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420,26421,26422,26423,26424,26425,26426,26427,26428,26429,26430,26431,26432,26433,26434,26435,26436,26437,26438,26439,26440,26441,26442,26443,26444,26445,26446,26447,26448,26449,26450,26451,26452,26453,26454,26455,26456,26457,26458,26459,26460]);
+], [29,30,44,46,141,423,424,425,426,4113,4114,4115,4116,4117,4118,4119,4120,4121,4122,4334,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,5501,5502,5503,5504,5505,5506,5507,5508,5509,5510,6811,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,7430,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7900,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,13518,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,17053,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,26261,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420,26421,26422,26423,26424,26425,26426,26427,26428,26429,26430,26431,26432,26433,26434,26435,26436,26437,26438,26439,26440,26441,26442,26443,26444,26445,26446,26447,26448,26449,26450,26451,26452,26453,26454,26455,26456,26457,26458,26459,26460,26461,26462,26463,26464,26465,26466,26467,26468,26469,26470,26471,26472,26473,26474,26475,26476,26477,26478,26479,26480,26481,26482]);

@@ -671,7 +671,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley number or count for the 2026 Atlas was verified in a primary source this run. Confirm the pulley layout on the car and order by VIN. Grey rows are placeholders only.'
 }
 ], [20864,20904,20992]);
-RPF_REGISTER("g|1961", [
+RPF_REGISTER("g|1962", [
 {
 partId: 'brake-caliper', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Brake Caliper — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

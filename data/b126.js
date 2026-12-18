@@ -628,7 +628,7 @@ rows: [
 companion: 'audiusa.com 2026 Audi Q3 inventory vehicle pages (Audi USA, read first-hand this run): the one 2026 engine is <b>Turbocharged</b> (I-4 DOHC / 16V / Direct Injection / Turbocharged) — the turbo exists on every 2026 US car. <b>HELD on the number:</b> no Audi primary source read this run pins a turbocharger unit number to the 2026 car, so none is printed and no prior-generation unit is carried forward. Confirm by VIN, and plan the oil/coolant feed seals the job disturbs once the number is confirmed. Grey rows are placeholders only.'
 }
 ], [22813,22877]);
-RPF_REGISTER("g|1939", [
+RPF_REGISTER("g|1940", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -660,7 +660,7 @@ rows: [
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted - ventilated discs, 11.7 in (2WD) / 11.8 in (AWD) per the Honda Newsroom specifications (batch 1371 front-pads entry). That size split is exactly why no rotor number is printed from aftermarket cross-references alone: confirm drivetrain and measure the rotor on the car before ordering. Pads are 45022-T0A-A01 (batch 1371); rotors are priced per axle pair for the job. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25847,26112,26321]);
-RPF_REGISTER("g|2025", [
+RPF_REGISTER("g|2026", [
 {
 partId: 'wheel-rim', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel / Rim — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -680,5 +680,15 @@ rows: [
 { brand: 'Hyundai', part: 'Wheel / Rim — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheels ARE fitted in three verified sizes — <b>6.0J×15, 6.5J×16, 7.0J×17</b> (Owner’s Manual §8-3, tire entry in this batch), steel and alloy by trim. The sources read in this build print no Hyundai wheel part number for any of the three, so none is printed; confirm size, style and trim by VIN (and by the wheel on the car) before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Wheel Rim - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Wheel Rim - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wheel Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wheel Rim - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel rims ARE fitted, but there is no one wheel-rim number for a 2016 CR-V - the wheels split by TRIM and SIZE on the face of Honda Newsroom 2016 CR-V Specifications & Features: 16 in Styled Steel on LX (215/70 R16 tires), 17 in Alloy on SE, EX and EX-L (225/65 R17 tires), and 18 in Alloy on Touring (P225/60 R18 tires), with the compact spare on a separate 17 in spare wheel (Compact Spare Tire T155/90 D17 101M on every trim). Steel vs alloy, diameter and design all change with trim, and no Honda dealer catalog page tying one rim number to the US 2016 CR-V 2.4L was read in this build - the AutoNation Parts wheel pages surfaced were for other Honda models/years and accessory wheels, and rim numbers in marketplace listings are secondary sources and are not printed. Confirm trim, diameter and steel vs alloy by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - the primary source read splits the part by trim and size, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26034,26252]);
+], [26034,26252,26473]);

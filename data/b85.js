@@ -977,7 +977,7 @@ rows: [
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 375 hp, 398 lb-ft, 8-speed automatic, all-wheel drive, 6 cylinders, 2,998 cm3 displacement, tank capacity 83 L</b>; length 5,172 mm, wheelbase 3,105 mm. bmwusa.com All BMW Models page, read first-hand this run lists the <b>2026 X7 xDrive40i, 3.0-liter BMW TwinPower Turbo inline 6-cylinder, xDrive, starting MSRP $87,500</b> — the 2026 car and this powertrain are confirmed by BMW itself. Same output tune as the 2025 LCI car in this catalog, but these figures were read on BMW pages this run, not carried. Grey rows, reference entry.'
 }
 ], [15465,15687,16562,22878]);
-RPF_REGISTER("g|1955", [
+RPF_REGISTER("g|1956", [
 {
 partId: 'shock-absorber', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Shock Absorber — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1009,7 +1009,7 @@ rows: [
 companion: '<b>Held honestly:</b> shock absorbers ARE fitted - Honda Newsroom 2016 CR-V Specifications & Features lists MacPherson Strut front suspension and Reactive Link Double Wishbone rear suspension with 20 mm / 18 mm stabilizer bars on every trim; the rear units are the standalone shock absorbers in Honda terminology. Rear shocks split by side/drivetrain application, secondary cross sources mix earlier-generation (2007-2011) rear shock numbers with this car, and no Honda dealer catalog page confirming a rear shock number for the 2016 car was read in this build (the AutoNation Parts shock/strut pages read in this build were for other Honda models), so no number is printed - confirm FWD vs AWD and side by VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25877,26127,26388]);
-RPF_REGISTER("g|2031", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'pcv-hose', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'PCV Hose — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

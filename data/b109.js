@@ -896,9 +896,19 @@ rows: [
 { brand: 'Hyundai', part: 'Wiper Motor — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a front wiper motor IS fitted, driving the linkage under the cowl. The sources read in this build print no part number for it, so none is printed. Wiper failure diagnosis on this car starts at the fuses (batch 1356-1359 fuse entry) and the switch before the motor is condemned. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Wiper Motor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Wiper Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front windshield wiper motor IS fitted - it drives the front wipers on every 2016 CR-V (Honda Newsroom 2016 CR-V Specifications & Features: 2-Speed/Intermittent Windshield Wipers on LX/SE, Variable Intermittent Windshield Wipers on EX/EX-L/Touring), and there is a separate rear wiper motor for the tailgate wiper, so front and rear motors are different parts and are not interchangeable. No Honda source read in this build names a wiper motor number for this car, and no Honda dealer catalog page tying a front or rear wiper motor number to the US 2016 CR-V was read - motor numbers circulating in secondary/aftermarket sources are not printed. Confirm front vs rear and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25435,26026,26229]);
-RPF_REGISTER("g|1942", [
+], [25435,26026,26229,26463]);
+RPF_REGISTER("g|1943", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Belt Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -930,7 +940,7 @@ rows: [
 companion: '<b>Held honestly:</b> a belt tensioner IS fitted - exactly one, and in Honda terminology it is the DRIVE BELT AUTO TENSIONER: Honda Newsroom 2015 CR-V Powertrain states the high-efficiency accessory belt design adopts a hydraulic auto tensioner with a resin tensioner pulley, and American Honda TSB 17-063s 2015-16 CR-V repair procedure removes the drive belt and then the drive belt auto tensioner for water pump work. The bulletin gives part numbers for the pump and the belt but names no tensioner number, and no Honda dealer catalog page tying a tensioner number to the 2016 CR-V was read in this build - tensioner numbers circulating in secondary sources are not printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26215,26454]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Front Suspension Strut — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -1109,7 +1109,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22909,23174]);
-RPF_REGISTER("g|1997", [
+RPF_REGISTER("g|1998", [
 {
 partId: 'battery-terminal-ends', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Battery Terminal Ends — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1129,5 +1129,15 @@ rows: [
 { brand: 'Hyundai', part: 'Battery Terminal Ends — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> battery cable terminal ends ARE fitted at the 12V battery posts (the battery itself was covered in the Batteries batches). The sources read in this build print no part number for the terminal ends and do not settle whether they are serviced separately from the cables (covered as battery cables in the Electrical batches), so none is printed. Corroded/loose ends are a first check on this car’s booked complaint pattern — a crank/no-start starts at the terminals before any part is condemned. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Battery Terminal Ends - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> battery terminal ends ARE fitted - the 12-volt battery cables clamp onto the positive and negative battery posts (the 2016 CR-V Owners Manual covers disconnecting/reconnecting the 12-volt battery, and Honda Newsroom 2016 CR-V Specifications & Features lists a 12-Volt Battery-Charging System Indicator on every trim), and on this generation the negative side is tied to the battery-sensor / cable assembly rather than a plain standalone clamp, so positive and negative ends are not interchangeable generic clamps. No Honda dealer catalog page tying a terminal-end number to the US 2016 CR-V 2.4L was read in this build - the AutoNation Parts terminal-end and battery-cable pages surfaced in this build were for other Honda models, other engines or other years - so no number is printed. Confirm positive vs negative and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25962,26237]);
+], [25962,26237,26470]);

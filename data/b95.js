@@ -757,7 +757,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a PHEV oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 CX-70 layer headlines the smaller spin-on <b>1WPY-14-302</b> for the 2.5L PHEV, assigned by the Mazda-authorized CX-70 listing in explicit contrast to the six-cylinder\'s filter — confirm by VIN before buying for a 2026 car. <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined — no CX-70 PHEV source names them for this car. Grey rows are placeholders only.'
 }
 ], [23120,23220,23221]);
-RPF_REGISTER("g|1925", [
+RPF_REGISTER("g|1926", [
 {
 partId: 'heater-core', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Heater Core — 2010–2015 Toyota Prius (Number HELD)',
@@ -787,5 +787,15 @@ rows: [
 { brand: 'Hyundai', part: 'Heater Core — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a heater core IS fitted in the dash HVAC case, fed by the heater hoses (batch 1365), heating with engine coolant (ethylene-glycol, batch 1351). The sources read in this build print no part number for it, so none is printed. Sweet smell in the cabin, fogged windshield film and low coolant together point here — it is a dash-out job, so the diagnosis is confirmed before teardown. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Heater Core - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a heater core IS fitted inside the dashboard HVAC housing - hot coolant through the core is the cabin heat source for every 2016 CR-V trim (Honda Newsroom 2016 CR-V Specifications & Features: heating / Rear-Seat Heater Ducts on every trim). Trap, stated so it is not misread: American Honda TSB 14-063 proves a heater core is fitted on the earlier cars and gives a Failed Part Number 79115-T0G-A01, but that bulletin covers ONLY the 2012 and 2013-14 CR-V - it does not cover 2016, so its number is NOT carried over to this car and is not printed as this cars number. Heater core numbers in secondary sources mixing Accord and 2012-2016 CR-V applications were not read on a Honda dealer catalog page tying them to the US 2016 CR-V in this build, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, American Honda TSB 14-063, American Honda TSBs 23-039/23-040 via NHTSA, and Honda dealer catalog pages via AutoNation Parts searched) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25449,25895,26246]);
+], [25449,25895,26246,26480]);
