@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25780,25798]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2025", [
 {
 partId: 'transmission-pump-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Front Pump Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -470,7 +470,7 @@ rows: [
 companion: '<b>Held honestly:</b> whether this hybrid transaxle carries a separately serviced front pump seal of the conventional-automatic kind, and under what number, was not verified in a primary source read in this build - the unit\'s internal oil pump arrangement is part of the hybrid transaxle, and no conventional pump-seal number is carried onto it. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26016,26260,26539]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',

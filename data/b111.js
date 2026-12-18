@@ -612,7 +612,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 remote key or transmitter number, so none is printed. A replacement remote is a programming / provisioning job, not just a part sale — confirm by VIN and budget the procedure. (The fob BATTERY is its own entry in this batch, held for 2026 with the 2025 CR2032 figure pointed at, not stretched.) Grey rows are placeholders only.'
 }
 ], [22832,22859,22915]);
-RPF_REGISTER("g|2004", [
+RPF_REGISTER("g|2006", [
 {
 partId: 'dipstick-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Dipstick Tube O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -632,5 +632,15 @@ rows: [
 { brand: 'Honda', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the engine oil dipstick IS fitted (the Owners Manual describes inserting it fully into its guide). No primary Honda number for a dipstick tube/guide O-ring was read in this build. Trap stated: 91301-R40-A01 is identified in Honda SB 12-089 as the OIL PUMP O-ring for 2010-11 CR-Vs - it is not carried here as a dipstick O-ring. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Dipstick Tube O-Ring - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the dipstick tube IS fitted and seals into the oil pan/block joint with an O-ring; its size and number were not verified in this build, so neither is printed - the tube O-ring is replaced new whenever the tube is removed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25986,26359]);
+], [25986,26359,26611]);

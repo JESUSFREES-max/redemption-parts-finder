@@ -778,7 +778,7 @@ rows: [
 companion: '<b>Held honestly:</b> the complete unit on this car is the Lexus Hybrid Drive power-split transaxle (planetary gear set with MG1 and MG2 motor-generators integrated; AWD adds the separate rear MGR unit) - it is not interchangeable with the non-hybrid RX 350\'s conventional automatic. FWD and AWD front transaxles must also be distinguished. No assembly number was verified, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25899,26184,26425,26528]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2019", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose Connector & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -800,3 +800,25 @@ rows: [
 companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted where the heater hoses meet the core and engine piping; the connector form is application-specific and no number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26577]);
+RPF_REGISTER("g|2060", [
+{
+partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Oxygen (O2) Sensor — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Oxygen (O2) Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Oxygen (O2) Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen sensors ARE fitted — this closed-loop MPI engine runs an upstream sensor ahead of the catalytic converter and a downstream sensor behind it (the two positions are covered as their own part types in this same batch). The sources read in this build print no part number for either position, and the two positions are NOT interchangeable — confirm position (upstream vs downstream) by VIN before ordering. Quantity: 2 (one per position). Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Oxygen (O2) Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oxygen/air-fuel sensors ARE fitted ahead of and behind the catalysts (the upstream and downstream entries are already in this catalog); this combined entry is held for the same reason - no sensor number tied to the US 2011 RX 450h was verified in this build, and bank/position matter, so a sensor is confirmed by its fault code and position before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26170,26630]);

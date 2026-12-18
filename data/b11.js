@@ -1176,7 +1176,29 @@ rows: [
 companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted, plural - the 2GR-FXE uses a No. 1 tensioner for the primary chain and separate tensioners for the secondary (per-bank) chains, and they are not interchangeable. Toyota\'s own catalog pages for No. 1 and No. 3 chain tensioner assemblies were read in full in this build, but the page text read ties none of those tensioner numbers to the US 2011 RX 450h, and no Lexus dealer catalog page tying a tensioner number to this car was read, so no number is printed rather than guessed. Confirm which tensioner (primary vs bank secondary) is being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25945,26042,26303,26485]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2004", [
+{
+partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Cam Adjuster Magnet Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
+oemBrand: 'Ford', oemPart: 'Cam Adjuster Magnet Seal — number HELD',
+rows: [
+{ brand: 'Ford', part: 'Cam Adjuster Magnet Seal — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'Cam Adjuster Magnet Seal — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no cam adjuster magnet seal number was verified in a primary Ford source read in this build, so none is printed. Do not assume a gasoline-style cam adjuster seal fits this diesel. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Cam Adjuster Magnet Seal - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the 2GR-FXE times its cams with oil-pressure VVT-i actuators and solenoid oil control valves, not with the cam-adjuster magnets this part type names on other makes; whether any seal on this car corresponds to this part type, and in what form, was not verified in a primary source read in this build, so no form and no number is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [25984,26609]);
+RPF_REGISTER("g|2024", [
 {
 partId: 'transmission-output-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Output Shaft Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

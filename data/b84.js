@@ -964,3 +964,25 @@ rows: [
 companion: '<b>Held honestly:</b> coolant reservoirs ARE fitted - but there is no one reservoir on this car, there are TWO, one per cooling loop, and they are different parts: the Lexus RX 450h Owners Manual engine-compartment list names the Engine coolant reservoir and the Power control unit coolant reservoir as separate items, each with its own reservoir cap and its own FULL/LOW lines, and the manual checks and fills the two reservoirs separately. The engine reservoir serves the engine loop; the power control unit (inverter) reservoir serves the independent inverter loop. Reservoir numbers circulating in secondary sources, including dual-chamber tank claims for other Lexus hybrids, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed for either tank. Confirm which loop the tank is for, and confirm by VIN, before ordering - the two tanks do not interchange. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - the primary sources read split this part into two loop-specific tanks, so no single number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25868,26066,26313,26497]);
+RPF_REGISTER("g|2069", [
+{
+partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Crankshaft Front Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted, behind the crank pulley. The candidate in circulation is an earlier-K24 seal whose dealer page shows no 2015-16/K24W year fitment, and no 5A2-family seal number was read in a primary source - insufficient to print. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Crankshaft Front Seal - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front (timing-cover) seal IS fitted behind the crank pulley; its number was not verified in this build - a front-seal leak on this hybrid is confirmed by inspection with the covers off, then ordered by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26355,26607]);

@@ -414,7 +414,7 @@ rows: [
 companion: '<b>Held honestly:</b> two key systems exist on this car and they are different parts, stated plainly: the standard <b>remote keyless entry transmitter</b> (fob with a flip/fixed key) and the optional <b>Smart Key</b> (proximity fob for push-button-start cars) — both sections are in the Owner’s Manual §4, and both take a CR2032 (previous entry). The sources read in this build print no part number for either fob, and a replacement fob needs programming to the car — confirm which system the car has (key start vs push-button start) by VIN before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25961,26235]);
-RPF_REGISTER("g|2009", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Flange O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

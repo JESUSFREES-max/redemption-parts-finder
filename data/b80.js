@@ -773,8 +773,18 @@ rows: [
 { brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ignition coils ARE fitted - one coil-on-plug per cylinder, four total, over the iridium plugs verified in batch 1369 (NGK DILKAR7H11GS / DILKAR7G11GS or DENSO DXE22HQR-D11S types). Buy the quantity the job needs: a full set is four. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Ignition Coils - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ignition coils ARE fitted - one coil-on-plug unit per cylinder, six in total (the spark plugs are already in this catalog); the coil number for the 2GR-FXE in this car was not verified in this build, and a misfire is confirmed to a cylinder and the coil swapped to prove the fault before a coil is ordered. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [21359,26151,26320]);
+], [21359,26151,26320,26626]);
 RPF_REGISTER("g|1882", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,

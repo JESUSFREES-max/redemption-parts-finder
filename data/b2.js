@@ -993,5 +993,15 @@ rows: [
 { brand: 'Hyundai', part: 'Oil Cooler Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly — the oil cooler question was checked carefully and is NOT settled:</b> no oil cooler, oil cooler lines, or oil cooler gasket appears in any primary Hyundai source read in this build for the MD 1.8L Nu (the service-manual procedures read cover the spin-on oil filter, oil screen, oil pump and oil pressure switch, with no cooler among them), and the only "oil cooler" hits for a 2013 Elantra 1.8L found in this build were generic repair-estimate template pages that list an oil cooler service for nearly every car — not Hyundai evidence, and not relied on. But manual silence alone does not prove a part is not fitted, so this is HELD, not a verified negative: if a Hyundai catalog or lubrication-system component list later proves an oil cooler is fitted to this engine (or proves none is), this entry is updated to match. With the cooler itself unproven, no cooler gasket number can be printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) emission-control section, the 2013 Elantra (MD) Hyundai service manual — Evaporative Emission Control System schematic diagrams, Fuel System specifications, Timing System and Cylinder Block repair procedures — and Hyundai TSB 13-FL-002 coverage cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Oil Cooler Gasket - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether the US 2011 RX 450h\'s 2GR-FXE carries an engine oil cooler, and in what form (cooler at the filter bracket vs none), was not verified in a primary source read in this build, so no cooler form, no gasket form and no number is printed - do not order a cooler gasket for a cooler the car may not have; confirm the fitment on the actual car first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25914,26086]);
+], [25914,26086,26606]);

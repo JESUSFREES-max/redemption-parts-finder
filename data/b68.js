@@ -695,5 +695,15 @@ rows: [
 { brand: 'Honda', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an ignition switch IS fitted, but it is not one part across this car: key-start trims carry the electrical SWITCH, STEERING (ignition switch) behind the steering lock cylinder on the column, while push-button-start trims have no key ignition switch at all - starting is by the engine start/stop switch. Switch numbers in retailer listings for CR-V are for earlier generations, and no US Honda dealer catalog page tying either switch number to the 2016 US CR-V was read in this build, so no number is printed - establish key-start vs push-button-start by trim/VIN before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Ignition Switch - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Ignition Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Ignition Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car starts with the SmartAccess push-button power switch - there is no keyed ignition switch barrel of the older kind; the power switch assembly\'s number was not verified in this build, so no number is printed. A no-start on this car is diagnosed at the 12V battery, the brake switch and the hybrid system first, not at a key switch it does not have. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25923,26146,26399]);
+], [25923,26146,26399,26621]);

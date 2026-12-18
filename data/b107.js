@@ -507,7 +507,7 @@ rows: [
 companion: '<b>Held honestly:</b> the front crankshaft seal IS fitted — the MD service manual\'s Timing System procedure installs it as its own step, "Using the SST (09455-21200), reassemble the timing chain cover oil seal" — the seal pressed into the timing chain cover, around the front of the crankshaft behind the crankshaft pulley. That procedure prints the special-tool number but no seal part number, and no Hyundai catalog number was verified for the 2013 sedan 1.8L in this build. This entry is the front (timing-cover) crankshaft seal; the rear seal is covered separately under rear-main-seal in this same batch. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) emission-control section, the 2013 Elantra (MD) Hyundai service manual — Evaporative Emission Control System schematic diagrams, Fuel System specifications, Timing System and Cylinder Block repair procedures — and Hyundai TSB 13-FL-002 coverage cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25912,26087]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2020", [
 {
 partId: 'maf-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Mass Air Flow (MAF) Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -529,7 +529,7 @@ rows: [
 companion: '<b>Held honestly:</b> engine load sensing on the 2GR-FXE uses a mass air flow sensor in the intake tract (the engine-category MAF entry is already in this catalog); this fuel-system entry is held for the same part - its number was not verified in a primary source read for this car, so none is printed, and a MAF code is diagnosed before a sensor is ordered. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,26595]);
-RPF_REGISTER("g|2050", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

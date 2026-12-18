@@ -334,8 +334,18 @@ rows: [
 { brand: 'Honda', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> power door lock actuators ARE fitted - but on this car Honda does not sell a standalone actuator motor: the actuator is built into the door latch, catalogued as the LATCH ASSY., DOOR POWER, a different part for each door (front right, front left, rear right, rear left, plus the tailgate latch). Honda parts catalog diagrams read in this build show those power latch assemblies for CR-V, but only on non-US model types, and the latch numbers in retailer guides are for the Accord application, so no number is printed - order by the specific door, confirmed by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Door Lock Actuator - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power door lock actuators ARE fitted in every door and the liftgate; each door\'s actuator is a different part and none of their numbers was verified in this build - confirm which door and order that door\'s actuator by VIN, never a set bought on a guess. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25924,26147,26400]);
+], [25924,26147,26400,26622]);
 RPF_REGISTER("g|1991", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -368,7 +378,7 @@ rows: [
 companion: '<b>Held honestly:</b> headlight assemblies ARE fitted, left and right, but there is no one headlight number for a 2016 CR-V - the assemblies split by SIDE, by TRIM and by BUILD PLANT. Honda Newsroom 2016 CR-V Specifications & Features proves the trim split on its face: Multi-Reflector Halogen Headlights on LX/SE/EX/EX-L, Projector-Beam Halogen Headlights on Touring only. Honda dealer catalog pages via AutoNation Parts read in this build confirm the split in the catalog itself - the 2015-16 EX/EX-L US/Mexico-built assembly and the 2015-16 Touring US-built assembly are different catalog items, before the left/right and Japan-built variants are even counted. Because this generic entry cannot settle on one of those variant numbers without knowing the cars trim, side and build plant, no number is printed here - confirm all three by VIN before ordering. Held honestly: no single number for this part was verified as the number for the 2016 CR-V in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - the catalog pages read split the part by trim, side and build plant, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25932,26220,26459]);
-RPF_REGISTER("g|2015", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hose O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

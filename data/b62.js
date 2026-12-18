@@ -483,5 +483,15 @@ rows: [
 { brand: 'Honda', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear shock mounts ARE fitted - the rear suspension is a Reactive Link Double Wishbone design (Honda Newsroom 2016 CR-V Specifications & Features) with separate rear shock absorbers (the shocks themselves are held in batch 1375), and each rear shock mounts at the top through mounting rubbers on a mounting base. In Honda terminology those pieces are the RUBBER, SHOCK ABSORBER MOUNTING and the BASE, RR. SHOCK ABSORBER MOUNTING - there is no single rear \'strut mount\' on this car because the rear uses shocks, not struts. Honda parts catalog diagrams read in this build show those pieces for CR-V, but only on non-US model types, so no number is printed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rear Shock Mount - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear shock mounts ARE fitted at the top of the rear shocks (the rear shocks themselves are in batch 1402); the mount form and number for this car were not verified in this build - a clunking rear mount is confirmed by inspection before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25970,26140,26396]);
+], [25970,26140,26396,26619]);

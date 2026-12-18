@@ -719,5 +719,15 @@ rows: [
 { brand: 'Honda', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear muffler IS fitted - in Honda terminology the SILENCER / MUFFLER & PIPE assembly at the back of the exhaust system, downstream of the underfloor second converter (layout per Honda Newsroom 2015 CR-V Powertrain). Aftermarket interchange lists give several different muffler numbers for the 2012-2016 CR-V span without separating the 2015-2016 DI cars or FWD vs AWD, and no Honda dealer catalog page confirming one number for the 2016 car was read in this build - confirm drivetrain (FWD/AWD) and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Muffler - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Muffler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Muffler - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a muffler IS fitted at the rear of the exhaust; its number for this car was not verified in this build, and the hybrid\'s exhaust is routed and tuned for the Atkinson-cycle engine - do not carry a non-hybrid RX 350 muffler onto this car by guess. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25888,26173,26419]);
+], [25888,26173,26419,26631]);

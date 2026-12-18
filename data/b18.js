@@ -544,5 +544,15 @@ rows: [
 { brand: 'Honda', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ground cables/straps ARE fitted - the battery ground cable and the engine/body ground cables that tie the K24W9, the CVT case and the body together. In Honda terminology these are catalogued as CABLE, GROUND / sub-harness cables by position, and there are several different ones on this car; no Honda dealer catalog page confirming one ground-strap number for the 2016 car was read in this build, so none is printed - identify which ground (battery, engine-to-body, transmission) before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Ground Strap - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine and body ground straps ARE fitted and are a real cause of phantom electrical faults on a hybrid this age; their numbers and lengths for this car were not verified in this build - a suspect ground is cleaned and voltage-drop tested before any strap is ordered. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25925,26150,26402]);
+], [25925,26150,26402,26625]);

@@ -744,3 +744,25 @@ rows: [
 companion: '<b>Held honestly:</b> an engine coolant temperature sensor IS fitted - it is the 89422-family water temperature sender the ECM uses for fueling and thermal management of the gasoline engine (separate from the hybrid inverter coolant circuit, which has its own temperature monitoring - do not confuse the two systems when diagnosing). Aftermarket listings for this car\'s coolant sensor replace SEVERAL different Lexus numbers at once, which means the secondary sources do not agree on one number for the 2011 RX 450h, and no Lexus dealer catalog page tying one coolant-temperature-sensor number to this car was read in this build, so no number is printed rather than guessed. Match the number and connector off the sensor being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25863,26048,26342,26490]);
+RPF_REGISTER("g|2062", [
+{
+partId: 'exhaust-manifold', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Exhaust Manifold — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Exhaust Manifold — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Exhaust Manifold — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Exhaust Manifold — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an exhaust manifold IS fitted, and on this engine it is the close-coupled type carrying the primary catalytic converter (manifold-converter arrangement) — which is why the manifold and the converter must be matched as a pair when either is replaced. Its gasket is covered separately in this batch. The sources read in this build print no part number for the manifold, and the part splits by emissions certification (federal vs California/PZEV) — confirm by VIN and emissions label before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Exhaust Manifold - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Exhaust Manifold - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Exhaust Manifold - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> exhaust manifolds ARE fitted (one per bank, with the catalysts integrated in the manifold area on this engine family); their numbers were not verified in this build - a cracked or leaking manifold on this car is confirmed by inspection and ordered by VIN and bank. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26174,26632]);

@@ -752,7 +752,7 @@ rows: [
 companion: '<b>Held honestly:</b> the belt run’s pulley hardware is serviceable hardware on this engine, but the sources read in this build print no idler pulley part number and do not settle the exact pulley count/positions on the 1.8L Nu belt run — so no number is printed. A noisy pulley is diagnosed by spinning each pulley with the belt off before ordering; confirm the position by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
 ], [25856,26217]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',

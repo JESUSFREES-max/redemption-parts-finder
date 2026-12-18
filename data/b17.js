@@ -595,8 +595,18 @@ rows: [
 { brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted - the Dual VVT-i 2GR-FXE reads camshaft position on both banks (intake and exhaust camshafts), so more than one sensor is fitted and the fault code (for example a bank/intake vs bank/exhaust code) decides which one is being replaced. Camshaft-sensor numbers circulating for 2GR engines in aftermarket cross-reference listings (Denso and other makers\' interchange lists, marketplace listings) are secondary sources, they span several different Lexus sensor numbers for different engines, and no Lexus dealer catalog page tying one of them to the US 2011 RX 450h was read in this build, so no number is printed rather than guessed. Match the number off the sensor being replaced, confirm bank and intake vs exhaust position, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Camshaft Position Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft position sensors ARE fitted (one per bank, feeding the VVT-i control); their numbers were not verified in this build - bank and intake/exhaust position matter, so confirm by VIN and by the sensor\'s position before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25861,26046,26306,26488]);
+], [25861,26046,26306,26488,26604]);
 RPF_REGISTER("g|1948", [
 {
 partId: 'crankshaft-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -627,9 +637,19 @@ rows: [
 { brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted - it is the engine-speed/position input the hybrid system also relies on to restart the gasoline engine. Trap, stated so it is not misread: Toyota\'s own catalog page for a crank position sensor was read in full in this build, but the page text read ties that sensor to other Toyota applications and NOT to the US 2011 RX 450h, and aftermarket crank-sensor guides list several different Lexus sensor numbers for different engines and years - none of that verifies a number for this car, so no number is printed. Match the number off the sensor being replaced and confirm by VIN before ordering; on a no-start complaint, note Lexus\'s own tech tip that low 12-volt battery voltage can set crank/cam sensor circuit codes (P0335/P0340) without a failed sensor. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Crankshaft Position Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted on the 2GR-FXE (the hybrid system cannot time injection, ignition or the motor-generators without it); its number for the US 2011 RX 450h was not verified in this build, and a crank sensor from the non-hybrid RX 350 is not carried onto this car by guess. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25862,26047,26489]);
-RPF_REGISTER("g|2031", [
+], [25862,26047,26489,26603]);
+RPF_REGISTER("g|2034", [
 {
 partId: 'blend-door-actuator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Blend Door Actuator — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -671,7 +691,7 @@ rows: [
 companion: '<b>Held honestly:</b> air-mix / blend door actuators (servos) ARE fitted - dual-zone climate control uses separate driver and passenger air-mix control; the servos differ by position and are not interchangeable by guess. No servo number for any position was verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247,26481,26558]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

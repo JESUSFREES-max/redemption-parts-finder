@@ -429,7 +429,7 @@ rows: [
 companion: '<b>Held honestly:</b> a blower motor IS fitted (dual-zone automatic climate control); its number and whether the blower control module is integral were not verified in this build, so none is printed - a blower-speed complaint is diagnosed between motor, resistor/control module and power supply before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25448,25894,26245,26479,26556]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Fuel Pump Flange Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
