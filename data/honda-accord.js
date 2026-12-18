@@ -1979,5 +1979,505 @@ rows: [
 { brand: 'Honda', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat IS fitted; its number was not verified in this build - thermostat condition is proven by warm-up/scan temperature behaviour before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Upper Radiator Hose - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - a hose is condemned on swelling, cracking or soft/hard feel, and is matched off the removed hose. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Radiator Hoses - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the radiator hose set (upper and lower) IS fitted; the set number was not verified in this build - see the separate upper and lower hose entries; do not buy the same hoses twice under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Lower Radiator Hose - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted; its number was not verified in this build - a hose is condemned on swelling, cracking or soft/hard feel, and is matched off the removed hose. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Cooling Fan - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric radiator/condenser cooling fan arrangement IS fitted; the fan/motor/shroud numbers by position were not verified in this build - a fan fault is proven by command/power testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Inverter Coolant Hoses - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there are no inverter coolant hoses on this gasoline car - it has no hybrid inverter cooling loop. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Radiator Core Support - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted; its number was not verified in this build - a support is replaced on collision/bend evidence, matched by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Radiator Cap - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator/pressure cap IS fitted (on the reservoir side of this system as catalogued); its number and pressure rating were not verified in this build - a cap is condemned on seal/pressure-test evidence, never on age alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Coolant Reservoir - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir (recovery tank) IS fitted; its number was not verified in this build - a tank is condemned on cracking/leak evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Coolant Flange - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant outlet/flange housings ARE fitted on this engine; their exact form and numbers were not verified in this build - confirm the housing on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Coolant Flange O-Ring - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant flange/outlet seals and O-rings ARE fitted; their sizes/numbers were not verified in this build - match seals off the removed parts by size and renew them whenever a housing is disturbed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Coolant Pipe - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipes/passages ARE fitted on this engine; their numbers were not verified in this build - a pipe is condemned on corrosion/leak evidence at its O-ring joints. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Coolant Temp Sensor Seal & Clip - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the coolant temperature sensor seals with a seal/O-ring and clip arrangement whose exact form was not verified in this build - renew the seal whenever the sensor is removed; match it off the removed seal. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Thermostat O-Ring - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat seal/O-ring IS fitted; its number was not verified in this build - the seal is renewed with the thermostat, never reused. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Water Pump Union O-Ring - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> water pump union/joint O-rings in the form this part type assumes were not verified to a Honda number in this build - confirm the joint hardware on the car and renew its O-ring whenever the pump is disturbed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Water Pump Mounting Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the water pump mounting seal/gasket form on this engine was not verified in this build - confirm the sealing form (gasket vs O-ring vs liquid gasket) on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Radiator Hose O-Ring - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hose joint seals/O-rings in the form this part type assumes were not verified in this build - most hose joints on this car seal by the hose and clamp; confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Heater Hose Connector & Clip - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose connectors/clips ARE fitted at the heater core pipes; their numbers were not verified in this build - a brittle connector is matched off the removed part before the hoses are disturbed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'CV Axle - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV axles ARE fitted (left and right differ); their numbers by side were not verified in this build - an axle is condemned on torn-boot/clicking/vibration evidence and ordered by side and VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Half Shaft / Drive Axle - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the same front drive axle covered by the CV axle entry above under its other name - do not buy the same axle twice under two names; see the CV axle entry. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Clutch Kit - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a clutch kit applies only to the manual-transmission version of this car (the volume car is a CVT automatic with no clutch kit to replace); the kit number for the manual car was not verified in this build - confirm the transmission type on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Filter - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the CVT on this car carries filter/strainer hardware whose service form and number were not verified in this build - confirm the service procedure for the exact unit before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Torque Converter - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a torque converter IS fitted between the engine and the CVT; its number was not verified in this build - a converter is condemned on shudder/lockup diagnosis, never on mileage alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Complete Transmission - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a complete CVT assembly is the replacement form if the unit fails beyond repair; its assembly number was not verified in this build - confirm by VIN before ordering, and price used/reman routes before new. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Universal Joint (U-Joint) - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Universal Joint (U-Joint) - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no propshaft/drive shaft on this front-wheel-drive car - the transaxle drives the front wheels through CV axles, so there is no universal joint to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Differential Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the differential on this front-wheel-drive car is integrated in the transaxle and is serviced with the transmission fluid - there is no separate differential fill in the form this part type assumes; the fluid itself is covered in Filters & Fluids. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Front Differential Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front differential is integrated in the transaxle and shares the transmission fluid - see the differential fluid entry above; do not buy a second fluid for it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Rear Differential Fluid - LSD - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear differential on this front-wheel-drive car - the rear wheels are not driven, so there is no rear differential fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Rear Transaxle / e-Motor Fluid - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear transaxle or e-motor on this gasoline front-wheel-drive car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Front Axle Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front axle/differential lubrication on this car is the transaxle fluid itself - see the differential fluid entries above; there is no separate front axle oil fill in the form this part type assumes. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Rear Axle Fluid - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Axle Fluid - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Axle Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Axle Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no driven rear axle on this front-wheel-drive car, so there is no rear axle fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Rear Differential Fluid - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Differential Fluid - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Differential Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Differential Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no rear differential on this front-wheel-drive car - see the rear differential (LSD) entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transfer Case Fluid - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Transfer Case Fluid - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transfer Case Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no transfer case on this front-wheel-drive car (no all-wheel-drive version of this car was offered), so there is no transfer case fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'e-LSD Fluid - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'e-LSD Fluid - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'e-LSD Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'e-LSD Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no electronic limited-slip differential on this car, so there is no e-LSD fluid to buy. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Mount - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission mount IS fitted; its number was not verified in this build - a mount is ordered by position and VIN, condemned on collapse/vibration evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Shift Cable - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable/linkage IS fitted (floor shifter to transaxle); its number was not verified in this build - a cable fault is proven by adjustment/binding inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Axle Seal (Front Diff) - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted where the CV axles enter the case (left and right can differ); their numbers were not verified in this build - a seal leak is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Output Shaft Seal - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> output shaft sealing on this CVT is by the axle seals covered above plus case seals whose exact form was not verified in this build - do not buy the same seal twice under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Front Pump Seal - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front pump/converter seal IS fitted behind the torque converter; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Oil Drain Plug Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug sealing washer IS fitted and is renewed at every oil change; its size/number were not verified in this build - match the washer off the removed plug (see also the Engine drain plug entry; do not buy it twice). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Rear Cabin Air Filter - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Cabin Air Filter - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this car has a single front cabin air filter (already in the catalog) - there is no separate rear cabin air filter fitted. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Engine Oil - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine oil for this car is a full-synthetic 0W-20 grade in general Honda practice for this engine, but the exact grade and capacity were not verified in a primary Honda source read in this build, so no specification is printed as fact here - confirm the grade/capacity on the car\'s oil cap and owner\'s manual before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Engine Specifications - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the engine specification record for this car (capacities, grades, service intervals) was not verified in a primary Honda source read in this build, so no specification table is printed here - specifications join this entry only from the owner\'s manual or Honda service data. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Coolant / Antifreeze - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant / Antifreeze - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine coolant IS used in this car (Honda long-life blue coolant is the factory fill family in general Honda practice), but the exact product number was not verified in a primary Honda source read in this build, so it is HELD here rather than printed from a secondary source. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'EV System Coolant - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'EV System Coolant - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'EV System Coolant - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'EV System Coolant - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no separate EV system coolant loop on this gasoline car - engine coolant is covered above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the CVT on this car uses a CVT-specific fluid (the HCF-2 family in general Honda practice); the exact product number was not verified in a primary Honda source read in this build, so it is HELD here - never substitute ordinary ATF in a Honda CVT. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Manual Transmission Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> manual transmission fluid applies only to the manual-transmission version of this car; its product number was not verified in this build - confirm the transmission type on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Reduction Gear Fluid - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Reduction Gear Fluid - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no reduction gear on this gasoline car - that part type belongs to electric drive units. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Brake Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake fluid IS used in this car (DOT 3 / DOT 4 family in general practice); the exact Honda product number was not verified in a primary Honda source read in this build, so it is HELD here - fluid is condemned on moisture/age test, and the system is bled after any hydraulic opening. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Clutch Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Clutch Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> clutch fluid applies only to the manual-transmission version of this car and is brake fluid from the shared reservoir family; its product number was not verified in this build - confirm the transmission type on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Chassis Lubrication (Spec) - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> chassis lubrication points on this car are largely sealed-for-life in general practice; the specified grease/lubrication record was not verified in a primary Honda source read in this build, so no specification is printed as fact here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814,27127,27128,27129,27130,27131,27132,27133,27134,27135,27136,27137,27138,27139,27140,27141,27142,27143,27144,27145,27146,27147,27148,27149,27150,27151,27152,27153,27154,27155,27156,27157,27158,27159,27160,27161,27162,27163,27164,27165,27166,27167,27168,27169,27170,27171,27172,27173,27174,27175,27176]);
+], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814,27127,27128,27129,27130,27131,27132,27133,27134,27135,27136,27137,27138,27139,27140,27141,27142,27143,27144,27145,27146,27147,27148,27149,27150,27151,27152,27153,27154,27155,27156,27157,27158,27159,27160,27161,27162,27163,27164,27165,27166,27167,27168,27169,27170,27171,27172,27173,27174,27175,27176,27177,27178,27179,27180,27181,27182,27183,27184,27185,27186,27187,27188,27189,27190,27191,27192,27193,27194,27195,27196,27197,27198,27199,27200,27201,27202,27203,27204,27205,27206,27207,27208,27209,27210,27211,27212,27213,27214,27215,27216,27217,27218,27219,27220,27221,27222,27223,27224,27225,27226]);

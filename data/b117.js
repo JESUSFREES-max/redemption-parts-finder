@@ -852,5 +852,15 @@ rows: [
 { brand: 'Subaru', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an engine specifications entry: headline specifications for this car were not verified from a primary Subaru source in this build - no rating or capacity is printed here; use the service-data figures for the FB25 in this car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Engine Specifications - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the engine specification record for this car (capacities, grades, service intervals) was not verified in a primary Honda source read in this build, so no specification table is printed here - specifications join this entry only from the owner\'s manual or Honda service data. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26847,27001]);
+], [26644,26847,27001,27218]);

@@ -1063,8 +1063,18 @@ rows: [
 { brand: 'Subaru', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission filter/strainer IS fitted inside the transmission on the CVT form catalogued here; its number was not verified in this build - filter service follows the transmission service data, not a guess. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Filter - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the CVT on this car carries filter/strainer hardware whose service form and number were not verified in this build - confirm the service procedure for the exact unit before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25897,26182,26334,26526,26826,26980]);
+], [25897,26182,26334,26526,26826,26980,27197]);
 RPF_REGISTER("g|1989", [
 {
 partId: 'fuel-pressure-regulator', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1160,3 +1170,35 @@ rows: [
 companion: '<b>Held honestly:</b> wiper blades ARE fitted front and rear (see the position entries below); their lengths were not verified in this build - no length is printed here; match the blades off the removed ones by length and fitting type. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26227,26462,26877,27094]);
+RPF_REGISTER("g|2116", [
+{
+partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> for the Lineartronic CVT the owner\'s manual directs fluid service to a Subaru dealer (CVT fluid is not a user-service fill on this car); the 6MT takes its own gear oil per the manual table - the exact fluid part number was not verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Transmission Fluid - 2015 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a transmission fluid specification entry: the specified fluid for the transmission form fitted to the specific car (CVT vs manual) was not verified in this build - no fluid spec is printed here; confirm the transmission first, then use its service-data fluid. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the CVT on this car uses a CVT-specific fluid (the HCF-2 family in general Honda practice); the exact product number was not verified in a primary Honda source read in this build, so it is HELD here - never substitute ordinary ATF in a Honda CVT. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26850,27004,27221]);

@@ -944,8 +944,18 @@ rows: [
 { brand: 'Subaru', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a pressure cap IS fitted (on the reservoir/radiator as catalogued for this car); its pressure rating was not verified in this build - never guess a cap rating; match it off the cap on the car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Radiator Cap - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator/pressure cap IS fitted (on the reservoir side of this system as catalogued); its number and pressure rating were not verified in this build - a cap is condemned on seal/pressure-test evidence, never on age alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26065,26312,26496,26737,26966]);
+], [26065,26312,26496,26737,26966,27183]);
 RPF_REGISTER("g|2091", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,

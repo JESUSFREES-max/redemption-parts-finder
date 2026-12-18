@@ -646,8 +646,18 @@ rows: [
 { brand: 'Subaru', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front differential / axle seals ARE fitted where the front axles enter; their numbers by side were not verified in this build - a seal leak is proven by clean-and-retest before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Axle Seal (Front Diff) - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> transaxle axle seals ARE fitted where the CV axles enter the case (left and right can differ); their numbers were not verified in this build - a seal leak is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26014,26197,26532,26841,26995]);
+], [26014,26197,26532,26841,26995,27212]);
 RPF_REGISTER("g|2029", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -678,5 +688,15 @@ rows: [
 { brand: 'Subaru', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a clutch fluid entry: this applies only where a manual transmission with a hydraulic clutch is fitted; the fluid spec was not verified in this build - no spec is printed here; on the CVT form there is no clutch pedal circuit in this form. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Clutch Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Clutch Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Clutch Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> clutch fluid applies only to the manual-transmission version of this car and is brake fluid from the shared reservoir family; its product number was not verified in this build - confirm the transmission type on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26019,26854,27008]);
+], [26019,26854,27008,27225]);

@@ -796,8 +796,18 @@ rows: [
 { brand: 'Subaru', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a complete transmission assembly IS fitted (CVT form as catalogued); its assembly number was not verified in this build - confirm the exact assembly by VIN before ordering, and a complete unit is condemned only after internal-fault evidence rules out external/control causes. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Complete Transmission - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a complete CVT assembly is the replacement form if the unit fails beyond repair; its assembly number was not verified in this build - confirm by VIN before ordering, and price used/reman routes before new. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25899,26184,26425,26528,26828,26982]);
+], [25899,26184,26425,26528,26828,26982,27199]);
 RPF_REGISTER("g|2021", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -838,8 +848,18 @@ rows: [
 { brand: 'Subaru', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hose connector(s)/clip(s) ARE fitted at the heater core pipes; their numbers were not verified in this build - connectors are matched off the removed pieces and renewed when brittle. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Heater Hose Connector & Clip - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> heater hose connectors/clips ARE fitted at the heater core pipes; their numbers were not verified in this build - a brittle connector is matched off the removed part before the hoses are disturbed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26004,26577,26759,26976]);
+], [26004,26577,26759,26976,27193]);
 RPF_REGISTER("g|2069", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

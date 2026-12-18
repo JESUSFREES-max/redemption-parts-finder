@@ -488,8 +488,18 @@ rows: [
 { brand: 'Subaru', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a transmission front pump seal IS fitted on the automatic form catalogued here; its number was not verified in this build - a pump-seal leak is proven by clean-and-retest, and replacement needs the transmission out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Transmission Front Pump Seal - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a front pump/converter seal IS fitted behind the torque converter; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26016,26260,26539,26843,26997]);
+], [26016,26260,26539,26843,26997,27214]);
 RPF_REGISTER("g|2053", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

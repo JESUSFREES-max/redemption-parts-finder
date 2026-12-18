@@ -789,5 +789,15 @@ rows: [
 { brand: 'Subaru', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether a separate coolant flange is fitted in the form this part type assumes was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Coolant Flange - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant outlet/flange housings ARE fitted on this engine; their exact form and numbers were not verified in this build - confirm the housing on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25996,26108,26377,26569,26739,26968]);
+], [25996,26108,26377,26569,26739,26968,27185]);

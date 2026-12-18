@@ -771,8 +771,18 @@ rows: [
 { brand: 'Subaru', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> water pump union O-ring(s) service at the pump joints; their size/number was not verified in this build - renew them whenever the pump is removed; see the water pump entry in batch 1438. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Water Pump Union O-Ring - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> water pump union/joint O-rings in the form this part type assumes were not verified to a Honda number in this build - confirm the joint hardware on the car and renew its O-ring whenever the pump is disturbed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26001,26574,26756,26973]);
+], [26001,26574,26756,26973,27190]);
 RPF_REGISTER("g|2086", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -803,5 +813,15 @@ rows: [
 { brand: 'Subaru', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a differential fluid specification entry: the specified grade/weight for this car was not verified in this build - no fluid spec is printed here; fill with the fluid the service data specifies for the front/rear differentials (see their own entries below). Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Differential Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the differential on this front-wheel-drive car is integrated in the transaxle and is serviced with the transmission fluid - there is no separate differential fill in the form this part type assumes; the fluid itself is covered in Filters & Fluids. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26533,26830,26984]);
+], [26533,26830,26984,27201]);

@@ -669,8 +669,18 @@ rows: [
 { brand: 'Subaru', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - hoses are matched by shape off the removed hose and renewed on swelling, cracking or softness evidence. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Upper Radiator Hose - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted; its number was not verified in this build - a hose is condemned on swelling, cracking or soft/hard feel, and is matched off the removed hose. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25869,26062,26314,26499,26731,26960]);
+], [25869,26062,26314,26499,26731,26960,27177]);
 RPF_REGISTER("g|1975", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -731,8 +741,18 @@ rows: [
 { brand: 'Subaru', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a shift cable/linkage IS fitted on the automatic form catalogued here; its number was not verified in this build - a cable fault is proven by adjustment and movement checks before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Shift Cable - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a shift cable/linkage IS fitted (floor shifter to transaxle); its number was not verified in this build - a cable fault is proven by adjustment/binding inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25906,26196,26436,26531,26840,26994]);
+], [25906,26196,26436,26531,26840,26994,27211]);
 RPF_REGISTER("g|2062", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

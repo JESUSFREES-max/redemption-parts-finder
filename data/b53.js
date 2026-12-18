@@ -468,5 +468,15 @@ rows: [
 { brand: 'Subaru', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> radiator hoses on this car are clamped hose joints in the form catalogued here; whether any hose O-ring in this form is fitted was not verified in this build - confirm the joint type on the car before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Radiator Hose O-Ring - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> radiator hose joint seals/O-rings in the form this part type assumes were not verified in this build - most hose joints on this car seal by the hose and clamp; confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26003,26576,26758,26975]);
+], [26003,26576,26758,26975,27192]);

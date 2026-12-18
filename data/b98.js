@@ -715,8 +715,18 @@ rows: [
 { brand: 'Subaru', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> whether a clutch kit applies depends on the transmission fitted to the specific car (manual vs CVT automatic, which has no service clutch kit in this form); the transmission on the serviced car was not recorded for this part type - confirm the transmission before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Clutch Kit - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a clutch kit applies only to the manual-transmission version of this car (the volume car is a CVT automatic with no clutch kit to replace); the kit number for the manual car was not verified in this build - confirm the transmission type on the car first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26181,26825,26979]);
+], [26181,26825,26979,27196]);
 RPF_REGISTER("g|2105", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -747,5 +757,15 @@ rows: [
 { brand: 'Subaru', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a brake fluid specification entry: the specified fluid grade for this car was not verified in this build - no grade is printed here; use the grade marked on the reservoir cap / service data for this car. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-fluid', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Brake Fluid - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake fluid IS used in this car (DOT 3 / DOT 4 family in general practice); the exact Honda product number was not verified in a primary Honda source read in this build, so it is HELD here - fluid is condemned on moisture/age test, and the system is bled after any hydraulic opening. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26648,26853,27007]);
+], [26648,26853,27007,27224]);

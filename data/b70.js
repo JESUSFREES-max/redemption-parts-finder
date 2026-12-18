@@ -696,5 +696,15 @@ rows: [
 { brand: 'Subaru', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> CV axles ARE fitted front and rear on this AWD car; their numbers by position were not verified in this build - an axle is condemned on boot/joint evidence and ordered by position and side. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'CV Axle - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front CV axles ARE fitted (left and right differ); their numbers by side were not verified in this build - an axle is condemned on torn-boot/clicking/vibration evidence and ordered by side and VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26179,26333,26523,26823,26977]);
+], [26179,26333,26523,26823,26977,27194]);
