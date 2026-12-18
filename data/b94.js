@@ -703,7 +703,7 @@ rows: [
 companion: '<b>Held honestly:</b> the shift control on this car is the hybrid transaxle\'s electronic shift lever arrangement, not a conventional automatic\'s mechanical linkage of the older kind; the exact cable/actuator arrangement and any number for it were not verified in a primary source read in this build, so no number and no mechanism claim beyond this caution is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25906,26196,26436,26531]);
-RPF_REGISTER("g|2058", [
+RPF_REGISTER("g|2059", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

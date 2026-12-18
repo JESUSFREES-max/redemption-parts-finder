@@ -727,3 +727,25 @@ rows: [
 companion: '<b>Held honestly:</b> no belt tensioner part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The tensioner follows the belt routing: gas vs Duramax diesel and single- vs dual-generator fitments are separate applications. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 books print belt routings only, with no tensioner specification — carried as corroboration only, never as a 2025 source. Confirm by engine, generator fitment and VIN. Grey rows are placeholders only.'
 }
 ], [25743,25763]);
+RPF_REGISTER("g|2081", [
+{
+partId: 'oil-drain-plug', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Oil Drain Plug & Washer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil drain plug and its sealing washer ARE fitted (the plug is reused, the washer is a one-time crush seal replaced at every oil change); the plug thread and washer number for this car were not verified in this build, so neither is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Oil Drain Plug & Washer - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug with a crush washer IS fitted (the manual\'s oil-change specification is 5.1 US qt with filter, 0W-20 synthetic); the plug thread and washer numbers were not verified in this build, so neither is printed - the washer is renewed at every oil change and matched off the old one. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26612,26746]);

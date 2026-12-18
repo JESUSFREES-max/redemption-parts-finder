@@ -731,7 +731,7 @@ rows: [
 companion: '<b>Held honestly:</b> air-mix / blend door actuators (servos) ARE fitted - dual-zone climate control uses separate driver and passenger air-mix control; the servos differ by position and are not interchangeable by guess. No servo number for any position was verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26032,26247,26481,26558]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2057", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -751,5 +751,15 @@ rows: [
 { brand: 'Honda', part: 'Alternator — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Fitted, number held:</b> an alternator IS equipped, but no Honda catalog page for it was read in this build. Supplier cross-references point to a Denso-built 135A unit, and the Accord 2.4L alternator numbers sometimes attached to this car are not catalog-verified for the CR-V — supplier crosses alone do not verify an OE number here. Held honestly: no number for this part was verified in a primary Honda source read in this build, so none is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Alternator - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an alternator IS fitted; its output rating and number were not verified in a primary source read in this build, so neither is printed - charging output is tested under load before the alternator is condemned (battery and cables first). Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26143,26294]);
+], [26143,26294,26787]);

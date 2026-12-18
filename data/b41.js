@@ -604,8 +604,18 @@ rows: [
 { brand: 'Honda', part: 'Starter Motor — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Fitted, number held:</b> a starter motor IS equipped, but no Honda catalog page for it was read in this build. Supplier listings consistently cross one Mitsuba-built CVT starter to the 2015-2016 CR-V 2.4L, but that is supplier evidence only, not a Honda catalog read. Held honestly: no number for this part was verified in a primary Honda source read in this build, so none is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Starter Motor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a no-crank is proven through battery, cables, relay and signal before the starter itself is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [12154,20683,25535,25843,26295]);
+], [12154,20683,25535,25843,26295,26788]);
 RPF_REGISTER("g|1260", [
 {
 partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,

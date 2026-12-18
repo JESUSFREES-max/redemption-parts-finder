@@ -1174,8 +1174,18 @@ rows: [
 { brand: 'Hyundai', part: 'Tie Rod End — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an outer tie rod end IS fitted, left and right — the MD service manual\'s front tightening-torque list names it directly: "Tie rod end castle nut" 23.5 ~ 33.3 Nm (19.4 ~ 24.6 lb-ft), and the same list covers the steering gear box it works with ("Steering gear box to sub frame" 58.8 ~ 78.8 Nm) — but that manual prints no part number for the tie rod end, and the left and right outer ends are different parts whose separate numbers were not primary-verified. A secondary aftermarket catalog read in this build offered different left and right outer-end numbers for the MD, which confirms the left/right split exists but does not settle either OE number, and neither is printed here. This entry is the OUTER tie rod end at the knuckle; the inner tie rod (rack end) is covered separately under tie-rod-inner in this same batch. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra (MD) Hyundai service manual — Suspension System specifications and front/rear tightening torques, read in full in this build) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Tie Rod End - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted on the electric steering rack; their number was not verified in this build - a tie rod end is condemned on measured play, replaced by side, and the car is aligned after. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25879,26131]);
+], [25879,26131,26775]);
 RPF_REGISTER("g|1965", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1216,5 +1226,15 @@ rows: [
 { brand: 'Lexus', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted - they carry hydraulic pressure from the body hard lines to each caliper, and the 2011 RX 450h Owners Manual states the brake system consists of 3 individual hydraulic systems, which is the electronically controlled hybrid brake layout, not the simpler two-circuit layout of the non-hybrid RX 350. Hoses split by corner (front vs rear, left vs right) and by length and fitting, so there is no one hose number for this car. Hose numbers circulating in secondary/aftermarket sources were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm corner and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Brake Hose - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> flexible brake hoses ARE fitted at each corner; their numbers by position were not verified in this build - a hose is replaced on cracking / bulging / leak evidence, matched by corner, and the system is bled after. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25884,26115,26386,26505]);
+], [25884,26115,26386,26505,26766]);

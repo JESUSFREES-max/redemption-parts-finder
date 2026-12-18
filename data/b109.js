@@ -960,7 +960,7 @@ rows: [
 companion: '<b>Held honestly:</b> a belt tensioner entry under this tree listing: the accessory drive\'s tensioner is covered alongside the serpentine belt entry already in this catalog; its number for this car was not verified in this build, so no number is printed here - a noisy or weak tensioner is confirmed by belt-off inspection, then ordered by VIN from that entry\'s job. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26215,26454,26674]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Front Suspension Strut — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -990,5 +990,15 @@ rows: [
 { brand: 'Lexus', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front suspension struts ARE fitted (MacPherson struts); the hybrid\'s struts are valved and sprung for the hybrid\'s weight and are not interchangeable by guess with the non-hybrid RX 350 - no strut number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Front Suspension Strut - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front MacPherson struts ARE fitted (Subaru\'s 2017 specifications); their numbers by side were not verified in this build - see also the strut-assembly entry in batch 1420; the same hardware is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26138,26327,26591]);
+], [26138,26327,26591,26782]);

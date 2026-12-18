@@ -711,5 +711,15 @@ rows: [
 { brand: 'Lexus', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> brake calipers ARE fitted at all four wheels - the Lexus Pressroom 2011 RX 450h release states the car stops with two-piston front caliper brakes, and the brochure specifications list four-wheel power-assisted discs, so front calipers are two-piston units and the rear calipers are separate, different parts; left and right can also differ. Caliper numbers circulating in secondary/aftermarket sources for the 2010-2015 RX cars were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm axle (front vs rear), side, and by VIN before ordering, and note this hybrid bleeds and actuates its brakes through the electronically controlled brake system - follow the Lexus service procedure, not a conventional-car bleed routine. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Brake Caliper - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brake calipers ARE fitted at all four corners; their numbers by position were not verified in this build - a caliper is condemned on leak / seized piston or slide evidence, then ordered by corner and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25883,26114,26323,26504]);
+], [25883,26114,26323,26504,26765]);

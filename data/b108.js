@@ -418,7 +418,7 @@ rows: [
 companion: '<b>Held honestly:</b> the refrigerant A/C condenser IS fitted at the front of the car. Trap, stated plainly: Lexus\'s release also uses the word \'condenser\' for a component inside the hybrid power control unit (the boost-converter/inverter enclosure) - that electrical condenser is NOT the A/C condenser and the two must never be confused when ordering. No A/C condenser number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25893,26243,26478,26554]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -1281,5 +1281,15 @@ rows: [
 { brand: 'Lexus', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted, one at each wheel - the 2011 Lexus RX brochure specifications describe a four-sensor, four-channel Anti-lock Braking System (ABS), and the Lexus Pressroom release states VDIM governs ABS, Brake Assist, VSC and TRAC, all of which read wheel speed. The four sensors split by corner and by harness length/routing, and on this AWD hybrid the rear sensors also serve the rear motor drive control, so front and rear sensors are not interchangeable and there is no one sensor number for this car. Sensor numbers circulating in secondary/aftermarket sources were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm corner (front/rear, left/right) and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'ABS Wheel Speed Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> ABS wheel speed sensors ARE fitted at the wheels and also feed the stability/traction systems; their numbers by corner were not verified in this build - a sensor code is proven by signal testing and tone-ring inspection before a sensor is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25921,26118,26508]);
+], [25921,26118,26508,26769]);

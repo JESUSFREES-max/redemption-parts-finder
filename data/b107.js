@@ -529,7 +529,7 @@ rows: [
 companion: '<b>Held honestly:</b> engine load sensing on the 2GR-FXE uses a mass air flow sensor in the intake tract (the engine-category MAF entry is already in this catalog); this fuel-system entry is held for the same part - its number was not verified in a primary source read for this car, so none is printed, and a MAF code is diagnosed before a sensor is ordered. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,26595]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2058", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

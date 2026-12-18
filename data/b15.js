@@ -939,7 +939,7 @@ rows: [
 companion: '<b>Held honestly:</b> the oil pan seal form for this engine (formed gasket vs liquid sealant) was not verified in a primary source read in this build, so no form or number is printed - confirm on the car; a pan leak is distinguished from the drain plug gasket and rear seal first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25865,26542,26706]);
-RPF_REGISTER("g|2051", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -969,5 +969,15 @@ rows: [
 { brand: 'Lexus', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front strut assemblies ARE fitted - the 2011 Lexus RX brochure specifications list the front suspension as Independent MacPherson struts with inversely wound coil springs and gas-pressurized shock absorbers, so the front of this car is a strut design (the rear is a double-wishbone layout with separate shock absorbers, not struts - do not order a rear strut for this car). Front struts split by side, and this generation was also offered with an optional electronically controlled air suspension on higher grades, whose front units are entirely different parts from the standard coil-spring struts - so there is no one strut number for a 2011 RX 450h without knowing side and suspension type. Strut numbers circulating in secondary/aftermarket sources were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm side, standard vs air suspension, and by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Strut Assembly - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> strut assemblies ARE fitted (front MacPherson struts; rear struts/shocks on the double-wishbone rear); their numbers by position were not verified in this build - a strut is condemned on leak / damping / mount-noise evidence, then ordered by corner and VIN, with an alignment after. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26128,26389,26510]);
+], [26128,26389,26510,26772]);

@@ -592,8 +592,18 @@ rows: [
 { brand: 'Lexus', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sway bar (stabilizer bar) links ARE fitted front and rear - the 2011 Lexus RX brochure specifications list a stabilizer bar in both the front MacPherson strut suspension and the rear double-wishbone suspension, and each bar connects to the suspension through link rods. Front and rear links are different lengths and different parts, so there is no one link number for this car. Link numbers in aftermarket cross-reference charts for this generation point at shared Toyota/Lexus applications and were not read on a parts.lexus.com or Lexus dealer catalog page tying them to the US 2011 RX 450h in this build, so no number is printed. Confirm front vs rear and confirm by VIN before ordering; links are normally replaced as an axle pair. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Sway Bar Link - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Sway Bar Link - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Sway Bar Link - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sway (stabilizer) bar links ARE fitted front and rear; their numbers were not verified in this build - a clunk is proven to the link (vs the bar bushings) by inspection before ordering, and links are usually renewed in pairs. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25880,26133,26392,26512]);
+], [25880,26133,26392,26512,26777]);
 RPF_REGISTER("g|1969", [
 {
 partId: 'ac-compressor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

@@ -404,7 +404,7 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23018,23175]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2064", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Catalytic Converter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -436,3 +436,47 @@ rows: [
 companion: '<b>Held honestly:</b> catalytic converters ARE fitted, and there is no one converter number for this car - the exhaust carries THREE-WAY catalytic converters in more than one position: the factory service manual material read in this build works with an EXHAUST MANIFOLD CONVERTER on the engine (the P0401 procedure inspects the pipes between the exhaust manifold converter and the EGR valve assembly) and the three-way catalytic converter ahead of the downstream oxygen sensors, the two banks are separate manifold/converter assemblies, and Lexus USA Newsroom\'s 2011 release adds that the exhaust heat-recovery unit sits in the exhaust pipe behind the catalytic converter. Bank 1 vs Bank 2 (radiator side vs firewall side), manifold-converter vs underfloor converter, and the car\'s emissions certification (this car is SULEV in California, Tier 2 Bin 3 elsewhere, per the same Lexus release) all change the correct part, and no Lexus dealer catalog page tying a converter number to the US 2011 RX 450h, by bank and position, was read in this build - converter numbers in aftermarket catalogues are not printed. A P0420/P0430 code alone does not prove a converter is bad - diagnose the sensors and for misfire/fuel causes first. Confirm bank, position and emissions certification by VIN before ordering. Held honestly: no single number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM) - the sources read split the part by bank and position, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26169,26415,26520]);
+RPF_REGISTER("g|2083", [
+{
+partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rack and pinion steering gear IS fitted, worked by the column-assist EPS motor (see the power steering pump entry - there is no hydraulic pump); the rack\'s number for this car was not verified in this build, and EPS racks are not interchangeable by guess with the hydraulic racks of older RX generations. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-rack', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Rack & Pinion Steering Gear - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an electric rack & pinion steering gear IS fitted (electric power-assist per Subaru\'s specifications); its number was not verified in this build - a rack is condemned on play / assist-fault evidence proven by diagnosis, then ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26618,26786]);
+RPF_REGISTER("g|2085", [
+{
+partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuse and relay boxes ARE fitted (engine bay and cabin); the fuse layout for this car is printed in its owner\'s manual, which was read in this build only for its specification pages, so no fuse chart and no relay number is printed here - pull the rating off the blown fuse itself and match it exactly, never uprate a fuse. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Fuses & Relays - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> fuses and relays ARE fitted in the engine-compartment and cabin fuse boxes (the owner\'s manual carries their layout); individual fuse/relay part numbers are commodity ratings, not printed here - replace like-for-like by the rating printed on the part and the box cover, never up-rated. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26623,26792]);
