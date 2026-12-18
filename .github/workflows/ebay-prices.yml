@@ -67,6 +67,11 @@ jobs:
           git add live-pricing/ebay-prices.json live-pricing/ebay-queries.json live-pricing/ebay-prices-main.json live-pricing/ebay-keys-main.json
           git commit -m "eBay prices refresh $(date -u +%FT%TZ)" || echo "no changes"
           # Push race: Parts Finder growth runs push to main during this
-          # ~7-minute bake, and a bare push lost two finished bakes on
-          # 2026-12-16. Rebase the prices-only commit and retry.
-          git push || { git pull --rebase origin main && git push; } || { sleep 30; git pull --rebase origin main && git push; }
+          # bake, and a bare push lost two finished bakes on 2026-12-16.
+          # Rebase the prices-only commit and retry. -X theirs: on a
+          # conflict the fresh fetch wins, because this commit touches
+          # only generated live-pricing JSONs (2026-12-17: a plain rebase
+          # conflicted against the previous run's JSONs and the run died
+          # with prices fetched but never published). The second retry
+          # aborts any half-finished rebase before pulling again.
+          git push || { git pull --rebase -X theirs origin main && git push; } || { git rebase --abort 2>/dev/null || true; sleep 30; git pull --rebase -X theirs origin main && git push; }
