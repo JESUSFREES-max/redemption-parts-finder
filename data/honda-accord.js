@@ -1479,5 +1479,505 @@ rows: [
 { brand: 'Honda spec', part: 'TPMS — system type by VIN/equipment, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Carried context, stated plainly:</b> this catalog\'s live 2025 entry documents the gas Accord\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment (Honda\'s 2026 features sheet) but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Timing Belt Kit - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Timing Belt Kit - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Timing Belt Kit - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Belt Kit - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this K24W1 engine drives its camshafts with a timing chain, not a belt - there is no timing belt or belt kit to replace on this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Timing Chain - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain IS fitted (K24W1 chain drive); its number was not verified in this build - chain work is condemned on stretch/guide/tensioner evidence and VTC rattle diagnosis, not on mileage alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Timing Chain Kit - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit (chain, guides, tensioner, VTC actuator as needed) IS the service form for this engine; the kit contents/number were not verified in this build - scope the job from the diagnosis before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Timing Chain Tensioner - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a chain tensioner IS fitted; its number was not verified in this build - tensioner condition is judged during chain/VTC diagnosis. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Engine Mount - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted (positions differ); their numbers by position were not verified in this build - a mount is ordered by position and VIN, condemned on collapse/fluid-leak/vibration evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Valve Cover Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a valve cover gasket IS fitted; its number was not verified in this build - this is the gasket disturbed for the PCV/valve-cover work on this car (Boniface job, INV-000345). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Engine Valve Springs - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted; their number was not verified in this build - springs are normally replaced only during head work, matched by position. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Camshaft Position Sensor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a camshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Crankshaft Position Sensor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - a sensor fault is proven by scope/signal testing, not by code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Coolant Temperature Sensor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant temperature sensor IS fitted; its number was not verified in this build - sensor readings are verified against actual temperature before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Knock Sensor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a knock sensor IS fitted; its number was not verified in this build. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Mass Air Flow Sensor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted in the intake tract; its number was not verified in this build - a MAF fault is proven by airflow/fuel-trim data before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Timing Cover Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the timing cover on this engine seals with liquid gasket plus discrete seals/O-rings rather than one cut gasket in the form this part type assumes; the exact seal set was not verified in this build - confirm the form on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Oil Pan Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan on this engine seals with liquid gasket rather than a cut pan gasket in the form this part type assumes; that was not verified to a Honda number in this build - see the oil pan sealant entry, and confirm the form on the car. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Head Gasket Set - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number/contents were not verified in this build - a head set is scoped only after a head job is proven necessary. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Intake Manifold Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an intake manifold gasket IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Turbocharger - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbocharger - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbocharger - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbocharger - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> this 2.4L is naturally aspirated - there is no turbocharger fitted, so there is no turbo to buy for this car. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Diverter Valve (Turbo Bypass) - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no diverter/bypass valve on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'PCV Valve - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted - this is the part replaced on this actual car on 2026-12-08 (Boniface, INV-000345); its Honda number was not verified in this build, so it is HELD here rather than printed from a secondary source. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Purge Control Valve - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted; its number was not verified in this build - a purge fault is proven by command/flow testing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'EVAP Canister - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Honda', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP canister IS fitted; its number was not verified in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Canister Close Valve - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close/vent valve IS fitted; its number was not verified in this build - vent faults are proven by smoke/command testing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'PCV Hose - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Honda', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV hose IS fitted between the valve and intake; its number was not verified in this build - a cracked/collapsed hose is matched off the removed hose. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Crankshaft Position Sensor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the tree\'s second listing for the same crankshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the crankshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Camshaft Position Sensor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the tree\'s second listing for the same camshaft position sensor covered by the first listing in this category - do not buy the same sensor twice under two names; see the camshaft position sensor entry above. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Throttle Body Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket IS fitted; its number was not verified in this build - the gasket is renewed whenever the throttle body is removed. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Oil Filter Bracket Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil filter bracket/housing gasket or O-ring IS fitted at the filter bracket; its number/form was not verified in this build - an oil leak there is proven by cleaning and re-inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Oil Cooler Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this exact engine carries an engine oil cooler and gasket in the form this part type assumes was not verified in this build - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Crankshaft Front Seal - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted behind the crank pulley; its number was not verified in this build - a front-seal leak is proven by cleaning and dye/re-inspection before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Rear Main Seal - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Cam Adjuster Magnet Seal - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Cam Adjuster Magnet Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the VTC (cam adjuster) system on this engine uses seals/O-rings whose exact form/number was not verified in this build - confirm the seal on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Vacuum Pump Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Vacuum Pump Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether a separate vacuum pump and gasket are fitted in the form this part type assumes was not verified in this build (brake vacuum on this car is conventionally intake-sourced) - confirm the hardware on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Dipstick Tube O-Ring - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted; its size/number was not verified in this build - match it off the removed O-ring by size. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Oil Drain Plug & Washer - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an oil drain plug and washer ARE fitted; their thread/number were not verified in this build - match the plug off the removed plug and always fit a new washer. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Oil Drain Plug Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the drain plug sealing washer covered with the drain plug entry above - do not buy it twice under two names; a new washer goes on at every oil change. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Oil Pan Sealant - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil pan sealing on this engine is by liquid gasket/sealant (see the oil pan gasket entry); the specified sealant product was not verified to a Honda number in this build. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Turbo Oil Feed O-Ring - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbo oil feed line on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Turbo Banjo Washer (12 mm) - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there are no turbo banjo washers on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Turbo Coolant Banjo Washer (14 mm) - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there are no turbo coolant banjo washers on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Turbo Oil Return Gasket - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Oil Return Gasket - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbo oil return line on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Turbo Outlet Pipe O-Ring - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbo outlet pipe on this car, because there is no turbocharger - see the turbocharger entry above. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Breather Tube Flange Gasket - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Breather Tube Flange Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankcase breather arrangement IS fitted; the flange gasket form/number was not verified in this build - confirm the form on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Radiator - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted; its number was not verified in this build - a radiator is condemned on leak/flow evidence, not on age alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Hybrid Inverter Radiator - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid inverter radiator on this gasoline car - it has no hybrid inverter cooling loop. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Water Pump - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted (engine-driven); its number was not verified in this build - pump condition is judged by bearing/leak/impeller evidence during cooling diagnosis. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Auxiliary Water Pump - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Auxiliary Water Pump - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> no auxiliary electric water pump in the form this part type assumes was verified as fitted to this car - its single engine-driven pump is covered above; there is no aux pump to buy separately. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Intercooler Water Pump - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Intercooler Water Pump - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no intercooler water pump on this car, because it is naturally aspirated with no intercooler - see the turbocharger entry. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Intercooler Coolant - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Intercooler Coolant - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Intercooler Coolant - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Intercooler Coolant - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no intercooler coolant loop on this car, because there is no intercooler - engine coolant is covered in Filters & Fluids. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Inverter Water Pump - 2013 Honda Accord 2.4L (NOT EQUIPPED)',
+oemBrand: 'Honda', oemPart: 'Inverter Water Pump - NOT EQUIPPED on the 2013 Accord 2.4L',
+rows: [
+{ brand: 'Honda', part: 'Inverter Water Pump - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Inverter Water Pump - NOT EQUIPPED on the 2013 Accord 2.4L', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no inverter water pump on this gasoline car - it has no hybrid inverter. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Thermostat - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number was not verified in this build - thermostat condition is proven by warm-up/scan temperature behaviour before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814]);
+], [11,12,25,26,78,79,80,81,138,139,484,485,486,487,492,493,4278,4279,4280,4281,4282,4283,4284,4285,4286,4287,4288,4289,4290,7332,7333,7334,7335,7336,7337,7338,7339,7340,7341,7342,7343,7344,7345,7346,7347,7348,7349,7350,7670,7671,7672,7673,7674,7675,7676,7677,7678,7679,7680,7681,7682,7683,7684,7685,7686,7687,7688,7689,8248,8249,8250,8251,8252,8253,8254,8255,8256,8257,8258,13620,13621,13622,13623,13624,13625,13626,13627,13628,13629,13630,13631,13632,13633,13634,13635,13636,17773,17774,17775,17776,17777,17778,17779,17780,17781,17782,17783,17784,17785,17786,17787,17788,17789,17790,17791,17792,17793,17794,17795,17796,17797,17798,17799,17800,17801,17802,17803,17804,17805,17806,17807,17808,17809,17810,17811,17812,17813,17814,27127,27128,27129,27130,27131,27132,27133,27134,27135,27136,27137,27138,27139,27140,27141,27142,27143,27144,27145,27146,27147,27148,27149,27150,27151,27152,27153,27154,27155,27156,27157,27158,27159,27160,27161,27162,27163,27164,27165,27166,27167,27168,27169,27170,27171,27172,27173,27174,27175,27176]);

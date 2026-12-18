@@ -440,8 +440,18 @@ rows: [
 { brand: 'Subaru', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine mounts ARE fitted; their numbers by position were not verified in this build - a mount is condemned on collapse/tear and vibration evidence, ordered by position. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Engine Mount - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted (positions differ); their numbers by position were not verified in this build - a mount is ordered by position and VIN, condemned on collapse/fluid-leak/vibration evidence. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26043,26304,26486,26697,26914]);
+], [25859,26043,26304,26486,26697,26914,27131]);
 RPF_REGISTER("g|2044", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -492,5 +502,15 @@ rows: [
 { brand: 'Subaru', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a PCV valve IS fitted; its number was not verified in this build - a PCV fault is proven by the rattle/flow check and oil-consumption evidence before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'PCV Valve - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted - this is the part replaced on this actual car on 2026-12-08 (Boniface, INV-000345); its Honda number was not verified in this build, so it is HELD here rather than printed from a secondary source. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26057,26309,26492,26711,26928]);
+], [26057,26309,26492,26711,26928,27145]);

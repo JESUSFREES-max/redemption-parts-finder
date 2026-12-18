@@ -496,5 +496,15 @@ rows: [
 { brand: 'Subaru', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted; its number was not verified in this build - a MAF fault is proven by scan-data grams/second checks and a known-good comparison before ordering; cleaning is tried first on a contaminated element. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Mass Air Flow Sensor - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted in the intake tract; its number was not verified in this build - a MAF fault is proven by airflow/fuel-trim data before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26343,26517,26704,26921]);
+], [26343,26517,26704,26921,27138]);

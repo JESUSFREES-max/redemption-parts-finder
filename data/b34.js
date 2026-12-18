@@ -1338,8 +1338,18 @@ rows: [
 { brand: 'Subaru', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain kit (chain, guides, tensioner) IS the service form for a worn timing drive; the kit number was not verified in this build - count the kit contents against the engine\'s needs before ordering so guides/tensioner are not double-bought separately. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Timing Chain Kit - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain kit (chain, guides, tensioner, VTC actuator as needed) IS the service form for this engine; the kit contents/number were not verified in this build - scope the job from the diagnosis before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25944,26041,26302,26484,26695,26912]);
+], [25944,26041,26302,26484,26695,26912,27129]);
 RPF_REGISTER("g|2019", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1432,5 +1442,15 @@ rows: [
 { brand: 'Subaru', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a canister close (vent) valve IS fitted; its number was not verified in this build - a vent fault is proven by command testing and by ruling out a blocked vent hose/filter first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Canister Close Valve - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close/vent valve IS fitted; its number was not verified in this build - vent faults are proven by smoke/command testing before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26080,26349,26549,26714,26931]);
+], [26080,26349,26549,26714,26931,27148]);

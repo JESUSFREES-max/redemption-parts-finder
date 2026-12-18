@@ -729,5 +729,15 @@ rows: [
 { brand: 'Subaru', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat IS fitted; its number and opening temperature were not verified in this build - a thermostat fault is proven by warm-up / temperature behaviour testing before ordering; do not guess a temperature rating. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1438-1442, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Thermostat - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number was not verified in this build - thermostat condition is proven by warm-up/scan temperature behaviour before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20680,25852,26061,26293,26495,26730,26959]);
+], [20680,25852,26061,26293,26495,26730,26959,27176]);

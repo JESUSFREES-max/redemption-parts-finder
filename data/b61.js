@@ -700,8 +700,18 @@ rows: [
 { brand: 'Subaru', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - a rear-main leak is proven by clean-and-retest and by ruling out the separator plate and oil pan first, because replacement needs the transmission out. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Rear Main Seal - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - replacement is a transmission-out job, proven by leak evidence first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25913,26088,26356,26608,26722,26939]);
+], [25913,26088,26356,26608,26722,26939,27156]);
 RPF_REGISTER("g|2035", [
 {
 partId: 'wiper-linkage', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

@@ -257,5 +257,15 @@ rows: [
 { brand: 'Subaru', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> head gaskets ARE fitted (one per bank); the set number was not verified in this build - a head-gasket job is proven by leak/combustion-gas testing first, and the set contents are counted (intake/exhaust/valve seals) before ordering so nothing is double-bought. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1433-1437, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Head Gasket Set - 2013 Honda Accord 2.4L (HELD)',
+oemBrand: 'Honda', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a head gasket set IS fitted; its number/contents were not verified in this build - a head set is scoped only after a head job is proven necessary. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1456-1460). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26053,26543,26707,26924]);
+], [25866,26053,26543,26707,26924,27141]);
