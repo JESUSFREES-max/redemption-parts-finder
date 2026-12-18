@@ -41,4 +41,7 @@ jobs:
           git config user.email "pricing@redemption.invalid"
           git add amazon-prices.json live-pricing/amazon-prices.json live-pricing/asins.json
           git commit -m "Amazon prices refresh $(date -u +%FT%TZ)" || echo "no changes"
-          git push
+          # Push race: other jobs push to main during the fetch; rebase the
+          # prices-only commit and retry (-X theirs: the fresh fetch wins
+          # conflicts in the generated price JSONs it alone touches).
+          git push || { git pull --rebase -X theirs origin main && git push; } || { git rebase --abort 2>/dev/null || true; sleep 30; git pull --rebase -X theirs origin main && git push; }
