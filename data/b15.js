@@ -927,8 +927,18 @@ rows: [
 { brand: 'Lexus', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pan joint on this engine family is likewise normally an FIPG-sealed joint rather than a cut gasket, but that call was not verified for the US 2011 RX 450h in a primary source read in this build, so no gasket or sealant number is printed - confirm the joint type by VIN / factory manual before ordering a gasket that may not exist for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Oil Pan Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan seal form for this engine (formed gasket vs liquid sealant) was not verified in a primary source read in this build, so no form or number is printed - confirm on the car; a pan leak is distinguished from the drain plug gasket and rear seal first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25865,26542]);
+], [25865,26542,26706]);
 RPF_REGISTER("g|2051", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

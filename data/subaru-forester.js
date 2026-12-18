@@ -1473,5 +1473,505 @@ rows: [
 { brand: 'Subaru spec', part: 'Hybrid sizes carried from the gas car\'s table, see companion — 35 psi front, 33 psi rear cold (Premium & Limited Hybrid)', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Pressures verified for 2026 in Subaru\'s official Getting Started Guide, read first-hand this run:</b> its tire table prints a separate <b>Hybrid Premium & Limited row at 35 psi front / 33 psi rear</b> (temporary spare 60 psi) — HIGHER than the standard car\'s 33/32, so never inflate a Hybrid to the gas car\'s figures on habit. <b>Sizes carried, stated plainly:</b> the guide prints no tire sizes, and the Hybrid book\'s tire page was not paged; Subaru media\'s Hybrid specifications list <b>235/50R19 on the Sport and Touring Hybrid</b> (19-inch wheels) — the Premium and Limited Hybrid wheel/tire sizes are carried from the gas car\'s 2025-manual table (225/55R18 family) and labelled carried: read YOUR door-jamb placard, it is the final authority. Grey rows.'
+},
+{
+partId: 'timing-belt-kit', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Timing Belt Kit - 2017 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Timing Belt Kit - NOT EQUIPPED on the 2017 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Timing Belt Kit - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Timing Belt Kit - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no timing belt on this engine. The FB25 valvetrain is chain-driven DOHC - Subaru\'s own 2017 Forester specifications read \'Chain driven Double Overhead\' camshafts with automatic tensioners - so there is no belt and no belt kit to replace on a schedule. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Timing Chain - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chains ARE fitted (chain-driven DOHC per Subaru\'s 2017 specifications); the chain number for this car was not verified in this build - a chain is replaced on measured stretch / guide wear / noise evidence, not on a mileage guess, and is ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Timing Chain Kit - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain job on this engine is chains plus guides, tensioners and sprockets as the wear evidence dictates; no kit number was verified in this build, so no kit is printed - the job is scoped from inspection first, then ordered by VIN as one matched set. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Timing Chain Tensioner - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> automatic chain tensioners ARE fitted (Subaru 2017 specifications: chain-driven camshafts with automatic tensioners); their numbers were not verified in this build - a tensioner fault is confirmed by rattle / chain slack evidence before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Engine Mount - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted (the flat-four sits on left/right mounts plus a pitch stopper); their numbers and forms were not verified in this build - a failed mount is confirmed by movement / torn rubber inspection, then ordered by position and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Valve Cover Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve (rocker) cover gaskets ARE fitted, left and right banks on the boxer; their numbers were not verified in this build - on an FB engine an oil leak at the cover is distinguished from the cam carrier / timing cover leaks first, then the correct bank\'s gasket is ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Engine Valve Springs - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Engine Valve Springs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Engine Valve Springs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve springs ARE fitted (four valves per cylinder, DOHC); their number was not verified in this build - valve springs are an engine-out / head-work part on this car, ordered by VIN when a head job actually calls for them. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Camshaft Position Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> camshaft position sensor(s) ARE fitted for the AVCS variable valve timing; their number and count/positions were not verified in this build - a sensor is condemned on its code plus signal testing, never on the code alone, then ordered by bank/position and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Crankshaft Position Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft position sensor IS fitted; its number was not verified in this build - confirm power, ground and signal before replacing, then order by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Coolant Temperature Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an engine coolant temperature sensor IS fitted and feeds both the gauge and the fuel/ignition control; its number was not verified in this build - test its resistance against temperature before replacing. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Knock Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> knock sensor(s) ARE fitted on the block; their number was not verified in this build - a knock sensor code is checked for wiring and actual knock cause before a sensor is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Mass Air Flow Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted in the intake tract (this tree\'s first MAF listing; the Fuel System MAF entry is the same hardware under its second listing); its number was not verified in this build - clean and test before replacing, and check for intake leaks first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Timing Cover Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the FB25 timing cover is a sealed cover (the timing-cover / cam-carrier seep is the known oil-leak watch item on this engine family); whether this car\'s cover seals with a formed gasket or liquid sealant only, and in what form, was not verified in a primary source read in this build, so no gasket form or number is printed - confirm the seal form on the actual cover before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Oil Pan Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Oil Pan Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pan seal form for this engine (formed gasket vs liquid sealant) was not verified in a primary source read in this build, so no form or number is printed - confirm on the car; a pan leak is distinguished from the drain plug gasket and rear seal first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Head Gasket Set - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Head Gasket Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Head Gasket Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> head gaskets ARE fitted, one per bank on the boxer; no set number was verified in this build - a head gasket job on an FB is diagnosed by test evidence (not assumed from any coolant loss), and the full set contents are counted before teardown, then ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Intake Manifold Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> intake manifold gaskets/seals ARE fitted; their number and form were not verified in this build - an intake leak is smoke-tested to the exact seal before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Turbocharger - 2017 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Turbocharger - NOT EQUIPPED on the 2017 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Turbocharger - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Turbocharger - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no turbocharger on this car. The 2017 Forester 2.5i\'s FB25 is non-turbo per the owner\'s manual engine table (FB25 \'2.5 L, DOHC, non-turbo\'); the turbocharger belongs to the separate 2.0XT\'s FA20 engine, a different car in this model line. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Diverter Valve (Turbo Bypass) - 2017 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2017 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no diverter / turbo bypass valve on this car, because there is no turbocharger on the 2.5i FB25 (see the turbocharger entry in this batch). The bypass valve exists only on the 2.0XT turbo engine. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'PCV Valve - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted and is a real oil-consumption / leak watch item on this engine; its number for the 2017 car was not verified in this build (the verified 11810AA200 record in this catalog is scoped 2019 only and is NOT extended to 2017 here), so no number is printed - order by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Purge Control Valve - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted; its number was not verified in this build - an EVAP code is smoke / signal tested to purge vs vent valve before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'EVAP Canister - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'EVAP Canister - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'EVAP Canister - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP charcoal canister IS fitted; its number was not verified in this build - a canister is condemned on leak / saturation evidence, not on an EVAP code alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Canister Close Valve - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close (vent) valve IS fitted with the EVAP system; its number was not verified in this build - test the valve electrically and for debris blockage before replacing. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'PCV Hose - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'PCV Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'PCV Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> PCV / breather hoses ARE fitted; their molded forms and numbers were not verified in this build - a split hose is matched by its shape on the car, never cut from bulk hose where a molded bend is required. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Crankshaft Position Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Crankshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the tree\'s second listing of the crankshaft position sensor - the same hardware as the Engine crankshaft position sensor entry in batch 1413; no separate number is printed here, so the sensor is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Camshaft Position Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Camshaft Position Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the tree\'s second listing of the camshaft position sensor - the same hardware as the Engine camshaft position sensor entry in batch 1413; no separate number is printed here. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Throttle Body Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Throttle Body Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a throttle body gasket/seal IS fitted at the electronic throttle body (ETC per Subaru\'s specifications); its number was not verified in this build - the seal is renewed when the throttle body is removed, ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Oil Filter Bracket Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Oil Filter Bracket Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the top-mounted oil filter bracket/cooler area seals ARE fitted on this engine; their form and number were not verified in this build - an oil leak at the filter base is confirmed by cleaning and re-inspection first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Oil Cooler Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this 2.5i carries a separate engine oil cooler with its own gasket, versus the filter-bracket sealing covered in the previous entry, was not verified in a primary source read in this build, so no cooler gasket form or number is printed - confirm the hardware on the car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Crankshaft Front Seal - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted behind the crank pulley; its number was not verified in this build - a front leak is distinguished from timing-cover seepage by cleaning and dye/inspection before the seal is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Rear Main Seal - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Rear Main Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Rear Main Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a rear main seal IS fitted; its number was not verified in this build - a rear leak is distinguished from the separator plate / access plug seep known on Subaru flat-fours before an engine-out seal job is sold. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Radiator - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted (CVT cars also route transmission cooling through it - confirm the car\'s transmission form); its number was not verified in this build - a radiator is ordered by VIN and transmission form, never as a generic core. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Hybrid Inverter Radiator - 2017 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2017 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Hybrid Inverter Radiator - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no hybrid inverter radiator on this car. The 2017 Forester 2.5i is a gasoline-only car (FB25, no hybrid system in this model year line), so there is no inverter and no inverter cooling circuit. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Water Pump - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a water pump IS fitted, driven in the accessory/timing area of the FB25; its number and exact drive form were not verified in this build - a pump fault is confirmed by leak / bearing / circulation evidence before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Auxiliary Water Pump - 2017 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Auxiliary Water Pump - NOT EQUIPPED on the 2017 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Auxiliary Water Pump - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no auxiliary electric water pump on this car. Cooling circulation is by the engine\'s single mechanical water pump; auxiliary pumps belong to hybrid / turbo intercooler circuits this 2.5i does not have. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Intercooler Water Pump - 2017 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Intercooler Water Pump - NOT EQUIPPED on the 2017 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Intercooler Water Pump - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no intercooler water pump on this car, because there is no intercooler: the 2.5i FB25 is non-turbo (owner\'s manual engine table). The intercooler belongs to the 2.0XT turbo engine. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Intercooler Coolant - 2017 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Intercooler Coolant - NOT EQUIPPED on the 2017 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Intercooler Coolant - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Intercooler Coolant - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no intercooler coolant on this car - no intercooler circuit exists on the non-turbo 2.5i (see the intercooler water pump entry in this batch). The only engine coolant is SUBARU Super Coolant in the main circuit. Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Inverter Water Pump - 2017 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Inverter Water Pump - NOT EQUIPPED on the 2017 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Inverter Water Pump - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Inverter Water Pump - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there is no inverter water pump on this car - there is no hybrid inverter on the gasoline-only 2017 Forester 2.5i (see the inverter radiator entry in this batch). Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Thermostat - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number and opening temperature were not verified in a primary source read in this build, so neither is printed - an overheating / slow-warm complaint is tested before the thermostat is condemned. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Upper Radiator Hose - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted, molded to this car; its number was not verified in this build - match by shape on the car and order by VIN, never from bulk hose. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Radiator Hoses - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the combined radiator-hose entry: the upper and lower hoses carry their own entries in this batch group; no combined hose set number is printed - each hose is matched by its position and molded shape. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Lower Radiator Hose - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted, molded to this car; its number was not verified in this build - match by shape and order by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Cooling Fan - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric cooling fan(s) with shroud ARE fitted; their numbers and single/dual form for this car were not verified in this build - a fan fault is diagnosed to motor vs relay vs control signal before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Inverter Coolant Hoses - 2017 Subaru Forester 2.5L FB25 (NOT EQUIPPED)',
+oemBrand: 'Subaru', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2017 Forester 2.5i',
+rows: [
+{ brand: 'Subaru', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Inverter Coolant Hoses - NOT EQUIPPED on the 2017 Forester 2.5i', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> there are no inverter coolant hoses on this car - there is no hybrid inverter cooling circuit on the gasoline-only 2017 Forester 2.5i (see batch 1416). Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Radiator Core Support - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator core support IS fitted as body structure; its number was not verified in this build - it is a collision/structure part ordered by VIN, not a wear part. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Radiator Cap - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator cap IS fitted (the manual\'s engine-compartment overview names the radiator cap and the separate coolant reservoir); its pressure rating and number were not verified in a primary source read in this build, so neither is printed - match the rating on the old cap exactly. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Coolant Reservoir - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir (overflow) tank IS fitted; its number was not verified in this build - a cracked tank is confirmed by its leak, and the level is always read on the reservoir marks with the engine cold. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Coolant Flange - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this engine uses a separate coolant flange / outlet housing in the form this part type assumes, versus cast passages on the engine, was not verified in a primary source read in this build, so no flange form or number is printed - confirm the hardware on the car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Coolant Flange O-Ring - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the seal for any coolant flange/outlet on this engine follows the flange hardware itself (previous entry); its form and size were not verified in this build, so no size is printed - match the removed seal exactly. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Coolant Pipe - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coolant pipe / crossover plumbing IS fitted between the engine and radiator/heater circuits; its form and number were not verified in this build - a pipe leak is located by pressure test, then the exact section is ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Coolant Temp Sensor Seal & Clip - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the coolant temperature sensor\'s seal/clip form was not verified in a primary source read in this build, so no size or form is printed - the sensor entry is in batch 1413; match the seal off the removed sensor. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [94,95,96,97,156,459,460,461,462,4395,4396,4397,4398,4399,4400,4401,4402,4403,4404,4405,4406,4407,4408,4409,4410,4411,4412,4413,4414,7152,7153,7154,7155,7156,7157,7158,7159,7160,7161,7162,7163,7164,7165,7166,7167,7168,7169,7170,7171,8187,8188,8189,8190,8191,8192,8193,8194,8195,8196,8197,8198,8199,8200,8201,8202,8203,8204,8205,8206,8207,12075,12076,12077,12078,12079,12080,12081,12082,12083,12084,12085,12086,12087,12088,12089,12090,12091,12092,12093,12094,12095,12096,12097,12098,16376,16377,16378,16379,16380,16381,16382,16383,17385,17386,17387,17388,17389,17390,17391,17392,17393,17394,17395,17396,17397,17398,17399,17400,17401,17402,17403,17404,17405,17406,17407,17408,17409,17410,17411,17412,17413,17414,17415,17416,17417,17418,17419,17420,17421,17422,17423,17424,17425]);
+], [94,95,96,97,156,459,460,461,462,4395,4396,4397,4398,4399,4400,4401,4402,4403,4404,4405,4406,4407,4408,4409,4410,4411,4412,4413,4414,7152,7153,7154,7155,7156,7157,7158,7159,7160,7161,7162,7163,7164,7165,7166,7167,7168,7169,7170,7171,8187,8188,8189,8190,8191,8192,8193,8194,8195,8196,8197,8198,8199,8200,8201,8202,8203,8204,8205,8206,8207,12075,12076,12077,12078,12079,12080,12081,12082,12083,12084,12085,12086,12087,12088,12089,12090,12091,12092,12093,12094,12095,12096,12097,12098,16376,16377,16378,16379,16380,16381,16382,16383,17385,17386,17387,17388,17389,17390,17391,17392,17393,17394,17395,17396,17397,17398,17399,17400,17401,17402,17403,17404,17405,17406,17407,17408,17409,17410,17411,17412,17413,17414,17415,17416,17417,17418,17419,17420,17421,17422,17423,17424,17425,26693,26694,26695,26696,26697,26698,26699,26700,26701,26702,26703,26704,26705,26706,26707,26708,26709,26710,26711,26712,26713,26714,26715,26716,26717,26718,26719,26720,26721,26722,26723,26724,26725,26726,26727,26728,26729,26730,26731,26732,26733,26734,26735,26736,26737,26738,26739,26740,26741,26742]);

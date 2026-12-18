@@ -848,8 +848,18 @@ rows: [
 { brand: 'Lexus', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> knock (knock control) sensors ARE fitted - one per bank on the V6, mounted on the cylinder block under the intake manifold, so bank 1 vs bank 2 access and the sub-harness matter to the job even where the sensors themselves match. Knock-sensor numbers circulating for Lexus V6s in aftermarket cross-references and marketplace listings span several different 89615-family numbers for different engines and generations, they do not agree on one number for the 2011 RX 450h, and no Lexus dealer catalog page tying a knock sensor number to this car was read in this build, so no number is printed rather than guessed. Confirm bank, check the sensor sub-harness before condemning a sensor, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Knock Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Knock Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Knock Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> knock sensor(s) ARE fitted on the block; their number was not verified in this build - a knock sensor code is checked for wiring and actual knock cause before a sensor is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25907,26049,26310,26491]);
+], [25907,26049,26310,26491,26703]);
 RPF_REGISTER("g|1977", [
 {
 partId: 'timing-cover-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -880,5 +890,15 @@ rows: [
 { brand: 'Lexus', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the timing (chain) cover on the 2GR-FXE is a sealed cover joint; Toyota/Lexus practice on this engine family is formed-in-place gasket (FIPG) sealant for this joint rather than a cut gasket, but the exact sealant/gasket call for the US 2011 RX 450h was not verified in a primary source read in this build, so no number and no settled FIPG claim is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Timing Cover Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Timing Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the FB25 timing cover is a sealed cover (the timing-cover / cam-carrier seep is the known oil-leak watch item on this engine family); whether this car\'s cover seals with a formed gasket or liquid sealant only, and in what form, was not verified in a primary source read in this build, so no gasket form or number is printed - confirm the seal form on the actual cover before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25910,26344,26541]);
+], [25910,26344,26541,26705]);

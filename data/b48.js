@@ -420,8 +420,18 @@ rows: [
 { brand: 'Lexus', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> engine mounts ARE fitted, but there is no one engine-mount number for a 2011 RX 450h - the powertrain sits on multiple mounts that split by POSITION (front, rear and side engine mounts plus the transaxle-side mounting), and the hybrid powertrain mounting differs from the gasoline RX 350 even in the same model year, so RX 350 mount numbers must not be carried over to this hybrid. No Lexus dealer catalog page tying a mount number for any position to the US 2011 RX 450h 2GR-FXE was read in this build, so no number is printed rather than guessed. Confirm the exact mount position and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Engine Mount - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> engine mounts ARE fitted (the flat-four sits on left/right mounts plus a pitch stopper); their numbers and forms were not verified in this build - a failed mount is confirmed by movement / torn rubber inspection, then ordered by position and VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26043,26304,26486]);
+], [25859,26043,26304,26486,26697]);
 RPF_REGISTER("g|2041", [
 {
 partId: 'pcv-valve', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -452,5 +462,15 @@ rows: [
 { brand: 'Lexus', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a PCV (ventilation) valve IS fitted on the 2GR-FXE - it threads into a cylinder head cover and meters crankcase vapour into the intake; a stuck valve is a known vacuum-leak / crankcase-pressure suspect on this engine family, and Lexus repair guidance for cold-start misfire complaints on the 2011-2015 RX 450h treats PCV condition as part of the diagnosis. A specific PCV number for this car circulates in repair-blog part callouts, and several different 12204-family ventilation-valve numbers circulate for Toyota/Lexus V6s generally - all of those are secondary sources, they were not read on a Lexus dealer catalog page tying a number to the US 2011 RX 450h in this build, so no number is printed rather than guessed. Match the number off the valve being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'PCV Valve - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'PCV Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'PCV Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a PCV valve IS fitted and is a real oil-consumption / leak watch item on this engine; its number for the 2017 car was not verified in this build (the verified 11810AA200 record in this catalog is scoped 2019 only and is NOT extended to 2017 here), so no number is printed - order by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26057,26309,26492]);
+], [26057,26309,26492,26711]);

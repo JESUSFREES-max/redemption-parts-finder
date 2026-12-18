@@ -894,5 +894,15 @@ rows: [
 { brand: 'Lexus', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a pressure cap IS fitted on this car, and the sealing arrangement needs care: the Lexus RX 450h Owners Manual coolant sections warn never to remove the coolant reservoir cap while the engine and hybrid system are hot because the cooling system may be under pressure, and the manual directs checking the engine/power control unit coolant reservoir caps when coolant drops - this car carries capped reservoirs for BOTH loops (engine and power control unit), so engine-loop and inverter-loop caps are separate service items and a cap from one loop or from another Toyota/Lexus model must not be assumed to fit the other. Cap numbers circulating in secondary/marketplace sources for this generation were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number, or a pressure rating, to the US 2011 RX 450h in this build, so no number and no pressure rating is printed. Confirm which loop the cap is for, and confirm by VIN, before ordering; never open either cap hot. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Radiator Cap - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator cap IS fitted (the manual\'s engine-compartment overview names the radiator cap and the separate coolant reservoir); its pressure rating and number were not verified in a primary source read in this build, so neither is printed - match the rating on the old cap exactly. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26065,26312,26496]);
+], [26065,26312,26496,26737]);

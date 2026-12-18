@@ -1174,8 +1174,18 @@ rows: [
 { brand: 'Lexus', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> timing chain tensioners ARE fitted, plural - the 2GR-FXE uses a No. 1 tensioner for the primary chain and separate tensioners for the secondary (per-bank) chains, and they are not interchangeable. Toyota\'s own catalog pages for No. 1 and No. 3 chain tensioner assemblies were read in full in this build, but the page text read ties none of those tensioner numbers to the US 2011 RX 450h, and no Lexus dealer catalog page tying a tensioner number to this car was read, so no number is printed rather than guessed. Confirm which tensioner (primary vs bank secondary) is being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Timing Chain Tensioner - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Timing Chain Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> automatic chain tensioners ARE fitted (Subaru 2017 specifications: chain-driven camshafts with automatic tensioners); their numbers were not verified in this build - a tensioner fault is confirmed by rattle / chain slack evidence before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25945,26042,26303,26485]);
+], [25945,26042,26303,26485,26696]);
 RPF_REGISTER("g|2006", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

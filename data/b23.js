@@ -671,5 +671,15 @@ rows: [
 { brand: 'Lexus', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an EVAP purge control (vacuum switching) valve IS fitted - the car carries a full evaporative-emissions system - but its exact valve and number for the US 2011 RX 450h were not verified in a primary source read in this build, so none is printed; an EVAP code is diagnosed to the valve/canister by the factory procedure, not by ordering a generic Toyota purge valve. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Purge Control Valve - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Purge Control Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Purge Control Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an EVAP purge control valve IS fitted; its number was not verified in this build - an EVAP code is smoke / signal tested to purge vs vent valve before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26058,26348,26547]);
+], [26058,26348,26547,26712]);

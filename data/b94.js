@@ -649,8 +649,18 @@ rows: [
 { brand: 'Lexus', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an upper radiator hose IS fitted in the ENGINE cooling loop - in Toyota/Lexus catalogue language this is Radiator Hose No. 1, the moulded hose carrying hot coolant from the engine water outlet to the top of the engine radiator, within the Toyota EPC Radiator & Water Outlet group (1603) for this car; the Lexus RX 450h Owners Manual coolant-check text directs visually checking the radiators and hoses. It is an engine-loop hose only - the inverter loop uses its own separate, smaller cooling hoses, which are different parts and are not this hose. Upper-hose numbers circulating in secondary/aftermarket sources, including hose numbers for other Lexus V6 models that share the hose-number family, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm by VIN before ordering, and replace the hose clamps if they are deformed or corroded. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Upper Radiator Hose - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an upper radiator hose IS fitted, molded to this car; its number was not verified in this build - match by shape on the car and order by VIN, never from bulk hose. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25869,26062,26314,26499]);
+], [25869,26062,26314,26499,26731]);
 RPF_REGISTER("g|1975", [
 {
 partId: 'shift-cable', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

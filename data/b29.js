@@ -602,5 +602,15 @@ rows: [
 { brand: 'Lexus', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> electric cooling fans ARE fitted - there is no engine-driven fan clutch on this car. The Lexus RX 450h Owners Manual engine-compartment list names Electric cooling fans, and the 2011 RX 450h Service Manual (Operation CHARM, DTC P0A93-346) names the cooling fan as one of the monitored components of the independent inverter cooling system as well as serving the engine radiator/condenser stack. Lexus catalogues the fan blade, the fan motor and the shroud/assembly as separate parts, and secondary sources split this generation further by towing equipment, so there is no one cooling-fan number for this entry. Fan, motor and shroud numbers circulating in secondary/aftermarket sources were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm whether the blade, the motor or the complete shroud assembly is being replaced, and confirm by VIN, before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Cooling Fan - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> electric cooling fan(s) with shroud ARE fitted; their numbers and single/dual form for this car were not verified in this build - a fan fault is diagnosed to motor vs relay vs control signal before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25871,26064,26375,26498]);
+], [25871,26064,26375,26498,26734]);

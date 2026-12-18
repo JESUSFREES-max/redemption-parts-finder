@@ -812,5 +812,15 @@ rows: [
 { brand: 'Lexus', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a lower radiator hose IS fitted in the ENGINE cooling loop - in Toyota/Lexus catalogue language this is Radiator Hose No. 2, the moulded hose returning cooled coolant from the bottom of the engine radiator toward the engine water inlet, within the Toyota EPC Radiator & Water Outlet group (1603) for this car; the Lexus RX 450h Owners Manual coolant-check text directs visually checking the radiators and hoses. Upper (No. 1) and lower (No. 2) hoses are different moulded shapes and do not interchange, and neither is an inverter-loop hose - the inverter loop uses its own separate, smaller cooling hoses. Lower-hose numbers circulating in secondary/aftermarket sources, including hose numbers for other Lexus V6 models that share the hose-number family, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed. Confirm by VIN before ordering, and replace the hose clamps if they are deformed or corroded. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Lower Radiator Hose - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a lower radiator hose IS fitted, molded to this car; its number was not verified in this build - match by shape and order by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25870,26063,26315,26500]);
+], [25870,26063,26315,26500,26733]);

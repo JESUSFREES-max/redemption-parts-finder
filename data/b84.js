@@ -972,8 +972,18 @@ rows: [
 { brand: 'Lexus', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant reservoirs ARE fitted - but there is no one reservoir on this car, there are TWO, one per cooling loop, and they are different parts: the Lexus RX 450h Owners Manual engine-compartment list names the Engine coolant reservoir and the Power control unit coolant reservoir as separate items, each with its own reservoir cap and its own FULL/LOW lines, and the manual checks and fills the two reservoirs separately. The engine reservoir serves the engine loop; the power control unit (inverter) reservoir serves the independent inverter loop. Reservoir numbers circulating in secondary sources, including dual-chamber tank claims for other Lexus hybrids, were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, so no number is printed for either tank. Confirm which loop the tank is for, and confirm by VIN, before ordering - the two tanks do not interchange. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - the primary sources read split this part into two loop-specific tanks, so no single number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Coolant Reservoir - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a coolant reservoir (overflow) tank IS fitted; its number was not verified in this build - a cracked tank is confirmed by its leak, and the level is always read on the reservoir marks with the engine cold. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25868,26066,26313,26497]);
+], [25868,26066,26313,26497,26738]);
 RPF_REGISTER("g|2073", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -994,5 +1004,15 @@ rows: [
 { brand: 'Lexus', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a crankshaft front (timing-cover) seal IS fitted behind the crank pulley; its number was not verified in this build - a front-seal leak on this hybrid is confirmed by inspection with the covers off, then ordered by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Crankshaft Front Seal - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Crankshaft Front Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted behind the crank pulley; its number was not verified in this build - a front leak is distinguished from timing-cover seepage by cleaning and dye/inspection before the seal is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26355,26607]);
+], [26355,26607,26721]);

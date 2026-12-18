@@ -1318,8 +1318,18 @@ rows: [
 { brand: 'Lexus', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the timing components themselves ARE fitted (chains, tensioners, guides and sprockets - see the timing-chain and timing-chain-tensioner entries), but Lexus/Toyota catalogue those components INDIVIDUALLY, and no Lexus dealer catalog page offering a single Lexus timing-chain-kit part number for the US 2011 RX 450h was read in this build. Complete kits sold for this engine are aftermarket assemblies whose contents differ from kit to kit (some include VVT sprockets, some do not; some include the oil-pump drive chain, some do not), and aftermarket kit guides disagree with each other about what the correct kit contains - so no kit number from a secondary source is printed. Build the parts list component by component from the Lexus catalog by VIN, or compare any aftermarket kit\'s contents line by line against that list before ordering. Held honestly: no kit number for this car was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Timing Chain Kit - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a timing chain job on this engine is chains plus guides, tensioners and sprockets as the wear evidence dictates; no kit number was verified in this build, so no kit is printed - the job is scoped from inspection first, then ordered by VIN as one matched set. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25944,26041,26302,26484]);
+], [25944,26041,26302,26484,26695]);
 RPF_REGISTER("g|2019", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1372,5 +1382,15 @@ rows: [
 { brand: 'Lexus', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a canister close / vent valve function IS fitted as part of this car\'s EVAP leak-detection system; whether it is serviced separately from the canister on the US 2011 RX 450h, and under what number, was not verified in this build, so none is printed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Canister Close Valve - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Canister Close Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Canister Close Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a canister close (vent) valve IS fitted with the EVAP system; its number was not verified in this build - test the valve electrically and for debris blockage before replacing. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26080,26349,26549]);
+], [26080,26349,26549,26714]);

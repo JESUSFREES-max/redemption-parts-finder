@@ -709,5 +709,15 @@ rows: [
 { brand: 'Lexus', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a thermostat IS fitted in the ENGINE cooling loop of the 2GR-FXE V6 - it is the engine coolant temperature control valve in the water inlet/outlet path covered by the Toyota EPC Radiator & Water Outlet group (1603) for this car. The inverter loop has no thermostat of its own in the sources read - do not look for a second, inverter-side thermostat. Thermostat numbers and opening-temperature cross-references circulating in aftermarket/secondary charts cover many different Toyota/Lexus engines and generations at once and were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h 2GR-FXE in this build, so no number and no opening temperature is printed. Confirm by VIN before ordering, and order the inlet gasket/seal for the joint being opened at the same time. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Thermostat - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a thermostat IS fitted; its number and opening temperature were not verified in a primary source read in this build, so neither is printed - an overheating / slow-warm complaint is tested before the thermostat is condemned. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [20680,25852,26061,26293,26495]);
+], [20680,25852,26061,26293,26495,26730]);

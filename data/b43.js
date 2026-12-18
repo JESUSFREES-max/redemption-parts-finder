@@ -643,8 +643,18 @@ rows: [
 { brand: 'Lexus', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> valve cover gaskets ARE fitted - one per cylinder-head cover - but the V6 has TWO banks and the bank 1 and bank 2 cover gaskets are different parts, and the job also involves the spark-plug tube seals, which Lexus catalogue separately. The only application list read in this build that names the 2010-2015 RX 450h for a valve cover gasket set is an aftermarket maker\'s (Fel-Pro) list for its own set - that verifies an aftermarket set exists, not a Lexus part number - and no Lexus dealer catalog page tying a Lexus gasket number for either bank to the US 2011 RX 450h was read, so no number is printed rather than guessed. Confirm bank (front vs rear cover) and whether tube seals are included, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Valve Cover Gasket - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> valve (rocker) cover gaskets ARE fitted, left and right banks on the boxer; their numbers were not verified in this build - on an FB engine an oil leak at the cover is distinguished from the cam carrier / timing cover leaks first, then the correct bank\'s gasket is ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25860,26044,26305,26487]);
+], [25860,26044,26305,26487,26698]);
 RPF_REGISTER("g|2055", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

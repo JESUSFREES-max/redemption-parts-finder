@@ -535,8 +535,18 @@ rows: [
 { brand: 'Lexus', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an engine radiator IS fitted - it is the heat exchanger for the ENGINE cooling loop only. The Lexus RX 450h Owners Manual engine-compartment list names the Radiator as its own item, separate from the Power control unit coolant radiator, and the Toyota EPC for this car (US catalogue 521430, GYL1#) carries a Radiator & Water Outlet group (1603). Do not confuse it with the smaller inverter radiator in the separate power control unit loop - the two radiators are different parts and do not interchange. Radiator numbers circulating in secondary/aftermarket sources for the 2010-2015 RX 450h were not read on a Lexus dealer catalog page or a parts.lexus.com page tying a number to the US 2011 RX 450h in this build, and radiator fitment on this generation also splits by build/towing equipment in secondary sources, so no number is printed. Confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Radiator - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a radiator IS fitted (CVT cars also route transmission cooling through it - confirm the car\'s transmission form); its number was not verified in this build - a radiator is ordered by VIN and transmission form, never as a generic core. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11086,12146,12180,25853,26059,26311,26493]);
+], [11086,12146,12180,25853,26059,26311,26493,26723]);
 RPF_REGISTER("g|1186", [
 {
 partId: 'transmission-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,

@@ -847,5 +847,15 @@ rows: [
 { brand: 'Lexus', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a timing chain IS fitted - the 2GR-FXE in this car is chain-driven (a primary No. 1 chain plus secondary chains to the camshafts on each bank), NOT belt-driven; do not carry timing parts over from the earlier RX 400h hybrid, whose 3MZ-FE used a timing belt - that is a different engine and a different car. Toyota\'s own catalog page for a 2GR-family No. 1 chain sub-assembly was read in full in this build, but the page text read ties no chain number to the US 2011 RX 450h, and no Lexus dealer catalog page tying a chain number to this car was read, so no number is printed rather than guessed. The No. 1 chain and the per-bank secondary chains are different parts - confirm which chain is being replaced and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Lexus service bulletins L-SB-0127-11 Rev2 and L-SB-0155-11 Rev1, Toyota OEM catalog pages at autoparts.toyota.com, and Lexus dealer catalog searches via parts.lexus.com). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Timing Chain - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Timing Chain - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Timing Chain - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> timing chains ARE fitted (chain-driven DOHC per Subaru\'s 2017 specifications); the chain number for this car was not verified in this build - a chain is replaced on measured stretch / guide wear / noise evidence, not on a mileage guess, and is ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25943,26040,26301,26483]);
+], [25943,26040,26301,26483,26694]);

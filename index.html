@@ -705,6 +705,7 @@ var CATEGORIES = [
 // First user: C-HR rear brake pads (build-date split, both pads verified
 // from Toyota's Fast Moving Parts Catalog: 04466-10010 to 05/2018
 // production, 04466-F4010 from 06/2018, Japan-built ZGX10).
+var RPF_BUILD = 'fbb9c5446d3f';
 var VERIFIED = [];
 // ================= ON-DEMAND CATALOG (page split, 2026-12-17) =================
 // The catalog no longer rides inside this page. Each vehicle's entries
@@ -755,7 +756,7 @@ RPF_PENDING[key] = cb ? [cb] : [];
 var file = RPF_MANIFEST[key];
 if (!file) { RPF_REGISTER(key, []); return; }
 var s = document.createElement('script');
-s.src = file;
+s.src = file + '?v=' + RPF_BUILD;
 s.onerror = function () { RPF_REGISTER(key, []); };
 (document.head || document.documentElement).appendChild(s);
 }
@@ -773,7 +774,7 @@ if (RPF_PART_DEPS) { cb(); return; }
 if (RPF_PD_PENDING) { RPF_PD_PENDING.push(cb); return; }
 RPF_PD_PENDING = [cb];
 var s = document.createElement('script');
-s.src = 'data/part-deps.js';
+s.src = 'data/part-deps.js?v=' + RPF_BUILD;
 s.onerror = function () { RPF_PART_DEPS_REGISTER({}); };
 (document.head || document.documentElement).appendChild(s);
 }
@@ -819,7 +820,7 @@ if (RPF_PN_INDEX) { cb(); return; }
 if (RPF_PN_PENDING) { RPF_PN_PENDING.push(cb); return; }
 RPF_PN_PENDING = [cb];
 var s = document.createElement('script');
-s.src = 'data/pn-index.js';
+s.src = 'data/pn-index.js?v=' + RPF_BUILD;
 s.onerror = function () { RPF_PN_REGISTER({}); };
 (document.head || document.documentElement).appendChild(s);
 }

@@ -476,5 +476,15 @@ rows: [
 { brand: 'Lexus', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted - Lexus calls it the MASS AIR FLOW METER SUB-ASSEMBLY, a hot-wire (heated platinum wire) sensor in the intake tract, and the factory service manual material read in this build (P0102/P0103, 2GR-FXE ENGINE CONTROL: SFI SYSTEM) describes it in those terms: it measures the air flowing through the throttle valve and the ECM uses it to set fuel injection time and air-fuel ratio. No Lexus dealer catalog page or Denso catalog page tying a MAF number to the US 2011 RX 450h was read in this build - the 22204-series numbers in aftermarket listings for this car disagree with each other (different listings quote different 22204 numbers for the same application), so none is printed. Try MAF cleaning and the manual\'s circuit checks before replacing, and confirm by VIN before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota/Denso source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM). Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Mass Air Flow Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Mass Air Flow Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted in the intake tract (this tree\'s first MAF listing; the Fuel System MAF entry is the same hardware under its second listing); its number was not verified in this build - clean and test before replacing, and check for intake leaks first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26343,26517]);
+], [26343,26517,26704]);
