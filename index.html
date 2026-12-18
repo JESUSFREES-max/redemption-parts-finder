@@ -119,6 +119,7 @@ background: #ffffff; color: #0f2439; cursor: pointer;
 .part-btn.selected { background: #0f2439; color: #ffffff; border-color: #0f2439; border-bottom: 3px solid #b48327; }
 .part-btn .incat { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: #dcfce7; color: #166534; font-size: 11px; font-weight: 800; vertical-align: 1px; }
 .part-btn .incat[hidden] { display: none !important; }
+.part-btn .incat.nocat { background: #e2e8f0; color: #475569; }
 select option.cov { color: #14532d; font-weight: 700; background-color: #86efac; }
 select.covsel { background-color: #dcfce7; color: #14532d; font-weight: 700; border-color: #16a34a; }
 .pname-wrap { padding: 12px 16px 2px; }
@@ -127,6 +128,7 @@ select.covsel { background-color: #dcfce7; color: #14532d; font-weight: 700; bor
 .pname-row:hover { border-color: #b48327; }
 .pname-row .pname-cat { color: #64748b; font-weight: 600; font-size: 12px; margin-left: 6px; }
 .pname-row .incat { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: #dcfce7; color: #166534; font-size: 11px; font-weight: 800; }
+.pname-row .incat.nocat { background: #e2e8f0; color: #475569; }
 .pname-none { margin-top: 8px; font-size: 13px; color: #64748b; }
 .part-btn.has-entry { border-color: #16a34a; background: #f0fdf4; }
 .part-btn.has-entry.selected { background: #0f2439; color: #ffffff; border-color: #0f2439; }
@@ -1671,38 +1673,72 @@ wrap.innerHTML = h;
 }
 
 // Step 2 guidance (De, 2026-11-24): when a vehicle is picked, parts that
-// HAVE a verified entry for it get a visible "\u2713 In catalog" tag and are
-// sorted to the top of their category. Parts without an entry stay listed
-// and tappable \u2014 a visitor is never locked out.
+// HAVE a verified entry for it get a visible tag and are sorted to the top
+// of their category. Parts without an entry stay listed and tappable \u2014 a
+// visitor is never locked out.
+// HONESTY RULE (De, 2026-12-17): green means GO \u2014 a live, buyable listing.
+// An entry whose rows are ALL "no listing yet" is in the catalog but NOT
+// buyable, so it wears the neutral grey pill ("In catalog \u2014 no listing
+// yet") and never the green "\u2713 In catalog" treatment or the green button.
+function entryHasLiveRow(e) {
+function anyLive(rows) {
+if (!rows) return false;
+for (var k = 0; k < rows.length; k++) {
+if (rows[k] && rows[k].url && !rows[k].nolisting) return true;
+}
+return false;
+}
+var i;
+if (anyLive(e.rows)) return true;
+if (e.qualifier && e.qualifier.options) {
+for (i = 0; i < e.qualifier.options.length; i++) {
+if (anyLive(e.qualifier.options[i].rows)) return true;
+}
+}
+if (e.dontforget) {
+for (i = 0; i < e.dontforget.length; i++) {
+if (anyLive(e.dontforget[i].rows)) return true;
+}
+}
+return false;
+}
 function refreshCatalogMarks() {
 var hasVehicle = !!(vehicle.year && vehicle.make && vehicle.model);
 var grids = document.querySelectorAll('.part-grid');
 for (var g = 0; g < grids.length; g++) {
 var grid = grids[g];
 var btns = grid.querySelectorAll('.part-btn');
-var marked = [], plain = [], n = 0;
+var liveMarked = [], catMarked = [], plain = [], n = 0;
 for (var i = 0; i < btns.length; i++) {
 var b = btns[i];
 var pid = b.getAttribute('data-part');
-var hit = false;
+var hit = false, liveHit = false;
 if (hasVehicle && pid) {
 for (var j = 0; j < VERIFIED.length; j++) {
-if (VERIFIED[j].partId === pid && vehicleMatches(VERIFIED[j])) { hit = true; break; }
+if (VERIFIED[j].partId === pid && vehicleMatches(VERIFIED[j])) {
+hit = true;
+if (entryHasLiveRow(VERIFIED[j])) { liveHit = true; break; }
+}
 }
 }
 var tag = b.querySelector('.incat');
-if (tag) tag.hidden = !hit;
-if (hit) { b.classList.add('has-entry'); marked.push(b); n++; }
-else { b.classList.remove('has-entry'); plain.push(b); }
+if (tag) {
+tag.hidden = !hit;
+if (liveHit) { tag.textContent = '\u2713 In catalog'; tag.classList.remove('nocat'); }
+else if (hit) { tag.textContent = 'In catalog \u2014 no listing yet'; tag.classList.add('nocat'); }
 }
-for (var m = 0; m < marked.length; m++) grid.appendChild(marked[m]);
+if (liveHit) { b.classList.add('has-entry'); liveMarked.push(b); n++; }
+else { b.classList.remove('has-entry'); if (hit) { catMarked.push(b); n++; } else { plain.push(b); } }
+}
+for (var m = 0; m < liveMarked.length; m++) grid.appendChild(liveMarked[m]);
+for (var c2 = 0; c2 < catMarked.length; c2++) grid.appendChild(catMarked[c2]);
 for (var p = 0; p < plain.length; p++) grid.appendChild(plain[p]);
 var det = grid.parentNode;
 if (det) {
 var cnt = det.querySelector('.count');
 if (cnt && cnt.getAttribute('data-orig')) {
 cnt.textContent = cnt.getAttribute('data-orig') +
-(hasVehicle && n ? ' \u00b7 ' + n + ' \u2713 in catalog for your vehicle' : '');
+(hasVehicle && n ? ' \u00b7 ' + n + ' in catalog for your vehicle' : '');
 }
 }
 }
@@ -2518,8 +2554,9 @@ if (scroll) document.getElementById('resultCard').scrollIntoView({ behavior: 'sm
 // ================= PART-NAME SEARCH (De, 2026-11-26) =================
 // Type a part's name in Step 2 and jump straight to it instead of
 // browsing the category lists. Matches the catalog's part-type names
-// only (nothing invented); a green mark shows when the picked vehicle
-// already has a verified entry for that part.
+// only (nothing invented); a mark shows when the picked vehicle already
+// has a verified entry for that part \u2014 green only when that entry has a
+// live buy row, neutral grey when it is catalog-only (De, 2026-12-17).
 function normPartName(s) {
 return String(s == null ? '' : s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 }
@@ -2557,10 +2594,13 @@ return;
 var h = '';
 for (var i = 0; i < hits.length; i++) {
 var p = PARTS[hits[i].id];
-var inCat = vehicle.make ? findPartEntries(hits[i].id).length > 0 : false;
+var pEntries = vehicle.make ? findPartEntries(hits[i].id) : [];
+var inCat = pEntries.length > 0;
+var inLive = false;
+for (var e2 = 0; e2 < pEntries.length; e2++) { if (entryHasLiveRow(pEntries[e2])) { inLive = true; break; } }
 h += '<button type="button" class="pname-row" onclick="pickPartByName(\'' + hits[i].id + '\')">' + esc(p.name) +
 '<span class="pname-cat">' + esc(p.cat) + '</span>' +
-(inCat ? '<span class="incat">\u2713 In catalog</span>' : '') + '</button>';
+(inLive ? '<span class="incat">\u2713 In catalog</span>' : inCat ? '<span class="incat nocat">In catalog \u2014 no listing yet</span>' : '') + '</button>';
 }
 box.innerHTML = h;
 }

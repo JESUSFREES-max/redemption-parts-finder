@@ -2641,9 +2641,10 @@ title: 'Brake Caliper (Front and Rear, Handed) — 2010–2015 Toyota Prius (1.8
 oemBrand: 'Toyota (OEM)', oemPart: '47730-47060',
 rows: [
 { brand: 'Toyota (OEM)', part: '47730-47060', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '47730-47060', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'A-Premium', part: 'APBC0735 (front right, with bracket, each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-caliper%2Fa-premium%2Fprmapbc0735' },
+{ brand: 'A-Premium', part: 'APBC0735 (front right, with bracket, each)', price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/125442563574?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 ],
-companion: 'Calipers are handed — <b>1 per wheel, order by corner</b>. Front RH <b>47730-47060</b> (lead number), front LH <b>47750-47060</b>, rear RH <b>47830-12151</b>, rear LH <b>47850-12151</b> — all four read on the PartSouq ZVW30 front and rear disc brake caliper diagrams, with no split across the 2009–2015 pages read. Bleeding after a caliper change needs the ECB scan-tool procedure, not a simple two-person bleed. Sources: PartSouq diagrams 4705 and 4707.',
+companion: 'Calipers are handed — <b>1 per wheel, order by corner</b>. Front RH <b>47730-47060</b> (lead number), front LH <b>47750-47060</b>, rear RH <b>47830-12151</b>, rear LH <b>47850-12151</b> — all four read on the PartSouq ZVW30 front and rear disc brake caliper diagrams, with no split across the 2009–2015 pages read. Bleeding after a caliper change needs the ECB scan-tool procedure, not a simple two-person bleed. Sources: PartSouq diagrams 4705 and 4707. Verified crosses for the front RH caliper (47730-47060): A-Premium <b>APBC0735</b> (new, with bracket — the rows above), Cardone <b>19-B6273</b> (reman) / <b>19-P6273</b> (new), Raybestos <b>FRC12540</b> / <b>FRC12540N</b>, Centric <b>141.44285</b>, BBB Industries <b>99-01723B</b> — cross-checked 2026-12-17 against Cardone\'s and A-Premium\'s own catalogs.',
 },
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
