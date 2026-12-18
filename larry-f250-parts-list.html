@@ -443,6 +443,7 @@
         <h2 id="ipr-h">1 — IPR valve (injection pressure regulator)</h2>
         <div class="h2-rule" aria-hidden="true"></div>
         <p>On December 17 your truck cranked with the IPR commanded to 64.84% duty cycle, but injection control pressure only reached about <strong>52 psi</strong> — a 7.3L needs roughly 500 psi to fire its injectors. The IPR valve is the part that builds that pressure, and yours is the prime suspect. The correct valve for your 2000 truck is the <strong>non-edge-filter</strong> version: Ford <strong>F81Z-9C968-AB</strong>, Motorcraft <strong>CM5013</strong>, Alliant Power <strong>AP63402</strong>.</p>
+        <p class="note"><strong>Confirm before you order:</strong> the 7.3L IPR comes in two versions split by engine serial number — edge-filter up to ESN 187,099, non-edge-filter from ESN 187,100 on. A 2000 truck should be well past that split, but we did not read the serial number off your engine during the diagnosis. Check the ESN (stamped on the engine) before ordering — if it somehow falls below 187,100, the edge-filter version (Alliant AP63401 / Ford F4TZ-9C968-C) is the correct one instead.</p>
         <p class="note"><strong>Check this first — it may save you the valve:</strong> the IPR's coil slides on the valve shaft and is held by a spacer and a thin <strong>tin nut</strong> (3/4″ hex, 1/2″×20 thread). That nut is known for backing off. If it has, the coil can't pull the pintle even though the valve itself is fine — snug the nut to the factory spec of <strong>55 in-lb</strong> (inch-pounds, not foot-pounds — it strips easily) and retest before you buy anything. That nut spec is for the Ford/Motorcraft valve — some cheap aftermarket valves change the stem thread and hex, one more reason the Motorcraft is the recommended buy.</p>
         <div class="table-wrap">
           <table>
@@ -592,7 +593,7 @@
           <table>
             <thead>
               <tr>
-                <th scope="col">Spare for the confirmed position</th>
+                <th scope="col">Candidate spare for the confirmed position</th>
                 <th scope="col">Seller</th>
                 <th scope="col">Price checked Dec 17, 2026</th>
                 <th scope="col">Buy</th>
@@ -600,7 +601,7 @@
             </thead>
             <tbody>
               <tr>
-                <td data-label="Option"><span class="part-num">WindyNation military-spec terminal pair</span> (1 positive + 1 negative, Mil B-12128C / SAE-890) — brass body with <strong>stainless steel fasteners</strong>, 5/16″ stud, fits standard top posts (19mm positive / 17mm negative)<span class="badge badge-winner">★ FOR THE STUD-POST POSITION</span></td>
+                <td data-label="Option"><span class="part-num">WindyNation military-spec terminal pair</span> (1 positive + 1 negative, Mil B-12128C / SAE-890) — brass body with <strong>stainless steel fasteners</strong>, 5/16″ stud, fits standard top posts (19mm positive / 17mm negative)<span class="badge badge-winner">★ CANDIDATE — CONFIRM LUG SIZE FIRST</span></td>
                 <td class="brand-name" data-label="Seller">Amazon</td>
                 <td data-label="Price">$11.94 for the pair (Amazon listing price found Dec 17, 2026 — confirm at checkout). WindyNation's own store sells the same pair at $11.99, or 2 pairs for $18.98</td>
                 <td data-label="Buy"><a class="buy-btn" href="https://www.amazon.com/dp/B07RP4NZTN?tag=redemptionm06-20">Buy the pair on Amazon →</a><button type="button" class="save-btn" onclick="rmsSavePart('WindyNation military-spec battery terminal pair (brass, stainless fasteners)','2000 Ford F-250 Super Duty 7.3L Power Stroke','Amazon','https://www.amazon.com/dp/B07RP4NZTN?tag=redemptionm06-20',this)">Save to My Parts List</button></td>
@@ -614,7 +615,7 @@
             </tbody>
           </table>
         </div>
-        <p class="note"><strong>One fit check before you swap a terminal:</strong> match the stud to your cable's ring lug. The true military pattern runs a 3/8″ stud on the positive and a 5/16″ stud on the negative; some pairs (including this WindyNation SKU) ship 5/16″ studs on both. If a lug sits loose on a smaller stud, a washer stack under the nut — the same stack your truck's current stud terminal already uses — takes up the play.</p>
+        <p class="note"><strong>⚠ Fit check before you buy — this pair is a candidate, not a confirmed fit:</strong> measure your cable's ring-lug eyelet first. The true military pattern runs a <strong>3/8″ stud on the positive</strong> and a 5/16″ stud on the negative, but this WindyNation pair ships <strong>5/16″ studs on both sides</strong>. If your positive cable lug has a 3/8″ eyelet, <strong>this pair does not fit the positive side</strong> — and a washer stack does <em>not</em> reliably fix an oversized eyelet on a smaller stud: the loose joint can turn into a high-resistance connection that heats up and drops voltage under cranking load. Confirm the eyelet size (5/16″ vs 3/8″) before ordering; if your lugs are 3/8″, skip this pair and we'll find the correct-stud version.</p>
         <p class="note"><strong>An honest note on "stainless" terminals:</strong> we hunted for a terminal machined from solid stainless steel and could not verify one from any maker — what the good ones actually are is a brass or lead terminal body with <strong>stainless steel bolts and studs</strong> (the hardware is what corrodes first). The WindyNation pair above is that pattern, built to a military spec. If you've bought a different one before and liked it, send us the order and we'll match the exact product.</p>
       </section>
 
@@ -676,7 +677,7 @@
             </tbody>
           </table>
         </div>
-        <p class="note"><strong>Installation notes:</strong> one switch per battery, wired into that battery's cable run (the negative side is the usual choice), with cable lugs on the switch's 3/8″ studs torqued to 140 in-lb. Blue Sea's ratings assume full-size 4/0 cable — undersized cable lowers them. Never flip a switch off while the engine is running. Amazon also carries this switch (about $38.80 when its listing was reviewed on Dec 7, 2026), but we couldn't verify the exact listing, so there's no Amazon button rather than a link we can't stand behind. This is a small wiring job — if you'd like, we'll install the pair when we're out for the other work.</p>
+        <p class="note"><strong>Installation notes:</strong> one switch per battery, wired into that battery's cable run (the negative side is the usual choice), with cable lugs on the switch's 3/8″ studs torqued to 140 in-lb. <strong>Because the two batteries are wired in parallel, BOTH switches must be flipped off to fully isolate the truck</strong> — turning off only one still leaves the other battery connected. Blue Sea's ratings assume full-size 4/0 cable — undersized cable lowers them. Never flip a switch off while the engine is running. Amazon also carries this switch (about $38.80 when its listing was reviewed on Dec 7, 2026), but we couldn't verify the exact listing, so there's no Amazon button rather than a link we can't stand behind. This is a small wiring job — if you'd like, we'll install the pair when we're out for the other work.</p>
         <p style="color:#b3261e;"><strong>What not to buy:</strong> the cheap top-post knife-blade and knob-style cutoff switches sold everywhere for $10–20 typically claim around 250 amps with no UL listing behind the number. On a gas car that's a maybe; on a 7.3L diesel's cranking load it's the wrong part, and a switch that overheats under the hood is worse than no switch. None of them are listed here.</p>
       </section>
 
