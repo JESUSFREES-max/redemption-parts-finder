@@ -604,3 +604,25 @@ rows: [
 companion: 'Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run): <b>GTI S models come standard with performance LED headlights, with Daytime Running Lights (DRLs) and mechanical Adaptive Front-lighting System (AFS) with dynamic cornering lights and integrated static cornering lights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level. Assembly numbers split by side and equipment and are HELD by VIN. <b>Trap:</b> a halogen or HID bulb bought for an LED car fits nothing. Grey rows.'
 }
 ], [22467,22632,22663]);
+RPF_REGISTER("g|2088", [
+{
+partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Fuel (Spec) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel grade/spec for this car is the one printed in the car\'s own owner\'s manual and on the fuel door; that manual page was not read in this build, so no octane claim is printed here rather than assumed from other Lexus models - read the fuel door on the actual car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Fuel (Spec) - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel specification itself is verified from the owner\'s manual: unleaded gasoline, 87 AKI or higher, for the non-turbo FB25 - no part number applies to a fuel spec, and no premium-fuel requirement is printed because the manual does not impose one on the 2.5i. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26593,26799]);

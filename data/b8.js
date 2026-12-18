@@ -763,3 +763,25 @@ rows: [
 companion: '<b>Held honestly:</b> whether the water pump on this engine joins a union/pipe with a replaceable O-ring in the form this part type assumes, and that O-ring\'s size, were not verified in this build - confirm the joint on the car and match the removed O-ring exactly. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26001,26574,26756]);
+RPF_REGISTER("g|2083", [
+{
+partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front differential on this car is integral with the hybrid transaxle and shares its fluid (see the transmission-fluid entry already in this catalog for the verified fluid line); there is no separate front differential fill of a different spec verified in this build, and the rear AWD drive unit is a separate unit again - no separate differential-fluid number or spec is printed here rather than guessed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Differential Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is the tree\'s general differential-fluid listing - the front and rear differential entries follow in this batch group with their own coverage; no separate generic fluid number is printed here. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26533,26830]);

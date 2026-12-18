@@ -1249,8 +1249,18 @@ rows: [
 { brand: 'Hyundai', part: 'Fuel Filter — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a fuel filter IS fitted — the MD service manual\'s Fuel System specifications list "Fuel Filter: Type Paper type," alongside the electrical in-tank fuel pump, and the Owner\'s Manual\'s maintenance explanations describe the filter\'s job and failure mode (a clogged filter can limit the speed at which the vehicle may be driven, damage the emission system and cause hard starting). What the primary sources read in this build do NOT settle is the service form of that filter on this car — whether it is serviced separately or only as part of the in-tank fuel pump module — and they print no part number for it; secondary sources read in this build describe the filter as integrated in the pump module, but that is not printed here as settled, because secondary sources alone do not settle fitment or an OE number (the same discipline applied to the oil cooler in batch 1352). Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Fuel Requirements, fuse/relay and maintenance-explanation sections, the 2013 Elantra (MD) Hyundai service manual — Fuel System specifications and tightening torques, Engine Control System and Injector descriptions — as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Fuel Filter - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether the fuel filter on this car services separately or is integral to the in-tank pump module in the form this part type assumes, and its number, were not verified in this build - confirm the service form on the car before ordering a filter alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18317,26157]);
+], [18317,26157,26801]);
 RPF_REGISTER("g|1985", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

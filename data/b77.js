@@ -712,7 +712,7 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23099,23100,23242]);
-RPF_REGISTER("g|2060", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'fuel-injector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Injector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -742,5 +742,15 @@ rows: [
 { brand: 'Lexus', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> port fuel injectors ARE fitted - six, one per cylinder, on the 3.5L V6 2GR-FXE (the engine is a sequential multiport fuel-injection Atkinson-cycle V6, and the factory service manual material read in this build works the SFI system and its injectors throughout). But no Lexus dealer catalog page, Lexus bulletin or Denso catalog page tying ONE injector number to the US 2011 RX 450h was read in this build, and the numbers circulating in secondary sources for this car CONFLICT with each other - one secondary article quotes one injector number as cited by a Lexus cold-start-misfire bulletin while its own supersession note names a different injector number, and aftermarket listings quote still other 23209/23250-series numbers shared with the direct-injection 2GR-FSE cars, whose injectors are not this port-injection engine\'s part. A conflicted secondary record is exactly what the verified-only rule exists to stop, so no number is printed. Match the number off the injector being replaced and confirm by VIN before ordering; the job takes six. Held honestly: no number for this part was verified in a primary Lexus/Toyota/Denso source read in this build (the 2026-12-18 whole-car research for this batch: Lexus USA Newsroom 2011 RX 450h release, Lexus Service Bulletin L-SB-0155-11 Rev1, and the 2011 RX 450h factory service manual SFI pages via Operation CHARM) - no primary source tying a number to the 2011 RX 450h 2GR-FXE was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Fuel Injector - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Injector - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Injector - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> port fuel injectors ARE fitted (multi-point injection, one per cylinder in the intake ports - not direct injection); their number was not verified in this build - an injector fault is proven by balance/signal testing before an injector is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26404,26515]);
+], [26158,26404,26515,26802]);

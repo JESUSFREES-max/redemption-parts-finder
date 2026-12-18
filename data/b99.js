@@ -847,3 +847,25 @@ rows: [
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
 ], [22661,22774]);
+RPF_REGISTER("g|2095", [
+{
+partId: 'egr-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'EGR Valve - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether the 2GR-FXE in the US 2011 RX 450h carries a cooled EGR system with a serviceable EGR valve was not verified in a primary source read in this build, so no valve form and no number is printed - an EGR fault code on this car is diagnosed against the car\'s own service information before any valve is ordered. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'EGR Valve - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this engine carries a separate external EGR valve in the form this part type assumes, versus internal overlap/AVCS exhaust-gas management, was not verified in a primary source read in this build, so no valve is printed - confirm the hardware on the car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26634,26820]);

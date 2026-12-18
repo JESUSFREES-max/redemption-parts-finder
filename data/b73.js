@@ -1096,3 +1096,25 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
 ], [22981,23024,23102]);
+RPF_REGISTER("g|2084", [
+{
+partId: 'front-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Front Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
+oemBrand: 'Lexus', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> same caution as the differential-fluid entry: the front differential is inside the hybrid transaxle case on this car, so its fluid service is the transaxle fluid service - do not book a separate front-differential fluid or a gear-oil spec from a conventional AWD Lexus onto this car; no separate number was verified in this build. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1396-1399: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Front Differential Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front differential on this AWD car is serviced with gear oil separate from the CVT fluid circuit on the CVT version; the exact grade/capacity figure is not printed here because it was not re-verified against the manual table in this build - check the manual\'s fluid table for the car before filling. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26534,26831]);

@@ -784,7 +784,7 @@ rows: [
 companion: '<b>Held honestly:</b> a radiator core support IS fitted as body structure; its number was not verified in this build - it is a collision/structure part ordered by VIN, not a wear part. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1417: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, both read this run, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25995,26107,26376,26568,26736]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'oxygen-sensor-downstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Downstream — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -804,5 +804,15 @@ rows: [
 { brand: 'Honda', part: 'Oxygen Sensor (Downstream) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the downstream sensor IS fitted - the secondary OXYGEN (O2) SENSOR (Bank 1 Sensor 2) behind the close-coupled converter, monitoring converter efficiency; the two-converter layout it watches is confirmed by Honda Newsroom 2015 CR-V Powertrain. Secondary sources disagree on this sensor - two different suffix variants of the same base number circulate for the K24W cars, and neither was read on a Honda dealer catalog page tying it to the 2016 CR-V in this build - so no number is printed rather than picking one of the conflicting suffixes by guess. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2015 CR-V Powertrain release and 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 14-039, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Oxygen Sensor - Downstream - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Oxygen Sensor - Downstream - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Oxygen Sensor - Downstream - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a downstream oxygen sensor IS fitted behind the converter; its number was not verified in this build - it monitors converter efficiency and is not condemned for a converter-efficiency code alone. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26172,26418]);
+], [26172,26418,26816]);

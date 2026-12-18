@@ -773,3 +773,25 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and states the split that governs it — the gas L8T runs a gasoline fuel system, while the Duramax supplement covers <b>diesel fuel, biodiesel limits, water-in-fuel and a replaceable fuel filter on a Fuel Filter Life system</b>, so a high-pressure diesel injection supply is not a gasoline in-tank pump application — and the live 2025 layer\'s fuel-tank entry records tank sizes splitting by cab, bed and engine; both carried as context only, never as a 2025 pump source. Pump fitment follows engine, tank and VIN; never cross L8T and L5P fuel parts. Grey rows are placeholders only.'
 }
 ], [25781,25799]);
+RPF_REGISTER("g|2079", [
+{
+partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> stated carefully: the front drive axles on this car use constant-velocity (CV) joints, NOT U-joints, on every trim. On AWD cars a propeller shaft runs from the transfer assembly at the CVT to the rear differential (Real Time AWD, Honda Newsroom 2016 CR-V Specifications & Features), and universal joints live inside that propeller shaft - but no primary Honda source read in this build settles whether Honda catalogues a U-joint separately for this car or services it only as part of the complete propeller shaft assembly, and no Honda dealer catalog page tying a U-joint number to the 2016 CR-V was read. FWD cars have no propeller shaft at all. So no separate U-joint is claimed and no number is printed - if a prop-shaft joint is worn, expect to price the complete propeller shaft by VIN. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda Newsroom 2015 CR-V Powertrain release, and the 2016 CR-V Owners Manual specifications pages, plus Honda dealer catalog searches via AutoNation Parts and Honda Parts Now) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Universal Joint (U-Joint) - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the AWD propeller shaft IS fitted; whether its universal joints service separately or only as a complete shaft on this car, and any joint number, were not verified in this build - a joint is condemned on play/rust evidence at the shaft before anything is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26426,26829]);

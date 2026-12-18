@@ -489,7 +489,7 @@ rows: [
 companion: '<b>Held honestly:</b> wheel hubs ARE fitted at all four corners, but Honda does not sell this car\'s front end as one hub assembly: at the front the BEARING ASSY., FR. HUB is a press-in bearing serviced separately from the HUB ASSY., FR., while the rear is a bolt-on hub/bearing unit - and the rear unit differs FWD vs AWD. The one Honda dealer catalog page read in this build (AutoNation Parts) was for a CR-V front wheel bearing listed for 4WD, which does not settle a hub-assembly number for the US 2016 car, front or rear, so no number is printed - state front vs rear and FWD vs AWD before ordering anything. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25882,26135,26394]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Fuel Tank — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -519,5 +519,15 @@ rows: [
 { brand: 'Lexus', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the fuel tank IS fitted and is shaped for the hybrid floorpan and battery layout; its capacity and number were not verified in a primary source read in this build, so neither is printed - do not carry a non-hybrid RX 350 tank onto this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Fuel Tank - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Tank - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Tank - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel tank IS fitted (capacity per the owner\'s manual specifications); its number was not verified in this build - a tank is replaced only on damage/leak evidence, ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26163,26409,26597]);
+], [26163,26409,26597,26807]);

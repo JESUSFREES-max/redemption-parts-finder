@@ -644,7 +644,7 @@ rows: [
 companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted (it feeds the front and rear washers); its number for this car was not verified in this build - a cracked reservoir is confirmed by its leak before ordering, and the reservoir is ordered by VIN, never by a generic universal tank. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26021,26209,26653]);
-RPF_REGISTER("g|2084", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Cables - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -410,3 +410,25 @@ rows: [
 companion: '<b>Held honestly:</b> the thermostat seal/O-ring follows the thermostat itself (batch 1416 entry); its form and size were not verified in this build, so no size is printed - the seal is renewed with the thermostat and matched off the removed part. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26000,26121,26381,26573,26755]);
+RPF_REGISTER("g|2060", [
+{
+partId: 'fuel-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Fuel Pump — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
+oemBrand: 'Hyundai', oemPart: 'Fuel Pump — number HELD',
+rows: [
+{ brand: 'Hyundai', part: 'Fuel Pump — number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Fuel Pump — number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a fuel pump IS fitted, and the MD service manual\'s Fuel System specifications pin its type — "Fuel Pump: Type Electrical, in-tank type; Driven by Electric motor" — in a 48-litre (12.6 U.S. gal.) fuel tank, with regulated fuel pressure of 324 ~ 363 kPa (3.3 ~ 3.7 kgf/cm², 46.9 ~ 52.6 psi) from the fuel pressure regulator, and the manual\'s tightening torques cover the fuel pump plate cover installation bolts. Specs are printed as specs only; the manual prints no part number for the pump or the pump module, and pump vs complete-module numbers differ, so no candidate number is printed. This car was booked for a crank/no-start diagnostic — the in-tank pump is on the suspect list, not a confirmed fault. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Fuel Requirements and fuse/relay sections, the 2013 Elantra (MD) Hyundai service manual — Fuel System specifications and tightening torques, Engine Control System and Injector descriptions — as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Fuel Pump - 2017 Subaru Forester 2.5L FB25 (HELD)',
+oemBrand: 'Subaru', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Subaru', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> an in-tank electric fuel pump IS fitted; its number was not verified in this build - fuel pressure and pump current are tested before the pump is condemned, and the tank unit is ordered by VIN. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26156,26800]);

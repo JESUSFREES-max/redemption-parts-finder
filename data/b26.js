@@ -1183,7 +1183,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a buyable part: the chassis lubrication points and intervals for this car are set by its maintenance schedule, and no chassis-lube specification page for the US 2011 RX 450h was read in a primary source in this build, so no grease type or interval is printed rather than copied from a generic chart. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26020,26650]);
-RPF_REGISTER("g|2077", [
+RPF_REGISTER("g|2081", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
